@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/tomaskovacik/hw.git
+upstream_commit: b7d2674663122be453987875e13449d3cf13da8b
+upstream_ref: b7d2674663122be453987875e13449d3cf13da8b
+upstream_design: audi_chorus_cd_changer_input/pcb/button_emu
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/audi_chorus_cd_changer_input/pcb/button_emu.kicad_pcb
+  sha256: 78588bfaa3e38a1a42ec76c61dbc296b648865bdb3a7bff2179ecc6655e14dd3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/audi_chorus_cd_changer_input/pcb/button_emu.sch
+  sha256: cd16993fab3045c8d0cf992f0cbb10b4df5e4c70418f832ddd2aafebaec62b18
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/audi_chorus_cd_changer_input/pcb/button_emu.pro
+  sha256: b45cb22fe1aa5bee468b2f6482d499b7071ab5f88925be7a1d24c964ad75285a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/audi_chorus_cd_changer_input/pcb/button_emu-cache.lib
+  sha256: 98ce8e83997843b813f9b18e635902b7679a21237a90a978325e808d2566b293
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/LICENSE.md
+  sha256: 04c115b982c1ff9beff16358b98685069bc9113f57fedaf94f3f44d3307271cc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/README.md
+  sha256: 2989216a282f67beb825405ca492154e1217c43d7d918074427978a82ae88fe5
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/audi_chorus_cd_changer_input/README.md
+  sha256: 96c9306b0e8f4b19035edd82ee189ba876c81232b7afe6ff48ae8c9834401978
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

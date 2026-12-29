@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/smartgauges/usb2most.git
+upstream_commit: f2728891167ad5f0c318e41d18b1a07189fbdbda
+upstream_ref: f2728891167ad5f0c318e41d18b1a07189fbdbda
+upstream_design: adapter-lr2/adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/smartgauges/usb2most/f2728891167ad5f0c318e41d18b1a07189fbdbda/adapter-lr2/adapter.kicad_pcb
+  sha256: 15a17158e31bd9abd9ae6fbfaf193a726a54bab1cc55cb244929f49a21ba336b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/smartgauges/usb2most/f2728891167ad5f0c318e41d18b1a07189fbdbda/adapter-lr2/adapter.sch
+  sha256: 41a8f89af5bb75487cc05f2b8420295710ce4b5e7f006dda5c0c85e707508f15
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/smartgauges/usb2most/f2728891167ad5f0c318e41d18b1a07189fbdbda/adapter-lr2/adapter.pro
+  sha256: 63d3eb3b3d33e72c273b1b3a7d5d3becb51a1c58ef6ddebcad7b2755143f9cfb
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/smartgauges/usb2most/f2728891167ad5f0c318e41d18b1a07189fbdbda/adapter-lr2/adapter-cache.lib
+  sha256: d16e3ec3747874d4db57b36f5e5bc8c733983170c7034b70bd5c248c615f0fff
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/smartgauges/usb2most/f2728891167ad5f0c318e41d18b1a07189fbdbda/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/smartgauges/usb2most/f2728891167ad5f0c318e41d18b1a07189fbdbda/README.md
+  sha256: 1ba97cd359f84ba2570780cb5a67dd97cb9f1ffcf1f32b3ee2b568546866fe95
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

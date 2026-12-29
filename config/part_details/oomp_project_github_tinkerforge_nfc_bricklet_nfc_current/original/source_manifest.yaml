@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/nfc-bricklet.git
+upstream_commit: 44b74925b9da5e6351057c1bcd488fcd9b0120a8
+upstream_ref: 44b74925b9da5e6351057c1bcd488fcd9b0120a8
+upstream_design: hardware/nfc
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/nfc-bricklet/44b74925b9da5e6351057c1bcd488fcd9b0120a8/hardware/nfc.kicad_pcb
+  sha256: c2aed6ba3cd3786ba1ab2b8e6e125732bfbcf86469631e8bcdd69a379668d8de
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/nfc-bricklet/44b74925b9da5e6351057c1bcd488fcd9b0120a8/hardware/nfc.sch
+  sha256: 7e4ad21af791c66c74ff901d3ef6cb591ac3bdd953dba439a486084405d1562a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/nfc-bricklet/44b74925b9da5e6351057c1bcd488fcd9b0120a8/hardware/nfc.pro
+  sha256: 2a369ac30409a7c0210e55a9f65f8a3b3249b875c6d4249013570b238539fa1f
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/nfc-bricklet/44b74925b9da5e6351057c1bcd488fcd9b0120a8/README.rst
+  sha256: 859436b66f2d9e050cddc4338b477842c414f10a13b4bbbdb75a1f24864a9f73
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/nfc-bricklet/44b74925b9da5e6351057c1bcd488fcd9b0120a8/hardware/LICENSE.txt
+  sha256: 00489e46e5d25cdcdb51d765f746d82a45ef4cf6cce5702466d9862e533a3a0e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 339cff4fa24d
+  cache_sha256: 0bb3af7a5d9bb5e941bba2b1f634e5206fd2a852ada0da175aa449bfd768779d
+  evidence_sha256: fde12e560e1ced34e90ad4ef2c6292e035ebca987e7f8291e37eea94a8182db6
+  nets: 39
+  connectivity: 7776a7a867818bba00d3afe2b0f28777ae3641230bf6134edc06c088221de242
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 4

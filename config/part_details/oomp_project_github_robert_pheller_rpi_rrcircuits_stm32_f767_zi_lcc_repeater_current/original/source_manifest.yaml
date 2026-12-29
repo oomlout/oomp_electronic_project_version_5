@@ -1,0 +1,35 @@
+format: kicad
+upstream_repository: https://github.com/RobertPHeller/RPi-RRCircuits.git
+upstream_commit: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_ref: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_design: STM32F767ZI_LCC_Repeater/STM32F767ZI_LCC_Repeater
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/STM32F767ZI_LCC_Repeater/STM32F767ZI_LCC_Repeater.kicad_pcb
+  sha256: 8e5af889488f98af6af36f37b804f77b7afd4ba3eb86eb9f04d113b9d538f3fd
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/STM32F767ZI_LCC_Repeater/STM32F767ZI_LCC_Repeater.kicad_sch
+  sha256: 0d651522bdf7cff6fbe4e6c81168538f6924b71c60786962378df84b5cca902d
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/STM32F767ZI_LCC_Repeater/STM32F767ZI_LCC_Repeater.kicad_pro
+  sha256: 8cd954cd05f3f613ffca6414fb2eff2b4c341c7e70d022dadf1afa399ba8ee04
+- path: lcc_can0_transceiver.kicad_sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/STM32F767ZI_LCC_Repeater/lcc_can0_transceiver.kicad_sch
+  sha256: 5a691be374747f819e729ba2e8e5e2a3b4425554135ac891bc6cedaabe52b909
+- path: lcc_can1_transceiver.kicad_sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/STM32F767ZI_LCC_Repeater/lcc_can1_transceiver.kicad_sch
+  sha256: 60449e3536790c76e96167e225bd075d8fa77576e2c3dd36b1e63521d8fa4f37
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/STM32F767ZI_LCC_Repeater/fp-lib-table
+  sha256: d309e8d8cd131c05bc83709c17cd2ccda43f7599ab0096806e7d48a6cbe38ebc
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/STM32F767ZI_LCC_Repeater/sym-lib-table
+  sha256: 829a4cf0d905b7ae3f6889b1dd7613ae16d5da4de8690c0930d9fd3127461bdc
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LICENSE
+  sha256: f07e1232bfb730ca4c36b398246a9ac8ff8da32d30b3d2fdbafc8e33151c2215
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/README.md
+  sha256: a0bcd6df51f74d2d5104bd2a6b6c5bc61f0c119d205294f3a2f4714781db71c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -1,0 +1,657 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: mzuelch
+taxonomy_5: cats_eurosynth
+project_github_user: mzuelch
+project_github_repository: CATs-Eurosynth
+project_github_url: https://github.com/mzuelch/CATs-Eurosynth
+project_git_url: https://github.com/mzuelch/CATs-Eurosynth.git
+project_git_ref: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Modules/MFOS/Noise Cornucopia/Electronics/Control
+project_file_basename: MFOS Noise Cornucopia Control
+project_file_path: Modules/MFOS/Noise Cornucopia/Electronics/Control/MFOS Noise Cornucopia Control
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: mfos_noise_cornucopia_control
+taxonomy_7: current
+project_board: mfos_noise_cornucopia_control
+project_board_name: MFOS Noise Cornucopia Control
+project_board_url: https://github.com/mzuelch/CATs-Eurosynth/blob/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/MFOS/Noise%20Cornucopia/Electronics/Control/MFOS%20Noise%20Cornucopia%20Control.kicad_pcb
+project_legacy_kicad_sources:
+- Modules/MFOS/Noise Cornucopia/Electronics/Control/MFOS Noise Cornucopia Control.pro
+- Modules/MFOS/Noise Cornucopia/Electronics/Control/MFOS Noise Cornucopia Control.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 7125674c6dd3
+  batch: 216
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+  files:
+    working.kicad_pcb: d954de5d6239fb2ba53205abe5c0ed8e93fbd59acdff05564bb3e6e4c8775028
+    working.sch: 264a0492c450d9693cecf9488c276c1f0a71c384bb330fb8243de562bd4ce822
+  restriction_flags:
+  - upstream/2-README.md
+  notices: 2
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 1c918f9840712b216087f0c9b15b340a668a26aedfa06921bd7fa06470bc32cf
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 76b9884f2529c32994420ecdd1cdcc10b42e20edd024eed4f8af51d263be8000
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: LED
+    footprint: LED_THT:LED_D3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: WNS
+    footprint: Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: LPNS
+    footprint: Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: HPNS
+    footprint: Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J8
+    value: GNS
+    footprint: Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J9
+    value: GHP
+    footprint: Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J10
+    value: RNGT
+    footprint: Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R28
+    value: B100k
+    footprint: Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R18
+    value: B100k
+    footprint: Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Power
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Signal
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J7
+    value: Jacks
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: Potis
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 29.21
+  height: 101.6
+  thickness: 1.6
+  origin:
+  - 0.0
+  - 0.0
+  outline:
+  - - - 0.0
+      - 5.08
+    - - 0.0
+      - 96.52
+  - - - 0.0
+      - 5.08
+    - - 0.0174
+      - 4.6605
+    - - 0.0693
+      - 4.2439
+    - - 0.1554
+      - 3.8329
+    - - 0.2752
+      - 3.4305
+    - - 0.4279
+      - 3.0394
+    - - 0.6123
+      - 2.6622
+    - - 0.8272
+      - 2.3015
+    - - 1.0712
+      - 1.9598
+    - - 1.3425
+      - 1.6394
+    - - 1.6394
+      - 1.3425
+    - - 1.9598
+      - 1.0712
+    - - 2.3015
+      - 0.8272
+    - - 2.6622
+      - 0.6123
+    - - 3.0394
+      - 0.4279
+    - - 3.4305
+      - 0.2752
+    - - 3.8329
+      - 0.1554
+    - - 4.2439
+      - 0.0693
+    - - 4.6605
+      - 0.0174
+    - - 5.08
+      - 0.0
+  - - - 5.08
+      - 0.0
+    - - 24.13
+      - 0.0
+  - - - 5.08
+      - 101.6
+    - - 4.6605
+      - 101.5826
+    - - 4.2439
+      - 101.5307
+    - - 3.8329
+      - 101.4446
+    - - 3.4305
+      - 101.3248
+    - - 3.0394
+      - 101.1721
+    - - 2.6622
+      - 100.9877
+    - - 2.3015
+      - 100.7728
+    - - 1.9598
+      - 100.5288
+    - - 1.6394
+      - 100.2575
+    - - 1.3425
+      - 99.9606
+    - - 1.0712
+      - 99.6402
+    - - 0.8272
+      - 99.2985
+    - - 0.6123
+      - 98.9378
+    - - 0.4279
+      - 98.5606
+    - - 0.2752
+      - 98.1695
+    - - 0.1554
+      - 97.7671
+    - - 0.0693
+      - 97.3561
+    - - 0.0174
+      - 96.9395
+    - - 0.0
+      - 96.52
+  - - - 5.08
+      - 101.6
+    - - 24.13
+      - 101.6
+  - - - 24.13
+      - 0.0
+    - - 24.5495
+      - 0.0174
+    - - 24.9661
+      - 0.0693
+    - - 25.3771
+      - 0.1554
+    - - 25.7795
+      - 0.2752
+    - - 26.1706
+      - 0.4279
+    - - 26.5478
+      - 0.6123
+    - - 26.9085
+      - 0.8272
+    - - 27.2502
+      - 1.0712
+    - - 27.5706
+      - 1.3425
+    - - 27.8675
+      - 1.6394
+    - - 28.1388
+      - 1.9598
+    - - 28.3828
+      - 2.3015
+    - - 28.5977
+      - 2.6622
+    - - 28.7821
+      - 3.0394
+    - - 28.9348
+      - 3.4305
+    - - 29.0546
+      - 3.8329
+    - - 29.1407
+      - 4.2439
+    - - 29.1926
+      - 4.6605
+    - - 29.21
+      - 5.08
+  - - - 29.21
+      - 96.52
+    - - 29.1926
+      - 96.9395
+    - - 29.1407
+      - 97.3561
+    - - 29.0546
+      - 97.7671
+    - - 28.9348
+      - 98.1695
+    - - 28.7821
+      - 98.5606
+    - - 28.5977
+      - 98.9378
+    - - 28.3828
+      - 99.2985
+    - - 28.1388
+      - 99.6402
+    - - 27.8675
+      - 99.9606
+    - - 27.5706
+      - 100.2575
+    - - 27.2502
+      - 100.5288
+    - - 26.9085
+      - 100.7728
+    - - 26.5478
+      - 100.9877
+    - - 26.1706
+      - 101.1721
+    - - 25.7795
+      - 101.3248
+    - - 25.3771
+      - 101.4446
+    - - 24.9661
+      - 101.5307
+    - - 24.5495
+      - 101.5826
+    - - 24.13
+      - 101.6
+  - - - 29.21
+      - 96.52
+    - - 29.21
+      - 5.08
+  holes:
+  - reference: H1
+    role: mounting
+    x: 5.08
+    y: 12.7
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: plated
+  - reference: H2
+    role: mounting
+    x: 24.765
+    y: 83.82
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: plated
+  - reference: R28
+    role: locating
+    x: 10.205
+    y: 45.5
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: R28
+    role: locating
+    x: 19.005
+    y: 45.5
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: R18
+    role: locating
+    x: 10.245
+    y: 10.105
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: R18
+    role: locating
+    x: 19.045
+    y: 10.105
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: S
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.525
+    y: 81.915
+  - reference: J1
+    pin: T
+    name: WNS
+    net: WNS
+    description: PCB net, function unverified
+    side: front
+    x: 9.525
+    y: 70.515
+  - reference: J1
+    pin: TN
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 9.525
+    y: 78.815
+  - reference: J4
+    pin: S
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.685
+    y: 81.915
+  - reference: J4
+    pin: T
+    name: LPNS
+    net: LPNS
+    description: PCB net, function unverified
+    side: front
+    x: 19.685
+    y: 70.515
+  - reference: J4
+    pin: TN
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 19.685
+    y: 78.815
+  - reference: J5
+    pin: S
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.525
+    y: 85.09
+  - reference: J5
+    pin: T
+    name: HPNS
+    net: HPNS
+    description: PCB net, function unverified
+    side: front
+    x: 9.525
+    y: 96.49
+  - reference: J5
+    pin: TN
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 9.525
+    y: 88.19
+  - reference: J8
+    pin: S
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.605
+    y: 31.75
+  - reference: J8
+    pin: T
+    name: GNS
+    net: GNS
+    description: PCB net, function unverified
+    side: front
+    x: 14.605
+    y: 20.35
+  - reference: J8
+    pin: TN
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 14.605
+    y: 28.65
+  - reference: J9
+    pin: S
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.685
+    y: 85.09
+  - reference: J9
+    pin: T
+    name: GHP
+    net: GHP
+    description: PCB net, function unverified
+    side: front
+    x: 19.685
+    y: 96.49
+  - reference: J9
+    pin: TN
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 19.685
+    y: 88.19
+  - reference: J10
+    pin: S
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.605
+    y: 67.31
+  - reference: J10
+    pin: T
+    name: RNGT
+    net: RNGT
+    description: PCB net, function unverified
+    side: front
+    x: 14.605
+    y: 55.91
+  - reference: J10
+    pin: TN
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 14.605
+    y: 64.21
+  - reference: J2
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 17.145
+    y: 2.54
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 14.605
+    y: 2.54
+  - reference: J2
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 12.065
+    y: 2.54
+  - reference: J3
+    pin: '1'
+    name: WNS
+    net: WNS
+    description: PCB net, function unverified
+    side: back
+    x: 24.13
+    y: 22.86
+  - reference: J3
+    pin: '2'
+    name: LPNS
+    net: LPNS
+    description: PCB net, function unverified
+    side: back
+    x: 24.13
+    y: 25.4
+  - reference: J3
+    pin: '3'
+    name: HPNS
+    net: HPNS
+    description: PCB net, function unverified
+    side: back
+    x: 24.13
+    y: 27.94
+  - reference: J3
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 24.13
+    y: 30.48
+  - reference: J7
+    pin: '1'
+    name: GNS
+    net: GNS
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 76.2
+  - reference: J7
+    pin: '2'
+    name: GHP
+    net: GHP
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 78.74
+  - reference: J7
+    pin: '3'
+    name: LEDA
+    net: LEDA
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 81.28
+  - reference: J7
+    pin: '4'
+    name: RNGT
+    net: RNGT
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 83.82
+  - reference: J6
+    pin: '1'
+    name: GRNS1
+    net: GRNS1
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 22.86
+  - reference: J6
+    pin: '2'
+    name: GRNS2
+    net: GRNS2
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 25.4
+  - reference: J6
+    pin: '3'
+    name: GTF1
+    net: GTF1
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 27.94
+  - reference: J6
+    pin: '4'
+    name: GTF2
+    net: GTF2
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 30.48
+# END generated CAD

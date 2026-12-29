@@ -1,0 +1,630 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: tinkerforge
+taxonomy_5: distance_ir_bricklet
+project_github_user: tinkerforge
+project_github_repository: distance-ir-bricklet
+project_github_url: https://github.com/Tinkerforge/distance-ir-bricklet
+project_git_url: https://github.com/Tinkerforge/distance-ir-bricklet.git
+project_git_ref: e53a4dbb80a98269d84993eb517e515adb1c2318
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: distance-ir
+project_file_path: hardware/distance-ir
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: distance_ir
+taxonomy_7: current
+project_board: distance_ir
+project_board_name: distance-ir
+project_board_url: https://github.com/Tinkerforge/distance-ir-bricklet/blob/e53a4dbb80a98269d84993eb517e515adb1c2318/hardware/distance-ir.kicad_pcb
+project_legacy_kicad_sources:
+- hardware/distance-ir.pro
+- hardware/distance-ir.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-README.rst
+  - upstream/2-LICENSE.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 9803c2ab3f42
+  batch: 44
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: e53a4dbb80a98269d84993eb517e515adb1c2318
+  files:
+    working.kicad_pcb: 59e3a4538ce8faf6122393411776eec986ebcc100b8be709bc8392b56f847aaa
+    working.sch: 4d77829b780fb57feb415012b3ca3af551169d459b571b31f6b536034b7c1bf5
+  restriction_flags:
+  - upstream/2-LICENSE.txt
+  notices: 2
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 5d3e75cf3b1b32dce3a035156d2418c43d6266cee393efa46a90901780f5e200
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 28c61eea73df401c48883a6f19e0fa6779381c6efd842d2ff501f908b27a188d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: K1
+    value: S3B-PH-SM4
+    footprint: kicad-libraries:S3B-PH-SM4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: M24C64
+    footprint: kicad-libraries:SO-8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: kicad-libraries:C0603E
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 100µF/10V
+    footprint: kicad-libraries:3528-21
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: CON-SENSOR
+    footprint: kicad-libraries:CON-SENSOR
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1k
+    footprint: kicad-libraries:R0603E
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  status: ready
+  width: 18.9
+  height: 44.6
+  thickness: 1.6002
+  origin:
+  - 132.025
+  - 79.675
+  outline:
+  - - - 0.0
+      - 16.65
+    - - 0.0
+      - 27.85
+  - - - 0.0
+      - 16.65
+    - - 0.0017
+      - 16.6087
+    - - 0.0068
+      - 16.5677
+    - - 0.0153
+      - 16.5273
+    - - 0.0271
+      - 16.4877
+    - - 0.0421
+      - 16.4492
+    - - 0.0603
+      - 16.412
+    - - 0.0814
+      - 16.3765
+    - - 0.1054
+      - 16.3429
+    - - 0.1321
+      - 16.3114
+    - - 0.1614
+      - 16.2821
+    - - 0.1929
+      - 16.2554
+    - - 0.2265
+      - 16.2314
+    - - 0.262
+      - 16.2103
+    - - 0.2992
+      - 16.1921
+    - - 0.3377
+      - 16.1771
+    - - 0.3773
+      - 16.1653
+    - - 0.4177
+      - 16.1568
+    - - 0.4587
+      - 16.1517
+    - - 0.5
+      - 16.15
+  - - - 0.5
+      - 28.35
+    - - 0.4587
+      - 28.3483
+    - - 0.4177
+      - 28.3432
+    - - 0.3773
+      - 28.3347
+    - - 0.3377
+      - 28.3229
+    - - 0.2992
+      - 28.3079
+    - - 0.262
+      - 28.2897
+    - - 0.2265
+      - 28.2686
+    - - 0.1929
+      - 28.2446
+    - - 0.1614
+      - 28.2179
+    - - 0.1321
+      - 28.1886
+    - - 0.1054
+      - 28.1571
+    - - 0.0814
+      - 28.1235
+    - - 0.0603
+      - 28.088
+    - - 0.0421
+      - 28.0508
+    - - 0.0271
+      - 28.0123
+    - - 0.0153
+      - 27.9727
+    - - 0.0068
+      - 27.9323
+    - - 0.0017
+      - 27.8913
+    - - 0.0
+      - 27.85
+  - - - 5.35
+      - 16.15
+    - - 0.5
+      - 16.15
+  - - - 5.4
+      - 28.35
+    - - 0.5
+      - 28.35
+  - - - 5.4
+      - 28.35
+    - - 5.4413
+      - 28.3517
+    - - 5.4823
+      - 28.3568
+    - - 5.5227
+      - 28.3653
+    - - 5.5623
+      - 28.3771
+    - - 5.6008
+      - 28.3921
+    - - 5.638
+      - 28.4103
+    - - 5.6735
+      - 28.4314
+    - - 5.7071
+      - 28.4554
+    - - 5.7386
+      - 28.4821
+    - - 5.7679
+      - 28.5114
+    - - 5.7946
+      - 28.5429
+    - - 5.8186
+      - 28.5765
+    - - 5.8397
+      - 28.612
+    - - 5.8579
+      - 28.6492
+    - - 5.8729
+      - 28.6877
+    - - 5.8847
+      - 28.7273
+    - - 5.8932
+      - 28.7677
+    - - 5.8983
+      - 28.8087
+    - - 5.9
+      - 28.85
+  - - - 5.9
+      - 7.5
+    - - 5.9
+      - 15.7
+  - - - 5.9
+      - 15.7
+    - - 5.8942
+      - 15.7411
+    - - 5.885
+      - 15.7816
+    - - 5.8724
+      - 15.8212
+    - - 5.8567
+      - 15.8596
+    - - 5.8378
+      - 15.8966
+    - - 5.8159
+      - 15.9319
+    - - 5.7912
+      - 15.9653
+    - - 5.7639
+      - 15.9966
+    - - 5.734
+      - 16.0254
+    - - 5.7019
+      - 16.0517
+    - - 5.6676
+      - 16.0753
+    - - 5.6316
+      - 16.0959
+    - - 5.594
+      - 16.1135
+    - - 5.5551
+      - 16.128
+    - - 5.5151
+      - 16.1391
+    - - 5.4743
+      - 16.147
+    - - 5.433
+      - 16.1514
+    - - 5.4
+      - 16.1525
+    - - 5.3915
+      - 16.1524
+    - - 5.35
+      - 16.15
+  - - - 5.9
+      - 37.1
+    - - 5.9
+      - 28.85
+  - - - 5.9
+      - 37.1
+    - - 8.6
+      - 37.1
+  - - - 8.6
+      - 3.8
+    - - 8.6
+      - 7.5
+  - - - 8.6
+      - 3.8
+    - - 8.6
+      - 3.8
+    - - 8.613
+      - 3.4862
+    - - 8.6518
+      - 3.1745
+    - - 8.7163
+      - 2.8672
+    - - 8.8059
+      - 2.5661
+    - - 8.9201
+      - 2.2736
+    - - 9.058
+      - 1.9914
+    - - 9.2188
+      - 1.7216
+    - - 9.4013
+      - 1.466
+    - - 9.6042
+      - 1.2263
+    - - 9.8263
+      - 1.0042
+    - - 10.066
+      - 0.8013
+    - - 10.3216
+      - 0.6188
+    - - 10.5914
+      - 0.458
+    - - 10.8736
+      - 0.3201
+    - - 11.1661
+      - 0.2059
+    - - 11.4672
+      - 0.1163
+    - - 11.7745
+      - 0.0518
+    - - 12.0862
+      - 0.013
+    - - 12.4
+      - 0.0
+    - - 12.4
+      - 0.0
+  - - - 8.6
+      - 7.5
+    - - 5.9
+      - 7.5
+  - - - 8.6
+      - 40.8
+    - - 8.6
+      - 37.1
+  - - - 12.4
+      - 0.0
+    - - 12.4
+      - 0.0
+    - - 12.7138
+      - 0.013
+    - - 13.0255
+      - 0.0518
+    - - 13.3328
+      - 0.1163
+    - - 13.6339
+      - 0.2059
+    - - 13.9264
+      - 0.3201
+    - - 14.2086
+      - 0.458
+    - - 14.4784
+      - 0.6188
+    - - 14.734
+      - 0.8013
+    - - 14.9737
+      - 1.0042
+    - - 15.1958
+      - 1.2263
+    - - 15.3987
+      - 1.466
+    - - 15.5812
+      - 1.7216
+    - - 15.742
+      - 1.9914
+    - - 15.8799
+      - 2.2736
+    - - 15.9941
+      - 2.5661
+    - - 16.0837
+      - 2.8672
+    - - 16.1482
+      - 3.1745
+    - - 16.187
+      - 3.4862
+    - - 16.2
+      - 3.8
+    - - 16.2
+      - 3.8
+  - - - 12.4
+      - 44.6
+    - - 12.4
+      - 44.6
+    - - 12.0862
+      - 44.587
+    - - 11.7745
+      - 44.5482
+    - - 11.4672
+      - 44.4837
+    - - 11.1661
+      - 44.3941
+    - - 10.8736
+      - 44.2799
+    - - 10.5914
+      - 44.142
+    - - 10.3216
+      - 43.9812
+    - - 10.066
+      - 43.7987
+    - - 9.8263
+      - 43.5958
+    - - 9.6042
+      - 43.3737
+    - - 9.4013
+      - 43.134
+    - - 9.2188
+      - 42.8784
+    - - 9.058
+      - 42.6086
+    - - 8.9201
+      - 42.3264
+    - - 8.8059
+      - 42.0339
+    - - 8.7163
+      - 41.7328
+    - - 8.6518
+      - 41.4255
+    - - 8.613
+      - 41.1138
+    - - 8.6
+      - 40.8
+    - - 8.6
+      - 40.8
+  - - - 16.2
+      - 7.5
+    - - 16.2
+      - 3.8
+  - - - 16.2
+      - 37.1
+    - - 18.9
+      - 37.1
+  - - - 16.2
+      - 40.8
+    - - 16.2
+      - 40.8
+    - - 16.187
+      - 41.1138
+    - - 16.1482
+      - 41.4255
+    - - 16.0837
+      - 41.7328
+    - - 15.9941
+      - 42.0339
+    - - 15.8799
+      - 42.3264
+    - - 15.742
+      - 42.6086
+    - - 15.5812
+      - 42.8784
+    - - 15.3987
+      - 43.134
+    - - 15.1958
+      - 43.3737
+    - - 14.9737
+      - 43.5958
+    - - 14.734
+      - 43.7987
+    - - 14.4784
+      - 43.9812
+    - - 14.2086
+      - 44.142
+    - - 13.9264
+      - 44.2799
+    - - 13.6339
+      - 44.3941
+    - - 13.3328
+      - 44.4837
+    - - 13.0255
+      - 44.5482
+    - - 12.7138
+      - 44.587
+    - - 12.4
+      - 44.6
+    - - 12.4
+      - 44.6
+  - - - 16.2
+      - 40.8
+    - - 16.2
+      - 37.1
+  - - - 18.9
+      - 7.5
+    - - 16.2
+      - 7.5
+  - - - 18.9
+      - 37.1
+    - - 18.9
+      - 7.5
+  holes:
+  - reference: U2
+    role: locating
+    x: 12.4
+    y: 40.8
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U3
+    role: locating
+    x: 12.4
+    y: 3.8
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  pins:
+  - reference: P1
+    pin: '1'
+    name: Net-(C2-Pad1)
+    net: Net-(C2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 14.1215
+    y: 26.7993
+  - reference: P1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.1215
+    y: 25.7985
+  - reference: P1
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.1215
+    y: 24.7977
+  - reference: P1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 14.1215
+    y: 23.7995
+  - reference: P1
+    pin: '5'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 14.1215
+    y: 22.7988
+  - reference: P1
+    pin: '6'
+    name: Net-(P1-Pad6)
+    net: Net-(P1-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 14.1215
+    y: 21.798
+  - reference: P1
+    pin: '7'
+    name: IN_1
+    net: IN_1
+    description: PCB net, function unverified
+    side: front
+    x: 14.1215
+    y: 20.7972
+  - reference: P1
+    pin: '8'
+    name: Net-(P1-Pad8)
+    net: Net-(P1-Pad8)
+    description: PCB net, function unverified
+    side: front
+    x: 14.1215
+    y: 19.799
+  - reference: P1
+    pin: '9'
+    name: Net-(P1-Pad9)
+    net: Net-(P1-Pad9)
+    description: PCB net, function unverified
+    side: front
+    x: 14.1215
+    y: 18.7983
+  - reference: P1
+    pin: '10'
+    name: Net-(P1-Pad10)
+    net: Net-(P1-Pad10)
+    description: PCB net, function unverified
+    side: front
+    x: 14.1215
+    y: 17.7975
+  - reference: P1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.9976
+    y: 28.0972
+  - reference: P1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.9976
+    y: 16.4996
+# END generated CAD

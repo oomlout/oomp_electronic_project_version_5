@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/ohmtech-rdi/eurorack-blocks.git
+upstream_commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_design: blocks/trim/trim
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/trim/trim.kicad_pcb
+  sha256: 501d778518b76be5a0ed865c9cd27e4c6da9b7c95d7df939e250dc7f557961a8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/trim/trim.sch
+  sha256: bb396bc97d66c1236bde92aac2f188d7b0e77f9279ea5c10e8ab7a5325ececff
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/trim/trim.pro
+  sha256: 042e03f012354d7935fcf84af782bbc5d27d84ac61577d7c9d93c9445465581d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/LICENSE
+  sha256: 4896906712357e1d8729a9526e9c48e9f2df14532991c79ca860e8eb19ad9895
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/README.md
+  sha256: 3ba4219f876705f96a0ade2e4c62eb6a142250ba69a8d5a73e8f662f49bd5df4
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/trim/README.md
+  sha256: ac29790a49611470fb6df6d5cc6ef96efdce0fcabb23adf344c45c60303125a2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 9066647f9f22
+  cache_sha256: 0f6bd0433e4069d31a3aca4cabfa546f153a4052a83a62f4d6529dc4f8336472
+  evidence_sha256: 0355282ae15995ff92ba79770944e52a04684507222ad624ed0009ce9eee712d
+  nets: 3
+  connectivity: 869934e24cdeaa9b003ce0ac791a215a8dda6d05e0e54b333cd407a2aa81e2be
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/USB-SATA.git
+upstream_commit: 339c53bafaf2b73999d9e69a664fcbeb5996dbfc
+upstream_ref: 339c53bafaf2b73999d9e69a664fcbeb5996dbfc
+upstream_design: HARDWARE/USB-SATA-REV.A/usb-sata_Rev.A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-SATA/339c53bafaf2b73999d9e69a664fcbeb5996dbfc/HARDWARE/USB-SATA-REV.A/usb-sata_Rev.A.kicad_pcb
+  sha256: afb44d555eb2584ff96b36ae0644eb6ea797ab930cfd845cbc01863f09e912dd
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-SATA/339c53bafaf2b73999d9e69a664fcbeb5996dbfc/HARDWARE/USB-SATA-REV.A/usb-sata_Rev.A.sch
+  sha256: a2b0eddd4b21b1886db92b1969df1152fc05f1188c800ea280cd2690ab2f46c6
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-SATA/339c53bafaf2b73999d9e69a664fcbeb5996dbfc/HARDWARE/USB-SATA-REV.A/usb-sata_Rev.A.pro
+  sha256: 4aee41d0e73c4e0964d2d219e3609bd1fc61a70973981683f6987d05b8cc532a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-SATA/339c53bafaf2b73999d9e69a664fcbeb5996dbfc/HARDWARE/USB-SATA-REV.A/usb-sata_Rev.A-cache.lib
+  sha256: 59abf6408da72c2cf29a52371c6275f04c5669ffddd2819bd7f82df164e26971
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-SATA/339c53bafaf2b73999d9e69a664fcbeb5996dbfc/README.md
+  sha256: b059659f922eb8001f6a1d5b386eefca5e4854857921a0f79c746be054962eef
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 5

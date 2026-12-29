@@ -1,0 +1,41 @@
+format: kicad
+upstream_repository: https://github.com/sh123/esp32_loraprs.git
+upstream_commit: 0207ddf845ea19355d3735635c50c0b72757e969
+upstream_ref: 0207ddf845ea19355d3735635c50c0b72757e969
+upstream_design: extras/schematics/esp32dev/lora_tracker
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sh123/esp32_loraprs/0207ddf845ea19355d3735635c50c0b72757e969/extras/schematics/esp32dev/lora_tracker.kicad_pcb
+  sha256: a566e48e45996914be4c92ade78f33d7aabaf1a3c291bdc9e0e41e108a2e1565
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sh123/esp32_loraprs/0207ddf845ea19355d3735635c50c0b72757e969/extras/schematics/esp32dev/lora_tracker.kicad_sch
+  sha256: 5a482e7479f5b4fd8e14c87c1f426378bc6dc73987303fc45dd6879482943336
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sh123/esp32_loraprs/0207ddf845ea19355d3735635c50c0b72757e969/extras/schematics/esp32dev/lora_tracker.kicad_pro
+  sha256: 54971570f4fd7d789dae715f2a60d009c603fad4af0b16217e28885a23c5930d
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/sh123/esp32_loraprs/0207ddf845ea19355d3735635c50c0b72757e969/extras/schematics/esp32dev/fp-lib-table
+  sha256: 5ecbf82683544ebc10da0611abf119edbbdec3350a560fb7e0d48d7c9c40b788
+- path: lora_tracker.pretty/E22-400M30S.kicad_mod
+  source_url: https://raw.githubusercontent.com/sh123/esp32_loraprs/0207ddf845ea19355d3735635c50c0b72757e969/extras/schematics/esp32dev/lora_tracker.pretty/E22-400M30S.kicad_mod
+  sha256: c7fdf9ff022f55d247a71aad23468e6cb74a25a92b21e0d05fc6503410083ba6
+- path: lora_tracker.pretty/esp32 devkit.kicad_mod
+  source_url: https://raw.githubusercontent.com/sh123/esp32_loraprs/0207ddf845ea19355d3735635c50c0b72757e969/extras/schematics/esp32dev/lora_tracker.pretty/esp32%20devkit.kicad_mod
+  sha256: e6014ce77f3066f2e9277b8dabd529c80b3195c7673c196056392341abd57d2b
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/sh123/esp32_loraprs/0207ddf845ea19355d3735635c50c0b72757e969/extras/schematics/esp32dev/sym-lib-table
+  sha256: 969cf59969e2435e5ec30bebb57f4dc1b5ddf416c45d9acc98de9bdb0c42e923
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/sh123/esp32_loraprs/0207ddf845ea19355d3735635c50c0b72757e969/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/sh123/esp32_loraprs/0207ddf845ea19355d3735635c50c0b72757e969/README.md
+  sha256: d316683f03ea02fd0622ff355b2208d8552e62ed1e7f6a850145ce508b0fd47e
+- path: upstream/3-LICENSE
+  source_url: https://raw.githubusercontent.com/sh123/esp32_loraprs/0207ddf845ea19355d3735635c50c0b72757e969/extras/schematics/esp32dev/LICENSE
+  sha256: 8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/sh123/esp32_loraprs/0207ddf845ea19355d3735635c50c0b72757e969/extras/schematics/esp32dev/README.md
+  sha256: 77bec337e5c47b3bec9c3890d68ec1b66494da128296b2f3c7c33f579836b5e9
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

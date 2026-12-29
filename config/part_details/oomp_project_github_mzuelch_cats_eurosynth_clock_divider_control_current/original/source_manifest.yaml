@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/mzuelch/CATs-Eurosynth.git
+upstream_commit: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_ref: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_design: Modules/Standard Line/Clock Divider/Electronics/Control/Clock Divider Control
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Clock%20Divider/Electronics/Control/Clock%20Divider%20Control.kicad_pcb
+  sha256: cf368f33ddb58c5c23627e492d5b8a205f4771abd39852d433fbe10d03d28f23
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Clock%20Divider/Electronics/Control/Clock%20Divider%20Control.sch
+  sha256: c7638fcf782f81742f4c8492396e365e99ee364482158cf3e14d1f132486993b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Clock%20Divider/Electronics/Control/Clock%20Divider%20Control.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/LICENSE
+  sha256: b6423d43d0826c618f840bf7a028a7badc87d7ccf7b61e791a1abedb00f52946
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Clock%20Divider/README.md
+  sha256: d7316b52768ac6d0dff3078e560f822cb8a17bc4656f43ea2628cdf673730598
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/README.md
+  sha256: cba074ba507f311e3599a046acf9089dae46aa41f554d3ece8a1526c1838457c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: e59da2c24699
+  cache_sha256: 77d4fc6f2983fd4edfc9bb4acf1361b97a073e3f24642d03f238c1fe085cd464
+  evidence_sha256: fd64b3eb2df3856b3353cd8bd7baa86445215f294ff74584d47fc39d823fd905
+  nets: 25
+  connectivity: 7a9c91252e7a9a2e522d3e5d38eceeba5affc371f5a38923c8652b72b02c7c7f
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

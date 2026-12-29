@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/PICO-EVB.git
+upstream_commit: 5a4360986a678dc177df4ea6674fc5769e91e64d
+upstream_ref: 5a4360986a678dc177df4ea6674fc5769e91e64d
+upstream_design: HARDWARE/PICO-EVB_Rev_A/PICO-EVB_Rev_A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/PICO-EVB/5a4360986a678dc177df4ea6674fc5769e91e64d/HARDWARE/PICO-EVB_Rev_A/PICO-EVB_Rev_A.kicad_pcb
+  sha256: 46a15e4a983a8649db9253ce7e541f6b3d7826d1b6a896f5a381420d1bc872b5
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/PICO-EVB/5a4360986a678dc177df4ea6674fc5769e91e64d/HARDWARE/PICO-EVB_Rev_A/PICO-EVB_Rev_A.kicad_sch
+  sha256: 200d63b79f7e9d79a86db7b37eb562db511356205c941b42857e96a40db765b7
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/PICO-EVB/5a4360986a678dc177df4ea6674fc5769e91e64d/HARDWARE/PICO-EVB_Rev_A/PICO-EVB_Rev_A.kicad_pro
+  sha256: e54cab598248ee6545672028f0748dec6350bd6b449c382f2d50b63c08e36ebd
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/PICO-EVB/5a4360986a678dc177df4ea6674fc5769e91e64d/LICENSE
+  sha256: 2049ea55ea9ea5e615b6c113828441463f1fced84b9387d8f62f26e4fe76205f
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/PICO-EVB/5a4360986a678dc177df4ea6674fc5769e91e64d/README.md
+  sha256: 8a6240dde9340df6ed4b531cc9d6c622b30ce41bab11edaa59b2ce0eb50263c9
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/analog-in-v2-bricklet.git
+upstream_commit: 6ca6b0ef0d4badcd854d7962e323abe3ef4506b4
+upstream_ref: 6ca6b0ef0d4badcd854d7962e323abe3ef4506b4
+upstream_design: hardware/analog-in-v2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/analog-in-v2-bricklet/6ca6b0ef0d4badcd854d7962e323abe3ef4506b4/hardware/analog-in-v2.kicad_pcb
+  sha256: 152df7753ad3cc52b4ac0f9a8fa9dcc5a1196ff8b0e0515a944bca1fb4d57604
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/analog-in-v2-bricklet/6ca6b0ef0d4badcd854d7962e323abe3ef4506b4/hardware/analog-in-v2.sch
+  sha256: e4cfc59866cbafc738f628510f71b94efddc43c8ac585cbd4fdb7b6518e0027c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/analog-in-v2-bricklet/6ca6b0ef0d4badcd854d7962e323abe3ef4506b4/hardware/analog-in-v2.pro
+  sha256: c33de9acc3ab0c6bce79c4b5fc50845989584376c8d320c0053d656be8e2ed1f
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/analog-in-v2-bricklet/6ca6b0ef0d4badcd854d7962e323abe3ef4506b4/README.rst
+  sha256: 913566160df6262d3ecc1715b0fdd1e977223e7b669c0de02c7cc024a483277b
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/analog-in-v2-bricklet/6ca6b0ef0d4badcd854d7962e323abe3ef4506b4/hardware/LICENSE.txt
+  sha256: 2e134ea4e7ea0f1f5e735b3341e9f25a2b1bf0ec827837887cb2fecb1f4a14e3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 28435222a232
+  cache_sha256: b84917df572f2cc8c0fe4c12314f2116de8f22adaf44758d9300e517772bab2e
+  evidence_sha256: 8cf56eacad9a8db39e4bb809cd3d825588ce7d05c62caaf1abcc1ff8aaee58b4
+  nets: 16
+  connectivity: d484f97df109fdb01e8f47331df55b333c1c44dd5f621294da28cf67ce9b2361
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2

@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/RobertPHeller/RPi-RRCircuits.git
+upstream_commit: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_ref: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_design: DCCOD_SMD/DCCOD_SMD
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/DCCOD_SMD/DCCOD_SMD.kicad_pcb
+  sha256: a07e985e1f5501424fbe244daded32ab8bd2161aa2487cefd5fb7247b2fd17ea
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/DCCOD_SMD/DCCOD_SMD.sch
+  sha256: 25d096c355ac8b4cbd60728ac1ffb1778ac991e364249ad8406d39ef5e2874e5
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/DCCOD_SMD/DCCOD_SMD.pro
+  sha256: 2f2f6dfbc50e1cc2a8fc87150bf5a097926a2368cdaed36cf07a7f2e234b072f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/DCCOD_SMD/DCCOD_SMD-cache.lib
+  sha256: 863a7897537d47ef99eeb7ec910a89a206497d313c64fa9c0b587548dbbc418e
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/DCCOD_SMD/README.md
+  sha256: ab20235264a04e7b730ae75016e39ea9f57247a6e3bcc051c05ce5df7a131cb3
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LICENSE
+  sha256: f07e1232bfb730ca4c36b398246a9ac8ff8da32d30b3d2fdbafc8e33151c2215
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/README.md
+  sha256: a0bcd6df51f74d2d5104bd2a6b6c5bc61f0c119d205294f3a2f4714781db71c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

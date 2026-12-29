@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/tangent3D/Z-FIGHTER.git
+upstream_commit: e037d5c6ee7a2b4d4341282523836191bc1850df
+upstream_ref: e037d5c6ee7a2b4d4341282523836191bc1850df
+upstream_design: hardware/peripherals/vga/module/kicad/zf_vga
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/hardware/peripherals/vga/module/kicad/zf_vga.kicad_pcb
+  sha256: 88ce2335c01d99f82702d53e3cf366493461163d9e54978a3e7ec7d3007015e7
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/hardware/peripherals/vga/module/kicad/zf_vga.sch
+  sha256: 3f63bb85c71a0e82ad37b00d21901574c304766063f40ed21db293745d683992
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/hardware/peripherals/vga/module/kicad/zf_vga.pro
+  sha256: 21214efd5e58f49bb20d7301c606e6adf21de53e3f8bcefbf9f52d4f2c75d364
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/hardware/peripherals/vga/module/kicad/zf_vga-cache.lib
+  sha256: be9c652c7a5e60303fccffbf5ebe1a9db492a5d98810a5765df1987b90968e22
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/LICENSE.md
+  sha256: eb63f0bc4bd7cf430882951640574f59bb0d30f8be2908c39b8d6e23d069e373
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/hardware/peripherals/vga/module/readme.md
+  sha256: 43b43ae63ffb5f82a134b1acd9898abbac61409d8d5ed9b89e45290e1654f47a
+- path: upstream/3-readme.md
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/readme.md
+  sha256: 41331aee55bf05c46e96c11d02e38c7a39aac76708a08020669a264bca900423
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/iCE40-DAC.git
+upstream_commit: b6d07810472baf2f97e0c40a7aba44fa3798ae9b
+upstream_ref: b6d07810472baf2f97e0c40a7aba44fa3798ae9b
+upstream_design: ICE40-DAC_Rev_A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40-DAC/b6d07810472baf2f97e0c40a7aba44fa3798ae9b/ICE40-DAC_Rev_A.kicad_pcb
+  sha256: 283fb8ad75406fbeb281be0872090a9f90acde4f63cd3496a503605fb95319da
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40-DAC/b6d07810472baf2f97e0c40a7aba44fa3798ae9b/ICE40-DAC_Rev_A.sch
+  sha256: 197c63f64ec9e46c85f037a05a538c03111f584c2ca1f688ddfbfe95996b6fa3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40-DAC/b6d07810472baf2f97e0c40a7aba44fa3798ae9b/ICE40-DAC_Rev_A.pro
+  sha256: 677c5044eea116e8b4d65fcb0537e763a6bb24c1471719fabe8d6278a595b2b3
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40-DAC/b6d07810472baf2f97e0c40a7aba44fa3798ae9b/ICE40-DAC_Rev_A-cache.lib
+  sha256: 22bf15285e08dda31fbe77e6e25812bc6146dd8a660cb8ef0c02badf1261dd36
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40-DAC/b6d07810472baf2f97e0c40a7aba44fa3798ae9b/LICENSE
+  sha256: b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40-DAC/b6d07810472baf2f97e0c40a7aba44fa3798ae9b/README.md
+  sha256: 05fa193c304a64a44f85cae7b88b8fe622b5c1d957bc7d2bae45a0c0a0785707
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

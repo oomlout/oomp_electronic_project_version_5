@@ -1,0 +1,41 @@
+format: kicad
+upstream_repository: https://github.com/murexrobotics/electrical.git
+upstream_commit: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_ref: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_design: esc/minifoc_esc/minifoc esc
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/esc/minifoc_esc/minifoc%20esc.kicad_pcb
+  sha256: a1ffc3b739c964ce1a44e67028d42a03d075a1b0accb61a9a3ee8a1fc0548a54
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/esc/minifoc_esc/minifoc%20esc.kicad_sch
+  sha256: 7cea387f784599a0bab4b718e87aad4a4019758b20fdbb13c35c73f759918046
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/esc/minifoc_esc/minifoc%20esc.kicad_pro
+  sha256: f658753202a4b7b2a86326c0d2da4beb2b37e78cf3c74d0e071c7d6626f1a8a0
+- path: RP2040.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/esc/minifoc_esc/RP2040.kicad_sch
+  sha256: 3caea16f8f731401e8f2441fb07708ec5fc712467e9dbb2825e0b37c8262e33e
+- path: DRV8316C.pretty/ESC.kicad_mod
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/esc/minifoc_esc/DRV8316C.pretty/ESC.kicad_mod
+  sha256: e9fb15df920fad15e191ad8f298c40def1c29285a6f18c7f7b59d1589e9d754b
+- path: DRV8316C.pretty/SMNR3012-470MT.kicad_mod
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/esc/minifoc_esc/DRV8316C.pretty/SMNR3012-470MT.kicad_mod
+  sha256: b144d8d0802927a8c7aedb453e2db30c5db79e87d88c3d0974ce05051542022b
+- path: DRV8316C.pretty/VQFN40_RGF_TEX-L.kicad_mod
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/esc/minifoc_esc/DRV8316C.pretty/VQFN40_RGF_TEX-L.kicad_mod
+  sha256: 6921bb20cb406e9cdbeee60e01f48dc59a910f784c862e1ed634b7a4d352ea32
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/esc/minifoc_esc/fp-lib-table
+  sha256: 7a7794b31917ed2059dec57308785596677d5d9eab9b4a23f17b19ebc8a4799f
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/esc/minifoc_esc/sym-lib-table
+  sha256: afc23f69f73ec9e539b8c6704fd8438dcb5fa8478c2037d74560fbc6705acd4a
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/LICENSE
+  sha256: c6fb20aff1699a2f629f59520f4490a14412107184ef20932aa0e11d25dfb0e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/README.md
+  sha256: 529257da54188c0dd87735df4017e56ca3d5bf1bb0380749e3a82ff7ee6beda5
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

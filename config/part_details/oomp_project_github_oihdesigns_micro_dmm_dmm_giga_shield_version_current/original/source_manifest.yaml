@@ -1,0 +1,30 @@
+format: kicad
+upstream_repository: https://github.com/oihdesigns/Micro-DMM.git
+upstream_commit: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_ref: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_design: PCBDesigns/DMM Giga Shield Version/DMM Giga Shield Version
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM%20Giga%20Shield%20Version/DMM%20Giga%20Shield%20Version.kicad_pcb
+  sha256: 1d15d8c68e4c165838c7a58b122881f933a08a445786ac3d1cc823227ab074de
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM%20Giga%20Shield%20Version/DMM%20Giga%20Shield%20Version.kicad_sch
+  sha256: 2295171eb53db3a4b01834eeaabbd9cd81512b91f0c7041b782b57906dc18994
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM%20Giga%20Shield%20Version/DMM%20Giga%20Shield%20Version.kicad_pro
+  sha256: 4b960c7a395f20087d0f83631fdcd10aba1d6ee928ab763f2c49c085daae9ccd
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM%20Giga%20Shield%20Version/fp-lib-table
+  sha256: 80b8019671f97053ef88ca91e1f90fc3cf671940430bb6819d18e99da46741a6
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/README.md
+  sha256: d58886656a7d4fb1084de13a58763ff02fb3c3bc019c9315276300062c395051
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PCBDesigns/DMM Giga Shield Version/fp-lib-table
+  footprints: 77
+  symbols: 142
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/RobertPHeller/RPi-RRCircuits.git
+upstream_commit: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_ref: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_design: OctalLEDDriver/OctalLEDDriver
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/OctalLEDDriver/OctalLEDDriver.kicad_pcb
+  sha256: 9cabd3322bf3bc0ecc31d31669b164d6ea048b2241fc42815ac841a3e4acbefa
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/OctalLEDDriver/OctalLEDDriver.sch
+  sha256: be1ca3b541851a8091ccf6978f2c5dd8ad80f9198e765f875a6dd1d4e66a7ff7
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/OctalLEDDriver/OctalLEDDriver.pro
+  sha256: 347d5219863a02c4c2cde39e7d26d2b6dc0b02030bf2ba01e1cf03dd0b65c613
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/OctalLEDDriver/OctalLEDDriver-cache.lib
+  sha256: 5305755257233eabe15ac7c0631c891571c89a3591d7d6bc66cd02957057e4ee
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LICENSE
+  sha256: f07e1232bfb730ca4c36b398246a9ac8ff8da32d30b3d2fdbafc8e33151c2215
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/README.md
+  sha256: a0bcd6df51f74d2d5104bd2a6b6c5bc61f0c119d205294f3a2f4714781db71c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

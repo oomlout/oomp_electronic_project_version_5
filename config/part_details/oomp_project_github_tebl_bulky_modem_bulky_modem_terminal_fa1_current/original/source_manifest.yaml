@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyModem.git
+upstream_commit: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_ref: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_design: faceplates/BulkyModem Terminal FA1/BulkyModem Terminal FA1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/faceplates/BulkyModem%20Terminal%20FA1/BulkyModem%20Terminal%20FA1.kicad_pcb
+  sha256: a3fbcf829536e0716faf3ebb1c09a77cb83119e0b21e20dad306eafcca6038f5
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/faceplates/BulkyModem%20Terminal%20FA1/BulkyModem%20Terminal%20FA1.kicad_sch
+  sha256: b7e144f46dc9bc7a17e624ea1d2d8677b693637389b535717eec894a05adb6b4
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/faceplates/BulkyModem%20Terminal%20FA1/BulkyModem%20Terminal%20FA1.kicad_pro
+  sha256: 7ad740aa1fdf4dff17ddfacfff82ab1fa5ee6c74c39ac449e8d6f679e11d3c5a
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/faceplates/BulkyModem%20Terminal%20FA1/fp-lib-table
+  sha256: d19df9847dde671f7ebd5dc748fc7910b0d33b1d5c040efe4620ce139ee0fd16
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/faceplates/BulkyModem%20Terminal%20FA1/sym-lib-table
+  sha256: e84f43990ede93698c67b392e07d4284e407a4804067c9b6437e34ac7707abe4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/LICENSE
+  sha256: 94e4835c8760715a365cf7ec0c182d97d4d9b0b3538cff1b48eb6401c2888cff
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/README.md
+  sha256: 72fff19a7c2eba1f040f40c44202a781a9f6cc6bea88b59843873d5f446062b0
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/faceplates/BulkyModem%20Terminal%20FA1/README.md
+  sha256: 1f4b33b1c49f811351d1b64d73961dca5141ccbc9cb89f124c5bc545ecf5d4ad
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - faceplates/BulkyModem Terminal FA1/fp-lib-table
+  - faceplates/BulkyModem Terminal FA1/sym-lib-table
+  footprints: 10
+  symbols: 4
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

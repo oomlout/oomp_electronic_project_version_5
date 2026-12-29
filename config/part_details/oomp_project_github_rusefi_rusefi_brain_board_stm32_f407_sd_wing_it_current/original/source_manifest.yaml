@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi.git
+upstream_commit: 71085f73b2e0be75d9591d5f4bc3682b277b4ebf
+upstream_ref: 71085f73b2e0be75d9591d5f4bc3682b277b4ebf
+upstream_design: hardware/brain_board_STM32F407_SD_wing-it/brain_board_STM32F407_SD_wing-it
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/brain_board_STM32F407_SD_wing-it/brain_board_STM32F407_SD_wing-it.kicad_pcb
+  sha256: 4e020c4d08f9413cf69caeab5b47da4e3536c108ca26a82d29fc72cabd2870f8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/brain_board_STM32F407_SD_wing-it/brain_board_STM32F407_SD_wing-it.sch
+  sha256: 1e1b2e1c736c62ce51437e4b6cd6bc64b5df20f202b8262ed610685e7bf50c6e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/brain_board_STM32F407_SD_wing-it/brain_board_STM32F407_SD_wing-it.pro
+  sha256: df6f4a3965553234817ec23016f8855d166d2165782005e7cc9989a7678ff0f4
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/README.md
+  sha256: 08cb7586c4fcb94f736f44e9e6136a167f79a537206d52ce5e4bf9a218e44834
+- path: upstream/2-license.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/license.txt
+  sha256: 195a88035c19b2e3d2fd41ea029eb719bf9ab118fc630c0c1477e3d4a289ac96
+- path: upstream/3-readme.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/readme.md
+  sha256: f42deb8f45bd5ce45fdbeacc58743f8e382a7f9e7e1c9e1f5a38c055c1aaf62a
+- path: upstream/4-license.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/license.txt
+  sha256: c00933d6e786a01b553cb1b15d6fb6b32e5a4720f4b167ee9b24fa4fb418dde6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: e0bb950cc606
+  cache_sha256: 246634b72a0bb4c6f6fd14dceddeafafefc71f35dcc6431b19b5fb4d83b16c9d
+  evidence_sha256: d83d42785c317e2fc8b4541318cac419fae3ba3b72c438ad3f582a851f230ef1
+  nets: 6
+  connectivity: c8f92dd1adea746a5ac6882bdb0bc23ca0d708036f0d695b9e65b43660a94c99
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 2

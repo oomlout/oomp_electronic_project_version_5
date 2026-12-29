@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/pcbreflux/espressif.git
+upstream_commit: fb147ec49807592c2ac480791f7006dd69263fea
+upstream_ref: fb147ec49807592c2ac480791f7006dd69263fea
+upstream_design: esp32/kicad/ESP32-bat-monitor-latch/ESP32-bat-monitor-latch
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/pcbreflux/espressif/fb147ec49807592c2ac480791f7006dd69263fea/esp32/kicad/ESP32-bat-monitor-latch/ESP32-bat-monitor-latch.kicad_pcb
+  sha256: faa7395e66950c1186252b1c07b3990fdf4f947aaa3232f1be0e26b1a5a59721
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/pcbreflux/espressif/fb147ec49807592c2ac480791f7006dd69263fea/esp32/kicad/ESP32-bat-monitor-latch/ESP32-bat-monitor-latch.sch
+  sha256: 1937fb3ef95ebfde1eef7cd1ae4a87c74153c05b2ed5b4564bf74694c9fd4141
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/pcbreflux/espressif/fb147ec49807592c2ac480791f7006dd69263fea/esp32/kicad/ESP32-bat-monitor-latch/ESP32-bat-monitor-latch.pro
+  sha256: 600a3e4b6cad89e4582bae3277c8325e6793c1a919544d883f7a46ca6f01197e
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/pcbreflux/espressif/fb147ec49807592c2ac480791f7006dd69263fea/esp32/kicad/ESP32-bat-monitor-latch/ESP32-bat-monitor-latch-cache.lib
+  sha256: 1394163df44b1458db552fe076235b8cdc549e2e8367b4d5e2410d2d2c4fd149
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/pcbreflux/espressif/fb147ec49807592c2ac480791f7006dd69263fea/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/pcbreflux/espressif/fb147ec49807592c2ac480791f7006dd69263fea/README.md
+  sha256: 4dd2fe212cacf91f3e916c398b93bc9859d41308a8d624eb9ce487c9d839a3c6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

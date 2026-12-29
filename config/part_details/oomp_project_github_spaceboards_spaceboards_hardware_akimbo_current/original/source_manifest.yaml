@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/Spaceboards/SpaceboardsHardware.git
+upstream_commit: dd4fe15e030dee4aa9de2783cbc442bf9e349df2
+upstream_ref: dd4fe15e030dee4aa9de2783cbc442bf9e349df2
+upstream_design: Keyboards/Akimbo/choc/kicad/Akimbo
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Spaceboards/SpaceboardsHardware/dd4fe15e030dee4aa9de2783cbc442bf9e349df2/Keyboards/Akimbo/choc/kicad/Akimbo.kicad_pcb
+  sha256: 1e46003452ec2e4d6143bdef076b75e1bd579eb6f19e7c99775842df31da6225
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Spaceboards/SpaceboardsHardware/dd4fe15e030dee4aa9de2783cbc442bf9e349df2/Keyboards/Akimbo/choc/kicad/Akimbo.sch
+  sha256: a468cbc19ba7aeb32d6cc39af84d0863014173cc7f9bf047c553ea6480910dc4
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Spaceboards/SpaceboardsHardware/dd4fe15e030dee4aa9de2783cbc442bf9e349df2/Keyboards/Akimbo/choc/kicad/Akimbo.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: upstream/1-readme.md
+  source_url: https://raw.githubusercontent.com/Spaceboards/SpaceboardsHardware/dd4fe15e030dee4aa9de2783cbc442bf9e349df2/Keyboards/Akimbo/readme.md
+  sha256: adbbf329ba3de43cee921a336711de1be770692a8d5b9e9ea0ad7550fd3e7b6f
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/Spaceboards/SpaceboardsHardware/dd4fe15e030dee4aa9de2783cbc442bf9e349df2/LICENSE
+  sha256: 9682f98d4fe43f33e618a14da9b324f7b4c170fdc811ea261041898e4e0744ce
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/Spaceboards/SpaceboardsHardware/dd4fe15e030dee4aa9de2783cbc442bf9e349df2/README.md
+  sha256: b8bacf56746996930084951f9364f3c977989c36b660cf0cafc87e439f3016fa
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: e707d1a8b96b
+  cache_sha256: 9d81ac2b9dea051b9167c49207000e77447b2021359cfbaf5af19f883abb15e6
+  evidence_sha256: c943c28c2c57a96365b464fff0c1c3f20d554b13140e7b93c558e35915d20df4
+  nets: 11
+  connectivity: 98d32c2ec4ea1da308ee7a6c34b12e1fbaa90b99e561837dec059eeaac325661
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

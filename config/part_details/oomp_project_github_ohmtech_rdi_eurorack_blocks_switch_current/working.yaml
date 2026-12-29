@@ -1,0 +1,170 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: ohmtech_rdi
+taxonomy_5: eurorack_blocks
+project_github_user: ohmtech_rdi
+project_github_repository: eurorack-blocks
+project_github_url: https://github.com/ohmtech-rdi/eurorack-blocks
+project_git_url: https://github.com/ohmtech-rdi/eurorack-blocks.git
+project_git_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+project_sparse_checkout: true
+project_version: current
+project_file_folder: blocks/switch
+project_file_basename: switch
+project_file_path: blocks/switch/switch
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: switch
+taxonomy_7: current
+project_board: switch
+project_board_name: switch
+project_board_url: https://github.com/ohmtech-rdi/eurorack-blocks/blob/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/switch/switch.kicad_pcb
+project_legacy_kicad_sources:
+- blocks/switch/switch.pro
+- blocks/switch/switch.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  - upstream/3-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: c22a7b6940c6
+  batch: 221
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+  files:
+    working.kicad_pcb: 75ed4dbe2327b306e8d0808f68eabca03bcb2291c1f31496516e6a997ef6844f
+    working.sch: 57b5c0744aa63336b267e3bc59608b637964d70c2be911803d56edce0185b402
+  restriction_flags:
+  - upstream/2-README.md
+  notices: 3
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4717f009ae5bdc5209402661481de8e4ea26347fc16f5dbdf68b878f67eee636
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 954a5097d6d37955d7e4abd567076517fcb4fe8abbe1708c211bcb41c3b3810e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SW1
+    value: SW_SPDT
+    footprint: Switch_Thonk:SW_SPDT_Dailywell
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: POWER
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: J2
+    value: OUT
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  status: ready
+  width: 10.0
+  height: 19.0
+  thickness: 1.6
+  origin:
+  - 101.0
+  - 56.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 19.0
+  - - - 0.0
+      - 19.0
+    - - 10.0
+      - 19.0
+  - - - 10.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 10.0
+      - 19.0
+    - - 10.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.64
+    y: 1.92
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 5.18
+    y: 1.92
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.72
+    y: 1.92
+  - reference: J2
+    pin: '1'
+    name: OUT0
+    net: OUT0
+    description: PCB net, function unverified
+    side: back
+    x: 2.64
+    y: 17.16
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 5.18
+    y: 17.16
+  - reference: J2
+    pin: '3'
+    name: OUT1
+    net: OUT1
+    description: PCB net, function unverified
+    side: back
+    x: 7.72
+    y: 17.16
+# END generated CAD

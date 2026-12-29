@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/nup002/miniCO2.git
+upstream_commit: 18435916a31466d948cad7bc9421c2ec988724ad
+upstream_ref: 18435916a31466d948cad7bc9421c2ec988724ad
+upstream_design: hardware/pcb/miniCO2/ESP32/miniCO2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/nup002/miniCO2/18435916a31466d948cad7bc9421c2ec988724ad/hardware/pcb/miniCO2/ESP32/miniCO2.kicad_pcb
+  sha256: e4f70e29dce2db9762e653461089017edce6f3a812453210defe8d38768990a0
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/nup002/miniCO2/18435916a31466d948cad7bc9421c2ec988724ad/hardware/pcb/miniCO2/ESP32/miniCO2.kicad_sch
+  sha256: ae4304bd693109ad0ab32b2ba6e3f39fa5c8c204ba860a7acf85d43cd379353c
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/nup002/miniCO2/18435916a31466d948cad7bc9421c2ec988724ad/hardware/pcb/miniCO2/ESP32/miniCO2.kicad_pro
+  sha256: 56a68b61783eff22f684bd804edec20528aaf6c6e0c54b9861d2d0bf2ecc1ceb
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/nup002/miniCO2/18435916a31466d948cad7bc9421c2ec988724ad/hardware/pcb/miniCO2/ESP32/fp-lib-table
+  sha256: f150a9602163fb0c9b1ee4d7cec65d7471d107af3222534dfab18e8e429bb6c3
+- path: upstream/1-readme.md
+  source_url: https://raw.githubusercontent.com/nup002/miniCO2/18435916a31466d948cad7bc9421c2ec988724ad/readme.md
+  sha256: b03f8f5d81932463eccae0e67ff71349fe2a9d72b32f57d371c19718c87db050
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

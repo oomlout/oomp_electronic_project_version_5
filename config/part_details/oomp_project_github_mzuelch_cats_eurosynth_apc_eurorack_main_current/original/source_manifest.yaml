@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/mzuelch/CATs-Eurosynth.git
+upstream_commit: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_ref: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_design: Modules/Standard Line/Atari Punk Console/Electronics/Main/APC Eurorack Main
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Atari%20Punk%20Console/Electronics/Main/APC%20Eurorack%20Main.kicad_pcb
+  sha256: 6060b134664a06f7a7902b832c79302bd8265605c5ccc92b3d99b11de9d23f6b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Atari%20Punk%20Console/Electronics/Main/APC%20Eurorack%20Main.sch
+  sha256: 538b254c20ac6d9a47352b2e50eb27fef64fa771fab33f9190826fbbe7de1eba
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Atari%20Punk%20Console/Electronics/Main/APC%20Eurorack%20Main.pro
+  sha256: 089fc3649ab9043e85f014c0aa3fda66f7d8cb1528232379385e4ee6eb52fc47
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/LICENSE
+  sha256: b6423d43d0826c618f840bf7a028a7badc87d7ccf7b61e791a1abedb00f52946
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Atari%20Punk%20Console/README.md
+  sha256: 81d28834e6c44d5ae33c8387cc24645106be8baf14e057dc3b5ef4816a217160
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/README.md
+  sha256: cba074ba507f311e3599a046acf9089dae46aa41f554d3ece8a1526c1838457c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 36700713d298
+  cache_sha256: ae2f1c53c5d13056e4e979126071e7418176c2cc9dcd85f57e9297f742bcfbbc
+  evidence_sha256: 197a2f257d46b675e3318a3e3435b5058a6d9165bc599a3b731650213a120835
+  nets: 17
+  connectivity: c83ef45998b4257600e3ec4d0bdd9352dc163322d4911d0a9db7f8f01fed43d5
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

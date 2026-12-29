@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/RedoXyde/cec2usb.git
+upstream_commit: b1429719502cb00b39045b8b68bf76a42ef311b9
+upstream_ref: b1429719502cb00b39045b8b68bf76a42ef311b9
+upstream_design: hw/CEC2Usb
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RedoXyde/cec2usb/b1429719502cb00b39045b8b68bf76a42ef311b9/hw/CEC2Usb.kicad_pcb
+  sha256: 4e2e84cd7c5df946dc07bc2ed358c2e7dd04ecd18e157e07b8172a9369b9ebf7
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/RedoXyde/cec2usb/b1429719502cb00b39045b8b68bf76a42ef311b9/hw/CEC2Usb.sch
+  sha256: 9eb892d3473d4a48b35ec7377deacf785043ee153e415c5b87fdc0df4403d11c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/RedoXyde/cec2usb/b1429719502cb00b39045b8b68bf76a42ef311b9/hw/CEC2Usb.pro
+  sha256: fdf42a6b1b2a5c7b5f3545aeecf5df08d38288aac07324fb9ed493be2df2e9d1
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/RedoXyde/cec2usb/b1429719502cb00b39045b8b68bf76a42ef311b9/hw/CEC2Usb-cache.lib
+  sha256: 93d96dcf10ef144adfc3c3b0b7edc9216d256bd2e74ded492c46009d7d604400
+- path: upstream/1-README
+  source_url: https://raw.githubusercontent.com/RedoXyde/cec2usb/b1429719502cb00b39045b8b68bf76a42ef311b9/README
+  sha256: 049a6d868d6e7e43e986034a48c0b2063c37c52ffb18ae885c726c0f57308616
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

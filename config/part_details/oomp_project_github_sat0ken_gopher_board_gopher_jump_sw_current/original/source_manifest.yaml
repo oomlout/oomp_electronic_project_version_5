@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/sat0ken/gopher-board.git
+upstream_commit: cba3f7fda502e277524a2dcb0417b19899a19116
+upstream_ref: cba3f7fda502e277524a2dcb0417b19899a19116
+upstream_design: xiao/gopher_jump_sw/gopher_jump_sw
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/xiao/gopher_jump_sw/gopher_jump_sw.kicad_pcb
+  sha256: b51a41378405c0554694b87b3a8b71d19c8808552b6ed1c24d3fbd27e87f090f
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/xiao/gopher_jump_sw/gopher_jump_sw.kicad_sch
+  sha256: a8a0363b66b739bb36279bd05a78de4e5c57324661096be9dc49e37cfb4514aa
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/xiao/gopher_jump_sw/gopher_jump_sw.kicad_pro
+  sha256: bef4b350e13a1c53f97b362918682b2e807eed6f0524bf4ab556ee1fcf236321
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/xiao/gopher_jump_sw/fp-lib-table
+  sha256: 7df47ca5e1a7508c360b48c8d6f7a642f3ae65693870e5d59685b4abceaf05c8
+- path: gopher_jump_sw-rescue.kicad_sym
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/xiao/gopher_jump_sw/gopher_jump_sw-rescue.kicad_sym
+  sha256: 14c164276f044fd01aca5411ec1b4a1e2dee662cb608f624f6681e9552264dab
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/xiao/gopher_jump_sw/sym-lib-table
+  sha256: 8fcb498a716af46ed6ef2bd4685cadf2502a81f2da8563ca03c8fddf8d7310e0
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/LICENSE
+  sha256: 234adaf6d5d452ef5b8107d93bbcebc39d7bedf36a93c86634fe2f3cc3c4a301
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/README.md
+  sha256: 806c6607e20624b02274890e5315a0717a990bf6c056b817dd768dbe828803c1
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - xiao/gopher_jump_sw/fp-lib-table
+  - xiao/gopher_jump_sw/sym-lib-table
+  footprints: 14
+  symbols: 27
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

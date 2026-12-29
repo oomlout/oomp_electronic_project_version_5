@@ -1,0 +1,20 @@
+format: eagle
+upstream_repository: https://github.com/OLIMEX/OLINUXINO.git
+upstream_commit: 85eee9c17ee13af65617d73bdd94de7ec49cfb42
+upstream_ref: 85eee9c17ee13af65617d73bdd94de7ec49cfb42
+upstream_design: HARDWARE/A10-OLinuXino-MICRO/A10-OLinuXino-MICRO hardware revision D/A10-A20-OLINUXINO-MICRO-4GB_Rev_D
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/A10-OLinuXino-MICRO/A10-OLinuXino-MICRO%20hardware%20revision%20D/A10-A20-OLINUXINO-MICRO-4GB_Rev_D.brd
+  sha256: 852b3c768a54ea5c51b5d7df7966f80847a6a9637d2990ced5d89ec07397aee0
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/A10-OLinuXino-MICRO/A10-OLinuXino-MICRO%20hardware%20revision%20D/A10-A20-OLINUXINO-MICRO-4GB_Rev_D.sch
+  sha256: d733509ebd67351bc65dfd477cba4d73f53fb8f76686effd2446f4621d52698b
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/A10-OLinuXino-MICRO/README.md
+  sha256: 98ea005fe3192a0c29fb706e49ebfd5103e3d04e3ce2e6196155e2d9abda4b99
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/README.md
+  sha256: 12075e80a710bba6d7a73f186aa0d3d7fa7fabdd2b40e630a01abe3bb129b1e4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

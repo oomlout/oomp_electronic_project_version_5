@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/solderparty/flexypin_adapters_hw.git
+upstream_commit: 26e1c15af284cbf2a308c0afe12047f72138a0f3
+upstream_ref: 26e1c15af284cbf2a308c0afe12047f72138a0f3
+upstream_design: ESP32-S2_S3-WROOM_flexypin/ESP32-S2_S3-WROOM_flexypin
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/ESP32-S2_S3-WROOM_flexypin/ESP32-S2_S3-WROOM_flexypin.kicad_pcb
+  sha256: fcf437668e4a740ea40174a0fcc0fa3d816f437c50e19143d41526ad12a71349
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/ESP32-S2_S3-WROOM_flexypin/ESP32-S2_S3-WROOM_flexypin.kicad_sch
+  sha256: 29fe8261dd3814f6a9febff059cab50875cfa9bc67cacc839cbf577ee7f852c5
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/ESP32-S2_S3-WROOM_flexypin/ESP32-S2_S3-WROOM_flexypin.kicad_pro
+  sha256: 9c3223b36fd2d20b3d056cb4869a33d82c9f8b7c36f8ae697dc63d9302b20bd7
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/ESP32-S2_S3-WROOM_flexypin/fp-lib-table
+  sha256: fef87fed451cc930fba5a2839220fda77494660f122c51d3638bd836fa5934da
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/LICENSE.md
+  sha256: 80b532e977fd4609b67f3fb86f1a234308d7ab3263441e66f02b421ff81ca213
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/README.md
+  sha256: bfd6edbc1f6377682013730548c64f1ba5e537839c466db74e668015cfaba557
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - ESP32-S2_S3-WROOM_flexypin/fp-lib-table
+  footprints: 28
+  symbols: 23
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

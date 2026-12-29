@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/ohmtech-rdi/eurorack-blocks.git
+upstream_commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_design: blocks/power-bus/power-bus
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/power-bus/power-bus.kicad_pcb
+  sha256: 0cc52b3cf66fb2827bc9fc3a2ed84acdb8954a853cbc0d0436aecf883d387d83
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/power-bus/power-bus.sch
+  sha256: 89d6eb1bec1725a0ef3fd35ea69ae39eacafbd6639686b557702b2f7de13ce93
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/power-bus/power-bus.pro
+  sha256: 4e022be0b6963837f129c638b75816ee2ca4cba840ccbf5ae6844ed9040ee509
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/LICENSE
+  sha256: 4896906712357e1d8729a9526e9c48e9f2df14532991c79ca860e8eb19ad9895
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/README.md
+  sha256: 3ba4219f876705f96a0ade2e4c62eb6a142250ba69a8d5a73e8f662f49bd5df4
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/power-bus/README.md
+  sha256: 9b7f3c5a832a414e1a65db80ad15736361e2dc5d93f936f104f20a7b912fec30
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 5c9026428565
+  cache_sha256: 13c179b0dcc22afd93a080d94dcb9a484e5c3ad2adf5d2da9cebb21ca9657773
+  evidence_sha256: 7db0bafe05e41ebd3de2fc37ebfc7af55102473527af24132b5b77edcf09950d
+  nets: 7
+  connectivity: f01ea32f85b5ed735509bb24495d8b0e26319847b4106fa669414fc72f373b68
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

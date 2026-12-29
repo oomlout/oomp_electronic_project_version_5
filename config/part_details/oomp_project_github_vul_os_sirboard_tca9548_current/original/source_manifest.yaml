@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Sensors/SirBlue/TCA9548/TCA9548
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/TCA9548/TCA9548.kicad_pcb
+  sha256: 1629288d4dd82332d6a0ab2a333e02bbdfd06c683a3aa5707d49b2a22e5ba977
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/TCA9548/TCA9548.sch
+  sha256: b36d5ea54ed5d2872f16472e424075ba2b27902206a93f6f90ebe2a51f0c61e8
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/TCA9548/TCA9548.pro
+  sha256: 56c7d247f561d2806804c5561849e7844b670c52411dbd83edb5a15591244a6d
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/TCA9548/TCA9548-cache.lib
+  sha256: 7af258c1634f41c634e037e432537dd9888b338eaf168ef28ee74f035b735804
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/README.md
+  sha256: 8cf2c4424e7710d6fbbbd4cef326ad2db84991d4c6b665a803c4ce6a86bfcf2a
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

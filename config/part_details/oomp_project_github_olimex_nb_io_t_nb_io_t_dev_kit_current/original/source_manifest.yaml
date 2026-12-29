@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/NB-IoT.git
+upstream_commit: d688627cec85b16877ce09534e5c9120f8200524
+upstream_ref: d688627cec85b16877ce09534e5c9120f8200524
+upstream_design: HARDWARE/NB-IoT-DevKit_Rev_C/NB-IoT-DevKit_Rev_C
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/NB-IoT/d688627cec85b16877ce09534e5c9120f8200524/HARDWARE/NB-IoT-DevKit_Rev_C/NB-IoT-DevKit_Rev_C.kicad_pcb
+  sha256: 0d9fb407da219c193087fe565da6cf86cfcc95bb2360253594fca946579b43a5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/NB-IoT/d688627cec85b16877ce09534e5c9120f8200524/HARDWARE/NB-IoT-DevKit_Rev_C/NB-IoT-DevKit_Rev_C.sch
+  sha256: b70ed9e80434c82dba6dec5620c77e922978203fda4ee049198926b29c4cf71c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/NB-IoT/d688627cec85b16877ce09534e5c9120f8200524/HARDWARE/NB-IoT-DevKit_Rev_C/NB-IoT-DevKit_Rev_C.pro
+  sha256: 3f91200402a0485ae93471006f3c69783f64b84d4cab475496cec9babfa38c32
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/NB-IoT/d688627cec85b16877ce09534e5c9120f8200524/HARDWARE/NB-IoT-DevKit_Rev_C/NB-IoT-DevKit_Rev_C-cache.lib
+  sha256: 7296477513cddfc1cb9eb5245beb673bb1cbcda3222babe5b5e862724c2add31
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/NB-IoT/d688627cec85b16877ce09534e5c9120f8200524/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/NB-IoT/d688627cec85b16877ce09534e5c9120f8200524/README.md
+  sha256: aa3bf33124f51f8c11106e8b2d96c25a5ce8ebc68fc3f5a19a6dfe832c7bbbcf
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,52 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyModem.git
+upstream_commit: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_ref: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_design: BulkyModem-32 Mini/BulkyModem-32 Mini
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Mini/BulkyModem-32%20Mini.kicad_pcb
+  sha256: cf737058671bb1e3475725f6942dac26a0dc4a1796d4ea86aceb8f5bcf827bdd
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Mini/BulkyModem-32%20Mini.kicad_sch
+  sha256: 1adff995df04da00ce85a0f33e7a786e6df4377bfea7c684e34629c6dccc4b1b
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Mini/BulkyModem-32%20Mini.kicad_pro
+  sha256: a2bebb362a66d539c1c25971f1ef3a12af6814878d71de80b683077941bca87a
+- path: rs232.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Mini/rs232.kicad_sch
+  sha256: 1e622d910e5d3623f6e6b0e053a6008689eabf3b34702a505df98025a4e066a8
+- path: front_panel.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Mini/front_panel.kicad_sch
+  sha256: 5b22623c2b5f71bc52eef64f5a4972304d2b66e996b85a56fc780b1414693d44
+- path: power.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Mini/power.kicad_sch
+  sha256: b779d6fd5350d8ee1ef190246d41a73d41d6a0aa8b491bf20275f353ee9ceddf
+- path: BulkyModem-32 Mini-rescue.kicad_sym
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Mini/BulkyModem-32%20Mini-rescue.kicad_sym
+  sha256: 0edb91eff4c664a622b9c823ce41d187552dce4496d4a5d80c84c18c40adbac3
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Mini/fp-lib-table
+  sha256: d545c3141efa73a92be8a540848302ca0d1b880af4483572dab243bb509a46fa
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Mini/sym-lib-table
+  sha256: 8d571621c0ecafa120d3dcdbe458a0c3d0bdff26b15af1a0cc25b861b57c1a03
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Mini/README.md
+  sha256: 563766a7d8a5e84883f41d3d1186b8d494d5d405cfa3a28c1dfce89979e8efc0
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/LICENSE
+  sha256: 94e4835c8760715a365cf7ec0c182d97d4d9b0b3538cff1b48eb6401c2888cff
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/README.md
+  sha256: 72fff19a7c2eba1f040f40c44202a781a9f6cc6bea88b59843873d5f446062b0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - BulkyModem-32 Mini/fp-lib-table
+  - BulkyModem-32 Mini/sym-lib-table
+  footprints: 26
+  symbols: 54
+  sheets: 4
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

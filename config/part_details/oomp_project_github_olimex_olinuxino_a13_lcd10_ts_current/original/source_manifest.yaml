@@ -1,0 +1,20 @@
+format: eagle
+upstream_repository: https://github.com/OLIMEX/OLINUXINO.git
+upstream_commit: 85eee9c17ee13af65617d73bdd94de7ec49cfb42
+upstream_ref: 85eee9c17ee13af65617d73bdd94de7ec49cfb42
+upstream_design: HARDWARE/LCDs/A13-LCD10TS/A13-LCD10TS_Rev_A
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/A13-LCD10TS/A13-LCD10TS_Rev_A.brd
+  sha256: 23587d15c1664f07d5d5d58d21aa61b6dc7153e46ca47666a116d2074f3b6444
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/A13-LCD10TS/A13-LCD10TS_Rev_A.sch
+  sha256: 0301096686efe935c7d79c75373dc7280068dabb6e57f38b1935e568d9be1ad7
+- path: upstream/1-README.txt
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/A13-LCD10TS/README.txt
+  sha256: 3798a3f1db9db84a16030f9250bc885b043bccaa82a2f9afa6c33028058c97ca
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/README.md
+  sha256: 12075e80a710bba6d7a73f186aa0d3d7fa7fabdd2b40e630a01abe3bb129b1e4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

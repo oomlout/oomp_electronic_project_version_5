@@ -1,0 +1,32 @@
+format: kicad
+upstream_repository: https://github.com/murexrobotics/electrical.git
+upstream_commit: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_ref: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_design: esc_carrier/ESC_Carrier
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/esc_carrier/ESC_Carrier.kicad_pcb
+  sha256: 1e2f45cdf723bf5c67b8685d5991e141e64dcb424038543807101ff390b82fa9
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/esc_carrier/ESC_Carrier.kicad_sch
+  sha256: 0bf4f35c6a5d34c5a4433663189674b6b713957fd8ede8a5a155929bd5950b69
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/esc_carrier/ESC_Carrier.kicad_pro
+  sha256: 6c9edd5e2d63f889e38ea56c1c05970886bf61a15767a0a4aaf095d2f6d82cbb
+- path: te.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/esc_carrier/te.kicad_sch
+  sha256: 25894ef44db593cd94fc52c45bf03d19324910c46104fea1464ea0bb07383a4d
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/esc_carrier/fp-lib-table
+  sha256: 0641f2be7c9ae45801066a7138b0f41099d0a5dd6ebf4b29d731404ce155eb18
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/LICENSE
+  sha256: c6fb20aff1699a2f629f59520f4490a14412107184ef20932aa0e11d25dfb0e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/README.md
+  sha256: 529257da54188c0dd87735df4017e56ca3d5bf1bb0380749e3a82ff7ee6beda5
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/esc_carrier/README.md
+  sha256: 59c1606400cce88b5d4d17a2e6d49365dd58070d4df6b3cd62b1311ee2757796
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

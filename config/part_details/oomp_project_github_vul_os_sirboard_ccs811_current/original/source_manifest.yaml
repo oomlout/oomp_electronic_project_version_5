@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Sensors/DigitalSensors/CCS811/CCS811
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/DigitalSensors/CCS811/CCS811.kicad_pcb
+  sha256: f4547b85f19ca94421f55b9671b806c1923ad04a1ae8fa29caf494cd80ec8833
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/DigitalSensors/CCS811/CCS811.sch
+  sha256: c84a6063a47e6f57f77aebec58b85007ff1ed9d89d2dc4c3173e734dbeff0c78
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/DigitalSensors/CCS811/CCS811.pro
+  sha256: eeff6c217d7b8f21904664d3135c1666c33a6696f0966941412da098ef42de56
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/DigitalSensors/CCS811/CCS811-cache.lib
+  sha256: c74582f1c2e54d703ada4af1ad1119913278254e53219750ded2d664a96c9add
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/DigitalSensors/README.md
+  sha256: ec4a593c19b99634041246e1d309f025640d099d1b02b090ab149a23fa093542
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

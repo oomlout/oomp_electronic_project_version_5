@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Breakout/TQFP64/TQFP64
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/TQFP64/TQFP64.kicad_pcb
+  sha256: 0e74b80b5ed8b1741f4a70dd4d7baa8fc19010169813f28121f54190883c1c77
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/TQFP64/TQFP64.sch
+  sha256: 56c1227a8c7cb59562f2182bca38dc008dde2450031faa3d016c5e00f4f4451e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/TQFP64/TQFP64.pro
+  sha256: ceed95bc14a4012298e8be93b38ae7035efa3f58ed6ce7d65e70e2d0a385c867
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/TQFP64/TQFP64-cache.lib
+  sha256: ce533c58ac6ae25aed7a4c96c819ade5525d2375f6039f14e67e0d690ed2641d
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

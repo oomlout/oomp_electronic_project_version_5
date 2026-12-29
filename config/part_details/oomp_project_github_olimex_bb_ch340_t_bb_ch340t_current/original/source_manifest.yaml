@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/BB-CH340T.git
+upstream_commit: 5a938742d46b68978651677682e20d56c27dc8c4
+upstream_ref: 5a938742d46b68978651677682e20d56c27dc8c4
+upstream_design: HARDWARE/BB-CH340T-Rev.A/bb-ch340t
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-CH340T/5a938742d46b68978651677682e20d56c27dc8c4/HARDWARE/BB-CH340T-Rev.A/bb-ch340t.kicad_pcb
+  sha256: 02377b7d8e3a47a20bb2bcee1740bf1ad1aa8858374318955067973a64eed164
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-CH340T/5a938742d46b68978651677682e20d56c27dc8c4/HARDWARE/BB-CH340T-Rev.A/bb-ch340t.sch
+  sha256: 0368f035f54a6a891967defe553dbe473f9596100f91c8c214a1639e67867c3d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-CH340T/5a938742d46b68978651677682e20d56c27dc8c4/HARDWARE/BB-CH340T-Rev.A/bb-ch340t.pro
+  sha256: 8a2a8ed3fff13aa478130a136c364202d7df936c55fbe9d108e7ed44c5767374
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-CH340T/5a938742d46b68978651677682e20d56c27dc8c4/HARDWARE/BB-CH340T-Rev.A/bb-ch340t-cache.lib
+  sha256: d98c72f24d79ddb4962ecdd72cd3c7eae6f1366bb62a796cd181ab16842cd2a3
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-CH340T/5a938742d46b68978651677682e20d56c27dc8c4/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-CH340T/5a938742d46b68978651677682e20d56c27dc8c4/README.md
+  sha256: 84276360bc733ffe4883b6c7b7ceafce21b306653c42b8aac1c196132c4b4d8b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

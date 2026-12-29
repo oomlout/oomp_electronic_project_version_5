@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/ESP32-PRO.git
+upstream_commit: 4f0251d76ce7a32c4f80ddc5e80c84cca8a69094
+upstream_ref: 4f0251d76ce7a32c4f80ddc5e80c84cca8a69094
+upstream_design: HARDWARE/REV-B/ESP32-PRO_Rev_B
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-PRO/4f0251d76ce7a32c4f80ddc5e80c84cca8a69094/HARDWARE/REV-B/ESP32-PRO_Rev_B.kicad_pcb
+  sha256: 4e141daec97bf6318f135be0c73f17bbcb62960036fc4ee43fe1c6ff1b391b79
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-PRO/4f0251d76ce7a32c4f80ddc5e80c84cca8a69094/HARDWARE/REV-B/ESP32-PRO_Rev_B.sch
+  sha256: f08388cccc77361276c5bdb224448a977bea8537b2a35e5eaa3f6603dd772413
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-PRO/4f0251d76ce7a32c4f80ddc5e80c84cca8a69094/HARDWARE/REV-B/ESP32-PRO_Rev_B.pro
+  sha256: e20c4acb627170771738a9c3d39f9002174725911e2fd2deca7d3a2eeadcb6e1
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-PRO/4f0251d76ce7a32c4f80ddc5e80c84cca8a69094/HARDWARE/REV-B/ESP32-PRO_Rev_B-cache.lib
+  sha256: a12930875eb9905e82def6c7d98459f05bdcfad9d170adb026f1d073ffa41230
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-PRO/4f0251d76ce7a32c4f80ddc5e80c84cca8a69094/LICENSE
+  sha256: b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-PRO/4f0251d76ce7a32c4f80ddc5e80c84cca8a69094/README.md
+  sha256: 21774c744c046048593333b874e234321e916d7be968cad422f73b6b8ff729da
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

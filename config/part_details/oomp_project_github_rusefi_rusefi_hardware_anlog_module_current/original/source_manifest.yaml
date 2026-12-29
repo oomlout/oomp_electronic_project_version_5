@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi-hardware.git
+upstream_commit: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_ref: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_design: classic-designs/analog_input_module_kb1gtt/anlog_module
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/classic-designs/analog_input_module_kb1gtt/anlog_module.kicad_pcb
+  sha256: 51d1194ee349cf313ce3ffd409f9500030bd341cb889b1f1df28dc11e4ca5770
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/classic-designs/analog_input_module_kb1gtt/anlog_module.sch
+  sha256: 2c8456f0dfce332fa247a34fe3d6d519406408565ee40f6b8884bfad76fe7d1e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/classic-designs/analog_input_module_kb1gtt/anlog_module.pro
+  sha256: 91697a63c6c4fb6ff2cef9018dab1413177a9c93088aa36e86c2e4e3aab70853
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/classic-designs/analog_input_module_kb1gtt/anlog_module-cache.lib
+  sha256: bdd6417d010be0754184aff79c3f729e0918cfd097599172679995ad74d2f572
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/README.md
+  sha256: d54b623c7ba7824ee805a2417f110812f828bdb5f98ae9197b9c5381b8ddcfb2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

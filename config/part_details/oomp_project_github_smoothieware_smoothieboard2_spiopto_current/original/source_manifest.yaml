@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Smoothieware/Smoothieboard2.git
+upstream_commit: 7dc4f9a972ad3e3587952171e63b278ee9997f10
+upstream_ref: 7dc4f9a972ad3e3587952171e63b278ee9997f10
+upstream_design: extension-boards/spi-opto-isolator/SPIOpto
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/spi-opto-isolator/SPIOpto.kicad_pcb
+  sha256: a2c95dc4ea50299dd90746e2c1ed97ae3fdce67bdc95be527f20dcc50de41f53
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/spi-opto-isolator/SPIOpto.sch
+  sha256: aaf14e21d257bc5e7cf18a66f28b6e15fefd267f518f52d5ddd0f067762bca29
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/spi-opto-isolator/SPIOpto.pro
+  sha256: 13db5e547ff8fe30ec417accb824f89cedbe16615dcf5700a1031d10f5985285
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/spi-opto-isolator/SPIOpto-cache.lib
+  sha256: bf2a0df739b655926230e58faf63bf9d5c3f41f294979642c5647fd04bf09d6f
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/README.md
+  sha256: 59aa49d088c0ba8d3fcf622f72cbc59eaadd5db723be524f821f119c4ccbeba6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/README.md
+  sha256: 9d73046b355371785dc3aa8a8078e1ea600f8725fbf3cbb3b2597e0496b6b279
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

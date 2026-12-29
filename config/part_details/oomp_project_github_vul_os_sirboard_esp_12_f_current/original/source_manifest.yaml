@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Breakout/ESP-12F/ESP-12F
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/ESP-12F/ESP-12F.kicad_pcb
+  sha256: f93e1840e41268b449fa88cbe7ce4ce1b5b9151de9acfe8b470cf6e06f619fcb
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/ESP-12F/ESP-12F.sch
+  sha256: 95769378d504ea0fc026dfe2e5117cd6cf74b6c21b64153fb7816d182eaa2a8c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/ESP-12F/ESP-12F.pro
+  sha256: c8e0167e235b894ad4def78e78829dd7decf8d389959d1c186dd55a9137ab03e
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/ESP-12F/ESP-12F-cache.lib
+  sha256: 3ee76b319c8e8e2c90aead3df0f25f93a0e1541eb05e6b850f644f9253b3d915
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

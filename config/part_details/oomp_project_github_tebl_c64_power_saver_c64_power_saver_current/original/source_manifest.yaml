@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/tebl/C64-Power-Saver.git
+upstream_commit: 3adb45004d2b43bdc9bd85865e2b17156ef2739f
+upstream_ref: 3adb45004d2b43bdc9bd85865e2b17156ef2739f
+upstream_design: C64 Power Saver
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/C64-Power-Saver/3adb45004d2b43bdc9bd85865e2b17156ef2739f/C64%20Power%20Saver.kicad_pcb
+  sha256: 61569e813b3cbf2dbe46474c47dcea3e1de1c0ed96978517a2be66f9a8775815
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tebl/C64-Power-Saver/3adb45004d2b43bdc9bd85865e2b17156ef2739f/C64%20Power%20Saver.sch
+  sha256: fc0070f338c62db537277d32a2e2f80e31c41e3a01e61e29bf61ba9bbbf185a9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tebl/C64-Power-Saver/3adb45004d2b43bdc9bd85865e2b17156ef2739f/C64%20Power%20Saver.pro
+  sha256: d83d260d1f1e87bbd5c5cec1c11ba46c1ea3630cd7644aa42d9271583bd0adc2
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tebl/C64-Power-Saver/3adb45004d2b43bdc9bd85865e2b17156ef2739f/C64%20Power%20Saver-cache.lib
+  sha256: c53b2b68c71216c2f6ff0a4c4caae2ba4989a1434f4ac1316c6089376e39e6d3
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/tebl/C64-Power-Saver/3adb45004d2b43bdc9bd85865e2b17156ef2739f/README.md
+  sha256: 131d860ed69eb53155b843cee0e30c78dd03802a983288b83c63af1eb90575fa
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

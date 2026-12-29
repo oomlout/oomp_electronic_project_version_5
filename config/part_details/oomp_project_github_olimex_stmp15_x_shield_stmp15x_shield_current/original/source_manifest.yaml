@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/STMP15X-SHIELD.git
+upstream_commit: 584b609e158f36955ddab94a411c4e137d2825c1
+upstream_ref: 584b609e158f36955ddab94a411c4e137d2825c1
+upstream_design: HARDWARE/STMP15x-SHIELD_Rev_A/STMP15x-SHIELD_Rev_A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/STMP15X-SHIELD/584b609e158f36955ddab94a411c4e137d2825c1/HARDWARE/STMP15x-SHIELD_Rev_A/STMP15x-SHIELD_Rev_A.kicad_pcb
+  sha256: 979d3cf492f95a9c0b18b867d16c0948a5f2d296489d22a350cf4804bf551240
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/STMP15X-SHIELD/584b609e158f36955ddab94a411c4e137d2825c1/HARDWARE/STMP15x-SHIELD_Rev_A/STMP15x-SHIELD_Rev_A.sch
+  sha256: a921db08c572cc616ddb89adf0c3752bf156334c73b1268afab3b63bc66d210c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/STMP15X-SHIELD/584b609e158f36955ddab94a411c4e137d2825c1/HARDWARE/STMP15x-SHIELD_Rev_A/STMP15x-SHIELD_Rev_A.pro
+  sha256: a92c48726c4a46d42a60133986f9c971a9e114cc7e546d67acb6a1042783d60c
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/STMP15X-SHIELD/584b609e158f36955ddab94a411c4e137d2825c1/HARDWARE/STMP15x-SHIELD_Rev_A/STMP15x-SHIELD_Rev_A-cache.lib
+  sha256: b8844b69c3c23df6f702f7304881c140600df0c603a24dd83375baba333e33a7
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/STMP15X-SHIELD/584b609e158f36955ddab94a411c4e137d2825c1/HARDWARE/STMP15x-SHIELD_Rev_A/STMP15x-SHIELD_Rev_A.kicad_pro
+  sha256: d199f35c0d53b1d73c45344ad07f2344ec3db5e046aaf29a83038f6e3eacabd3
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/STMP15X-SHIELD/584b609e158f36955ddab94a411c4e137d2825c1/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/STMP15X-SHIELD/584b609e158f36955ddab94a411c4e137d2825c1/README.md
+  sha256: 04a58f1bd33e3b6835c9410c287a8c402aa94f6a95a97ea2b9a70c49646dc2bb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/gps-v3-bricklet.git
+upstream_commit: 60d5e8a9ce345301fce6413b15a8ce156a37e10b
+upstream_ref: 60d5e8a9ce345301fce6413b15a8ce156a37e10b
+upstream_design: hardware/gps-v3
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/gps-v3-bricklet/60d5e8a9ce345301fce6413b15a8ce156a37e10b/hardware/gps-v3.kicad_pcb
+  sha256: b24a84b92d77a87418ea8f5ac97d89238e276c2e79bcae00b927066ebf28a649
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/gps-v3-bricklet/60d5e8a9ce345301fce6413b15a8ce156a37e10b/hardware/gps-v3.sch
+  sha256: c560ed107c7e7599df5593ae6cebc5ea825b48bd8126930633c59bb0c3582e5a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/gps-v3-bricklet/60d5e8a9ce345301fce6413b15a8ce156a37e10b/hardware/gps-v3.pro
+  sha256: f904855500fb66533c0864b5a8874d748962c523291636d9680af2a645bf31db
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/gps-v3-bricklet/60d5e8a9ce345301fce6413b15a8ce156a37e10b/README.rst
+  sha256: 50765e616c8f5d7e3736fe01fc5004635d50475cfbf91496dd490f675c5d0b52
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/gps-v3-bricklet/60d5e8a9ce345301fce6413b15a8ce156a37e10b/hardware/LICENSE.txt
+  sha256: 00489e46e5d25cdcdb51d765f746d82a45ef4cf6cce5702466d9862e533a3a0e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 3e5ab8be8c6a
+  cache_sha256: 730c28baac259e02a8c65f5f205d07e19c8c1c6ea5fb2db0bdd38f3717cb1a9d
+  evidence_sha256: d045cb79c82fa6c719c3f8f4715c98cdda3afd6c05600f2a31a05e9fef279ab4
+  nets: 32
+  connectivity: b3805f3b38186944b183fc6b1695d44faea86563c7e7c5d8810bd8dbe9c940f8
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 4

@@ -1,0 +1,749 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: switchcraft
+taxonomy_5: kicad_projects
+project_github_user: switchcraft
+project_github_repository: kicad-projects
+project_github_url: https://github.com/switchcraft/kicad-projects
+project_git_url: https://github.com/switchcraft/kicad-projects.git
+project_git_ref: c4431d19f5f9744e1ce61736c6e1344b26afed14
+project_sparse_checkout: true
+project_version: current
+project_file_folder: pre-charge_controller
+project_file_basename: pre-charge_controller
+project_file_path: pre-charge_controller/pre-charge_controller
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: pre_charge_controller
+taxonomy_7: current
+project_board: pre_charge_controller
+project_board_name: pre-charge_controller
+project_board_url: https://github.com/switchcraft/kicad-projects/blob/c4431d19f5f9744e1ce61736c6e1344b26afed14/pre-charge_controller/pre-charge_controller.kicad_pcb
+project_legacy_kicad_sources:
+- pre-charge_controller/pre-charge_controller.pro
+- pre-charge_controller/pre-charge_controller.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: ea600199b2aa
+  batch: 259
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: c4431d19f5f9744e1ce61736c6e1344b26afed14
+  files:
+    working.kicad_pcb: b4bbf5f45db544899e7e3dc000da5fbaa0661c56a10ecc4753f3e0377c483616
+    working.sch: 33289452638b04f43bf739006aba95bbd6a7d2ee8777a0d59289114c928f87cd
+  restriction_flags: []
+  notices: 1
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d62cdb533514dc53d60b0e690d8aed391cde84c29e258089447965b035b9a78b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f567f390a507c7b7df0fc3875c25e23708bff72212bc60a38516a27df2d3ebc2
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C3
+    value: 330u
+    footprint: Capacitors_ThroughHole:CP_Radial_D10.0mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 100n
+    footprint: Capacitors_ThroughHole:C_Disc_D5.0mm_W2.5mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 100n
+    footprint: Capacitors_ThroughHole:C_Disc_D5.0mm_W2.5mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 10u
+    footprint: Capacitors_ThroughHole:CP_Radial_D5.0mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: 1N4007
+    footprint: Diodes_ThroughHole:D_A-405_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: 1N4007
+    footprint: Diodes_ThroughHole:D_A-405_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: D_Zener
+    footprint: Diodes_ThroughHole:D_A-405_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D4
+    value: GREEN
+    footprint: LEDs:LED_D3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D5
+    value: GREEN
+    footprint: LEDs:LED_D3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D6
+    value: GREEN
+    footprint: LEDs:LED_D3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D7
+    value: TIC206
+    footprint: TO_SOT_Packages_THT:TO-220-3_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D8
+    value: TIC206
+    footprint: TO_SOT_Packages_THT:TO-220-3_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D9
+    value: TIC206
+    footprint: TO_SOT_Packages_THT:TO-220-3_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: F1
+    value: Fuse
+    footprint: Fuse_Holders_and_Fuses:Fuseholder5x20_horiz_open_Schurter_0031_8201
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x02
+    footprint: PhoenixContact:MSTBA_25_2p_G_508-1757242
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x02
+    footprint: PhoenixContact:MSTBA_25_2p_G_508-1757242
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x02
+    footprint: PhoenixContact:MSTBA_25_2p_G_508-1757242
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: Conn_01x02
+    footprint: PhoenixContact:MSTBA_25_2p_G_508-1757242
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: Conn_01x02
+    footprint: PhoenixContact:MSTBA_25_2p_G_508-1757242
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: POT1
+    value: 1M
+    footprint: Potentiometers:Potentiometer_Trimmer_Bourns_PV36W
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: BC556
+    footprint: TO_SOT_Packages_THT:TO-92_Molded_Narrow
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 100k
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 200k
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 200k
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 1k
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: 470k
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R9
+    value: 1k
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R10
+    value: 1k
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R11
+    value: 1k
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R12
+    value: 360R
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R13
+    value: 360R
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R14
+    value: 360R
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R15
+    value: 330R
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R16
+    value: 330R
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R17
+    value: 330R
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R18
+    value: 360R
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R19
+    value: 360R
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R20
+    value: 360R
+    footprint: Resistors_ThroughHole:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: LM555
+    footprint: Housings_DIP:DIP-8_W7.62mm_LongPads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: LM555
+    footprint: Housings_DIP:DIP-8_W7.62mm_LongPads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: MOC3083M
+    footprint: Housings_DIP:DIP-6_W7.62mm_LongPads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: MOC3083M
+    footprint: Housings_DIP:DIP-6_W7.62mm_LongPads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U5
+    value: MOC3083M
+    footprint: Housings_DIP:DIP-6_W7.62mm_LongPads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C7
+    value: 100n
+    footprint: Capacitors_ThroughHole:C_Disc_D5.0mm_W2.5mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C8
+    value: 10n
+    footprint: Capacitors_ThroughHole:C_Rect_L9.0mm_W3.2mm_P7.50mm_MKT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C9
+    value: 10n
+    footprint: Capacitors_ThroughHole:C_Rect_L9.0mm_W3.2mm_P7.50mm_MKT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C10
+    value: 10n
+    footprint: Capacitors_ThroughHole:C_Rect_L9.0mm_W3.2mm_P7.50mm_MKT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 100R 1W
+    footprint: Resistors_ThroughHole:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_100_ohm
+    candidate: null
+  - reference: C1
+    value: 1u
+    footprint: Capacitors_ThroughHole:C_Disc_D5.0mm_W2.5mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RV1
+    value: Varistor
+    footprint: Varistors:RV_Disc_D7_W4.3_P5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RV2
+    value: Varistor
+    footprint: Varistors:RV_Disc_D7_W4.3_P5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RV3
+    value: Varistor
+    footprint: Varistors:RV_Disc_D7_W4.3_P5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RV4
+    value: Varistor
+    footprint: Varistors:RV_Disc_D7_W4.3_P5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1uF/400V
+    footprint: Capacitors_ThroughHole:C_Rect_L32.0mm_W15.0mm_P27.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 126.0
+  height: 52.2
+  thickness: 1.6
+  origin:
+  - 103.0
+  - 81.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 1.8
+  - - - 0.0
+      - 1.8
+    - - 0.0
+      - 51.8
+  - - - 0.0
+      - 51.8
+    - - 0.0
+      - 52.2
+  - - - 0.0
+      - 52.2
+    - - 125.6
+      - 52.2
+  - - - 125.4385
+      - 2.9
+    - - 125.4322
+      - 3.0518
+    - - 125.4134
+      - 3.2026
+    - - 125.3822
+      - 3.3513
+    - - 125.3389
+      - 3.497
+    - - 125.2836
+      - 3.6385
+    - - 125.2169
+      - 3.775
+    - - 125.1391
+      - 3.9056
+    - - 125.0508
+      - 4.0292
+    - - 124.9526
+      - 4.1452
+    - - 124.8452
+      - 4.2526
+    - - 124.7292
+      - 4.3508
+    - - 124.6056
+      - 4.4391
+    - - 124.475
+      - 4.5169
+    - - 124.3385
+      - 4.5836
+    - - 124.197
+      - 4.6389
+    - - 124.0513
+      - 4.6822
+    - - 123.9026
+      - 4.7134
+    - - 123.7518
+      - 4.7322
+    - - 123.6
+      - 4.7385
+    - - 123.6
+      - 4.7385
+    - - 123.4482
+      - 4.7322
+    - - 123.2974
+      - 4.7134
+    - - 123.1487
+      - 4.6822
+    - - 123.003
+      - 4.6389
+    - - 122.8615
+      - 4.5836
+    - - 122.725
+      - 4.5169
+    - - 122.5944
+      - 4.4391
+    - - 122.4708
+      - 4.3508
+    - - 122.3548
+      - 4.2526
+    - - 122.2474
+      - 4.1452
+    - - 122.1492
+      - 4.0292
+    - - 122.0609
+      - 3.9056
+    - - 121.9831
+      - 3.775
+    - - 121.9164
+      - 3.6385
+    - - 121.8611
+      - 3.497
+    - - 121.8178
+      - 3.3513
+    - - 121.7866
+      - 3.2026
+    - - 121.7678
+      - 3.0518
+    - - 121.7615
+      - 2.9
+    - - 121.7615
+      - 2.9
+    - - 121.7678
+      - 2.7482
+    - - 121.7866
+      - 2.5974
+    - - 121.8178
+      - 2.4487
+    - - 121.8611
+      - 2.303
+    - - 121.9164
+      - 2.1615
+    - - 121.9831
+      - 2.025
+    - - 122.0609
+      - 1.8944
+    - - 122.1492
+      - 1.7708
+    - - 122.2474
+      - 1.6548
+    - - 122.3548
+      - 1.5474
+    - - 122.4708
+      - 1.4492
+    - - 122.5944
+      - 1.3609
+    - - 122.725
+      - 1.2831
+    - - 122.8615
+      - 1.2164
+    - - 123.003
+      - 1.1611
+    - - 123.1487
+      - 1.1178
+    - - 123.2974
+      - 1.0866
+    - - 123.4482
+      - 1.0678
+    - - 123.6
+      - 1.0615
+    - - 123.6
+      - 1.0615
+    - - 123.7518
+      - 1.0678
+    - - 123.9026
+      - 1.0866
+    - - 124.0513
+      - 1.1178
+    - - 124.197
+      - 1.1611
+    - - 124.3385
+      - 1.2164
+    - - 124.475
+      - 1.2831
+    - - 124.6056
+      - 1.3609
+    - - 124.7292
+      - 1.4492
+    - - 124.8452
+      - 1.5474
+    - - 124.9526
+      - 1.6548
+    - - 125.0508
+      - 1.7708
+    - - 125.1391
+      - 1.8944
+    - - 125.2169
+      - 2.025
+    - - 125.2836
+      - 2.1615
+    - - 125.3389
+      - 2.303
+    - - 125.3822
+      - 2.4487
+    - - 125.4134
+      - 2.5974
+    - - 125.4322
+      - 2.7482
+    - - 125.4385
+      - 2.9
+  - - - 125.6
+      - 52.2
+    - - 126.0
+      - 52.2
+  - - - 126.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 126.0
+      - 52.2
+    - - 126.0
+      - 0.0
+  holes:
+  - reference: F1
+    role: locating
+    x: 15.35
+    y: 28.6
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.6
+    y: 14.2
+  - reference: J1
+    pin: '2'
+    name: Net-(F1-Pad2)
+    net: Net-(F1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 10.6
+    y: 19.2
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 10.5
+    y: 38.9
+  - reference: J2
+    pin: '2'
+    name: Net-(C1-Pad1)
+    net: Net-(C1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 10.5
+    y: 43.9
+  - reference: J3
+    pin: '1'
+    name: Net-(D7-Pad2)
+    net: Net-(D7-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 115.325
+    y: 46.75
+  - reference: J3
+    pin: '2'
+    name: Net-(C8-Pad2)
+    net: Net-(C8-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 115.325
+    y: 41.75
+  - reference: J4
+    pin: '1'
+    name: Net-(D8-Pad2)
+    net: Net-(D8-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 115.3
+    y: 18.2
+  - reference: J4
+    pin: '2'
+    name: Net-(C9-Pad2)
+    net: Net-(C9-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 115.3
+    y: 13.2
+  - reference: J5
+    pin: '1'
+    name: Net-(D9-Pad2)
+    net: Net-(D9-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 115.35
+    y: 32.4
+  - reference: J5
+    pin: '2'
+    name: Net-(C10-Pad2)
+    net: Net-(C10-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 115.35
+    y: 27.4
+# END generated CAD

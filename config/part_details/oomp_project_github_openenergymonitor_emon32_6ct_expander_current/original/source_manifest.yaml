@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/openenergymonitor/emon32.git
+upstream_commit: ddc8b1216089ee2d444ddb6fc1ba718ae6bc292f
+upstream_ref: ddc8b1216089ee2d444ddb6fc1ba718ae6bc292f
+upstream_design: pcb/6ct-expander/6ct-expander
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emon32/ddc8b1216089ee2d444ddb6fc1ba718ae6bc292f/pcb/6ct-expander/6ct-expander.kicad_pcb
+  sha256: e765afd090eb4b8873d141e5038e1ab8ed9d5431d20677b5b367565dd5b0d348
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emon32/ddc8b1216089ee2d444ddb6fc1ba718ae6bc292f/pcb/6ct-expander/6ct-expander.kicad_sch
+  sha256: 222a93c35916fd45c789d3f359b2723b6759d9d8bba821f3534c9497e1fcd859
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emon32/ddc8b1216089ee2d444ddb6fc1ba718ae6bc292f/pcb/6ct-expander/6ct-expander.kicad_pro
+  sha256: b492c88aaffe0b2664351f4f0d0d71da6e72e89d349f50809592789c2cb17ab2
+- path: ct_frontend.kicad_sch
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emon32/ddc8b1216089ee2d444ddb6fc1ba718ae6bc292f/pcb/6ct-expander/ct_frontend.kicad_sch
+  sha256: ce736529a171d64d228bd8a2d2e2eaa58e3dbdeb91ab4cc7a8bdde1a17294452
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emon32/ddc8b1216089ee2d444ddb6fc1ba718ae6bc292f/LICENSE
+  sha256: 2b64c391732259a1b3c7101433ec8e25ccc7321f5585b4683cb29b284158f00d
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emon32/ddc8b1216089ee2d444ddb6fc1ba718ae6bc292f/README.md
+  sha256: 5b23218c557916305089409b72c12a63707b86d5a5753e9c2acd15dff11733c0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

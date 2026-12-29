@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/ohmtech-rdi/eurorack-blocks.git
+upstream_commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_design: build-system/erbui/generators/front_pcb/alpha.9mm.manual/alpha.9mm.manual
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/alpha.9mm.manual/alpha.9mm.manual.kicad_pcb
+  sha256: 8af4314e44076fba0c2721f19e7677308b7751df4dee91bf6895be44a14a8164
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/alpha.9mm.manual/alpha.9mm.manual.kicad_sch
+  sha256: 185ad8d7dfcd7a74d4f1845c7f8f84b7869a40b1a8aa81df6a2349b6702dadfb
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/alpha.9mm.manual/alpha.9mm.manual.kicad_pro
+  sha256: 103612a7997bf308768f275739f2a08d8d96fa1fd3d8c29602851d74062aea01
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/alpha.9mm.manual/fp-lib-table
+  sha256: 1220105f44d04fad978b1b400b87c87e4de67bb5773760731e7523c2ffba8cdc
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/LICENSE
+  sha256: 4896906712357e1d8729a9526e9c48e9f2df14532991c79ca860e8eb19ad9895
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/README.md
+  sha256: 3ba4219f876705f96a0ade2e4c62eb6a142250ba69a8d5a73e8f662f49bd5df4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - build-system/erbui/generators/front_pcb/alpha.9mm.manual/fp-lib-table
+  footprints: 1
+  symbols: 3
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

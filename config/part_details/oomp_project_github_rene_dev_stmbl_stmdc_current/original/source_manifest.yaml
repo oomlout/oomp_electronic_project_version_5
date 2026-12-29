@@ -1,0 +1,20 @@
+format: eagle
+upstream_repository: https://github.com/rene-dev/stmbl.git
+upstream_commit: 9590cb339bf352c0f32eb2a8534dfcc97fd79fc1
+upstream_ref: 9590cb339bf352c0f32eb2a8534dfcc97fd79fc1
+upstream_design: hw/eagle/stmdc
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/hw/eagle/stmdc.brd
+  sha256: bddc697dab511e985c90018debcf11e9675dc002025138a4aae5941c46f9a296
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/hw/eagle/stmdc.sch
+  sha256: 6580c74c573a1dacc4f146d7fd7071ab1262e8c0ee978bb5a17b94d8a988ced5
+- path: upstream/1-COPYING
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/COPYING
+  sha256: 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/README.md
+  sha256: f1cee1684b71dc9687f0bfc83ce6d3c428276ce679d329ce66285813e7c32047
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

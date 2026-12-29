@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/ohmtech-rdi/eurorack-blocks.git
+upstream_commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_design: build-system/erbui/generators/front_pcb/ck.d6r.black.manual/ck.d6r.black.manual
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/ck.d6r.black.manual/ck.d6r.black.manual.kicad_pcb
+  sha256: 0488dd1c87b0ed0a34e5830303808fbfc081b350418df2a7c846d171c2a30e56
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/ck.d6r.black.manual/ck.d6r.black.manual.kicad_sch
+  sha256: f8e48987ffcf0afe1aa611dd2f474cf89eae947f71e5103d364383165f3d90e7
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/ck.d6r.black.manual/ck.d6r.black.manual.kicad_pro
+  sha256: 24f6b59cad09d1184704ebe233abd80eeed9dcad56197dd732b82ac188dbbf3f
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/ck.d6r.black.manual/fp-lib-table
+  sha256: 9819ca08d3bede80ca8d43d2d2bf1a6017e02b069e41ee3a0e9750ffebff7623
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/LICENSE
+  sha256: 4896906712357e1d8729a9526e9c48e9f2df14532991c79ca860e8eb19ad9895
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/README.md
+  sha256: 3ba4219f876705f96a0ade2e4c62eb6a142250ba69a8d5a73e8f662f49bd5df4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - build-system/erbui/generators/front_pcb/ck.d6r.black.manual/fp-lib-table
+  footprints: 1
+  symbols: 2
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

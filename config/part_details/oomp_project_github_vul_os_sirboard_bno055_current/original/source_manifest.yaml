@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Sensors/SirBlue/BNO055/BNO055
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/BNO055/BNO055.kicad_pcb
+  sha256: 87ce5e4b24080b4f0c118541b4f6fc15828e6d83cfa7c5e4c25d98bc9968da33
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/BNO055/BNO055.sch
+  sha256: 52732772b4e09e8035ab546fd55e3b184e5f1ac7d6abfe4d87caabfc2074cb33
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/BNO055/BNO055.pro
+  sha256: 760bebc24739e217e14de4d35de5ccd1d4114ee48f197af04a6931761073a650
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/BNO055/BNO055-cache.lib
+  sha256: aeb4c012bac7d5222cc3a7861af761c47449b686c60b35cbe22b201b67d68d04
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/README.md
+  sha256: 8cf2c4424e7710d6fbbbd4cef326ad2db84991d4c6b665a803c4ce6a86bfcf2a
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

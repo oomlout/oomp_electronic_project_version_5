@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Nitrokey/nitrokey-pro-hardware.git
+upstream_commit: 54ef8a036901894a2407b7de2dea0ff8538eb3c0
+upstream_ref: 54ef8a036901894a2407b7de2dea0ff8538eb3c0
+upstream_design: cs_pogo_adapter/cs_pogo_adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Nitrokey/nitrokey-pro-hardware/54ef8a036901894a2407b7de2dea0ff8538eb3c0/cs_pogo_adapter/cs_pogo_adapter.kicad_pcb
+  sha256: 54bbee06f527b8f9c59edde221281555792eeca022463feaf37e7440c3ab28be
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Nitrokey/nitrokey-pro-hardware/54ef8a036901894a2407b7de2dea0ff8538eb3c0/cs_pogo_adapter/cs_pogo_adapter.sch
+  sha256: bc886ca807923ac5c7b7da80aee8f785a7a3c02043531d1862a938728ad85cf3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Nitrokey/nitrokey-pro-hardware/54ef8a036901894a2407b7de2dea0ff8538eb3c0/cs_pogo_adapter/cs_pogo_adapter.pro
+  sha256: a873b02c3c5014900def36779736a5c85279c457637d17f3666e657f2a82817b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Nitrokey/nitrokey-pro-hardware/54ef8a036901894a2407b7de2dea0ff8538eb3c0/cs_pogo_adapter/cs_pogo_adapter-cache.lib
+  sha256: 2a054a1d5dec3ee24202a2b06f231b9f690bc736302d16c49606d0a9b1f4b809
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Nitrokey/nitrokey-pro-hardware/54ef8a036901894a2407b7de2dea0ff8538eb3c0/README.md
+  sha256: 39b936f2fd1f054aa5f98c54247dab7ad0ccb94f91c8f0ca4a43b98afb44e5a6
+- path: upstream/2-README.txt
+  source_url: https://raw.githubusercontent.com/Nitrokey/nitrokey-pro-hardware/54ef8a036901894a2407b7de2dea0ff8538eb3c0/cs_pogo_adapter/README.txt
+  sha256: b9e333214a44469e6c27ec33b6a9c9873a067aa40254d3f1af42cbc28bfe63b9
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

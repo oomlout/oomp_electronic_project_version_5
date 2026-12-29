@@ -1,0 +1,58 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyModem.git
+upstream_commit: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_ref: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_design: BulkyModem-32 Module/BulkyModem-32 Module
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Module/BulkyModem-32%20Module.kicad_pcb
+  sha256: 82e474a2c479eea491da5d7a82cc672aa2f5519e6e6e6cf76fa315e56b4f906d
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Module/BulkyModem-32%20Module.kicad_sch
+  sha256: 8d895fd9c9c47ef691bc9a3ad236c1b7814ffbac706c873f58172f4362efdbb6
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Module/BulkyModem-32%20Module.kicad_pro
+  sha256: 3ffd60adabf76c270d388c04ceb411eaac964ed587ae8466358f7a61216c2cc8
+- path: rs232.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Module/rs232.kicad_sch
+  sha256: 794e7ebfeaedb4d9b1fde4a6454150c47b72d8a703fa6db2040412566a317f13
+- path: front_panel.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Module/front_panel.kicad_sch
+  sha256: ab65af6c94547420010f37dcbfa86e7fac03d33726a4a43631b5fde6f549a2eb
+- path: c64_userport.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Module/c64_userport.kicad_sch
+  sha256: 1b3f54053d582b276d7f75376d7374f2d17595930106ef325267f2eb7f54e9bd
+- path: power.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Module/power.kicad_sch
+  sha256: 5109691b83a4a4986f2c2b4017d6e8e28bee8e0065da770b1eed408abdf5e5d3
+- path: audio_panel.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Module/audio_panel.kicad_sch
+  sha256: 8b061971ad0806c8ac67568df2b188574207549096452c7e18691646ccb1828f
+- path: spi.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Module/spi.kicad_sch
+  sha256: 6ee1e24a72e5cf15cd20d985fbee173531590a6462612bbbd0d3aeab4b7395ef
+- path: BulkyModem-32 Module-rescue.kicad_sym
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Module/BulkyModem-32%20Module-rescue.kicad_sym
+  sha256: 0edb91eff4c664a622b9c823ce41d187552dce4496d4a5d80c84c18c40adbac3
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Module/fp-lib-table
+  sha256: d545c3141efa73a92be8a540848302ca0d1b880af4483572dab243bb509a46fa
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem-32%20Module/sym-lib-table
+  sha256: 0fb591bf5f24ca1e46ff5f110595641789cddb800ffb6f8d9e0f41887e9b0eb4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/LICENSE
+  sha256: 94e4835c8760715a365cf7ec0c182d97d4d9b0b3538cff1b48eb6401c2888cff
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/README.md
+  sha256: 72fff19a7c2eba1f040f40c44202a781a9f6cc6bea88b59843873d5f446062b0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - BulkyModem-32 Module/fp-lib-table
+  - BulkyModem-32 Module/sym-lib-table
+  footprints: 69
+  symbols: 128
+  sheets: 7
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

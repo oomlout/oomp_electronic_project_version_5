@@ -1,0 +1,60 @@
+title: arduino-dice
+family: controller_game
+pattern:
+- board_pattern
+- controller
+- game
+note: The electronic die combines an AVR, a push button and a single-digit display.
+check: Check segment current limits. No discrete series resistors are visible on the segment nets.
+nodes:
+- - controller/avr
+  - ATmega328P controller
+  - - IC1
+    - C1
+    - R1
+    - Y1
+    - C2
+    - C3
+  - IC1 drives the display and reads the button.
+- - display/seven_segment
+  - Seven-segment digit
+  - - AFF1
+  - Seven segment signals and the decimal point connect to the controller.
+- - input/button
+  - Roll button
+  - - SW1
+    - R2
+  - The button switches the input high and R2 pulls it low.
+- - connector/power
+  - Supply
+  - - P1
+  - P1 carries VCC and ground.
+edges:
+- - 0
+  - 1
+  - Segments
+  - /DP
+  - Net-(AFF1-Pad1)
+  - Net-(AFF1-Pad2)
+  - Net-(AFF1-Pad4)
+  - Net-(AFF1-Pad6)
+  - Net-(AFF1-Pad7)
+  - Net-(AFF1-Pad9)
+  - Net-(AFF1-Pad10)
+- - 0
+  - 2
+  - Button
+  - /Button
+- - 0
+  - 3
+  - Supply
+  - VCC
+nested:
+  B1:
+  - module: clock
+    label: 16 MHz clock
+    refs:
+    - Y1
+    - C2
+    - C3
+    note: Two 22 pF load capacitors connect the crystal nodes to ground.

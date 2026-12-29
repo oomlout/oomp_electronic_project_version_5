@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/RasmusB/USB-Keyboard-Adapter.git
+upstream_commit: 28b5c36348fd3b928a008b06d6f27c73283bcc4b
+upstream_ref: 28b5c36348fd3b928a008b06d6f27c73283bcc4b
+upstream_design: PCB/Keyboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RasmusB/USB-Keyboard-Adapter/28b5c36348fd3b928a008b06d6f27c73283bcc4b/PCB/Keyboard.kicad_pcb
+  sha256: 3ff0d58fd0d2e844f46b76a684175276a201381a0dae9211d9daa4f46102eebd
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/RasmusB/USB-Keyboard-Adapter/28b5c36348fd3b928a008b06d6f27c73283bcc4b/PCB/Keyboard.kicad_sch
+  sha256: 6e0413c8d4d678160051561e00fc2f7eb70b5b33612318b43132fb5b578f211b
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/RasmusB/USB-Keyboard-Adapter/28b5c36348fd3b928a008b06d6f27c73283bcc4b/PCB/Keyboard.kicad_pro
+  sha256: e09658985d72a380f58a2b40c1933109d8aef97f9d9b158b57ff484660324396
+- path: USB-Keyboard-Adapter-LIBRARY.pretty/FPC_22p-JUSHUO_AFC01-S22FCC-00.kicad_mod
+  source_url: https://raw.githubusercontent.com/RasmusB/USB-Keyboard-Adapter/28b5c36348fd3b928a008b06d6f27c73283bcc4b/PCB/USB-Keyboard-Adapter-LIBRARY.pretty/FPC_22p-JUSHUO_AFC01-S22FCC-00.kicad_mod
+  sha256: e9893c8e7264fda731abc22e4b7e723bf80daaef555a6256303caa81e2955f6b
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/RasmusB/USB-Keyboard-Adapter/28b5c36348fd3b928a008b06d6f27c73283bcc4b/PCB/fp-lib-table
+  sha256: 0215925fcc54ac4f9558586ff503c475a49b05cccc254f257299091dc4c287d8
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/RasmusB/USB-Keyboard-Adapter/28b5c36348fd3b928a008b06d6f27c73283bcc4b/PCB/sym-lib-table
+  sha256: 0722d19867da5d1c9f0a441077e7ecaf102c90694721b935fe0659fb2152d442
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/RasmusB/USB-Keyboard-Adapter/28b5c36348fd3b928a008b06d6f27c73283bcc4b/README.md
+  sha256: 88c34f3e38de41d0b504ec647b0fac471e79d7345bcdd667ad38a9611c4bcc03
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PCB/fp-lib-table
+  - PCB/sym-lib-table
+  footprints: 33
+  symbols: 52
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

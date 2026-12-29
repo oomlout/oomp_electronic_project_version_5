@@ -1,0 +1,20 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/warp-charger.git
+upstream_commit: abe2be210c0ed7702bec1f1ec7dd089c3e7ac867
+upstream_ref: abe2be210c0ed7702bec1f1ec7dd089c3e7ac867
+upstream_design: hardware/dc-protect-tilted-x804/dc-protect
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/warp-charger/abe2be210c0ed7702bec1f1ec7dd089c3e7ac867/hardware/dc-protect-tilted-x804/dc-protect.kicad_pcb
+  sha256: 6af5478a2610f87bc543c03dda5483615e9f681385a8f5745324339fdd34a132
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/warp-charger/abe2be210c0ed7702bec1f1ec7dd089c3e7ac867/hardware/dc-protect-tilted-x804/dc-protect.kicad_sch
+  sha256: f1cc11ddc43cfb5c13c700efc7c16f895ad999a01094b88dccc570ff06dae7c4
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/warp-charger/abe2be210c0ed7702bec1f1ec7dd089c3e7ac867/hardware/dc-protect-tilted-x804/dc-protect.kicad_pro
+  sha256: ec936730dae167139ad6f78e12f59810fc90e12247799cf7c2aa12c46de4a958
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/warp-charger/abe2be210c0ed7702bec1f1ec7dd089c3e7ac867/README.rst
+  sha256: b18c7a736844290b8fa11d32049b9665771d6227d0bd0473b9f6f7f6e85249cb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

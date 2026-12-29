@@ -1,0 +1,290 @@
+title: ArduinoPhone charger
+family: power_battery_charger
+pattern:
+- board_pattern
+- power
+- battery
+- charger
+note: Proposed from the project description and CAD evidence including ISL97516. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - indicator/activity
+  - Indicator
+  - - D24
+    - R37
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - D23
+    - R35
+  - Series branch, assembly unknown
+- - analog/capacitor
+  - Capacitors · VCC-5V
+  - - C16
+    - C15
+  - 2 positions share GND and VCC-5V. Both the sheet and copper agree on the grouping.
+- - analog/capacitor
+  - Capacitors · OUTPUT
+  - - C17
+    - C20
+    - C1
+  - 3 positions share GND and OUTPUT. Both the sheet and copper agree on the grouping.
+- - analog/capacitor
+  - Capacitors · V_LIPO
+  - - C26
+    - C25
+  - 2 positions share GND and V_LIPO. Both the sheet and copper agree on the grouping.
+- - analog/capacitor
+  - Capacitors · VCC-9V
+  - - C9
+    - C24
+  - 2 positions share GND and VCC-9V. Both the sheet and copper agree on the grouping.
+- - analog/capacitor
+  - Capacitors · OUTPUT2
+  - - C21
+    - C22
+    - C23
+  - 3 positions share GND and OUTPUT2. Both the sheet and copper agree on the grouping.
+- - analog/capacitor
+  - Capacitor
+  - - C18
+  - 33nF
+- - analog/capacitor
+  - Capacitor
+  - - C19
+  - 4.7nF
+- - analog/diode
+  - Diode
+  - - D22
+  - SS54B
+- - analog/diode
+  - Diode
+  - - D25
+  - SS54B
+- - analog/rail_bias
+  - Rail bias
+  - - R34
+  - 1K
+- - analog/rail_bias
+  - Rail bias
+  - - R41
+  - 20k
+- - analog/rail_bias
+  - Rail bias
+  - - R36
+  - 5.1k
+- - analog/resistor
+  - Resistor
+  - - R39
+  - 0.5w_0.15R  1%
+- - analog/resistor
+  - Resistor
+  - - R40
+  - 120k
+- - analog/resistor
+  - Resistor
+  - - R33
+  - 1K
+- - analog/resistor
+  - Resistor
+  - - R32
+  - 3.9k
+- - analog/resistor
+  - Resistor
+  - - R38
+  - 5.1k
+- - analog/transistor
+  - Transistor
+  - - Q3
+  - SI2305DS
+- - connector/contact
+  - Contact
+  - - J3
+  - JACK-JST-2P-SMD-PW'2.0'
+- - connector/contact
+  - Contact
+  - - J4
+  - JACK-JST-2P-SMD-PW'2.0'
+- - connector/usb
+  - Usb
+  - - J1
+  - USB-MINIUSB-5P-STRONG
+- - power_supply/inductor
+  - Inductor
+  - - L1
+  - 10uH
+- - power_supply/inductor
+  - Inductor
+  - - L2
+  - 470R_1A
+- - unresolved/device
+  - Device
+  - - U5
+  - BQ2057WPW
+- - unresolved/device
+  - Device
+  - - U7
+  - ISL97516
+edges:
+- - 8
+  - 17
+  - Net-(C19-Pad1)
+  - Net-(C19-Pad1)
+- - 0
+  - 1
+  - Net-(D23-+)
+  - Net-(D23-+)
+- - 0
+  - 11
+  - Net-(D23-+)
+  - Net-(D23-+)
+- - 0
+  - 25
+  - Net-(D23-+)
+  - Net-(D23-+)
+- - 16
+  - 19
+  - Net-(Q3-G)
+  - Net-(Q3-G)
+- - 16
+  - 25
+  - Net-(Q3-G)
+  - Net-(Q3-G)
+- - 14
+  - 19
+  - Net-(Q3-S)
+  - Net-(Q3-S)
+- - 14
+  - 25
+  - Net-(Q3-S)
+  - Net-(Q3-S)
+- - 13
+  - 18
+  - Net-(U5-TS)
+  - Net-(U5-TS)
+- - 13
+  - 25
+  - Net-(U5-TS)
+  - Net-(U5-TS)
+- - 17
+  - 26
+  - Net-(U7-COMP)
+  - Net-(U7-COMP)
+- - 12
+  - 15
+  - Net-(U7-FB)
+  - Net-(U7-FB)
+- - 12
+  - 26
+  - Net-(U7-FB)
+  - Net-(U7-FB)
+- - 9
+  - 23
+  - Net-(U7-LX)
+  - Net-(U7-LX)
+- - 9
+  - 26
+  - Net-(U7-LX)
+  - Net-(U7-LX)
+- - 7
+  - 26
+  - Net-(U7-SS)
+  - Net-(U7-SS)
+- - 3
+  - 9
+  - OUTPUT
+  - OUTPUT
+- - 3
+  - 15
+  - OUTPUT
+  - OUTPUT
+- - 3
+  - 24
+  - OUTPUT
+  - OUTPUT
+- - 6
+  - 10
+  - OUTPUT2
+  - OUTPUT2
+- - 6
+  - 24
+  - OUTPUT2
+  - OUTPUT2
+- - 2
+  - 22
+  - VCC-5V
+  - VCC-5V
+- - 2
+  - 23
+  - VCC-5V
+  - VCC-5V
+- - 2
+  - 26
+  - VCC-5V
+  - VCC-5V
+- - 5
+  - 10
+  - VCC-9V
+  - VCC-9V
+- - 5
+  - 14
+  - VCC-9V
+  - VCC-9V
+- - 5
+  - 16
+  - VCC-9V
+  - VCC-9V
+- - 5
+  - 18
+  - VCC-9V
+  - VCC-9V
+- - 5
+  - 25
+  - VCC-9V
+  - VCC-9V
+- - 4
+  - 19
+  - V_LIPO
+  - V_LIPO
+- - 4
+  - 20
+  - V_LIPO
+  - V_LIPO
+- - 4
+  - 21
+  - V_LIPO
+  - V_LIPO
+- - 4
+  - 25
+  - V_LIPO
+  - V_LIPO
+nested:
+  B1:
+  - module: indicator_status
+    label: D24
+    refs:
+    - D24
+    note: Net-(D23-+) · Net-(D24-+)
+  - module: analog_resistor
+    label: R37
+    refs:
+    - R37
+    note: Net-(D24-+) · USB-5V
+  B2:
+  - module: indicator_status
+    label: D23
+    refs:
+    - D23
+    note: Net-(D23-+) · Net-(D23--)
+  - module: analog_rail_bias
+    label: R35
+    refs:
+    - R35
+    note: GND · Net-(D23--)
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 9a3eaa73ff2b
+  pattern_signal: ISL97516
+  parallel_groups: 5

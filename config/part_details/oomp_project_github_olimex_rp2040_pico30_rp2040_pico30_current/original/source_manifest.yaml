@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/RP2040-PICO30.git
+upstream_commit: a6937dcaca37d4b517f87f02973337e7d8501641
+upstream_ref: a6937dcaca37d4b517f87f02973337e7d8501641
+upstream_design: HARDWARE/RP2040-PICO30_Rev_A/RP2040-PICO30_Rev_A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040-PICO30/a6937dcaca37d4b517f87f02973337e7d8501641/HARDWARE/RP2040-PICO30_Rev_A/RP2040-PICO30_Rev_A.kicad_pcb
+  sha256: a2dff68271de51272fe9499ae901196e3470274b9653fb3f773b7b10753fdcbe
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040-PICO30/a6937dcaca37d4b517f87f02973337e7d8501641/HARDWARE/RP2040-PICO30_Rev_A/RP2040-PICO30_Rev_A.sch
+  sha256: 202583a1c7c3905923c40d0a0fef0a089f42a067b9ba1f49055cce3d63135e3d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040-PICO30/a6937dcaca37d4b517f87f02973337e7d8501641/HARDWARE/RP2040-PICO30_Rev_A/RP2040-PICO30_Rev_A.pro
+  sha256: a3450d52c04b5aa69a1788d4703c5fae6e930f426aac686dfe69b864bcc01684
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040-PICO30/a6937dcaca37d4b517f87f02973337e7d8501641/HARDWARE/RP2040-PICO30_Rev_A/RP2040-PICO30_Rev_A-cache.lib
+  sha256: f50848c8d389fc9842ea3597d13cc83a4cae104a8ed79330ee7367d1798116a5
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040-PICO30/a6937dcaca37d4b517f87f02973337e7d8501641/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040-PICO30/a6937dcaca37d4b517f87f02973337e7d8501641/README.md
+  sha256: 8975879f59d583ac47433701576ab3de0b9f25b4c9d5b8f6fd5cd62e223d0b00
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

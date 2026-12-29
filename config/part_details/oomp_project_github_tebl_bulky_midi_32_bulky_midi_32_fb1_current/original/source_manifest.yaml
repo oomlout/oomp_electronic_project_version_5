@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyMIDI-32.git
+upstream_commit: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_ref: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_design: faceplates/BulkyMIDI-32 FB1/BulkyMIDI-32 FB1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20FB1/BulkyMIDI-32%20FB1.kicad_pcb
+  sha256: ecd84416a270d763df8a0aea6b82cb08e6f96c81f365325a933f5e45dd4ce92b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20FB1/BulkyMIDI-32%20FB1.sch
+  sha256: 801a559ad4155113949908bf26513092df98c8685ae445d625915f995dc1e5b2
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20FB1/BulkyMIDI-32%20FB1.pro
+  sha256: 9634e9691e52e17e4db89933fc6dae4e3f2c825f2223588a8164b13c50ac29a7
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/LICENSE
+  sha256: bae5ccc863235f984a52c07d011e48a86c0c12f923be2dedd8624c7abdc22c6c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/README.md
+  sha256: ffb187a7d7dc5cbe2786f945ea9f76643ca3984da5ce86e1b8925489f5565354
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20FB1/README.md
+  sha256: 6f2f66015e576831419bb515dbf1276ac3a96675151a301a292cdd811137d4f7
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 58f66d49fb59
+  cache_sha256: 89394b9daf89e03ab513e4b2d20f3ee587272cb8e123ce270cb616001a4a038a
+  evidence_sha256: 7ddc181af7ca06271cfc630b86406c3530fa5790deaa9a6167915766f9fb4412
+  nets: 1
+  connectivity: 6520596b8c15647f33d2ca5b4d681d341bf3cc4598d815675a660fa9f005ebdc
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/thebiguno/microcontroller-projects.git
+upstream_commit: 18392f633ca0d69d443699438b9408bdb2b1edaa
+upstream_ref: 18392f633ca0d69d443699438b9408bdb2b1edaa
+upstream_design: projects/breakouts/msop10_tsop14/msop10_tsop14
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/projects/breakouts/msop10_tsop14/msop10_tsop14.kicad_pcb
+  sha256: 2d5f7f4bbee2d99b24ae64a355ddd107b9175b8597d5333acda8bae1905498e1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/projects/breakouts/msop10_tsop14/msop10_tsop14.sch
+  sha256: 840306220885d9e80c1b1f7eb35304abf1da723c35809ec853bfb3ab2a7eb5ee
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/projects/breakouts/msop10_tsop14/msop10_tsop14.pro
+  sha256: fa852bc731d44615a7085850546b55d9712729110eae5727568ba3a35338cd98
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/README.md
+  sha256: 77e61c95746f1f6d725b1e8d6fbd8ea54514dc10b588bd3a25b0f37634acd399
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: a447431aa8ff
+  cache_sha256: 313dda76fb6a388550a97b7d1f4e00ea1900eed42fe5c59f67ba8fd334f3e830
+  evidence_sha256: 984adc01e93c2911189c4b4f183b8c0e66e253bb829bf6884265c942029fbc89
+  nets: 14
+  connectivity: 9be2101ef8e1cadea6db7bae590e07bfabb370742f6f255dfddf01109aa04637
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 2

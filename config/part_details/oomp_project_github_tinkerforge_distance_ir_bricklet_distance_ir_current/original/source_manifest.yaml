@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/distance-ir-bricklet.git
+upstream_commit: e53a4dbb80a98269d84993eb517e515adb1c2318
+upstream_ref: e53a4dbb80a98269d84993eb517e515adb1c2318
+upstream_design: hardware/distance-ir
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/distance-ir-bricklet/e53a4dbb80a98269d84993eb517e515adb1c2318/hardware/distance-ir.kicad_pcb
+  sha256: 59e3a4538ce8faf6122393411776eec986ebcc100b8be709bc8392b56f847aaa
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/distance-ir-bricklet/e53a4dbb80a98269d84993eb517e515adb1c2318/hardware/distance-ir.sch
+  sha256: 4d77829b780fb57feb415012b3ca3af551169d459b571b31f6b536034b7c1bf5
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/distance-ir-bricklet/e53a4dbb80a98269d84993eb517e515adb1c2318/hardware/distance-ir.pro
+  sha256: 9bf8bd81867726b9a4fba8379f1521b6838ef0afd9e6d3f62ca5f22b463e0ee9
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/distance-ir-bricklet/e53a4dbb80a98269d84993eb517e515adb1c2318/README.rst
+  sha256: 6362d982111a0beaaea2b334e4806da26bd08cfba8fffe35415cd70a28fffec2
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/distance-ir-bricklet/e53a4dbb80a98269d84993eb517e515adb1c2318/hardware/LICENSE.txt
+  sha256: 2e134ea4e7ea0f1f5e735b3341e9f25a2b1bf0ec827837887cb2fecb1f4a14e3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 9803c2ab3f42
+  cache_sha256: aa7cc3f0ea6e7bb3edbf69af0f50ef11fe07a3c23d7d99cce3fcd4be0cf4b824
+  evidence_sha256: 9c799d8d468d40c9c58785eade075f51ec84696104335ad3fda31caf52f32114
+  nets: 8
+  connectivity: d35fcb198b1a9b9f2b13ff480f95e429d0830e41566c3c984d46421b4d5633cd
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2

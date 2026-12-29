@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/wangyeee/OpenHardware.git
+upstream_commit: 4e725d69d7705a40a0cc4b638c63e90efd8188ed
+upstream_ref: 4e725d69d7705a40a0cc4b638c63e90efd8188ed
+upstream_design: OscillatorBreakout/MultiOsc
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/OscillatorBreakout/MultiOsc.kicad_pcb
+  sha256: 9c4de6e473b8d08170803ed2b9d161d0ff65955f9f9ebd22f52c9c96056eddec
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/OscillatorBreakout/MultiOsc.sch
+  sha256: cdcef3f0f6aab2f70e1ff66d0fda57ff5ee5d480ff54b37b8964841f2ef5b2a2
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/OscillatorBreakout/MultiOsc.pro
+  sha256: c14fb0c1498029ab62af99e7b86b1289405ce793b42cc1103241d5282991bbcd
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/OscillatorBreakout/MultiOsc-cache.lib
+  sha256: 0e00cc991168988437dcbffe5eca200bed321c52aef0bed743843b7b0429587d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/LICENSE
+  sha256: 1825f2a8642a74b7f23e6fc5a53aa8f60fb5a065c3129bb83567da12068b90b6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/OscillatorBreakout/README.md
+  sha256: 841da9bfaa2ad8b3ce4a5af2292d1b0d6de7dd4ff623d3249bdbb4441f7892b2
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/README.md
+  sha256: 503683657e87851447b8495e3a58ea6aeab94d365cc9a7352f10d1c7d05f3d60
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

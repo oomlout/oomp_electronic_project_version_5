@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/samuelclay/grove.git
+upstream_commit: cd21ed901ddd42cbbd8508019c9c1c1001723601
+upstream_ref: cd21ed901ddd42cbbd8508019c9c1c1001723601
+upstream_design: sensor board/grove-sensor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/samuelclay/grove/cd21ed901ddd42cbbd8508019c9c1c1001723601/sensor%20board/grove-sensor.kicad_pcb
+  sha256: 32048c4153afb4a3d49873c853ea9c89e11d77a4732ab60797cacdffab9fd3b6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/samuelclay/grove/cd21ed901ddd42cbbd8508019c9c1c1001723601/sensor%20board/grove-sensor.sch
+  sha256: cff554074fd5ec3ef8b98e7c879eac1399f10a3d1282ef7e59be244e7e34fc07
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/samuelclay/grove/cd21ed901ddd42cbbd8508019c9c1c1001723601/sensor%20board/grove-sensor.pro
+  sha256: 984b1b3e121d67a8df9924fbdf102c9a1a991350c093e07b3e399d43b15c9db4
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/samuelclay/grove/cd21ed901ddd42cbbd8508019c9c1c1001723601/sensor%20board/grove-sensor-cache.lib
+  sha256: 4cc47ef50e7eac1268cbf3cde52b6a186300020c8549fb261e81b8399185e347
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/samuelclay/grove/cd21ed901ddd42cbbd8508019c9c1c1001723601/README.md
+  sha256: 4c78c7ddd99585a149e78803697272f7f6b088c84608a0a6c2e96eeb682919ac
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/samuelclay/grove/cd21ed901ddd42cbbd8508019c9c1c1001723601/sensor%20board/README.md
+  sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

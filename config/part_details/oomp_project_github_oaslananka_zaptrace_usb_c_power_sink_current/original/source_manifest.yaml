@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/oaslananka/zaptrace.git
+upstream_commit: fbbf37fb524970780735e9b534c71a5d3bc45520
+upstream_ref: fbbf37fb524970780735e9b534c71a5d3bc45520
+upstream_design: benchmarks/usb_c_power_sink/golden/usb_c_power_sink
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/oaslananka/zaptrace/fbbf37fb524970780735e9b534c71a5d3bc45520/benchmarks/usb_c_power_sink/golden/usb_c_power_sink.kicad_pcb
+  sha256: 71409298a55e627f0da987a0cb55c9f965f839531b6ed8d2a2757e93f3c98a1e
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/oaslananka/zaptrace/fbbf37fb524970780735e9b534c71a5d3bc45520/benchmarks/usb_c_power_sink/golden/usb_c_power_sink.kicad_sch
+  sha256: 38370cac0514543d5ad0242096f085beaa421cd7acc71b6eab4a612183cae284
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/oaslananka/zaptrace/fbbf37fb524970780735e9b534c71a5d3bc45520/benchmarks/usb_c_power_sink/golden/usb_c_power_sink.kicad_pro
+  sha256: bd46921f1395779a93cb5c497820f2017e36a8fba7e4f37ebfbc3c8762c7eb39
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/oaslananka/zaptrace/fbbf37fb524970780735e9b534c71a5d3bc45520/LICENSE
+  sha256: 0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/oaslananka/zaptrace/fbbf37fb524970780735e9b534c71a5d3bc45520/README.md
+  sha256: b21a31462c78f79f40b7f65b77f0dc00e1de91c37cd4ec3fe11f2f6b63e1a14c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

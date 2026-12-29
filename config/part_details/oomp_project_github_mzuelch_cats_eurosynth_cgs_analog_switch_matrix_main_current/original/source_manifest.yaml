@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/mzuelch/CATs-Eurosynth.git
+upstream_commit: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_ref: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_design: Modules/CGS/Analog Switch Matrix/Electronics/Main/CGS Analog Switch Matrix Main
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/CGS/Analog%20Switch%20Matrix/Electronics/Main/CGS%20Analog%20Switch%20Matrix%20Main.kicad_pcb
+  sha256: c9b288af556c886f34d939a46d0305aad4f42c986179a41d6cd916a72b82eaa2
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/CGS/Analog%20Switch%20Matrix/Electronics/Main/CGS%20Analog%20Switch%20Matrix%20Main.sch
+  sha256: a96eb4f8ba5e560f2ce84b2ec21999a2b868bd307f24e2823c5a0f7da600e0dc
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/CGS/Analog%20Switch%20Matrix/Electronics/Main/CGS%20Analog%20Switch%20Matrix%20Main.pro
+  sha256: 70352ff3bf35decab006f2bf1ac71302710160d698781db1628956982c107341
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/LICENSE
+  sha256: b6423d43d0826c618f840bf7a028a7badc87d7ccf7b61e791a1abedb00f52946
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/README.md
+  sha256: cba074ba507f311e3599a046acf9089dae46aa41f554d3ece8a1526c1838457c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 5d0844a527b4
+  cache_sha256: 36ce0c7188c3e8bc8d75b5b70409154b9f9d3607e99512a5f76b27031b9577d7
+  evidence_sha256: a9c606c8bab61d0996ee4c18e837564ddb20fcfa36dd088029db645cfff8533e
+  nets: 52
+  connectivity: 235ad407291e5c87f37f26b654acf8de22c34a58821f6ec66a7da764882466fc
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

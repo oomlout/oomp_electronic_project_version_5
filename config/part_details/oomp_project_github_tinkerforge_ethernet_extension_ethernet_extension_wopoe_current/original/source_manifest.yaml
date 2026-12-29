@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/ethernet-extension.git
+upstream_commit: 6651277c5036f079312e634bb189dbc95c4b5e0b
+upstream_ref: 6651277c5036f079312e634bb189dbc95c4b5e0b
+upstream_design: hardware/wo_poe/ethernet-extension-wopoe
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/ethernet-extension/6651277c5036f079312e634bb189dbc95c4b5e0b/hardware/wo_poe/ethernet-extension-wopoe.kicad_pcb
+  sha256: 4c9215b12fb3c932828815ac21e1c926f28312017ecd79880d061b051edcb7b6
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/ethernet-extension/6651277c5036f079312e634bb189dbc95c4b5e0b/hardware/wo_poe/ethernet-extension-wopoe.kicad_sch
+  sha256: 3224cde49e3f303572d214f84570dd120229222edf90da2f55436e70b22450ea
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/ethernet-extension/6651277c5036f079312e634bb189dbc95c4b5e0b/hardware/wo_poe/ethernet-extension-wopoe.kicad_pro
+  sha256: 45fb0579ceebbd95468d167222e83eab1b3af7e249c290f1d45867020ad5b31b
+- path: stack.kicad_sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/ethernet-extension/6651277c5036f079312e634bb189dbc95c4b5e0b/hardware/wo_poe/stack.kicad_sch
+  sha256: 8519f59edbe163ef3dec524a9f992abe23757ca54a1a57c188f3aafd313f65ba
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/ethernet-extension/6651277c5036f079312e634bb189dbc95c4b5e0b/README.rst
+  sha256: 0cd2b9727bb3055f79924d7243b9a536b1e2f9bf210a43404f08bd8c7c7279b9
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

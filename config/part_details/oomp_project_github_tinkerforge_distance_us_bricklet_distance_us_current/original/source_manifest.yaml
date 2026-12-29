@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/distance-us-bricklet.git
+upstream_commit: 254782f0e3881b4002be9501915381088ef3e347
+upstream_ref: 254782f0e3881b4002be9501915381088ef3e347
+upstream_design: hardware/distance_us
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/distance-us-bricklet/254782f0e3881b4002be9501915381088ef3e347/hardware/distance_us.kicad_pcb
+  sha256: 10cb25f6beb4ea25e317e2418744c584e1a7d21cab526bd78012e1964c83c874
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/distance-us-bricklet/254782f0e3881b4002be9501915381088ef3e347/hardware/distance_us.sch
+  sha256: 3f937431c841877a40c01a22a1095e7d3936f6aae07b9e12951ccd5a6833fee1
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/distance-us-bricklet/254782f0e3881b4002be9501915381088ef3e347/hardware/distance_us.pro
+  sha256: 8ce91e72fdca361dcf52fe21587d979bccd4ab91a78bcfb15afd97bc56f3e3fc
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/distance-us-bricklet/254782f0e3881b4002be9501915381088ef3e347/README.rst
+  sha256: 3b16debe8be768e73a22d315762c986d3ff089e690663c3336def4261b5b1c63
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/distance-us-bricklet/254782f0e3881b4002be9501915381088ef3e347/hardware/LICENSE.txt
+  sha256: 5c210fca6690ad95221b071dd15d6432648a691dc98f7e3b7485d48951517e43
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 3a6c16237b3e
+  cache_sha256: 54833b2112d7a650c75d7e33d209bc5d9b095abc32abcfbb6a781bd01d4a601d
+  evidence_sha256: 89641bdb33457bb302faa0c3788882e05d8dc14005ff57b85a1128850fc84f0e
+  nets: 15
+  connectivity: 71ae67f370f90df6841afa8ce1a5af80c781f5f4f797656864e2f31f9fdd5a6d
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2

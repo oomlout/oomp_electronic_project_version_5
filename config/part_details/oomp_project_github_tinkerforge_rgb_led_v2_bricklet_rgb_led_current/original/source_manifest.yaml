@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/rgb-led-v2-bricklet.git
+upstream_commit: a17c906bde06a466f83f09d71606b534935ce9b6
+upstream_ref: a17c906bde06a466f83f09d71606b534935ce9b6
+upstream_design: hardware/rgb-led-v2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-v2-bricklet/a17c906bde06a466f83f09d71606b534935ce9b6/hardware/rgb-led-v2.kicad_pcb
+  sha256: 84024cdbfa2260de852e49cb63eede56fc95e6d07194fa752455aeba0d1ee719
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-v2-bricklet/a17c906bde06a466f83f09d71606b534935ce9b6/hardware/rgb-led-v2.kicad_sch
+  sha256: e075565cbea9a3295b751bca3e2663a877375070919b04b4c10a106af5c839fa
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-v2-bricklet/a17c906bde06a466f83f09d71606b534935ce9b6/hardware/rgb-led-v2.kicad_pro
+  sha256: cc4dbedbbbdcb83b3cb496dac575ce10a9678d173b3024500c06232f5babda4b
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-v2-bricklet/a17c906bde06a466f83f09d71606b534935ce9b6/hardware/sym-lib-table
+  sha256: 6949873d296e0253f75169f13176f965b5c78315033edd9c4d775ef8c6007288
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-v2-bricklet/a17c906bde06a466f83f09d71606b534935ce9b6/README.rst
+  sha256: c1ecf4b7595d8021e05018a7a5a0c34422bca6f9274ed8c902d5d128911708fe
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-v2-bricklet/a17c906bde06a466f83f09d71606b534935ce9b6/hardware/LICENSE.txt
+  sha256: f72a09a22240f54684d98e15b7daf6c848b764405f7281ea9d0b327c4c4807cc
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/sym-lib-table
+  footprints: 26
+  symbols: 31
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

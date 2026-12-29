@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/tom-biskupic/LabPSU.git
+upstream_commit: 668298b7c3f3614316c86f4c32ee369d7e9978a1
+upstream_ref: 668298b7c3f3614316c86f4c32ee369d7e9978a1
+upstream_design: KiCAD/PiPower/PiPower
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tom-biskupic/LabPSU/668298b7c3f3614316c86f4c32ee369d7e9978a1/KiCAD/PiPower/PiPower.kicad_pcb
+  sha256: 1d2730e678314f000502bad8f6f223f1debf329cbd5383cde7068cea2be5f5ca
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tom-biskupic/LabPSU/668298b7c3f3614316c86f4c32ee369d7e9978a1/KiCAD/PiPower/PiPower.sch
+  sha256: c7df764ef9cbe33c050a4b85c87ae62b4006d4b4a47dd6462aaffaf642fe7dae
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tom-biskupic/LabPSU/668298b7c3f3614316c86f4c32ee369d7e9978a1/KiCAD/PiPower/PiPower.pro
+  sha256: 740fb5881470a6b9cd9ecbfc969ed2f423af141115dd1ddf636b4512c6e545bd
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tom-biskupic/LabPSU/668298b7c3f3614316c86f4c32ee369d7e9978a1/KiCAD/PiPower/PiPower-cache.lib
+  sha256: 5a440703e7540a5b86feb6bdf106604235fcff4a51c91499fbe47457c079c186
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/tom-biskupic/LabPSU/668298b7c3f3614316c86f4c32ee369d7e9978a1/README.md
+  sha256: b6d981a467f90c10b6686507d000b41b86bc0d236a0041fec2d2d4dda14ba050
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

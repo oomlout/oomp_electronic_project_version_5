@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/industrial-dual-0-20ma-bricklet.git
+upstream_commit: 049035ebac1e321e9f21ffebe9cdd82301dfbca4
+upstream_ref: 049035ebac1e321e9f21ffebe9cdd82301dfbca4
+upstream_design: hardware/industrial-dual-0-20ma
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/industrial-dual-0-20ma-bricklet/049035ebac1e321e9f21ffebe9cdd82301dfbca4/hardware/industrial-dual-0-20ma.kicad_pcb
+  sha256: 7ff32db9c4aa88190c1746325c72da54f8805cc66d8f1cee332b1789caba76d1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/industrial-dual-0-20ma-bricklet/049035ebac1e321e9f21ffebe9cdd82301dfbca4/hardware/industrial-dual-0-20ma.sch
+  sha256: 7dda6174628c3c7d7a364860eaa78ee96ea23f1141534bddb3bec6018d858a83
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/industrial-dual-0-20ma-bricklet/049035ebac1e321e9f21ffebe9cdd82301dfbca4/hardware/industrial-dual-0-20ma.pro
+  sha256: 18fea9b4cf2fdf07edb7d4fad339dcde0f46254a70c1d3e2620a1e6d9f945813
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/industrial-dual-0-20ma-bricklet/049035ebac1e321e9f21ffebe9cdd82301dfbca4/README.rst
+  sha256: cecf1dea95f5756814d3e988ee93dbccdda41bf3bc2fa7533adbf34d5e98074c
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/industrial-dual-0-20ma-bricklet/049035ebac1e321e9f21ffebe9cdd82301dfbca4/hardware/LICENSE.txt
+  sha256: 5c210fca6690ad95221b071dd15d6432648a691dc98f7e3b7485d48951517e43
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 48da8e83354c
+  cache_sha256: 52b705bf585d7d1a0ffa2fc7f94250299d5a92373f3acb3f77cce9448a697120
+  evidence_sha256: d58cf0f4792b464e106900b64ce60321394941860125c9dddfdb7bdea885d7da
+  nets: 18
+  connectivity: 7be8a3d51c3cda93c83c1edc0e90042d68a515a9221698327981e12ac95d0c0b
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2

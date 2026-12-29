@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/svenjust/room-ventilation-system.git
+upstream_commit: 272eced89249711c4543659f10a7b16d46c4e91c
+upstream_ref: 272eced89249711c4543659f10a7b16d46c4e91c
+upstream_design: hardware/P300_Arduino_IF/P300_Arduino_IF
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/svenjust/room-ventilation-system/272eced89249711c4543659f10a7b16d46c4e91c/hardware/P300_Arduino_IF/P300_Arduino_IF.kicad_pcb
+  sha256: 62f229d668af6f7b313ed6029e282d10acc01c1ff65b08d277380c71f3f38179
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/svenjust/room-ventilation-system/272eced89249711c4543659f10a7b16d46c4e91c/hardware/P300_Arduino_IF/P300_Arduino_IF.sch
+  sha256: bbbc5f1cb21e091b929d2cb1819a20cb1e3d4e99fbdbbc9d4ca57f8a605af838
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/svenjust/room-ventilation-system/272eced89249711c4543659f10a7b16d46c4e91c/hardware/P300_Arduino_IF/P300_Arduino_IF.pro
+  sha256: 7f69849ada8e74db8e0933d79f9d370e1d492e51b8b8651f6c8a803f8096c22f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/svenjust/room-ventilation-system/272eced89249711c4543659f10a7b16d46c4e91c/hardware/P300_Arduino_IF/P300_Arduino_IF-cache.lib
+  sha256: 0cfe5787698e89e9493ec6e0359df07390aee12a47893a538bcf9ff45b53f86a
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/svenjust/room-ventilation-system/272eced89249711c4543659f10a7b16d46c4e91c/LICENSE
+  sha256: 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+- path: upstream/2-README.MD
+  source_url: https://raw.githubusercontent.com/svenjust/room-ventilation-system/272eced89249711c4543659f10a7b16d46c4e91c/README.MD
+  sha256: e34017ac48d6b441ce3e2db8014b3d9f791cf7954850f25e143b6b92a09adb90
+- path: upstream/3-LICENSE
+  source_url: https://raw.githubusercontent.com/svenjust/room-ventilation-system/272eced89249711c4543659f10a7b16d46c4e91c/hardware/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/svenjust/room-ventilation-system/272eced89249711c4543659f10a7b16d46c4e91c/hardware/README.md
+  sha256: 67de45a1ccee838ea4410ce50e961f79c8e0aa33dcb6784687a78ab38b77593b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

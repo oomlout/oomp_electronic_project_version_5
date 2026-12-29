@@ -1,0 +1,711 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: tinkerforge
+taxonomy_5: evse_bricklet
+project_github_user: tinkerforge
+project_github_repository: evse-bricklet
+project_github_url: https://github.com/Tinkerforge/evse-bricklet
+project_git_url: https://github.com/Tinkerforge/evse-bricklet.git
+project_git_ref: 2a1821a50ecf8b991814e3274793a310c59fa31c
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware/cover
+project_file_basename: cover
+project_file_path: hardware/cover/cover
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: cover
+taxonomy_7: current
+project_board: cover
+project_board_name: cover
+project_board_url: https://github.com/Tinkerforge/evse-bricklet/blob/2a1821a50ecf8b991814e3274793a310c59fa31c/hardware/cover/cover.kicad_pcb
+project_legacy_kicad_sources:
+- hardware/cover/cover.pro
+- hardware/cover/cover.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-README.rst
+  - upstream/2-LICENSE.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: fa7abe61a09a
+  batch: 85
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 2a1821a50ecf8b991814e3274793a310c59fa31c
+  files:
+    working.kicad_pcb: e3c983858957fb3b9186fc74e5ddff373f9ca29bf3054a4deeb9b83159af7a61
+    working.sch: dfe5930d96f61c84196747c085f017c7374aecc4c05a96ae7d7ba3645039bef1
+  restriction_flags:
+  - upstream/2-LICENSE.txt
+  notices: 2
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f276e8ff25136541807dc1e65f2b0af5849235bd503c5637d1824c5f466c6814
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c08092f9e4f807338099e042cccb8e87263f4015a68728c9e8de80d4dfa1d966
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SW101
+    value: OS103011MS8QP1
+    footprint: kicad-libraries:OS103011MS8QP1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW102
+    value: OS103011MS8QP1
+    footprint: kicad-libraries:OS103011MS8QP1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P101
+    value: CONN_02X03
+    footprint: kicad-libraries:Pin_Header_Straight_Female_2x03_127
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 34.5
+  height: 41.0
+  thickness: 1.6
+  origin:
+  - 139.0
+  - 68.15
+  outline:
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 34.5
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 1.0
+    - - 0.0034
+      - 0.9174
+    - - 0.0136
+      - 0.8354
+    - - 0.0306
+      - 0.7545
+    - - 0.0542
+      - 0.6753
+    - - 0.0842
+      - 0.5983
+    - - 0.1205
+      - 0.5241
+    - - 0.1628
+      - 0.4531
+    - - 0.2109
+      - 0.3858
+    - - 0.2643
+      - 0.3227
+    - - 0.3227
+      - 0.2643
+    - - 0.3858
+      - 0.2109
+    - - 0.4531
+      - 0.1628
+    - - 0.5241
+      - 0.1205
+    - - 0.5983
+      - 0.0842
+    - - 0.6753
+      - 0.0542
+    - - 0.7545
+      - 0.0306
+    - - 0.8354
+      - 0.0136
+    - - 0.9174
+      - 0.0034
+    - - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  - - - 1.0
+      - 35.5
+    - - 1.0
+      - 35.5
+    - - 0.9174
+      - 35.4966
+    - - 0.8354
+      - 35.4864
+    - - 0.7545
+      - 35.4694
+    - - 0.6753
+      - 35.4458
+    - - 0.5983
+      - 35.4158
+    - - 0.5241
+      - 35.3795
+    - - 0.4531
+      - 35.3372
+    - - 0.3858
+      - 35.2891
+    - - 0.3227
+      - 35.2357
+    - - 0.2643
+      - 35.1773
+    - - 0.2109
+      - 35.1142
+    - - 0.1628
+      - 35.0469
+    - - 0.1205
+      - 34.9759
+    - - 0.0842
+      - 34.9017
+    - - 0.0542
+      - 34.8247
+    - - 0.0306
+      - 34.7455
+    - - 0.0136
+      - 34.6646
+    - - 0.0034
+      - 34.5826
+    - - 0.0
+      - 34.5
+    - - 0.0
+      - 34.5
+  - - - 1.0
+      - 35.5
+    - - 12.5
+      - 35.5
+  - - - 12.5
+      - 35.5
+    - - 12.5
+      - 35.5
+    - - 12.5826
+      - 35.5034
+    - - 12.6646
+      - 35.5136
+    - - 12.7455
+      - 35.5306
+    - - 12.8247
+      - 35.5542
+    - - 12.9017
+      - 35.5842
+    - - 12.9759
+      - 35.6205
+    - - 13.0469
+      - 35.6628
+    - - 13.1142
+      - 35.7109
+    - - 13.1773
+      - 35.7643
+    - - 13.2357
+      - 35.8227
+    - - 13.2891
+      - 35.8858
+    - - 13.3372
+      - 35.9531
+    - - 13.3795
+      - 36.0241
+    - - 13.4158
+      - 36.0983
+    - - 13.4458
+      - 36.1753
+    - - 13.4694
+      - 36.2545
+    - - 13.4864
+      - 36.3354
+    - - 13.4966
+      - 36.4174
+    - - 13.5
+      - 36.5
+    - - 13.5
+      - 36.5
+  - - - 13.5
+      - 36.5
+    - - 13.5
+      - 40.0
+  - - - 14.5
+      - 41.0
+    - - 14.5
+      - 41.0
+    - - 14.4174
+      - 40.9966
+    - - 14.3354
+      - 40.9864
+    - - 14.2545
+      - 40.9694
+    - - 14.1753
+      - 40.9458
+    - - 14.0983
+      - 40.9158
+    - - 14.0241
+      - 40.8795
+    - - 13.9531
+      - 40.8372
+    - - 13.8858
+      - 40.7891
+    - - 13.8227
+      - 40.7357
+    - - 13.7643
+      - 40.6773
+    - - 13.7109
+      - 40.6142
+    - - 13.6628
+      - 40.5469
+    - - 13.6205
+      - 40.4759
+    - - 13.5842
+      - 40.4017
+    - - 13.5542
+      - 40.3247
+    - - 13.5306
+      - 40.2455
+    - - 13.5136
+      - 40.1646
+    - - 13.5034
+      - 40.0826
+    - - 13.5
+      - 40.0
+    - - 13.5
+      - 40.0
+  - - - 14.5
+      - 41.0
+    - - 33.5
+      - 41.0
+  - - - 23.9
+      - 12.3355
+    - - 23.8973
+      - 12.4016
+    - - 23.8891
+      - 12.4672
+    - - 23.8755
+      - 12.5319
+    - - 23.8567
+      - 12.5953
+    - - 23.8326
+      - 12.6568
+    - - 23.8036
+      - 12.7163
+    - - 23.7697
+      - 12.7731
+    - - 23.7313
+      - 12.8269
+    - - 23.6886
+      - 12.8773
+    - - 23.6418
+      - 12.9241
+    - - 23.5914
+      - 12.9668
+    - - 23.5376
+      - 13.0052
+    - - 23.4808
+      - 13.0391
+    - - 23.4214
+      - 13.0681
+    - - 23.3598
+      - 13.0921
+    - - 23.2964
+      - 13.111
+    - - 23.2317
+      - 13.1246
+    - - 23.1661
+      - 13.1328
+    - - 23.1
+      - 13.1355
+    - - 23.1
+      - 13.1355
+    - - 23.0339
+      - 13.1328
+    - - 22.9683
+      - 13.1246
+    - - 22.9036
+      - 13.111
+    - - 22.8402
+      - 13.0921
+    - - 22.7786
+      - 13.0681
+    - - 22.7192
+      - 13.0391
+    - - 22.6624
+      - 13.0052
+    - - 22.6086
+      - 12.9668
+    - - 22.5582
+      - 12.9241
+    - - 22.5114
+      - 12.8773
+    - - 22.4687
+      - 12.8269
+    - - 22.4303
+      - 12.7731
+    - - 22.3964
+      - 12.7163
+    - - 22.3674
+      - 12.6568
+    - - 22.3433
+      - 12.5953
+    - - 22.3245
+      - 12.5319
+    - - 22.3109
+      - 12.4672
+    - - 22.3027
+      - 12.4016
+    - - 22.3
+      - 12.3355
+    - - 22.3
+      - 12.3355
+    - - 22.3027
+      - 12.2694
+    - - 22.3109
+      - 12.2038
+    - - 22.3245
+      - 12.1391
+    - - 22.3433
+      - 12.0757
+    - - 22.3674
+      - 12.0141
+    - - 22.3964
+      - 11.9547
+    - - 22.4303
+      - 11.8979
+    - - 22.4687
+      - 11.8441
+    - - 22.5114
+      - 11.7937
+    - - 22.5582
+      - 11.7469
+    - - 22.6086
+      - 11.7042
+    - - 22.6624
+      - 11.6658
+    - - 22.7192
+      - 11.6319
+    - - 22.7786
+      - 11.6029
+    - - 22.8402
+      - 11.5788
+    - - 22.9036
+      - 11.56
+    - - 22.9683
+      - 11.5464
+    - - 23.0339
+      - 11.5382
+    - - 23.1
+      - 11.5355
+    - - 23.1
+      - 11.5355
+    - - 23.1661
+      - 11.5382
+    - - 23.2317
+      - 11.5464
+    - - 23.2964
+      - 11.56
+    - - 23.3598
+      - 11.5788
+    - - 23.4214
+      - 11.6029
+    - - 23.4808
+      - 11.6319
+    - - 23.5376
+      - 11.6658
+    - - 23.5914
+      - 11.7042
+    - - 23.6418
+      - 11.7469
+    - - 23.6886
+      - 11.7937
+    - - 23.7313
+      - 11.8441
+    - - 23.7697
+      - 11.8979
+    - - 23.8036
+      - 11.9547
+    - - 23.8326
+      - 12.0141
+    - - 23.8567
+      - 12.0757
+    - - 23.8755
+      - 12.1391
+    - - 23.8891
+      - 12.2038
+    - - 23.8973
+      - 12.2694
+    - - 23.9
+      - 12.3355
+  - - - 26.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  - - - 26.0
+      - 0.0
+    - - 26.0
+      - 0.0
+    - - 26.0826
+      - 0.0034
+    - - 26.1646
+      - 0.0136
+    - - 26.2455
+      - 0.0306
+    - - 26.3247
+      - 0.0542
+    - - 26.4017
+      - 0.0842
+    - - 26.4759
+      - 0.1205
+    - - 26.5469
+      - 0.1628
+    - - 26.6142
+      - 0.2109
+    - - 26.6773
+      - 0.2643
+    - - 26.7357
+      - 0.3227
+    - - 26.7891
+      - 0.3858
+    - - 26.8372
+      - 0.4531
+    - - 26.8795
+      - 0.5241
+    - - 26.9158
+      - 0.5983
+    - - 26.9458
+      - 0.6753
+    - - 26.9694
+      - 0.7545
+    - - 26.9864
+      - 0.8354
+    - - 26.9966
+      - 0.9174
+    - - 27.0
+      - 1.0
+    - - 27.0
+      - 1.0
+  - - - 27.0
+      - 13.0
+    - - 27.0
+      - 1.0
+  - - - 28.0
+      - 14.0
+    - - 28.0
+      - 14.0
+    - - 27.9174
+      - 13.9966
+    - - 27.8354
+      - 13.9864
+    - - 27.7545
+      - 13.9694
+    - - 27.6753
+      - 13.9458
+    - - 27.5983
+      - 13.9158
+    - - 27.5241
+      - 13.8795
+    - - 27.4531
+      - 13.8372
+    - - 27.3858
+      - 13.7891
+    - - 27.3227
+      - 13.7357
+    - - 27.2643
+      - 13.6773
+    - - 27.2109
+      - 13.6142
+    - - 27.1628
+      - 13.5469
+    - - 27.1205
+      - 13.4759
+    - - 27.0842
+      - 13.4017
+    - - 27.0542
+      - 13.3247
+    - - 27.0306
+      - 13.2455
+    - - 27.0136
+      - 13.1646
+    - - 27.0034
+      - 13.0826
+    - - 27.0
+      - 13.0
+    - - 27.0
+      - 13.0
+  - - - 33.5
+      - 14.0
+    - - 28.0
+      - 14.0
+  - - - 33.5
+      - 14.0
+    - - 33.5
+      - 14.0
+    - - 33.5826
+      - 14.0034
+    - - 33.6646
+      - 14.0136
+    - - 33.7455
+      - 14.0306
+    - - 33.8247
+      - 14.0542
+    - - 33.9017
+      - 14.0842
+    - - 33.9759
+      - 14.1205
+    - - 34.0469
+      - 14.1628
+    - - 34.1142
+      - 14.2109
+    - - 34.1773
+      - 14.2643
+    - - 34.2357
+      - 14.3227
+    - - 34.2891
+      - 14.3858
+    - - 34.3372
+      - 14.4531
+    - - 34.3795
+      - 14.5241
+    - - 34.4158
+      - 14.5983
+    - - 34.4458
+      - 14.6753
+    - - 34.4694
+      - 14.7545
+    - - 34.4864
+      - 14.8354
+    - - 34.4966
+      - 14.9174
+    - - 34.5
+      - 15.0
+    - - 34.5
+      - 15.0
+  - - - 34.5
+      - 40.0
+    - - 34.5
+      - 40.0
+    - - 34.4966
+      - 40.0826
+    - - 34.4864
+      - 40.1646
+    - - 34.4694
+      - 40.2455
+    - - 34.4458
+      - 40.3247
+    - - 34.4158
+      - 40.4017
+    - - 34.3795
+      - 40.4759
+    - - 34.3372
+      - 40.5469
+    - - 34.2891
+      - 40.6142
+    - - 34.2357
+      - 40.6773
+    - - 34.1773
+      - 40.7357
+    - - 34.1142
+      - 40.7891
+    - - 34.0469
+      - 40.8372
+    - - 33.9759
+      - 40.8795
+    - - 33.9017
+      - 40.9158
+    - - 33.8247
+      - 40.9458
+    - - 33.7455
+      - 40.9694
+    - - 33.6646
+      - 40.9864
+    - - 33.5826
+      - 40.9966
+    - - 33.5
+      - 41.0
+    - - 33.5
+      - 41.0
+  - - - 34.5
+      - 40.0
+    - - 34.5
+      - 15.0
+  holes:
+  - reference: A101
+    role: locating
+    x: 3.5
+    y: 33.0
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: A103
+    role: locating
+    x: 3.5
+    y: 9.0
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  pins:
+  - reference: P101
+    pin: '1'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 23.13
+    y: 17.98
+  - reference: P101
+    pin: '2'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 23.13
+    y: 14.42
+  - reference: P101
+    pin: '3'
+    name: Net-(P101-Pad3)
+    net: Net-(P101-Pad3)
+    description: PCB net, function unverified
+    side: back
+    x: 24.4
+    y: 17.98
+  - reference: P101
+    pin: '4'
+    name: Net-(P101-Pad4)
+    net: Net-(P101-Pad4)
+    description: PCB net, function unverified
+    side: back
+    x: 24.4
+    y: 14.42
+  - reference: P101
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 25.67
+    y: 17.98
+  - reference: P101
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 25.67
+    y: 14.42
+# END generated CAD

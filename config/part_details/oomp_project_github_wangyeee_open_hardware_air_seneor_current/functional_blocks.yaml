@@ -1,0 +1,170 @@
+title: AirSeneor
+family: sensor_environmental_atmospheric_pressure
+pattern:
+- board_pattern
+- sensor
+- environmental
+- atmospheric_pressure
+note: The air sensor uses a barometer and a second pressure channel alongside four analogue inputs, CAN and UART.
+check: Verify the MS4525DO pressure range and port configuration. The sensor names alone do not establish calibration.
+nodes:
+- - controller/stm32
+  - STM32F072 controller
+  - - U6
+    - R3
+    - R4
+    - Y1
+    - C7
+    - C8
+    - C9
+    - C10
+    - C11
+    - C12
+    - C13
+    - R8
+    - R9
+    - D4
+    - D5
+  - The controller samples four analogue lines and communicates with pressure sensors over two buses.
+- - sensor/pressure
+  - MS5611 barometer
+  - - U2
+    - C4
+  - The SPI pressure sensor uses BARO_CS.
+- - sensor/pressure
+  - MS4525DO pressure channel
+  - - U4
+    - C5
+    - R1
+    - R2
+  - The second pressure sensor uses I2C1.
+- - analog/amplifier
+  - LMV324 analogue inputs
+  - - U3
+    - J1
+    - C6
+  - The four A0–A3 inputs reach the ADC through a quad op amp.
+- - communication/can
+  - TJA1050 CAN interface
+  - - U5
+    - J4
+    - R5
+    - D2
+    - D3
+    - C14
+  - The CAN transceiver connects to J4 alongside the input diode branch.
+- - connector/uart/header
+  - UART and supply
+  - - J3
+    - R6
+    - R7
+    - D1
+  - Two series resistors connect the data lines and D1 links the supply to +5V.
+- - connector/debug
+  - SWD port
+  - - J2
+  - The header exposes SWCLK, SWDIO and reset.
+- - power_supply/regulator
+  - SPX3819 regulator
+  - - U1
+    - C1
+    - C2
+    - C3
+  - U1 converts the 5 V rail to 3.3 V.
+edges:
+- - 0
+  - 1
+  - SPI
+  - SPI1_SCK
+  - SPI1_MOSI
+  - SPI1_MISO
+  - BARO_CS
+- - 0
+  - 2
+  - I²C
+  - I2C1_SDA
+  - I2C1_SCL
+- - 0
+  - 3
+  - ADC
+  - ADC1_IN0
+  - ADC1_IN1
+  - ADC1_IN2
+  - ADC1_IN3
+- - 0
+  - 4
+  - CAN
+  - CAN_RX
+  - CAN_TX
+- - 0
+  - 5
+  - UART
+  - U1TX
+  - U1RX
+- - 0
+  - 6
+  - Debug
+  - SWDIO
+  - SWCLK
+  - nRST
+- - 0
+  - 7
+  - Logic
+  - +3V3
+- - 4
+  - 7
+  - Supply
+  - +5V
+- - 5
+  - 7
+  - Supply
+  - +5V
+nested:
+  B1:
+  - module: clock
+    label: Crystal clock
+    refs:
+    - Y1
+    note: The 8 MHz crystal joins two processor pins.
+  - module: reset
+    label: Reset timing
+    refs:
+    - R3
+    - C13
+    note: The reset line is pulled up with a capacitor to ground.
+  - module: indicator
+    label: Status indicators
+    refs:
+    - R8
+    - R9
+    - D4
+    - D5
+    note: Green and blue LED branches have 680 Ω series resistors.
+  - module: bypass
+    label: Logic bypass
+    refs:
+    - C7
+    - C8
+    - C9
+    - C10
+    - C11
+    - C12
+    note: All six capacitors bridge +3V3 to ground.
+  B3:
+  - module: bias
+    label: Bus pull-ups
+    refs:
+    - R1
+    - R2
+    note: Two 4.7 kΩ resistors connect the signal lines to +3V3.
+  B5:
+  - module: termination
+    label: CAN termination
+    refs:
+    - R5
+    note: A 120 Ω resistor bridges CANH and CANL.
+  - module: protection
+    label: CAN line protection
+    refs:
+    - D2
+    note: The suppression device spans the pair and ground.

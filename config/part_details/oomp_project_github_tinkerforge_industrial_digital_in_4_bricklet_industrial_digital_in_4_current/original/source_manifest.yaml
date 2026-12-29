@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/industrial-digital-in-4-bricklet.git
+upstream_commit: 75f6c37bb14ddfca2e8b8508a5565bf1d4fa250d
+upstream_ref: 75f6c37bb14ddfca2e8b8508a5565bf1d4fa250d
+upstream_design: hardware/industrial-digital-in-4
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/industrial-digital-in-4-bricklet/75f6c37bb14ddfca2e8b8508a5565bf1d4fa250d/hardware/industrial-digital-in-4.kicad_pcb
+  sha256: 2cbf2385d6596337562d4a5ecd03ea9d2086b6fffeb70a20999537bf9ec66fda
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/industrial-digital-in-4-bricklet/75f6c37bb14ddfca2e8b8508a5565bf1d4fa250d/hardware/industrial-digital-in-4.sch
+  sha256: 1ef64494619420b84e8b7b327828fdcd09cc8b744a1a0f5bb6a37b8a71a75bcd
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/industrial-digital-in-4-bricklet/75f6c37bb14ddfca2e8b8508a5565bf1d4fa250d/hardware/industrial-digital-in-4.pro
+  sha256: 9c788de0d601f6c924030c49de2368de0d3f2d8d83fd2a8e3e89ed4c34160205
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/industrial-digital-in-4-bricklet/75f6c37bb14ddfca2e8b8508a5565bf1d4fa250d/README.rst
+  sha256: 015eacab0b466cfeb445d381b2dceae53357affefd95b18b0d77630f3b73bb26
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/industrial-digital-in-4-bricklet/75f6c37bb14ddfca2e8b8508a5565bf1d4fa250d/hardware/LICENSE.txt
+  sha256: 5f85cdc72f6c2655c1fecc6f3b68712c3f2d798e1029033551564a7cf5674b9d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 8b201db1718d
+  cache_sha256: c20ceeeab1f87a4afbe1fabb566533b9a038081030f0b10303b05024bb288578
+  evidence_sha256: e66398f350d64d6405fbb78276a52f2eeda5245600dd9c903547c7ada6fe38a6
+  nets: 21
+  connectivity: ebb2a18e387bfc3d87c5df361e7b624a951b228a5fbcb4b5b7d4435966b430e2
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2

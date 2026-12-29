@@ -1,0 +1,20 @@
+title: BulkyMIDI-32 Audio Switch FP1
+family: non_electrical_mechanical
+pattern:
+- board_pattern
+- non_electrical
+- mechanical
+note: The audio switch front plate provides four mounting connections to ground. The audio switching circuit is
+  on a separate assembly.
+check: Inspect the legacy footprint conversion and zone fill. A net assignment does not establish continuity through
+  mounting hardware.
+nodes:
+- - physical/mounting
+  - Grounded mounting positions
+  - - M1
+    - M2
+    - M3
+    - M4
+  - Each mounting pin is assigned to GND. The front plate has no active electrical parts.
+edges: []
+nested: {}

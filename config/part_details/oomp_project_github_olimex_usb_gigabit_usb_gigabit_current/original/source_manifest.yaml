@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/USB-GIGABIT.git
+upstream_commit: e30a671f84527391f9f351bd8a0563ab36cceb6f
+upstream_ref: e30a671f84527391f9f351bd8a0563ab36cceb6f
+upstream_design: HARDWARE/USB-GIGABIT-Rev.D/USB-GIGABIT_Rev_D
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-GIGABIT/e30a671f84527391f9f351bd8a0563ab36cceb6f/HARDWARE/USB-GIGABIT-Rev.D/USB-GIGABIT_Rev_D.kicad_pcb
+  sha256: 56387153c6ee0b96fa39837ccb6c182265a353729c5863ac3a292957949afcb4
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-GIGABIT/e30a671f84527391f9f351bd8a0563ab36cceb6f/HARDWARE/USB-GIGABIT-Rev.D/USB-GIGABIT_Rev_D.kicad_sch
+  sha256: 16118e033369d6487cefd4315469d03a2915fd6ac090fd97c005fb35894579c9
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-GIGABIT/e30a671f84527391f9f351bd8a0563ab36cceb6f/HARDWARE/USB-GIGABIT-Rev.D/USB-GIGABIT_Rev_D.kicad_pro
+  sha256: ab29f7bc7ea62d080e39ab35dfa6b03017b4280c7c657dc9938c70f1f39c454f
+- path: USB-GIGABIT_Rev_D-rescue.kicad_sym
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-GIGABIT/e30a671f84527391f9f351bd8a0563ab36cceb6f/HARDWARE/USB-GIGABIT-Rev.D/USB-GIGABIT_Rev_D-rescue.kicad_sym
+  sha256: 0ead402fa790b38496bb0071bc5766313f1038cef6bc709f912780b116948454
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-GIGABIT/e30a671f84527391f9f351bd8a0563ab36cceb6f/HARDWARE/USB-GIGABIT-Rev.D/fp-lib-table
+  sha256: 11215d8ac5af4329e8d46d0fde09f37b9aff82c11c6e53a6fa6b54bb623802a7
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-GIGABIT/e30a671f84527391f9f351bd8a0563ab36cceb6f/HARDWARE/USB-GIGABIT-Rev.D/sym-lib-table
+  sha256: 6db205c10a2ae380ef70a398bf2540ce6d5963c70f34ce5c029178e331fef37c
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-GIGABIT/e30a671f84527391f9f351bd8a0563ab36cceb6f/README.md
+  sha256: 024ad887b80e0b894317650d87c0728aaf0d110d86b4fd0d3309d62ab64caf06
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

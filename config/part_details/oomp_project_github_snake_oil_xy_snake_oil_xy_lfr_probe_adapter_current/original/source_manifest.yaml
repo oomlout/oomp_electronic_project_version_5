@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/SnakeOilXY/SnakeOilXY-LFR.git
+upstream_commit: c62f3b08db16149908f869c3e0944fa198097d9a
+upstream_ref: c62f3b08db16149908f869c3e0944fa198097d9a
+upstream_design: pcb/probe-adapter/probe-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/SnakeOilXY/SnakeOilXY-LFR/c62f3b08db16149908f869c3e0944fa198097d9a/pcb/probe-adapter/probe-adapter.kicad_pcb
+  sha256: 454ae21a6caed6208197d5ce05e5046aabeebb2742e4a03b7e9ab364271b259e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/SnakeOilXY/SnakeOilXY-LFR/c62f3b08db16149908f869c3e0944fa198097d9a/pcb/probe-adapter/probe-adapter.sch
+  sha256: 8f892c05a35a9d65e68a4e6ad55fe7bcd0289bcb9fbf27896b50802f98f2b4a9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/SnakeOilXY/SnakeOilXY-LFR/c62f3b08db16149908f869c3e0944fa198097d9a/pcb/probe-adapter/probe-adapter.pro
+  sha256: 405eee8421a102a2f09f4fdbdc32c711407b089b35a20d0906e3148f6b804de7
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/SnakeOilXY/SnakeOilXY-LFR/c62f3b08db16149908f869c3e0944fa198097d9a/pcb/probe-adapter/probe-adapter-cache.lib
+  sha256: 0936c067259dee797f55251a330fc0861e96f1e7038d7bd082d87a1ffcdeedd2
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/SnakeOilXY/SnakeOilXY-LFR/c62f3b08db16149908f869c3e0944fa198097d9a/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/SnakeOilXY/SnakeOilXY-LFR/c62f3b08db16149908f869c3e0944fa198097d9a/README.md
+  sha256: 5a8624368184a5345816ca5c643ef3ad155ab20663caad06389cfbe5de191f48
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

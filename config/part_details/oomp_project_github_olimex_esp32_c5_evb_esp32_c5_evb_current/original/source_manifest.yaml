@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/ESP32-C5-EVB.git
+upstream_commit: 60432de9b1d850da9bc7362a1e400b46761e897d
+upstream_ref: 60432de9b1d850da9bc7362a1e400b46761e897d
+upstream_design: HARDWARE/ESP32-C5-EVB-Rev.A/ESP32-C5-EVB_Rev_A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-C5-EVB/60432de9b1d850da9bc7362a1e400b46761e897d/HARDWARE/ESP32-C5-EVB-Rev.A/ESP32-C5-EVB_Rev_A.kicad_pcb
+  sha256: d8e1d16a5ee86987b62110f4e7e3b5e078a88dafbc3c8ca8a2e641190d8f1ab1
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-C5-EVB/60432de9b1d850da9bc7362a1e400b46761e897d/HARDWARE/ESP32-C5-EVB-Rev.A/ESP32-C5-EVB_Rev_A.kicad_sch
+  sha256: b05cd12d0544166360a1eb5e935ffdf12acbd199045d6192dba19f35020df25f
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-C5-EVB/60432de9b1d850da9bc7362a1e400b46761e897d/HARDWARE/ESP32-C5-EVB-Rev.A/ESP32-C5-EVB_Rev_A.kicad_pro
+  sha256: 7bbc3db06353ec9b3385f5f1e1e6f43b9b19d2461b75e1dbcf886ad143a7b662
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-C5-EVB/60432de9b1d850da9bc7362a1e400b46761e897d/LICENSE
+  sha256: 990a2a41919b0cd7e76e1a0d2e6368758b987cb5607c80b4987528dd57d039b8
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-C5-EVB/60432de9b1d850da9bc7362a1e400b46761e897d/README.md
+  sha256: 3d8f0e35fd6f698e2c3ae2c2151e413a281a23baad6ddc682d54ce65c035fe78
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

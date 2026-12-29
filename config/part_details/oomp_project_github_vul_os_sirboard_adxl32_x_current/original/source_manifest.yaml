@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Sensors/AnalogueSensors/ADXL32X/ADXL32X
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/AnalogueSensors/ADXL32X/ADXL32X.kicad_pcb
+  sha256: a93dd3eac5bb3a74816c29c9664d8a8fc725c2807f27e683e3d1bcde33dff4aa
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/AnalogueSensors/ADXL32X/ADXL32X.sch
+  sha256: 53738e4f44f36b914e616497c1ef6cbdb9503fa176e4513790cfcb61a3ad732e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/AnalogueSensors/ADXL32X/ADXL32X.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/AnalogueSensors/ADXL32X/ADXL32X-cache.lib
+  sha256: c1fa1a8443a383b88bd7eca1d560f6b769b41812041ca6f439c9e25897b3a79a
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/AnalogueSensors/README.md
+  sha256: 28122ea3d233cf99fd5ebb62d3b87c15bfabd7d6322c7fbaefe0c199e827a9a2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

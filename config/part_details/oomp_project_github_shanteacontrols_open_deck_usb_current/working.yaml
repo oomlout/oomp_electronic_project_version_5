@@ -1,0 +1,358 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: shanteacontrols
+taxonomy_5: open_deck
+project_github_user: shanteacontrols
+project_github_repository: OpenDeck
+project_github_url: https://github.com/shanteacontrols/OpenDeck
+project_git_url: https://github.com/shanteacontrols/OpenDeck.git
+project_git_ref: 4708651d53f77460529ac940f876c2de02a58dc1
+project_sparse_checkout: true
+project_version: current
+project_file_folder: sch/dubfocus/16t/USB
+project_file_basename: USB
+project_file_path: sch/dubfocus/16t/USB/USB
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: usb
+taxonomy_7: current
+project_board: usb
+project_board_name: USB
+project_board_url: https://github.com/shanteacontrols/OpenDeck/blob/4708651d53f77460529ac940f876c2de02a58dc1/sch/dubfocus/16t/USB/USB.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 5daf6ad36bcb
+  linked_cad: true
+  batch: 17
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4c03a28fc443dce756ff77bc4ffb5919a38c90d8290b8aedea7c43af59d3a09b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ffcd25c10ea6afc2d838366778e8bb96f4ce350aceb25acaaec87682b9e06273
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: USB_C_Receptacle_USB2.0_16P
+    footprint: Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7051x
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: D1
+    value: PRTR5V0U2X
+    footprint: Package_TO_SOT_SMD:SOT-143
+    side: back
+    status: matched
+    oomp_id: electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x
+    candidate: null
+  - reference: R2
+    value: 5.1k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_5100_ohm
+    candidate: null
+  - reference: CONN2
+    value: Conn_01x04
+    footprint: Igor:CONN_SM04B-SRSS-TB_JST
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 5.1k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_5100_ohm
+    candidate: null
+  - reference: FB1
+    value: FerriteBead
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 52.0
+  height: 12.6
+  thickness: 1.6
+  origin:
+  - 231.0
+  - 111.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 52.0
+      - 0.0
+    - - 52.0
+      - 12.6
+    - - 0.0
+      - 12.6
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: J1
+    role: locating
+    x: 22.25
+    y: 6.3
+    drill_x: 0.66
+    drill_y: 0.66
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 29.75
+    y: 6.3
+    drill_x: 1.0
+    drill_y: 0.58
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 4.0
+    y: 6.3
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  - reference: H2
+    role: mounting
+    x: 48.0
+    y: 6.3
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: plated
+  pins:
+  - reference: J1
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.22
+    y: 5.54
+  - reference: J1
+    pin: A4
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 24.01
+    y: 5.54
+  - reference: J1
+    pin: A5
+    name: Net-(J1-CC1)
+    net: Net-(J1-CC1)
+    description: PCB net, function unverified
+    side: front
+    x: 24.8
+    y: 5.54
+  - reference: J1
+    pin: A6
+    name: /USB_DP
+    net: /USB_DP
+    description: PCB net, function unverified
+    side: front
+    x: 25.59
+    y: 5.54
+  - reference: J1
+    pin: A7
+    name: /USB_DM
+    net: /USB_DM
+    description: PCB net, function unverified
+    side: front
+    x: 26.38
+    y: 5.54
+  - reference: J1
+    pin: A8
+    name: unconnected-(J1-SBU1-PadA8)
+    net: unconnected-(J1-SBU1-PadA8)
+    description: No named connection in PCB
+    side: front
+    x: 27.17
+    y: 5.54
+  - reference: J1
+    pin: A9
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 27.96
+    y: 5.54
+  - reference: J1
+    pin: A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.75
+    y: 5.54
+  - reference: J1
+    pin: B1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.75
+    y: 7.06
+  - reference: J1
+    pin: B4
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 27.96
+    y: 7.06
+  - reference: J1
+    pin: B5
+    name: Net-(J1-CC2)
+    net: Net-(J1-CC2)
+    description: PCB net, function unverified
+    side: front
+    x: 27.17
+    y: 7.06
+  - reference: J1
+    pin: B6
+    name: /USB_DP
+    net: /USB_DP
+    description: PCB net, function unverified
+    side: front
+    x: 26.38
+    y: 7.06
+  - reference: J1
+    pin: B7
+    name: /USB_DM
+    net: /USB_DM
+    description: PCB net, function unverified
+    side: front
+    x: 25.59
+    y: 7.06
+  - reference: J1
+    pin: B8
+    name: unconnected-(J1-SBU2-PadB8)
+    net: unconnected-(J1-SBU2-PadB8)
+    description: No named connection in PCB
+    side: front
+    x: 24.8
+    y: 7.06
+  - reference: J1
+    pin: B9
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 24.01
+    y: 7.06
+  - reference: J1
+    pin: B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.22
+    y: 7.06
+  - reference: J1
+    pin: S1
+    name: /SHIELD
+    net: /SHIELD
+    description: PCB net, function unverified
+    side: front
+    x: 23.6
+    y: 4.15
+  - reference: J1
+    pin: S1
+    name: /SHIELD
+    net: /SHIELD
+    description: PCB net, function unverified
+    side: front
+    x: 23.6
+    y: 8.45
+  - reference: J1
+    pin: S1
+    name: /SHIELD
+    net: /SHIELD
+    description: PCB net, function unverified
+    side: front
+    x: 28.4
+    y: 4.15
+  - reference: J1
+    pin: S1
+    name: /SHIELD
+    net: /SHIELD
+    description: PCB net, function unverified
+    side: front
+    x: 28.4
+    y: 8.45
+  - reference: CONN2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 32.5265
+    y: 4.925
+  - reference: CONN2
+    pin: '2'
+    name: /USB_DM
+    net: /USB_DM
+    description: PCB net, function unverified
+    side: back
+    x: 32.5265
+    y: 5.925
+  - reference: CONN2
+    pin: '3'
+    name: /USB_DP
+    net: /USB_DP
+    description: PCB net, function unverified
+    side: back
+    x: 32.5265
+    y: 6.925
+  - reference: CONN2
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 32.5265
+    y: 7.925
+  - reference: CONN2
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 36.4015
+    y: 9.225
+  - reference: CONN2
+    pin: S2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 36.4015
+    y: 3.625
+# END generated CAD

@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/ohmtech-rdi/eurorack-blocks.git
+upstream_commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_design: build-system/erbui/generators/front_pcb/sdmmc.vertical.manual/sdmmc.vertical.manual
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/sdmmc.vertical.manual/sdmmc.vertical.manual.kicad_pcb
+  sha256: b95b5d57541f4fdf95245ef86ee1b1f899826a4d9ee723290d24acdf37c8e498
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/sdmmc.vertical.manual/sdmmc.vertical.manual.kicad_sch
+  sha256: a4c8cba95fadc30d164bb7d77a6420e5c43324090e8866716f59efd20d91874d
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/sdmmc.vertical.manual/sdmmc.vertical.manual.kicad_pro
+  sha256: 98c6aa07d52792547d912728c80767f65625900a1645354581f88e084f54258c
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/sdmmc.vertical.manual/fp-lib-table
+  sha256: a43fa6787b2ddc769252e1136acd844e81906d81fc3ee23cef552a63a073ff64
+- path: local.pretty/VERT_MICROSD_CENTERED.kicad_mod
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/sdmmc.vertical.manual/local.pretty/VERT_MICROSD_CENTERED.kicad_mod
+  sha256: c27f820dc5de0546707906a607507750de4acbf9a41153838b86b55fb9d7aca1
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/sdmmc.vertical.manual/sym-lib-table
+  sha256: ee88dd81e03336c970e336937700eb7bacc75351087fbc259e732fc6fd83db8f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/LICENSE
+  sha256: 4896906712357e1d8729a9526e9c48e9f2df14532991c79ca860e8eb19ad9895
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/README.md
+  sha256: 3ba4219f876705f96a0ade2e4c62eb6a142250ba69a8d5a73e8f662f49bd5df4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - build-system/erbui/generators/front_pcb/sdmmc.vertical.manual/fp-lib-table
+  - build-system/erbui/generators/front_pcb/sdmmc.vertical.manual/sym-lib-table
+  footprints: 6
+  symbols: 13
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

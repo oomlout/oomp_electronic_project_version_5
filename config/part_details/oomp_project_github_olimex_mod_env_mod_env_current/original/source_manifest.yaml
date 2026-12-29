@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/MOD-ENV.git
+upstream_commit: 89e13e49c3b1731d13832d645ae253e1c43c6c5c
+upstream_ref: 89e13e49c3b1731d13832d645ae253e1c43c6c5c
+upstream_design: HARDWARE/REV-B/MOD-ENV_revB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-ENV/89e13e49c3b1731d13832d645ae253e1c43c6c5c/HARDWARE/REV-B/MOD-ENV_revB.kicad_pcb
+  sha256: 0ce07bc43d66b6f667ef340fe6444721e391a04587704b39c787a0f5bd73bf16
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-ENV/89e13e49c3b1731d13832d645ae253e1c43c6c5c/HARDWARE/REV-B/MOD-ENV_revB.sch
+  sha256: 0954fbd2bc47f95836eecc7878fe858daafcc252de6f0bf18e21031d3ee1871a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-ENV/89e13e49c3b1731d13832d645ae253e1c43c6c5c/HARDWARE/REV-B/MOD-ENV_revB.pro
+  sha256: 5e9497eb2a6f81d35e5f266c72eebe98fbeac04db6616c2ccd6dabf3de0dff9e
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-ENV/89e13e49c3b1731d13832d645ae253e1c43c6c5c/HARDWARE/REV-B/MOD-ENV_revB-cache.lib
+  sha256: 910e86a8ae8845b18fdcee8a62752526b35224fab2bb20aa5e87c7e1de10459c
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-ENV/89e13e49c3b1731d13832d645ae253e1c43c6c5c/README.md
+  sha256: 3b2a96dba3f5409ea1301fcc3fb941b968c019458ff9d70f487b525baf874690
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/motion-detector-v2-bricklet.git
+upstream_commit: 3cde3fa413085f8a7bec72275ceecab1d907b739
+upstream_ref: 3cde3fa413085f8a7bec72275ceecab1d907b739
+upstream_design: hardware/motion-detector-v2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/motion-detector-v2-bricklet/3cde3fa413085f8a7bec72275ceecab1d907b739/hardware/motion-detector-v2.kicad_pcb
+  sha256: 63276e0289b5d37d71950ceac88be4e2273da5460a217d33a3e690a3555a41d9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/motion-detector-v2-bricklet/3cde3fa413085f8a7bec72275ceecab1d907b739/hardware/motion-detector-v2.sch
+  sha256: 5586982bbbcad04e9a2ed7a382c2cf009437bf2e9754a0ffb6be6e74731ccc70
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/motion-detector-v2-bricklet/3cde3fa413085f8a7bec72275ceecab1d907b739/hardware/motion-detector-v2.pro
+  sha256: dd36ebfb1418509d26879cd89da7538e501ad78b8ea765d86198dd46cb53fec0
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/motion-detector-v2-bricklet/3cde3fa413085f8a7bec72275ceecab1d907b739/README.rst
+  sha256: e73442d1fe2ea90161b7af09a6a8a1c306dbc1dbd1f07cdd409af94931f72427
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/motion-detector-v2-bricklet/3cde3fa413085f8a7bec72275ceecab1d907b739/hardware/LICENSE.txt
+  sha256: c4ba737de1100b841f241ed53e1d7fcb08ef0260ee283bc561d826f1c416d393
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: b52dbb0f4fa8
+  cache_sha256: 814c474afcc21c2586cf42c8b746e9e7eca95dde55dc783af4aa6bae82b6b02d
+  evidence_sha256: 9460cb61fb98077476cf1bef4ea38661489c129be0362762d044026759583fa9
+  nets: 24
+  connectivity: 6c84a85d6eb7b29f84799073d5985516fdc02fee7ce3f51faec76fa347729059
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2

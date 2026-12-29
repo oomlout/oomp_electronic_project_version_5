@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/ESP32-EVB.git
+upstream_commit: a3ec2f448109cb8f35ce7cb21a027bb7c837ab61
+upstream_ref: a3ec2f448109cb8f35ce7cb21a027bb7c837ab61
+upstream_design: HARDWARE/REV-J/ESP32-EVB_Rev_J
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-EVB/a3ec2f448109cb8f35ce7cb21a027bb7c837ab61/HARDWARE/REV-J/ESP32-EVB_Rev_J.kicad_pcb
+  sha256: ae39c5608c9c1888caf86311bc6dfcec040c990923ea376e758b27e2d98eb728
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-EVB/a3ec2f448109cb8f35ce7cb21a027bb7c837ab61/HARDWARE/REV-J/ESP32-EVB_Rev_J.sch
+  sha256: 49c8159f4d41bbfd49f31bdf34ee4281e5709bba3384939fd4500cf11d861735
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-EVB/a3ec2f448109cb8f35ce7cb21a027bb7c837ab61/HARDWARE/REV-J/ESP32-EVB_Rev_J.pro
+  sha256: 72992be95a2852c4e3fedf1256e19bcae35e5f8936d63c9b61b8bae8df36dd75
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-EVB/a3ec2f448109cb8f35ce7cb21a027bb7c837ab61/HARDWARE/REV-J/ESP32-EVB_Rev_J-cache.lib
+  sha256: 356f68c01abc1764abba2d40262b0054fd0fa374b9cebe8e46f1b72217d78b7c
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-EVB/a3ec2f448109cb8f35ce7cb21a027bb7c837ab61/HARDWARE/REV-J/ESP32-EVB_Rev_J.kicad_pro
+  sha256: 78a18476332a4848dc88302edc7ff713f9dde99965c107dfca5d866ff6e7b535
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-EVB/a3ec2f448109cb8f35ce7cb21a027bb7c837ab61/HARDWARE/README.md
+  sha256: 7113b5385cbbd7af5d8cee411a170fe9d84f608e74c8780a821632c0ec4249e0
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-EVB/a3ec2f448109cb8f35ce7cb21a027bb7c837ab61/LICENSE
+  sha256: b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-EVB/a3ec2f448109cb8f35ce7cb21a027bb7c837ab61/README.md
+  sha256: 8749dfdf3291c0be75e79a01219ae61c25fb2a305f952186b9339e3727009dd7
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

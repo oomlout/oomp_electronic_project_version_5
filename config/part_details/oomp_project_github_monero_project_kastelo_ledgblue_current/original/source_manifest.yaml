@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/monero-project/kastelo.git
+upstream_commit: 79f1a25a0881f8c284e3aa1e22ed8aa15fb9c9fb
+upstream_ref: 79f1a25a0881f8c284e3aa1e22ed8aa15fb9c9fb
+upstream_design: hardware/cloneledg/ledgblue/ledgblue
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/monero-project/kastelo/79f1a25a0881f8c284e3aa1e22ed8aa15fb9c9fb/hardware/cloneledg/ledgblue/ledgblue.kicad_pcb
+  sha256: 5884a6ed73bc0f7dfae6dce4baa0274de2e430f91e7da087c903e66389edafe1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/monero-project/kastelo/79f1a25a0881f8c284e3aa1e22ed8aa15fb9c9fb/hardware/cloneledg/ledgblue/ledgblue.sch
+  sha256: 24060147ab4bb40fdf286f5e9de942d2e76fc43285e310db5585396482973f0b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/monero-project/kastelo/79f1a25a0881f8c284e3aa1e22ed8aa15fb9c9fb/hardware/cloneledg/ledgblue/ledgblue.pro
+  sha256: dfeeec2f3dad89c9c13c89bb1f98101c06f545ccdfb4075dd787ac2290b31890
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/monero-project/kastelo/79f1a25a0881f8c284e3aa1e22ed8aa15fb9c9fb/hardware/cloneledg/ledgblue/ledgblue-cache.lib
+  sha256: cdf1ee40166cb791d8d5c93075024dfaedd372050f431d9d7f7d190c3404b484
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/monero-project/kastelo/79f1a25a0881f8c284e3aa1e22ed8aa15fb9c9fb/LICENSE
+  sha256: f172dec4835f7445feb563760a18921e4e4e1c1749f035605f2f03b24739d956
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/monero-project/kastelo/79f1a25a0881f8c284e3aa1e22ed8aa15fb9c9fb/README.md
+  sha256: 97c40cd631d8445172b9041d1fb9702ebf4f4b94a4b2394914cb63cb893f65ab
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/monero-project/kastelo/79f1a25a0881f8c284e3aa1e22ed8aa15fb9c9fb/hardware/cloneledg/README.md
+  sha256: d4417645f6bcd758e6b1dee3e6355fcdaaeab944313f06d0e827aa146227048d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

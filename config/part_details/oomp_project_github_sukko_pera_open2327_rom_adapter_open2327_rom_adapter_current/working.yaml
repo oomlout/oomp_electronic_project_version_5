@@ -1,0 +1,370 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: sukko_pera
+taxonomy_5: open2327_rom_adapter
+project_github_user: sukko_pera
+project_github_repository: Open2327RomAdapter
+project_github_url: https://github.com/SukkoPera/Open2327RomAdapter
+project_git_url: https://github.com/SukkoPera/Open2327RomAdapter.git
+project_git_ref: c1849f90e358ba46dee1fd8e63eb20243b13f580
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Open2327RomAdapter
+project_file_path: Open2327RomAdapter
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: open2327_rom_adapter
+taxonomy_7: current
+project_board: open2327_rom_adapter
+project_board_name: Open2327RomAdapter
+project_board_url: https://github.com/SukkoPera/Open2327RomAdapter/blob/c1849f90e358ba46dee1fd8e63eb20243b13f580/Open2327RomAdapter.kicad_pcb
+project_legacy_kicad_sources:
+- Open2327RomAdapter.pro
+- Open2327RomAdapter.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - working-cache.lib
+  - upstream/1-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: c4298abcdf92
+  linked_cad: true
+  batch: 18
+hardware_evidence:
+  licence: CERN-OHL-1.2
+  scope: Adapter hardware and both title blocks.
+  source: upstream/1-README.md
+  line: 51
+  evidence: Open Hardware licensed under the [CERN OHL v. 1.2]
+  sha256: 43a7b2a56ca61abf2a95099ee3018d7529a3cadf6411061804b6c4e3f906050c
+  url: https://raw.githubusercontent.com/SukkoPera/Open2327RomAdapter/c1849f90e358ba46dee1fd8e63eb20243b13f580/README.md
+  commit: c1849f90e358ba46dee1fd8e63eb20243b13f580
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8a906007badb72b420a35f3361b85c880dd88a881e2cee040258d0d82cfaae6a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ec555948752a05e5f092ff0a2f8492b4f28d8e903264ca794142f95435bcf13d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: 2364_SOCKET
+    footprint: Open2327RomAdapter:DIP-24_W15.24mm-Notch
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: '27128'
+    footprint: Open2327RomAdapter:DIP-28_W15.24mm-Notch
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: Conn_01x04
+    footprint: Open2327RomAdapter:Solderable_PinHeader_1x04
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  status: ready
+  width: 19.558
+  height: 41.529
+  thickness: 1.6
+  origin:
+  - 145.288
+  - 95.631
+  outline:
+  - - - 0.0
+      - 1.016
+    - - 0.0
+      - 40.513
+  - - - 0.0
+      - 1.016
+    - - 0.0035
+      - 0.9321
+    - - 0.0139
+      - 0.8488
+    - - 0.0311
+      - 0.7666
+    - - 0.0551
+      - 0.6861
+    - - 0.0856
+      - 0.6079
+    - - 0.1225
+      - 0.5324
+    - - 0.1654
+      - 0.4603
+    - - 0.2142
+      - 0.392
+    - - 0.2685
+      - 0.3279
+    - - 0.3279
+      - 0.2685
+    - - 0.392
+      - 0.2142
+    - - 0.4603
+      - 0.1654
+    - - 0.5324
+      - 0.1225
+    - - 0.6079
+      - 0.0856
+    - - 0.6861
+      - 0.0551
+    - - 0.7666
+      - 0.0311
+    - - 0.8488
+      - 0.0139
+    - - 0.9321
+      - 0.0035
+    - - 1.016
+      - 0.0
+  - - - 1.016
+      - 41.529
+    - - 0.9321
+      - 41.5255
+    - - 0.8488
+      - 41.5151
+    - - 0.7666
+      - 41.4979
+    - - 0.6861
+      - 41.4739
+    - - 0.6079
+      - 41.4434
+    - - 0.5324
+      - 41.4065
+    - - 0.4603
+      - 41.3636
+    - - 0.392
+      - 41.3148
+    - - 0.3279
+      - 41.2605
+    - - 0.2685
+      - 41.2011
+    - - 0.2142
+      - 41.137
+    - - 0.1654
+      - 41.0687
+    - - 0.1225
+      - 40.9966
+    - - 0.0856
+      - 40.9211
+    - - 0.0551
+      - 40.8429
+    - - 0.0311
+      - 40.7624
+    - - 0.0139
+      - 40.6802
+    - - 0.0035
+      - 40.5969
+    - - 0.0
+      - 40.513
+  - - - 1.016
+      - 41.529
+    - - 18.542
+      - 41.529
+  - - - 18.542
+      - 0.0
+    - - 1.016
+      - 0.0
+  - - - 18.542
+      - 0.0
+    - - 18.6259
+      - 0.0035
+    - - 18.7092
+      - 0.0139
+    - - 18.7914
+      - 0.0311
+    - - 18.8719
+      - 0.0551
+    - - 18.9501
+      - 0.0856
+    - - 19.0256
+      - 0.1225
+    - - 19.0977
+      - 0.1654
+    - - 19.166
+      - 0.2142
+    - - 19.2301
+      - 0.2685
+    - - 19.2895
+      - 0.3279
+    - - 19.3438
+      - 0.392
+    - - 19.3926
+      - 0.4603
+    - - 19.4355
+      - 0.5324
+    - - 19.4724
+      - 0.6079
+    - - 19.5029
+      - 0.6861
+    - - 19.5269
+      - 0.7666
+    - - 19.5441
+      - 0.8488
+    - - 19.5545
+      - 0.9321
+    - - 19.558
+      - 1.016
+  - - - 19.558
+      - 40.513
+    - - 19.5545
+      - 40.5969
+    - - 19.5441
+      - 40.6802
+    - - 19.5269
+      - 40.7624
+    - - 19.5029
+      - 40.8429
+    - - 19.4724
+      - 40.9211
+    - - 19.4355
+      - 40.9966
+    - - 19.3926
+      - 41.0687
+    - - 19.3438
+      - 41.137
+    - - 19.2895
+      - 41.2011
+    - - 19.2301
+      - 41.2605
+    - - 19.166
+      - 41.3148
+    - - 19.0977
+      - 41.3636
+    - - 19.0256
+      - 41.4065
+    - - 18.9501
+      - 41.4434
+    - - 18.8719
+      - 41.4739
+    - - 18.7914
+      - 41.4979
+    - - 18.7092
+      - 41.5151
+    - - 18.6259
+      - 41.5255
+    - - 18.542
+      - 41.529
+  - - - 19.558
+      - 40.513
+    - - 19.558
+      - 1.016
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.16
+    y: 2.032
+  - reference: P1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.16
+    y: 2.032
+  - reference: P1
+    pin: '2'
+    name: Net-(P1-Pad2)
+    net: Net-(P1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 2.032
+  - reference: P1
+    pin: '2'
+    name: Net-(P1-Pad2)
+    net: Net-(P1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 2.032
+  - reference: P1
+    pin: '3'
+    name: Net-(P1-Pad3)
+    net: Net-(P1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 2.032
+  - reference: P1
+    pin: '3'
+    name: Net-(P1-Pad3)
+    net: Net-(P1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 2.032
+  - reference: P1
+    pin: '4'
+    name: Net-(P1-Pad4)
+    net: Net-(P1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 2.032
+  - reference: P1
+    pin: '4'
+    name: Net-(P1-Pad4)
+    net: Net-(P1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 2.032
+# END generated CAD

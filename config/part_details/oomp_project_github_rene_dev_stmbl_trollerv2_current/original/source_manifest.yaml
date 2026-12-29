@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/rene-dev/stmbl.git
+upstream_commit: 9590cb339bf352c0f32eb2a8534dfcc97fd79fc1
+upstream_ref: 9590cb339bf352c0f32eb2a8534dfcc97fd79fc1
+upstream_design: hw/kicad/trollerV2/trollerv2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/hw/kicad/trollerV2/trollerv2.kicad_pcb
+  sha256: fe489524fd0a9e84ddf3fdfcb3d94372d654c622688c02e40212881383dcb2d0
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/hw/kicad/trollerV2/trollerv2.sch
+  sha256: d4d887e62aa3184bd03f5e4c7b30afcc9cc4841b5c7a7c5919e7c7be4cf0e83c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/hw/kicad/trollerV2/trollerv2.pro
+  sha256: 178b64b99a234243428b422496e852e4ac704845d71aa1e1c65da7538a169cc0
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/hw/kicad/trollerV2/trollerv2-cache.lib
+  sha256: 972dc85a727386cb913219f5281a1e108b852db6a9315eb92440e0a8eb9e726e
+- path: upstream/1-COPYING
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/COPYING
+  sha256: 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/README.md
+  sha256: f1cee1684b71dc9687f0bfc83ce6d3c428276ce679d329ce66285813e7c32047
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

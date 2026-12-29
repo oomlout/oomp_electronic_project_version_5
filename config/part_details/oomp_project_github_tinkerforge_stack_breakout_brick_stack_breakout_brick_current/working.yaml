@@ -1,0 +1,1834 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: tinkerforge
+taxonomy_5: stack_breakout_brick
+project_github_user: tinkerforge
+project_github_repository: stack-breakout-brick
+project_github_url: https://github.com/Tinkerforge/stack-breakout-brick
+project_git_url: https://github.com/Tinkerforge/stack-breakout-brick.git
+project_git_ref: 9d36fa476dacd5586dcbd44cf9efdc9b07193165
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: stack-breakout-brick
+project_file_path: hardware/stack-breakout-brick
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: stack_breakout_brick
+taxonomy_7: current
+project_board: stack_breakout_brick
+project_board_name: stack-breakout-brick
+project_board_url: https://github.com/Tinkerforge/stack-breakout-brick/blob/9d36fa476dacd5586dcbd44cf9efdc9b07193165/hardware/stack-breakout-brick.kicad_pcb
+project_legacy_kicad_sources:
+- hardware/stack-breakout-brick.pro
+- hardware/stack-breakout-brick.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-README.rst
+  - upstream/2-LICENSE.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 1f5f1b36c1b9
+  batch: 47
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 9d36fa476dacd5586dcbd44cf9efdc9b07193165
+  files:
+    working.kicad_pcb: 94872cc2e6b2e45757cc9545f9a079b16bd3ce55d6dfd9593a5fe713210b5c40
+    working.sch: 4703d959d4420b3fd454e55d98793d4dfb8a5e8843cec06e179a41c5a0af8c0e
+  restriction_flags:
+  - upstream/2-LICENSE.txt
+  notices: 2
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: fbdae4a958edec1c4d9c37547a85869c69ecb418558b7653cb6b1606dd42623f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: acc6b0baebde790e7f4db9ae3571fb765c74ef159bb8b829e2353a8cddb42837
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: STACK-UP-1
+    footprint: BTB08-ACS-TOP
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: STACK-UP-2
+    footprint: BTB08-ACS-TOP
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: CON-SERVO
+    footprint: CON-Servo
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: CON-SERVO
+    footprint: CON-Servo
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: STACK-DOWN-1
+    footprint: BTB08-ACS-BTM
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: STACK-DOWN-2
+    footprint: BTB08-ACS-BTM
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 40.0
+  height: 40.0
+  thickness: 1.6
+  origin:
+  - 119.5
+  - 80.8
+  outline:
+  - - - 0.0
+      - 2.5
+    - - 0.0
+      - 2.5
+    - - 0.0085
+      - 2.2936
+    - - 0.0341
+      - 2.0885
+    - - 0.0765
+      - 1.8863
+    - - 0.1355
+      - 1.6883
+    - - 0.2106
+      - 1.4958
+    - - 0.3013
+      - 1.3101
+    - - 0.4071
+      - 1.1326
+    - - 0.5271
+      - 0.9645
+    - - 0.6607
+      - 0.8068
+    - - 0.8068
+      - 0.6607
+    - - 0.9645
+      - 0.5271
+    - - 1.1326
+      - 0.4071
+    - - 1.3101
+      - 0.3013
+    - - 1.4958
+      - 0.2106
+    - - 1.6883
+      - 0.1355
+    - - 1.8863
+      - 0.0765
+    - - 2.0885
+      - 0.0341
+    - - 2.2936
+      - 0.0085
+    - - 2.5
+      - 0.0
+    - - 2.5
+      - 0.0
+  - - - 0.0
+      - 37.5
+    - - 0.0
+      - 2.5
+  - - - 2.5
+      - 0.0
+    - - 37.5
+      - 0.0
+  - - - 2.5
+      - 40.0
+    - - 2.5
+      - 40.0
+    - - 2.2936
+      - 39.9915
+    - - 2.0885
+      - 39.9659
+    - - 1.8863
+      - 39.9235
+    - - 1.6883
+      - 39.8645
+    - - 1.4958
+      - 39.7894
+    - - 1.3101
+      - 39.6987
+    - - 1.1326
+      - 39.5929
+    - - 0.9645
+      - 39.4729
+    - - 0.8068
+      - 39.3393
+    - - 0.6607
+      - 39.1932
+    - - 0.5271
+      - 39.0355
+    - - 0.4071
+      - 38.8674
+    - - 0.3013
+      - 38.6899
+    - - 0.2106
+      - 38.5042
+    - - 0.1355
+      - 38.3117
+    - - 0.0765
+      - 38.1137
+    - - 0.0341
+      - 37.9115
+    - - 0.0085
+      - 37.7064
+    - - 0.0
+      - 37.5
+    - - 0.0
+      - 37.5
+  - - - 37.5
+      - 0.0
+    - - 37.5
+      - 0.0
+    - - 37.7064
+      - 0.0085
+    - - 37.9115
+      - 0.0341
+    - - 38.1137
+      - 0.0765
+    - - 38.3117
+      - 0.1355
+    - - 38.5042
+      - 0.2106
+    - - 38.6899
+      - 0.3013
+    - - 38.8674
+      - 0.4071
+    - - 39.0355
+      - 0.5271
+    - - 39.1932
+      - 0.6607
+    - - 39.3393
+      - 0.8068
+    - - 39.4729
+      - 0.9645
+    - - 39.5929
+      - 1.1326
+    - - 39.6987
+      - 1.3101
+    - - 39.7894
+      - 1.4958
+    - - 39.8645
+      - 1.6883
+    - - 39.9235
+      - 1.8863
+    - - 39.9659
+      - 2.0885
+    - - 39.9915
+      - 2.2936
+    - - 40.0
+      - 2.5
+    - - 40.0
+      - 2.5
+  - - - 37.5
+      - 40.0
+    - - 2.5
+      - 40.0
+  - - - 40.0
+      - 2.5
+    - - 40.0
+      - 37.5
+  - - - 40.0
+      - 37.5
+    - - 40.0
+      - 37.5
+    - - 39.9915
+      - 37.7064
+    - - 39.9659
+      - 37.9115
+    - - 39.9235
+      - 38.1137
+    - - 39.8645
+      - 38.3117
+    - - 39.7894
+      - 38.5042
+    - - 39.6987
+      - 38.6899
+    - - 39.5929
+      - 38.8674
+    - - 39.4729
+      - 39.0355
+    - - 39.3393
+      - 39.1932
+    - - 39.1932
+      - 39.3393
+    - - 39.0355
+      - 39.4729
+    - - 38.8674
+      - 39.5929
+    - - 38.6899
+      - 39.6987
+    - - 38.5042
+      - 39.7894
+    - - 38.3117
+      - 39.8645
+    - - 38.1137
+      - 39.9235
+    - - 37.9115
+      - 39.9659
+    - - 37.7064
+      - 39.9915
+    - - 37.5
+      - 40.0
+    - - 37.5
+      - 40.0
+  holes:
+  - reference: U1
+    role: locating
+    x: 2.5
+    y: 2.5
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U2
+    role: locating
+    x: 37.5
+    y: 2.5
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U3
+    role: locating
+    x: 2.5
+    y: 37.5
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U4
+    role: locating
+    x: 37.5
+    y: 37.5
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: SPI-MISO
+    net: SPI-MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 6.5981
+    y: 14.4018
+  - reference: J1
+    pin: '2'
+    name: I2C-SDA
+    net: I2C-SDA
+    description: I2C data (inferred)
+    side: front
+    x: 0.8019
+    y: 14.4018
+  - reference: J1
+    pin: '3'
+    name: SPI-MOSI
+    net: SPI-MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 6.5981
+    y: 15.2019
+  - reference: J1
+    pin: '4'
+    name: I2C-SCL
+    net: I2C-SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 0.8019
+    y: 15.2019
+  - reference: J1
+    pin: '5'
+    name: SPI-SCLK
+    net: SPI-SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 6.5981
+    y: 16.002
+  - reference: J1
+    pin: '6'
+    name: SEL-00
+    net: SEL-00
+    description: PCB net, function unverified
+    side: front
+    x: 0.8019
+    y: 16.002
+  - reference: J1
+    pin: '7'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 6.5981
+    y: 16.8021
+  - reference: J1
+    pin: '8'
+    name: SEL-01
+    net: SEL-01
+    description: PCB net, function unverified
+    side: front
+    x: 0.8019
+    y: 16.8021
+  - reference: J1
+    pin: '9'
+    name: DETECT/TMS
+    net: DETECT/TMS
+    description: PCB net, function unverified
+    side: front
+    x: 6.5981
+    y: 17.6022
+  - reference: J1
+    pin: '10'
+    name: SEL-02
+    net: SEL-02
+    description: PCB net, function unverified
+    side: front
+    x: 0.8019
+    y: 17.6022
+  - reference: J1
+    pin: '11'
+    name: SYNC/GP/TCK
+    net: SYNC/GP/TCK
+    description: PCB net, function unverified
+    side: front
+    x: 6.5981
+    y: 18.4023
+  - reference: J1
+    pin: '12'
+    name: SEL-03
+    net: SEL-03
+    description: PCB net, function unverified
+    side: front
+    x: 0.8019
+    y: 18.4023
+  - reference: J1
+    pin: '13'
+    name: EX-SPI-MISO
+    net: EX-SPI-MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 6.5981
+    y: 19.2024
+  - reference: J1
+    pin: '14'
+    name: SEL-04
+    net: SEL-04
+    description: PCB net, function unverified
+    side: front
+    x: 0.8019
+    y: 19.2024
+  - reference: J1
+    pin: '15'
+    name: EX-SPI-MOSI
+    net: EX-SPI-MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 6.5981
+    y: 20.0
+  - reference: J1
+    pin: '16'
+    name: SEL-05
+    net: SEL-05
+    description: PCB net, function unverified
+    side: front
+    x: 0.8019
+    y: 20.0
+  - reference: J1
+    pin: '17'
+    name: EX-SPI-SCLK
+    net: EX-SPI-SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 6.5981
+    y: 20.7976
+  - reference: J1
+    pin: '18'
+    name: SEL-06
+    net: SEL-06
+    description: PCB net, function unverified
+    side: front
+    x: 0.8019
+    y: 20.7976
+  - reference: J1
+    pin: '19'
+    name: EX-0-GP00
+    net: EX-0-GP00
+    description: PCB net, function unverified
+    side: front
+    x: 6.5981
+    y: 21.5977
+  - reference: J1
+    pin: '20'
+    name: SEL-07
+    net: SEL-07
+    description: PCB net, function unverified
+    side: front
+    x: 0.8019
+    y: 21.5977
+  - reference: J1
+    pin: '21'
+    name: EX-0-GP01
+    net: EX-0-GP01
+    description: PCB net, function unverified
+    side: front
+    x: 6.5981
+    y: 22.3978
+  - reference: J1
+    pin: '22'
+    name: EX-SEL-00
+    net: EX-SEL-00
+    description: PCB net, function unverified
+    side: front
+    x: 0.8019
+    y: 22.3978
+  - reference: J1
+    pin: '23'
+    name: EX-0-GP02
+    net: EX-0-GP02
+    description: PCB net, function unverified
+    side: front
+    x: 6.5981
+    y: 23.1979
+  - reference: J1
+    pin: '24'
+    name: EX-SEL-01
+    net: EX-SEL-01
+    description: PCB net, function unverified
+    side: front
+    x: 0.8019
+    y: 23.1979
+  - reference: J1
+    pin: '25'
+    name: EX-1-GP00
+    net: EX-1-GP00
+    description: PCB net, function unverified
+    side: front
+    x: 6.5981
+    y: 23.998
+  - reference: J1
+    pin: '26'
+    name: EX-SER2-RXD
+    net: EX-SER2-RXD
+    description: PCB net, function unverified
+    side: front
+    x: 0.8019
+    y: 23.998
+  - reference: J1
+    pin: '27'
+    name: EX-1-GP01
+    net: EX-1-GP01
+    description: PCB net, function unverified
+    side: front
+    x: 6.5981
+    y: 24.7981
+  - reference: J1
+    pin: '28'
+    name: EX-SER2-TXD
+    net: EX-SER2-TXD
+    description: PCB net, function unverified
+    side: front
+    x: 0.8019
+    y: 24.7981
+  - reference: J1
+    pin: '29'
+    name: EX-1-GP02
+    net: EX-1-GP02
+    description: PCB net, function unverified
+    side: front
+    x: 6.5981
+    y: 25.5982
+  - reference: J1
+    pin: '30'
+    name: EX-SER2-RTS
+    net: EX-SER2-RTS
+    description: PCB net, function unverified
+    side: front
+    x: 0.8019
+    y: 25.5982
+  - reference: J1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.7993
+    y: 27.6987
+  - reference: J1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.7
+    y: 27.6987
+  - reference: J1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.6007
+    y: 27.6987
+  - reference: J1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.7993
+    y: 12.3013
+  - reference: J1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.7
+    y: 12.3013
+  - reference: J1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.6007
+    y: 12.3013
+  - reference: J3
+    pin: '1'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: front
+    x: 39.1981
+    y: 14.4018
+  - reference: J3
+    pin: '2'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: front
+    x: 33.4019
+    y: 14.4018
+  - reference: J3
+    pin: '3'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: front
+    x: 39.1981
+    y: 15.2019
+  - reference: J3
+    pin: '4'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: front
+    x: 33.4019
+    y: 15.2019
+  - reference: J3
+    pin: '5'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: front
+    x: 39.1981
+    y: 16.002
+  - reference: J3
+    pin: '6'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: front
+    x: 33.4019
+    y: 16.002
+  - reference: J3
+    pin: '7'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: front
+    x: 39.1981
+    y: 16.8021
+  - reference: J3
+    pin: '8'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: front
+    x: 33.4019
+    y: 16.8021
+  - reference: J3
+    pin: '9'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: front
+    x: 39.1981
+    y: 17.6022
+  - reference: J3
+    pin: '10'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: front
+    x: 33.4019
+    y: 17.6022
+  - reference: J3
+    pin: '11'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: front
+    x: 39.1981
+    y: 18.4023
+  - reference: J3
+    pin: '12'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: front
+    x: 33.4019
+    y: 18.4023
+  - reference: J3
+    pin: '13'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: front
+    x: 39.1981
+    y: 19.2024
+  - reference: J3
+    pin: '14'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: front
+    x: 33.4019
+    y: 19.2024
+  - reference: J3
+    pin: '15'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: front
+    x: 39.1981
+    y: 20.0
+  - reference: J3
+    pin: '16'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: front
+    x: 33.4019
+    y: 20.0
+  - reference: J3
+    pin: '17'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: front
+    x: 39.1981
+    y: 20.7976
+  - reference: J3
+    pin: '18'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: front
+    x: 33.4019
+    y: 20.7976
+  - reference: J3
+    pin: '19'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: front
+    x: 39.1981
+    y: 21.5977
+  - reference: J3
+    pin: '20'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: front
+    x: 33.4019
+    y: 21.5977
+  - reference: J3
+    pin: '21'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 39.1981
+    y: 22.3978
+  - reference: J3
+    pin: '22'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 33.4019
+    y: 22.3978
+  - reference: J3
+    pin: '23'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 39.1981
+    y: 23.1979
+  - reference: J3
+    pin: '24'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 33.4019
+    y: 23.1979
+  - reference: J3
+    pin: '25'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 39.1981
+    y: 23.998
+  - reference: J3
+    pin: '26'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 33.4019
+    y: 23.998
+  - reference: J3
+    pin: '27'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 39.1981
+    y: 24.7981
+  - reference: J3
+    pin: '28'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 33.4019
+    y: 24.7981
+  - reference: J3
+    pin: '29'
+    name: CURRENT
+    net: CURRENT
+    description: PCB net, function unverified
+    side: front
+    x: 39.1981
+    y: 25.5982
+  - reference: J3
+    pin: '30'
+    name: VOLTAGE
+    net: VOLTAGE
+    description: PCB net, function unverified
+    side: front
+    x: 33.4019
+    y: 25.5982
+  - reference: J3
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.3993
+    y: 27.6987
+  - reference: J3
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.3
+    y: 27.6987
+  - reference: J3
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 39.2007
+    y: 27.6987
+  - reference: J3
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.3993
+    y: 12.3013
+  - reference: J3
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.3
+    y: 12.3013
+  - reference: J3
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 39.2007
+    y: 12.3013
+  - reference: J5
+    pin: A1
+    name: EX-SER2-RTS
+    net: EX-SER2-RTS
+    description: PCB net, function unverified
+    side: front
+    x: 12.3825
+    y: 38.6375
+  - reference: J5
+    pin: A2
+    name: EX-SEL-01
+    net: EX-SEL-01
+    description: PCB net, function unverified
+    side: front
+    x: 12.3825
+    y: 36.1
+  - reference: J5
+    pin: A3
+    name: SEL-06
+    net: SEL-06
+    description: PCB net, function unverified
+    side: front
+    x: 12.3825
+    y: 33.5625
+  - reference: J5
+    pin: B1
+    name: EX-SER2-TXD
+    net: EX-SER2-TXD
+    description: PCB net, function unverified
+    side: front
+    x: 14.9225
+    y: 38.6375
+  - reference: J5
+    pin: B2
+    name: EX-SEL-00
+    net: EX-SEL-00
+    description: PCB net, function unverified
+    side: front
+    x: 14.9225
+    y: 36.1
+  - reference: J5
+    pin: B3
+    name: SEL-07
+    net: SEL-07
+    description: PCB net, function unverified
+    side: front
+    x: 14.9225
+    y: 33.5625
+  - reference: J5
+    pin: C1
+    name: EX-SER2-RXD
+    net: EX-SER2-RXD
+    description: PCB net, function unverified
+    side: front
+    x: 17.4625
+    y: 38.6375
+  - reference: J5
+    pin: C2
+    name: SEL-05
+    net: SEL-05
+    description: PCB net, function unverified
+    side: front
+    x: 17.4625
+    y: 36.1
+  - reference: J5
+    pin: C3
+    name: SEL-04
+    net: SEL-04
+    description: PCB net, function unverified
+    side: front
+    x: 17.4625
+    y: 33.5625
+  - reference: J5
+    pin: D1
+    name: EX-1-GP02
+    net: EX-1-GP02
+    description: PCB net, function unverified
+    side: front
+    x: 19.9975
+    y: 38.6375
+  - reference: J5
+    pin: D2
+    name: EX-1-GP01
+    net: EX-1-GP01
+    description: PCB net, function unverified
+    side: front
+    x: 19.9975
+    y: 36.1
+  - reference: J5
+    pin: D3
+    name: EX-1-GP00
+    net: EX-1-GP00
+    description: PCB net, function unverified
+    side: front
+    x: 19.9975
+    y: 33.5625
+  - reference: J5
+    pin: E1
+    name: EX-0-GP02
+    net: EX-0-GP02
+    description: PCB net, function unverified
+    side: front
+    x: 22.5375
+    y: 38.6375
+  - reference: J5
+    pin: E2
+    name: EX-0-GP01
+    net: EX-0-GP01
+    description: PCB net, function unverified
+    side: front
+    x: 22.5375
+    y: 36.1
+  - reference: J5
+    pin: E3
+    name: EX-0-GP00
+    net: EX-0-GP00
+    description: PCB net, function unverified
+    side: front
+    x: 22.5375
+    y: 33.5625
+  - reference: J5
+    pin: F1
+    name: EX-SPI-SCLK
+    net: EX-SPI-SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 25.0775
+    y: 38.6375
+  - reference: J5
+    pin: F2
+    name: EX-SPI-MOSI
+    net: EX-SPI-MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 25.0775
+    y: 36.1
+  - reference: J5
+    pin: F3
+    name: EX-SPI-MISO
+    net: EX-SPI-MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 25.0775
+    y: 33.5625
+  - reference: J5
+    pin: G1
+    name: SYNC/GP/TCK
+    net: SYNC/GP/TCK
+    description: PCB net, function unverified
+    side: front
+    x: 27.62
+    y: 38.64
+  - reference: J5
+    pin: G2
+    name: DETECT/TMS
+    net: DETECT/TMS
+    description: PCB net, function unverified
+    side: front
+    x: 27.62
+    y: 36.1
+  - reference: J5
+    pin: G3
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 27.62
+    y: 33.56
+  - reference: J6
+    pin: A1
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: front
+    x: 27.6175
+    y: 1.3625
+  - reference: J6
+    pin: A2
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: front
+    x: 27.6175
+    y: 3.9
+  - reference: J6
+    pin: A3
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: front
+    x: 27.6175
+    y: 6.4375
+  - reference: J6
+    pin: B1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.0775
+    y: 1.3625
+  - reference: J6
+    pin: B2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.0775
+    y: 3.9
+  - reference: J6
+    pin: B3
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.0775
+    y: 6.4375
+  - reference: J6
+    pin: C1
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: front
+    x: 22.5375
+    y: 1.3625
+  - reference: J6
+    pin: C2
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: front
+    x: 22.5375
+    y: 3.9
+  - reference: J6
+    pin: C3
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 22.5375
+    y: 6.4375
+  - reference: J6
+    pin: D1
+    name: CURRENT
+    net: CURRENT
+    description: PCB net, function unverified
+    side: front
+    x: 20.0025
+    y: 1.3625
+  - reference: J6
+    pin: D2
+    name: VOLTAGE
+    net: VOLTAGE
+    description: PCB net, function unverified
+    side: front
+    x: 20.0025
+    y: 3.9
+  - reference: J6
+    pin: D3
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 20.0025
+    y: 6.4375
+  - reference: J6
+    pin: E1
+    name: SPI-MISO
+    net: SPI-MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 17.4625
+    y: 1.3625
+  - reference: J6
+    pin: E2
+    name: SPI-MOSI
+    net: SPI-MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 17.4625
+    y: 3.9
+  - reference: J6
+    pin: E3
+    name: SPI-SCLK
+    net: SPI-SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 17.4625
+    y: 6.4375
+  - reference: J6
+    pin: F1
+    name: SEL-01
+    net: SEL-01
+    description: PCB net, function unverified
+    side: front
+    x: 14.9225
+    y: 1.3625
+  - reference: J6
+    pin: F2
+    name: SEL-02
+    net: SEL-02
+    description: PCB net, function unverified
+    side: front
+    x: 14.9225
+    y: 3.9
+  - reference: J6
+    pin: F3
+    name: SEL-03
+    net: SEL-03
+    description: PCB net, function unverified
+    side: front
+    x: 14.9225
+    y: 6.4375
+  - reference: J6
+    pin: G1
+    name: I2C-SDA
+    net: I2C-SDA
+    description: I2C data (inferred)
+    side: front
+    x: 12.38
+    y: 1.36
+  - reference: J6
+    pin: G2
+    name: I2C-SCL
+    net: I2C-SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 12.38
+    y: 3.9
+  - reference: J6
+    pin: G3
+    name: SEL-00
+    net: SEL-00
+    description: PCB net, function unverified
+    side: front
+    x: 12.38
+    y: 6.44
+  - reference: J2
+    pin: '1'
+    name: SPI-MISO
+    net: SPI-MISO
+    description: SPI controller data in (inferred)
+    side: back
+    x: 6.5981
+    y: 14.4018
+  - reference: J2
+    pin: '2'
+    name: I2C-SDA
+    net: I2C-SDA
+    description: I2C data (inferred)
+    side: back
+    x: 0.8019
+    y: 14.4018
+  - reference: J2
+    pin: '3'
+    name: SPI-MOSI
+    net: SPI-MOSI
+    description: SPI controller data out (inferred)
+    side: back
+    x: 6.5981
+    y: 15.2019
+  - reference: J2
+    pin: '4'
+    name: I2C-SCL
+    net: I2C-SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 0.8019
+    y: 15.2019
+  - reference: J2
+    pin: '5'
+    name: SPI-SCLK
+    net: SPI-SCLK
+    description: PCB net, function unverified
+    side: back
+    x: 6.5981
+    y: 16.002
+  - reference: J2
+    pin: '6'
+    name: SEL-00
+    net: SEL-00
+    description: PCB net, function unverified
+    side: back
+    x: 0.8019
+    y: 16.002
+  - reference: J2
+    pin: '7'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: back
+    x: 6.5981
+    y: 16.8021
+  - reference: J2
+    pin: '8'
+    name: SEL-01
+    net: SEL-01
+    description: PCB net, function unverified
+    side: back
+    x: 0.8019
+    y: 16.8021
+  - reference: J2
+    pin: '9'
+    name: DETECT/TMS
+    net: DETECT/TMS
+    description: PCB net, function unverified
+    side: back
+    x: 6.5981
+    y: 17.6022
+  - reference: J2
+    pin: '10'
+    name: SEL-02
+    net: SEL-02
+    description: PCB net, function unverified
+    side: back
+    x: 0.8019
+    y: 17.6022
+  - reference: J2
+    pin: '11'
+    name: SYNC/GP/TCK
+    net: SYNC/GP/TCK
+    description: PCB net, function unverified
+    side: back
+    x: 6.5981
+    y: 18.4023
+  - reference: J2
+    pin: '12'
+    name: SEL-03
+    net: SEL-03
+    description: PCB net, function unverified
+    side: back
+    x: 0.8019
+    y: 18.4023
+  - reference: J2
+    pin: '13'
+    name: EX-SPI-MISO
+    net: EX-SPI-MISO
+    description: SPI controller data in (inferred)
+    side: back
+    x: 6.5981
+    y: 19.2024
+  - reference: J2
+    pin: '14'
+    name: SEL-04
+    net: SEL-04
+    description: PCB net, function unverified
+    side: back
+    x: 0.8019
+    y: 19.2024
+  - reference: J2
+    pin: '15'
+    name: EX-SPI-MOSI
+    net: EX-SPI-MOSI
+    description: SPI controller data out (inferred)
+    side: back
+    x: 6.5981
+    y: 20.0
+  - reference: J2
+    pin: '16'
+    name: SEL-05
+    net: SEL-05
+    description: PCB net, function unverified
+    side: back
+    x: 0.8019
+    y: 20.0
+  - reference: J2
+    pin: '17'
+    name: EX-SPI-SCLK
+    net: EX-SPI-SCLK
+    description: PCB net, function unverified
+    side: back
+    x: 6.5981
+    y: 20.7976
+  - reference: J2
+    pin: '18'
+    name: SEL-06
+    net: SEL-06
+    description: PCB net, function unverified
+    side: back
+    x: 0.8019
+    y: 20.7976
+  - reference: J2
+    pin: '19'
+    name: EX-0-GP00
+    net: EX-0-GP00
+    description: PCB net, function unverified
+    side: back
+    x: 6.5981
+    y: 21.5977
+  - reference: J2
+    pin: '20'
+    name: SEL-07
+    net: SEL-07
+    description: PCB net, function unverified
+    side: back
+    x: 0.8019
+    y: 21.5977
+  - reference: J2
+    pin: '21'
+    name: EX-0-GP01
+    net: EX-0-GP01
+    description: PCB net, function unverified
+    side: back
+    x: 6.5981
+    y: 22.3978
+  - reference: J2
+    pin: '22'
+    name: EX-SEL-00
+    net: EX-SEL-00
+    description: PCB net, function unverified
+    side: back
+    x: 0.8019
+    y: 22.3978
+  - reference: J2
+    pin: '23'
+    name: EX-0-GP02
+    net: EX-0-GP02
+    description: PCB net, function unverified
+    side: back
+    x: 6.5981
+    y: 23.1979
+  - reference: J2
+    pin: '24'
+    name: EX-SEL-01
+    net: EX-SEL-01
+    description: PCB net, function unverified
+    side: back
+    x: 0.8019
+    y: 23.1979
+  - reference: J2
+    pin: '25'
+    name: EX-1-GP00
+    net: EX-1-GP00
+    description: PCB net, function unverified
+    side: back
+    x: 6.5981
+    y: 23.998
+  - reference: J2
+    pin: '26'
+    name: EX-SER2-RXD
+    net: EX-SER2-RXD
+    description: PCB net, function unverified
+    side: back
+    x: 0.8019
+    y: 23.998
+  - reference: J2
+    pin: '27'
+    name: EX-1-GP01
+    net: EX-1-GP01
+    description: PCB net, function unverified
+    side: back
+    x: 6.5981
+    y: 24.7981
+  - reference: J2
+    pin: '28'
+    name: EX-SER2-TXD
+    net: EX-SER2-TXD
+    description: PCB net, function unverified
+    side: back
+    x: 0.8019
+    y: 24.7981
+  - reference: J2
+    pin: '29'
+    name: EX-1-GP02
+    net: EX-1-GP02
+    description: PCB net, function unverified
+    side: back
+    x: 6.5981
+    y: 25.5982
+  - reference: J2
+    pin: '30'
+    name: EX-SER2-RTS
+    net: EX-SER2-RTS
+    description: PCB net, function unverified
+    side: back
+    x: 0.8019
+    y: 25.5982
+  - reference: J2
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 6.6007
+    y: 12.3013
+  - reference: J2
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.7
+    y: 12.3013
+  - reference: J2
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 0.7993
+    y: 12.3013
+  - reference: J2
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 6.6007
+    y: 27.6987
+  - reference: J2
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.7
+    y: 27.6987
+  - reference: J2
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 0.7993
+    y: 27.6987
+  - reference: J4
+    pin: '1'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: back
+    x: 39.1981
+    y: 14.4018
+  - reference: J4
+    pin: '2'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: back
+    x: 33.4019
+    y: 14.4018
+  - reference: J4
+    pin: '3'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: back
+    x: 39.1981
+    y: 15.2019
+  - reference: J4
+    pin: '4'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: back
+    x: 33.4019
+    y: 15.2019
+  - reference: J4
+    pin: '5'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: back
+    x: 39.1981
+    y: 16.002
+  - reference: J4
+    pin: '6'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: back
+    x: 33.4019
+    y: 16.002
+  - reference: J4
+    pin: '7'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: back
+    x: 39.1981
+    y: 16.8021
+  - reference: J4
+    pin: '8'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: back
+    x: 33.4019
+    y: 16.8021
+  - reference: J4
+    pin: '9'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: back
+    x: 39.1981
+    y: 17.6022
+  - reference: J4
+    pin: '10'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: back
+    x: 33.4019
+    y: 17.6022
+  - reference: J4
+    pin: '11'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: back
+    x: 39.1981
+    y: 18.4023
+  - reference: J4
+    pin: '12'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: back
+    x: 33.4019
+    y: 18.4023
+  - reference: J4
+    pin: '13'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: back
+    x: 39.1981
+    y: 19.2024
+  - reference: J4
+    pin: '14'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: back
+    x: 33.4019
+    y: 19.2024
+  - reference: J4
+    pin: '15'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: back
+    x: 39.1981
+    y: 20.0
+  - reference: J4
+    pin: '16'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: back
+    x: 33.4019
+    y: 20.0
+  - reference: J4
+    pin: '17'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: back
+    x: 39.1981
+    y: 20.7976
+  - reference: J4
+    pin: '18'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: back
+    x: 33.4019
+    y: 20.7976
+  - reference: J4
+    pin: '19'
+    name: STACK-PGND
+    net: STACK-PGND
+    description: PCB net, function unverified
+    side: back
+    x: 39.1981
+    y: 21.5977
+  - reference: J4
+    pin: '20'
+    name: STACK-PVCC
+    net: STACK-PVCC
+    description: PCB net, function unverified
+    side: back
+    x: 33.4019
+    y: 21.5977
+  - reference: J4
+    pin: '21'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 39.1981
+    y: 22.3978
+  - reference: J4
+    pin: '22'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 33.4019
+    y: 22.3978
+  - reference: J4
+    pin: '23'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 39.1981
+    y: 23.1979
+  - reference: J4
+    pin: '24'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 33.4019
+    y: 23.1979
+  - reference: J4
+    pin: '25'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 39.1981
+    y: 23.998
+  - reference: J4
+    pin: '26'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 33.4019
+    y: 23.998
+  - reference: J4
+    pin: '27'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 39.1981
+    y: 24.7981
+  - reference: J4
+    pin: '28'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 33.4019
+    y: 24.7981
+  - reference: J4
+    pin: '29'
+    name: CURRENT
+    net: CURRENT
+    description: PCB net, function unverified
+    side: back
+    x: 39.1981
+    y: 25.5982
+  - reference: J4
+    pin: '30'
+    name: VOLTAGE
+    net: VOLTAGE
+    description: PCB net, function unverified
+    side: back
+    x: 33.4019
+    y: 25.5982
+  - reference: J4
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 39.2007
+    y: 12.3013
+  - reference: J4
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 36.3
+    y: 12.3013
+  - reference: J4
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 33.3993
+    y: 12.3013
+  - reference: J4
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 39.2007
+    y: 27.6987
+  - reference: J4
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 36.3
+    y: 27.6987
+  - reference: J4
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 33.3993
+    y: 27.6987
+# END generated CAD

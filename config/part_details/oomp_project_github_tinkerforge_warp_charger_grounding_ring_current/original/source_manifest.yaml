@@ -1,0 +1,20 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/warp-charger.git
+upstream_commit: abe2be210c0ed7702bec1f1ec7dd089c3e7ac867
+upstream_ref: abe2be210c0ed7702bec1f1ec7dd089c3e7ac867
+upstream_design: hardware/grounding-ring/grounding-ring
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/warp-charger/abe2be210c0ed7702bec1f1ec7dd089c3e7ac867/hardware/grounding-ring/grounding-ring.kicad_pcb
+  sha256: 102359c02c639654b28e72e437dddae820522db30c74f2d108b585c264832f25
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/warp-charger/abe2be210c0ed7702bec1f1ec7dd089c3e7ac867/hardware/grounding-ring/grounding-ring.kicad_sch
+  sha256: c01bbb678154bef7685c6cbbcaf7a317826b97e31f864627e8c4f45a6bb121db
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/warp-charger/abe2be210c0ed7702bec1f1ec7dd089c3e7ac867/hardware/grounding-ring/grounding-ring.kicad_pro
+  sha256: 3ab702e03ad7a381d225eacf361e7a3a16f47dd4b382a7c2603b647cd5ee9bbe
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/warp-charger/abe2be210c0ed7702bec1f1ec7dd089c3e7ac867/README.rst
+  sha256: b18c7a736844290b8fa11d32049b9665771d6227d0bd0473b9f6f7f6e85249cb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

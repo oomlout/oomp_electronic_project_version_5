@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/RobertPHeller/RPi-RRCircuits.git
+upstream_commit: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_ref: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_design: DualUncouplerHAT/DualUncouplerHAT
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/DualUncouplerHAT/DualUncouplerHAT.kicad_pcb
+  sha256: 9f3a92fb25e7053930bf73b151d980f05e19045198a18fe469c0853bf95e3755
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/DualUncouplerHAT/DualUncouplerHAT.sch
+  sha256: ad004b5ab81b3ef9c1a63fe5c281477fa8d9d229c87f354be339f704ae607290
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/DualUncouplerHAT/DualUncouplerHAT.pro
+  sha256: 47e4673ee46e84b5ec38ca2081aec356cad8806248dddebce212dda4d949ed86
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/DualUncouplerHAT/DualUncouplerHAT-cache.lib
+  sha256: 6d0fb305e1d10dccda60e6219ba2564423dff26842e2f9afacef82b4b4daa133
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/DualUncouplerHAT/README.md
+  sha256: 35b00d452d6716c92136407c54767f5690da7812c1aab70d6b173b0706c8411a
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LICENSE
+  sha256: f07e1232bfb730ca4c36b398246a9ac8ff8da32d30b3d2fdbafc8e33151c2215
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/README.md
+  sha256: a0bcd6df51f74d2d5104bd2a6b6c5bc61f0c119d205294f3a2f4714781db71c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

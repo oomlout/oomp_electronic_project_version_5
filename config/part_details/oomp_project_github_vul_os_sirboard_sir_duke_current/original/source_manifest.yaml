@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Interface/SirDuke/SirDuke
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirDuke/SirDuke.kicad_pcb
+  sha256: 017e61045b358523bab4214b9b9d59518f72a47821a712cacecc330659a20d00
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirDuke/SirDuke.sch
+  sha256: cf91fcc637f46604fd914b7b33555d3731566cddd151c01bacdb709cfc7a574e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirDuke/SirDuke.pro
+  sha256: 7e1b2c9a04fe0e39caa108ef91ab9fa566fa70ec9ca8b51ecc3d0fb731582312
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirDuke/SirDuke-cache.lib
+  sha256: 960b2ba088aace4bb1c1bd238298092feba1830736ee0ead73a5dff5fb5b9bcc
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirDuke/README.md
+  sha256: cce4a8e06e76c52c087c9a02164f4f13a8be04881e3b44903f539f56e90969b9
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,284 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: ohmtech_rdi
+taxonomy_5: eurorack_blocks
+project_github_user: ohmtech_rdi
+project_github_repository: eurorack-blocks
+project_github_url: https://github.com/ohmtech-rdi/eurorack-blocks
+project_git_url: https://github.com/ohmtech-rdi/eurorack-blocks.git
+project_git_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+project_sparse_checkout: true
+project_version: current
+project_file_folder: blocks/gate-in
+project_file_basename: gate-in
+project_file_path: blocks/gate-in/gate-in
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: gate_in
+taxonomy_7: current
+project_board: gate_in
+project_board_name: gate-in
+project_board_url: https://github.com/ohmtech-rdi/eurorack-blocks/blob/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/gate-in/gate-in.kicad_pcb
+project_legacy_kicad_sources:
+- blocks/gate-in/gate-in.pro
+- blocks/gate-in/gate-in.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  - upstream/3-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 0e9c5518bba3
+  batch: 221
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+  files:
+    working.kicad_pcb: af6ea330f50f844d6a8fa30261f54bdee85c839df547f0009298e62748480958
+    working.sch: f2a5a7a1965f1245d6f26fb11ba3cd69969044eb033494f2b0e2c213a8441c16
+  restriction_flags:
+  - upstream/2-README.md
+  notices: 3
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4f366127dab1232dfcc8469876ad4aa680a090e916c271ee215dd187cb80c776
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5f8f14cc8e8a6626b02c220c175d2303a73698da517228be2284da35af5b8e48
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: IN
+    footprint: Connector_Thonk:ThonkiconnJack
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: D1
+    value: 1N4148
+    footprint: Diode_SMD:D_SOD-523
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_523
+  - reference: R2
+    value: 100k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R1
+    value: 100k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: Q1
+    value: MMBT3904
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: OUT
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: J3
+    value: POWER
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  status: ready
+  width: 20.0
+  height: 19.0
+  thickness: 1.6
+  origin:
+  - 101.0
+  - 56.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 19.0
+  - - - 0.0
+      - 19.0
+    - - 20.0
+      - 19.0
+  - - - 20.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 20.0
+      - 19.0
+    - - 20.0
+      - 0.0
+  holes:
+  - reference: J1
+    role: locating
+    x: 8.355
+    y: 9.54
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: S
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.875
+    y: 9.54
+  - reference: J1
+    pin: T
+    name: DI
+    net: DI
+    description: PCB net, function unverified
+    side: front
+    x: 13.275
+    y: 9.54
+  - reference: J1
+    pin: TN
+    name: NOP
+    net: NOP
+    description: PCB net, function unverified
+    side: front
+    x: 4.975
+    y: 9.54
+  - reference: J2
+    pin: '1'
+    name: OUT
+    net: OUT
+    description: PCB net, function unverified
+    side: back
+    x: 15.34
+    y: 17.16
+  - reference: J2
+    pin: '2'
+    name: DI
+    net: DI
+    description: PCB net, function unverified
+    side: back
+    x: 12.8
+    y: 17.16
+  - reference: J2
+    pin: '3'
+    name: NOP
+    net: NOP
+    description: PCB net, function unverified
+    side: back
+    x: 10.26
+    y: 17.16
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.72
+    y: 17.16
+  - reference: J2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 5.18
+    y: 17.16
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.64
+    y: 17.16
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.64
+    y: 1.92
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 5.18
+    y: 1.92
+  - reference: J3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.72
+    y: 1.92
+  - reference: J3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 10.26
+    y: 1.92
+  - reference: J3
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 12.8
+    y: 1.92
+  - reference: J3
+    pin: '6'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 15.34
+    y: 1.92
+# END generated CAD

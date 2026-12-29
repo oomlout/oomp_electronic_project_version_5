@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/VoronDesign/Voron-Hardware.git
+upstream_commit: 5e5fca5761380576a8bb77f7301cdee90afa0e6e
+upstream_ref: 5e5fca5761380576a8bb77f7301cdee90afa0e6e
+upstream_design: Nano_Display/KiCad/Nano_Adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/Nano_Display/KiCad/Nano_Adapter.kicad_pcb
+  sha256: 67e4bcd163bc6f1dd851198c8fe258ab17bd21277398dac569a9cc36b605d357
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/Nano_Display/KiCad/Nano_Adapter.sch
+  sha256: 4c5c44565cccbef13183482b28d4c6e2499942bc51ba774dfb546e372969fd8a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/Nano_Display/KiCad/Nano_Adapter.pro
+  sha256: e420b1b4606a39c98dae770c54f56476e7343c9adf8d80a53aa5a3a4617fd402
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/Nano_Display/KiCad/Nano_Adapter-cache.lib
+  sha256: 51aa8330c38ff8bda3e7d35e392a4b8679ce9bdd2614c8cf5fd1cee28076e824
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/LICENSE.md
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/Nano_Display/README.md
+  sha256: 79a5a50e4feb21f712924c5957d349f7c5a59512bf212104db2ccee208bbd988
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/README.md
+  sha256: 813f7fca9a887773619c6074647b4bbe77ffee3ad903f8f0ae077af79e101376
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

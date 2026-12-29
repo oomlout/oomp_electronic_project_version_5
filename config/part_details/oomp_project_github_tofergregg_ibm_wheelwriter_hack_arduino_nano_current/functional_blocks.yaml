@@ -1,0 +1,35 @@
+title: Arduino_Nano
+family: adapter_carrier
+pattern:
+- board_pattern
+- adapter
+- carrier
+note: Nano headers drive a typewriter interface through a discrete MOSFET stage.
+check: Check the circuit on pins 2 and 3. The four isolated contacts do not show a shared data path.
+nodes:
+- - connector/arduino_shield
+  - Nano sockets
+  - - P1
+    - P2
+  - The digital and analogue headers expose the Nano signals and supplies.
+- - interface/typewriter
+  - Typewriter interface
+  - - U1
+    - Q1
+    - R1
+  - The 2N7002 gate is driven from pin 2 through R1. U1 and pin 3 share another switched signal.
+- - connector/header
+  - Separate pads
+  - - P3
+    - P4
+    - P5
+    - P6
+  - Each contact is on a separate single-pad net.
+edges:
+- - 0
+  - 1
+  - Control
+  - /2
+  - /3(**)
+  - +5V
+nested: {}

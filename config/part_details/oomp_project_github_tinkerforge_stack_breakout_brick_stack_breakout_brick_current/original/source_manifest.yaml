@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/stack-breakout-brick.git
+upstream_commit: 9d36fa476dacd5586dcbd44cf9efdc9b07193165
+upstream_ref: 9d36fa476dacd5586dcbd44cf9efdc9b07193165
+upstream_design: hardware/stack-breakout-brick
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/stack-breakout-brick/9d36fa476dacd5586dcbd44cf9efdc9b07193165/hardware/stack-breakout-brick.kicad_pcb
+  sha256: 94872cc2e6b2e45757cc9545f9a079b16bd3ce55d6dfd9593a5fe713210b5c40
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/stack-breakout-brick/9d36fa476dacd5586dcbd44cf9efdc9b07193165/hardware/stack-breakout-brick.sch
+  sha256: 4703d959d4420b3fd454e55d98793d4dfb8a5e8843cec06e179a41c5a0af8c0e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/stack-breakout-brick/9d36fa476dacd5586dcbd44cf9efdc9b07193165/hardware/stack-breakout-brick.pro
+  sha256: 152a02985af75c415c0ee83cb822d77e6bf06e99caddd9fdfcfe482281fd2b50
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/stack-breakout-brick/9d36fa476dacd5586dcbd44cf9efdc9b07193165/README.rst
+  sha256: ba50b1d76a9957a4d0c069a9e5e25f8dcac90d0ef2c9b7315c46ee543fe19f29
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/stack-breakout-brick/9d36fa476dacd5586dcbd44cf9efdc9b07193165/hardware/LICENSE.txt
+  sha256: c4ba737de1100b841f241ed53e1d7fcb08ef0260ee283bc561d826f1c416d393
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 1f5f1b36c1b9
+  cache_sha256: f5ffcd4de8a8d979adf205d45cc793c6ef3d7b5b7201456d8af671d509f7d00a
+  evidence_sha256: 0a7806a4c9268e214c3c2c63690185d17b59803caf55faeb81a23b021b174dd9
+  nets: 37
+  connectivity: 1796d65b291c7cb528c760f36da015f952ae5f1e7a4580f7c6b7c15f95a9e3ad
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 2

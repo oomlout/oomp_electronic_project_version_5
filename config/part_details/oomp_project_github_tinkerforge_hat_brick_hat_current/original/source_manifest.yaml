@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/hat-brick.git
+upstream_commit: 843f23a8068dcd2493be7740d0c22a4d42a0caf7
+upstream_ref: 843f23a8068dcd2493be7740d0c22a4d42a0caf7
+upstream_design: hardware/hat
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hat-brick/843f23a8068dcd2493be7740d0c22a4d42a0caf7/hardware/hat.kicad_pcb
+  sha256: b5880ce3e8c87df29ce7888d89f68c9fbbe23dab2eec3c342705927479901b6c
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hat-brick/843f23a8068dcd2493be7740d0c22a4d42a0caf7/hardware/hat.kicad_sch
+  sha256: 1d78bd0c17cff98d32f591ac716351c9e29b90eecebd1a4316f210b19b741801
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hat-brick/843f23a8068dcd2493be7740d0c22a4d42a0caf7/hardware/hat.kicad_pro
+  sha256: ff016acf25de8979eba009ae5055708cd8bbe040e3a4abd0cc231ecf465286fc
+- path: power_supply.kicad_sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hat-brick/843f23a8068dcd2493be7740d0c22a4d42a0caf7/hardware/power_supply.kicad_sch
+  sha256: 156cec2f8255b4c618b024abc2a9e81e6dfe3fd03e89400fee840bafd1e8d8fa
+- path: bricklets.kicad_sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hat-brick/843f23a8068dcd2493be7740d0c22a4d42a0caf7/hardware/bricklets.kicad_sch
+  sha256: 7b65ff45769004d17cd94ead04996176cbd817dcffc04af0890f4533e14eea7f
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hat-brick/843f23a8068dcd2493be7740d0c22a4d42a0caf7/README.rst
+  sha256: 5c6a70338a61a230320f3b34e883d99e0277510352803e44b5a5bf355a587c50
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hat-brick/843f23a8068dcd2493be7740d0c22a4d42a0caf7/hardware/LICENSE.txt
+  sha256: 2e134ea4e7ea0f1f5e735b3341e9f25a2b1bf0ec827837887cb2fecb1f4a14e3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

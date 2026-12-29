@@ -1,0 +1,51 @@
+format: kicad
+upstream_repository: https://github.com/oihdesigns/Micro-DMM.git
+upstream_commit: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_ref: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_design: KiCad_Backplane/IsoOpAmpShield/boards/IsoVIShield/IsoVIShield
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/KiCad_Backplane/IsoOpAmpShield/boards/IsoVIShield/IsoVIShield.kicad_pcb
+  sha256: 433f51dff6c9919d5536b10b257fc49758926a87205b8691842c9f1bebcd49e9
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/KiCad_Backplane/IsoOpAmpShield/boards/IsoVIShield/IsoVIShield.kicad_sch
+  sha256: 3ccc1d3107e03fb89c0374e8cd324010b0ae46c54bbce236fa556dc910a9cd65
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/KiCad_Backplane/IsoOpAmpShield/boards/IsoVIShield/IsoVIShield.kicad_pro
+  sha256: e859ca29503b26a29b626764b5b1a185ba55044f7bfcb8a4259b11c5935568c5
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/KiCad_Backplane/IsoOpAmpShield/boards/IsoVIShield/fp-lib-table
+  sha256: eab35438b6f6e1c99488f12ac376a95df1be501b1ef63c84a6130e5e8aa61119
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/KiCad_Backplane/IsoOpAmpShield/boards/IsoVIShield/sym-lib-table
+  sha256: ff2a294ec8ffd3873dddd6d858ccbfa871b0492117f337b7d33f8fd5c6513ee2
+- path: shared/KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.pretty/MountingHole_3.2mm_M3_NPTH.kicad_mod
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.pretty/MountingHole_3.2mm_M3_NPTH.kicad_mod
+  sha256: 5a269ad41b0469e0980bd63e8d3c0d7ed621a11e2a4ffa104fd45d5e44b5cd75
+- path: shared/KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.pretty/TDK_CCG3_Dual_THT.kicad_mod
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.pretty/TDK_CCG3_Dual_THT.kicad_mod
+  sha256: 7dadbe748637e6349bfc534a0b37f642d2bfb95547e8ac5e934b86fac7c65a13
+- path: shared/KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.pretty/TerminalBlock_5.08mm_1x02_Horizontal_D1.6.kicad_mod
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.pretty/TerminalBlock_5.08mm_1x02_Horizontal_D1.6.kicad_mod
+  sha256: 151051ef7fe6a0bcd27ddbd2a73a59c71bb525fc6a0a6bd7b661033dc7abb859
+- path: shared/KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.kicad_sym
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.kicad_sym
+  sha256: 428858e4b5e1affdc462943e2b0d3051cf19deaeac448511129543b5245d216d
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/README.md
+  sha256: d58886656a7d4fb1084de13a58763ff02fb3c3bc019c9315276300062c395051
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+local_libraries:
+  fp-lib-table:
+    paths:
+      KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.pretty/MountingHole_3.2mm_M3_NPTH.kicad_mod: shared/KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.pretty/MountingHole_3.2mm_M3_NPTH.kicad_mod
+      KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.pretty/TDK_CCG3_Dual_THT.kicad_mod: shared/KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.pretty/TDK_CCG3_Dual_THT.kicad_mod
+      KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.pretty/TerminalBlock_5.08mm_1x02_Horizontal_D1.6.kicad_mod: shared/KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.pretty/TerminalBlock_5.08mm_1x02_Horizontal_D1.6.kicad_mod
+    remap:
+      ${KIPRJMOD}/../../IsoOpAmpShield.pretty: ${KIPRJMOD}/IsoOpAmpShield.pretty
+  sym-lib-table:
+    paths:
+      KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.kicad_sym: shared/KiCad_Backplane/IsoOpAmpShield/IsoOpAmpShield.kicad_sym
+    remap:
+      ${KIPRJMOD}/../../IsoOpAmpShield.kicad_sym: ${KIPRJMOD}/IsoOpAmpShield.kicad_sym

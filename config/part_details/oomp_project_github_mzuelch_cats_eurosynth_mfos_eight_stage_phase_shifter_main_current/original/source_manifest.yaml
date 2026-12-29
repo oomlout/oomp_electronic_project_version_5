@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/mzuelch/CATs-Eurosynth.git
+upstream_commit: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_ref: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_design: Modules/MFOS/Eight Stage Phase Shifter/Electronics/Main/MFOS Eight Stage Phase Shifter - Main
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/MFOS/Eight%20Stage%20Phase%20Shifter/Electronics/Main/MFOS%20Eight%20Stage%20Phase%20Shifter%20-%20Main.kicad_pcb
+  sha256: b83eb772953abbdf9b665acd598b4e7cee680b30041272ee73e4d97a2986c535
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/MFOS/Eight%20Stage%20Phase%20Shifter/Electronics/Main/MFOS%20Eight%20Stage%20Phase%20Shifter%20-%20Main.sch
+  sha256: 325aef801cc112401c302fb7141a2fd1bf1b93970f5b52825ce0b8fdbe635799
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/MFOS/Eight%20Stage%20Phase%20Shifter/Electronics/Main/MFOS%20Eight%20Stage%20Phase%20Shifter%20-%20Main.pro
+  sha256: 8f06d20cbab0a812271ca6c7528101349dd416d11ea06452703b094063d4ae77
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/LICENSE
+  sha256: b6423d43d0826c618f840bf7a028a7badc87d7ccf7b61e791a1abedb00f52946
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/MFOS/Eight%20Stage%20Phase%20Shifter/README.md
+  sha256: d471a3e2f7190d54cf2d79eb664f9fcebb4781fcb5b06e848b292178b4e94da6
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/README.md
+  sha256: cba074ba507f311e3599a046acf9089dae46aa41f554d3ece8a1526c1838457c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: df447bf214d3
+  cache_sha256: 386258f98bbbe7590fcb6d111e63f5d91ab5f36224e1710ac17f66a54d0033ad
+  evidence_sha256: cc50291446c3189917662403cda16c4c424f89b0d9f7405431af673ff23bac90
+  nets: 62
+  connectivity: c823b0fc4ed36d6ce9ca17af2bf4dbffbddc643001921efd96aa1c31d4702a52
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

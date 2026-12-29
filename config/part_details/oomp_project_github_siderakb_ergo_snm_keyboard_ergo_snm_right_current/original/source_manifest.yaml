@@ -1,0 +1,46 @@
+format: kicad
+upstream_repository: https://github.com/siderakb/ergo-snm-keyboard.git
+upstream_commit: 20e9e51e9f52749140369968b2bf5e741bf063b0
+upstream_ref: 20e9e51e9f52749140369968b2bf5e741bf063b0
+upstream_design: ErgoSNM_Keyboard/rev2/right/ErgoSNM_right
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/siderakb/ergo-snm-keyboard/20e9e51e9f52749140369968b2bf5e741bf063b0/ErgoSNM_Keyboard/rev2/right/ErgoSNM_right.kicad_pcb
+  sha256: bc43162b9b274ba77d3054030699a3223270f8831ca362d979744f3590b833c9
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/siderakb/ergo-snm-keyboard/20e9e51e9f52749140369968b2bf5e741bf063b0/ErgoSNM_Keyboard/rev2/right/ErgoSNM_right.kicad_sch
+  sha256: 2275df6bf8d841d3246918a65824f523653035051cdc62b1db71313e8e4f1b96
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/siderakb/ergo-snm-keyboard/20e9e51e9f52749140369968b2bf5e741bf063b0/ErgoSNM_Keyboard/rev2/right/ErgoSNM_right.kicad_pro
+  sha256: 5329b6cb9990d90758f79aa640b9154b169dc9a0376886388239ede5ccd9730e
+- path: key_matrix.kicad_sch
+  source_url: https://raw.githubusercontent.com/siderakb/ergo-snm-keyboard/20e9e51e9f52749140369968b2bf5e741bf063b0/ErgoSNM_Keyboard/rev2/right/key_matrix.kicad_sch
+  sha256: 11e543c3d64e20261ea45f7373dbcd62f997420b34ed8c25680945db7d7012cf
+- path: RP2040.kicad_sch
+  source_url: https://raw.githubusercontent.com/siderakb/ergo-snm-keyboard/20e9e51e9f52749140369968b2bf5e741bf063b0/ErgoSNM_Keyboard/rev2/right/RP2040.kicad_sch
+  sha256: b303daa3b886fcedc0c98c9e952169a932901ef95c30b92d8506873d58f70c4d
+- path: ErgoSNM_right.kicad_dru
+  source_url: https://raw.githubusercontent.com/siderakb/ergo-snm-keyboard/20e9e51e9f52749140369968b2bf5e741bf063b0/ErgoSNM_Keyboard/rev2/right/ErgoSNM_right.kicad_dru
+  sha256: f629cb7de4f0daab1f5fc70a1a0af5ba93c30a55786dd9174518ef4406f752de
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/siderakb/ergo-snm-keyboard/20e9e51e9f52749140369968b2bf5e741bf063b0/ErgoSNM_Keyboard/rev2/right/fp-lib-table
+  sha256: 6d742cc5ca52aed4a6902207afd993e5784ccf91e6a064e69d9b675dba52ae97
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/siderakb/ergo-snm-keyboard/20e9e51e9f52749140369968b2bf5e741bf063b0/ErgoSNM_Keyboard/rev2/right/sym-lib-table
+  sha256: ab670e83bb93e560314e4d8fe030aaea0b3a5dfe4e9075825f45d70227f20788
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/siderakb/ergo-snm-keyboard/20e9e51e9f52749140369968b2bf5e741bf063b0/LICENSE
+  sha256: 6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/siderakb/ergo-snm-keyboard/20e9e51e9f52749140369968b2bf5e741bf063b0/README.md
+  sha256: 1287133d327ea72be12a383dfdcbc723db39e0567e81cb8f787006e485547ac0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - ErgoSNM_Keyboard/rev2/right/fp-lib-table
+  - ErgoSNM_Keyboard/rev2/right/sym-lib-table
+  footprints: 109
+  symbols: 149
+  sheets: 3
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

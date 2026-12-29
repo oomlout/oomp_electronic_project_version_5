@@ -1,0 +1,43 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyModem.git
+upstream_commit: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_ref: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_design: BulkyModem RS-232 Adapter/BulkyModem RS-232 Adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20RS-232%20Adapter/BulkyModem%20RS-232%20Adapter.kicad_pcb
+  sha256: 20a0179c9b612e7a3738b26379b05a3037cbb7cb620235fe121af1873aa47d8a
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20RS-232%20Adapter/BulkyModem%20RS-232%20Adapter.kicad_sch
+  sha256: 54b7ba5512ad2d8e3e255c8405192324618250def133486f893d3f2f1afc26b6
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20RS-232%20Adapter/BulkyModem%20RS-232%20Adapter.kicad_pro
+  sha256: eb35173c6b443f5bff099cdc1603a5d41e21ea78622b69bac8fa5488d160fa78
+- path: power.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20RS-232%20Adapter/power.kicad_sch
+  sha256: 42d0403480c10bbd7bade0a613f082b5e3bcd5109ff54d1565fca74a33250105
+- path: rs232.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20RS-232%20Adapter/rs232.kicad_sch
+  sha256: d36dd6ba3eceb151b2709e2bb6d1cf05508f985b2386021d7a08a749c9d6fb3f
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20RS-232%20Adapter/fp-lib-table
+  sha256: 4fe1573063fcdbd1cf3292350e38420af7cba705a0dc043700551651a8a142f3
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20RS-232%20Adapter/sym-lib-table
+  sha256: a5c4247a71190f8c9e7bbc0d3f4656061a04e2bde6c58d29865fe5fd7311e187
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/LICENSE
+  sha256: 94e4835c8760715a365cf7ec0c182d97d4d9b0b3538cff1b48eb6401c2888cff
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/README.md
+  sha256: 72fff19a7c2eba1f040f40c44202a781a9f6cc6bea88b59843873d5f446062b0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - BulkyModem RS-232 Adapter/fp-lib-table
+  - BulkyModem RS-232 Adapter/sym-lib-table
+  footprints: 33
+  symbols: 55
+  sheets: 3
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

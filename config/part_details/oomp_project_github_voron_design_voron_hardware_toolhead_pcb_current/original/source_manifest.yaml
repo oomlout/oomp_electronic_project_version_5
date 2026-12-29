@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/VoronDesign/Voron-Hardware.git
+upstream_commit: 5e5fca5761380576a8bb77f7301cdee90afa0e6e
+upstream_ref: 5e5fca5761380576a8bb77f7301cdee90afa0e6e
+upstream_design: V0-Umbilical/Kicad/Toolhead_PCB/Toolhead_PCB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/V0-Umbilical/Kicad/Toolhead_PCB/Toolhead_PCB.kicad_pcb
+  sha256: 200fb06c18616dd73e1a43c259f3d66918bcd0ef07884559d029f9f744743752
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/V0-Umbilical/Kicad/Toolhead_PCB/Toolhead_PCB.sch
+  sha256: cc85f0e36fddd54e0e4a7941655fc7d72089f8f235784ce7763a6a613687a31e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/V0-Umbilical/Kicad/Toolhead_PCB/Toolhead_PCB.pro
+  sha256: 21de9565cf73d08fd1bfd86057483e19ad9daf57dbc4759c0af700b09837aaea
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/V0-Umbilical/Kicad/Toolhead_PCB/Toolhead_PCB-cache.lib
+  sha256: 6c44bc9add76e578f08425da2cf11dcc7104f495107ed0fd17c30ae5c7971a42
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/LICENSE.md
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/README.md
+  sha256: 813f7fca9a887773619c6074647b4bbe77ffee3ad903f8f0ae077af79e101376
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/V0-Umbilical/README.md
+  sha256: 71a755e934451437ce43981336e1baa630372051e694253e24df5b2b7c30e075
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

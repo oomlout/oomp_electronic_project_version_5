@@ -1,0 +1,59 @@
+title: RGB clock shield
+family: clock_clock_display
+pattern:
+- board_pattern
+- clock
+- clock_display
+note: A real-time clock and RGB display connector share controller headers with a light sensor input.
+check: U1, U4 and U5 have no named signal connections in the PCB. Check which controller and panel are intended.
+nodes:
+- - connector/arduino_shield
+  - Controller headers
+  - - U2
+    - U3
+    - U6
+    - U7
+    - U1
+    - U4
+    - U5
+  - Analogue and digital headers carry display, light sensor and clock connections.
+- - clock/realtime
+  - DS1307 clock
+  - - U8
+    - Y1
+    - BT1
+    - R1
+    - R2
+  - U8 uses a separate crystal and battery.
+- - connector/display
+  - RGB panel connector
+  - - J1
+  - The panel connector combines signals from U3, U6 and U7.
+- - connector/header/power_data
+  - Light sensor connector
+  - - J2
+  - The LDR port has supply, ground and one signal to U3.
+edges:
+- - 0
+  - 1
+  - Clock
+  - Net-(U6-SDA)
+  - Net-(U6-SCL)
+- - 0
+  - 2
+  - Panel
+  - Net-(J1-R1)
+  - Net-(J1-Pin_9)
+  - Net-(J1-Pin_15)
+- - 0
+  - 3
+  - Light
+  - Net-(J2-Pin_3)
+nested:
+  B2:
+  - module: bias
+    label: Bus pull-ups
+    refs:
+    - R1
+    - R2
+    note: SDA and SCL are each pulled to the same supply as J2.

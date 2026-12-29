@@ -1,0 +1,43 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi-hardware.git
+upstream_commit: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_ref: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_design: MC33810-breakout/MC33810-breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/MC33810-breakout/MC33810-breakout.kicad_pcb
+  sha256: 3a20ece43ca01d3e108d3d42ee5d29d2b2939b018d1d0cd65da1ccd1fce3a978
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/MC33810-breakout/MC33810-breakout.kicad_sch
+  sha256: a9d80696557ff3e60b7b8a316469cccb7adceb24713dcf7fb5db9c45bbe852f2
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/MC33810-breakout/MC33810-breakout.kicad_pro
+  sha256: d54850f306620c73dce286ae739f26ea65f9980c02897e254a71f7fe57a5e801
+- path: MCZ33810.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/MC33810-breakout/MCZ33810.kicad_sch
+  sha256: c3b126f19ec17e4cb4997e78127469492dbef410ad4d1a9d27d9c496c27f05cc
+- path: MC33810-breakout.kicad_dru
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/MC33810-breakout/MC33810-breakout.kicad_dru
+  sha256: 2a819ad47205c5648645498ac454c20df4219123eab287143f9b5941dc53b069
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/MC33810-breakout/fp-lib-table
+  sha256: 1b06ee71744910c3e7299ff3591ff0aa8d1dd48599f5a373c021b1ddaba78392
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/MC33810-breakout/sym-lib-table
+  sha256: f73da882dc14f65968e1ce7baa1aed3801aba39a15070ce06542705d894495dd
+- path: upstream/1-readme.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/MC33810-breakout/readme.md
+  sha256: 2b02e9697f263aab9dfcf739558a0f3c1aac5e8156f23cdc4393cce1e14e8539
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/README.md
+  sha256: d54b623c7ba7824ee805a2417f110812f828bdb5f98ae9197b9c5381b8ddcfb2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - MC33810-breakout/fp-lib-table
+  - MC33810-breakout/sym-lib-table
+  footprints: 38
+  symbols: 52
+  sheets: 2
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

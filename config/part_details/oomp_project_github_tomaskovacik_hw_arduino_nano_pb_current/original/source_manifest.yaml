@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/tomaskovacik/hw.git
+upstream_commit: b7d2674663122be453987875e13449d3cf13da8b
+upstream_ref: b7d2674663122be453987875e13449d3cf13da8b
+upstream_design: kicad/arduino_nanoPB/arduino_nanoPB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/arduino_nanoPB/arduino_nanoPB.kicad_pcb
+  sha256: f3b20773103f1cee3965574090b108f76ad8542987f80be3500f713bd5ca5ad8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/arduino_nanoPB/arduino_nanoPB.sch
+  sha256: 109e29a5be08b6330b0364f338d3bef8ca3f33c2cc5cf6f8d183d8aee949f8ba
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/arduino_nanoPB/arduino_nanoPB.pro
+  sha256: b37a08cd8ad3fb61a9f7d466d936f2be9a4a3e63c5d95c2d1e61c1886ae3b9a0
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/arduino_nanoPB/arduino_nanoPB-cache.lib
+  sha256: 27c620d3fe1cb99d7276138a3a6030dcc1041fe6abc4702b854e8479c353cd61
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/LICENSE.md
+  sha256: 04c115b982c1ff9beff16358b98685069bc9113f57fedaf94f3f44d3307271cc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/README.md
+  sha256: 2989216a282f67beb825405ca492154e1217c43d7d918074427978a82ae88fe5
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/README.md
+  sha256: 70323f208dfdcbc6bbbbec1c557bb989218b94d0d9345bd8b346ac7aa811cc39
+- path: upstream/4-LICENSE.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/arduino_nanoPB/LICENSE.md
+  sha256: 3e976176dec037ecb34de78f6b67040dee8d015915d702854c6c8b2308fcb557
+- path: upstream/5-README.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/arduino_nanoPB/README.md
+  sha256: 76f686c9a7bf4dd235c0d7fa837460f87fce08ff99800957f06b2411b30a6c28
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 5

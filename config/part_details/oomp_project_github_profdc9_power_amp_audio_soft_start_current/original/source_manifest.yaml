@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/profdc9/PowerAmpAudio.git
+upstream_commit: dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66
+upstream_ref: dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66
+upstream_design: SoftStart/SoftStart
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/SoftStart/SoftStart.kicad_pcb
+  sha256: c2609531d39796353349aa136e5cf2f62f7386f7d6e9cf9a431330ea934f8007
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/SoftStart/SoftStart.sch
+  sha256: 9976d410176dc8af07b05af0467d9990d31068ea87a0cbddcae851cbcfa09e94
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/SoftStart/SoftStart.pro
+  sha256: be10081cef99a67b44a6186c59ed639bcb6c99da6e9ef9a9867e9a905887d565
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/SoftStart/SoftStart-cache.lib
+  sha256: dbff9003239d7eb3ffcfe18e2377101e8042d0ae6433d726dbfa4eb4ace0caf1
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/README.md
+  sha256: 0e71bd4091f7434c6383d9827662d415abd89d5eaceb2bb6ca99721329e23b11
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

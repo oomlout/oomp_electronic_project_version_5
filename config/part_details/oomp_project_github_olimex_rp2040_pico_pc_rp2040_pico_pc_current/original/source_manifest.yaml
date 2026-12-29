@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/RP2040-PICO-PC.git
+upstream_commit: ed0402adcdf9395f33c8d50def897c33ce96b5c3
+upstream_ref: ed0402adcdf9395f33c8d50def897c33ce96b5c3
+upstream_design: HARDWARE/RP2040-PICO-PC hardware revision B/RP2040-PICO-PC_rev_B
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040-PICO-PC/ed0402adcdf9395f33c8d50def897c33ce96b5c3/HARDWARE/RP2040-PICO-PC%20hardware%20revision%20B/RP2040-PICO-PC_rev_B.kicad_pcb
+  sha256: 993e780242ef02ab1c1928e44fc728671deb87f2afb6faf529c35523ea700d7f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040-PICO-PC/ed0402adcdf9395f33c8d50def897c33ce96b5c3/HARDWARE/RP2040-PICO-PC%20hardware%20revision%20B/RP2040-PICO-PC_rev_B.sch
+  sha256: 430af46fd2fce5bb9145c2416027fe08032c3628ff9e8b604ce34792aacee15a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040-PICO-PC/ed0402adcdf9395f33c8d50def897c33ce96b5c3/HARDWARE/RP2040-PICO-PC%20hardware%20revision%20B/RP2040-PICO-PC_rev_B.pro
+  sha256: 4f8431341326e0833aacf5f99f3783d2b8aecaaaf1fe8f368a50233530b0f50e
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040-PICO-PC/ed0402adcdf9395f33c8d50def897c33ce96b5c3/HARDWARE/RP2040-PICO-PC%20hardware%20revision%20B/RP2040-PICO-PC_rev_B-cache.lib
+  sha256: ecbad70336637cbf7ccb4f4ea214f21e2685bb82a91837675b3bafbd9e6383e8
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040-PICO-PC/ed0402adcdf9395f33c8d50def897c33ce96b5c3/HARDWARE/README.md
+  sha256: 553948070c4e10fa37785c255499b257c42bd7771241a049de3d0ccb9025c39b
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040-PICO-PC/ed0402adcdf9395f33c8d50def897c33ce96b5c3/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040-PICO-PC/ed0402adcdf9395f33c8d50def897c33ce96b5c3/README.md
+  sha256: 4f512b2d42dfb5ead839b9fe455adecfa613b633ac430dc3dadbbc7305a45cc7
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

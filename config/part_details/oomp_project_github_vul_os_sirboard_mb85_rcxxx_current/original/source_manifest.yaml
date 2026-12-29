@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Modules/SirKeep/MB85RCXXX/MB85RCXXX
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Modules/SirKeep/MB85RCXXX/MB85RCXXX.kicad_pcb
+  sha256: 2be89ebd329c9a4245a8a0ba54a1d05b839db43e2d5407da99c87abf19a8fb5b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Modules/SirKeep/MB85RCXXX/MB85RCXXX.sch
+  sha256: 6037b8ecf8be3ef618d1df56f33b684430a8cb1bf8502b866a348d2bc75c0e50
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Modules/SirKeep/MB85RCXXX/MB85RCXXX.pro
+  sha256: 76be6b553f2e7149a744df4dc96e1e9d6dcd2f75a696bbd0e394043cf819f35c
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Modules/SirKeep/MB85RCXXX/MB85RCXXX-cache.lib
+  sha256: f5349f0758663d984290bef95e2785b5331ca571a8e637cbec513e5ee803f515
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Modules/SirKeep/README.md
+  sha256: b28fee9a7c758e1ab576e926356dda4c8272bd3ff85b38dd8f2a442b9d7d9c56
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

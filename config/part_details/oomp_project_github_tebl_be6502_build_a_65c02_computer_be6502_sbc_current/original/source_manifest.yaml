@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BE6502-Build-a-65c02-computer.git
+upstream_commit: 4ca727ed6329626ecbd858c24cd1ece420efed22
+upstream_ref: 4ca727ed6329626ecbd858c24cd1ece420efed22
+upstream_design: BE6502 SBC/BE6502 SBC
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BE6502-Build-a-65c02-computer/4ca727ed6329626ecbd858c24cd1ece420efed22/BE6502%20SBC/BE6502%20SBC.kicad_pcb
+  sha256: 1f9f34e0965aef33e2268b16f4e19a43c1b7a2c2b256e5186cd0deee337afdc2
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tebl/BE6502-Build-a-65c02-computer/4ca727ed6329626ecbd858c24cd1ece420efed22/BE6502%20SBC/BE6502%20SBC.sch
+  sha256: 6369eb679c29d96e08146434c3e02462fcb17ba855f5c17a15e917146fe861dd
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tebl/BE6502-Build-a-65c02-computer/4ca727ed6329626ecbd858c24cd1ece420efed22/BE6502%20SBC/BE6502%20SBC.pro
+  sha256: ca495d5e398fe304f50053e9d662217d8b216acae8153cd81f18ec0c6230f7fc
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tebl/BE6502-Build-a-65c02-computer/4ca727ed6329626ecbd858c24cd1ece420efed22/BE6502%20SBC/BE6502%20SBC-cache.lib
+  sha256: 6681fd5e3869b37fd31ccb52c39a24bf35b8dae8a282ec0aa11a6c4ffcf364ef
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BE6502-Build-a-65c02-computer/4ca727ed6329626ecbd858c24cd1ece420efed22/BE6502%20SBC/README.md
+  sha256: 4f07a617a2eb7526d92557d64e6da03310993399903df16a5a964a2e2fff37ea
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/tebl/BE6502-Build-a-65c02-computer/4ca727ed6329626ecbd858c24cd1ece420efed22/LICENSE.txt
+  sha256: 60142a73e57a208d178a74fd43ad37badaa95d552108c13c614d8c1e26c4c366
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BE6502-Build-a-65c02-computer/4ca727ed6329626ecbd858c24cd1ece420efed22/README.md
+  sha256: 72b08e6de46a80fffb5df9961e16c2c2ae03e05e3bfd8462d7edc1b3a71dd2c1
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

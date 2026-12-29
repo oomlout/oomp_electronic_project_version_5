@@ -1,0 +1,696 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: tinkerforge
+taxonomy_5: rs485_bricklet
+project_github_user: tinkerforge
+project_github_repository: rs485-bricklet
+project_github_url: https://github.com/Tinkerforge/rs485-bricklet
+project_git_url: https://github.com/Tinkerforge/rs485-bricklet.git
+project_git_ref: b8a73a8f74a44a46bb9635ea25bc0497673d727b
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: rs485
+project_file_path: hardware/rs485
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: rs485
+taxonomy_7: current
+project_board: rs485
+project_board_name: rs485
+project_board_url: https://github.com/Tinkerforge/rs485-bricklet/blob/b8a73a8f74a44a46bb9635ea25bc0497673d727b/hardware/rs485.kicad_pcb
+project_legacy_kicad_sources:
+- hardware/rs485.pro
+- hardware/rs485.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-README.rst
+  - upstream/2-LICENSE.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: d012581c6d81
+  batch: 47
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: b8a73a8f74a44a46bb9635ea25bc0497673d727b
+  files:
+    working.kicad_pcb: 5896e66996323842c760622a0b1f46acc28eba8253d72f7ee1ed441687dd7be2
+    working.sch: cb4deb27cae9f17a5c7ac99369965a3f81fb9e25655dd49d20c40851b7f01648
+  restriction_flags:
+  - upstream/2-LICENSE.txt
+  notices: 2
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 467f1fce8b0461cf002a68ef629cc0e4f1ad4741613e646457e40ab62802cf4a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 57204900e4794e84a27361c13c742c97359672cd8ec5bc5c5d4a9439185fc884
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: RP1
+    value: 1k
+    footprint: kicad-libraries:0603X4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: WE-SL
+    footprint: kicad-libraries:WE-SL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RP2
+    value: 10k
+    footprint: kicad-libraries:0603X4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U6
+    value: SP3491
+    footprint: kicad-libraries:SOIC-14_3.9x8.7mm_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: XMC1404
+    footprint: kicad-libraries:QFN48-EP2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X1
+    value: 16MHz
+    footprint: kicad-libraries:CRYSTAL_3225
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RP3
+    value: 10k
+    footprint: kicad-libraries:0603X4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: yellow
+    footprint: D0603E
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_yellow
+    candidate: null
+  - reference: D2
+    value: red
+    footprint: D0603E
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: D3
+    value: blue
+    footprint: D0603E
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_blue
+    candidate: null
+  - reference: D4
+    value: SMAJ24CA
+    footprint: DO-214AC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D5
+    value: SMAJ24CA
+    footprint: DO-214AC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D6
+    value: SMAJ24CA
+    footprint: DO-214AC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D7
+    value: SMAJ24CA
+    footprint: DO-214AC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: CON-SENSOR2
+    footprint: CON-SENSOR2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: SW_DIP_4
+    footprint: SW_DIP_4_THT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 2.2k
+    footprint: R0603F
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: C0603F
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: C0603F
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C3
+    value: 100nF
+    footprint: C0603F
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 100nF
+    footprint: C0603F
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: 100nF
+    footprint: C0603F
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C6
+    value: 220nF
+    footprint: C0603F
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_220_nano_farad
+    candidate: null
+  - reference: C7
+    value: 100nF
+    footprint: C0603E
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C8
+    value: 10pF
+    footprint: C0603F
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_pico_farad
+    candidate: null
+  - reference: C9
+    value: 10pF
+    footprint: C0603F
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_pico_farad
+    candidate: null
+  - reference: P3
+    value: CONN_5
+    footprint: AKL_5_5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 2.7k
+    footprint: R0603F
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2700_ohm
+    candidate: null
+  - reference: R5
+    value: 2.7k
+    footprint: R0603F
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2700_ohm
+    candidate: null
+  - reference: R1
+    value: '120'
+    footprint: R0805E
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_120_ohm
+    candidate: null
+  - reference: R2
+    value: '120'
+    footprint: R0805E
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_120_ohm
+    candidate: null
+  - reference: R6
+    value: 2.7k
+    footprint: R0603F
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2700_ohm
+    candidate: null
+  - reference: R7
+    value: 2.2k
+    footprint: R0603F
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: R8
+    value: 2.7k
+    footprint: R0603F
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2700_ohm
+    candidate: null
+  - reference: PTC1
+    value: 0ZCJ0016FF2E
+    footprint: C1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R9
+    value: '0'
+    footprint: R0402E
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: FB1
+    value: FILTER
+    footprint: kicad-libraries:R0603F
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RP101
+    value: '82'
+    footprint: kicad-libraries:4X0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C101
+    value: 220pF
+    footprint: kicad-libraries:C0402F
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_220_pico_farad
+    candidate: null
+  - reference: R101
+    value: 10k
+    footprint: R0603F
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  status: ready
+  width: 40.0
+  height: 40.0
+  thickness: 1.6002
+  origin:
+  - 125.3
+  - 83.1
+  outline:
+  - - - 0.0
+      - 2.5
+    - - 0.0
+      - 37.5
+  - - - 0.0
+      - 2.5
+    - - 0.0
+      - 2.5
+    - - 0.0085
+      - 2.2936
+    - - 0.0341
+      - 2.0885
+    - - 0.0765
+      - 1.8863
+    - - 0.1355
+      - 1.6883
+    - - 0.2106
+      - 1.4958
+    - - 0.3013
+      - 1.3101
+    - - 0.4071
+      - 1.1326
+    - - 0.5271
+      - 0.9645
+    - - 0.6607
+      - 0.8068
+    - - 0.8068
+      - 0.6607
+    - - 0.9645
+      - 0.5271
+    - - 1.1326
+      - 0.4071
+    - - 1.3101
+      - 0.3013
+    - - 1.4958
+      - 0.2106
+    - - 1.6883
+      - 0.1355
+    - - 1.8863
+      - 0.0765
+    - - 2.0885
+      - 0.0341
+    - - 2.2936
+      - 0.0085
+    - - 2.5
+      - 0.0
+    - - 2.5
+      - 0.0
+  - - - 2.5
+      - 0.0
+    - - 37.5
+      - 0.0
+  - - - 2.5
+      - 40.0
+    - - 2.5
+      - 40.0
+    - - 2.2936
+      - 39.9915
+    - - 2.0885
+      - 39.9659
+    - - 1.8863
+      - 39.9235
+    - - 1.6883
+      - 39.8645
+    - - 1.4958
+      - 39.7894
+    - - 1.3101
+      - 39.6987
+    - - 1.1326
+      - 39.5929
+    - - 0.9645
+      - 39.4729
+    - - 0.8068
+      - 39.3393
+    - - 0.6607
+      - 39.1932
+    - - 0.5271
+      - 39.0355
+    - - 0.4071
+      - 38.8674
+    - - 0.3013
+      - 38.6899
+    - - 0.2106
+      - 38.5042
+    - - 0.1355
+      - 38.3117
+    - - 0.0765
+      - 38.1137
+    - - 0.0341
+      - 37.9115
+    - - 0.0085
+      - 37.7064
+    - - 0.0
+      - 37.5
+    - - 0.0
+      - 37.5
+  - - - 37.5
+      - 0.0
+    - - 37.5
+      - 0.0
+    - - 37.7064
+      - 0.0085
+    - - 37.9115
+      - 0.0341
+    - - 38.1137
+      - 0.0765
+    - - 38.3117
+      - 0.1355
+    - - 38.5042
+      - 0.2106
+    - - 38.6899
+      - 0.3013
+    - - 38.8674
+      - 0.4071
+    - - 39.0355
+      - 0.5271
+    - - 39.1932
+      - 0.6607
+    - - 39.3393
+      - 0.8068
+    - - 39.4729
+      - 0.9645
+    - - 39.5929
+      - 1.1326
+    - - 39.6987
+      - 1.3101
+    - - 39.7894
+      - 1.4958
+    - - 39.8645
+      - 1.6883
+    - - 39.9235
+      - 1.8863
+    - - 39.9659
+      - 2.0885
+    - - 39.9915
+      - 2.2936
+    - - 40.0
+      - 2.5
+    - - 40.0
+      - 2.5
+  - - - 37.5
+      - 40.0
+    - - 2.5
+      - 40.0
+  - - - 40.0
+      - 37.5
+    - - 40.0
+      - 37.5
+    - - 39.9915
+      - 37.7064
+    - - 39.9659
+      - 37.9115
+    - - 39.9235
+      - 38.1137
+    - - 39.8645
+      - 38.3117
+    - - 39.7894
+      - 38.5042
+    - - 39.6987
+      - 38.6899
+    - - 39.5929
+      - 38.8674
+    - - 39.4729
+      - 39.0355
+    - - 39.3393
+      - 39.1932
+    - - 39.1932
+      - 39.3393
+    - - 39.0355
+      - 39.4729
+    - - 38.8674
+      - 39.5929
+    - - 38.6899
+      - 39.6987
+    - - 38.5042
+      - 39.7894
+    - - 38.3117
+      - 39.8645
+    - - 38.1137
+      - 39.9235
+    - - 37.9115
+      - 39.9659
+    - - 37.7064
+      - 39.9915
+    - - 37.5
+      - 40.0
+    - - 37.5
+      - 40.0
+  - - - 40.0
+      - 37.5
+    - - 40.0
+      - 2.5
+  holes:
+  - reference: U2
+    role: locating
+    x: 2.5
+    y: 2.5
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U3
+    role: locating
+    x: 2.5
+    y: 37.5
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U4
+    role: locating
+    x: 37.5
+    y: 37.5
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U5
+    role: locating
+    x: 37.5
+    y: 2.5
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  pins:
+  - reference: P1
+    pin: '1'
+    name: Net-(P1-Pad1)
+    net: Net-(P1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 16.25
+    y: 35.4
+  - reference: P1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.5
+    y: 35.4
+  - reference: P1
+    pin: '3'
+    name: Net-(C1-Pad2)
+    net: Net-(C1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 18.75
+    y: 35.4
+  - reference: P1
+    pin: '4'
+    name: Net-(P1-Pad4)
+    net: Net-(P1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 20.0
+    y: 35.4
+  - reference: P1
+    pin: '5'
+    name: Net-(P1-Pad5)
+    net: Net-(P1-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 21.25
+    y: 35.4
+  - reference: P1
+    pin: '6'
+    name: Net-(P1-Pad6)
+    net: Net-(P1-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 22.5
+    y: 35.4
+  - reference: P1
+    pin: '7'
+    name: Net-(C101-Pad1)
+    net: Net-(C101-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 23.75
+    y: 35.4
+  - reference: P1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.1
+    y: 38.8
+  - reference: P1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.9
+    y: 38.8
+  - reference: P3
+    pin: '1'
+    name: Earth
+    net: Earth
+    description: PCB net, function unverified
+    side: front
+    x: 10.0
+    y: 5.7
+  - reference: P3
+    pin: '2'
+    name: ~{RX}
+    net: ~{RX}
+    description: Serial receive (inferred)
+    side: front
+    x: 15.0
+    y: 5.7
+  - reference: P3
+    pin: '3'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 20.0
+    y: 5.7
+  - reference: P3
+    pin: '4'
+    name: ~{TX}
+    net: ~{TX}
+    description: Serial transmit (inferred)
+    side: front
+    x: 25.0
+    y: 5.7
+  - reference: P3
+    pin: '5'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 30.0
+    y: 5.7
+# END generated CAD

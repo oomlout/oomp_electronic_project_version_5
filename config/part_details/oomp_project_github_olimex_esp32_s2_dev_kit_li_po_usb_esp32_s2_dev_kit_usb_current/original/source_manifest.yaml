@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/ESP32-S2-DevKit-LiPo-USB.git
+upstream_commit: b7b162075fead3cf18f8e76d8844c11e31175428
+upstream_ref: b7b162075fead3cf18f8e76d8844c11e31175428
+upstream_design: HARDWARE/ESP32-S2-DevKit-USB-Rev-B/ESP32-S2-DevKit-USB_Rev_B
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-S2-DevKit-LiPo-USB/b7b162075fead3cf18f8e76d8844c11e31175428/HARDWARE/ESP32-S2-DevKit-USB-Rev-B/ESP32-S2-DevKit-USB_Rev_B.kicad_pcb
+  sha256: e190f54851a5e5cf6a7ad804f5ddb43f95e94c4a4828d4301985173956c07e40
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-S2-DevKit-LiPo-USB/b7b162075fead3cf18f8e76d8844c11e31175428/HARDWARE/ESP32-S2-DevKit-USB-Rev-B/ESP32-S2-DevKit-USB_Rev_B.sch
+  sha256: 4baa247f054bad2c77ca29414f7312065f4aacba698bb1110b424742a7426312
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-S2-DevKit-LiPo-USB/b7b162075fead3cf18f8e76d8844c11e31175428/HARDWARE/ESP32-S2-DevKit-USB-Rev-B/ESP32-S2-DevKit-USB_Rev_B.pro
+  sha256: 7e536b43991611885f78cac73fa7b19c9600140f8e7b0ff07a43de7d6b847edd
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-S2-DevKit-LiPo-USB/b7b162075fead3cf18f8e76d8844c11e31175428/HARDWARE/ESP32-S2-DevKit-USB-Rev-B/ESP32-S2-DevKit-USB_Rev_B-cache.lib
+  sha256: aa3fa8503904c05e4792cafe514d759bb387808ea4550b6408278fdb7039fc3e
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-S2-DevKit-LiPo-USB/b7b162075fead3cf18f8e76d8844c11e31175428/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-S2-DevKit-LiPo-USB/b7b162075fead3cf18f8e76d8844c11e31175428/README.md
+  sha256: b02733bd1f66fd0eed31f711c4e72c328330fb3b857ea8aac98198f26bd8563e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

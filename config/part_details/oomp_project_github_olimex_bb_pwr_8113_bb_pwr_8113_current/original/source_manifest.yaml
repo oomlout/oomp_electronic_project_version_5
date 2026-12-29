@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/BB-PWR-8113.git
+upstream_commit: 60a06fa5f1a5af99f0ab4949a8bc9a0536634ed6
+upstream_ref: 60a06fa5f1a5af99f0ab4949a8bc9a0536634ed6
+upstream_design: BB-PWR-8113_revA
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-8113/60a06fa5f1a5af99f0ab4949a8bc9a0536634ed6/BB-PWR-8113_revA.kicad_pcb
+  sha256: f000bffae2c5dd00d69dd0b007a257123f8040a6d237cebc99901583dd8e3f89
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-8113/60a06fa5f1a5af99f0ab4949a8bc9a0536634ed6/BB-PWR-8113_revA.sch
+  sha256: 907bebe2c68cc99a644d380c649118333eff6e38f0c049a708ae97521f4f921a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-8113/60a06fa5f1a5af99f0ab4949a8bc9a0536634ed6/BB-PWR-8113_revA.pro
+  sha256: cfe2e9876415455ceefb6690d1b65332c8c2ce0cfe4dc1bac1ae4e4d5233ef60
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-8113/60a06fa5f1a5af99f0ab4949a8bc9a0536634ed6/BB-PWR-8113_revA-cache.lib
+  sha256: 2a04302076e0fb077b042e6b51216cf4821821fddbadccfa51c8f8e01ea74ba3
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-8113/60a06fa5f1a5af99f0ab4949a8bc9a0536634ed6/LICENSE
+  sha256: c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-8113/60a06fa5f1a5af99f0ab4949a8bc9a0536634ed6/README.md
+  sha256: f42fb855d1fb8d4eb70748f2f78dd15dd3e8c20ac5c41df0810f09b3c3678bc1
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

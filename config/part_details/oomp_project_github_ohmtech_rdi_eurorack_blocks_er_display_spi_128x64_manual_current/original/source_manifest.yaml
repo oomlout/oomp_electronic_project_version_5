@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/ohmtech-rdi/eurorack-blocks.git
+upstream_commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_design: build-system/erbui/generators/front_pcb/er.display.spi.128x64.manual/er.display.spi.128x64.manual
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/er.display.spi.128x64.manual/er.display.spi.128x64.manual.kicad_pcb
+  sha256: e205a784c9642bcf4df9ab95701a9e7d503c2b457e8a8a0cb842d80378158158
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/er.display.spi.128x64.manual/er.display.spi.128x64.manual.kicad_sch
+  sha256: 3bb80925a0258764a02c84f29586810a72e2d27477e5221640d3f9b35480ccd7
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/er.display.spi.128x64.manual/er.display.spi.128x64.manual.kicad_pro
+  sha256: 8b3bfcf363ba83644fe3b5fa99097242cf4a29eb84e376e04727919f88756114
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/er.display.spi.128x64.manual/fp-lib-table
+  sha256: 898859f91758a24c1a25b2095c30190f56b53985481afd694905e8add479c8b9
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/er.display.spi.128x64.manual/sym-lib-table
+  sha256: ee88dd81e03336c970e336937700eb7bacc75351087fbc259e732fc6fd83db8f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/LICENSE
+  sha256: 4896906712357e1d8729a9526e9c48e9f2df14532991c79ca860e8eb19ad9895
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/README.md
+  sha256: 3ba4219f876705f96a0ade2e4c62eb6a142250ba69a8d5a73e8f662f49bd5df4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - build-system/erbui/generators/front_pcb/er.display.spi.128x64.manual/fp-lib-table
+  - build-system/erbui/generators/front_pcb/er.display.spi.128x64.manual/sym-lib-table
+  footprints: 1
+  symbols: 3
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

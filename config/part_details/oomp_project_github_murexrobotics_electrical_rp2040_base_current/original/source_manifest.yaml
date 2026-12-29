@@ -1,0 +1,32 @@
+format: kicad
+upstream_repository: https://github.com/murexrobotics/electrical.git
+upstream_commit: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_ref: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_design: archives/rp2040_base/rp2040_base
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/archives/rp2040_base/rp2040_base.kicad_pcb
+  sha256: 97fd91c213fd30ebaf146910e0dac57ce3a5830f2c77ce93b239ada413beb999
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/archives/rp2040_base/rp2040_base.kicad_sch
+  sha256: d79e6fbe5d9c03c4fc97d0d84a537cadbb89fcf39f5386dc0610d097690aca48
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/archives/rp2040_base/rp2040_base.kicad_pro
+  sha256: 227b11ac37f5b52a9aa0447a7886b6461bf451fc2ff443cad4b4ffc766e38f7b
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/archives/rp2040_base/fp-lib-table
+  sha256: cdd63cdc2948e659cb321406d02925ba37e9a4aeb8d544bbed7895761638982f
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/archives/rp2040_base/sym-lib-table
+  sha256: 45c785ea77097fd1969021d40ad1ad7b2d5784f66a9a6d5715f29df3072aa3d9
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/LICENSE
+  sha256: c6fb20aff1699a2f629f59520f4490a14412107184ef20932aa0e11d25dfb0e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/README.md
+  sha256: 529257da54188c0dd87735df4017e56ca3d5bf1bb0380749e3a82ff7ee6beda5
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/archives/README.md
+  sha256: a07502c1e437401b1f9309bde5d65420b12e1059adc4bd36ed48938f10100a86
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

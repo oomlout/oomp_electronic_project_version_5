@@ -1,0 +1,44 @@
+format: kicad
+upstream_repository: https://github.com/murexrobotics/electrical.git
+upstream_commit: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_ref: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_design: power/power
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/power/power.kicad_pcb
+  sha256: 55f7fe37a5e621ba65862d6840b84a455598fd1bad6db01c191d562b57ab9959
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/power/power.kicad_sch
+  sha256: 031600cb38412cc8390833a1322eaf67bccbc07feb84588308bfaea9f0f64327
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/power/power.kicad_pro
+  sha256: 07c45c798fad62f27bd6d39b9aec9cf9ea1395b8cb39c4029ea922bd03b1ce6f
+- path: INA226.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/power/INA226.kicad_sch
+  sha256: 0aeb583915701e19d18d01527bd9e371afdaf6ecdf52d22c987b3fef9c07650f
+- path: LTC4352.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/power/LTC4352.kicad_sch
+  sha256: eb7494e6e00d8acc433ac445591aaf7ce8cda81dbccc6ab5a87eccdba9b05da4
+- path: TPS568230.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/power/TPS568230.kicad_sch
+  sha256: 9df4573a2635d2546d911802b21499e376ed3601b198c74ef7d51dda733cc79a
+- path: TPS568230B.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/power/TPS568230B.kicad_sch
+  sha256: 3fe620f356c76407ff0e8c465c2f76c1fa1de02c0dd6489a1fee75ce2ca640bb
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/power/fp-lib-table
+  sha256: f98f54616270169ce438181cb4cc25cdf96e962ee346fdba244c9bb1764ac3d2
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/power/sym-lib-table
+  sha256: cdb002a7f64d9966da48d22f0e153549bd6bf435a2fdd057b819062ceca8561f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/LICENSE
+  sha256: c6fb20aff1699a2f629f59520f4490a14412107184ef20932aa0e11d25dfb0e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/README.md
+  sha256: 529257da54188c0dd87735df4017e56ca3d5bf1bb0380749e3a82ff7ee6beda5
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/power/README.md
+  sha256: f3ec247c8c289c849ad1bc86a769ca434fbfe59c6effac2fbd9f21c3a97f7e88
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

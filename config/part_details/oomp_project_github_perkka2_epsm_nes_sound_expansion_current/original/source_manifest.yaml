@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Perkka2/EPSM.git
+upstream_commit: 671910050e0c0f1750c1d1c0c9153a56a9af8c92
+upstream_ref: 671910050e0c0f1750c1d1c0c9153a56a9af8c92
+upstream_design: NES Simple Famicom Expansion Audio Module/Nes Sound Expansion
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Perkka2/EPSM/671910050e0c0f1750c1d1c0c9153a56a9af8c92/NES%20Simple%20Famicom%20Expansion%20Audio%20Module/Nes%20Sound%20Expansion.kicad_pcb
+  sha256: 90465780fe7358693ae75eb90e6e04c3ce811d446bc82a861490b7e5ff52752d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Perkka2/EPSM/671910050e0c0f1750c1d1c0c9153a56a9af8c92/NES%20Simple%20Famicom%20Expansion%20Audio%20Module/Nes%20Sound%20Expansion.sch
+  sha256: a2a9a312b479952809949521f69799f7977c1cfbec6b4d168c76c394a059ce12
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Perkka2/EPSM/671910050e0c0f1750c1d1c0c9153a56a9af8c92/NES%20Simple%20Famicom%20Expansion%20Audio%20Module/Nes%20Sound%20Expansion.pro
+  sha256: b4ff787e58ee3af8d96a56d0aff70877f00b24f122454ec65b8b8fa538fac131
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Perkka2/EPSM/671910050e0c0f1750c1d1c0c9153a56a9af8c92/NES%20Simple%20Famicom%20Expansion%20Audio%20Module/Nes%20Sound%20Expansion-cache.lib
+  sha256: 9da3ba1b48f2e919237001736e2a5760ef72ee8babd7d08bca735ac3f3b87a7d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/Perkka2/EPSM/671910050e0c0f1750c1d1c0c9153a56a9af8c92/LICENSE
+  sha256: a197963264e04b1fccf0ef4055989cb8302c8d03eb441c69966d2064eab25573
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Perkka2/EPSM/671910050e0c0f1750c1d1c0c9153a56a9af8c92/README.md
+  sha256: 23c3c38663e5a4b83bd189dfeff0aa25d1de22606ca38c94ef313a3c0c73cb38
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

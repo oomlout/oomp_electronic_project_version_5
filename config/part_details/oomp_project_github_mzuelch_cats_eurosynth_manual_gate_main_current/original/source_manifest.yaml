@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/mzuelch/CATs-Eurosynth.git
+upstream_commit: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_ref: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_design: Modules/Standard Line/Manual Gate/Electronics/Main/Manual Gate Main
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Manual%20Gate/Electronics/Main/Manual%20Gate%20Main.kicad_pcb
+  sha256: 9da9ad52805d3ffe98cfb3d8feeab304be64c20f6010ca141cb7ff1a0829c0de
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Manual%20Gate/Electronics/Main/Manual%20Gate%20Main.sch
+  sha256: b6166e2bb2f1e5e4aaa2d321b8dbf7dc9c175172d69fc5f9e349de315eda3f9d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Manual%20Gate/Electronics/Main/Manual%20Gate%20Main.pro
+  sha256: 395f6813ade8518b15fc1746101e38e60ede3a0ff37dba2cf379c74a9118a0cc
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/LICENSE
+  sha256: b6423d43d0826c618f840bf7a028a7badc87d7ccf7b61e791a1abedb00f52946
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/README.md
+  sha256: cba074ba507f311e3599a046acf9089dae46aa41f554d3ece8a1526c1838457c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 04dd7500cf70
+  cache_sha256: 6d5d43c0d7c2b0034a53e5513e073e6ba6f2e5fc9ca1d54d71e7fe0ce7d7793f
+  evidence_sha256: 9b3bc4826d29a6195a9cc0c8604c7af000ea751e8b2bbfca688b36b75dd4aeec
+  nets: 35
+  connectivity: a60da3d54789b5627864d61dbd8cf2753f40735cceab89f06639735112fd5f0e
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

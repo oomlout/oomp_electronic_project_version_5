@@ -1,0 +1,264 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: ohmtech_rdi
+taxonomy_5: eurorack_blocks
+project_github_user: ohmtech_rdi
+project_github_repository: eurorack-blocks
+project_github_url: https://github.com/ohmtech-rdi/eurorack-blocks
+project_git_url: https://github.com/ohmtech-rdi/eurorack-blocks.git
+project_git_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+project_sparse_checkout: true
+project_version: current
+project_file_folder: blocks/multiplexer
+project_file_basename: multiplexer
+project_file_path: blocks/multiplexer/multiplexer
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: multiplexer
+taxonomy_7: current
+project_board: multiplexer
+project_board_name: multiplexer
+project_board_url: https://github.com/ohmtech-rdi/eurorack-blocks/blob/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/multiplexer/multiplexer.kicad_pcb
+project_legacy_kicad_sources:
+- blocks/multiplexer/multiplexer.pro
+- blocks/multiplexer/multiplexer.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  - upstream/3-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 7720c5b21f88
+  batch: 221
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+  files:
+    working.kicad_pcb: 562c65441ded8f7fe4d098454c35598f9324648705ab795489ce6612e474ce66
+    working.sch: dc6178b4683b37f4322ff0316337f1b4a30cdd4ce0c29daf1297b7baac413c86
+  restriction_flags:
+  - upstream/2-README.md
+  notices: 3
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 812ba2dfa087d04ea8f312b7b2d07c9e23bca6e052c066c0d92a6b9bc5d4ae71
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b22335a64d324c1a4a45d0496fc189a242c088892ce241efa3d9d36a1119b862
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 1n
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_nano_farad
+    candidate: null
+  - reference: U1
+    value: '4051'
+    footprint: Package_SO:TSSOP-16_4.4x5mm_P0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J2
+    value: BOTTOM
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: J3
+    value: TOP
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  status: ready
+  width: 22.0
+  height: 19.0
+  thickness: 1.6
+  origin:
+  - 101.0
+  - 56.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 19.0
+  - - - 0.0
+      - 19.0
+    - - 22.0
+      - 19.0
+  - - - 22.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 22.0
+      - 19.0
+    - - 22.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: IN7
+    net: IN7
+    description: PCB net, function unverified
+    side: back
+    x: 2.64
+    y: 17.16
+  - reference: J2
+    pin: '2'
+    name: IN5
+    net: IN5
+    description: PCB net, function unverified
+    side: back
+    x: 5.18
+    y: 17.16
+  - reference: J2
+    pin: '3'
+    name: IN6
+    net: IN6
+    description: PCB net, function unverified
+    side: back
+    x: 7.72
+    y: 17.16
+  - reference: J2
+    pin: '4'
+    name: IN4
+    net: IN4
+    description: PCB net, function unverified
+    side: back
+    x: 10.26
+    y: 17.16
+  - reference: J2
+    pin: '5'
+    name: IN2
+    net: IN2
+    description: PCB net, function unverified
+    side: back
+    x: 12.8
+    y: 17.16
+  - reference: J2
+    pin: '6'
+    name: IN1
+    net: IN1
+    description: PCB net, function unverified
+    side: back
+    x: 15.34
+    y: 17.16
+  - reference: J2
+    pin: '7'
+    name: IN0
+    net: IN0
+    description: PCB net, function unverified
+    side: back
+    x: 17.88
+    y: 17.16
+  - reference: J2
+    pin: '8'
+    name: IN3
+    net: IN3
+    description: PCB net, function unverified
+    side: back
+    x: 20.42
+    y: 17.16
+  - reference: J3
+    pin: '1'
+    name: OUT
+    net: OUT
+    description: PCB net, function unverified
+    side: back
+    x: 2.64
+    y: 1.92
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 5.18
+    y: 1.92
+  - reference: J3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.72
+    y: 1.92
+  - reference: J3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 10.26
+    y: 1.92
+  - reference: J3
+    pin: '5'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 12.8
+    y: 1.92
+  - reference: J3
+    pin: '6'
+    name: ADDR_2
+    net: ADDR_2
+    description: PCB net, function unverified
+    side: back
+    x: 15.34
+    y: 1.92
+  - reference: J3
+    pin: '7'
+    name: ADDR_1
+    net: ADDR_1
+    description: PCB net, function unverified
+    side: back
+    x: 17.88
+    y: 1.92
+  - reference: J3
+    pin: '8'
+    name: ADDR_0
+    net: ADDR_0
+    description: PCB net, function unverified
+    side: back
+    x: 20.42
+    y: 1.92
+# END generated CAD

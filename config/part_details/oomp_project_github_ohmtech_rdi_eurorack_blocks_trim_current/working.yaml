@@ -1,0 +1,200 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: ohmtech_rdi
+taxonomy_5: eurorack_blocks
+project_github_user: ohmtech_rdi
+project_github_repository: eurorack-blocks
+project_github_url: https://github.com/ohmtech-rdi/eurorack-blocks
+project_git_url: https://github.com/ohmtech-rdi/eurorack-blocks.git
+project_git_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+project_sparse_checkout: true
+project_version: current
+project_file_folder: blocks/trim
+project_file_basename: trim
+project_file_path: blocks/trim/trim
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: trim
+taxonomy_7: current
+project_board: trim
+project_board_name: trim
+project_board_url: https://github.com/ohmtech-rdi/eurorack-blocks/blob/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/trim/trim.kicad_pcb
+project_legacy_kicad_sources:
+- blocks/trim/trim.pro
+- blocks/trim/trim.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  - upstream/3-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 9066647f9f22
+  batch: 221
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+  files:
+    working.kicad_pcb: 501d778518b76be5a0ed865c9cd27e4c6da9b7c95d7df939e250dc7f557961a8
+    working.sch: bb396bc97d66c1236bde92aac2f188d7b0e77f9279ea5c10e8ab7a5325ececff
+  restriction_flags:
+  - upstream/2-README.md
+  notices: 3
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a0cd9bf743e36203507803eac9c07c0748b78ef98c47adb0b4a2dca5cf9e6339
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 3e9bfcbf13e07230a1ad740431ca70a9ec3910a98407219322d457d47f9a01fa
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100n
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: RV1
+    value: 100k
+    footprint: Potentiometer_Thonk:SongHueiTallTrim9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: OUT
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: J2
+    value: GND
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J3
+    value: 3V3
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  status: ready
+  width: 17.0
+  height: 19.0
+  thickness: 1.6
+  origin:
+  - 101.0
+  - 56.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 19.0
+  - - - 0.0
+      - 19.0
+    - - 17.0
+      - 19.0
+  - - - 17.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 17.0
+      - 19.0
+    - - 17.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: OUT
+    net: OUT
+    description: PCB net, function unverified
+    side: back
+    x: 15.34
+    y: 17.16
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 12.8
+    y: 17.16
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 10.26
+    y: 17.16
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.72
+    y: 17.16
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 5.18
+    y: 17.16
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.64
+    y: 17.16
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 15.34
+    y: 1.92
+  - reference: J3
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 2.64
+    y: 1.92
+# END generated CAD

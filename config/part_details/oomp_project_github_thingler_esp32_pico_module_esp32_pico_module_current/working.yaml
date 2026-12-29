@@ -1,0 +1,457 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: thingler
+taxonomy_5: esp32_pico_module
+project_github_user: thingler
+project_github_repository: esp32-pico-module
+project_github_url: https://github.com/thingler/esp32-pico-module
+project_git_url: https://github.com/thingler/esp32-pico-module.git
+project_git_ref: 2deab75599a6a74d90fde7334801d45b4691c77c
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: esp32-pico-module
+project_file_path: esp32-pico-module
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: esp32_pico_module
+taxonomy_7: current
+project_board: esp32_pico_module
+project_board_name: esp32-pico-module
+project_board_url: https://github.com/thingler/esp32-pico-module/blob/2deab75599a6a74d90fde7334801d45b4691c77c/esp32-pico-module.kicad_pcb
+project_legacy_kicad_sources:
+- esp32-pico-module.pro
+- esp32-pico-module.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 054ba7772d3f
+  batch: 19
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 2deab75599a6a74d90fde7334801d45b4691c77c
+  files:
+    working.kicad_pcb: 6020dad99960253cb52775a99f6e4f48cd0640880b4f27c9dfa5b43bc0ecb803
+    working.sch: 19344b882e13b23e0f622fae735075dc47df983612f5b0938cc4ba68ca53cc89
+  restriction_flags:
+  - upstream/1-LICENSE
+  notices: 2
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 427a8937319b6de86c1a4d5f90766b694a4e2ce8dae501491852a6e18d2416e3
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4c6678a6865e2e6bcb42954b5ec1f96765600e10bb2b8473f26c9f2959b19ffa
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 10k
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C1
+    value: 10u
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 100n
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: U2
+    value: Trace
+    footprint: esp32-pico-module:AntennaTrace
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: AE1
+    value: Antenna_Chip
+    footprint: esp32-pico-module:wifi antenna
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ESP32_PICO_V3
+    footprint: esp32-pico-module:QFN-48
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x08_Male
+    footprint: esp32-pico-module:PinHeader_1x08
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x08_Male
+    footprint: esp32-pico-module:PinHeader_1x08
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 20.6033
+  height: 15.6033
+  thickness: 1.6
+  origin:
+  - 108.3967
+  - 100.4
+  outline:
+  - - - 0.0033
+      - 1.5
+    - - 0.0033
+      - 14.0
+  - - - 0.0033
+      - 1.5
+    - - 0.0085
+      - 1.3761
+    - - 0.0238
+      - 1.2531
+    - - 0.0492
+      - 1.1318
+    - - 0.0846
+      - 1.013
+    - - 0.1297
+      - 0.8975
+    - - 0.1841
+      - 0.7861
+    - - 0.2476
+      - 0.6796
+    - - 0.3196
+      - 0.5787
+    - - 0.3997
+      - 0.4841
+    - - 0.4874
+      - 0.3964
+    - - 0.582
+      - 0.3163
+    - - 0.6829
+      - 0.2443
+    - - 0.7894
+      - 0.1808
+    - - 0.9008
+      - 0.1263
+    - - 1.0163
+      - 0.0813
+    - - 1.1351
+      - 0.0459
+    - - 1.2564
+      - 0.0205
+    - - 1.3795
+      - 0.0051
+    - - 1.5033
+      - 0.0
+  - - - 1.5033
+      - 15.6033
+    - - 1.5033
+      - 15.6033
+    - - 1.3804
+      - 15.5983
+    - - 1.2583
+      - 15.5832
+    - - 1.1378
+      - 15.5582
+    - - 1.0198
+      - 15.5234
+    - - 0.905
+      - 15.4791
+    - - 0.7942
+      - 15.4256
+    - - 0.6882
+      - 15.3632
+    - - 0.5876
+      - 15.2923
+    - - 0.4932
+      - 15.2134
+    - - 0.4055
+      - 15.1271
+    - - 0.3252
+      - 15.0338
+    - - 0.2528
+      - 14.9344
+    - - 0.1888
+      - 14.8293
+    - - 0.1335
+      - 14.7194
+    - - 0.0875
+      - 14.6053
+    - - 0.0509
+      - 14.4878
+    - - 0.024
+      - 14.3677
+    - - 0.0071
+      - 14.2458
+    - - 0.0002
+      - 14.123
+    - - 0.0
+      - 14.1
+    - - 0.0033
+      - 14.0
+  - - - 1.5033
+      - 15.6033
+    - - 19.1033
+      - 15.6
+  - - - 19.1033
+      - 0.0
+    - - 1.5033
+      - 0.0
+  - - - 19.1033
+      - 0.0
+    - - 19.2272
+      - 0.0051
+    - - 19.3502
+      - 0.0205
+    - - 19.4716
+      - 0.0459
+    - - 19.5904
+      - 0.0813
+    - - 19.7059
+      - 0.1263
+    - - 19.8172
+      - 0.1808
+    - - 19.9238
+      - 0.2443
+    - - 20.0246
+      - 0.3163
+    - - 20.1193
+      - 0.3964
+    - - 20.2069
+      - 0.4841
+    - - 20.287
+      - 0.5787
+    - - 20.3591
+      - 0.6796
+    - - 20.4225
+      - 0.7861
+    - - 20.477
+      - 0.8975
+    - - 20.5221
+      - 1.013
+    - - 20.5574
+      - 1.1318
+    - - 20.5829
+      - 1.2531
+    - - 20.5982
+      - 1.3761
+    - - 20.6033
+      - 1.5
+  - - - 20.6033
+      - 14.1
+    - - 20.5982
+      - 14.2239
+    - - 20.5829
+      - 14.3469
+    - - 20.5574
+      - 14.4682
+    - - 20.5221
+      - 14.587
+    - - 20.477
+      - 14.7025
+    - - 20.4225
+      - 14.8139
+    - - 20.3591
+      - 14.9204
+    - - 20.287
+      - 15.0213
+    - - 20.2069
+      - 15.1159
+    - - 20.1193
+      - 15.2036
+    - - 20.0246
+      - 15.2837
+    - - 19.9238
+      - 15.3557
+    - - 19.8172
+      - 15.4192
+    - - 19.7059
+      - 15.4737
+    - - 19.5904
+      - 15.5187
+    - - 19.4716
+      - 15.5541
+    - - 19.3502
+      - 15.5795
+    - - 19.2272
+      - 15.5949
+    - - 19.1033
+      - 15.6
+  - - - 20.6033
+      - 14.1
+    - - 20.6033
+      - 1.5
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 1.3933
+    y: 1.4
+  - reference: J1
+    pin: '2'
+    name: Earth
+    net: Earth
+    description: PCB net, function unverified
+    side: back
+    x: 3.9333
+    y: 1.395
+  - reference: J1
+    pin: '3'
+    name: /IO0
+    net: /IO0
+    description: PCB net, function unverified
+    side: back
+    x: 6.4733
+    y: 1.395
+  - reference: J1
+    pin: '4'
+    name: /EN
+    net: /EN
+    description: Enable (inferred)
+    side: back
+    x: 9.0133
+    y: 1.395
+  - reference: J1
+    pin: '5'
+    name: /RXD0
+    net: /RXD0
+    description: PCB net, function unverified
+    side: back
+    x: 11.5533
+    y: 1.395
+  - reference: J1
+    pin: '6'
+    name: /TXD0
+    net: /TXD0
+    description: PCB net, function unverified
+    side: back
+    x: 14.0933
+    y: 1.395
+  - reference: J1
+    pin: '7'
+    name: /IO33
+    net: /IO33
+    description: PCB net, function unverified
+    side: back
+    x: 16.6333
+    y: 1.395
+  - reference: J1
+    pin: '8'
+    name: /IO32
+    net: /IO32
+    description: PCB net, function unverified
+    side: back
+    x: 19.1733
+    y: 1.395
+  - reference: J2
+    pin: '1'
+    name: /IO25
+    net: /IO25
+    description: PCB net, function unverified
+    side: back
+    x: 1.3933
+    y: 14.2
+  - reference: J2
+    pin: '2'
+    name: /IO26
+    net: /IO26
+    description: PCB net, function unverified
+    side: back
+    x: 3.9333
+    y: 14.195
+  - reference: J2
+    pin: '3'
+    name: /I37
+    net: /I37
+    description: PCB net, function unverified
+    side: back
+    x: 6.4733
+    y: 14.195
+  - reference: J2
+    pin: '4'
+    name: /IO20
+    net: /IO20
+    description: PCB net, function unverified
+    side: back
+    x: 9.0133
+    y: 14.195
+  - reference: J2
+    pin: '5'
+    name: /IO10
+    net: /IO10
+    description: PCB net, function unverified
+    side: back
+    x: 11.5533
+    y: 14.195
+  - reference: J2
+    pin: '6'
+    name: /IO7
+    net: /IO7
+    description: PCB net, function unverified
+    side: back
+    x: 14.0933
+    y: 14.195
+  - reference: J2
+    pin: '7'
+    name: /IO8
+    net: /IO8
+    description: PCB net, function unverified
+    side: back
+    x: 16.6333
+    y: 14.195
+  - reference: J2
+    pin: '8'
+    name: /IO5
+    net: /IO5
+    description: PCB net, function unverified
+    side: back
+    x: 19.1733
+    y: 14.195
+# END generated CAD

@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/mzuelch/CATs-Eurosynth.git
+upstream_commit: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_ref: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_design: Modules/MFOS/Noise Cornucopia/Electronics/Main 1/MFOS Noise Cornucopia Main 1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/MFOS/Noise%20Cornucopia/Electronics/Main%201/MFOS%20Noise%20Cornucopia%20Main%201.kicad_pcb
+  sha256: 024b3270b47f258886489386b08e0796393ccc42d30c2b8f9374c5d76ef0436f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/MFOS/Noise%20Cornucopia/Electronics/Main%201/MFOS%20Noise%20Cornucopia%20Main%201.sch
+  sha256: e266af7b7c1df69f1152c12bbeb64bd02febcae3f954a28d4798d17a5c90503c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/MFOS/Noise%20Cornucopia/Electronics/Main%201/MFOS%20Noise%20Cornucopia%20Main%201.pro
+  sha256: d575cc85e096c2fad32431e0d578ae5515d552fb7ba534ee9f51b26e9d065aa0
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/LICENSE
+  sha256: b6423d43d0826c618f840bf7a028a7badc87d7ccf7b61e791a1abedb00f52946
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/README.md
+  sha256: cba074ba507f311e3599a046acf9089dae46aa41f554d3ece8a1526c1838457c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 80c0d3f49f13
+  cache_sha256: f9092172e39838766b96da6c2d7ee49718ec183c3565a241712227d4eb8675e1
+  evidence_sha256: 3bb264e4637742fa0cf9160f42a9f9e38945a5dd8176ba80dbf15d273b372699
+  nets: 22
+  connectivity: 823129943986c175a10c9e5bf1c038253c8659d032f0bdb850e32a01e9571d78
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

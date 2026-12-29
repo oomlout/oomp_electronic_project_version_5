@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyMIDI-32.git
+upstream_commit: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_ref: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_design: faceplates/BulkyMIDI-32 BA1/BulkyMIDI-32 BA1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20BA1/BulkyMIDI-32%20BA1.kicad_pcb
+  sha256: 54cbaa1d79559ac258068b41a1c0251b810dd657292e31e7df425cab3b2a8a1f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20BA1/BulkyMIDI-32%20BA1.sch
+  sha256: 531a69faf1ebd2cd6f593272ba14073901020b72f10ccea5db8c15065706d9ba
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20BA1/BulkyMIDI-32%20BA1.pro
+  sha256: 16b1b01f689cd1c3bdb477ce28102c8210426b46138592441ccaa6ecfe0565bf
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20BA1/BulkyMIDI-32%20BA1-cache.lib
+  sha256: 552709cb36d74d23255302d73fb1984a0ed9e8db8d4a0a6eabeda4154a3cffcb
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/LICENSE
+  sha256: bae5ccc863235f984a52c07d011e48a86c0c12f923be2dedd8624c7abdc22c6c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/README.md
+  sha256: ffb187a7d7dc5cbe2786f945ea9f76643ca3984da5ce86e1b8925489f5565354
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

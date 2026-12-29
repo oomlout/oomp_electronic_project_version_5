@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/ESP32-P4-PC.git
+upstream_commit: 5b532975105126e3f67e636d8075a2454e61ffc3
+upstream_ref: 5b532975105126e3f67e636d8075a2454e61ffc3
+upstream_design: HARDWARE/ESP32-P4-PC-Rev.B/ESP32-P4-PC_Rev_B
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-P4-PC/5b532975105126e3f67e636d8075a2454e61ffc3/HARDWARE/ESP32-P4-PC-Rev.B/ESP32-P4-PC_Rev_B.kicad_pcb
+  sha256: d2f4f13d200d1394893986a8c9974a575135477b025fc0e2034a36d65d81c680
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-P4-PC/5b532975105126e3f67e636d8075a2454e61ffc3/HARDWARE/ESP32-P4-PC-Rev.B/ESP32-P4-PC_Rev_B.kicad_sch
+  sha256: e471c445e89623a362ec29ed9c930582d53cf329c8c33083fa65f8f229fc9b09
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-P4-PC/5b532975105126e3f67e636d8075a2454e61ffc3/HARDWARE/ESP32-P4-PC-Rev.B/ESP32-P4-PC_Rev_B.kicad_pro
+  sha256: b1523b790a3cd9aac9380c18de3f5d6158242e8450bdf7734544e0050f148e84
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-P4-PC/5b532975105126e3f67e636d8075a2454e61ffc3/LICENSE
+  sha256: 2049ea55ea9ea5e615b6c113828441463f1fced84b9387d8f62f26e4fe76205f
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-P4-PC/5b532975105126e3f67e636d8075a2454e61ffc3/README.md
+  sha256: 0d9fa83ecb968c6817ef0835326f588330f38b72bfa8209f021930422ea64399
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

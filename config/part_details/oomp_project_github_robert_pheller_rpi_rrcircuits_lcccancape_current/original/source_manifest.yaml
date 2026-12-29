@@ -1,0 +1,49 @@
+format: kicad
+upstream_repository: https://github.com/RobertPHeller/RPi-RRCircuits.git
+upstream_commit: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_ref: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_design: LCCCANCape/LCCCANCape
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LCCCANCape/LCCCANCape.kicad_pcb
+  sha256: 04cce23cee58c6402a7486a0156e1c33c17de1c83d5e7dae61d89e038728b9c6
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LCCCANCape/LCCCANCape.kicad_sch
+  sha256: 492377b4276674f8bb3158604a9ec96770aaf93cac262c1d52821f035fdfebde
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LCCCANCape/LCCCANCape.kicad_pro
+  sha256: 3eda01e736b61ff5adc31acf985d528e67c727c7bf9069a10472faeec35a11fc
+- path: CapeEEPROM.kicad_sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LCCCANCape/CapeEEPROM.kicad_sch
+  sha256: 85d0ca73a014ac2dc6c48467523e3aceafea70295ebe78bdaa7a00d8d33b094d
+- path: Jumpers_SMD.pretty/JP_0603_Closed.kicad_mod
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LCCCANCape/Jumpers_SMD.pretty/JP_0603_Closed.kicad_mod
+  sha256: d2921a6ede99cca1450b0de9e3e4c382a14fe8ba3cc55f32761771024dcd7377
+- path: Jumpers_SMD.pretty/JP_0603_Open.kicad_mod
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LCCCANCape/Jumpers_SMD.pretty/JP_0603_Open.kicad_mod
+  sha256: 2e13792868bd587cde2a3bb7099ad86cca5150584de733446533a105302ec8c6
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LCCCANCape/fp-lib-table
+  sha256: f4240644caecc41a91796458b3a38d0b318d1087ae002fa39fa1c3624fd064c9
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LCCCANCape/sym-lib-table
+  sha256: c04254a41f6b022d5e41b250cd18c9c616990f97e0f2915dbef6ba6dddf6a105
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LCCCANCape/README.md
+  sha256: aba6b7949ff2f3a37d9445a1dcb3cc7bfd76c9474702c7241932094c6f57586c
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LICENSE
+  sha256: f07e1232bfb730ca4c36b398246a9ac8ff8da32d30b3d2fdbafc8e33151c2215
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/README.md
+  sha256: a0bcd6df51f74d2d5104bd2a6b6c5bc61f0c119d205294f3a2f4714781db71c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - LCCCANCape/fp-lib-table
+  - LCCCANCape/sym-lib-table
+  footprints: 34
+  symbols: 49
+  sheets: 2
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

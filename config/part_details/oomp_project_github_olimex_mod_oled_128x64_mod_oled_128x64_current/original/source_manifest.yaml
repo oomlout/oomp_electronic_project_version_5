@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/MOD-OLED-128x64.git
+upstream_commit: 56f31fed6ac9ecaf077a48bf09ad2d8f7bc07fa8
+upstream_ref: 56f31fed6ac9ecaf077a48bf09ad2d8f7bc07fa8
+upstream_design: HARDWARE/MOD-OLED-128x64_Rev.A/mod-oled-128x64
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-OLED-128x64/56f31fed6ac9ecaf077a48bf09ad2d8f7bc07fa8/HARDWARE/MOD-OLED-128x64_Rev.A/mod-oled-128x64.kicad_pcb
+  sha256: 405a8ba55bafc8fe75c60eabb1fccf36e216080077f1e4d93f74799718eed703
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-OLED-128x64/56f31fed6ac9ecaf077a48bf09ad2d8f7bc07fa8/HARDWARE/MOD-OLED-128x64_Rev.A/mod-oled-128x64.sch
+  sha256: 22f253cc11d4fc3125c0efc495e08b00b076da3aa1f324ddef8f888aaa28cf3a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-OLED-128x64/56f31fed6ac9ecaf077a48bf09ad2d8f7bc07fa8/HARDWARE/MOD-OLED-128x64_Rev.A/mod-oled-128x64.pro
+  sha256: 8cda4d786fc0b5bfda76dbdff294748d1e5676fcfd5fac145d244dad0efd7d1b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-OLED-128x64/56f31fed6ac9ecaf077a48bf09ad2d8f7bc07fa8/HARDWARE/MOD-OLED-128x64_Rev.A/mod-oled-128x64-cache.lib
+  sha256: 0fb7bf7a07f85e1de58b0db230271218c23858a89a95d5e7f81b462bbb56060b
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-OLED-128x64/56f31fed6ac9ecaf077a48bf09ad2d8f7bc07fa8/LICENSE.md
+  sha256: b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-OLED-128x64/56f31fed6ac9ecaf077a48bf09ad2d8f7bc07fa8/README.md
+  sha256: c5ee57e5645ef2f5aaa1b5d3cec6e611674acf8e174fcc6bb6fa45fdb109eb63
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

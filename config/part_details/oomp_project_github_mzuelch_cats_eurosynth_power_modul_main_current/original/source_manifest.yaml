@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/mzuelch/CATs-Eurosynth.git
+upstream_commit: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_ref: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_design: Modules/Standard Line/Power Module/Electronics/Main/Power Modul Main
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Power%20Module/Electronics/Main/Power%20Modul%20Main.kicad_pcb
+  sha256: 9290c5f68269783f28966f658fcbe9a2016850622d61edab6568da3b00b91588
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Power%20Module/Electronics/Main/Power%20Modul%20Main.sch
+  sha256: 13d8864fe99f1d188fd46ad794f6efbe838141485aa9a828b3387a9adf208994
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Power%20Module/Electronics/Main/Power%20Modul%20Main.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/LICENSE
+  sha256: b6423d43d0826c618f840bf7a028a7badc87d7ccf7b61e791a1abedb00f52946
+- path: upstream/2-ReadMe.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Power%20Module/ReadMe.md
+  sha256: a50523aa8381641c93d434632416f30a51567fd8005f9fa0e27171c30c42e00f
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/README.md
+  sha256: cba074ba507f311e3599a046acf9089dae46aa41f554d3ece8a1526c1838457c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 90f74994dabb
+  cache_sha256: c4f446ae18a21ca169f28a34c38b25349a9deae2302071838be6d8a13f41bd0f
+  evidence_sha256: 555de89d1a532f4426af756990a2ea64a04bbaf01409bb62188874efb73a2eb4
+  nets: 7
+  connectivity: 7b6f22e993ee20cba54017341a514655f4ae4a0134b564000c02a0c15f0d3003
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

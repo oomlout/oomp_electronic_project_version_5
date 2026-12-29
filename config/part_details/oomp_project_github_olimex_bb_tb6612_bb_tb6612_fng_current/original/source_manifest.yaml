@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/BB-TB6612.git
+upstream_commit: 018a51afa028ac9c84e7d508d57182d041238c0e
+upstream_ref: 018a51afa028ac9c84e7d508d57182d041238c0e
+upstream_design: HARDWARE/BB-TB6612-Rev.A/BB-TB6612FNG-Rev_A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-TB6612/018a51afa028ac9c84e7d508d57182d041238c0e/HARDWARE/BB-TB6612-Rev.A/BB-TB6612FNG-Rev_A.kicad_pcb
+  sha256: 8ab6132249eb55ceec2885f1b78dae45ee7fe13e0cba76c287fb9a51608f4f95
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-TB6612/018a51afa028ac9c84e7d508d57182d041238c0e/HARDWARE/BB-TB6612-Rev.A/BB-TB6612FNG-Rev_A.sch
+  sha256: 67bf0d8528b521d2e2798c3d734d4d111cba4898b86bc930cf5e6acccffb053e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-TB6612/018a51afa028ac9c84e7d508d57182d041238c0e/HARDWARE/BB-TB6612-Rev.A/BB-TB6612FNG-Rev_A.pro
+  sha256: 2efa83c6ed6c8da958f034ffe4aa2741b087ee3e3ef75ff5202bec4c78592d29
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-TB6612/018a51afa028ac9c84e7d508d57182d041238c0e/HARDWARE/BB-TB6612-Rev.A/BB-TB6612FNG-Rev_A-cache.lib
+  sha256: a4500160c244a14de0183a93b12c6a0272d392c073c59842ae7e193c6078016c
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-TB6612/018a51afa028ac9c84e7d508d57182d041238c0e/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-TB6612/018a51afa028ac9c84e7d508d57182d041238c0e/README.md
+  sha256: 9277e6d008b1076dc21c641b07e08e1ca7cb0737a6861413486908b25b0d909d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

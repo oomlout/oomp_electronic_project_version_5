@@ -1,0 +1,367 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: tinkerforge
+taxonomy_5: warp_charger
+project_github_user: tinkerforge
+project_github_repository: warp-charger
+project_github_url: https://github.com/Tinkerforge/warp-charger
+project_git_url: https://github.com/Tinkerforge/warp-charger.git
+project_git_ref: abe2be210c0ed7702bec1f1ec7dd089c3e7ac867
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware/dc-protect 180
+project_file_basename: dc-protect-180
+project_file_path: hardware/dc-protect 180/dc-protect-180
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: dc_protect_180
+taxonomy_7: current
+project_board: dc_protect_180
+project_board_name: dc-protect-180
+project_board_url: https://github.com/Tinkerforge/warp-charger/blob/abe2be210c0ed7702bec1f1ec7dd089c3e7ac867/hardware/dc-protect%20180/dc-protect-180.kicad_pcb
+project_legacy_kicad_sources:
+- hardware/dc-protect 180/dc-protect-180.pro
+- hardware/dc-protect 180/dc-protect-180.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-README.rst
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 2b6cdf2c4935
+  batch: 86
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: abe2be210c0ed7702bec1f1ec7dd089c3e7ac867
+  files:
+    working.kicad_pcb: a291fb10c38ef7c2d97436f610bd9985d27528a051e9af9b99e8262dcf11087d
+    working.sch: f9b4ce754078dc557f468503209ba51d97cfe8243ae285aeff776f7f356e4e8d
+  restriction_flags: []
+  notices: 1
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f78ca7198f37b0e2514b302f70ba459d1a3c0b86aba703767c7afd544dd3a49f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6dc533e780e7b1414426cb71df4672c251e4c99b77c966627a1be62e1d4352f1
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: P1
+    value: CON-SENSOR2-BLANK
+    footprint: tinkerforge:CON-SENSOR2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: DC-Protect
+    footprint: kicad-libraries:DC-Protect
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 34.5
+  height: 49.75
+  thickness: 1.6
+  origin:
+  - 132.75
+  - 82.5
+  outline:
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 48.75
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 1.0
+    - - 0.0034
+      - 0.9174
+    - - 0.0136
+      - 0.8354
+    - - 0.0306
+      - 0.7545
+    - - 0.0542
+      - 0.6753
+    - - 0.0842
+      - 0.5983
+    - - 0.1205
+      - 0.5241
+    - - 0.1628
+      - 0.4531
+    - - 0.2109
+      - 0.3858
+    - - 0.2643
+      - 0.3227
+    - - 0.3227
+      - 0.2643
+    - - 0.3858
+      - 0.2109
+    - - 0.4531
+      - 0.1628
+    - - 0.5241
+      - 0.1205
+    - - 0.5983
+      - 0.0842
+    - - 0.6753
+      - 0.0542
+    - - 0.7545
+      - 0.0306
+    - - 0.8354
+      - 0.0136
+    - - 0.9174
+      - 0.0034
+    - - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  - - - 1.0
+      - 49.75
+    - - 1.0
+      - 49.75
+    - - 0.9174
+      - 49.7466
+    - - 0.8354
+      - 49.7364
+    - - 0.7545
+      - 49.7194
+    - - 0.6753
+      - 49.6958
+    - - 0.5983
+      - 49.6658
+    - - 0.5241
+      - 49.6295
+    - - 0.4531
+      - 49.5872
+    - - 0.3858
+      - 49.5391
+    - - 0.3227
+      - 49.4857
+    - - 0.2643
+      - 49.4273
+    - - 0.2109
+      - 49.3642
+    - - 0.1628
+      - 49.2969
+    - - 0.1205
+      - 49.2259
+    - - 0.0842
+      - 49.1517
+    - - 0.0542
+      - 49.0747
+    - - 0.0306
+      - 48.9955
+    - - 0.0136
+      - 48.9146
+    - - 0.0034
+      - 48.8326
+    - - 0.0
+      - 48.75
+    - - 0.0
+      - 48.75
+  - - - 1.0
+      - 49.75
+    - - 33.5
+      - 49.75
+  - - - 33.5
+      - 0.0
+    - - 1.0
+      - 0.0
+  - - - 33.5
+      - 0.0
+    - - 33.5
+      - 0.0
+    - - 33.5826
+      - 0.0034
+    - - 33.6646
+      - 0.0136
+    - - 33.7455
+      - 0.0306
+    - - 33.8247
+      - 0.0542
+    - - 33.9017
+      - 0.0842
+    - - 33.9759
+      - 0.1205
+    - - 34.0469
+      - 0.1628
+    - - 34.1142
+      - 0.2109
+    - - 34.1773
+      - 0.2643
+    - - 34.2357
+      - 0.3227
+    - - 34.2891
+      - 0.3858
+    - - 34.3372
+      - 0.4531
+    - - 34.3795
+      - 0.5241
+    - - 34.4158
+      - 0.5983
+    - - 34.4458
+      - 0.6753
+    - - 34.4694
+      - 0.7545
+    - - 34.4864
+      - 0.8354
+    - - 34.4966
+      - 0.9174
+    - - 34.5
+      - 1.0
+    - - 34.5
+      - 1.0
+  - - - 34.5
+      - 48.75
+    - - 34.5
+      - 48.75
+    - - 34.4966
+      - 48.8326
+    - - 34.4864
+      - 48.9146
+    - - 34.4694
+      - 48.9955
+    - - 34.4458
+      - 49.0747
+    - - 34.4158
+      - 49.1517
+    - - 34.3795
+      - 49.2259
+    - - 34.3372
+      - 49.2969
+    - - 34.2891
+      - 49.3642
+    - - 34.2357
+      - 49.4273
+    - - 34.1773
+      - 49.4857
+    - - 34.1142
+      - 49.5391
+    - - 34.0469
+      - 49.5872
+    - - 33.9759
+      - 49.6295
+    - - 33.9017
+      - 49.6658
+    - - 33.8247
+      - 49.6958
+    - - 33.7455
+      - 49.7194
+    - - 33.6646
+      - 49.7364
+    - - 33.5826
+      - 49.7466
+    - - 33.5
+      - 49.75
+    - - 33.5
+      - 49.75
+  - - - 34.5
+      - 48.75
+    - - 34.5
+      - 1.0
+  holes:
+  - reference: U1
+    role: locating
+    x: 17.25
+    y: 17.5
+    drill_x: 17.0
+    drill_y: 17.0
+    plating: unplated
+  pins:
+  - reference: P1
+    pin: '1'
+    name: Net-(P1-Pad1)
+    net: Net-(P1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 19.775
+    y: 45.075
+  - reference: P1
+    pin: '2'
+    name: Net-(P1-Pad2)
+    net: Net-(P1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 21.025
+    y: 45.075
+  - reference: P1
+    pin: '3'
+    name: Net-(P1-Pad3)
+    net: Net-(P1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 22.275
+    y: 45.075
+  - reference: P1
+    pin: '4'
+    name: Net-(P1-Pad4)
+    net: Net-(P1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 23.525
+    y: 45.075
+  - reference: P1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.775
+    y: 45.075
+  - reference: P1
+    pin: '6'
+    name: Net-(P1-Pad6)
+    net: Net-(P1-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 26.025
+    y: 45.075
+  - reference: P1
+    pin: '7'
+    name: Net-(P1-Pad7)
+    net: Net-(P1-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 27.275
+    y: 45.075
+  - reference: P1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.625
+    y: 48.475
+  - reference: P1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.425
+    y: 48.475
+# END generated CAD

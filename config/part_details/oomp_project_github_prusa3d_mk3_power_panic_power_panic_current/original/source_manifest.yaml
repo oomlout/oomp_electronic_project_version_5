@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/prusa3d/MK3_Power_Panic.git
+upstream_commit: 1e06b5bda71ce04e9e037d47f6e5a86c51d3d358
+upstream_ref: 1e06b5bda71ce04e9e037d47f6e5a86c51d3d358
+upstream_design: rev.04/power-panic
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/prusa3d/MK3_Power_Panic/1e06b5bda71ce04e9e037d47f6e5a86c51d3d358/rev.04/power-panic.kicad_pcb
+  sha256: d322fdbd982c3afc203445317f4d3c5cca07ee52bd73c4fb049517a99465f686
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/prusa3d/MK3_Power_Panic/1e06b5bda71ce04e9e037d47f6e5a86c51d3d358/rev.04/power-panic.sch
+  sha256: 0997bc6512563936adeb1c5053cb1f465c546d6e8cc00386fff9cc0b318075df
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/prusa3d/MK3_Power_Panic/1e06b5bda71ce04e9e037d47f6e5a86c51d3d358/rev.04/power-panic.pro
+  sha256: 0b62b4f6b661f95c7c11d5e44e2ec659798f40710e075b2e38c5cc41bb249261
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/prusa3d/MK3_Power_Panic/1e06b5bda71ce04e9e037d47f6e5a86c51d3d358/rev.04/power-panic-cache.lib
+  sha256: 7280ee3a1b332658c3ce753c85a800db1038abe9930ce26e2818e1d1ec34fbe4
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/prusa3d/MK3_Power_Panic/1e06b5bda71ce04e9e037d47f6e5a86c51d3d358/README.md
+  sha256: ced17973d99b81e34807b327c7af0931c0aca95842392eca409da47fceb59d3d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

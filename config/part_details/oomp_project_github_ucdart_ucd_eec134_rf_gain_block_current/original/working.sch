@@ -1,0 +1,314 @@
+EESchema Schematic File Version 2
+LIBS:power
+LIBS:device
+LIBS:transistors
+LIBS:conn
+LIBS:linear
+LIBS:regul
+LIBS:74xx
+LIBS:cmos4000
+LIBS:adc-dac
+LIBS:memory
+LIBS:xilinx
+LIBS:microcontrollers
+LIBS:dsp
+LIBS:microchip
+LIBS:analog_switches
+LIBS:motorola
+LIBS:texas
+LIBS:intel
+LIBS:audio
+LIBS:interface
+LIBS:digital-audio
+LIBS:philips
+LIBS:display
+LIBS:cypress
+LIBS:siliconi
+LIBS:opto
+LIBS:atmel
+LIBS:contrib
+LIBS:valves
+LIBS:rf-gain-block-cache
+EELAYER 25 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L GND #PWR01
+U 1 1 55D2CC7E
+P 5400 4200
+F 0 "#PWR01" H 5400 3950 50  0001 C CNN
+F 1 "GND" H 5400 4050 50  0000 C CNN
+F 2 "" H 5400 4200 60  0000 C CNN
+F 3 "" H 5400 4200 60  0000 C CNN
+	1    5400 4200
+	1    0    0    -1  
+$EndComp
+$Comp
+L ADL5602 U1
+U 1 1 55D2CE06
+P 5400 3650
+F 0 "U1" H 5650 4050 60  0000 C CNN
+F 1 "ADL5602" H 5700 3350 60  0000 C CNN
+F 2 "rf-gain-block-footprints:adl5602" H 5400 3650 60  0001 C CNN
+F 3 "" H 5400 3650 60  0000 C CNN
+	1    5400 3650
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMA P2
+U 1 1 55D2CE6F
+P 6700 3650
+F 0 "P2" H 6710 3770 50  0000 C CNN
+F 1 "SMA" V 6810 3590 50  0000 C CNN
+F 2 "rf-gain-block-footprints:SMA" H 6700 3650 60  0001 C CNN
+F 3 "" H 6700 3650 60  0000 C CNN
+	1    6700 3650
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMA P1
+U 1 1 55D2CEEC
+P 4350 3650
+F 0 "P1" H 4360 3770 50  0000 C CNN
+F 1 "SMA" V 4460 3590 50  0000 C CNN
+F 2 "rf-gain-block-footprints:SMA" H 4350 3650 60  0001 C CNN
+F 3 "" H 4350 3650 60  0000 C CNN
+	1    4350 3650
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	5400 4200 5400 4050
+Wire Wire Line
+	6350 3650 6550 3650
+$Comp
+L GND #PWR02
+U 1 1 55D2D10F
+P 6700 3950
+F 0 "#PWR02" H 6700 3700 50  0001 C CNN
+F 1 "GND" H 6700 3800 50  0000 C CNN
+F 2 "" H 6700 3950 60  0000 C CNN
+F 3 "" H 6700 3950 60  0000 C CNN
+	1    6700 3950
+	1    0    0    -1  
+$EndComp
+$Comp
+L GND #PWR04
+U 1 1 55D2D137
+P 4350 3950
+F 0 "#PWR04" H 4350 3700 50  0001 C CNN
+F 1 "GND" H 4350 3800 50  0000 C CNN
+F 2 "" H 4350 3950 60  0000 C CNN
+F 3 "" H 4350 3950 60  0000 C CNN
+	1    4350 3950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4350 3950 4350 3850
+Wire Wire Line
+	6700 3950 6700 3850
+$Comp
+L C C1
+U 1 1 55D2D1A0
+P 4700 3650
+F 0 "C1" H 4725 3750 50  0000 L CNN
+F 1 "0.1uF" H 4725 3550 50  0000 L CNN
+F 2 "rf-gain-block-footprints:smd_0603" H 4738 3500 30  0001 C CNN
+F 3 "" H 4700 3650 60  0000 C CNN
+	1    4700 3650
+	0    1    1    0   
+$EndComp
+$Comp
+L C C5
+U 1 1 55D2D1D7
+P 6150 2600
+F 0 "C5" H 6175 2700 50  0000 L CNN
+F 1 "1.2nF" H 6175 2500 50  0000 L CNN
+F 2 "rf-gain-block-footprints:smd_0603" H 6188 2450 30  0001 C CNN
+F 3 "" H 6150 2600 60  0000 C CNN
+	1    6150 2600
+	0    1    1    0   
+$EndComp
+$Comp
+L C C4
+U 1 1 55D2D218
+P 6150 2850
+F 0 "C4" H 6175 2950 50  0000 L CNN
+F 1 "68pF" H 6175 2750 50  0000 L CNN
+F 2 "rf-gain-block-footprints:smd_0603" H 6188 2700 30  0001 C CNN
+F 3 "" H 6150 2850 60  0000 C CNN
+	1    6150 2850
+	0    1    1    0   
+$EndComp
+$Comp
+L C C6
+U 1 1 55D2D25D
+P 6150 2350
+F 0 "C6" H 6175 2450 50  0000 L CNN
+F 1 "1uF" H 6175 2250 50  0000 L CNN
+F 2 "rf-gain-block-footprints:smd_0603" H 6188 2200 30  0001 C CNN
+F 3 "" H 6150 2350 60  0000 C CNN
+	1    6150 2350
+	0    1    1    0   
+$EndComp
+$Comp
+L INDUCTOR L1
+U 1 1 55D2D2B7
+P 5950 3250
+F 0 "L1" V 5900 3250 50  0000 C CNN
+F 1 "470nH" V 6050 3250 50  0000 C CNN
+F 2 "rf-gain-block-footprints:cc_0603ls" H 5950 3250 60  0001 C CNN
+F 3 "" H 5950 3250 60  0000 C CNN
+	1    5950 3250
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C2
+U 1 1 55D2D3C6
+P 6200 3650
+F 0 "C2" H 6225 3750 50  0000 L CNN
+F 1 "0.1uF" H 6225 3550 50  0000 L CNN
+F 2 "rf-gain-block-footprints:smd_0603" H 6238 3500 30  0001 C CNN
+F 3 "" H 6200 3650 60  0000 C CNN
+	1    6200 3650
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	5900 3650 6050 3650
+Wire Wire Line
+	5950 3550 5950 3650
+Connection ~ 5950 3650
+Wire Wire Line
+	4900 3650 4850 3650
+Wire Wire Line
+	4550 3650 4500 3650
+Wire Wire Line
+	5950 2850 6000 2850
+Wire Wire Line
+	5950 2150 5950 2950
+Wire Wire Line
+	6000 2600 5950 2600
+Connection ~ 5950 2850
+Wire Wire Line
+	6000 2350 5950 2350
+Connection ~ 5950 2600
+$Comp
+L GND #PWR05
+U 1 1 55D2D53E
+P 6500 2950
+F 0 "#PWR05" H 6500 2700 50  0001 C CNN
+F 1 "GND" H 6500 2800 50  0000 C CNN
+F 2 "" H 6500 2950 60  0000 C CNN
+F 3 "" H 6500 2950 60  0000 C CNN
+	1    6500 2950
+	1    0    0    -1  
+$EndComp
+$Comp
+L GND #PWR06
+U 1 1 55D2D576
+P 6500 2650
+F 0 "#PWR06" H 6500 2400 50  0001 C CNN
+F 1 "GND" H 6500 2500 50  0000 C CNN
+F 2 "" H 6500 2650 60  0000 C CNN
+F 3 "" H 6500 2650 60  0000 C CNN
+	1    6500 2650
+	1    0    0    -1  
+$EndComp
+$Comp
+L GND #PWR07
+U 1 1 55D2D59C
+P 6500 2400
+F 0 "#PWR07" H 6500 2150 50  0001 C CNN
+F 1 "GND" H 6500 2250 50  0000 C CNN
+F 2 "" H 6500 2400 60  0000 C CNN
+F 3 "" H 6500 2400 60  0000 C CNN
+	1    6500 2400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6300 2350 6500 2350
+Wire Wire Line
+	6500 2350 6500 2400
+Wire Wire Line
+	6300 2600 6500 2600
+Wire Wire Line
+	6500 2600 6500 2650
+Wire Wire Line
+	6300 2850 6500 2850
+Wire Wire Line
+	6500 2850 6500 2950
+$Comp
+L VCC #PWR08
+U 1 1 55D2D630
+P 5950 2150
+F 0 "#PWR08" H 5950 2000 50  0001 C CNN
+F 1 "VCC" H 5950 2300 50  0000 C CNN
+F 2 "" H 5950 2150 60  0000 C CNN
+F 3 "" H 5950 2150 60  0000 C CNN
+	1    5950 2150
+	1    0    0    -1  
+$EndComp
+Connection ~ 5950 2350
+$Comp
+L VCC #PWR09
+U 1 1 55D2DC4B
+P 5000 2150
+F 0 "#PWR09" H 5000 2000 50  0001 C CNN
+F 1 "VCC" H 5000 2300 50  0000 C CNN
+F 2 "" H 5000 2150 60  0000 C CNN
+F 3 "" H 5000 2150 60  0000 C CNN
+	1    5000 2150
+	1    0    0    -1  
+$EndComp
+$Comp
+L GND #PWR010
+U 1 1 55D2DC73
+P 5000 2800
+F 0 "#PWR010" H 5000 2550 50  0001 C CNN
+F 1 "GND" H 5000 2650 50  0000 C CNN
+F 2 "" H 5000 2800 60  0000 C CNN
+F 3 "" H 5000 2800 60  0000 C CNN
+	1    5000 2800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5000 2150 5000 2200
+Wire Wire Line
+	5000 2200 4900 2200
+$Comp
+L test-point TP1
+U 1 1 560B7FB1
+P 4700 2200
+F 0 "TP1" H 4700 2000 60  0000 C CNN
+F 1 "test-point" H 4700 2400 60  0000 C CNN
+F 2 "rf-gain-block-footprints:tp" H 4700 2200 60  0001 C CNN
+F 3 "" H 4700 2200 60  0000 C CNN
+	1    4700 2200
+	-1   0    0    1   
+$EndComp
+$Comp
+L test-point TP2
+U 1 1 560B80E2
+P 4700 2750
+F 0 "TP2" H 4700 2550 60  0000 C CNN
+F 1 "test-point" H 4700 2950 60  0000 C CNN
+F 2 "rf-gain-block-footprints:tp" H 4700 2750 60  0001 C CNN
+F 3 "" H 4700 2750 60  0000 C CNN
+	1    4700 2750
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	4900 2750 5000 2750
+Wire Wire Line
+	5000 2750 5000 2800
+$EndSCHEMATC

@@ -1,0 +1,226 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: spacehuhn_tech
+taxonomy_5: usb_blocker_pcb
+project_github_user: spacehuhn_tech
+project_github_repository: USB-Blocker-PCB
+project_github_url: https://github.com/SpacehuhnTech/USB-Blocker-PCB
+project_git_url: https://github.com/SpacehuhnTech/USB-Blocker-PCB.git
+project_git_ref: ce5baa712b290d20dd197c63de9211221ff6e666
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: USB-Power-Blocker
+project_file_path: USB-Power-Blocker
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: usb_power_blocker
+taxonomy_7: current
+project_board: usb_power_blocker
+project_board_name: USB-Power-Blocker
+project_board_url: https://github.com/SpacehuhnTech/USB-Blocker-PCB/blob/ce5baa712b290d20dd197c63de9211221ff6e666/USB-Power-Blocker.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: e4fd6be52b49
+  linked_cad: true
+  batch: 18
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 72c59f3d04de3de5676a3d4b022d05e21bd7bf160046923318a9551d5063bdbe
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: fd7faac95669affd3d6e356482c6167bad844ef66d60fbdfb032405d75cb9669
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: USB1
+    value: U-G-04DD-W-01
+    footprint: _mykicadlib:USB-A_Plug_THT_U-USBAR04P-M001
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: USB2
+    value: 905-251A1011D10100
+    footprint: _mykicadlib:USB-A_Receptacle_THT_USB-A-TH_USB-M-40
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 10.3
+  height: 14.6
+  thickness: 1.6
+  origin:
+  - 145.1
+  - 93.0
+  outline:
+  - - - 10.3
+      - 0.0
+    - - 6.2
+      - 0.0
+  - - - 6.2
+      - 14.6
+    - - 10.3
+      - 14.6
+  - - - 6.2
+      - 0.5
+    - - 0.0
+      - 0.5
+  - - - 6.2
+      - 14.6
+    - - 6.2
+      - 14.1
+  - - - 6.2
+      - 14.1
+    - - 0.0
+      - 14.1
+  - - - 6.2
+      - 0.0
+    - - 6.2
+      - 0.5
+  - - - 0.0
+      - 0.5
+    - - 0.0
+      - 14.1
+  - - - 10.3
+      - 14.6
+    - - 10.3
+      - 0.0
+  holes:
+  - reference: USB1
+    role: locating
+    x: 3.1
+    y: 5.1025
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: USB1
+    role: locating
+    x: 3.1
+    y: 9.6025
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  pins:
+  - reference: USB1
+    pin: '1'
+    name: unconnected-(USB1-VCC-Pad1)
+    net: unconnected-(USB1-VCC-Pad1)
+    description: No named connection in PCB
+    side: front
+    x: 5.1
+    y: 10.8525
+  - reference: USB1
+    pin: '2'
+    name: /D-
+    net: /D-
+    description: PCB net, function unverified
+    side: front
+    x: 5.1
+    y: 8.3525
+  - reference: USB1
+    pin: '3'
+    name: /D+
+    net: /D+
+    description: PCB net, function unverified
+    side: front
+    x: 5.1
+    y: 6.3525
+  - reference: USB1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.1
+    y: 3.8525
+  - reference: USB1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.1
+    y: 1.5525
+  - reference: USB1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.1
+    y: 13.1525
+  - reference: USB2
+    pin: '1'
+    name: unconnected-(USB2-VCC-Pad1)
+    net: unconnected-(USB2-VCC-Pad1)
+    description: No named connection in PCB
+    side: front
+    x: 7.2
+    y: 10.8225
+  - reference: USB2
+    pin: '2'
+    name: /D-
+    net: /D-
+    description: PCB net, function unverified
+    side: front
+    x: 7.2
+    y: 8.3225
+  - reference: USB2
+    pin: '3'
+    name: /D+
+    net: /D+
+    description: PCB net, function unverified
+    side: front
+    x: 7.2
+    y: 6.3225
+  - reference: USB2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.2
+    y: 3.8225
+  - reference: USB2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.9
+    y: 13.9225
+  - reference: USB2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.9
+    y: 0.7225
+# END generated CAD

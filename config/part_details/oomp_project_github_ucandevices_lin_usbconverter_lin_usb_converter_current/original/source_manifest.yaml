@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/ucandevices/LinUSBConverter.git
+upstream_commit: 58a6df3d007b3ff550af51e64ba2066b9b4bbddb
+upstream_ref: 58a6df3d007b3ff550af51e64ba2066b9b4bbddb
+upstream_design: pcb/LIN_USB_CONVERTER
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ucandevices/LinUSBConverter/58a6df3d007b3ff550af51e64ba2066b9b4bbddb/pcb/LIN_USB_CONVERTER.kicad_pcb
+  sha256: b744c825f69b4cd5e4a992961c58cb1456f9fafc381ca4a847fb0e15f12d5eb0
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ucandevices/LinUSBConverter/58a6df3d007b3ff550af51e64ba2066b9b4bbddb/pcb/LIN_USB_CONVERTER.sch
+  sha256: 8df738200933f2fc98a718815db955ea42582fdeb64b51b8fef4708c613fd980
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ucandevices/LinUSBConverter/58a6df3d007b3ff550af51e64ba2066b9b4bbddb/pcb/LIN_USB_CONVERTER.pro
+  sha256: 13e42a340b06971834a0873c369583fc2757d16e01f4f6d19c4b4078c8e559fc
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ucandevices/LinUSBConverter/58a6df3d007b3ff550af51e64ba2066b9b4bbddb/pcb/LIN_USB_CONVERTER-cache.lib
+  sha256: e667cc46ddc95fadcb2a49419eb298843878cbad4af0923a94d185accdf3e3e5
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ucandevices/LinUSBConverter/58a6df3d007b3ff550af51e64ba2066b9b4bbddb/LICENSE
+  sha256: a6fe900913e039e26af05f7268df2f2f33b6a0cbbdeb363eb12e3d0124aff5db
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ucandevices/LinUSBConverter/58a6df3d007b3ff550af51e64ba2066b9b4bbddb/README.md
+  sha256: 38d31f4cdc84406a3b309730020bfcdad5307fb66b500916928b5b04ae59f7b6
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/ucandevices/LinUSBConverter/58a6df3d007b3ff550af51e64ba2066b9b4bbddb/pcb/README.md
+  sha256: 577239b40b6c98bf3a40600b4e54df1e0d1e9643e432bda9787665a8a7df938f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

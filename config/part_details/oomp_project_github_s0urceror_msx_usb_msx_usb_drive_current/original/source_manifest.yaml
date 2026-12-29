@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/S0urceror/MSX-USB.git
+upstream_commit: 85dc25e175c7da255946780fb69d603d5dfe174f
+upstream_ref: 85dc25e175c7da255946780fb69d603d5dfe174f
+upstream_design: hardware/kicad-cpld/MSX USB Drive
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/S0urceror/MSX-USB/85dc25e175c7da255946780fb69d603d5dfe174f/hardware/kicad-cpld/MSX%20USB%20Drive.kicad_pcb
+  sha256: 83f8f9043da4fc8ed7883ea48c659ac0f9b84ad61a87fa981bf0a61e93fe456c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/S0urceror/MSX-USB/85dc25e175c7da255946780fb69d603d5dfe174f/hardware/kicad-cpld/MSX%20USB%20Drive.sch
+  sha256: 5cf20de622711c370aa8a37f0f77b1676611efa3bff84ebd16ecbd74875b2470
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/S0urceror/MSX-USB/85dc25e175c7da255946780fb69d603d5dfe174f/hardware/kicad-cpld/MSX%20USB%20Drive.pro
+  sha256: 94c9e31835cb1cd6b6675502a2a309dd358cf40bf8834a293fce03cd6c22984b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/S0urceror/MSX-USB/85dc25e175c7da255946780fb69d603d5dfe174f/hardware/kicad-cpld/MSX%20USB%20Drive-cache.lib
+  sha256: 5faa030789db7cbf9e673ccf59f2fde0cbc9c2d07c86b0b19d9a6717f81320c6
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/S0urceror/MSX-USB/85dc25e175c7da255946780fb69d603d5dfe174f/hardware/kicad-cpld/MSX%20USB%20Drive.kicad_pro
+  sha256: e02f21ebc64f1ac55f1417a5fbeef5145a152acf1f8fbaa905e2966c86f17ee4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/S0urceror/MSX-USB/85dc25e175c7da255946780fb69d603d5dfe174f/LICENSE
+  sha256: 8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/S0urceror/MSX-USB/85dc25e175c7da255946780fb69d603d5dfe174f/README.md
+  sha256: b5c1352cd8fcd96b3e78962b17e1a139a5fc4668db154d670907c6a102a58dbd
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

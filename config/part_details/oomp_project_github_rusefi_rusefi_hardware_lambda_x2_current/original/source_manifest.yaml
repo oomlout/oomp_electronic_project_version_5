@@ -1,0 +1,46 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi-hardware.git
+upstream_commit: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_ref: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_design: lambda-x2-usb/lambda-x2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/lambda-x2-usb/lambda-x2.kicad_pcb
+  sha256: 50fd02978aa084fc7d389d3398927472e3c19f6751f1d014c3af53100deff4f1
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/lambda-x2-usb/lambda-x2.kicad_sch
+  sha256: 7d5a073303c4a2db4093c9b75fa72f57899d00efefd1a50b108fab6f455bcd93
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/lambda-x2-usb/lambda-x2.kicad_pro
+  sha256: bfbd7809b80ae8f97ad832a44fd197e243bc691dd44c9437752d3622b4e4b8e2
+- path: lsu.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/lambda-x2-usb/lsu.kicad_sch
+  sha256: f00629320de775801958db14d556b7e46c46708c7678f244d59ebf3947ad7aeb
+- path: egt.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/lambda-x2-usb/egt.kicad_sch
+  sha256: 60ddd2da4882da9d3afeeaac7ca7369dfd2622305051963af0b673331b3ad203
+- path: 33311-24AW-2.kicad_sym
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/lambda-x2-usb/33311-24AW-2.kicad_sym
+  sha256: 451649a069a1b2175efba807e6d2a1ec31ddc197df1c3c41d7d1a57e24043d03
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/lambda-x2-usb/fp-lib-table
+  sha256: fd3992ce5bad4960db09bc49d0271b250563988aa95c2bbabb1e592f5b72d0b0
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/lambda-x2-usb/sym-lib-table
+  sha256: 9ae8c5780b1eb76d7c437670e9ee400cd835d7b8a1656519e129b6c7f23c4d29
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/README.md
+  sha256: d54b623c7ba7824ee805a2417f110812f828bdb5f98ae9197b9c5381b8ddcfb2
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/lambda-x2-usb/readme.md
+  sha256: 4ad11216a6fa9ee582650366c0ee7b8399930232b7c48d51b9e6eea70b1370ae
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - lambda-x2-usb/fp-lib-table
+  - lambda-x2-usb/sym-lib-table
+  footprints: 301
+  symbols: 335
+  sheets: 3
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/pcbreflux/espressif.git
+upstream_commit: fb147ec49807592c2ac480791f7006dd69263fea
+upstream_ref: fb147ec49807592c2ac480791f7006dd69263fea
+upstream_design: esp32/kicad/ESP32-HELP-Button/Ref1 201701/ESP32-HELP-Button
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/pcbreflux/espressif/fb147ec49807592c2ac480791f7006dd69263fea/esp32/kicad/ESP32-HELP-Button/Ref1%20201701/ESP32-HELP-Button.kicad_pcb
+  sha256: d3fa535db90247fcceb278576bac0ffd05dde5f807154046d1f59c31b27be9e5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/pcbreflux/espressif/fb147ec49807592c2ac480791f7006dd69263fea/esp32/kicad/ESP32-HELP-Button/Ref1%20201701/ESP32-HELP-Button.sch
+  sha256: c7474f9d1220e19a866165a3c9f6fc12d0e7f894cadf9c9007597be14ba30cbc
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/pcbreflux/espressif/fb147ec49807592c2ac480791f7006dd69263fea/esp32/kicad/ESP32-HELP-Button/Ref1%20201701/ESP32-HELP-Button.pro
+  sha256: c735616fa3073f1919933fa6c3378802e77cd1c8169e59436c3113d94a6d6c0c
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/pcbreflux/espressif/fb147ec49807592c2ac480791f7006dd69263fea/esp32/kicad/ESP32-HELP-Button/Ref1%20201701/ESP32-HELP-Button-cache.lib
+  sha256: 3e2a9c8fcab2cf6e966cd339da05633623a2967d81af211565c09a70773d020f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/pcbreflux/espressif/fb147ec49807592c2ac480791f7006dd69263fea/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/pcbreflux/espressif/fb147ec49807592c2ac480791f7006dd69263fea/README.md
+  sha256: 4dd2fe212cacf91f3e916c398b93bc9859d41308a8d624eb9ce487c9d839a3c6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

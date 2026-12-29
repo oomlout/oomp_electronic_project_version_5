@@ -1,0 +1,502 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: seeed_studio
+taxonomy_5: arduino_phone
+project_github_user: seeed_studio
+project_github_repository: ArduinoPhone
+project_github_url: https://github.com/Seeed-Studio/ArduinoPhone
+project_git_url: https://github.com/Seeed-Studio/ArduinoPhone.git
+project_git_ref: 783f45cf09461840eb0728144bf98124aa40df36
+project_sparse_checkout: true
+project_version: current
+project_file_folder: ArduinoPhoneChargeCircuit
+project_file_basename: ArduinoPhoneChargeCircuit
+project_file_path: ArduinoPhoneChargeCircuit/ArduinoPhoneChargeCircuit
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: arduino_phone_charge_circuit
+taxonomy_7: current
+project_board: arduino_phone_charge_circuit
+project_board_name: ArduinoPhone charger
+project_board_url: https://github.com/Seeed-Studio/ArduinoPhone/blob/783f45cf09461840eb0728144bf98124aa40df36/ArduinoPhoneChargeCircuit/ArduinoPhoneChargeCircuit.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-License.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 9a3eaa73ff2b
+  linked_cad: true
+  batch: 2
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 783f45cf09461840eb0728144bf98124aa40df36
+  files:
+    working.brd: 1d0585f91ffb93cb5e73272eb68125d73319b9cf0a6de9e1edf806a1111429da
+    working.sch: a112e4d8c7c64780cf62c40c6c5991bfbf81e6a3b49afb89da223a53454b6bfa
+  restriction_flags: []
+  notices: 1
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6530d990b4027bb468d3850294a5d01aaeab8bd8ccc0736a7a0ca9c2760464e5
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8da9f5e619637dca3371306486fc92502cfbdffb223f1657bcb8dcd2eea79412
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C22
+    value: 10uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: L1
+    value: 10uH
+    footprint: working-import-fps:2626
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C23
+    value: 16V_470uF
+    footprint: working-import-fps:AVX-E
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:MINI-SMD-5P
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C15
+    value: 47uF
+    footprint: working-import-fps:1210
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_1210_47_micro_farad
+  - reference: R38
+    value: 5.1k
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_5100_ohm
+    candidate: null
+  - reference: U7
+    value: ISL97516
+    footprint: working-import-fps:MSOP8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R34
+    value: 1K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: J3
+    value: ''
+    footprint: working-import-fps:JST-SMD-2.0-90D
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C16
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C19
+    value: 4.7nF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_nano_farad
+    candidate: null
+  - reference: D22
+    value: SS54B
+    footprint: working-import-fps:SMB
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R40
+    value: 120k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_120000_ohm
+    candidate: null
+  - reference: U5
+    value: ''
+    footprint: working-import-fps:TSSOP8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C25
+    value: 47uF
+    footprint: working-import-fps:AVX-A
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D25
+    value: SS54B
+    footprint: working-import-fps:SMB
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q3
+    value: SI2305DS
+    footprint: working-import-fps:SOT23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C18
+    value: 33nF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_33_nano_farad
+    candidate: null
+  - reference: C20
+    value: 10uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C24
+    value: 47uF
+    footprint: working-import-fps:AVX-C
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D23
+    value: red
+    footprint: working-import-fps:LED-2P-2.54-3MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R39
+    value: 0.5w_0.15R  1%
+    footprint: working-import-fps:R2512
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R36
+    value: 5.1k
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_5100_ohm
+    candidate: null
+  - reference: C17
+    value: 100nF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: D24
+    value: green
+    footprint: working-import-fps:LED-2P-2.54-3MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C26
+    value: 100nF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 16V-47uF
+    footprint: working-import-fps:AVX-C
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R37
+    value: 1.5k
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1500_ohm
+    candidate: null
+  - reference: R35
+    value: 1.5k
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1500_ohm
+    candidate: null
+  - reference: C9
+    value: 100nF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C21
+    value: 10uF
+    footprint: working-import-fps:0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: J4
+    value: ''
+    footprint: working-import-fps:JST-SMD-2.0-90D
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R32
+    value: 3.9k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_3900_ohm
+    candidate: null
+  - reference: R33
+    value: 1K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: R41
+    value: 20k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_20000_ohm
+    candidate: null
+  - reference: L2
+    value: 470R_1A
+    footprint: working-import-fps:L0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 49.911
+  height: 35.052
+  thickness: 1.6
+  origin:
+  - 185.039
+  - 130.9751
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 49.911
+      - 0.0
+  - - - 0.0
+      - 35.052
+    - - 0.0
+      - 0.0
+  - - - 49.911
+      - 0.0
+    - - 49.911
+      - 35.052
+  - - - 49.911
+      - 35.052
+    - - 0.0
+      - 35.052
+  holes:
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 10.0
+    y: 4.972
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 37.0
+    y: 4.972
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 23.5
+    y: 31.972
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VCC-5V
+    net: VCC-5V
+    description: PCB net, function unverified
+    side: front
+    x: 31.5768
+    y: 6.861
+  - reference: J1
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 30.7894
+    y: 6.861
+  - reference: J1
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 30.002
+    y: 6.861
+  - reference: J1
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 29.2146
+    y: 6.861
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.4272
+    y: 6.861
+  - reference: J1
+    pin: GND@1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.192
+    y: 6.607
+  - reference: J1
+    pin: GND@2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.192
+    y: 1.908
+  - reference: J1
+    pin: GND@3
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.812
+    y: 1.908
+  - reference: J1
+    pin: GND@4
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.812
+    y: 6.607
+  - reference: J3
+    pin: +
+    name: V_LIPO
+    net: V_LIPO
+    description: PCB net, function unverified
+    side: front
+    x: 40.894
+    y: 7.096
+  - reference: J3
+    pin: '-'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 40.894
+    y: 5.096
+  - reference: J3
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 48.514
+    y: 2.396
+  - reference: J3
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 48.514
+    y: 9.796
+  - reference: J4
+    pin: +
+    name: V_LIPO
+    net: V_LIPO
+    description: PCB net, function unverified
+    side: front
+    x: 40.894
+    y: 18.145
+  - reference: J4
+    pin: '-'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 40.894
+    y: 16.145
+  - reference: J4
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 48.514
+    y: 13.445
+  - reference: J4
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 48.514
+    y: 20.845
+# END generated CAD

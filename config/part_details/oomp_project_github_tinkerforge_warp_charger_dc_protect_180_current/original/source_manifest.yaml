@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/warp-charger.git
+upstream_commit: abe2be210c0ed7702bec1f1ec7dd089c3e7ac867
+upstream_ref: abe2be210c0ed7702bec1f1ec7dd089c3e7ac867
+upstream_design: hardware/dc-protect 180/dc-protect-180
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/warp-charger/abe2be210c0ed7702bec1f1ec7dd089c3e7ac867/hardware/dc-protect%20180/dc-protect-180.kicad_pcb
+  sha256: a291fb10c38ef7c2d97436f610bd9985d27528a051e9af9b99e8262dcf11087d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/warp-charger/abe2be210c0ed7702bec1f1ec7dd089c3e7ac867/hardware/dc-protect%20180/dc-protect-180.sch
+  sha256: f9b4ce754078dc557f468503209ba51d97cfe8243ae285aeff776f7f356e4e8d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/warp-charger/abe2be210c0ed7702bec1f1ec7dd089c3e7ac867/hardware/dc-protect%20180/dc-protect-180.pro
+  sha256: c147f42c5d8c44876b4570e01d1699c52427d4c863aad3e54a5402446f2ee0bb
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/warp-charger/abe2be210c0ed7702bec1f1ec7dd089c3e7ac867/README.rst
+  sha256: b18c7a736844290b8fa11d32049b9665771d6227d0bd0473b9f6f7f6e85249cb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 2b6cdf2c4935
+  cache_sha256: c8554ab93e59fd97b7301eb9d189a90c39948aece92b1798cf9e3a5cd9b3c688
+  evidence_sha256: 6e5a6c1e14c649b4564fbada016e05bc965d14a0ad3656c91a1dae1b8a93c1d7
+  nets: 7
+  connectivity: f3cd787965b48fb6dd051d1ac37b7e0a7a4a4903d205bdec903d4c9978c110c9
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

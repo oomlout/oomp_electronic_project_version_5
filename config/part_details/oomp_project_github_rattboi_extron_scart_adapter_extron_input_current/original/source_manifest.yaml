@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/rattboi/extron-scart-adapter.git
+upstream_commit: a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98
+upstream_ref: a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98
+upstream_design: extron-input/bottom/extron-input
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/extron-input/bottom/extron-input.kicad_pcb
+  sha256: d5b7d07d2c1b37c0663b00984ad4fa701527bcacb8fc9be3ed52366633e70c12
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/extron-input/bottom/extron-input.sch
+  sha256: 00a194ba3f59ecd8b169683ddefad1a3bddb3599c391e5d85d125c5b26d58a2a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/extron-input/bottom/extron-input.pro
+  sha256: f31ce171a3dd79caeb20509cc8e62218dd42fb77a6d72338210f9a18f81715b7
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/extron-input/bottom/extron-input-cache.lib
+  sha256: 5c816c16b58e0efbf6eda8f9f1d3ba2041ebe01010e2d804c7ea37e250bb141e
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/README.md
+  sha256: ef0d49393cd752d56d60352c23f085fe05c6011b4f1d3187f7e5addb1b6b1ebb
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/extron-input/README.md
+  sha256: 2f4046cf93e0b4d547fd3f4e9db01828ee08ab35fb42a4eed648286300d2b5f4
+- path: upstream/3-license
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/license
+  sha256: 94e4835c8760715a365cf7ec0c182d97d4d9b0b3538cff1b48eb6401c2888cff
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

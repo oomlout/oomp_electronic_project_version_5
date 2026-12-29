@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/solderparty/flexypin_adapters_hw.git
+upstream_commit: 26e1c15af284cbf2a308c0afe12047f72138a0f3
+upstream_ref: 26e1c15af284cbf2a308c0afe12047f72138a0f3
+upstream_design: rpi_pico_flexypin/rpi_pico_flexypin
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/rpi_pico_flexypin/rpi_pico_flexypin.kicad_pcb
+  sha256: f0bc6de7b50ee00292f9c7b536d1325de20379a337a0d182715f24d5bc0131c2
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/rpi_pico_flexypin/rpi_pico_flexypin.kicad_sch
+  sha256: a5f80e0ec61d21fd362dc2020aaf162596859a14cc17f53b226171da962a1acf
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/rpi_pico_flexypin/rpi_pico_flexypin.kicad_pro
+  sha256: 5590c40f7bbf78f9ab1739dc01ca30b4247d1a9bf425e7b11b0bfaa876a43c79
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/rpi_pico_flexypin/fp-lib-table
+  sha256: b5aeed9c1ba17bead8ef67db86d66a8139ddc18da15760ffe573c62ca73f9402
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/rpi_pico_flexypin/sym-lib-table
+  sha256: bd6cd7785e934a021aea6ef3dd111207d2f932ed7075635803fa84a85aa442fd
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/LICENSE.md
+  sha256: 80b532e977fd4609b67f3fb86f1a234308d7ab3263441e66f02b421ff81ca213
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/README.md
+  sha256: bfd6edbc1f6377682013730548c64f1ba5e537839c466db74e668015cfaba557
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - rpi_pico_flexypin/fp-lib-table
+  - rpi_pico_flexypin/sym-lib-table
+  footprints: 20
+  symbols: 22
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -1,0 +1,43 @@
+format: kicad
+upstream_repository: https://github.com/sadekbaroudi/vik.git
+upstream_commit: cd5d16e4cd9137a229fc673412a89d75f4e64553
+upstream_ref: cd5d16e4cd9137a229fc673412a89d75f4e64553
+upstream_design: pcb/pmw3610-xxs/pmw3610_xxs
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xxs/pmw3610_xxs.kicad_pcb
+  sha256: dd6ec374e30628cb7bdba72e445efa81040865da27a17164da2bb8b25cf16b02
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xxs/pmw3610_xxs.kicad_sch
+  sha256: 9d37324c80b0ce566e44e9ce78d7fc9ac2c58f4b0e737bc3f6217b479da7e4c5
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xxs/pmw3610_xxs.kicad_pro
+  sha256: eeeea707bccdb83c773675cf30ec4558584caea855e6dbd9facaefa743f92646
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xxs/fp-lib-table
+  sha256: 43c7e38813a01c21c8483b2934608ad0749278b8627852bea2a13851eb48c07c
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xxs/sym-lib-table
+  sha256: 22371c50a82dda9bf52b2173153b09d1ae09770d4194867d4646ba55685549f4
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/LICENSE.md
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/README.md
+  sha256: 3dd46b81daa1738002702b5a099533743ddf9aacca6dd782819dec5c9f327922
+- path: upstream/3-LICENSE.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/LICENSE.md
+  sha256: 2275adb27f73891afd7130aabf455786923816dd75736d36f22cddb4b38f4796
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xxs/README.md
+  sha256: d80d2eec6fb7b472fcb5456ccc1e571ee3818cc8b97ef39c0ca7634962bd4114
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - pcb/pmw3610-xxs/fp-lib-table
+  - pcb/pmw3610-xxs/sym-lib-table
+  footprints: 13
+  symbols: 20
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

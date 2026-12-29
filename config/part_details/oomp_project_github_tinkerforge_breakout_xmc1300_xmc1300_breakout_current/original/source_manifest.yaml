@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/breakout_xmc1300.git
+upstream_commit: 8184f862b88d4b8ec37b541c503e99b9a727d4b5
+upstream_ref: 8184f862b88d4b8ec37b541c503e99b9a727d4b5
+upstream_design: hardware/xmc1300_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/breakout_xmc1300/8184f862b88d4b8ec37b541c503e99b9a727d4b5/hardware/xmc1300_breakout.kicad_pcb
+  sha256: 7c2aa3d1310e5f08fe5c82684b94a0d5667e3b3840e237c67ac24bab93585a7e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/breakout_xmc1300/8184f862b88d4b8ec37b541c503e99b9a727d4b5/hardware/xmc1300_breakout.sch
+  sha256: 3d0d575c1e747c56a6a688096195a4ce9008013df579d973baf1163e2418bcbe
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/breakout_xmc1300/8184f862b88d4b8ec37b541c503e99b9a727d4b5/hardware/xmc1300_breakout.pro
+  sha256: 75c6ac148ed82c324204b001225392ddd7014d60fab1ccc342bd1e0719170dbd
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/breakout_xmc1300/8184f862b88d4b8ec37b541c503e99b9a727d4b5/README.rst
+  sha256: d05dc14896a30eebc8f8317391d5228fec7e7a964a881828015b309536147ac6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: f4f052d45b1f
+  cache_sha256: b722b650132b4dd83a7ede50e8b1fa93dd4377fda084bcee5b44a7372764fd9f
+  evidence_sha256: 73727fe33f1ffa45897ae8cb3cad5a6ac0747696881f28ac089e13abc46d548f
+  nets: 30
+  connectivity: 5316315e456275adda7bf902006da098d665296d34eb15faf49433bd764c7ece
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 2

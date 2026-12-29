@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Microcontrollers/SirMicro/SirMicroV3/SirMicroV3
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirMicro/SirMicroV3/SirMicroV3.kicad_pcb
+  sha256: 371d362142a0477449c1fe9b8a8f975ecd6e26f03e50cb65c1a2b83be778e4a7
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirMicro/SirMicroV3/SirMicroV3.sch
+  sha256: c92a44731c722ab2b5c0b65dbb48322912f7a6e339d6adfcc1ab0810bf988dc1
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirMicro/SirMicroV3/SirMicroV3.pro
+  sha256: 3958a322e8b3d5ef29d0d73df66057b724b5e54eb8fe64037b0734d6f998d161
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirMicro/SirMicroV3/SirMicroV3-cache.lib
+  sha256: a40abf852820ee90fdb56973d60325f4165f70a41950cfa836bac98c2cba1711
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirMicro/README.md
+  sha256: c0c06add90635c6b1e8527c6a670d5de1e357f46342b3d4ae0ee1bb2856bf32f
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

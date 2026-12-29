@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi-hardware.git
+upstream_commit: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_ref: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_design: classic-designs/adc_amp_divider/history/rev00.10/adc_amp_dividor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/classic-designs/adc_amp_divider/history/rev00.10/adc_amp_dividor.kicad_pcb
+  sha256: 5350a02d691075214078cf8c89dcf41352b505556c72499bec22be581d642e49
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/classic-designs/adc_amp_divider/history/rev00.10/adc_amp_dividor.sch
+  sha256: 503a5b6a66797f0539e9a3dd10e48dcdd67f2cc3471aee62dd715c16ff85108f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/classic-designs/adc_amp_divider/history/rev00.10/adc_amp_dividor.pro
+  sha256: 58b4c86d9f8262bc5813c5b487e32c1141d6bc4b77754d3172d4d53fa9fd2beb
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/classic-designs/adc_amp_divider/history/rev00.10/adc_amp_dividor-cache.lib
+  sha256: 3d8b205e37720b603004afed3966aec4cce1485ff54721b3233410544a74b263
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/README.md
+  sha256: d54b623c7ba7824ee805a2417f110812f828bdb5f98ae9197b9c5381b8ddcfb2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

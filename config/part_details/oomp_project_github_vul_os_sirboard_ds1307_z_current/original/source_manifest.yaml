@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Modules/SirTime/DS1307Z/DS1307Z
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Modules/SirTime/DS1307Z/DS1307Z.kicad_pcb
+  sha256: 9bbfe44458387a54846411cc603df126e7ad1515dd05f76a6eea5f6f35894da7
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Modules/SirTime/DS1307Z/DS1307Z.sch
+  sha256: 5c216c49bed6e37d4e6eb12d3359f9042ebc6cc039d93ac9a82c37ba705f7447
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Modules/SirTime/DS1307Z/DS1307Z.pro
+  sha256: 76be6b553f2e7149a744df4dc96e1e9d6dcd2f75a696bbd0e394043cf819f35c
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Modules/SirTime/DS1307Z/DS1307Z-cache.lib
+  sha256: a209c10a475a7db009ebd950ba45e57b3e4f106bdae1c53f8197b0a81ffadded
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Modules/SirTime/README.md
+  sha256: 696657d61ecef10b6c7734c5c285b871f43b77854fe175773869d457b376ed60
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

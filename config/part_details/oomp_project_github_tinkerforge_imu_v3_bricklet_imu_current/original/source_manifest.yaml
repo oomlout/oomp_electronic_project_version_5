@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/imu-v3-bricklet.git
+upstream_commit: 9856d7e1d94aa3829b3570dad7308bd4bf3867db
+upstream_ref: 9856d7e1d94aa3829b3570dad7308bd4bf3867db
+upstream_design: hardware/imu-v3
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/imu-v3-bricklet/9856d7e1d94aa3829b3570dad7308bd4bf3867db/hardware/imu-v3.kicad_pcb
+  sha256: 7b3c257adf5685f6f3ed73eff19390491b6bcff5f36f1912f0bdd5731e9fb188
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/imu-v3-bricklet/9856d7e1d94aa3829b3570dad7308bd4bf3867db/hardware/imu-v3.sch
+  sha256: e803cfcc761eca6f6c6067add5ae1e3f937f72838be55dccbb1bc8f7695a45b8
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/imu-v3-bricklet/9856d7e1d94aa3829b3570dad7308bd4bf3867db/hardware/imu-v3.pro
+  sha256: e9899d28833fec00e5e4376cadf92eb2b056d7c9d5ac0336c8f7d3cc798afd53
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/imu-v3-bricklet/9856d7e1d94aa3829b3570dad7308bd4bf3867db/README.rst
+  sha256: ae116e035fa6fa6f5a0d264f8bf0cc0e206ea29c77ef4d9fa7d8b1c9eaffec66
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/imu-v3-bricklet/9856d7e1d94aa3829b3570dad7308bd4bf3867db/hardware/LICENSE.txt
+  sha256: 00489e46e5d25cdcdb51d765f746d82a45ef4cf6cce5702466d9862e533a3a0e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 8e42c8238375
+  cache_sha256: 445c2e1885545844158439a3cd8f12b2a41713e347b631812485462cfd611719
+  evidence_sha256: 995c536c97c156473709371d661fad0e07473beefe655da2839b5e10eb29521e
+  nets: 25
+  connectivity: 23453a11e8624346695c1425a325d7f6e7d37d0f8a277fb57fc1be5975c017d2
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Sensors/AnalogueSensors/ADS1X15/ADS1X15
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/AnalogueSensors/ADS1X15/ADS1X15.kicad_pcb
+  sha256: e46b95439377fefd372109b970311ea91133ac6495be50736da514c758a59e41
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/AnalogueSensors/ADS1X15/ADS1X15.sch
+  sha256: 711b7c0d15db6ca0d28f29fc4ebe71d39bfc1e40224cd9d425a8f3ffce62c2c0
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/AnalogueSensors/ADS1X15/ADS1X15.pro
+  sha256: 06f8f72a177d62c37ee94fb6e4cff4008533dcb44cd571ef04fa6e963ecfb7e6
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/AnalogueSensors/ADS1X15/ADS1X15-cache.lib
+  sha256: 654735318d27d5ef8a74db8f55e36f2c8787d4429804e7c57b166ce2b5feff90
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/AnalogueSensors/README.md
+  sha256: 28122ea3d233cf99fd5ebb62d3b87c15bfabd7d6322c7fbaefe0c199e827a9a2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

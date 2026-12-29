@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/mzuelch/CATs-Eurosynth.git
+upstream_commit: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_ref: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_design: 'Modules/MFOS/Dual VCA #2/Electronics/Control/Dual VCA #2 Control'
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/MFOS/Dual%20VCA%20%232/Electronics/Control/Dual%20VCA%20%232%20Control.kicad_pcb
+  sha256: b35c44d39e1f19dcd4af73ed4620f776eaf1ba8bed123076d1376991a2538bc6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/MFOS/Dual%20VCA%20%232/Electronics/Control/Dual%20VCA%20%232%20Control.sch
+  sha256: f223c0a65fb04ffd57445ff7bc77092051551e44ae9fe249a1532a79e906cf9d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/MFOS/Dual%20VCA%20%232/Electronics/Control/Dual%20VCA%20%232%20Control.pro
+  sha256: a2c797cef633bc137f43d5d5188ee40ddf40ad7532a595bd2cd89ccbb0c08e69
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/LICENSE
+  sha256: b6423d43d0826c618f840bf7a028a7badc87d7ccf7b61e791a1abedb00f52946
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/MFOS/Dual%20VCA%20%232/README.md
+  sha256: e6d29fa671911572aca73f6c34e37bb495c1b191cd119d174014baa4b46b9432
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/README.md
+  sha256: cba074ba507f311e3599a046acf9089dae46aa41f554d3ece8a1526c1838457c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 548e863b77cc
+  cache_sha256: 9ed0213781bce926bb54b53b3e5f0014db1644e48286d67325903c05427d808e
+  evidence_sha256: 9e0811f71c803302c14d365ade353c344d03d256172bba4eec0891575f22ac57
+  nets: 17
+  connectivity: a87d107a09570099dcbcf0318ad9587c1f1a2f4d608ef1b75aa18a527bec83bd
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

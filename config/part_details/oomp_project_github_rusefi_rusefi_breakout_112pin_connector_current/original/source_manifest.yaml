@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi.git
+upstream_commit: 71085f73b2e0be75d9591d5f4bc3682b277b4ebf
+upstream_ref: 71085f73b2e0be75d9591d5f4bc3682b277b4ebf
+upstream_design: hardware/Breakout_112pin_Connector/Breakout_112pin_Connector
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/Breakout_112pin_Connector/Breakout_112pin_Connector.kicad_pcb
+  sha256: 6342f872aeda2ac0226ade2c07fc2e5f1b188bba6228a3c9a66973f729f95c76
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/Breakout_112pin_Connector/Breakout_112pin_Connector.sch
+  sha256: d765c0571abe6d7c2e82059f75a1842a15e8a8ca51f7819320e8c40b9013beb0
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/Breakout_112pin_Connector/Breakout_112pin_Connector.pro
+  sha256: ec3f99eeebb641420beec562f7eab1602fe78bcecb62ee71f5d97aeb30e1b96f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/Breakout_112pin_Connector/Breakout_112pin_Connector-cache.lib
+  sha256: f53282875a6c1680f0f5e9d4e914193fc196b55592246d01df8867b29e4032c5
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/README.md
+  sha256: 08cb7586c4fcb94f736f44e9e6136a167f79a537206d52ce5e4bf9a218e44834
+- path: upstream/2-license.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/license.txt
+  sha256: 195a88035c19b2e3d2fd41ea029eb719bf9ab118fc630c0c1477e3d4a289ac96
+- path: upstream/3-readme.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/readme.md
+  sha256: f42deb8f45bd5ce45fdbeacc58743f8e382a7f9e7e1c9e1f5a38c055c1aaf62a
+- path: upstream/4-license.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/license.txt
+  sha256: c00933d6e786a01b553cb1b15d6fb6b32e5a4720f4b167ee9b24fa4fb418dde6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

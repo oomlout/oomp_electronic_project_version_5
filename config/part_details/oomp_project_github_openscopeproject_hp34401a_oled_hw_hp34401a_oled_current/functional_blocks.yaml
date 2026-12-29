@@ -1,0 +1,141 @@
+title: hp34401a_oled
+family: display_oled
+pattern:
+- board_pattern
+- display
+- oled
+note: The display adapter connects an eight-bit display to an STM32 controller and a separate front panel interface.
+check: Check the JP2 bypass position and external display supply. The PCB does not establish compatible panel firmware.
+nodes:
+- - controller/stm32
+  - STM32F103 controller
+  - - U1
+    - Y1
+    - R1
+    - C3
+    - C4
+    - C5
+    - C6
+    - JP1
+    - R7
+    - R8
+    - D2
+    - R4
+  - The controller links the parallel display bus, SPI, UART, USB and serial memory.
+- - connector/display
+  - Parallel OLED port
+  - - J2
+    - J5
+  - J2 exposes eight data lines and control signals. J5 carries +12V.
+- - connector/spi
+  - Front panel port
+  - - J4
+    - RN1
+  - RN1 is between the front panel SPI lines and the controller.
+- - connector/usb/micro
+  - Micro USB
+  - - J1
+    - R2
+    - R5
+    - R6
+  - Two 22 Ω resistors connect the USB pair. R2 pulls the positive line to +3V3.
+- - power_supply/regulator
+  - LM1117 supply
+  - - U2
+    - D3
+    - JP2
+    - C1
+    - C2
+    - D1
+    - R3
+  - The regulator supplies +3V3 from Vin.
+- - memory/eeprom
+  - AT24C02 EEPROM
+  - - U3
+    - C7
+  - The serial memory connects to SCL and SDA.
+- - connector/uart/header
+  - UART port
+  - - J3
+  - The header exposes transmit, receive, supply and ground.
+edges:
+- - 0
+  - 1
+  - Display
+  - /DB0
+  - /DB1
+  - /DB2
+  - /DB3
+  - /DB4
+  - /DB5
+  - /DB6
+  - /DB7
+  - /CS
+  - /WR
+  - /RD
+- - 0
+  - 2
+  - SPI
+  - Net-(RN1-Pad5)
+  - Net-(RN1-Pad6)
+  - Net-(RN1-Pad7)
+  - Net-(RN1-Pad8)
+- - 0
+  - 3
+  - USB
+  - /USBDP
+  - /USBDN
+- - 3
+  - 4
+  - Input
+  - VBUS
+- - 0
+  - 4
+  - Rail
+  - +3V3
+- - 0
+  - 5
+  - I²C
+  - /SDA
+  - /SCL
+- - 0
+  - 6
+  - UART
+  - /USART_RX
+  - /USART_TX
+nested:
+  B1:
+  - module: configuration
+    label: Boot selection
+    refs:
+    - JP1
+    - R7
+    - R8
+    note: JP1 selects the BOOT0 path. R8 pulls BOOT1 low.
+  - module: indicator
+    label: Status LED
+    refs:
+    - D2
+    - R4
+    note: PC13 shares the LED branch.
+  - module: bypass
+    label: Rail bypass
+    refs:
+    - C3
+    - C4
+    - C5
+    - C6
+    note: The four capacitors bridge +3V3 and ground.
+  B5:
+  - module: selection
+    label: Input selection
+    refs:
+    - D3
+    - JP2
+    note: D3 connects VBUS and +12V to Vin. JP2 bridges the +12V path.
+  - module: indicator
+    label: Power LED
+    refs:
+    - D1
+    - R3
+    note: This indicator connects the 3.3 V rail to ground.

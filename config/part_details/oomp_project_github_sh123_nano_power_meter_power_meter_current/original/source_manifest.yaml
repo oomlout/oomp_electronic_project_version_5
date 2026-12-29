@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/sh123/nano_power_meter.git
+upstream_commit: 7572661e1049fb6d23981fabdc619be4f15b776b
+upstream_ref: 7572661e1049fb6d23981fabdc619be4f15b776b
+upstream_design: extras/schematics/power_meter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sh123/nano_power_meter/7572661e1049fb6d23981fabdc619be4f15b776b/extras/schematics/power_meter.kicad_pcb
+  sha256: 1ffb1672d87c3059f6328af2a34227011271dfdbcaf067647551ce8e8f4974a1
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sh123/nano_power_meter/7572661e1049fb6d23981fabdc619be4f15b776b/extras/schematics/power_meter.kicad_sch
+  sha256: bf6c3a2878248ae322120c096241b6e8506ed0e40b37f8650302b5e31c6d7f25
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sh123/nano_power_meter/7572661e1049fb6d23981fabdc619be4f15b776b/extras/schematics/power_meter.kicad_pro
+  sha256: 0b8ce1e461242ef1f7f3d5d5615518cea9ebdc08d233b4ade0b5a7dc285b6d17
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/sh123/nano_power_meter/7572661e1049fb6d23981fabdc619be4f15b776b/extras/schematics/sym-lib-table
+  sha256: 67aa30409a7ac25550f2f675d03e8c105a5a53015a14cc4b6b5cf8239e12b823
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/sh123/nano_power_meter/7572661e1049fb6d23981fabdc619be4f15b776b/LICENSE
+  sha256: 8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/sh123/nano_power_meter/7572661e1049fb6d23981fabdc619be4f15b776b/README.md
+  sha256: a2bdae316680fbdb557caf68754ad2400e4de27f8b60a6a2d1ab5479da2e6ff7
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

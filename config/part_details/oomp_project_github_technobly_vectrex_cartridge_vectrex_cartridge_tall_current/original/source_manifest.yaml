@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/technobly/vectrex-cartridge.git
+upstream_commit: 016194662e50c399f1d85521c91e988dcc1d4074
+upstream_ref: 016194662e50c399f1d85521c91e988dcc1d4074
+upstream_design: hardware/vectrex-cartridge-tall
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/technobly/vectrex-cartridge/016194662e50c399f1d85521c91e988dcc1d4074/hardware/vectrex-cartridge-tall.kicad_pcb
+  sha256: 05797b63b3b641490537575ca8e52352877a4b93bb1641bc4092bb99e832cfaf
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/technobly/vectrex-cartridge/016194662e50c399f1d85521c91e988dcc1d4074/hardware/vectrex-cartridge-tall.kicad_sch
+  sha256: 6ea41fe6b718610ff7a60a9612f8e71e94383756ad9f789a35b61775aba120f5
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/technobly/vectrex-cartridge/016194662e50c399f1d85521c91e988dcc1d4074/hardware/vectrex-cartridge-tall.kicad_pro
+  sha256: 661b50ce656f4732efd820f64bcea9a6664fff4c7b5721fc6b718520a78a7032
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/technobly/vectrex-cartridge/016194662e50c399f1d85521c91e988dcc1d4074/hardware/fp-lib-table
+  sha256: 271277d67754b676355b51fcd29d5ca2716386ea21b81e8219489591c49dcfa5
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/technobly/vectrex-cartridge/016194662e50c399f1d85521c91e988dcc1d4074/hardware/sym-lib-table
+  sha256: a20a9ed03f02059a35cceaedc4ac8bdbf7bec8935422e9040468344372e925eb
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/technobly/vectrex-cartridge/016194662e50c399f1d85521c91e988dcc1d4074/LICENSE
+  sha256: eeecc593866fa1c3b80189c7e3dc0ceb77740557fa92f81771f891cc54c579cb
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/technobly/vectrex-cartridge/016194662e50c399f1d85521c91e988dcc1d4074/README.md
+  sha256: 4980c962ed3533c147c58ab34e95f868ed077885096acf9c83eac64f395609c8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

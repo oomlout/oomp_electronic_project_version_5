@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ReclaimerLabs/USB-PD-Breakout.git
+upstream_commit: fe55b617b2ce2f82e49f274fd568facd3a1bd1f0
+upstream_ref: fe55b617b2ce2f82e49f274fd568facd3a1bd1f0
+upstream_design: electrical/USB-PD-Breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ReclaimerLabs/USB-PD-Breakout/fe55b617b2ce2f82e49f274fd568facd3a1bd1f0/electrical/USB-PD-Breakout.kicad_pcb
+  sha256: e184bf088952048ca9a34cac91b2f47ed37344afc69d57ff837473fe978ed697
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ReclaimerLabs/USB-PD-Breakout/fe55b617b2ce2f82e49f274fd568facd3a1bd1f0/electrical/USB-PD-Breakout.sch
+  sha256: 7f94989440b7d75335472d5c08ce6424c61c91e8080220f11b587e31d105c136
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ReclaimerLabs/USB-PD-Breakout/fe55b617b2ce2f82e49f274fd568facd3a1bd1f0/electrical/USB-PD-Breakout.pro
+  sha256: 2a2ad7bae0b4c0966efd8bfb35b06a22ad14f119235f56d9ef39f28c039d71b8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ReclaimerLabs/USB-PD-Breakout/fe55b617b2ce2f82e49f274fd568facd3a1bd1f0/electrical/USB-PD-Breakout-cache.lib
+  sha256: 0e08bbf946448784fd4d00e4175f600e7371ae0d68667b3902bb6c16afe67b13
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ReclaimerLabs/USB-PD-Breakout/fe55b617b2ce2f82e49f274fd568facd3a1bd1f0/LICENSE
+  sha256: d011a20eb15044355369de8ee9887e35ef3d5d37e0a4ed21bf72f90296c548ea
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ReclaimerLabs/USB-PD-Breakout/fe55b617b2ce2f82e49f274fd568facd3a1bd1f0/README.md
+  sha256: 89679a64b03b689b54d3650f40f80a77d5789bd91f73c255420f01bb3ce3b718
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

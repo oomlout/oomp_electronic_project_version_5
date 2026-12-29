@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Spaceboards/SpaceboardsHardware.git
+upstream_commit: dd4fe15e030dee4aa9de2783cbc442bf9e349df2
+upstream_ref: dd4fe15e030dee4aa9de2783cbc442bf9e349df2
+upstream_design: Keyboards/Pancake/V2/kicad/dropin
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Spaceboards/SpaceboardsHardware/dd4fe15e030dee4aa9de2783cbc442bf9e349df2/Keyboards/Pancake/V2/kicad/dropin.kicad_pcb
+  sha256: b86c9257bf230a8f4f110416433a57ba6d83a020d9e0f60afa8bd289046efff6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Spaceboards/SpaceboardsHardware/dd4fe15e030dee4aa9de2783cbc442bf9e349df2/Keyboards/Pancake/V2/kicad/dropin.sch
+  sha256: e1fe49edb9826e9c8e9a07c36344098d235faa42e60c214e32f40c1d8b6be851
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Spaceboards/SpaceboardsHardware/dd4fe15e030dee4aa9de2783cbc442bf9e349df2/Keyboards/Pancake/V2/kicad/dropin.pro
+  sha256: 6962c71f486f14087e8ad4db09b38bd7c43705ce80de1533072a6c3537c85f4b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Spaceboards/SpaceboardsHardware/dd4fe15e030dee4aa9de2783cbc442bf9e349df2/Keyboards/Pancake/V2/kicad/dropin-cache.lib
+  sha256: 47232e15e84a5c18f5375e25cd34ed1112198dda4c6894de80ca414cb120a12e
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/Spaceboards/SpaceboardsHardware/dd4fe15e030dee4aa9de2783cbc442bf9e349df2/Keyboards/Pancake/V2/kicad/dropin.kicad_pro
+  sha256: 38cdf03e8bb60f36ae4a49342440c4f200a838621dfa7e0331b2ae34e2a882fb
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Spaceboards/SpaceboardsHardware/dd4fe15e030dee4aa9de2783cbc442bf9e349df2/Keyboards/Pancake/V2/README.md
+  sha256: 9e5580bb2ab03a8b23fd90431063924c07efd886d3ca55d297fd0d09ad3d6180
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/Spaceboards/SpaceboardsHardware/dd4fe15e030dee4aa9de2783cbc442bf9e349df2/LICENSE
+  sha256: 9682f98d4fe43f33e618a14da9b324f7b4c170fdc811ea261041898e4e0744ce
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/Spaceboards/SpaceboardsHardware/dd4fe15e030dee4aa9de2783cbc442bf9e349df2/README.md
+  sha256: b8bacf56746996930084951f9364f3c977989c36b660cf0cafc87e439f3016fa
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

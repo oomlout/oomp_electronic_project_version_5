@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/ohmtech-rdi/eurorack-blocks.git
+upstream_commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_design: blocks/button/button
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/button/button.kicad_pcb
+  sha256: cc6d418af5a5c628e587ba56c4a1b6530867f846c50c68cc25e6096a040f2f19
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/button/button.sch
+  sha256: 478e373984523dd1f385278193b837efde3a7b83aba9ff30312cf2d7106a1b78
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/button/button.pro
+  sha256: e6ab33504f36f7e7cd17b2b8d1d9a556878049288bfbc59a6c4e5821384cd525
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/LICENSE
+  sha256: 4896906712357e1d8729a9526e9c48e9f2df14532991c79ca860e8eb19ad9895
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/README.md
+  sha256: 3ba4219f876705f96a0ade2e4c62eb6a142250ba69a8d5a73e8f662f49bd5df4
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/button/README.md
+  sha256: 0676e2234d208267791c7abed598e4ca574ca833b70eabf5226fa55a11fb2ba4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: bc5634807123
+  cache_sha256: 085c14bf42186a3316ac2dce5ae1ea131fdccfb25c88c2206cabbf9b821c7f9c
+  evidence_sha256: d3eda40717eedd97def0b475f257c4f195913fa82a0792874c1963fa5ed75a60
+  nets: 2
+  connectivity: 0b963d04d860c9f374535710700939bb3ad63dadb15a01ff700b16cfd7c1692f
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

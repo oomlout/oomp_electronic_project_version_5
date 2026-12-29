@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi-hardware.git
+upstream_commit: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_ref: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_design: quad-igbt/quad-igbt
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/quad-igbt/quad-igbt.kicad_pcb
+  sha256: 12e62d0e7b78dc27cad26e1f6b39798d00af6ed269bd0d7b4bb60796cf161ea3
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/quad-igbt/quad-igbt.kicad_sch
+  sha256: 45c85961aee40d947f93775ae888f39b99045855dc783dbfadd1df321639ccc3
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/quad-igbt/quad-igbt.kicad_pro
+  sha256: 074e9a4af6e9fc4f3039db2892c1818310581dc56cfeac77236ca716dc6d0ecd
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/README.md
+  sha256: d54b623c7ba7824ee805a2417f110812f828bdb5f98ae9197b9c5381b8ddcfb2
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/quad-igbt/readme.md
+  sha256: c2b24ca3d91ff7d5a0d7ab9508ec35c862a8a92e6f4994fea5cc34addf1a1425
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

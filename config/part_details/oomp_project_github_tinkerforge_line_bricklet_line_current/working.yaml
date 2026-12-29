@@ -1,0 +1,603 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: tinkerforge
+taxonomy_5: line_bricklet
+project_github_user: tinkerforge
+project_github_repository: line-bricklet
+project_github_url: https://github.com/Tinkerforge/line-bricklet
+project_git_url: https://github.com/Tinkerforge/line-bricklet.git
+project_git_ref: b6636b52029a0bec27a520f862023ade9e166e95
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: line
+project_file_path: hardware/line
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: line
+taxonomy_7: current
+project_board: line
+project_board_name: line
+project_board_url: https://github.com/Tinkerforge/line-bricklet/blob/b6636b52029a0bec27a520f862023ade9e166e95/hardware/line.kicad_pcb
+project_legacy_kicad_sources:
+- hardware/line.pro
+- hardware/line.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-README.rst
+  - upstream/2-LICENSE.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 413944c32a16
+  batch: 45
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: b6636b52029a0bec27a520f862023ade9e166e95
+  files:
+    working.kicad_pcb: 448d939374658b0efabe985cdd79cd13c034b4d5e416c807e8951e5d5ad71e37
+    working.sch: fd64e7fb44fc6dca706151182ad49ba2ac215d67272d1074fea9add224c8b967
+  restriction_flags:
+  - upstream/2-LICENSE.txt
+  notices: 2
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2963edc07e25f4c7d3725aae689db150249caece3f3c34556b5058fe44edc351
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2128da207811b590918fd5d74c81d84a06b31c0e8e2d59caf7f4b82363574f19
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: P1
+    value: CON-SENSOR
+    footprint: CON-SENSOR
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: 2N7002P
+    footprint: SOT23GDS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '100'
+    footprint: R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: RP1
+    value: 10k
+    footprint: 0603X4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: M24C64
+    footprint: SOIC8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: CNY70
+    footprint: CNY70
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.0
+  height: 15.0
+  thickness: 1.6002
+  origin:
+  - 42.9
+  - 34.8
+  outline:
+  - - - 0.0
+      - 0.5
+    - - 0.0017
+      - 0.4587
+    - - 0.0068
+      - 0.4177
+    - - 0.0153
+      - 0.3773
+    - - 0.0271
+      - 0.3377
+    - - 0.0421
+      - 0.2992
+    - - 0.0603
+      - 0.262
+    - - 0.0814
+      - 0.2265
+    - - 0.1054
+      - 0.1929
+    - - 0.1321
+      - 0.1614
+    - - 0.1614
+      - 0.1321
+    - - 0.1929
+      - 0.1054
+    - - 0.2265
+      - 0.0814
+    - - 0.262
+      - 0.0603
+    - - 0.2992
+      - 0.0421
+    - - 0.3377
+      - 0.0271
+    - - 0.3773
+      - 0.0153
+    - - 0.4177
+      - 0.0068
+    - - 0.4587
+      - 0.0017
+    - - 0.5
+      - 0.0
+  - - - 0.0
+      - 14.5
+    - - 0.0
+      - 0.5
+  - - - 0.5
+      - 15.0
+    - - 0.4587
+      - 14.9983
+    - - 0.4177
+      - 14.9932
+    - - 0.3773
+      - 14.9847
+    - - 0.3377
+      - 14.9729
+    - - 0.2992
+      - 14.9579
+    - - 0.262
+      - 14.9397
+    - - 0.2265
+      - 14.9186
+    - - 0.1929
+      - 14.8946
+    - - 0.1614
+      - 14.8679
+    - - 0.1321
+      - 14.8386
+    - - 0.1054
+      - 14.8071
+    - - 0.0814
+      - 14.7735
+    - - 0.0603
+      - 14.738
+    - - 0.0421
+      - 14.7008
+    - - 0.0271
+      - 14.6623
+    - - 0.0153
+      - 14.6227
+    - - 0.0068
+      - 14.5823
+    - - 0.0017
+      - 14.5413
+    - - 0.0
+      - 14.5
+  - - - 13.7
+      - 0.0
+    - - 0.5
+      - 0.0
+  - - - 13.7
+      - 0.0
+    - - 13.7
+      - 0.0
+    - - 13.9064
+      - 0.0085
+    - - 14.1115
+      - 0.0341
+    - - 14.3137
+      - 0.0765
+    - - 14.5117
+      - 0.1355
+    - - 14.7042
+      - 0.2106
+    - - 14.8899
+      - 0.3013
+    - - 15.0674
+      - 0.4071
+    - - 15.2355
+      - 0.5271
+    - - 15.3932
+      - 0.6607
+    - - 15.5393
+      - 0.8068
+    - - 15.6729
+      - 0.9645
+    - - 15.7929
+      - 1.1326
+    - - 15.8987
+      - 1.3101
+    - - 15.9894
+      - 1.4958
+    - - 16.0645
+      - 1.6883
+    - - 16.1235
+      - 1.8863
+    - - 16.1659
+      - 2.0885
+    - - 16.1915
+      - 2.2936
+    - - 16.2
+      - 2.5
+    - - 16.2
+      - 2.5
+  - - - 13.7
+      - 15.0
+    - - 0.5
+      - 15.0
+  - - - 16.2
+      - 2.5
+    - - 16.2
+      - 3.2
+  - - - 16.2
+      - 11.8
+    - - 16.2017
+      - 11.7587
+    - - 16.2068
+      - 11.7177
+    - - 16.2153
+      - 11.6773
+    - - 16.2271
+      - 11.6377
+    - - 16.2421
+      - 11.5992
+    - - 16.2603
+      - 11.562
+    - - 16.2814
+      - 11.5265
+    - - 16.3054
+      - 11.4929
+    - - 16.3321
+      - 11.4614
+    - - 16.3614
+      - 11.4321
+    - - 16.3929
+      - 11.4054
+    - - 16.4265
+      - 11.3814
+    - - 16.462
+      - 11.3603
+    - - 16.4992
+      - 11.3421
+    - - 16.5377
+      - 11.3271
+    - - 16.5773
+      - 11.3153
+    - - 16.6177
+      - 11.3068
+    - - 16.6587
+      - 11.3017
+    - - 16.7
+      - 11.3
+  - - - 16.2
+      - 12.5
+    - - 16.2
+      - 12.5
+    - - 16.1915
+      - 12.7064
+    - - 16.1659
+      - 12.9115
+    - - 16.1235
+      - 13.1137
+    - - 16.0645
+      - 13.3117
+    - - 15.9894
+      - 13.5042
+    - - 15.8987
+      - 13.6899
+    - - 15.7929
+      - 13.8674
+    - - 15.6729
+      - 14.0355
+    - - 15.5393
+      - 14.1932
+    - - 15.3932
+      - 14.3393
+    - - 15.2355
+      - 14.4729
+    - - 15.0674
+      - 14.5929
+    - - 14.8899
+      - 14.6987
+    - - 14.7042
+      - 14.7894
+    - - 14.5117
+      - 14.8645
+    - - 14.3137
+      - 14.9235
+    - - 14.1115
+      - 14.9659
+    - - 13.9064
+      - 14.9915
+    - - 13.7
+      - 15.0
+    - - 13.7
+      - 15.0
+  - - - 16.2
+      - 12.5
+    - - 16.2
+      - 11.8
+  - - - 16.7
+      - 3.7
+    - - 16.6587
+      - 3.6983
+    - - 16.6177
+      - 3.6932
+    - - 16.5773
+      - 3.6847
+    - - 16.5377
+      - 3.6729
+    - - 16.4992
+      - 3.6579
+    - - 16.462
+      - 3.6397
+    - - 16.4265
+      - 3.6186
+    - - 16.3929
+      - 3.5946
+    - - 16.3614
+      - 3.5679
+    - - 16.3321
+      - 3.5386
+    - - 16.3054
+      - 3.5071
+    - - 16.2814
+      - 3.4735
+    - - 16.2603
+      - 3.438
+    - - 16.2421
+      - 3.4008
+    - - 16.2271
+      - 3.3623
+    - - 16.2153
+      - 3.3227
+    - - 16.2068
+      - 3.2823
+    - - 16.2017
+      - 3.2413
+    - - 16.2
+      - 3.2
+  - - - 16.7
+      - 3.7
+    - - 24.2
+      - 3.7
+  - - - 16.75
+      - 11.3
+    - - 24.2
+      - 11.3
+  - - - 24.2
+      - 3.7
+    - - 24.2661
+      - 3.7027
+    - - 24.3317
+      - 3.7109
+    - - 24.3964
+      - 3.7245
+    - - 24.4598
+      - 3.7433
+    - - 24.5214
+      - 3.7674
+    - - 24.5808
+      - 3.7964
+    - - 24.6376
+      - 3.8303
+    - - 24.6914
+      - 3.8687
+    - - 24.7418
+      - 3.9114
+    - - 24.7886
+      - 3.9582
+    - - 24.8313
+      - 4.0086
+    - - 24.8697
+      - 4.0624
+    - - 24.9036
+      - 4.1192
+    - - 24.9326
+      - 4.1786
+    - - 24.9567
+      - 4.2402
+    - - 24.9755
+      - 4.3036
+    - - 24.9891
+      - 4.3683
+    - - 24.9973
+      - 4.4339
+    - - 25.0
+      - 4.5
+  - - - 25.0
+      - 10.5
+    - - 24.9973
+      - 10.5661
+    - - 24.9891
+      - 10.6317
+    - - 24.9755
+      - 10.6964
+    - - 24.9567
+      - 10.7598
+    - - 24.9326
+      - 10.8214
+    - - 24.9036
+      - 10.8808
+    - - 24.8697
+      - 10.9376
+    - - 24.8313
+      - 10.9914
+    - - 24.7886
+      - 11.0418
+    - - 24.7418
+      - 11.0886
+    - - 24.6914
+      - 11.1313
+    - - 24.6376
+      - 11.1697
+    - - 24.5808
+      - 11.2036
+    - - 24.5214
+      - 11.2326
+    - - 24.4598
+      - 11.2567
+    - - 24.3964
+      - 11.2755
+    - - 24.3317
+      - 11.2891
+    - - 24.2661
+      - 11.2973
+    - - 24.2
+      - 11.3
+  - - - 25.0
+      - 10.5
+    - - 25.0
+      - 4.5
+  holes:
+  - reference: U3
+    role: locating
+    x: 13.7
+    y: 12.5
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U4
+    role: locating
+    x: 13.7
+    y: 2.5
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  pins:
+  - reference: P1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.8752
+    y: 2.9991
+  - reference: P1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.8752
+    y: 3.9999
+  - reference: P1
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.8752
+    y: 5.0006
+  - reference: P1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 4.8752
+    y: 5.9989
+  - reference: P1
+    pin: '5'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 4.8752
+    y: 6.9996
+  - reference: P1
+    pin: '6'
+    name: Net-(P1-Pad6)
+    net: Net-(P1-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 4.8752
+    y: 8.0004
+  - reference: P1
+    pin: '7'
+    name: Net-(P1-Pad7)
+    net: Net-(P1-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 4.8752
+    y: 9.0011
+  - reference: P1
+    pin: '8'
+    name: Net-(P1-Pad8)
+    net: Net-(P1-Pad8)
+    description: PCB net, function unverified
+    side: front
+    x: 4.8752
+    y: 9.9994
+  - reference: P1
+    pin: '9'
+    name: Net-(P1-Pad9)
+    net: Net-(P1-Pad9)
+    description: PCB net, function unverified
+    side: front
+    x: 4.8752
+    y: 11.0001
+  - reference: P1
+    pin: '10'
+    name: Net-(P1-Pad10)
+    net: Net-(P1-Pad10)
+    description: PCB net, function unverified
+    side: front
+    x: 4.8752
+    y: 12.0009
+  - reference: P1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.9992
+    y: 1.7012
+  - reference: P1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.9992
+    y: 13.2988
+# END generated CAD

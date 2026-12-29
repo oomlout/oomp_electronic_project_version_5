@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/BB-PWR-3608.git
+upstream_commit: fbd5d7a62807edf2343c445dd1cd43e81bbbb84e
+upstream_ref: fbd5d7a62807edf2343c445dd1cd43e81bbbb84e
+upstream_design: BB-PWR-3608_revA
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-3608/fbd5d7a62807edf2343c445dd1cd43e81bbbb84e/BB-PWR-3608_revA.kicad_pcb
+  sha256: 71024ad4c4fd62cb05c6e1bf0b1daecb1eb90e5b46c51b153ccc6d9373a8729a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-3608/fbd5d7a62807edf2343c445dd1cd43e81bbbb84e/BB-PWR-3608_revA.sch
+  sha256: 5acc259967bb28278a7e5c7a8bbb8698ef37323a5900e253ae2c8d62d2bd0437
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-3608/fbd5d7a62807edf2343c445dd1cd43e81bbbb84e/BB-PWR-3608_revA.pro
+  sha256: e33fe95a5eff982f7256fb8d70ee3cad2104842adad097149f0f3c83a512912e
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-3608/fbd5d7a62807edf2343c445dd1cd43e81bbbb84e/BB-PWR-3608_revA-cache.lib
+  sha256: 79da06365c1f2f2e528d208bdfbec997df4c6b3875d6e840f9b298d18dd0caae
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-3608/fbd5d7a62807edf2343c445dd1cd43e81bbbb84e/LICENSE
+  sha256: c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-3608/fbd5d7a62807edf2343c445dd1cd43e81bbbb84e/README.md
+  sha256: 0f33561f4e7a7fb85b3ad0d5b203fd9f02a501047b1ba0c463d44491ac0e9e69
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

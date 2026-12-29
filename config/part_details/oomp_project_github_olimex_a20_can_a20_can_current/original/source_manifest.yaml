@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/A20-CAN.git
+upstream_commit: 814c949ccf66dcef14b31112e0f52c8be825a527
+upstream_ref: 814c949ccf66dcef14b31112e0f52c8be825a527
+upstream_design: A20-CAN_Rev_A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/A20-CAN/814c949ccf66dcef14b31112e0f52c8be825a527/A20-CAN_Rev_A.kicad_pcb
+  sha256: 00673bedecdea0d9678282e36626ae9ed172931862d05cf0e3978d73e0e1fe59
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/A20-CAN/814c949ccf66dcef14b31112e0f52c8be825a527/A20-CAN_Rev_A.sch
+  sha256: e9a430113701cf584357b0896a249015aa3304d02ed060b7b6f349758acf32de
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/A20-CAN/814c949ccf66dcef14b31112e0f52c8be825a527/A20-CAN_Rev_A.pro
+  sha256: 2e1865e90d1f6f39f7680f2ad041f800cb208a1a6081d639701a31b95ca9a298
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/A20-CAN/814c949ccf66dcef14b31112e0f52c8be825a527/A20-CAN_Rev_A-cache.lib
+  sha256: 8deba43e09a4d7155a49967cf408426e4901941137879e698ab7417401332b4d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/A20-CAN/814c949ccf66dcef14b31112e0f52c8be825a527/LICENSE
+  sha256: b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/A20-CAN/814c949ccf66dcef14b31112e0f52c8be825a527/README.md
+  sha256: 67e77edc2ba4070c600376dd1f33e5600418b1bfd0bf0e48cbcaa779b181c916
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

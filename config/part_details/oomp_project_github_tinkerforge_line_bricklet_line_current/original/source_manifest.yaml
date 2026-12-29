@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/line-bricklet.git
+upstream_commit: b6636b52029a0bec27a520f862023ade9e166e95
+upstream_ref: b6636b52029a0bec27a520f862023ade9e166e95
+upstream_design: hardware/line
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/line-bricklet/b6636b52029a0bec27a520f862023ade9e166e95/hardware/line.kicad_pcb
+  sha256: 448d939374658b0efabe985cdd79cd13c034b4d5e416c807e8951e5d5ad71e37
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/line-bricklet/b6636b52029a0bec27a520f862023ade9e166e95/hardware/line.sch
+  sha256: fd64e7fb44fc6dca706151182ad49ba2ac215d67272d1074fea9add224c8b967
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/line-bricklet/b6636b52029a0bec27a520f862023ade9e166e95/hardware/line.pro
+  sha256: 2a34ef57177fcce22582a7010b5ca1b5d7d03619511f3f034530d2ed52c69239
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/line-bricklet/b6636b52029a0bec27a520f862023ade9e166e95/README.rst
+  sha256: 7db8dbe56b702cb1fec798e6bea09a5f4a7cee9e66306070bd15b40b7fa8a7e3
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/line-bricklet/b6636b52029a0bec27a520f862023ade9e166e95/hardware/LICENSE.txt
+  sha256: 5c210fca6690ad95221b071dd15d6432648a691dc98f7e3b7485d48951517e43
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 413944c32a16
+  cache_sha256: 1e888c1c1c0a4f83598868075c97ce3c0a4dc7f37dbdcff879454abe8decb68f
+  evidence_sha256: 58c88af28a14c3e4abadb5027e90c9bf564551db69654b2b427822da8366153b
+  nets: 10
+  connectivity: df8b208afe4ae6e75a7df59ba9cd90553353885283ecda01b5c0e8d1e47726b9
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 2

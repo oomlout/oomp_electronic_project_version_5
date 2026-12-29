@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/mzuelch/CATs-Eurosynth.git
+upstream_commit: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_ref: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+upstream_design: Modules/YuSynth/Improved Steiner VCF/Electronics/Main/YuSynth Improved Steiner VCF Main
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/YuSynth/Improved%20Steiner%20VCF/Electronics/Main/YuSynth%20Improved%20Steiner%20VCF%20Main.kicad_pcb
+  sha256: 59036dda707baa1f554a1510bdf73a86519d3402dfa042d273e6bf008ef9cda5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/YuSynth/Improved%20Steiner%20VCF/Electronics/Main/YuSynth%20Improved%20Steiner%20VCF%20Main.sch
+  sha256: ba09eb97e3a3cd17a4b8eb3388c926cdb263c90d9379c9b98094c015401c53c5
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/YuSynth/Improved%20Steiner%20VCF/Electronics/Main/YuSynth%20Improved%20Steiner%20VCF%20Main.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/LICENSE
+  sha256: b6423d43d0826c618f840bf7a028a7badc87d7ccf7b61e791a1abedb00f52946
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/YuSynth/Improved%20Steiner%20VCF/README.md
+  sha256: 45d1cecc06a5a8ba97bedfba84d537e8168b34d265288106fe3bebbadf9e0ae2
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/mzuelch/CATs-Eurosynth/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/README.md
+  sha256: cba074ba507f311e3599a046acf9089dae46aa41f554d3ece8a1526c1838457c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: fa3a6d1db934
+  cache_sha256: 92a8ffc5531c3597f512309f6cd71d61c0b488a450ff617c4f914d53909f8f45
+  evidence_sha256: 91f3293e2f7dda67bb362e0c9b61ff8d3cd6b2b3864c993dd3cd55ad0d1cdfa3
+  nets: 50
+  connectivity: 2f0d089ad4ef30e8bd4ee9321fa2f0df0bfd31096fc5216fed2d0da9d743b1e2
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

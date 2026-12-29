@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/USB-gLINK.git
+upstream_commit: fea5397ca506f007c1af7848cc082733c2438ece
+upstream_ref: fea5397ca506f007c1af7848cc082733c2438ece
+upstream_design: HARDWARE/USB-gLINK_Rev.C/USB-gLINK_Rev_C
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-gLINK/fea5397ca506f007c1af7848cc082733c2438ece/HARDWARE/USB-gLINK_Rev.C/USB-gLINK_Rev_C.kicad_pcb
+  sha256: 1f107731b3386daa783a053f7f1f9a4ddd7af294125dd077fcf266d7b93ac303
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-gLINK/fea5397ca506f007c1af7848cc082733c2438ece/HARDWARE/USB-gLINK_Rev.C/USB-gLINK_Rev_C.sch
+  sha256: 88c7422cc5598982728fe017e8b276eaf73e47e3c51924ff82575dbb03aa7252
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-gLINK/fea5397ca506f007c1af7848cc082733c2438ece/HARDWARE/USB-gLINK_Rev.C/USB-gLINK_Rev_C.pro
+  sha256: 2616b94261c60b5f3bbdc38c9859c4a13f81a13fe6669be741bd67c89c36c054
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-gLINK/fea5397ca506f007c1af7848cc082733c2438ece/HARDWARE/USB-gLINK_Rev.C/USB-gLINK_Rev_C-cache.lib
+  sha256: 52873f1785cb547392c5e1c7710bfdad29e5d669050d7a49121893aaf4f4a797
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-gLINK/fea5397ca506f007c1af7848cc082733c2438ece/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/USB-gLINK/fea5397ca506f007c1af7848cc082733c2438ece/README.md
+  sha256: 3c8063e8b81fed676690aa2739eeca8b8067101638db17ecdcc18a5938a75ef4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

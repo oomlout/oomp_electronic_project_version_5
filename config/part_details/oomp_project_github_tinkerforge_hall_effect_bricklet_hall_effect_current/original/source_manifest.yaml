@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/hall-effect-bricklet.git
+upstream_commit: c8eb2405a650c0f5895cb9fa00f3dcd86a518a6c
+upstream_ref: c8eb2405a650c0f5895cb9fa00f3dcd86a518a6c
+upstream_design: hardware/hall_effect
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hall-effect-bricklet/c8eb2405a650c0f5895cb9fa00f3dcd86a518a6c/hardware/hall_effect.kicad_pcb
+  sha256: ebde6e300c6e5b76285a9249fee34a106a5cb5375a070c3f653ab3bbdd39319a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hall-effect-bricklet/c8eb2405a650c0f5895cb9fa00f3dcd86a518a6c/hardware/hall_effect.sch
+  sha256: e4ec528ae2ca42461d18bea6f0788f01be12ca03ab2827c797bd3cd34473b5bc
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hall-effect-bricklet/c8eb2405a650c0f5895cb9fa00f3dcd86a518a6c/hardware/hall_effect.pro
+  sha256: 4e7eb60966fa08fcfc27702ae19ed093bbf4f5203243fd9f006a204fcf44c2d3
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hall-effect-bricklet/c8eb2405a650c0f5895cb9fa00f3dcd86a518a6c/README.rst
+  sha256: 212ae1c49b5b9147806ac4b5b819fb2aa487223d2417680b947482d280ea8864
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hall-effect-bricklet/c8eb2405a650c0f5895cb9fa00f3dcd86a518a6c/hardware/LICENSE.txt
+  sha256: 5c210fca6690ad95221b071dd15d6432648a691dc98f7e3b7485d48951517e43
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 8320097447b1
+  cache_sha256: 364e2c04a415e887751ccec3a3aeddd708a804e84d68091322dcc588b55ab5e4
+  evidence_sha256: 8e4281a7231a2fb69453c61e80c4eaeceab0e80b501642a653dbecb5d9690667
+  nets: 6
+  connectivity: 68c119f18d09857ba55b5eb6bd875cec682af0e4d785f9b438e74da8c9b01fd3
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2

@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/tomaskovacik/hw.git
+upstream_commit: b7d2674663122be453987875e13449d3cf13da8b
+upstream_ref: b7d2674663122be453987875e13449d3cf13da8b
+upstream_design: kicad/BM23_breadboard_adapter/BM23_breadboard_adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/BM23_breadboard_adapter/BM23_breadboard_adapter.kicad_pcb
+  sha256: b2fdab7ff5ecc7ab9848c1b9e8e22a197803aaf1bca1a02209dcdc37e35d66cc
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/BM23_breadboard_adapter/BM23_breadboard_adapter.sch
+  sha256: 76a7cc8afa03d8ca2743c21ce8a36c9d9fa0444877ae6214e7cac1af72fdcfda
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/BM23_breadboard_adapter/BM23_breadboard_adapter.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/BM23_breadboard_adapter/BM23_breadboard_adapter-cache.lib
+  sha256: 5ce6f48400b3bcdbe61764fbc5a364ff9772e8afeac0c70f763c581eda02ab71
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/LICENSE.md
+  sha256: 04c115b982c1ff9beff16358b98685069bc9113f57fedaf94f3f44d3307271cc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/README.md
+  sha256: 2989216a282f67beb825405ca492154e1217c43d7d918074427978a82ae88fe5
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/README.md
+  sha256: 70323f208dfdcbc6bbbbec1c557bb989218b94d0d9345bd8b346ac7aa811cc39
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

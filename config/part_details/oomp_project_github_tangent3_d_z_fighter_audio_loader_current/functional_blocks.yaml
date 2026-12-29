@@ -1,0 +1,83 @@
+title: Audio_Loader
+family: interface_bus_adapter
+pattern:
+- board_pattern
+- interface
+- bus_adapter
+note: The audio loader conditions a jack signal for a serial interface using an amplifier, comparator and MAX202.
+check: Check the PIN_9 supply option and jumper position. The setup does not establish supported baud rates.
+nodes:
+- - audio/input
+  - TS jack and LM741
+  - - J3
+    - U1
+    - C1
+  - The tip contact feeds U1. The amplifier shares a bias node with RN2.
+- - analog/comparator
+  - LM393 detector
+  - - U2
+    - D1
+    - C4
+    - R1
+    - RN1
+    - RN2
+    - C2
+  - U2 compares the conditioned node and resistor network signals.
+- - logic/transistor
+  - Transistor and indicator
+  - - Q1
+    - R3
+    - D2
+  - RN1b drives the transistor through R3. The LED and serial stage share RN1c.
+- - communication/rs232
+  - MAX202 serial interface
+  - - U3
+    - J2
+    - C3
+    - C5
+    - C6
+    - C7
+    - C8
+  - U3 connects RN1c to the DE-9 signal path.
+- - connector/power
+  - Power selection
+  - - J1
+    - JP1
+  - JP1 connects VCC to the USB input or PIN_9.
+edges:
+- - 0
+  - 1
+  - Audio
+  - Net-(D1-Pad2)
+  - RN2a
+- - 1
+  - 2
+  - Detector
+  - RN1b
+- - 2
+  - 3
+  - Serial
+  - RN1c
+- - 3
+  - 4
+  - Port supply
+  - PIN_9
+  - VCC
+nested:
+  B2:
+  - module: filter
+    label: Diode and RC network
+    refs:
+    - D1
+    - C4
+    - R1
+    note: D1 connects the amplifier branch to a parallel 1 MΩ and 330 pF network.
+  B4:
+  - module: charge_pump
+    label: Serial supply capacitors
+    refs:
+    - C5
+    - C6
+    - C7
+    - C8
+    note: Four capacitors support the MAX202 charge pump.

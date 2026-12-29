@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/RobertPHeller/RPi-RRCircuits.git
+upstream_commit: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_ref: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_design: YardBoss/ButtonDaughterBoard/ButtonDaughterBoard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/YardBoss/ButtonDaughterBoard/ButtonDaughterBoard.kicad_pcb
+  sha256: a2f1477ff6dc3fd82eb4c8d6fadb81f99b83217c9f708b54da10db3bac4111b9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/YardBoss/ButtonDaughterBoard/ButtonDaughterBoard.sch
+  sha256: c540f386399c7a8e65ec64cca453f57ce6cd8fa43ae9494c2f6335d8e906e28a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/YardBoss/ButtonDaughterBoard/ButtonDaughterBoard.pro
+  sha256: 35e824cc46ee6d63b8018628c2b93fa00c5c61a3a89acea49c3366ec4856e8c9
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/YardBoss/ButtonDaughterBoard/ButtonDaughterBoard-cache.lib
+  sha256: 0fbde1a29cead2ccb20f5e6835ec75866c3e1c60c32186e0cbd35ebae74d9820
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LICENSE
+  sha256: f07e1232bfb730ca4c36b398246a9ac8ff8da32d30b3d2fdbafc8e33151c2215
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/README.md
+  sha256: a0bcd6df51f74d2d5104bd2a6b6c5bc61f0c119d205294f3a2f4714781db71c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

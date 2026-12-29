@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/real-time-clock-v2-bricklet.git
+upstream_commit: 74c43d92fbe590347f10150a26624750c9948ec7
+upstream_ref: 74c43d92fbe590347f10150a26624750c9948ec7
+upstream_design: hardware/real-time-clock-v2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/real-time-clock-v2-bricklet/74c43d92fbe590347f10150a26624750c9948ec7/hardware/real-time-clock-v2.kicad_pcb
+  sha256: 40476fe3833d62e1b39d179f0dd7f1571c35b87bcc54e16ced21c20152500ec8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/real-time-clock-v2-bricklet/74c43d92fbe590347f10150a26624750c9948ec7/hardware/real-time-clock-v2.sch
+  sha256: 6a52ec24b5d0dc08520d3c439cb067500a7b7097e6c00099191ed3afb3617ea3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/real-time-clock-v2-bricklet/74c43d92fbe590347f10150a26624750c9948ec7/hardware/real-time-clock-v2.pro
+  sha256: 7c943340a1953f22288778fa1a0b24f4dd0bbd9fe57fee6e6ec552ae8681ef69
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/real-time-clock-v2-bricklet/74c43d92fbe590347f10150a26624750c9948ec7/README.rst
+  sha256: 11987b4f0d94e88e144033e0de233f1c3b86444a0ec71602cd1f28299062c877
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/real-time-clock-v2-bricklet/74c43d92fbe590347f10150a26624750c9948ec7/hardware/LICENSE.txt
+  sha256: f72a09a22240f54684d98e15b7daf6c848b764405f7281ea9d0b327c4c4807cc
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: d4c4955ed0ff
+  cache_sha256: d0a5cb387c80a17bde5135f645da67f24af894ddc76b3f8078780ef6fa9529da
+  evidence_sha256: e7010fff26924884947a72c09cc812f91d5c149583725c4adbff3849f89c1f39
+  nets: 20
+  connectivity: 2ff0d24b33514353b9ffc376bdf86f928924f90ebf153ca6dee249677b0084d8
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 2

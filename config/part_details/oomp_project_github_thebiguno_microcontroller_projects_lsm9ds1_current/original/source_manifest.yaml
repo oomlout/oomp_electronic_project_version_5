@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/thebiguno/microcontroller-projects.git
+upstream_commit: 18392f633ca0d69d443699438b9408bdb2b1edaa
+upstream_ref: 18392f633ca0d69d443699438b9408bdb2b1edaa
+upstream_design: projects/breakouts/lsm9ds1/lsm9ds1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/projects/breakouts/lsm9ds1/lsm9ds1.kicad_pcb
+  sha256: ed942253cda1e8e6b46ea7a28bc00776889bf1909bf847b9ce039bbd9a9d877a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/projects/breakouts/lsm9ds1/lsm9ds1.sch
+  sha256: 072f7eba65293bfca5ab7e66930c59ed1e65c33c371b07d9d0b37d931355f835
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/projects/breakouts/lsm9ds1/lsm9ds1.pro
+  sha256: c9e1fb36f75309051829471de35f4fbfef3289f0760717f59dbfd1ef79de9538
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/README.md
+  sha256: 77e61c95746f1f6d725b1e8d6fbd8ea54514dc10b588bd3a25b0f37634acd399
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 05a56d28c436
+  cache_sha256: df5f01e5ea7465dceefaf46b98a745425e70fd004be457ff89c244ed1786b559
+  evidence_sha256: fc4cafd24f076feb01362983c30b0f361fbfc53f2e15ef478d43d11c798560a5
+  nets: 6
+  connectivity: e2519d3c1fab8ade8b8a6ca5840ab6e2ca19471db64692bd4b5f00c20045a191
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 2

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Interface/SirUSB/CP2104/CP2104
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/CP2104/CP2104.kicad_pcb
+  sha256: 2034643a6541b272406842f262899374f17323003b4a9fdac840ecd8aca61bbf
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/CP2104/CP2104.sch
+  sha256: 1acdfbb31b3c4f4ffa8fcf022faa1a4293865cc8a7c35965ed4373c3cb205f66
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/CP2104/CP2104.pro
+  sha256: f785a40a5c91739cd1ce58095dbb5236ba61024c5f4d9281fa17230a39826796
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/CP2104/CP2104-cache.lib
+  sha256: 1884218ac1e5b511aca043a5fa91905dd982bdc206f215972819c0f41384527b
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/README.md
+  sha256: 65e4e2e18128a2e79bf19e0ddb4d57242b96dcdf6c3cd8977253fa44cf472add
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

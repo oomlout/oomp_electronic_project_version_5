@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/dual-button-v2-bricklet.git
+upstream_commit: 9d895ccbf432963f1e57287d50bab3d03aa4c7f4
+upstream_ref: 9d895ccbf432963f1e57287d50bab3d03aa4c7f4
+upstream_design: hardware/dual-button-v2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/dual-button-v2-bricklet/9d895ccbf432963f1e57287d50bab3d03aa4c7f4/hardware/dual-button-v2.kicad_pcb
+  sha256: 92b8e0eb2c3b6f6a2bf595e640aec549f3283ee473aedfb062454ef9ea41d23b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/dual-button-v2-bricklet/9d895ccbf432963f1e57287d50bab3d03aa4c7f4/hardware/dual-button-v2.sch
+  sha256: 078c692d067cd63cd7338620a3ff8e699ac9c27f8fd46a3b2ed1585e69375320
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/dual-button-v2-bricklet/9d895ccbf432963f1e57287d50bab3d03aa4c7f4/hardware/dual-button-v2.pro
+  sha256: 21e110ba43f8452f793e7de037b77acb345ed652bf9ed31225f949413653911b
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/dual-button-v2-bricklet/9d895ccbf432963f1e57287d50bab3d03aa4c7f4/README.rst
+  sha256: c84199e0590a0c535cfbcfbce9ad229e12042f711444fc701c7a6bf011b73c92
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/dual-button-v2-bricklet/9d895ccbf432963f1e57287d50bab3d03aa4c7f4/hardware/LICENSE.txt
+  sha256: f72a09a22240f54684d98e15b7daf6c848b764405f7281ea9d0b327c4c4807cc
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: e2b971190e3e
+  cache_sha256: 175260d0ea175e8e9c113024a742510114d162fb652e0291a9e79e716993f7d8
+  evidence_sha256: 25eeea15af1a0bf2b37417372b86bf74a2663a99f8aa536a7efb57cf7aad65a6
+  nets: 20
+  connectivity: 7d906ed5a598b9d5034adc5e97d0e8ee01cafe3bc692791928dc952ed244dcd5
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 4

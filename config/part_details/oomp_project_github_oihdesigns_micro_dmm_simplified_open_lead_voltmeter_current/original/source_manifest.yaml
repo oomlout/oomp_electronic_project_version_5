@@ -1,0 +1,30 @@
+format: kicad
+upstream_repository: https://github.com/oihdesigns/Micro-DMM.git
+upstream_commit: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_ref: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_design: PCBDesigns/DMM Feather Redux/SimplifiedOpenLeadVoltmeter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM%20Feather%20Redux/SimplifiedOpenLeadVoltmeter.kicad_pcb
+  sha256: 8bd71fed1c215923d559813aa7d08e94c992853ad70d0cfc40503ed896633b31
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM%20Feather%20Redux/SimplifiedOpenLeadVoltmeter.kicad_sch
+  sha256: 398e2ea45a409dff3aa100231d766688efa04029c79bba2cdab02fceb71e1c12
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM%20Feather%20Redux/SimplifiedOpenLeadVoltmeter.kicad_pro
+  sha256: bf69cc6ee6ec2307552ffa17d16df2e4f62dfe39e1de22fa1f642f82ce4124e0
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM%20Feather%20Redux/fp-lib-table
+  sha256: 9009e9c77bc4fdae29ac6b6b070f8cb83365c5a9faf6229fb7886e12b83c9217
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/README.md
+  sha256: d58886656a7d4fb1084de13a58763ff02fb3c3bc019c9315276300062c395051
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PCBDesigns/DMM Feather Redux/fp-lib-table
+  footprints: 33
+  symbols: 42
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/rgb-led-bricklet.git
+upstream_commit: a831285b88979d100fd62aa76e907d4064894654
+upstream_ref: a831285b88979d100fd62aa76e907d4064894654
+upstream_design: hardware/rgb-led
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-bricklet/a831285b88979d100fd62aa76e907d4064894654/hardware/rgb-led.kicad_pcb
+  sha256: 9829de7a7cd1b4888e6ba4ea0ed2fb21b2db3062fdd325f0caa0dffa2bd8c46b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-bricklet/a831285b88979d100fd62aa76e907d4064894654/hardware/rgb-led.sch
+  sha256: bf75ef48602705298b3d342e347e1fdd54ca21c8fa93da116b44935c7ecec6f4
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-bricklet/a831285b88979d100fd62aa76e907d4064894654/hardware/rgb-led.pro
+  sha256: 8656cbda5fc6850f989807aa81c83f29e7169bd1ca0f6b6ee7e70f46a601bdc0
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-bricklet/a831285b88979d100fd62aa76e907d4064894654/README.rst
+  sha256: 95fa3c6b33ff8bf2653a4491b03eacc0fd757c22290498d800c576990d105d67
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-bricklet/a831285b88979d100fd62aa76e907d4064894654/hardware/LICENSE.txt
+  sha256: 22fcf89652793762303c77039dc3afe376b1bb98b30bcb6ed9acb4dee0853bd3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: d0a6a220c652
+  cache_sha256: 6951a88ef04582871bd01dc7ea95817304f1efff916f1b5b4cafe0008565c0c0
+  evidence_sha256: c94db056358518114c050562155c9393cdc3f3a24ce1c1ebbd10801db0270f2c
+  nets: 11
+  connectivity: f71531f244075e7b29de09dabee43d59ea8a5dd253476c5fd0c618d282179e18
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 2

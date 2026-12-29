@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/OSHW-GHOST.git
+upstream_commit: 6fdce65a7a70b3c95ecc882d88573d0752c6ca86
+upstream_ref: 6fdce65a7a70b3c95ecc882d88573d0752c6ca86
+upstream_design: HARDWARE/OSHW-GHOST_Rev_A/OSHW-GHOST_Rev_A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/OSHW-GHOST/6fdce65a7a70b3c95ecc882d88573d0752c6ca86/HARDWARE/OSHW-GHOST_Rev_A/OSHW-GHOST_Rev_A.kicad_pcb
+  sha256: f22d981b63038b80d360ce5a2f570f6cc41f6b86fe5558e92d5afa1373915c1a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/OSHW-GHOST/6fdce65a7a70b3c95ecc882d88573d0752c6ca86/HARDWARE/OSHW-GHOST_Rev_A/OSHW-GHOST_Rev_A.sch
+  sha256: c033624fd19a13979ec4c8987bade9a34e86fbbd4ad3cf7c120054cdf140efcb
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/OSHW-GHOST/6fdce65a7a70b3c95ecc882d88573d0752c6ca86/HARDWARE/OSHW-GHOST_Rev_A/OSHW-GHOST_Rev_A.pro
+  sha256: b318f575a8252c96991d034ffc972d6b80aca77828dc46a5a002b1447c58dc91
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/OSHW-GHOST/6fdce65a7a70b3c95ecc882d88573d0752c6ca86/HARDWARE/OSHW-GHOST_Rev_A/OSHW-GHOST_Rev_A-cache.lib
+  sha256: 3cda8c789cac18f623e70f09b44840e0e66ec68efc5388c0725675a4231a0769
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/OSHW-GHOST/6fdce65a7a70b3c95ecc882d88573d0752c6ca86/LICENSE
+  sha256: b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/OSHW-GHOST/6fdce65a7a70b3c95ecc882d88573d0752c6ca86/README.md
+  sha256: de088c226e8815baa6ee8afdb2a4bb4cf0bcec8aa469ca0749b1fea881c11c1b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

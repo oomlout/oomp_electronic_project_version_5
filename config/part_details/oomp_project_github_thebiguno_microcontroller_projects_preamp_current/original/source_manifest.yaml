@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/thebiguno/microcontroller-projects.git
+upstream_commit: 18392f633ca0d69d443699438b9408bdb2b1edaa
+upstream_ref: 18392f633ca0d69d443699438b9408bdb2b1edaa
+upstream_design: projects/preamp/preamp
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/projects/preamp/preamp.kicad_pcb
+  sha256: b1df28b7f377123b949b61b72c3a3f0ffe53dc77713ca20ce19e423dac38e5ed
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/projects/preamp/preamp.sch
+  sha256: 5b77a2ddde12c8e604943b926cff2e51a18e31d262235fb737eb2e924aa4b727
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/projects/preamp/preamp.pro
+  sha256: 38315b0ea7ee5a15efda3514b35e8eeaf35594e92a60ebccb782b0304a4d9577
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/README.md
+  sha256: 77e61c95746f1f6d725b1e8d6fbd8ea54514dc10b588bd3a25b0f37634acd399
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: f83f647131e0
+  cache_sha256: 30709824cae64d9ca02205ae65f5196bb412351c2c0bf0bb9b6ee0a718c04c84
+  evidence_sha256: 82096ab84eb412656237172ebd33a6e6cdc37391bcb0e1a724512042a3990f59
+  nets: 9
+  connectivity: b0610fd107e0c327ef896fa3c7892f918e270c1aa417f7cb92e0333395a6fda5
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 2

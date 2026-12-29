@@ -1,0 +1,176 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: ucdart
+taxonomy_5: ucd_eec134
+project_github_user: ucdart
+project_github_repository: UCD-EEC134
+project_github_url: https://github.com/ucdart/UCD-EEC134
+project_git_url: https://github.com/ucdart/UCD-EEC134.git
+project_git_ref: 9f923de7db9169fe0f3fb7cffddfa988cfa90ba3
+project_sparse_checkout: true
+project_version: current
+project_file_folder: labs/appendices/kicad/arduino-dice
+project_file_basename: arduino-dice
+project_file_path: labs/appendices/kicad/arduino-dice/arduino-dice
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: arduino_dice
+taxonomy_7: current
+project_board: arduino_dice
+project_board_name: arduino-dice
+project_board_url: https://github.com/ucdart/UCD-EEC134/blob/9f923de7db9169fe0f3fb7cffddfa988cfa90ba3/labs/appendices/kicad/arduino-dice/arduino-dice.kicad_pcb
+project_legacy_kicad_sources:
+- labs/appendices/kicad/arduino-dice/arduino-dice.pro
+- labs/appendices/kicad/arduino-dice/arduino-dice.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - working-cache.lib
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  - upstream/3-readme.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 9ad3fea8fdc8
+  linked_cad: true
+  batch: 20
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: b105e662c5ab0bb4d6298f4cd1ec1eb5973e37b64222ec8338320200dafb116e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4b8ebffd356527f9a0effbf0aea05621b9bccd982c708c96e1740f8908d34e15
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: AFF1
+    value: 7SEGMENTS
+    footprint: arduino-dice-footprints:7segment-hdsp-313e
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: arduino-dice-footprints:smd_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 22pF
+    footprint: arduino-dice-footprints:smd_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_22_pico_farad
+    candidate: null
+  - reference: C3
+    value: 22pF
+    footprint: arduino-dice-footprints:smd_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_22_pico_farad
+    candidate: null
+  - reference: IC1
+    value: ATMEGA328P-P
+    footprint: arduino-dice-footprints:atmega328p-pu
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: CONN_01X02
+    footprint: Pin_Headers:Pin_Header_Straight_1x02
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: arduino-dice-footprints:smd_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: arduino-dice-footprints:smd_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: SW1
+    value: SW_PUSH
+    footprint: arduino-dice-footprints:sw_push_b3f_1000
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y1
+    value: 16 MHz
+    footprint: arduino-dice-footprints:crystal_hc49us
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 26.67
+  height: 42.164
+  thickness: 1.6
+  origin:
+  - 141.224
+  - 97.028
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 42.164
+  - - - 0.0
+      - 42.164
+    - - 26.67
+      - 42.164
+  - - - 26.67
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 26.67
+      - 42.164
+    - - 26.67
+      - 0.0
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 3.556
+  - reference: P1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.97
+    y: 3.556
+# END generated CAD

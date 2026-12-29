@@ -1,0 +1,43 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi.git
+upstream_commit: 71085f73b2e0be75d9591d5f4bc3682b277b4ebf
+upstream_ref: 71085f73b2e0be75d9591d5f4bc3682b277b4ebf
+upstream_design: hardware/Breakout_52pin_172319-1-Connector/172319-1_connector
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/Breakout_52pin_172319-1-Connector/172319-1_connector.kicad_pcb
+  sha256: c3c1120c8e3186e114221186d3fbce1268a23fa016e1bbd3882cac89b3bd7b39
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/Breakout_52pin_172319-1-Connector/172319-1_connector.sch
+  sha256: b283b1034ffca2f9b877f1643183eac0188bbb0dfc13f0fac61e11dd4d327d9a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/Breakout_52pin_172319-1-Connector/172319-1_connector.pro
+  sha256: 6e79183a583887103db28664daba0a981b9022f82db3f1f9f7013fc8fd54c0f7
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/README.md
+  sha256: 08cb7586c4fcb94f736f44e9e6136a167f79a537206d52ce5e4bf9a218e44834
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/Breakout_52pin_172319-1-Connector/readme.md
+  sha256: f2b03fb5625e3c140972e051991daad3d0a95272e6dd69327b66c6a3ed5cee38
+- path: upstream/3-license.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/license.txt
+  sha256: 195a88035c19b2e3d2fd41ea029eb719bf9ab118fc630c0c1477e3d4a289ac96
+- path: upstream/4-readme.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/readme.md
+  sha256: f42deb8f45bd5ce45fdbeacc58743f8e382a7f9e7e1c9e1f5a38c055c1aaf62a
+- path: upstream/5-license.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/license.txt
+  sha256: c00933d6e786a01b553cb1b15d6fb6b32e5a4720f4b167ee9b24fa4fb418dde6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: cfc80604727c
+  cache_sha256: cd46d4a78dc82c41713df92e38847e67ce1779ab179b5515f9e40df9eb439d3b
+  evidence_sha256: b85112ae77d57d809a328e6673288b76be80a425c692ab209bc42e1aeb7c6730
+  nets: 52
+  connectivity: 2209d569427f9da35920ba4a0a5c688504ec156a30cdc0d8c1c9d5bf67127dc5
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 2

@@ -1,0 +1,265 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: twisted_fields
+taxonomy_5: rp2040_motor_controller
+project_github_user: twisted_fields
+project_github_repository: rp2040-motor-controller
+project_github_url: https://github.com/Twisted-Fields/rp2040-motor-controller
+project_git_url: https://github.com/Twisted-Fields/rp2040-motor-controller.git
+project_git_ref: d51dc5441ad7371df24abd6f7f8783ccf11461ff
+project_sparse_checkout: true
+project_version: current
+project_file_folder: rp2040_encoder
+project_file_basename: rp2040_encoder
+project_file_path: rp2040_encoder/rp2040_encoder
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: rp2040_encoder
+taxonomy_7: current
+project_board: rp2040_encoder
+project_board_name: rp2040_encoder
+project_board_url: https://github.com/Twisted-Fields/rp2040-motor-controller/blob/d51dc5441ad7371df24abd6f7f8783ccf11461ff/rp2040_encoder/rp2040_encoder.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - encoder_parts.kicad_sym
+  - fp-lib-table
+  - sym-lib-table
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 9335d8112a67
+  linked_cad: true
+  batch: 20
+hardware_evidence:
+  licence: CERN-OHL-P-2.0
+  scope: Preserve the project licence document.
+  source: upstream/1-LICENSE
+  line: 1
+  evidence: This work licensed under CERN-OHL-P
+  sha256: 355b8f97186c0ad0d38deae7050275dec4588a487cf48ad553d4a1635f7656d5
+  url: https://raw.githubusercontent.com/Twisted-Fields/rp2040-motor-controller/d51dc5441ad7371df24abd6f7f8783ccf11461ff/LICENSE
+  commit: d51dc5441ad7371df24abd6f7f8783ccf11461ff
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a9ffc921ea5393583f0795db0746ce6f2979c9a0bf617ff7362c0be092636f62
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f3fbb178421b81f04de2472decdc56583821d0b2494201c8a5e88eba441866b9
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: TH1
+    value: Thermistor 10k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 1u
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: D1
+    value: 6v
+    footprint: Diode_SMD:D_SOD-123F
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: J2
+    value: Conn_01x06
+    footprint: parts:Molex_KK-254_1x06_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 100R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: U5
+    value: MT6701
+    footprint: Package_SO:SO-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 100R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: R3
+    value: 100R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  status: ready
+  width: 36.65
+  height: 33.26
+  thickness: 1.6
+  origin:
+  - 129.5
+  - 80.0
+  outline:
+  - - - 18.5
+      - 33.26
+    - - 4.3
+      - 22.6
+  - - - 14.25
+      - 0.0
+    - - 36.65
+      - 15.5
+  - - - 22.5
+      - 33.26
+    - - 18.5
+      - 33.26
+  - - - 36.65
+      - 23.1
+    - - 22.5
+      - 33.26
+  - - - 0.0
+      - 11.0
+    - - 14.25
+      - 0.0
+  - - - 36.65
+      - 15.5
+    - - 36.65
+      - 23.1
+  - - - 4.3
+      - 22.6
+    - - 0.0
+      - 11.0
+  holes:
+  - reference: H3
+    role: mounting
+    x: 33.0
+    y: 20.0
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  - reference: H4
+    role: mounting
+    x: 8.0
+    y: 20.0
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 20.5
+    y: 29.5
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 20.5
+    y: 10.5
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.345
+    y: 6.33
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pin_2)
+    net: Net-(J2-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 13.3435
+    y: 7.8938
+  - reference: J2
+    pin: '3'
+    name: Net-(J2-Pin_3)
+    net: Net-(J2-Pin_3)
+    description: PCB net, function unverified
+    side: front
+    x: 11.3419
+    y: 9.4576
+  - reference: J2
+    pin: '4'
+    name: Net-(J2-Pin_4)
+    net: Net-(J2-Pin_4)
+    description: PCB net, function unverified
+    side: front
+    x: 9.3404
+    y: 11.0213
+  - reference: J2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.3388
+    y: 12.5851
+  - reference: J2
+    pin: '6'
+    name: /TH1_SENSE
+    net: /TH1_SENSE
+    description: PCB net, function unverified
+    side: front
+    x: 5.3373
+    y: 14.1489
+  - reference: J1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 29.325
+    y: 13.825
+  - reference: J1
+    pin: '2'
+    name: /TH1_SENSE
+    net: /TH1_SENSE
+    description: PCB net, function unverified
+    side: front
+    x: 27.3792
+    y: 12.1923
+# END generated CAD

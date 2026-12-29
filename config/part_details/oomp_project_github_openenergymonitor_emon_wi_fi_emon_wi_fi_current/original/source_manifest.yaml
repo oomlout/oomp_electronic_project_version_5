@@ -1,0 +1,36 @@
+format: kicad
+upstream_repository: https://github.com/openenergymonitor/emonWiFi.git
+upstream_commit: 233202ec68e92a2a6b56d3c1355babb5a07b3fd1
+upstream_ref: 233202ec68e92a2a6b56d3c1355babb5a07b3fd1
+upstream_design: pcb/emonWiFi
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonWiFi/233202ec68e92a2a6b56d3c1355babb5a07b3fd1/pcb/emonWiFi.kicad_pcb
+  sha256: 08afb9b8ea6fba6efdb9045adaf47be791bcc62fb8e091fe971ec8950a239472
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonWiFi/233202ec68e92a2a6b56d3c1355babb5a07b3fd1/pcb/emonWiFi.kicad_sch
+  sha256: eea23b5d9086901ffb76aedda2a4cf0aff1e79f652eb5d1a9d64f908d10d534f
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonWiFi/233202ec68e92a2a6b56d3c1355babb5a07b3fd1/pcb/emonWiFi.kicad_pro
+  sha256: 431d995e64d57e810ba1b86cadeb89957f4b19ce07f0de00038ff804bfc708b7
+- path: emonWiFi.kicad_dru
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonWiFi/233202ec68e92a2a6b56d3c1355babb5a07b3fd1/pcb/emonWiFi.kicad_dru
+  sha256: c64bba17d67f0c762d0ffec937a6d5866fc569f50ad191c0496833a6f4e76166
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonWiFi/233202ec68e92a2a6b56d3c1355babb5a07b3fd1/pcb/fp-lib-table
+  sha256: a40981c597f2d10e0f40113281bc2ef5fe3da64de7b3455b37bff179d3fb49cb
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonWiFi/233202ec68e92a2a6b56d3c1355babb5a07b3fd1/LICENSE
+  sha256: 2b64c391732259a1b3c7101433ec8e25ccc7321f5585b4683cb29b284158f00d
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonWiFi/233202ec68e92a2a6b56d3c1355babb5a07b3fd1/README.md
+  sha256: 890d28aa7ac0ad32c69faaffba3b7963bf65931c8a4729e2fddeccb8c86373f0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - pcb/fp-lib-table
+  footprints: 18
+  symbols: 46
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -1,0 +1,201 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: tom_nisbet
+taxonomy_5: tommy_prom
+project_github_user: tom_nisbet
+project_github_repository: TommyPROM
+project_github_url: https://github.com/TomNisbet/TommyPROM
+project_git_url: https://github.com/TomNisbet/TommyPROM.git
+project_git_ref: 37189532d106be99a2145f64575014f8c2c064bb
+project_sparse_checkout: true
+project_version: current
+project_file_folder: schematics/TommyPROM
+project_file_basename: TommyPROM-schematics
+project_file_path: schematics/TommyPROM/TommyPROM-schematics
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: tommy_prom_schematics
+taxonomy_7: current
+project_board: tommy_prom_schematics
+project_board_name: TommyPROM-schematics
+project_board_url: https://github.com/TomNisbet/TommyPROM/blob/37189532d106be99a2145f64575014f8c2c064bb/schematics/TommyPROM/TommyPROM-schematics.kicad_pcb
+project_legacy_kicad_sources:
+- schematics/TommyPROM/TommyPROM-schematics.pro
+- schematics/TommyPROM/TommyPROM-schematics.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 262a404ae926
+  batch: 266
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 37189532d106be99a2145f64575014f8c2c064bb
+  files:
+    working.kicad_pcb: 43f29c5ea91273bf91bfe062fc2b1832d0bd84ad5f5f89cd61e3b280294c586c
+    working.sch: 21c83f6fe8a7f3cf8bfd3c2faa7b669795a6a57011cf34733280f18e5c6a9d3b
+  restriction_flags: []
+  notices: 1
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2aa1d0a89ba8c3ec34edbe3c371e60678a865d4cc1d57c657d2514be6cea41b6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5f26c161d99fa99fa7d8b47d4ff65bb0830b845684f48c4aada730d0805b945b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: A1
+    value: Arduino_Nano_v3.x
+    footprint: Module:Arduino_Nano
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 47uF
+    footprint: Capacitor_THT:C_Radial_D6.3mm_H11.0mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: STATUS
+    footprint: LED_THT:LED_D5.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_10000_ohm
+    candidate: null
+  - reference: R4
+    value: '330'
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_330_ohm
+    candidate: null
+  - reference: U1
+    value: 74HCT164
+    footprint: Package_DIP:DIP-14_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: 74HCT164
+    footprint: Package_DIP:DIP-14_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: 28C256
+    footprint: Socket:DIP_Socket-28_W11.9_W12.7_W15.24_W17.78_W18.5_3M_228-1277-00-0602J
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_10000_ohm
+    candidate: null
+  status: ready
+  width: 80.0
+  height: 60.0
+  thickness: 1.6
+  origin:
+  - 116.0
+  - 68.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  - - - 0.0
+      - 60.0
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 60.0
+    - - 1.0
+      - 60.0
+  - - - 1.0
+      - 0.0
+    - - 79.0
+      - 0.0
+  - - - 79.0
+      - 0.0
+    - - 80.0
+      - 0.0
+  - - - 80.0
+      - 0.0
+    - - 80.0
+      - 60.0
+  - - - 80.0
+      - 60.0
+    - - 1.0
+      - 60.0
+  holes: []
+  pins: []
+# END generated CAD

@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/ucdart/UCD-EEC134.git
+upstream_commit: 9f923de7db9169fe0f3fb7cffddfa988cfa90ba3
+upstream_ref: 9f923de7db9169fe0f3fb7cffddfa988cfa90ba3
+upstream_design: labs/appendices/kicad/arduino-dice/arduino-dice
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ucdart/UCD-EEC134/9f923de7db9169fe0f3fb7cffddfa988cfa90ba3/labs/appendices/kicad/arduino-dice/arduino-dice.kicad_pcb
+  sha256: 9aa1dfeffa0c597c4aafc0ccb50046565d101c77d95b2a2a5816ad47dc1e76fc
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ucdart/UCD-EEC134/9f923de7db9169fe0f3fb7cffddfa988cfa90ba3/labs/appendices/kicad/arduino-dice/arduino-dice.sch
+  sha256: 99e18e92eacc455ed40db38468420a9de3ef02e7b666db246295ae3231f305d8
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ucdart/UCD-EEC134/9f923de7db9169fe0f3fb7cffddfa988cfa90ba3/labs/appendices/kicad/arduino-dice/arduino-dice.pro
+  sha256: 1f453087dda3d25fc8462f2a1b9bee662c966fe2321268e6894efa6e0c4664c1
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ucdart/UCD-EEC134/9f923de7db9169fe0f3fb7cffddfa988cfa90ba3/labs/appendices/kicad/arduino-dice/arduino-dice-cache.lib
+  sha256: 45aa088692bbc78389c40bb8e9d4a495323b5b2433e81fd27fb171854f668341
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ucdart/UCD-EEC134/9f923de7db9169fe0f3fb7cffddfa988cfa90ba3/LICENSE
+  sha256: 1e3cd35ebaec3c2ead5d14017e32b6b4c49e3c20c106899da64e8951ca87eb22
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ucdart/UCD-EEC134/9f923de7db9169fe0f3fb7cffddfa988cfa90ba3/README.md
+  sha256: 394c7dab5b107afc52bdc83607dd3676d93b3daf923092b1e7790bf33f313d38
+- path: upstream/3-readme.md
+  source_url: https://raw.githubusercontent.com/ucdart/UCD-EEC134/9f923de7db9169fe0f3fb7cffddfa988cfa90ba3/labs/appendices/kicad/readme.md
+  sha256: 76089c2a0e9c71aed63f91a3844617a86b2e5ffef69a60e92fadce4c063584ce
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,518 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: tinkerforge
+taxonomy_5: industrial_digital_in_4_bricklet
+project_github_user: tinkerforge
+project_github_repository: industrial-digital-in-4-bricklet
+project_github_url: https://github.com/Tinkerforge/industrial-digital-in-4-bricklet
+project_git_url: https://github.com/Tinkerforge/industrial-digital-in-4-bricklet.git
+project_git_ref: 75f6c37bb14ddfca2e8b8508a5565bf1d4fa250d
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: industrial-digital-in-4
+project_file_path: hardware/industrial-digital-in-4
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: industrial_digital_in_4
+taxonomy_7: current
+project_board: industrial_digital_in_4
+project_board_name: industrial-digital-in-4
+project_board_url: https://github.com/Tinkerforge/industrial-digital-in-4-bricklet/blob/75f6c37bb14ddfca2e8b8508a5565bf1d4fa250d/hardware/industrial-digital-in-4.kicad_pcb
+project_legacy_kicad_sources:
+- hardware/industrial-digital-in-4.pro
+- hardware/industrial-digital-in-4.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-README.rst
+  - upstream/2-LICENSE.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 8b201db1718d
+  batch: 45
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 75f6c37bb14ddfca2e8b8508a5565bf1d4fa250d
+  files:
+    working.kicad_pcb: 2cbf2385d6596337562d4a5ecd03ea9d2086b6fffeb70a20999537bf9ec66fda
+    working.sch: 1ef64494619420b84e8b7b327828fdcd09cc8b744a1a0f5bb6a37b8a71a75bcd
+  restriction_flags:
+  - upstream/2-LICENSE.txt
+  notices: 2
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c043d7445bf5eab690b6773c36be421ec9a753582eb3aa7c7e7169fa69719c4c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: d743096b367b32f2ee72b23d36d81ee8469023ffdf227427eb2ed9ec543ff6ee
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: M24C64
+    footprint: kicad-libraries:SOIC8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: Digital Input
+    footprint: kicad-libraries:OQ_8P
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: LTV846S
+    footprint: kicad-libraries:OPTO-SMD16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: CON-SENSOR
+    footprint: kicad-libraries:CON-SENSOR
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RP1
+    value: 10k
+    footprint: kicad-libraries:0603X4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: kicad-libraries:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 4.7k
+    footprint: kicad-libraries:R1210
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1210_4700_ohm
+  - reference: R2
+    value: 4.7k
+    footprint: kicad-libraries:R1210
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1210_4700_ohm
+  - reference: R3
+    value: 4.7k
+    footprint: kicad-libraries:R1210
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1210_4700_ohm
+  - reference: R4
+    value: 4.7k
+    footprint: kicad-libraries:R1210
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1210_4700_ohm
+  status: ready
+  width: 40.0025
+  height: 40.0025
+  thickness: 1.6002
+  origin:
+  - 97.8002
+  - 38.0492
+  outline:
+  - - - 0.0
+      - 2.5019
+    - - 0.0
+      - 37.5006
+  - - - 0.0
+      - 2.5019
+    - - 0.0085
+      - 2.2955
+    - - 0.0341
+      - 2.0905
+    - - 0.0765
+      - 1.8883
+    - - 0.1354
+      - 1.6904
+    - - 0.2105
+      - 1.4979
+    - - 0.3012
+      - 1.3123
+    - - 0.407
+      - 1.1349
+    - - 0.527
+      - 0.9668
+    - - 0.6605
+      - 0.8091
+    - - 0.8066
+      - 0.6631
+    - - 0.9642
+      - 0.5296
+    - - 1.1323
+      - 0.4095
+    - - 1.3098
+      - 0.3038
+    - - 1.4954
+      - 0.2131
+    - - 1.6878
+      - 0.138
+    - - 1.8858
+      - 0.079
+    - - 2.088
+      - 0.0366
+    - - 2.293
+      - 0.0111
+    - - 2.4994
+      - 0.0025
+  - - - 2.4994
+      - 39.9999
+    - - 2.293
+      - 39.9914
+    - - 2.088
+      - 39.9658
+    - - 1.8858
+      - 39.9234
+    - - 1.6878
+      - 39.8645
+    - - 1.4954
+      - 39.7894
+    - - 1.3098
+      - 39.6987
+    - - 1.1323
+      - 39.5929
+    - - 0.9642
+      - 39.4729
+    - - 0.8066
+      - 39.3394
+    - - 0.6605
+      - 39.1933
+    - - 0.527
+      - 39.0357
+    - - 0.407
+      - 38.8676
+    - - 0.3012
+      - 38.6901
+    - - 0.2105
+      - 38.5045
+    - - 0.1354
+      - 38.3121
+    - - 0.0765
+      - 38.1141
+    - - 0.0341
+      - 37.9119
+    - - 0.0085
+      - 37.707
+    - - 0.0
+      - 37.5006
+  - - - 2.4994
+      - 39.9999
+    - - 37.5006
+      - 39.9999
+  - - - 37.498
+      - 0.0
+    - - 37.7046
+      - 0.0085
+    - - 37.9098
+      - 0.0341
+    - - 38.1122
+      - 0.0766
+    - - 38.3104
+      - 0.1356
+    - - 38.503
+      - 0.2107
+    - - 38.6888
+      - 0.3015
+    - - 38.8664
+      - 0.4074
+    - - 39.0347
+      - 0.5275
+    - - 39.1925
+      - 0.6612
+    - - 39.3387
+      - 0.8074
+    - - 39.4724
+      - 0.9652
+    - - 39.5925
+      - 1.1335
+    - - 39.6984
+      - 1.3111
+    - - 39.7892
+      - 1.4969
+    - - 39.8644
+      - 1.6895
+    - - 39.9234
+      - 1.8877
+    - - 39.9658
+      - 2.0901
+    - - 39.9914
+      - 2.2953
+    - - 39.9999
+      - 2.5019
+  - - - 37.5006
+      - 0.0
+    - - 2.4994
+      - 0.0
+  - - - 39.9999
+      - 37.5006
+    - - 39.9914
+      - 37.7072
+    - - 39.9658
+      - 37.9124
+    - - 39.9234
+      - 38.1147
+    - - 39.8644
+      - 38.3129
+    - - 39.7892
+      - 38.5056
+    - - 39.6984
+      - 38.6913
+    - - 39.5925
+      - 38.869
+    - - 39.4724
+      - 39.0373
+    - - 39.3387
+      - 39.1951
+    - - 39.1925
+      - 39.3413
+    - - 39.0347
+      - 39.4749
+    - - 38.8664
+      - 39.5951
+    - - 38.6888
+      - 39.7009
+    - - 38.503
+      - 39.7917
+    - - 38.3104
+      - 39.8669
+    - - 38.1122
+      - 39.9259
+    - - 37.9098
+      - 39.9683
+    - - 37.7046
+      - 39.9939
+    - - 37.498
+      - 40.0025
+  - - - 40.0025
+      - 37.5006
+    - - 40.0025
+      - 2.5019
+  holes:
+  - reference: U3
+    role: locating
+    x: 2.4994
+    y: 2.5019
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U4
+    role: locating
+    x: 37.5006
+    y: 2.5019
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U5
+    role: locating
+    x: 37.5006
+    y: 37.5006
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U6
+    role: locating
+    x: 2.4994
+    y: 37.5006
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  pins:
+  - reference: P2
+    pin: '1'
+    name: Net-(P2-Pad1)
+    net: Net-(P2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 7.7495
+    y: 32.0015
+  - reference: P2
+    pin: '2'
+    name: Net-(P2-Pad2)
+    net: Net-(P2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 11.2497
+    y: 32.0015
+  - reference: P2
+    pin: '3'
+    name: Net-(P2-Pad3)
+    net: Net-(P2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 14.7498
+    y: 32.0015
+  - reference: P2
+    pin: '4'
+    name: Net-(P2-Pad4)
+    net: Net-(P2-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 18.2499
+    y: 32.0015
+  - reference: P2
+    pin: '5'
+    name: Net-(P2-Pad5)
+    net: Net-(P2-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 21.75
+    y: 32.0015
+  - reference: P2
+    pin: '6'
+    name: Net-(P2-Pad6)
+    net: Net-(P2-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 25.2501
+    y: 32.0015
+  - reference: P2
+    pin: '7'
+    name: Net-(P2-Pad7)
+    net: Net-(P2-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 28.7503
+    y: 32.0015
+  - reference: P2
+    pin: '8'
+    name: Net-(P2-Pad8)
+    net: Net-(P2-Pad8)
+    description: PCB net, function unverified
+    side: front
+    x: 32.2504
+    y: 32.0015
+  - reference: P1
+    pin: '1'
+    name: Net-(P1-Pad1)
+    net: Net-(P1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 24.5008
+    y: 4.7752
+  - reference: P1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.5001
+    y: 4.7752
+  - reference: P1
+    pin: '3'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 22.4993
+    y: 4.7752
+  - reference: P1
+    pin: '4'
+    name: Net-(P1-Pad4)
+    net: Net-(P1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 21.5011
+    y: 4.7752
+  - reference: P1
+    pin: '5'
+    name: Net-(P1-Pad5)
+    net: Net-(P1-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 20.5003
+    y: 4.7752
+  - reference: P1
+    pin: '6'
+    name: Net-(P1-Pad6)
+    net: Net-(P1-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 19.4996
+    y: 4.7752
+  - reference: P1
+    pin: '7'
+    name: INPUT1
+    net: INPUT1
+    description: PCB net, function unverified
+    side: front
+    x: 18.4988
+    y: 4.7752
+  - reference: P1
+    pin: '8'
+    name: INPUT2
+    net: INPUT2
+    description: PCB net, function unverified
+    side: front
+    x: 17.5006
+    y: 4.7752
+  - reference: P1
+    pin: '9'
+    name: INPUT3
+    net: INPUT3
+    description: PCB net, function unverified
+    side: front
+    x: 16.4998
+    y: 4.7752
+  - reference: P1
+    pin: '10'
+    name: INPUT4
+    net: INPUT4
+    description: PCB net, function unverified
+    side: front
+    x: 15.4991
+    y: 4.7752
+  - reference: P1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.7988
+    y: 0.8992
+  - reference: P1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.2011
+    y: 0.8992
+# END generated CAD

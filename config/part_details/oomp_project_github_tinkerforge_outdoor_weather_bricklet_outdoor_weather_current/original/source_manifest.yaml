@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/outdoor-weather-bricklet.git
+upstream_commit: 5bf18fc45afacf4f34266fd30b33873c72d59efc
+upstream_ref: 5bf18fc45afacf4f34266fd30b33873c72d59efc
+upstream_design: hardware/outdoor-weather
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/outdoor-weather-bricklet/5bf18fc45afacf4f34266fd30b33873c72d59efc/hardware/outdoor-weather.kicad_pcb
+  sha256: 03824645effcfd4e078283e8cfd46166061f4b6c5c75c215be6b96ff506c63ed
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/outdoor-weather-bricklet/5bf18fc45afacf4f34266fd30b33873c72d59efc/hardware/outdoor-weather.sch
+  sha256: 80a18c48df203ce2cfd333473c5e5206f19e207ca20032df6d4b8610b15253b8
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/outdoor-weather-bricklet/5bf18fc45afacf4f34266fd30b33873c72d59efc/hardware/outdoor-weather.pro
+  sha256: a40a51b303a2738a3a8bd8ee489aa57c7081e3ac41dae32b77b30f05f14c5d4f
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/outdoor-weather-bricklet/5bf18fc45afacf4f34266fd30b33873c72d59efc/README.rst
+  sha256: cbd50aa898dbc9e816108ebc8180a037f00191574967e9f5109f4bfe33f5078c
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/outdoor-weather-bricklet/5bf18fc45afacf4f34266fd30b33873c72d59efc/hardware/LICENSE.txt
+  sha256: c4ba737de1100b841f241ed53e1d7fcb08ef0260ee283bc561d826f1c416d393
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 353e0f23576e
+  cache_sha256: 1f64f4af307cc4a57eea4926ca0738305dee086021e1e5385709a624c4cac551
+  evidence_sha256: 7186c7ca137f84b4d96fadbcd00ebf4f3a7c7b66ba3e7251f6ffd75a4d107384
+  nets: 17
+  connectivity: 119bc585f0f680c988e44f15eb1f6a6a45490793a8e36d39b7e9c8a636bc47b0
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2

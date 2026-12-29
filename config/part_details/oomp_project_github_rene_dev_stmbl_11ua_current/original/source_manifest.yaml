@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/rene-dev/stmbl.git
+upstream_commit: 9590cb339bf352c0f32eb2a8534dfcc97fd79fc1
+upstream_ref: 9590cb339bf352c0f32eb2a8534dfcc97fd79fc1
+upstream_design: hw/kicad/11ua/11ua
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/hw/kicad/11ua/11ua.kicad_pcb
+  sha256: a65771dd2a62c9e293e2a460c85af341558c158f5733b761ff2436402b72a85b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/hw/kicad/11ua/11ua.sch
+  sha256: 1e9ac1be7e4c5402c6ce86f2aa916b39dff60ab661fe6eed80238d9ff8336a0d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/hw/kicad/11ua/11ua.pro
+  sha256: 2fa37011de0c866c0fea24abb8eefed18958de33f78cc3bd883c2b2a3f0cd033
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/hw/kicad/11ua/11ua-cache.lib
+  sha256: bc2b9f1ad6ed4cf23881e5468b2ed13d5534714e267a79f5668e835f5a31fdea
+- path: upstream/1-COPYING
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/COPYING
+  sha256: 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/README.md
+  sha256: f1cee1684b71dc9687f0bfc83ce6d3c428276ce679d329ce66285813e7c32047
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

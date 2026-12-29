@@ -1,0 +1,447 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: tinkerforge
+taxonomy_5: accelerometer_bricklet
+project_github_user: tinkerforge
+project_github_repository: accelerometer-bricklet
+project_github_url: https://github.com/Tinkerforge/accelerometer-bricklet
+project_git_url: https://github.com/Tinkerforge/accelerometer-bricklet.git
+project_git_ref: 465466c707e3f2f30e8fce85c091f2447203287e
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: accelerometer
+project_file_path: hardware/accelerometer
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: accelerometer
+taxonomy_7: current
+project_board: accelerometer
+project_board_name: accelerometer
+project_board_url: https://github.com/Tinkerforge/accelerometer-bricklet/blob/465466c707e3f2f30e8fce85c091f2447203287e/hardware/accelerometer.kicad_pcb
+project_legacy_kicad_sources:
+- hardware/accelerometer.pro
+- hardware/accelerometer.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-README.rst
+  - upstream/2-LICENSE.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 27a6377bfa61
+  batch: 43
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 465466c707e3f2f30e8fce85c091f2447203287e
+  files:
+    working.kicad_pcb: ff5f45ca155a10c85f2faea27dcbcb9bf5808dff67cd0743f51d355a4d6c6b45
+    working.sch: 758f8a0c30c1e954fd908d017f876c06e52fbfa1bfc96bf919ce729f35d7abdd
+  restriction_flags:
+  - upstream/2-LICENSE.txt
+  notices: 2
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 147ea80e85f594de178bc8c26a6cb754e1abe284cfc64baf99d480f869c20572
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: edb2cc37f9e6f4f420a3b41e67310e71af730c8bf715cd3b6173530a83d5c395
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 10µF
+    footprint: C0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C3
+    value: 100nF
+    footprint: C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 100nF
+    footprint: C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: D0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: P1
+    value: CON-SENSOR
+    footprint: CON-SENSOR
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: U1
+    value: M24C64
+    footprint: kicad-libraries:SOIC8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: LIS3DSH
+    footprint: kicad-libraries:LGA-16-3x3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 20.0012
+  height: 25.0022
+  thickness: 1.6002
+  origin:
+  - 121.5479
+  - 87.6478
+  outline:
+  - - - 0.0
+      - 2.5019
+    - - 0.0
+      - 22.5019
+  - - - 0.0
+      - 2.5019
+    - - 0.0085
+      - 2.2953
+    - - 0.0341
+      - 2.0901
+    - - 0.0766
+      - 1.8877
+    - - 0.1356
+      - 1.6895
+    - - 0.2107
+      - 1.4969
+    - - 0.3015
+      - 1.3111
+    - - 0.4074
+      - 1.1335
+    - - 0.5275
+      - 0.9652
+    - - 0.6612
+      - 0.8074
+    - - 0.8074
+      - 0.6612
+    - - 0.9652
+      - 0.5275
+    - - 1.1335
+      - 0.4074
+    - - 1.3111
+      - 0.3015
+    - - 1.4969
+      - 0.2107
+    - - 1.6895
+      - 0.1356
+    - - 1.8877
+      - 0.0766
+    - - 2.0901
+      - 0.0341
+    - - 2.2953
+      - 0.0085
+    - - 2.5019
+      - 0.0
+  - - - 2.5019
+      - 25.0012
+    - - 2.2955
+      - 24.9927
+    - - 2.0905
+      - 24.9671
+    - - 1.8883
+      - 24.9247
+    - - 1.6904
+      - 24.8658
+    - - 1.4979
+      - 24.7907
+    - - 1.3123
+      - 24.7
+    - - 1.1349
+      - 24.5942
+    - - 0.9668
+      - 24.4742
+    - - 0.8091
+      - 24.3407
+    - - 0.6631
+      - 24.1946
+    - - 0.5296
+      - 24.037
+    - - 0.4095
+      - 23.8689
+    - - 0.3038
+      - 23.6914
+    - - 0.2131
+      - 23.5058
+    - - 0.138
+      - 23.3134
+    - - 0.079
+      - 23.1154
+    - - 0.0366
+      - 22.9132
+    - - 0.0111
+      - 22.7083
+    - - 0.0025
+      - 22.5019
+  - - - 2.5021
+      - 25.0022
+    - - 17.5021
+      - 25.0022
+  - - - 17.5019
+      - 0.0025
+    - - 17.7083
+      - 0.0111
+    - - 17.9133
+      - 0.0366
+    - - 18.1154
+      - 0.079
+    - - 18.3134
+      - 0.138
+    - - 18.5059
+      - 0.2131
+    - - 18.6914
+      - 0.3038
+    - - 18.8689
+      - 0.4095
+    - - 19.037
+      - 0.5296
+    - - 19.1947
+      - 0.6631
+    - - 19.3407
+      - 0.8091
+    - - 19.4742
+      - 0.9668
+    - - 19.5943
+      - 1.1349
+    - - 19.7
+      - 1.3123
+    - - 19.7907
+      - 1.4979
+    - - 19.8658
+      - 1.6904
+    - - 19.9248
+      - 1.8883
+    - - 19.9672
+      - 2.0905
+    - - 19.9927
+      - 2.2955
+    - - 20.0012
+      - 2.5019
+  - - - 17.5021
+      - 0.0022
+    - - 2.5021
+      - 0.0022
+  - - - 20.0012
+      - 22.5019
+    - - 19.9927
+      - 22.7083
+    - - 19.9672
+      - 22.9132
+    - - 19.9248
+      - 23.1154
+    - - 19.8658
+      - 23.3134
+    - - 19.7907
+      - 23.5058
+    - - 19.7
+      - 23.6914
+    - - 19.5943
+      - 23.8689
+    - - 19.4742
+      - 24.037
+    - - 19.3407
+      - 24.1946
+    - - 19.1947
+      - 24.3407
+    - - 19.037
+      - 24.4742
+    - - 18.8689
+      - 24.5942
+    - - 18.6914
+      - 24.7
+    - - 18.5059
+      - 24.7907
+    - - 18.3134
+      - 24.8658
+    - - 18.1154
+      - 24.9247
+    - - 17.9133
+      - 24.9671
+    - - 17.7083
+      - 24.9927
+    - - 17.5019
+      - 25.0012
+  - - - 20.0012
+      - 22.5019
+    - - 20.0012
+      - 2.5019
+  holes:
+  - reference: U3
+    role: locating
+    x: 2.5021
+    y: 22.5022
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U4
+    role: locating
+    x: 17.5019
+    y: 22.5019
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U5
+    role: locating
+    x: 17.5019
+    y: 2.5019
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U6
+    role: locating
+    x: 2.5021
+    y: 2.5022
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  pins:
+  - reference: P1
+    pin: '1'
+    name: Net-(P1-Pad1)
+    net: Net-(P1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 15.226
+    y: 17.0028
+  - reference: P1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.226
+    y: 16.002
+  - reference: P1
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.226
+    y: 15.0012
+  - reference: P1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 15.226
+    y: 14.003
+  - reference: P1
+    pin: '5'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 15.226
+    y: 13.0023
+  - reference: P1
+    pin: '6'
+    name: Net-(P1-Pad6)
+    net: Net-(P1-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 15.226
+    y: 12.0015
+  - reference: P1
+    pin: '7'
+    name: Net-(P1-Pad7)
+    net: Net-(P1-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 15.226
+    y: 11.0007
+  - reference: P1
+    pin: '8'
+    name: Net-(P1-Pad8)
+    net: Net-(P1-Pad8)
+    description: PCB net, function unverified
+    side: front
+    x: 15.226
+    y: 10.0025
+  - reference: P1
+    pin: '9'
+    name: Net-(P1-Pad9)
+    net: Net-(P1-Pad9)
+    description: PCB net, function unverified
+    side: front
+    x: 15.226
+    y: 9.0018
+  - reference: P1
+    pin: '10'
+    name: Net-(P1-Pad10)
+    net: Net-(P1-Pad10)
+    description: PCB net, function unverified
+    side: front
+    x: 15.226
+    y: 8.001
+  - reference: P1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.1021
+    y: 18.3007
+  - reference: P1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.1021
+    y: 6.7031
+# END generated CAD

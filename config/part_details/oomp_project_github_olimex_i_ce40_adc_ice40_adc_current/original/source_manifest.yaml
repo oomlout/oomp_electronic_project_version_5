@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/iCE40-ADC.git
+upstream_commit: 29b29e62b31e05a2605d2c6f48c5753a11c376de
+upstream_ref: 29b29e62b31e05a2605d2c6f48c5753a11c376de
+upstream_design: ICE40-ADC_Rev_A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40-ADC/29b29e62b31e05a2605d2c6f48c5753a11c376de/ICE40-ADC_Rev_A.kicad_pcb
+  sha256: f1cd7bacb77cc34637d6aa332d14c756d6befd9cf169d444086b0bdd328e7efb
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40-ADC/29b29e62b31e05a2605d2c6f48c5753a11c376de/ICE40-ADC_Rev_A.sch
+  sha256: 95505909eebf0827b38044d2607fcc86799b2491f5df1d55cd56434db1eae484
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40-ADC/29b29e62b31e05a2605d2c6f48c5753a11c376de/ICE40-ADC_Rev_A.pro
+  sha256: 11f505215ff8486ede8c67aaa04e0bfff3e7a204179cb32c85e7fcd5753dc777
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40-ADC/29b29e62b31e05a2605d2c6f48c5753a11c376de/ICE40-ADC_Rev_A-cache.lib
+  sha256: f376992c4f60d937dec0eb5e2912d980f75c6e683ab491ec58fa9862c5bd46e7
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40-ADC/29b29e62b31e05a2605d2c6f48c5753a11c376de/LICENSE
+  sha256: b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40-ADC/29b29e62b31e05a2605d2c6f48c5753a11c376de/README.md
+  sha256: 9144416d3c9a7682ef56ebb55af4c020542b17ef7ba2ac5ad4919fc273410bf2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

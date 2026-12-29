@@ -1,0 +1,20 @@
+format: eagle
+upstream_repository: https://github.com/wangyeee/OpenHardware.git
+upstream_commit: 4e725d69d7705a40a0cc4b638c63e90efd8188ed
+upstream_ref: 4e725d69d7705a40a0cc4b638c63e90efd8188ed
+upstream_design: CurrentMonitor/ACS758CurrentSensor
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/CurrentMonitor/ACS758CurrentSensor.brd
+  sha256: 62b06f598cf7de9d599af1870c5f5903636c6c1bbda44885e3cbcf8426569c9c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/CurrentMonitor/ACS758CurrentSensor.sch
+  sha256: bf0a97d9d624a0ba9de0a99bb309bbd36507bb2e0c3ab00fb2a972125551568c
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/LICENSE
+  sha256: 1825f2a8642a74b7f23e6fc5a53aa8f60fb5a065c3129bb83567da12068b90b6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/README.md
+  sha256: 503683657e87851447b8495e3a58ea6aeab94d365cc9a7352f10d1c7d05f3d60
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

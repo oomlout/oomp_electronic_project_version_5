@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/tangent3D/Z-FIGHTER.git
+upstream_commit: e037d5c6ee7a2b4d4341282523836191bc1850df
+upstream_ref: e037d5c6ee7a2b4d4341282523836191bc1850df
+upstream_design: hardware/peripherals/audio_loader/kicad/Audio_Loader
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/hardware/peripherals/audio_loader/kicad/Audio_Loader.kicad_pcb
+  sha256: 607445f140f8cd3cad018c7cc52f7a547d65de168845ece24107e9b557db46f1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/hardware/peripherals/audio_loader/kicad/Audio_Loader.sch
+  sha256: 814b322b9c4a12c8848b7a4640c590d5707a4cb01e717a55f32317e995144789
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/hardware/peripherals/audio_loader/kicad/Audio_Loader.pro
+  sha256: 3bda10528fac8023baf237a55ad948097e5d5328e71a98e03fb145d37b3219a9
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/hardware/peripherals/audio_loader/kicad/Audio_Loader-cache.lib
+  sha256: 1fdd3fb634991be8d28d8776aa5ce028a556f1a2d7e13eebc9a09e858af39e2b
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/LICENSE.md
+  sha256: eb63f0bc4bd7cf430882951640574f59bb0d30f8be2908c39b8d6e23d069e373
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/readme.md
+  sha256: 41331aee55bf05c46e96c11d02e38c7a39aac76708a08020669a264bca900423
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

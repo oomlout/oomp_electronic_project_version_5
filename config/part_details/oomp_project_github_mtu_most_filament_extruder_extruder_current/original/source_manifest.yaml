@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/mtu-most/filament_extruder.git
+upstream_commit: 1192eef6743374e114cea0e8ffc9b2f8201eefe9
+upstream_ref: 1192eef6743374e114cea0e8ffc9b2f8201eefe9
+upstream_design: kicad/extruder
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mtu-most/filament_extruder/1192eef6743374e114cea0e8ffc9b2f8201eefe9/kicad/extruder.kicad_pcb
+  sha256: d215555488f695a43cb27c9aaebe61d67cfe2453385baf472bfbb8a9463203d4
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mtu-most/filament_extruder/1192eef6743374e114cea0e8ffc9b2f8201eefe9/kicad/extruder.sch
+  sha256: cbbf457f19740a76886f7ca15b70f774e0e5cec3d267b324070c0b64e503e90e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mtu-most/filament_extruder/1192eef6743374e114cea0e8ffc9b2f8201eefe9/kicad/extruder.pro
+  sha256: c0f4284da7a4c41e411f62a655a0b108cef031bffcd922837762e69970ae7779
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mtu-most/filament_extruder/1192eef6743374e114cea0e8ffc9b2f8201eefe9/kicad/extruder-cache.lib
+  sha256: 3567049415800cb36eaa830e1fe41aeed65cd92123d6326c4ea19f7961c5b11a
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mtu-most/filament_extruder/1192eef6743374e114cea0e8ffc9b2f8201eefe9/LICENSE
+  sha256: 10ede613cce81dc5381ec9c1a08dcfdcd425d2a186a3efb25231ee3ba308585a
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/mtu-most/filament_extruder/1192eef6743374e114cea0e8ffc9b2f8201eefe9/README.md
+  sha256: 3af367a129c5245f03a2fa818d3c7cd72df1aba6304ba2ced0d405d0f7235bc6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/wangyeee/OpenHardware.git
+upstream_commit: 4e725d69d7705a40a0cc4b638c63e90efd8188ed
+upstream_ref: 4e725d69d7705a40a0cc4b638c63e90efd8188ed
+upstream_design: AirSensor/AirSeneor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/AirSensor/AirSeneor.kicad_pcb
+  sha256: 3df92708c6b239095bb3586d70f952325a811f0bf3517e8415ceac0950c17d86
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/AirSensor/AirSeneor.sch
+  sha256: 31437d1722b653f433ec75d0a6774928d2ea7461b94133514873b6bedfdf34af
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/AirSensor/AirSeneor.pro
+  sha256: b0fe626e1bfc800a7b3eac04d2b9695257aaac44a13da26407fe38c1c42ebbea
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/AirSensor/AirSeneor-cache.lib
+  sha256: 5f3bbb73164515a1446e9b96a374160843d5f763b2e75c9d2ec5a558955e961e
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/AirSensor/README.md
+  sha256: e1f42484d46cc395167120f7363dacf938169f921439b6f4d6134c732136ddbc
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/LICENSE
+  sha256: 1825f2a8642a74b7f23e6fc5a53aa8f60fb5a065c3129bb83567da12068b90b6
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/README.md
+  sha256: 503683657e87851447b8495e3a58ea6aeab94d365cc9a7352f10d1c7d05f3d60
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

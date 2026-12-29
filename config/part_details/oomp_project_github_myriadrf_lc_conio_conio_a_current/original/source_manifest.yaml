@@ -1,0 +1,45 @@
+format: kicad
+upstream_repository: https://github.com/myriadrf/lc-conio.git
+upstream_commit: bb312d54e363da5bbd4f0f31667c9a88fd132c61
+upstream_ref: bb312d54e363da5bbd4f0f31667c9a88fd132c61
+upstream_design: hardware/conio-a/KiCAD/CONIO-A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-conio/bb312d54e363da5bbd4f0f31667c9a88fd132c61/hardware/conio-a/KiCAD/CONIO-A.kicad_pcb
+  sha256: ad2eb1e9973803be9fa96dfe095d27e1ac7e174fe1039d0d8a71abf1643f7cf5
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-conio/bb312d54e363da5bbd4f0f31667c9a88fd132c61/hardware/conio-a/KiCAD/CONIO-A.kicad_sch
+  sha256: 2c8d8ac3ecefcf732fe68a827a8522e8837ef2580c5aa55fcacee345de766a7f
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-conio/bb312d54e363da5bbd4f0f31667c9a88fd132c61/hardware/conio-a/KiCAD/CONIO-A.kicad_pro
+  sha256: 8ef3b3d59f9a750833b9d6749fb29727c734b350c5e59a545697bdea6bbd31ca
+- path: Library.pretty/Assman_A-DS_09_AKG-T2_Male_RA_TH_DB9.kicad_mod
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-conio/bb312d54e363da5bbd4f0f31667c9a88fd132c61/hardware/conio-a/KiCAD/Library.pretty/Assman_A-DS_09_AKG-T2_Male_RA_TH_DB9.kicad_mod
+  sha256: 4af8898f8b6dd640dde2557298fe47ffe9b0c9141b4ed10f9f927703d905ad4d
+- path: Library.pretty/Keystone_7689_RA_PCB_Screw_Terminal.kicad_mod
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-conio/bb312d54e363da5bbd4f0f31667c9a88fd132c61/hardware/conio-a/KiCAD/Library.pretty/Keystone_7689_RA_PCB_Screw_Terminal.kicad_mod
+  sha256: 0103f1e06a7baec2c972014d72b5c77ed07ee6c93a19c099cc16dcf38f22e764
+- path: Library.pretty/LibreCellular_Logo.kicad_mod
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-conio/bb312d54e363da5bbd4f0f31667c9a88fd132c61/hardware/conio-a/KiCAD/Library.pretty/LibreCellular_Logo.kicad_mod
+  sha256: feb66c241b220a051c2cd6208a74cbefd10ce64f2de956c39605169d4e2c11d5
+- path: Library.pretty/PinSocket_2x10_P2.54mm_Vertical_Flipped.kicad_mod
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-conio/bb312d54e363da5bbd4f0f31667c9a88fd132c61/hardware/conio-a/KiCAD/Library.pretty/PinSocket_2x10_P2.54mm_Vertical_Flipped.kicad_mod
+  sha256: 05cd1252116639349aac99f608117fd34c28d4c169428097304e2de200959cc6
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-conio/bb312d54e363da5bbd4f0f31667c9a88fd132c61/hardware/conio-a/KiCAD/fp-lib-table
+  sha256: e87974f3fd047d9333ed364cbbecf29df333a02fd2ee8801ce80b6ba9a074e4d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-conio/bb312d54e363da5bbd4f0f31667c9a88fd132c61/LICENSE
+  sha256: 404f66ce499b6603165bed9aa4c04bd0b7e42f7a9c6afc7e24ccb5456ffed450
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-conio/bb312d54e363da5bbd4f0f31667c9a88fd132c61/README.md
+  sha256: e173a26822165bc291c0b910be524f143efd73def87d290d90db0a28d758d129
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/conio-a/KiCAD/fp-lib-table
+  footprints: 34
+  symbols: 67
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

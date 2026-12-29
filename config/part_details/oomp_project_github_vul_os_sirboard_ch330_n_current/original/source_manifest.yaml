@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Interface/SirUSB/CH330N/CH330N
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/CH330N/CH330N.kicad_pcb
+  sha256: 38a7a0a29800909624d261251a91fb3c97b30826918c4580d833df6393e5e69f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/CH330N/CH330N.sch
+  sha256: 8dd8dee2adfe58967ce28a23d752a2eefbb1ea86c0caabb1f21af6861ad05d32
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/CH330N/CH330N.pro
+  sha256: dee8e0c5b46d0c3a35b3b6c150ee932f0f5e407ed162f0e4ed728dc73e213205
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/CH330N/CH330N-cache.lib
+  sha256: 3d1cb174048921c1dd6312b2707b42e8eaf7497694e0b36c3c33a316b3845b8c
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/README.md
+  sha256: 65e4e2e18128a2e79bf19e0ddb4d57242b96dcdf6c3cd8977253fa44cf472add
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

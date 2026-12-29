@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/tofergregg/IBM-Wheelwriter-Hack.git
+upstream_commit: 04584c7f348c8331dafaf8f94d2656ac42dfc9a9
+upstream_ref: 04584c7f348c8331dafaf8f94d2656ac42dfc9a9
+upstream_design: hardware/ArudinoPCB/ArudinoPCB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tofergregg/IBM-Wheelwriter-Hack/04584c7f348c8331dafaf8f94d2656ac42dfc9a9/hardware/ArudinoPCB/ArudinoPCB.kicad_pcb
+  sha256: d5ce18a7067c92e46ae11fc48436b134527b15566bfa92b0774443eeb1ed7186
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tofergregg/IBM-Wheelwriter-Hack/04584c7f348c8331dafaf8f94d2656ac42dfc9a9/hardware/ArudinoPCB/ArudinoPCB.sch
+  sha256: 470aff3b1c8a8c15f4137e6819c455294a1523c3c40df8dd26648ae00aac8a97
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tofergregg/IBM-Wheelwriter-Hack/04584c7f348c8331dafaf8f94d2656ac42dfc9a9/hardware/ArudinoPCB/ArudinoPCB.pro
+  sha256: 7475edab9b01d2e6fd1ef9c60a35bdda6d3ef69c7374c4b9a732f4fc276c2d17
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tofergregg/IBM-Wheelwriter-Hack/04584c7f348c8331dafaf8f94d2656ac42dfc9a9/hardware/ArudinoPCB/ArudinoPCB-cache.lib
+  sha256: f36e15d9f3d677d85a097f456a7503c521503cf415648535eea8e22991964c9a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/tofergregg/IBM-Wheelwriter-Hack/04584c7f348c8331dafaf8f94d2656ac42dfc9a9/hardware/ArudinoPCB/ArudinoPCB.kicad_pro
+  sha256: 4ff3989a22deabb66ecc0ed3e98dfb5b3e1fc8c96f1988cd6d8d91d848185688
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tofergregg/IBM-Wheelwriter-Hack/04584c7f348c8331dafaf8f94d2656ac42dfc9a9/LICENSE
+  sha256: a68915ca6c95258a32b58ed07726b911ca8be70b485b7865d1e0c07004e74a07
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tofergregg/IBM-Wheelwriter-Hack/04584c7f348c8331dafaf8f94d2656ac42dfc9a9/README.md
+  sha256: 1b2cdaf92691f24fd731e8c0f707cff732fad5327771cba53975fe3930f2f149
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/RT1010Py.git
+upstream_commit: b483bf17acaa566533e00ca6452ea883edfc709e
+upstream_ref: b483bf17acaa566533e00ca6452ea883edfc709e
+upstream_design: HARDWARE/RT1010-Py-Rev-C/RT1010Py_Rev.C
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/RT1010Py/b483bf17acaa566533e00ca6452ea883edfc709e/HARDWARE/RT1010-Py-Rev-C/RT1010Py_Rev.C.kicad_pcb
+  sha256: 8f8b6f4a8bba31f784694ec0887081fa2f1ac98f981031860c1ca97a9ccc7fdd
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/RT1010Py/b483bf17acaa566533e00ca6452ea883edfc709e/HARDWARE/RT1010-Py-Rev-C/RT1010Py_Rev.C.sch
+  sha256: e0cea3f149cba5a5c83ff4664f86561a05ff9ad6caca2369e081c2ac1e213274
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/RT1010Py/b483bf17acaa566533e00ca6452ea883edfc709e/HARDWARE/RT1010-Py-Rev-C/RT1010Py_Rev.C.pro
+  sha256: 728ac016a4112a57be2fe8f7bef35ab8f5238b3d1b44271bed8a577f18b0be48
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/RT1010Py/b483bf17acaa566533e00ca6452ea883edfc709e/HARDWARE/RT1010-Py-Rev-C/RT1010Py_Rev.C-cache.lib
+  sha256: c6bb1e1da0c5f8a6b49fea10e4f38070fa64647461e1cc2edd68c8e9a367853d
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/RT1010Py/b483bf17acaa566533e00ca6452ea883edfc709e/HARDWARE/RT1010-Py-Rev-C/RT1010Py_Rev.C.kicad_pro
+  sha256: 486ba4eeeb57e3b08fdd46f4c8d81479820838556d744c3adbdb089c594dc966
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/RT1010Py/b483bf17acaa566533e00ca6452ea883edfc709e/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/RT1010Py/b483bf17acaa566533e00ca6452ea883edfc709e/README.md
+  sha256: 867d2891e85cd301130a5c36d34c3885640ab7146c0afc41496f0071e1122c08
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

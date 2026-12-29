@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/industrial-quad-relay-bricklet.git
+upstream_commit: d92b278d2c3788c2a5f4e67574f1165144813598
+upstream_ref: d92b278d2c3788c2a5f4e67574f1165144813598
+upstream_design: hardware/industrial-quad-relay
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/industrial-quad-relay-bricklet/d92b278d2c3788c2a5f4e67574f1165144813598/hardware/industrial-quad-relay.kicad_pcb
+  sha256: 98c2dfc8bf42f4ed872190f65eb62e7816e918e007ea30550e1fc378571924b8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/industrial-quad-relay-bricklet/d92b278d2c3788c2a5f4e67574f1165144813598/hardware/industrial-quad-relay.sch
+  sha256: 6b6acc2ef0efe6fb9300c625391290530f9a9fb5cb3befe36b2472f4819ad594
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/industrial-quad-relay-bricklet/d92b278d2c3788c2a5f4e67574f1165144813598/hardware/industrial-quad-relay.pro
+  sha256: 0b0e5364e07e649aabaa04457a7324e43ad24bb51f49fa26589a4f5ad0860e0c
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/industrial-quad-relay-bricklet/d92b278d2c3788c2a5f4e67574f1165144813598/README.rst
+  sha256: 2b9cc4921f29a0acd40c119d5c667780eb4df998aaee64038c4236f9d54184d9
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/industrial-quad-relay-bricklet/d92b278d2c3788c2a5f4e67574f1165144813598/hardware/LICENSE.txt
+  sha256: 5f85cdc72f6c2655c1fecc6f3b68712c3f2d798e1029033551564a7cf5674b9d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: ebcd2d31fb84
+  cache_sha256: d8ea48472178ae022b83479be1819012540084145885f54577ac4fbf1b427653
+  evidence_sha256: 91097c35fa220e2d5fa8a1e5cb60bb4643ae0eb78bd8c65ac426caf0ac20bd7d
+  nets: 21
+  connectivity: 2c1c1f934801ea32ad2528f75386046df02a6e79e9f1651bd6ac0d50f2e2a225
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2

@@ -1,0 +1,38 @@
+format: kicad
+upstream_repository: https://github.com/Twisted-Fields/acorn-robot-electronics.git
+upstream_commit: ff52cafe59ae0856a2f3dfb782a64a45a7852526
+upstream_ref: ff52cafe59ae0856a2f3dfb782a64a45a7852526
+upstream_design: cm4_robot_board/cm4-robot
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/cm4_robot_board/cm4-robot.kicad_pcb
+  sha256: 88d92bb0574d664ac505f2a09586c11b255113b00d6b4e68997f6682d79f53af
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/cm4_robot_board/cm4-robot.kicad_sch
+  sha256: 5ac777783fa22c9652711d6371e2e2ff1b8408cd992386a2b47212be71d16154
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/cm4_robot_board/cm4-robot.kicad_pro
+  sha256: 6ab9edfbe977d555ba3d621ec96efa9ffe182b3c21ea5f171058b8d1484959ee
+- path: acorn-motherboard.kicad_sym
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/cm4_robot_board/acorn-motherboard.kicad_sym
+  sha256: cabf7da664d79bcf542c55a7d14854b3c8b1230213d520ff1e5e0ada81dbd015
+- path: cm4-robot.kicad_sym
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/cm4_robot_board/cm4-robot.kicad_sym
+  sha256: f1094a1dbf6a97ecff7d4ce92c811033d36792d62e71b0da3be072c7fd948351
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/cm4_robot_board/fp-lib-table
+  sha256: c43d4f1b8692a838c8f7d3c5b5ab7a36ca1cbf7a46d10e6819f51b253b354459
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/cm4_robot_board/sym-lib-table
+  sha256: c92940e421247e320e66234c842a77eb4c689265c64a1c6db63771f1161b26a5
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/README.md
+  sha256: 3c7020d6ca03d0a1a49f140c2ebf16f039f9772e0555a933824c65ef0671b4b0
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/cm4_robot_board/LICENSE
+  sha256: 355b8f97186c0ad0d38deae7050275dec4588a487cf48ad553d4a1635f7656d5
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/cm4_robot_board/README.md
+  sha256: 5f461c6165941be405cccb6f61d4a68f36b0743c9165abe1d2faf49c5f0e596d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

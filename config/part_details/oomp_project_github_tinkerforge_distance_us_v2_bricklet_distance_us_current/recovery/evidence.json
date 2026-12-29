@@ -1,0 +1,413 @@
+{
+  "comparison": {
+    "board_only": [],
+    "board_sha256": "a1ff977685ce4b9075796081f192c967bc377ad9c15f840570c5cea3031d4dbc",
+    "connected_pins": 59,
+    "matched_unnumbered": [
+      "U2",
+      "U3",
+      "U4",
+      "U5"
+    ],
+    "nets": 20,
+    "numbered_pads": 83,
+    "pins": 79,
+    "sheet_only": [],
+    "sheet_sha256": "a1ff977685ce4b9075796081f192c967bc377ad9c15f840570c5cea3031d4dbc",
+    "status": "net_match_review",
+    "unconnected_board_only": [
+      {
+        "footprint": "kicad-libraries:Fiducial_Mark",
+        "index": 26,
+        "number": "1",
+        "reference": "Fiducial_Mark"
+      },
+      {
+        "footprint": "kicad-libraries:Fiducial_Mark",
+        "index": 27,
+        "number": "1",
+        "reference": "Fiducial_Mark"
+      },
+      {
+        "footprint": "kicad-libraries:Fiducial_Mark",
+        "index": 28,
+        "number": "1",
+        "reference": "Fiducial_Mark"
+      },
+      {
+        "footprint": "kicad-libraries:Fiducial_Mark",
+        "index": 29,
+        "number": "1",
+        "reference": "Fiducial_Mark"
+      }
+    ],
+    "unmatched_pads": [],
+    "unmatched_pins": [],
+    "unmatched_references": []
+  },
+  "note": "Existing definitions only. Namespace changes and format conversion. Verify editions before promotion.",
+  "original": {
+    "files": {
+      ".kicad_pcb": {
+        "blob": "57e8afe5b801d2b8d3665c67089dfdce5b57aee4",
+        "path": "hardware/distance-us-v2.kicad_pcb",
+        "sha256": "e276c461009921ae41471cf25d9f3f36ead982032b91ef24bc203cb6ac89bfc8",
+        "url": "https://raw.githubusercontent.com/Tinkerforge/distance-us-v2-bricklet/8c3d4ca9eba4c78ca8b8f5d3fb91118c0c4e2ff2/hardware/distance-us-v2.kicad_pcb"
+      },
+      ".pro": {
+        "blob": "c420aed05a8ddb7b73fd6990aa3ee77ca0336054",
+        "path": "hardware/distance-us-v2.pro",
+        "sha256": "dea85fa3e47aa8ae313cf1691ebbc8228959034eb2b4fd8a56aa41b836fe76c2",
+        "url": "https://raw.githubusercontent.com/Tinkerforge/distance-us-v2-bricklet/8c3d4ca9eba4c78ca8b8f5d3fb91118c0c4e2ff2/hardware/distance-us-v2.pro"
+      },
+      ".sch": {
+        "blob": "e68d5293a3e65d8479ce530a5d7741d62e7902c5",
+        "path": "hardware/distance-us-v2.sch",
+        "sha256": "ad6b9f62bbb9807c9b3f80aded550c8fa79c59f437bcf0136f8ebaeff80d1c53",
+        "url": "https://raw.githubusercontent.com/Tinkerforge/distance-us-v2-bricklet/8c3d4ca9eba4c78ca8b8f5d3fb91118c0c4e2ff2/hardware/distance-us-v2.sch"
+      }
+    },
+    "key": "c2198d96934b",
+    "repo": "Tinkerforge/distance-us-v2-bricklet",
+    "revision": "8c3d4ca9eba4c78ca8b8f5d3fb91118c0c4e2ff2"
+  },
+  "original_cache": false,
+  "symbols": [
+    {
+      "alternatives": 8,
+      "digest": "ce8c8de91ac71899e54ad78efdccc636e4157d1b1cad6c7552b710c1a3df94d2",
+      "id": 5766,
+      "identifier": "tinkerforge:+5V",
+      "kind": "historical",
+      "name": "+5V",
+      "owner": "tinkerforge-2021",
+      "rank": [
+        0,
+        2,
+        2
+      ],
+      "repository": "Tinkerforge/kicad-libraries",
+      "requested": "tinkerforge:+5V",
+      "revision": "4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4",
+      "sha256": "fc9325bec97d1326401af212be78a93a1732f4e4b99962778cbde0bdc2396698",
+      "source": 5766,
+      "start": null,
+      "stop": null,
+      "tied": 1,
+      "url": "https://raw.githubusercontent.com/Tinkerforge/kicad-libraries/4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4/tinkerforge.lib",
+      "value": "+5V"
+    },
+    {
+      "alternatives": 10,
+      "digest": "9957307797b2e57fda2d0892b65ec67331df1f631259eff145d225533592d4b8",
+      "id": 5766,
+      "identifier": "tinkerforge:3V3",
+      "kind": "historical",
+      "name": "3V3",
+      "owner": "tinkerforge-2021",
+      "rank": [
+        0,
+        2,
+        2
+      ],
+      "repository": "Tinkerforge/kicad-libraries",
+      "requested": "tinkerforge:3V3",
+      "revision": "4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4",
+      "sha256": "fc9325bec97d1326401af212be78a93a1732f4e4b99962778cbde0bdc2396698",
+      "source": 5766,
+      "start": null,
+      "stop": null,
+      "tied": 2,
+      "url": "https://raw.githubusercontent.com/Tinkerforge/kicad-libraries/4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4/tinkerforge.lib",
+      "value": "3V3"
+    },
+    {
+      "alternatives": 13,
+      "digest": "3dac16a6bf225eefc57ce6270354e075da8ac8025f44e193987914bb9f2d87e3",
+      "id": 5766,
+      "identifier": "tinkerforge:C",
+      "kind": "historical",
+      "name": "C",
+      "owner": "tinkerforge-2021",
+      "rank": [
+        0,
+        2,
+        2
+      ],
+      "repository": "Tinkerforge/kicad-libraries",
+      "requested": "tinkerforge:C",
+      "revision": "4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4",
+      "sha256": "fc9325bec97d1326401af212be78a93a1732f4e4b99962778cbde0bdc2396698",
+      "source": 5766,
+      "start": null,
+      "stop": null,
+      "tied": 2,
+      "url": "https://raw.githubusercontent.com/Tinkerforge/kicad-libraries/4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4/tinkerforge.lib",
+      "value": "C"
+    },
+    {
+      "alternatives": 13,
+      "digest": "a28d0f3a2fbebc755aa3fcaf50372b8539e4e1f32065c7be52b456c86746137b",
+      "id": 5766,
+      "identifier": "tinkerforge:CON-SENSOR2",
+      "kind": "historical",
+      "name": "CON-SENSOR2",
+      "owner": "tinkerforge-2021",
+      "rank": [
+        0,
+        2,
+        2
+      ],
+      "repository": "Tinkerforge/kicad-libraries",
+      "requested": "tinkerforge:CON-SENSOR2",
+      "revision": "4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4",
+      "sha256": "fc9325bec97d1326401af212be78a93a1732f4e4b99962778cbde0bdc2396698",
+      "source": 5766,
+      "start": null,
+      "stop": null,
+      "tied": 2,
+      "url": "https://raw.githubusercontent.com/Tinkerforge/kicad-libraries/4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4/tinkerforge.lib",
+      "value": "CON-SENSOR2"
+    },
+    {
+      "alternatives": 8,
+      "digest": "8cdc5ca7106c18297cd18202b7e1eb003d119f59af384a481fa713e4a9c6548e",
+      "id": 5766,
+      "identifier": "tinkerforge:CONN_01X01",
+      "kind": "historical",
+      "name": "CONN_01X01",
+      "owner": "tinkerforge-2021",
+      "rank": [
+        0,
+        2,
+        2
+      ],
+      "repository": "Tinkerforge/kicad-libraries",
+      "requested": "tinkerforge:CONN_01X01",
+      "revision": "4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4",
+      "sha256": "fc9325bec97d1326401af212be78a93a1732f4e4b99962778cbde0bdc2396698",
+      "source": 5766,
+      "start": null,
+      "stop": null,
+      "tied": 1,
+      "url": "https://raw.githubusercontent.com/Tinkerforge/kicad-libraries/4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4/tinkerforge.lib",
+      "value": "CONN_01X01"
+    },
+    {
+      "alternatives": 11,
+      "digest": "fdc754e14e87117dc4e57549b3f129ba0f31705f200f01eb8feb429aad2dd427",
+      "id": 5766,
+      "identifier": "tinkerforge:CONN_01X02",
+      "kind": "historical",
+      "name": "CONN_01X02",
+      "owner": "tinkerforge-2021",
+      "rank": [
+        0,
+        2,
+        2
+      ],
+      "repository": "Tinkerforge/kicad-libraries",
+      "requested": "tinkerforge:CONN_01X02",
+      "revision": "4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4",
+      "sha256": "fc9325bec97d1326401af212be78a93a1732f4e4b99962778cbde0bdc2396698",
+      "source": 5766,
+      "start": null,
+      "stop": null,
+      "tied": 2,
+      "url": "https://raw.githubusercontent.com/Tinkerforge/kicad-libraries/4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4/tinkerforge.lib",
+      "value": "CONN_01X02"
+    },
+    {
+      "alternatives": 10,
+      "digest": "1484d2494b3920707406461232d4b69a0b9811c001a9f04417b710c2d545a513",
+      "id": 5766,
+      "identifier": "tinkerforge:DRILL",
+      "kind": "historical",
+      "name": "DRILL",
+      "owner": "tinkerforge-2021",
+      "rank": [
+        0,
+        2,
+        2
+      ],
+      "repository": "Tinkerforge/kicad-libraries",
+      "requested": "tinkerforge:DRILL",
+      "revision": "4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4",
+      "sha256": "fc9325bec97d1326401af212be78a93a1732f4e4b99962778cbde0bdc2396698",
+      "source": 5766,
+      "start": null,
+      "stop": null,
+      "tied": 1,
+      "url": "https://raw.githubusercontent.com/Tinkerforge/kicad-libraries/4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4/tinkerforge.lib",
+      "value": "DRILL"
+    },
+    {
+      "alternatives": 11,
+      "digest": "d2b9fb209a31d9d32ed5ea60e588b07d3b81021ac6cec3a453a998ca45afe427",
+      "id": 5766,
+      "identifier": "tinkerforge:GND",
+      "kind": "historical",
+      "name": "GND",
+      "owner": "tinkerforge-2021",
+      "rank": [
+        0,
+        2,
+        2
+      ],
+      "repository": "Tinkerforge/kicad-libraries",
+      "requested": "tinkerforge:GND",
+      "revision": "4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4",
+      "sha256": "fc9325bec97d1326401af212be78a93a1732f4e4b99962778cbde0bdc2396698",
+      "source": 5766,
+      "start": null,
+      "stop": null,
+      "tied": 2,
+      "url": "https://raw.githubusercontent.com/Tinkerforge/kicad-libraries/4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4/tinkerforge.lib",
+      "value": "GND"
+    },
+    {
+      "alternatives": 1,
+      "digest": "6e4c4c3cd8e2f62be2ef777cb064827b50dfd5b1fb5ceddff8bc1b223156a90c",
+      "id": 5766,
+      "identifier": "tinkerforge:HRLV-EZ",
+      "kind": "historical",
+      "name": "HRLV-EZ",
+      "owner": "tinkerforge-2021",
+      "rank": [
+        0,
+        2,
+        2
+      ],
+      "repository": "Tinkerforge/kicad-libraries",
+      "requested": "tinkerforge:HRLV-EZ",
+      "revision": "4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4",
+      "sha256": "fc9325bec97d1326401af212be78a93a1732f4e4b99962778cbde0bdc2396698",
+      "source": 5766,
+      "start": null,
+      "stop": null,
+      "tied": 1,
+      "url": "https://raw.githubusercontent.com/Tinkerforge/kicad-libraries/4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4/tinkerforge.lib",
+      "value": "HRLV-EZ"
+    },
+    {
+      "alternatives": 8,
+      "digest": "82931890195ddd042d009bc90b64621565bd598f9d6545170ee30b651c2ff997",
+      "id": 5766,
+      "identifier": "tinkerforge:INDUCTOR",
+      "kind": "historical",
+      "name": "INDUCTOR",
+      "owner": "tinkerforge-2021",
+      "rank": [
+        0,
+        2,
+        2
+      ],
+      "repository": "Tinkerforge/kicad-libraries",
+      "requested": "tinkerforge:INDUCTOR",
+      "revision": "4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4",
+      "sha256": "fc9325bec97d1326401af212be78a93a1732f4e4b99962778cbde0bdc2396698",
+      "source": 5766,
+      "start": null,
+      "stop": null,
+      "tied": 1,
+      "url": "https://raw.githubusercontent.com/Tinkerforge/kicad-libraries/4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4/tinkerforge.lib",
+      "value": "INDUCTOR"
+    },
+    {
+      "alternatives": 11,
+      "digest": "f77e9dbaff6f4fe24cd97eef8450a38a34d6b0957d996c88aab22d89f16fcb5d",
+      "id": 5766,
+      "identifier": "tinkerforge:LED",
+      "kind": "historical",
+      "name": "LED",
+      "owner": "tinkerforge-2021",
+      "rank": [
+        0,
+        2,
+        2
+      ],
+      "repository": "Tinkerforge/kicad-libraries",
+      "requested": "tinkerforge:LED",
+      "revision": "4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4",
+      "sha256": "fc9325bec97d1326401af212be78a93a1732f4e4b99962778cbde0bdc2396698",
+      "source": 5766,
+      "start": null,
+      "stop": null,
+      "tied": 2,
+      "url": "https://raw.githubusercontent.com/Tinkerforge/kicad-libraries/4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4/tinkerforge.lib",
+      "value": "LED"
+    },
+    {
+      "alternatives": 10,
+      "digest": "afe9b73f50dee8e8321e0200df82ed2fe802f7726fd7064e11e811b2382ab0ec",
+      "id": 5766,
+      "identifier": "tinkerforge:R",
+      "kind": "historical",
+      "name": "R",
+      "owner": "tinkerforge-2021",
+      "rank": [
+        0,
+        2,
+        2
+      ],
+      "repository": "Tinkerforge/kicad-libraries",
+      "requested": "tinkerforge:R",
+      "revision": "4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4",
+      "sha256": "fc9325bec97d1326401af212be78a93a1732f4e4b99962778cbde0bdc2396698",
+      "source": 5766,
+      "start": null,
+      "stop": null,
+      "tied": 1,
+      "url": "https://raw.githubusercontent.com/Tinkerforge/kicad-libraries/4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4/tinkerforge.lib",
+      "value": "R"
+    },
+    {
+      "alternatives": 10,
+      "digest": "5ed80b4f208e1eebbee3004e1427b4cf282303ee67a6cfc15924ce44ef0f7b33",
+      "id": 5766,
+      "identifier": "tinkerforge:R_PACK4",
+      "kind": "historical",
+      "name": "R_PACK4",
+      "owner": "tinkerforge-2021",
+      "rank": [
+        0,
+        2,
+        2
+      ],
+      "repository": "Tinkerforge/kicad-libraries",
+      "requested": "tinkerforge:R_PACK4",
+      "revision": "4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4",
+      "sha256": "fc9325bec97d1326401af212be78a93a1732f4e4b99962778cbde0bdc2396698",
+      "source": 5766,
+      "start": null,
+      "stop": null,
+      "tied": 1,
+      "url": "https://raw.githubusercontent.com/Tinkerforge/kicad-libraries/4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4/tinkerforge.lib",
+      "value": "R_PACK4"
+    },
+    {
+      "alternatives": 11,
+      "digest": "21bdbefde2ae8c5977dfcb35fef0836aed7e827df2cc6ea07c96997d6717cfc1",
+      "id": 5766,
+      "identifier": "tinkerforge:XMC1XXX24",
+      "kind": "historical",
+      "name": "XMC1XXX24",
+      "owner": "tinkerforge-2021",
+      "rank": [
+        0,
+        2,
+        2
+      ],
+      "repository": "Tinkerforge/kicad-libraries",
+      "requested": "tinkerforge:XMC1XXX24",
+      "revision": "4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4",
+      "sha256": "fc9325bec97d1326401af212be78a93a1732f4e4b99962778cbde0bdc2396698",
+      "source": 5766,
+      "start": null,
+      "stop": null,
+      "tied": 2,
+      "url": "https://raw.githubusercontent.com/Tinkerforge/kicad-libraries/4ab00ea1ab6d784041b9dc4591e26b63dae0bcc4/tinkerforge.lib",
+      "value": "XMC1XXX24"
+    }
+  ]
+}

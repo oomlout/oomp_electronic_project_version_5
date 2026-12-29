@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyMIDI-32.git
+upstream_commit: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_ref: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_design: BulkyMIDI-32 Power Switch/BulkyMIDI-32 Power Switch
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20Power%20Switch/BulkyMIDI-32%20Power%20Switch.kicad_pcb
+  sha256: 0396abb756c264268c3bc02be26abc80bf599f18349817073c733b0235447be0
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20Power%20Switch/BulkyMIDI-32%20Power%20Switch.kicad_sch
+  sha256: b183159ea8f4802ec3eadb2b26eff224895860081346ae01e2b79a5a937da91b
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20Power%20Switch/BulkyMIDI-32%20Power%20Switch.kicad_pro
+  sha256: b45aac845eb0d37bfba915d2fd50056da7db3da6c3813ee59a6656d0c03c531c
+- path: Channels.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20Power%20Switch/Channels.kicad_sch
+  sha256: beb06cd51b35d52369cf1621ee777fcf94522009454ba5751f07f811a3209845
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20Power%20Switch/fp-lib-table
+  sha256: 03953216668b6225c66dc062c3f42d6d025da87e2910e94ede65761143ae62bb
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20Power%20Switch/sym-lib-table
+  sha256: dd92b68dae437906e9002f8028f01e2000d3017fc98885826854ab1f612e5302
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/LICENSE
+  sha256: bae5ccc863235f984a52c07d011e48a86c0c12f923be2dedd8624c7abdc22c6c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/README.md
+  sha256: ffb187a7d7dc5cbe2786f945ea9f76643ca3984da5ce86e1b8925489f5565354
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - BulkyMIDI-32 Power Switch/fp-lib-table
+  - BulkyMIDI-32 Power Switch/sym-lib-table
+  footprints: 61
+  symbols: 95
+  sheets: 2
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

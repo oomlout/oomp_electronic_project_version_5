@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/tofergregg/IBM-Wheelwriter-Hack.git
+upstream_commit: 04584c7f348c8331dafaf8f94d2656ac42dfc9a9
+upstream_ref: 04584c7f348c8331dafaf8f94d2656ac42dfc9a9
+upstream_design: hardware/Arduino_NanoShield/Arduino_Nano
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tofergregg/IBM-Wheelwriter-Hack/04584c7f348c8331dafaf8f94d2656ac42dfc9a9/hardware/Arduino_NanoShield/Arduino_Nano.kicad_pcb
+  sha256: 46d842dfcdedbc2d28fd4a3d12dfb7c873f2ca7f90355fbdb92b58039f3fb18a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tofergregg/IBM-Wheelwriter-Hack/04584c7f348c8331dafaf8f94d2656ac42dfc9a9/hardware/Arduino_NanoShield/Arduino_Nano.sch
+  sha256: 30ea0ec825bc6d45717a9728fbcfccf71ff27a353ed2a8d68bf411fd155fb120
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tofergregg/IBM-Wheelwriter-Hack/04584c7f348c8331dafaf8f94d2656ac42dfc9a9/hardware/Arduino_NanoShield/Arduino_Nano.pro
+  sha256: d6c0924b116d23897a1dccbae80ca489854152ec5cb13aae5ad2b9d9abf15039
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tofergregg/IBM-Wheelwriter-Hack/04584c7f348c8331dafaf8f94d2656ac42dfc9a9/hardware/Arduino_NanoShield/Arduino_Nano-cache.lib
+  sha256: a2c59a151f935ce4f05350dea147a0feeb0bea630a634ce72aa42b8c18fdc32b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tofergregg/IBM-Wheelwriter-Hack/04584c7f348c8331dafaf8f94d2656ac42dfc9a9/LICENSE
+  sha256: a68915ca6c95258a32b58ed07726b911ca8be70b485b7865d1e0c07004e74a07
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tofergregg/IBM-Wheelwriter-Hack/04584c7f348c8331dafaf8f94d2656ac42dfc9a9/README.md
+  sha256: 1b2cdaf92691f24fd731e8c0f707cff732fad5327771cba53975fe3930f2f149
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

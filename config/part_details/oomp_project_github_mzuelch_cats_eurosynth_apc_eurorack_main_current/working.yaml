@@ -1,0 +1,462 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: mzuelch
+taxonomy_5: cats_eurosynth
+project_github_user: mzuelch
+project_github_repository: CATs-Eurosynth
+project_github_url: https://github.com/mzuelch/CATs-Eurosynth
+project_git_url: https://github.com/mzuelch/CATs-Eurosynth.git
+project_git_ref: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Modules/Standard Line/Atari Punk Console/Electronics/Main
+project_file_basename: APC Eurorack Main
+project_file_path: Modules/Standard Line/Atari Punk Console/Electronics/Main/APC Eurorack Main
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: apc_eurorack_main
+taxonomy_7: current
+project_board: apc_eurorack_main
+project_board_name: APC Eurorack Main
+project_board_url: https://github.com/mzuelch/CATs-Eurosynth/blob/ee70506817f1fb5fa16a87c3e2a54a6ded8ee441/Modules/Standard%20Line/Atari%20Punk%20Console/Electronics/Main/APC%20Eurorack%20Main.kicad_pcb
+project_legacy_kicad_sources:
+- Modules/Standard Line/Atari Punk Console/Electronics/Main/APC Eurorack Main.pro
+- Modules/Standard Line/Atari Punk Console/Electronics/Main/APC Eurorack Main.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  - upstream/3-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 36700713d298
+  batch: 218
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: ee70506817f1fb5fa16a87c3e2a54a6ded8ee441
+  files:
+    working.kicad_pcb: 6060b134664a06f7a7902b832c79302bd8265605c5ccc92b3d99b11de9d23f6b
+    working.sch: 538b254c20ac6d9a47352b2e50eb27fef64fa771fab33f9190826fbbe7de1eba
+  restriction_flags:
+  - upstream/3-README.md
+  notices: 3
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: cde60c19cdf346dc63690369fed32a747a5bccf498cf3b5e1f0ccbf98f1475a0
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ddaec3c5b5c1b9ff67944938dd6563f73fbc3c3facacef9b2f24278174b4159e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 10nF
+    footprint: Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 10uF/50V
+    footprint: Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 100nF
+    footprint: Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 10uF/50V
+    footprint: Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: 1N5817
+    footprint: Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: 1N5817
+    footprint: Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: 1N5817
+    footprint: Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: L78L05
+    footprint: Package_TO_SOT_THT:TO-92_Inline
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC2
+    value: LM556
+    footprint: Package_DIP:DIP-14_W7.62mm_Socket_LongPads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Power
+    footprint: Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: Out
+    footprint: Connector_Audio_PJSeries:PJ-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: CV2
+    footprint: Connector_Audio_PJSeries:PJ-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: CV1
+    footprint: Connector_Audio_PJSeries:PJ-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1R0
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_quarter_watt_through_hole_1_ohm
+  - reference: R3
+    value: 100k
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_100000_ohm
+    candidate: null
+  - reference: R4
+    value: 2k
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_2000_ohm
+    candidate: null
+  - reference: R7
+    value: 1k
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+    candidate: null
+  - reference: R8
+    value: 1k
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+    candidate: null
+  - reference: R9
+    value: 1k
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+    candidate: null
+  - reference: R10
+    value: 500kB
+    footprint: Potentiometer_THT:Potentiometer_Alps_RK097_Single_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R11
+    value: 500kB
+    footprint: Potentiometer_THT:Potentiometer_Alps_RK097_Single_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+    candidate: null
+  status: ready
+  width: 26.0
+  height: 110.0
+  thickness: 1.6
+  origin:
+  - 0.0
+  - 0.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 26.0
+      - 0.0
+  - - - 0.0
+      - 110.0
+    - - 0.0
+      - 0.0
+  - - - 26.0
+      - 0.0
+    - - 26.0
+      - 110.0
+  - - - 26.0
+      - 110.0
+    - - 0.0
+      - 110.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 21.59
+    y: 31.75
+  - reference: J1
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 19.05
+    y: 31.75
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.59
+    y: 29.21
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 29.21
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.59
+    y: 26.67
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 26.67
+  - reference: J1
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.59
+    y: 24.13
+  - reference: J1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 24.13
+  - reference: J1
+    pin: '9'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 21.59
+    y: 21.59
+  - reference: J1
+    pin: '10'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.05
+    y: 21.59
+  - reference: J1
+    pin: '11'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 21.59
+    y: 19.05
+  - reference: J1
+    pin: '12'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 19.05
+    y: 19.05
+  - reference: J1
+    pin: '13'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 21.59
+    y: 16.51
+  - reference: J1
+    pin: '14'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 19.05
+    y: 16.51
+  - reference: J1
+    pin: '15'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 21.59
+    y: 13.97
+  - reference: J1
+    pin: '16'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 19.05
+    y: 13.97
+  - reference: J4
+    pin: S
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.7
+    y: 100.23
+  - reference: J4
+    pin: T
+    name: Net-(J4-PadT)
+    net: Net-(J4-PadT)
+    description: PCB net, function unverified
+    side: front
+    x: 7.0
+    y: 100.33
+  - reference: J4
+    pin: TN
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 12.8
+    y: 100.33
+  - reference: J5
+    pin: S
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.7
+    y: 88.9
+  - reference: J5
+    pin: T
+    name: Net-(J5-PadT)
+    net: Net-(J5-PadT)
+    description: PCB net, function unverified
+    side: front
+    x: 7.0
+    y: 89.0
+  - reference: J5
+    pin: TN
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 12.8
+    y: 89.0
+  - reference: J6
+    pin: S
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.7
+    y: 76.0
+  - reference: J6
+    pin: T
+    name: Net-(J6-PadT)
+    net: Net-(J6-PadT)
+    description: PCB net, function unverified
+    side: front
+    x: 7.0
+    y: 76.1
+  - reference: J6
+    pin: TN
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 12.8
+    y: 76.1
+# END generated CAD

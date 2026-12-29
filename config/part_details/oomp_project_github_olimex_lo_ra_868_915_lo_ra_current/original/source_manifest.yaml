@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/LoRa-868-915.git
+upstream_commit: 85fb92fd0220317cd7999c5aa88ecb7bd148f785
+upstream_ref: 85fb92fd0220317cd7999c5aa88ecb7bd148f785
+upstream_design: HARDWARE/LoRa-Rev-A/LoRa_RevA
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/LoRa-868-915/85fb92fd0220317cd7999c5aa88ecb7bd148f785/HARDWARE/LoRa-Rev-A/LoRa_RevA.kicad_pcb
+  sha256: b3a5aa597689f07bbbd1e7bb9aad72fc8e0772720cc30aebc3969924c16ad077
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/LoRa-868-915/85fb92fd0220317cd7999c5aa88ecb7bd148f785/HARDWARE/LoRa-Rev-A/LoRa_RevA.sch
+  sha256: 2d5d61abf84fc0cbbc2417d26145b55f164882caad30adc24cc51772d78315d9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/LoRa-868-915/85fb92fd0220317cd7999c5aa88ecb7bd148f785/HARDWARE/LoRa-Rev-A/LoRa_RevA.pro
+  sha256: e17d8596660db4ffedf0e12761e6e2ab5f6089e68a09490d2307ecc2f5b1daa8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/LoRa-868-915/85fb92fd0220317cd7999c5aa88ecb7bd148f785/HARDWARE/LoRa-Rev-A/LoRa_RevA-cache.lib
+  sha256: c2214a2e186b25518e068dd35540bd4e6437caa9239c1abd163f6879c81e4218
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/LoRa-868-915/85fb92fd0220317cd7999c5aa88ecb7bd148f785/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/LoRa-868-915/85fb92fd0220317cd7999c5aa88ecb7bd148f785/README.md
+  sha256: 0cce95bfd234d68c843b1e79143143aa0755ac9557f71138e6a75f55e4a22599
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

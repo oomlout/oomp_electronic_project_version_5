@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/rs485-bricklet.git
+upstream_commit: b8a73a8f74a44a46bb9635ea25bc0497673d727b
+upstream_ref: b8a73a8f74a44a46bb9635ea25bc0497673d727b
+upstream_design: hardware/rs485
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rs485-bricklet/b8a73a8f74a44a46bb9635ea25bc0497673d727b/hardware/rs485.kicad_pcb
+  sha256: 5896e66996323842c760622a0b1f46acc28eba8253d72f7ee1ed441687dd7be2
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rs485-bricklet/b8a73a8f74a44a46bb9635ea25bc0497673d727b/hardware/rs485.sch
+  sha256: cb4deb27cae9f17a5c7ac99369965a3f81fb9e25655dd49d20c40851b7f01648
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rs485-bricklet/b8a73a8f74a44a46bb9635ea25bc0497673d727b/hardware/rs485.pro
+  sha256: 96a3f874e3a841dea4115d67664d09a59c845b9220eb9d5cbcd36b75da690890
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rs485-bricklet/b8a73a8f74a44a46bb9635ea25bc0497673d727b/README.rst
+  sha256: d69e04ca5d504cef9d9b3dae8a5602f2e169cc30c5047f7c1bc12e4c79934bb8
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rs485-bricklet/b8a73a8f74a44a46bb9635ea25bc0497673d727b/hardware/LICENSE.txt
+  sha256: c4ba737de1100b841f241ed53e1d7fcb08ef0260ee283bc561d826f1c416d393
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: d012581c6d81
+  cache_sha256: bc313e02b0930d4a2268edb7415c7ab07cd55d263d05241a466344374609941f
+  evidence_sha256: 62ce91d05702575234376ead08d3638bc497ca8370e02a6eac948291e6e5096f
+  nets: 40
+  connectivity: bca2245b917947cccc2c1c1cd926c41c749b58cabe10a486f45f59f48bb2c104
+  unconnected_fiducials: 4
+legacy_sheet: Eeschema 4

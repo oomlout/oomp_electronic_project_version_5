@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/OLINUXINO.git
+upstream_commit: 85eee9c17ee13af65617d73bdd94de7ec49cfb42
+upstream_ref: 85eee9c17ee13af65617d73bdd94de7ec49cfb42
+upstream_design: HARDWARE/LCDs/LCD-DRIVER/Hardware revision D/LCD-DRIVER_Rev_D
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-DRIVER/Hardware%20revision%20D/LCD-DRIVER_Rev_D.kicad_pcb
+  sha256: 77a424091d89e38d3472e3a389e722d9d4704a179e2fdb56f215453df598ec65
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-DRIVER/Hardware%20revision%20D/LCD-DRIVER_Rev_D.sch
+  sha256: f7efcaddc6fec4eb849de3bf793ad7bf60fe6145f2ba348c684a6ebb04f33bf1
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-DRIVER/Hardware%20revision%20D/LCD-DRIVER_Rev_D.pro
+  sha256: 0c8fa6cd6ea551f86d6653ef324c21563317875cc503c3c55ae2be5da71e08f5
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-DRIVER/Hardware%20revision%20D/LCD-DRIVER_Rev_D-cache.lib
+  sha256: cfc7aa6f5443ac8856b6d4993107f3bf34036bad4bbc82ddb9c6e8b38b79eebf
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-DRIVER/Hardware%20revision%20D/LCD-DRIVER_Rev_D.kicad_pro
+  sha256: 0afd811624c6e039768d94d25fe28e86cd8f0b81c286e220fc1d0336cdf553ce
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-DRIVER/README.md
+  sha256: 1585867866bd1f6a3b8b4c04d0dead1aad62828f1d234f3a67f0c26d6f65528d
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/README.md
+  sha256: 12075e80a710bba6d7a73f186aa0d3d7fa7fabdd2b40e630a01abe3bb129b1e4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

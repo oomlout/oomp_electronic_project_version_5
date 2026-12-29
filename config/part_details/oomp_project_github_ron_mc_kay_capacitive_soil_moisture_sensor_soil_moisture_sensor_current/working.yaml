@@ -1,0 +1,459 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: ron_mc_kay
+taxonomy_5: capacitive_soil_moisture_sensor
+project_github_user: ron_mc_kay
+project_github_repository: capacitive-soil-moisture-sensor
+project_github_url: https://github.com/RonMcKay/capacitive-soil-moisture-sensor
+project_git_url: https://github.com/RonMcKay/capacitive-soil-moisture-sensor.git
+project_git_ref: d252a7cbcbff4727b947b9d368cec6be50aa740a
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: soil-moisture-sensor
+project_file_path: hardware/soil-moisture-sensor
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: soil_moisture_sensor
+taxonomy_7: current
+project_board: soil_moisture_sensor
+project_board_name: soil-moisture-sensor
+project_board_url: https://github.com/RonMcKay/capacitive-soil-moisture-sensor/blob/d252a7cbcbff4727b947b9d368cec6be50aa740a/hardware/soil-moisture-sensor.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - fp-lib-table
+  - sym-lib-table
+  - upstream/1-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: d58a94fc80ec
+  linked_cad: true
+  batch: 17
+hardware_evidence:
+  licence: CERN-OHL-P-2.0
+  scope: Project and CAD title block.
+  source: upstream/1-README.md
+  line: 103
+  evidence: This project is licensed under the CERN-OHL-P v2
+  sha256: c3f7980a6fc6ce7bc55484707d41af723daf9524a5d93fa6d39c82d6928c665b
+  url: https://raw.githubusercontent.com/RonMcKay/capacitive-soil-moisture-sensor/d252a7cbcbff4727b947b9d368cec6be50aa740a/README.md
+  commit: d252a7cbcbff4727b947b9d368cec6be50aa740a
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 22ed5e34173b2555389ae8b0a406949a0aa592e59b311ec8556225fcaf257442
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: d30e14c54b5361c7e90debc239906d8502570a072cc6afb11bbcb118fec2c484
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U2
+    value: NRF24L01_Breakout
+    footprint: local_footprints:NRF24L01-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BT1
+    value: Battery_Cell
+    footprint: MyFootprints:BatteryHolder_Keystone_597_591_2AAA_3V
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: FTDI
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: J1
+    value: AVR ISP
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 510K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_510000_ohm
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: U1
+    value: ATmega328P-AU
+    footprint: Package_QFP:TQFP-32_7x7mm_P0.8mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: C4
+    value: 1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: D1
+    value: D_Schottky
+    footprint: Diode_SMD:D_SOD-323_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_323
+  - reference: Sensor1
+    value: Conn_01x01
+    footprint: MyFootprints:Capacitive_Soil_Moisture_Sensor
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: ATSHA204A
+    footprint: Package_TO_SOT_SMD:SOT-23_Handsoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: Y1
+    value: Resonator
+    footprint: MyFootprints:ceramik_resonator_murata_CSTCE8M00G52-R0
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 220uF
+    footprint: Capacitor_SMD:CP_Elec_6.3x7.7
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: SW_Push
+    footprint: MyFootprints:Button_2P_TS-1088-AR02016
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 185.3
+  height: 23.0
+  thickness: 1.6
+  origin:
+  - 65.3
+  - 102.7
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 23.0
+  - - - 169.5417
+      - 22.3301
+    - - 169.2111
+      - 22.5048
+    - - 168.8684
+      - 22.6544
+    - - 168.5154
+      - 22.7779
+    - - 168.1543
+      - 22.8746
+    - - 167.7869
+      - 22.9442
+    - - 167.4153
+      - 22.986
+    - - 167.0417
+      - 23.0
+  - - - 183.8
+      - 8.9019
+    - - 169.5417
+      - 0.6699
+  - - - 167.0417
+      - 0.0
+    - - 167.4153
+      - 0.014
+    - - 167.7869
+      - 0.0558
+    - - 168.1543
+      - 0.1254
+    - - 168.5154
+      - 0.2221
+    - - 168.8684
+      - 0.3456
+    - - 169.2111
+      - 0.4952
+    - - 169.5417
+      - 0.6699
+  - - - 183.8
+      - 8.9019
+    - - 184.0042
+      - 9.031
+    - - 184.1973
+      - 9.1762
+    - - 184.3782
+      - 9.3364
+    - - 184.5455
+      - 9.5106
+    - - 184.6983
+      - 9.6978
+    - - 184.8356
+      - 9.8966
+    - - 184.9564
+      - 10.1058
+    - - 185.0599
+      - 10.3241
+    - - 185.1456
+      - 10.55
+    - - 185.2128
+      - 10.7821
+    - - 185.2611
+      - 11.0188
+    - - 185.2903
+      - 11.2586
+    - - 185.3
+      - 11.5
+    - - 185.3
+      - 11.5
+    - - 185.2903
+      - 11.7414
+    - - 185.2611
+      - 11.9812
+    - - 185.2128
+      - 12.2179
+    - - 185.1456
+      - 12.45
+    - - 185.0599
+      - 12.6759
+    - - 184.9564
+      - 12.8942
+    - - 184.8356
+      - 13.1034
+    - - 184.6983
+      - 13.3022
+    - - 184.5455
+      - 13.4894
+    - - 184.3782
+      - 13.6636
+    - - 184.1973
+      - 13.8238
+    - - 184.0042
+      - 13.969
+    - - 183.8
+      - 14.0981
+  - - - 169.5417
+      - 22.3301
+    - - 183.8
+      - 14.0981
+  - - - 167.0417
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 23.0
+    - - 167.0417
+      - 23.0
+  holes:
+  - reference: BT1
+    role: locating
+    x: 24.71
+    y: 12.45
+    drill_x: 1.35
+    drill_y: 1.35
+    plating: unplated
+  - reference: BT1
+    role: locating
+    x: 24.71
+    y: 10.55
+    drill_x: 1.35
+    drill_y: 1.35
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 80.3
+    y: 6.1
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 80.3
+    y: 16.9
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 84.54
+    y: 20.4
+    drill_x: 1.152
+    drill_y: 1.152
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 84.51
+    y: 2.06
+    drill_x: 1.152
+    drill_y: 1.152
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 2.3
+    y: 2.06
+    drill_x: 1.152
+    drill_y: 1.152
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.0
+    y: 15.23
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.0
+    y: 12.69
+  - reference: J2
+    pin: '3'
+    name: +BATT
+    net: +BATT
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 10.15
+  - reference: J2
+    pin: '4'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 15.0
+    y: 7.61
+  - reference: J2
+    pin: '5'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 15.0
+    y: 5.07
+  - reference: J2
+    pin: '6'
+    name: Net-(C1-Pad2)
+    net: Net-(C1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 2.53
+  - reference: J1
+    pin: '1'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 19.0
+    y: 15.18
+  - reference: J1
+    pin: '2'
+    name: +BATT
+    net: +BATT
+    description: PCB net, function unverified
+    side: front
+    x: 19.0
+    y: 12.64
+  - reference: J1
+    pin: '3'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 19.0
+    y: 10.1
+  - reference: J1
+    pin: '4'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 19.0
+    y: 7.56
+  - reference: J1
+    pin: '5'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 19.0
+    y: 5.02
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.0
+    y: 2.48
+# END generated CAD

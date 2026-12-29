@@ -1,0 +1,36 @@
+format: kicad
+upstream_repository: https://github.com/oihdesigns/Micro-DMM.git
+upstream_commit: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_ref: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_design: PCBDesigns/DMM_KiCAD_V4_next/DMM_KiCAD_V4_next
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM_KiCAD_V4_next/DMM_KiCAD_V4_next.kicad_pcb
+  sha256: b4fc5b5a753508664290b651583c6c2f7ff12c236c0dad79aee9e599595dd5ff
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM_KiCAD_V4_next/DMM_KiCAD_V4_next.kicad_sch
+  sha256: 256377b7a331c04650763235ccf42d9cd2bf42eda6508986ae703f47805e6589
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM_KiCAD_V4_next/DMM_KiCAD_V4_next.kicad_pro
+  sha256: d51ac153c1b2cc37198dc04821b5eaa537598140c6eac47e252f5dc0568462ee
+- path: XIAOPins.kicad_sch
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM_KiCAD_V4_next/XIAOPins.kicad_sch
+  sha256: f91116f3a283f5b43b28afd9a303726d43cb49cdd66d3b56fbc18838b5e0e23b
+- path: UnoPins.kicad_sch
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM_KiCAD_V4_next/UnoPins.kicad_sch
+  sha256: 4f1dff8d6d532cf1de36287baeba371087721d4fb20cfd8a6bd6a1d00d48ad6a
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM_KiCAD_V4_next/fp-lib-table
+  sha256: 80b8019671f97053ef88ca91e1f90fc3cf671940430bb6819d18e99da46741a6
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/README.md
+  sha256: d58886656a7d4fb1084de13a58763ff02fb3c3bc019c9315276300062c395051
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PCBDesigns/DMM_KiCAD_V4_next/fp-lib-table
+  footprints: 80
+  symbols: 133
+  sheets: 3
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

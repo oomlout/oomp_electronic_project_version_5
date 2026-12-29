@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/LIME2-SHIELD.git
+upstream_commit: cc5fa939232c5851eed8f06755660ba56cc45bde
+upstream_ref: cc5fa939232c5851eed8f06755660ba56cc45bde
+upstream_design: HARDWARE/Lime2-SHIELD-Rev.C/Lime2-SHIELD_RevC
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/LIME2-SHIELD/cc5fa939232c5851eed8f06755660ba56cc45bde/HARDWARE/Lime2-SHIELD-Rev.C/Lime2-SHIELD_RevC.kicad_pcb
+  sha256: 7768d546c91cfca74a5f0903452398bcb592ef8d9f713669c29c9ecb0d38838e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/LIME2-SHIELD/cc5fa939232c5851eed8f06755660ba56cc45bde/HARDWARE/Lime2-SHIELD-Rev.C/Lime2-SHIELD_RevC.sch
+  sha256: a1377b3c21a54bab6811c0822a40ac680d0ab68fb97910dfd0b75d79ed3b1f40
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/LIME2-SHIELD/cc5fa939232c5851eed8f06755660ba56cc45bde/HARDWARE/Lime2-SHIELD-Rev.C/Lime2-SHIELD_RevC.pro
+  sha256: 76622e70ae9e72d240b351629c9a9414dd2c425d98391b3541860534697d7d8a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/LIME2-SHIELD/cc5fa939232c5851eed8f06755660ba56cc45bde/HARDWARE/Lime2-SHIELD-Rev.C/Lime2-SHIELD_RevC-cache.lib
+  sha256: b134636f0b0f674b3ca4465666090c626278f60462a57fa45cce52dc0d6bc9e5
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/LIME2-SHIELD/cc5fa939232c5851eed8f06755660ba56cc45bde/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/LIME2-SHIELD/cc5fa939232c5851eed8f06755660ba56cc45bde/README.md
+  sha256: cafa733d1c40fca495bf64ef769bb7b8fa90f68b64e156e36b1155bdcb55f1c2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

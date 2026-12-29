@@ -1,0 +1,1073 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: motionlayer
+taxonomy_5: canine
+project_github_user: motionlayer
+project_github_repository: CANine
+project_github_url: https://github.com/motionlayer/CANine
+project_git_url: https://github.com/motionlayer/CANine.git
+project_git_ref: 1660b58369300369c738b6b366426ee27c61c57a
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware/Kicad
+project_file_basename: CANine_V1.4
+project_file_path: Hardware/Kicad/CANine_V1.4
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: canine
+taxonomy_7: current
+project_board: canine
+project_board_name: CANine v1.4
+project_board_url: https://github.com/motionlayer/CANine/blob/1660b58369300369c738b6b366426ee27c61c57a/Hardware/Kicad/CANine_V1.4.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  - upstream/3-LICENSE
+  - upstream/4-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 4a58cabe554e
+  linked_cad: true
+  batch: 2
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7e652e32c183dc9fdd436c915fe51ecdbb900694fb88dfc0cf1f418024959baf
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ec3bc4ae249d60ce89c00d38ab786d9e8e6f42f97cb8dea5a6a70cc042609a59
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R6
+    value: 5.1k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_5100_ohm
+    candidate: null
+  - reference: U3
+    value: MCP2551
+    footprint: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: RC0603JR-7W120RL
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Screw_Terminal_01x02
+    footprint: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-4-2.54_1x04_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: PINHD-1X04_2.54-S
+    footprint: CANine_v2:1X04-S
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R5
+    value: 5.1k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_5100_ohm
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C7
+    value: 4.7uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: C5
+    value: 4.7uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: F1
+    value: FUSE_PTC-0805
+    footprint: CANine_v2:PTC0805
+    side: front
+    status: matched
+    oomp_id: electronic_fuse_0805_resettable
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J2
+    value: Conn_01x04_Male
+    footprint: Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: J1
+    value: SPARKFUN-CONNECTORS_USB_C16PIN
+    footprint: Movr:SPARKFUN-CONNECTORS_USB-C-16P
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: D2
+    value: LED
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: JP4
+    value: M03LOCK
+    footprint: CANine_v2:1X03_LOCK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: U2
+    value: AP2202K-3.3TRG1
+    footprint: Package_TO_SOT_SMD:SOT-23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: S1
+    value: 218-2LPSTRF
+    footprint: CANine_v2:2182LPSTRF
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: IC1
+    value: STM32F042C6U6
+    footprint: Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: 1k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  status: ready
+  width: 15.24
+  height: 55.4
+  thickness: 1.6
+  origin:
+  - 140.8811
+  - 71.6
+  outline:
+  - - - 14.3189
+      - 9.3
+    - - 15.24
+      - 9.3
+  - - - 15.24
+      - 44.3
+    - - 15.24
+      - 9.3
+  - - - 14.3189
+      - 9.3
+    - - 14.3189
+      - 9.3
+    - - 14.2281
+      - 9.2962
+    - - 14.1378
+      - 9.285
+    - - 14.0489
+      - 9.2663
+    - - 13.9617
+      - 9.2404
+    - - 13.877
+      - 9.2074
+    - - 13.7954
+      - 9.1674
+    - - 13.7173
+      - 9.1209
+    - - 13.6433
+      - 9.0681
+    - - 13.5739
+      - 9.0093
+    - - 13.5096
+      - 8.945
+    - - 13.4508
+      - 8.8756
+    - - 13.398
+      - 8.8016
+    - - 13.3515
+      - 8.7235
+    - - 13.3115
+      - 8.6419
+    - - 13.2785
+      - 8.5572
+    - - 13.2526
+      - 8.47
+    - - 13.2339
+      - 8.3811
+    - - 13.2227
+      - 8.2908
+    - - 13.2189
+      - 8.2
+    - - 13.2189
+      - 8.2
+    - - 13.2227
+      - 8.1092
+    - - 13.2339
+      - 8.0189
+    - - 13.2526
+      - 7.93
+    - - 13.2785
+      - 7.8428
+    - - 13.3115
+      - 7.7581
+    - - 13.3515
+      - 7.6765
+    - - 13.398
+      - 7.5984
+    - - 13.4508
+      - 7.5244
+    - - 13.5096
+      - 7.455
+    - - 13.5739
+      - 7.3907
+    - - 13.6433
+      - 7.3319
+    - - 13.7173
+      - 7.2791
+    - - 13.7954
+      - 7.2326
+    - - 13.877
+      - 7.1926
+    - - 13.9617
+      - 7.1596
+    - - 14.0489
+      - 7.1337
+    - - 14.1378
+      - 7.115
+    - - 14.2281
+      - 7.1038
+    - - 14.3189
+      - 7.1
+    - - 14.3189
+      - 7.1
+  - - - 0.0
+      - 46.5
+    - - 0.0
+      - 54.765
+  - - - 0.0
+      - 0.635
+    - - 0.0
+      - 0.635
+    - - 0.0022
+      - 0.5826
+    - - 0.0087
+      - 0.5305
+    - - 0.0194
+      - 0.4791
+    - - 0.0344
+      - 0.4288
+    - - 0.0535
+      - 0.3799
+    - - 0.0765
+      - 0.3328
+    - - 0.1034
+      - 0.2877
+    - - 0.1339
+      - 0.245
+    - - 0.1678
+      - 0.2049
+    - - 0.2049
+      - 0.1678
+    - - 0.245
+      - 0.1339
+    - - 0.2877
+      - 0.1034
+    - - 0.3328
+      - 0.0765
+    - - 0.3799
+      - 0.0535
+    - - 0.4288
+      - 0.0344
+    - - 0.4791
+      - 0.0194
+    - - 0.5305
+      - 0.0087
+    - - 0.5826
+      - 0.0022
+    - - 0.635
+      - 0.0
+    - - 0.635
+      - 0.0
+  - - - 14.3189
+      - 44.3
+    - - 15.24
+      - 44.3
+  - - - 14.3189
+      - 46.5
+    - - 15.24
+      - 46.5
+  - - - 0.9189
+      - 7.1
+    - - 0.9189
+      - 7.1
+    - - 1.0097
+      - 7.1038
+    - - 1.1
+      - 7.115
+    - - 1.1889
+      - 7.1337
+    - - 1.2761
+      - 7.1596
+    - - 1.3608
+      - 7.1926
+    - - 1.4424
+      - 7.2326
+    - - 1.5205
+      - 7.2791
+    - - 1.5945
+      - 7.3319
+    - - 1.6639
+      - 7.3907
+    - - 1.7282
+      - 7.455
+    - - 1.787
+      - 7.5244
+    - - 1.8398
+      - 7.5984
+    - - 1.8863
+      - 7.6765
+    - - 1.9263
+      - 7.7581
+    - - 1.9593
+      - 7.8428
+    - - 1.9852
+      - 7.93
+    - - 2.0039
+      - 8.0189
+    - - 2.0151
+      - 8.1092
+    - - 2.0189
+      - 8.2
+    - - 2.0189
+      - 8.2
+    - - 2.0151
+      - 8.2908
+    - - 2.0039
+      - 8.3811
+    - - 1.9852
+      - 8.47
+    - - 1.9593
+      - 8.5572
+    - - 1.9263
+      - 8.6419
+    - - 1.8863
+      - 8.7235
+    - - 1.8398
+      - 8.8016
+    - - 1.787
+      - 8.8756
+    - - 1.7282
+      - 8.945
+    - - 1.6639
+      - 9.0093
+    - - 1.5945
+      - 9.0681
+    - - 1.5205
+      - 9.1209
+    - - 1.4424
+      - 9.1674
+    - - 1.3608
+      - 9.2074
+    - - 1.2761
+      - 9.2404
+    - - 1.1889
+      - 9.2663
+    - - 1.1
+      - 9.285
+    - - 1.0097
+      - 9.2962
+    - - 0.9189
+      - 9.3
+    - - 0.9189
+      - 9.3
+  - - - 15.24
+      - 54.765
+    - - 15.24
+      - 54.765
+    - - 15.2378
+      - 54.8174
+    - - 15.2313
+      - 54.8695
+    - - 15.2206
+      - 54.9209
+    - - 15.2056
+      - 54.9712
+    - - 15.1865
+      - 55.0201
+    - - 15.1635
+      - 55.0672
+    - - 15.1366
+      - 55.1123
+    - - 15.1061
+      - 55.155
+    - - 15.0722
+      - 55.1951
+    - - 15.0351
+      - 55.2322
+    - - 14.995
+      - 55.2661
+    - - 14.9523
+      - 55.2966
+    - - 14.9072
+      - 55.3235
+    - - 14.8601
+      - 55.3465
+    - - 14.8112
+      - 55.3656
+    - - 14.7609
+      - 55.3806
+    - - 14.7095
+      - 55.3913
+    - - 14.6574
+      - 55.3978
+    - - 14.605
+      - 55.4
+    - - 14.605
+      - 55.4
+  - - - 14.3189
+      - 7.1
+    - - 15.24
+      - 7.1
+  - - - 0.9189
+      - 46.5
+    - - 0.0
+      - 46.5
+  - - - 0.9189
+      - 7.1
+    - - 0.0
+      - 7.1
+  - - - 0.9189
+      - 44.3
+    - - 0.0
+      - 44.3
+  - - - 0.0
+      - 44.3
+    - - 0.0
+      - 44.3
+  - - - 0.635
+      - 55.4
+    - - 0.635
+      - 55.4
+    - - 0.5826
+      - 55.3978
+    - - 0.5305
+      - 55.3913
+    - - 0.4791
+      - 55.3806
+    - - 0.4288
+      - 55.3656
+    - - 0.3799
+      - 55.3465
+    - - 0.3328
+      - 55.3235
+    - - 0.2877
+      - 55.2966
+    - - 0.245
+      - 55.2661
+    - - 0.2049
+      - 55.2322
+    - - 0.1678
+      - 55.1951
+    - - 0.1339
+      - 55.155
+    - - 0.1034
+      - 55.1123
+    - - 0.0765
+      - 55.0672
+    - - 0.0535
+      - 55.0201
+    - - 0.0344
+      - 54.9712
+    - - 0.0194
+      - 54.9209
+    - - 0.0087
+      - 54.8695
+    - - 0.0022
+      - 54.8174
+    - - 0.0
+      - 54.765
+    - - 0.0
+      - 54.765
+  - - - 0.9189
+      - 9.3
+    - - 0.0
+      - 9.3
+  - - - 0.0
+      - 0.635
+    - - 0.0
+      - 7.1
+  - - - 14.605
+      - 0.0
+    - - 0.635
+      - 0.0
+  - - - 14.3189
+      - 46.5
+    - - 14.3189
+      - 46.5
+    - - 14.2281
+      - 46.4962
+    - - 14.1378
+      - 46.485
+    - - 14.0489
+      - 46.4663
+    - - 13.9617
+      - 46.4404
+    - - 13.877
+      - 46.4074
+    - - 13.7954
+      - 46.3674
+    - - 13.7173
+      - 46.3209
+    - - 13.6433
+      - 46.2681
+    - - 13.5739
+      - 46.2093
+    - - 13.5096
+      - 46.145
+    - - 13.4508
+      - 46.0756
+    - - 13.398
+      - 46.0016
+    - - 13.3515
+      - 45.9235
+    - - 13.3115
+      - 45.8419
+    - - 13.2785
+      - 45.7572
+    - - 13.2526
+      - 45.67
+    - - 13.2339
+      - 45.5811
+    - - 13.2227
+      - 45.4908
+    - - 13.2189
+      - 45.4
+    - - 13.2189
+      - 45.4
+    - - 13.2227
+      - 45.3092
+    - - 13.2339
+      - 45.2189
+    - - 13.2526
+      - 45.13
+    - - 13.2785
+      - 45.0428
+    - - 13.3115
+      - 44.9581
+    - - 13.3515
+      - 44.8765
+    - - 13.398
+      - 44.7984
+    - - 13.4508
+      - 44.7244
+    - - 13.5096
+      - 44.655
+    - - 13.5739
+      - 44.5907
+    - - 13.6433
+      - 44.5319
+    - - 13.7173
+      - 44.4791
+    - - 13.7954
+      - 44.4326
+    - - 13.877
+      - 44.3926
+    - - 13.9617
+      - 44.3596
+    - - 14.0489
+      - 44.3337
+    - - 14.1378
+      - 44.315
+    - - 14.2281
+      - 44.3038
+    - - 14.3189
+      - 44.3
+    - - 14.3189
+      - 44.3
+  - - - 15.24
+      - 54.765
+    - - 15.24
+      - 46.5
+  - - - 0.9189
+      - 44.3
+    - - 0.9189
+      - 44.3
+    - - 1.0097
+      - 44.3038
+    - - 1.1
+      - 44.315
+    - - 1.1889
+      - 44.3337
+    - - 1.2761
+      - 44.3596
+    - - 1.3608
+      - 44.3926
+    - - 1.4424
+      - 44.4326
+    - - 1.5205
+      - 44.4791
+    - - 1.5945
+      - 44.5319
+    - - 1.6639
+      - 44.5907
+    - - 1.7282
+      - 44.655
+    - - 1.787
+      - 44.7244
+    - - 1.8398
+      - 44.7984
+    - - 1.8863
+      - 44.8765
+    - - 1.9263
+      - 44.9581
+    - - 1.9593
+      - 45.0428
+    - - 1.9852
+      - 45.13
+    - - 2.0039
+      - 45.2189
+    - - 2.0151
+      - 45.3092
+    - - 2.0189
+      - 45.4
+    - - 2.0189
+      - 45.4
+    - - 2.0151
+      - 45.4908
+    - - 2.0039
+      - 45.5811
+    - - 1.9852
+      - 45.67
+    - - 1.9593
+      - 45.7572
+    - - 1.9263
+      - 45.8419
+    - - 1.8863
+      - 45.9235
+    - - 1.8398
+      - 46.0016
+    - - 1.787
+      - 46.0756
+    - - 1.7282
+      - 46.145
+    - - 1.6639
+      - 46.2093
+    - - 1.5945
+      - 46.2681
+    - - 1.5205
+      - 46.3209
+    - - 1.4424
+      - 46.3674
+    - - 1.3608
+      - 46.4074
+    - - 1.2761
+      - 46.4404
+    - - 1.1889
+      - 46.4663
+    - - 1.1
+      - 46.485
+    - - 1.0097
+      - 46.4962
+    - - 0.9189
+      - 46.5
+    - - 0.9189
+      - 46.5
+  - - - 0.0
+      - 9.3
+    - - 0.0
+      - 44.3
+  - - - 14.605
+      - 0.0
+    - - 14.605
+      - 0.0
+    - - 14.6574
+      - 0.0022
+    - - 14.7095
+      - 0.0087
+    - - 14.7609
+      - 0.0194
+    - - 14.8112
+      - 0.0344
+    - - 14.8601
+      - 0.0535
+    - - 14.9072
+      - 0.0765
+    - - 14.9523
+      - 0.1034
+    - - 14.995
+      - 0.1339
+    - - 15.0351
+      - 0.1678
+    - - 15.0722
+      - 0.2049
+    - - 15.1061
+      - 0.245
+    - - 15.1366
+      - 0.2877
+    - - 15.1635
+      - 0.3328
+    - - 15.1865
+      - 0.3799
+    - - 15.2056
+      - 0.4288
+    - - 15.2206
+      - 0.4791
+    - - 15.2313
+      - 0.5305
+    - - 15.2378
+      - 0.5826
+    - - 15.24
+      - 0.635
+    - - 15.24
+      - 0.635
+  - - - 0.635
+      - 55.4
+    - - 14.605
+      - 55.4
+  - - - 15.24
+      - 7.1
+    - - 15.24
+      - 0.635
+  holes:
+  - reference: J1
+    role: locating
+    x: 4.73
+    y: 50.168
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 10.51
+    y: 50.168
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.4189
+    y: 2.2
+  - reference: J3
+    pin: '2'
+    name: /CANL
+    net: /CANL
+    description: PCB net, function unverified
+    side: front
+    x: 8.8789
+    y: 2.2
+  - reference: J3
+    pin: '3'
+    name: /CANH
+    net: /CANH
+    description: PCB net, function unverified
+    side: front
+    x: 6.3389
+    y: 2.2
+  - reference: J3
+    pin: '4'
+    name: VBUS_TERM
+    net: VBUS_TERM
+    description: PCB net, function unverified
+    side: front
+    x: 3.7989
+    y: 2.2
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.6525
+    y: 22.3705
+  - reference: JP1
+    pin: '2'
+    name: /SWDIO
+    net: /SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 13.6525
+    y: 24.9105
+  - reference: JP1
+    pin: '3'
+    name: /SWCLK
+    net: /SWCLK
+    description: PCB net, function unverified
+    side: front
+    x: 13.6525
+    y: 27.4505
+  - reference: JP1
+    pin: '4'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 13.6525
+    y: 29.9905
+  - reference: J2
+    pin: '1'
+    name: VBUS_TERM
+    net: VBUS_TERM
+    description: PCB net, function unverified
+    side: front
+    x: 3.5439
+    y: 16.15
+  - reference: J2
+    pin: '2'
+    name: /CANH
+    net: /CANH
+    description: PCB net, function unverified
+    side: front
+    x: 4.7939
+    y: 16.15
+  - reference: J2
+    pin: '3'
+    name: /CANL
+    net: /CANL
+    description: PCB net, function unverified
+    side: front
+    x: 6.0439
+    y: 16.15
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.2939
+    y: 16.15
+  - reference: J2
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.6939
+    y: 12.8
+  - reference: J2
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 9.1439
+    y: 12.8
+  - reference: J1
+    pin: A5
+    name: Net-(J1-CC1)
+    net: Net-(J1-CC1)
+    description: PCB net, function unverified
+    side: front
+    x: 6.37
+    y: 48.723
+  - reference: J1
+    pin: A6
+    name: /D+
+    net: /D+
+    description: PCB net, function unverified
+    side: front
+    x: 7.37
+    y: 48.723
+  - reference: J1
+    pin: A7
+    name: /D-
+    net: /D-
+    description: PCB net, function unverified
+    side: front
+    x: 7.87
+    y: 48.723
+  - reference: J1
+    pin: A8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.87
+    y: 48.723
+  - reference: J1
+    pin: B5
+    name: Net-(J1-CC2)
+    net: Net-(J1-CC2)
+    description: PCB net, function unverified
+    side: front
+    x: 9.37
+    y: 48.723
+  - reference: J1
+    pin: B6
+    name: /D+
+    net: /D+
+    description: PCB net, function unverified
+    side: front
+    x: 8.37
+    y: 48.723
+  - reference: J1
+    pin: B7
+    name: /D-
+    net: /D-
+    description: PCB net, function unverified
+    side: front
+    x: 6.87
+    y: 48.723
+  - reference: J1
+    pin: B8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.87
+    y: 48.723
+  - reference: J1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.395
+    y: 48.723
+  - reference: J1
+    pin: GND2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.845
+    y: 48.723
+  - reference: J1
+    pin: VBUS1
+    name: /VBUS_USB
+    net: /VBUS_USB
+    description: PCB net, function unverified
+    side: front
+    x: 5.17
+    y: 48.723
+  - reference: J1
+    pin: VBUS2
+    name: /VBUS_USB
+    net: /VBUS_USB
+    description: PCB net, function unverified
+    side: front
+    x: 10.07
+    y: 48.723
+  - reference: JP4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.3663
+    y: 18.6875
+  - reference: JP4
+    pin: '2'
+    name: /CANL
+    net: /CANL
+    description: PCB net, function unverified
+    side: front
+    x: 6.8263
+    y: 18.4335
+  - reference: JP4
+    pin: '3'
+    name: /CANH
+    net: /CANH
+    description: PCB net, function unverified
+    side: front
+    x: 4.2863
+    y: 18.6875
+# END generated CAD

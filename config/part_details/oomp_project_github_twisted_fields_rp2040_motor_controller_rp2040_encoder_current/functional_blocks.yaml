@@ -1,0 +1,87 @@
+title: rp2040_encoder
+family: input_encoder
+pattern:
+- board_pattern
+- input
+- encoder
+note: Proposed from the project description and CAD evidence including MT6701. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - analog/diode
+  - Diode
+  - - D1
+  - 6v
+- - analog/resistor
+  - Resistor
+  - - R1
+  - 100R
+- - analog/resistor
+  - Resistor
+  - - R2
+  - 100R
+- - analog/resistor
+  - Resistor
+  - - R3
+  - 100R
+- - connector/header
+  - Header
+  - - J1
+  - Conn_01x02
+- - connector/header
+  - Header
+  - - J2
+  - Conn_01x06
+- - power_supply/bypass
+  - Bypass · +3V3
+  - - C6
+    - C5
+  - 2 positions share +3V3 and GND. Both the sheet and copper agree on the grouping.
+- - unresolved/device
+  - Device
+  - - U5
+  - MT6701
+- - unresolved/device
+  - Device
+  - - TH1
+  - Thermistor 10k
+edges:
+- - 4
+  - 5
+  - /TH1_SENSE
+  - /TH1_SENSE
+- - 4
+  - 8
+  - /TH1_SENSE
+  - /TH1_SENSE
+- - 3
+  - 5
+  - Net-(J2-Pin_2)
+  - Net-(J2-Pin_2)
+- - 1
+  - 5
+  - Net-(J2-Pin_3)
+  - Net-(J2-Pin_3)
+- - 2
+  - 5
+  - Net-(J2-Pin_4)
+  - Net-(J2-Pin_4)
+- - 1
+  - 7
+  - SPI0CS/B
+  - SPI0CS/B
+- - 3
+  - 7
+  - SPI0RX/A
+  - SPI0RX/A
+- - 2
+  - 7
+  - SPI0SCK/C
+  - SPI0SCK/C
+nested: {}
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 9335d8112a67
+  pattern_signal: MT6701
+  parallel_groups: 1
