@@ -5,13 +5,13 @@
 
 Limits current flowing through an LED.
 
-**836 distinct boards** · component_role_indicator_current_limiting_resistor · [Data](working.yaml) · [AI notes](README_AI.md)
+**857 distinct boards** · component_role_indicator_current_limiting_resistor · [Data](working.yaml) · [AI notes](README_AI.md)
 
 [![LED current-limiting resistor](summary.svg)](summary.svg)
 
 Show that the LED current flows through this resistor. Exclude a bias resistor on the driver input.
 
-## [Browse all 836 examples](example/README.md)
+## [Browse all 857 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|

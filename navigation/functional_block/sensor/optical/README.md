@@ -5,12 +5,13 @@
 
 [Part record](../../../../parts/functional_block_sensor_optical/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 4](../../../../parts/functional_block_sensor_optical/example/README.md)
+## [Examples · 5](../../../../parts/functional_block_sensor_optical/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_sensor_optical/example/example_0001/README.md) · Adafruit LTR 329 · B7
 - [example_0002](../../../../parts/functional_block_sensor_optical/example/example_0002/README.md) · Spark Fun APDS 9960 RGB and Gesture Sensor · B12
 - [example_0003](../../../../parts/functional_block_sensor_optical/example/example_0003/README.md) · Spark Fun APDS 9960 RGB and Gesture Sensor 2 · B12
 - [example_0004](../../../../parts/functional_block_sensor_optical/example/example_0004/README.md) · Digital Sandbox · B13
+- [example_0008](../../../../parts/functional_block_sensor_optical/example/example_0008/README.md) · CO2-Ampel-Pro_v12 · B9
 
 ## More specific functions
 
@@ -27,6 +28,7 @@
 - [As7341](as7341/README.md)
 - [As7343](as7343/README.md)
 - [Bh1750](bh1750/README.md)
+- [Encoder](encoder/README.md)
 - [Ga1a1s202wp](ga1a1s202wp/README.md)
 - [Infrared](infrared/README.md)
 - [Infrared receiver](infrared_receiver/README.md)

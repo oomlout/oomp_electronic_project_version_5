@@ -1,0 +1,47 @@
+title: vectrex-led
+family: lighting_rgb
+pattern:
+- board_pattern
+- lighting
+- rgb
+note: A three-position DIP switch independently selects the LED colour channels.
+check: The mounting pads carry opposite rails. Verify the hardware will keep them isolated.
+nodes:
+- - indicator/led/rgb
+  - RGB LED
+  - - D1
+    - R1
+    - R2
+    - R3
+  - The common supply connects to +5V with a separate resistor on each colour branch.
+- - input/switch
+  - Colour switches
+  - - SW1
+  - Three DIP switch positions connect the individual LED branches to ground.
+- - connector/power
+  - Mounts and test pads
+  - - H1
+    - H2
+    - TP1
+    - TP2
+  - H1 and TP1 connect to +5V. H2 and TP2 connect to ground.
+edges:
+- - 0
+  - 1
+  - Colours
+  - Net-(R1-Pad2)
+  - Net-(R2-Pad2)
+  - Net-(R3-Pad2)
+- - 0
+  - 2
+  - Power
+  - +5V
+nested:
+  B1:
+  - module: current_limit
+    label: Colour resistors
+    refs:
+    - R1
+    - R2
+    - R3
+    note: Two branches use 220 Ω and the third uses 150 Ω.

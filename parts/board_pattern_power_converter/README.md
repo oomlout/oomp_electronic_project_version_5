@@ -4,7 +4,7 @@
 [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md)
 
 <!-- square:start -->
-[39 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power/converter/README.md) · [AI notes](README_AI.md)
+[43 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/power/converter/README.md) · [AI notes](README_AI.md)
 
 [<img src="pattern.svg" width="390" alt="Converter observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_tps62827_pcb_tps62827_3_3_v_buck_converter_current/oomp_normalized/presentation/module_square.svg" width="390" alt="35ae98 board example">](example/example_0001/README.md)
 
@@ -16,9 +16,9 @@
 - [Buck](../../navigation/board_pattern/power/converter/buck/README.md) · 10
 - [Buck boost](../../navigation/board_pattern/power/converter/buck_boost/README.md) · 2
 - [Led driver](../../navigation/board_pattern/power/converter/led_driver/README.md) · 2
-- [Linear](../../navigation/board_pattern/power/converter/linear/README.md) · 3
+- [Linear](../../navigation/board_pattern/power/converter/linear/README.md) · 5
 - [Split rail](../../navigation/board_pattern/power/converter/split_rail/README.md) · 1
-- [USB pd](../../navigation/board_pattern/power/converter/usb_pd/README.md) · 3
+- [USB pd](../../navigation/board_pattern/power/converter/usb_pd/README.md) · 5
 
 ## What the boards share
 

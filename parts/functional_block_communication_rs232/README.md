@@ -10,6 +10,7 @@
 ## More specific functions
 
 - [Max232](../functional_block_communication_rs232_max232/README.md)
+- [Max3232](../functional_block_communication_rs232_max3232/README.md)
 - [Max3243](../functional_block_communication_rs232_max3243/README.md)
 - [Transceiver](../functional_block_communication_rs232_transceiver/README.md)
 - [Transistor pair](../functional_block_communication_rs232_transistor_pair/README.md)

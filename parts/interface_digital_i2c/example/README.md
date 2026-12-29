@@ -5,7 +5,7 @@
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-Open an example to see why the board appears here. 1,030 boards, one example per board.
+Open an example to see why the board appears here. 1,046 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -513,13 +513,17 @@ Open an example to see why the board appears here. 1,030 boards, one example per
 | [example_0902](example_0902/README.md) | [BLM Badge · e2dc2f](example_0902/README.md) | CONN1, IC3, R9 |
 | [example_0019](example_0019/README.md) | [Block Template · 049b61](example_0019/README.md) | J1, J2 |
 | [example_0513](example_0513/README.md) | [BMP085 Breakout · 7e9199](example_0513/README.md) | JP1, U1 |
+| [example_1044](example_1044/README.md) | [BMP280-Breakout_v10 · 8d51b3](example_1044/README.md) | IC2, J2, T3 |
 | [example_0307](example_0307/README.md) | [BMP388 Breakout · 4b1a72](example_0307/README.md) | JP1, JP3, K2, U2 |
+| [example_1034](example_1034/README.md) | [Bus Pirate multi-bus adapter 1 REV1 · 44a93f](example_1034/README.md) | J1, J10, J11, J12, J2, J3, J4 … |
+| [example_1043](example_1043/README.md) | [CAM-M8Q-Breakout_v10 · 266fb4](example_1043/README.md) | GPS0, J1 |
 | [example_0164](example_0164/README.md) | [CAP1203 · 25b6d0](example_0164/README.md) | J1, J2, J4, U2 |
 | [example_0324](example_0324/README.md) | [Capacitive Soil Moisture Sensor CY8CMBR3102 · 4dc7a7](example_0324/README.md) | J1, J2, U1 |
 | [example_0859](example_0859/README.md) | [CC3000 Wi Fi Shield · d93c28](example_0859/README.md) | JP3, U2 |
 | [example_0187](example_0187/README.md) | [CCS811 · 2b98c6](example_0187/README.md) | JP3, Q3, R1, U3 |
 | [example_0173](example_0173/README.md) | [CCS811 Breakout · 27af3f](example_0173/README.md) | JP1, JP2, K2, U1 |
 | [example_0891](example_0891/README.md) | [Circuit Playground Tri color E Ink Gizmo · e11881](example_0891/README.md) | EINK2 |
+| [example_1045](example_1045/README.md) | [CO2-Ampel-Pro_v12 · b15559](example_1045/README.md) | IC1, IC3A0, IC3B0, IC4, IC7A0, IC7B0, J4 |
 | [example_0527](example_0527/README.md) | [Console Block · 82a277](example_0527/README.md) | E1, U$3 |
 | [example_0386](example_0386/README.md) | [cryptocape · 5ced6c](example_0386/README.md) | AES1, ECC1, JP7, RTC1, SHA1, TPM1, U$2 … |
 | [example_0497](example_0497/README.md) | [cryptoshield · 7a87b0](example_0497/README.md) | JP3, U4, U5, U6, U7, U8, U9 |
@@ -559,6 +563,7 @@ Open an example to see why the board appears here. 1,030 boards, one example per
 | [example_0365](example_0365/README.md) | [Hall Effect Analog Output qwiic · 57dea1](example_0365/README.md) | K1, K3, U2 |
 | [example_0373](example_0373/README.md) | [Hall Effect Digital Output easyC · 5a36e3](example_0373/README.md) | K1, K3, U2 |
 | [example_0144](example_0144/README.md) | [Hall Effect Digital Output qwiic · 206ba1](example_0144/README.md) | K1, K3, U2 |
+| [example_1046](example_1046/README.md) | [HDMI-Display_v11 · dce910](example_1046/README.md) | HDMI0, IC2, IC4, RPI0, T6 |
 | [example_0196](example_0196/README.md) | [HIH6130 Breakout · 2db3b8](example_0196/README.md) | JP1, U1 |
 | [example_0048](example_0048/README.md) | [HX711 Load Cell easyC · 0b3ba5](example_0048/README.md) | K3, K5, U2 |
 | [example_0180](example_0180/README.md) | [HX711 Load Cell qwiic · 29ad9a](example_0180/README.md) | K3, K5, U2 |
@@ -573,6 +578,7 @@ Open an example to see why the board appears here. 1,030 boards, one example per
 | [example_0455](example_0455/README.md) | [Itsy Bitsy Keybow 04 · 71320b](example_0455/README.md) | JP6, RPI1 |
 | [example_0225](example_0225/README.md) | [Jed Parsons LIS3DH · 3530cc](example_0225/README.md) | J1, LIS3DH |
 | [example_0848](example_0848/README.md) | [Joypad Feather Wing · d4d705](example_0848/README.md) | IC1, MS1 |
+| [example_1041](example_1041/README.md) | [KitTen · 18e808](example_1041/README.md) | H2, H4, IC1 |
 | [example_0657](example_0657/README.md) | [L86-M33 GNSS easyC · a40f06](example_0657/README.md) | K5, K7, U5 |
 | [example_0834](example_0834/README.md) | [Large Digit Shield · ce27df](example_0834/README.md) | J1, JP1 |
 | [example_0500](example_0500/README.md) | [Lily Pad MP3a · 7b2a26](example_0500/README.md) | U1, U6 |
@@ -616,6 +622,7 @@ Open an example to see why the board appears here. 1,030 boards, one example per
 | [example_0367](example_0367/README.md) | [Micro Mod Weather Carrier · 58bfda](example_0367/README.md) | J14, J15, J3, U1, U2 |
 | [example_0827](example_0827/README.md) | [Micro SD Block · cc993e](example_0827/README.md) | U2, U3 |
 | [example_0540](example_0540/README.md) | [micro SD Shield · 85d77b](example_0540/README.md) | JP5, U2 |
+| [example_1040](example_1040/README.md) | [mini-motor-controller · 8e0110](example_1040/README.md) | J1, U2 |
 | [example_0090](example_0090/README.md) | [MM Mikro BUS Carrier · 1452b7](example_0090/README.md) | J15, J2, J5, J7 |
 | [example_0217](example_0217/README.md) | [MM Qwiic Carrier Double · 336e10](example_0217/README.md) | J15, J2, J5 |
 | [example_0132](example_0132/README.md) | [MM Qwiic Carrier Single · 1ca519](example_0132/README.md) | J15, J2, J5 |
@@ -672,9 +679,12 @@ Open an example to see why the board appears here. 1,030 boards, one example per
 | [example_0919](example_0919/README.md) | [pico dev · e556e4](example_0919/README.md) | J22, J23, J5, J6, J7, U1, U2 |
 | [example_0739](example_0739/README.md) | [pico hub75 · b5f219](example_0739/README.md) | J9, U1 |
 | [example_0058](example_0058/README.md) | [picodvi · 0d6455](example_0058/README.md) | J5, U1 |
+| [example_1037](example_1037/README.md) | [PiicoDev MMC5603 · 60647e](example_1037/README.md) | J1, J2, J3 |
+| [example_1039](example_1039/README.md) | [PiOled · 8981b5](example_1039/README.md) | J1, J3 |
 | [example_0056](example_0056/README.md) | [Pioneer Kit Shield · 0cf8dd](example_0056/README.md) | J2, JP5, U2, U4 |
 | [example_0795](example_0795/README.md) | [PIR Movement Sensor easyC · c34e50](example_0795/README.md) | K1, K3, U3 |
 | [example_0109](example_0109/README.md) | [PIR Movement Sensor qwiic · 177d20](example_0109/README.md) | K1, K3, U3 |
+| [example_1032](example_1032/README.md) | [PoE to USB-C PD adapter · 2579e6](example_1032/README.md) | U3 |
 | [example_0067](example_0067/README.md) | [PWM Block · 0fade8](example_0067/README.md) | U1, U2, U3, U4 |
 | [example_0774](example_0774/README.md) | [PWMServo Featherwing · bdef94](example_0774/README.md) | JP4, MS1, R2, U1 |
 | [example_0566](example_0566/README.md) | [Qduino Mini · 8cdc26](example_0566/README.md) | JP4, U1, U3 |
@@ -741,6 +751,9 @@ Open an example to see why the board appears here. 1,030 boards, one example per
 | [example_0487](example_0487/README.md) | [Qwiic Twist · 787475](example_0487/README.md) | J2, J3, J4, J7, JP9, U4 |
 | [example_0368](example_0368/README.md) | [Qwiic UV Sensor VEML6075 · 58e346](example_0368/README.md) | J2, J3, J4, U1 |
 | [example_0035](example_0035/README.md) | [Raspi Robot Board · 089c8d](example_0035/README.md) | JP7, JP9 |
+| [example_1035](example_1035/README.md) | [reCamera B101 v1.2 · 4ee5db](example_1035/README.md) | J1 |
+| [example_1031](example_1031/README.md) | [reCamera S101 OV5647 v1.1 · 0151a1](example_1031/README.md) | J1, J2 |
+| [example_1036](example_1036/README.md) | [reCamera S401 GC2053 · 5abe94](example_1036/README.md) | J1, J2 |
 | [example_0176](example_0176/README.md) | [Red Board · 28b546](example_0176/README.md) | JP13, JP2, U4 |
 | [example_0954](example_0954/README.md) | [Red Board · ef4e7d](example_0954/README.md) | JP13, JP2, U4 |
 | [example_0469](example_0469/README.md) | [Red Board Artemis · 738ab1](example_0469/README.md) | J4, JP12, JP2, U1 |
@@ -759,6 +772,7 @@ Open an example to see why the board appears here. 1,030 boards, one example per
 | [example_0089](example_0089/README.md) | [Rotary Encoder easyC · 13f1cb](example_0089/README.md) | K1, K3, U2 |
 | [example_0661](example_0661/README.md) | [RP2040 Mikro BUS · a476ca](example_0661/README.md) | J3, J8, J9, U2, U5 |
 | [example_0175](example_0175/README.md) | [RP2040 Thing Plus · 27c9b5](example_0175/README.md) | J3, J8, U2, U5 |
+| [example_1042](example_1042/README.md) | [RPi-Display_Bplus_v10 · 1c2138](example_1042/README.md) | GPIO0, RPI0 |
 | [example_0018](example_0018/README.md) | [RTC Module · 041ec4](example_0018/README.md) | J1, J2, J3, U2 |
 | [example_0261](example_0261/README.md) | [RTC Module · 3ed2eb](example_0261/README.md) | JP1, U1 |
 | [example_0602](example_0602/README.md) | [SAMD21 Pro RF · 94df72](example_0602/README.md) | J2, U4 |
@@ -1009,6 +1023,7 @@ Open an example to see why the board appears here. 1,030 boards, one example per
 | [example_0837](example_0837/README.md) | [Spectacle Motion Board · cfd3a9](example_0837/README.md) | D4, J10, J4, U1 |
 | [example_0346](example_0346/README.md) | [SPIShortcut · 530b6d](example_0346/README.md) | IC2, JP1 |
 | [example_0136](example_0136/README.md) | [Stereo Audio Codec Breakout WM8960 · 1e04fb](example_0136/README.md) | J1, J4, U4 |
+| [example_1038](example_1038/README.md) | [stm32_board · 7ba59d](example_1038/README.md) | J4, U2 |
 | [example_0302](example_0302/README.md) | [Teensy 3 1 XBee Adapter · 499383](example_0302/README.md) | JP1, JP7 |
 | [example_0856](example_0856/README.md) | [The Flying Jalapeno · d8718e](example_0856/README.md) | JP4, U5 |
 | [example_0029](example_0029/README.md) | [Thing Plus ESP32 C6 · 073941](example_0029/README.md) | J1, J4, U1, U4 |
@@ -1029,6 +1044,7 @@ Open an example to see why the board appears here. 1,030 boards, one example per
 | [example_1000](example_1000/README.md) | [UDB5 · f9d0af](example_1000/README.md) | JP11, U1, U8 |
 | [example_0012](example_0012/README.md) | [Ultrasonic Sensor easyC · 03080f](example_0012/README.md) | K2, K4, U1 |
 | [example_1028](example_1028/README.md) | [Ultrasonic Sensor qwiic · ff2e08](example_1028/README.md) | K2, K4, U1 |
+| [example_1033](example_1033/README.md) | [USB-C Power Delivery Adapter · 34464a](example_1033/README.md) | J2, U1, U6 |
 | [example_0606](example_0606/README.md) | [VCNL4000 · 95a41b](example_0606/README.md) | JP1, U1 |
 | [example_0138](example_0138/README.md) | [VCNL4010 · 1edd22](example_0138/README.md) | JP2, U1 |
 | [example_0298](example_0298/README.md) | [weather bit · 489b92](example_0298/README.md) | J8, J9, U1, U2 |

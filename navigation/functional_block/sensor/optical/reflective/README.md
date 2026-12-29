@@ -5,6 +5,10 @@
 
 [Part record](../../../../../parts/functional_block_sensor_optical_reflective/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
+## [Examples · 1](../../../../../parts/functional_block_sensor_optical_reflective/example/README.md)
+
+- [example_0001](../../../../../parts/functional_block_sensor_optical_reflective/example/example_0001/README.md) · sensors · B2
+
 ## More specific functions
 
 - [Qre1113](qre1113/README.md)

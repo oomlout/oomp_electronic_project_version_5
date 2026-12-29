@@ -5,7 +5,7 @@
 
 A bypass capacitor sits between a rail and its return. It stores charge locally and cannot generate a supply voltage.
 
-**1,469 designs** · 3,637 uses · [Browse numbered examples](example/README.md)
+**1,470 designs** · 3,638 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 
@@ -21,7 +21,7 @@ A bypass capacitor sits between a rail and its return. It stores charge locally 
 - [example_0004](example/example_0004/README.md) · Adafruit Neo Pixel 8 Stick · B5
 - [example_0005](example/example_0005/README.md) · Adafruit RP2040 CAN Bus Feather · B46
 
-[All 1,469 examples](example/README.md)
+[All 1,470 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

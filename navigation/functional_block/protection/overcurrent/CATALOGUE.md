@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_protection_overcurrent/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 87](../../../../parts/functional_block_protection_overcurrent/example/README.md)
+## [Examples · 88](../../../../parts/functional_block_protection_overcurrent/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_protection_overcurrent/example/example_0001/README.md) · USB Boarduino 2.0 · B20
 - [example_0002](../../../../parts/functional_block_protection_overcurrent/example/example_0002/README.md) · ch55x Reboot Tool · B23

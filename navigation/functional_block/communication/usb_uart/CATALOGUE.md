@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_communication_usb_uart/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 6](../../../../parts/functional_block_communication_usb_uart/example/README.md)
+## [Examples · 8](../../../../parts/functional_block_communication_usb_uart/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_communication_usb_uart/example/example_0001/README.md) · Adafruit Itsy Bitsy ESP32 · B11
 - [example_0002](../../../../parts/functional_block_communication_usb_uart/example/example_0002/README.md) · Adafruit CH9102 F · B8

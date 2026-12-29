@@ -1,0 +1,72 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "00217a36d5ff70eacb9eacb492f62061082385e2c9fbe1d0c7c89112146da342",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-tder_sgg\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "1b94aa6fa4643983516201cb6a3ba1d335f372ce9be62def1844c1135999dfde",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-tder_sgg\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "3de357a777b0d25164c07b36c936cf046b657d3d215224bcc70b9ffe02fd4735",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-tder_sgg\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "bc64b6f492f8b07be89a91f17eb6ddb2c5d4034415023f85b87925a0347477bd",
+    "working.kicad_sch": "1a2057b47916e9e1088119243afbab4667e06e4b296fab01f79394f1e38c5e98",
+    "working.kicad_pro": "3de357a777b0d25164c07b36c936cf046b657d3d215224bcc70b9ffe02fd4735",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 2,
+    "symbols_converted": 0,
+    "symbols_skipped": 2
+  },
+  "footprints": [
+    {
+      "reference": "J1",
+      "source": "Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J2",
+      "source": "dp_connector:wago_kf141v_2.54",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "Connector_Generic:Conn_01x10",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "Connector_Generic:Conn_01x10",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 2,
+    "netlist_nets": 10,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

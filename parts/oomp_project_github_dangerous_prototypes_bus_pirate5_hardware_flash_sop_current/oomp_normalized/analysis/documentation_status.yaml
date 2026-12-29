@@ -1,0 +1,99 @@
+id: oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current
+title: SOP flash 1 REV3
+manufacturer: dangerous_prototypes
+revision: current
+function:
+- protocol_tool
+function_source: inferred
+complexity: simple
+interface: []
+form_factor: []
+block_part_id:
+- functional_block_configuration_switch
+- functional_block_connector_header_gpio
+- functional_block_connector_test_socket_sop
+- functional_block_indicator_status_power
+functional_blocks: available
+width: 39.5
+height: 42.0
+components: 10
+pins: 56
+layers: 2
+tracks: 168
+vias: 49
+sheet_count: 1
+net_count: 17
+plots:
+- F.Cu
+- B.Cu
+- B.Paste
+- F.Paste
+- B.Silkscreen
+- F.Silkscreen
+- B.Mask
+- F.Mask
+- Edge.Cuts
+- B.CrtYd
+- F.CrtYd
+- B.Fab
+- F.Fab
+schematic_scope: project
+source_hashes_match: true
+source_files: 4
+pcb_hashes_agree: true
+interface_nets: {}
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/working.yaml
+    - config/part_details/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/original/source_manifest.yaml
+    - parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/working.yaml
+    - parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
+  explanation:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
+  illustrations:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/oomp_normalized/presentation/previews/board.webp
+    - parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_flash_sop_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Assess pad and net evidence for an identification guide after the pilot.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  sheet_annotations: pending
+  outline_overlay: pending
+orientation:
+- Near square bounds
+connector_standard:
+- connector_standard_expansion_bus_pirate
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+board_pattern:
+- board_pattern_programming_adapter

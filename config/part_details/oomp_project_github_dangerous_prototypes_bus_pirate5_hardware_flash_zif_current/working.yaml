@@ -1,0 +1,633 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: dangerous_prototypes
+taxonomy_5: bus_pirate5_hardware
+project_github_user: dangerous_prototypes
+project_github_repository: BusPirate5-hardware
+project_github_url: https://github.com/DangerousPrototypes/BusPirate5-hardware
+project_git_url: https://github.com/DangerousPrototypes/BusPirate5-hardware.git
+project_git_ref: acb9cd667ce608e7eb560a663938787343b424c4
+project_sparse_checkout: true
+project_version: current
+project_file_folder: adapter-flash-dip-1REV3
+project_file_basename: flash-zif-rev3
+project_file_path: adapter-flash-dip-1REV3/flash-zif-rev3
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: flash_zif
+taxonomy_7: current
+project_board: flash_zif
+project_board_name: DIP flash ZIF 1 REV3
+project_board_url: https://github.com/DangerousPrototypes/BusPirate5-hardware/blob/acb9cd667ce608e7eb560a663938787343b424c4/adapter-flash-dip-1REV3/flash-zif-rev3.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - upstream/1-LICENSE.TXT
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: c323bca8722d
+  linked_cad: true
+  batch: 2
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 40d6f67c1487e3c2b2fa7d20325fea3eac67a885f03a2a40623ab245f5d205b8
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1bdd9517a77f77533967d0407aa4c2e53a382e5287816bf02b3cc8878f3df7c0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: SW1
+    value: SW_SPDT
+    footprint: Button_Switch_SMD:SW_SPDT_PCM12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: ZIF SOCKET
+    footprint: Socket:DIP_Socket-16_W4.3_W5.08_W7.62_W10.16_W10.9_3M_216-3340-00-0602J
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x10
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: J2
+    value: Conn_01x10
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: SW2
+    value: SW_SPDT
+    footprint: Button_Switch_SMD:SW_SPDT_PCM12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 2K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2000_ohm
+    candidate: null
+  status: ready
+  width: 31.25
+  height: 42.0
+  thickness: 1.6
+  origin:
+  - 137.0
+  - 66.0
+  outline:
+  - - - 1.0
+      - 0.0
+    - - 30.25
+      - 0.0
+  - - - 1.0
+      - 42.0
+    - - 30.25
+      - 42.0
+  - - - 31.25
+      - 41.0
+    - - 31.25
+      - 1.0
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 41.0
+  - - - 31.25
+      - 41.0
+    - - 31.25
+      - 41.0
+    - - 31.2466
+      - 41.0826
+    - - 31.2364
+      - 41.1646
+    - - 31.2194
+      - 41.2455
+    - - 31.1958
+      - 41.3247
+    - - 31.1658
+      - 41.4017
+    - - 31.1295
+      - 41.4759
+    - - 31.0872
+      - 41.5469
+    - - 31.0391
+      - 41.6142
+    - - 30.9857
+      - 41.6773
+    - - 30.9273
+      - 41.7357
+    - - 30.8642
+      - 41.7891
+    - - 30.7969
+      - 41.8372
+    - - 30.7259
+      - 41.8795
+    - - 30.6517
+      - 41.9158
+    - - 30.5747
+      - 41.9458
+    - - 30.4955
+      - 41.9694
+    - - 30.4146
+      - 41.9864
+    - - 30.3326
+      - 41.9966
+    - - 30.25
+      - 42.0
+    - - 30.25
+      - 42.0
+  - - - 30.25
+      - 0.0
+    - - 30.25
+      - 0.0
+    - - 30.3326
+      - 0.0034
+    - - 30.4146
+      - 0.0136
+    - - 30.4955
+      - 0.0306
+    - - 30.5747
+      - 0.0542
+    - - 30.6517
+      - 0.0842
+    - - 30.7259
+      - 0.1205
+    - - 30.7969
+      - 0.1628
+    - - 30.8642
+      - 0.2109
+    - - 30.9273
+      - 0.2643
+    - - 30.9857
+      - 0.3227
+    - - 31.0391
+      - 0.3858
+    - - 31.0872
+      - 0.4531
+    - - 31.1295
+      - 0.5241
+    - - 31.1658
+      - 0.5983
+    - - 31.1958
+      - 0.6753
+    - - 31.2194
+      - 0.7545
+    - - 31.2364
+      - 0.8354
+    - - 31.2466
+      - 0.9174
+    - - 31.25
+      - 1.0
+    - - 31.25
+      - 1.0
+  - - - 1.0
+      - 42.0
+    - - 1.0
+      - 42.0
+    - - 0.9174
+      - 41.9966
+    - - 0.8354
+      - 41.9864
+    - - 0.7545
+      - 41.9694
+    - - 0.6753
+      - 41.9458
+    - - 0.5983
+      - 41.9158
+    - - 0.5241
+      - 41.8795
+    - - 0.4531
+      - 41.8372
+    - - 0.3858
+      - 41.7891
+    - - 0.3227
+      - 41.7357
+    - - 0.2643
+      - 41.6773
+    - - 0.2109
+      - 41.6142
+    - - 0.1628
+      - 41.5469
+    - - 0.1205
+      - 41.4759
+    - - 0.0842
+      - 41.4017
+    - - 0.0542
+      - 41.3247
+    - - 0.0306
+      - 41.2455
+    - - 0.0136
+      - 41.1646
+    - - 0.0034
+      - 41.0826
+    - - 0.0
+      - 41.0
+    - - 0.0
+      - 41.0
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 1.0
+    - - 0.0034
+      - 0.9174
+    - - 0.0136
+      - 0.8354
+    - - 0.0306
+      - 0.7545
+    - - 0.0542
+      - 0.6753
+    - - 0.0842
+      - 0.5983
+    - - 0.1205
+      - 0.5241
+    - - 0.1628
+      - 0.4531
+    - - 0.2109
+      - 0.3858
+    - - 0.2643
+      - 0.3227
+    - - 0.3227
+      - 0.2643
+    - - 0.3858
+      - 0.2109
+    - - 0.4531
+      - 0.1628
+    - - 0.5241
+      - 0.1205
+    - - 0.5983
+      - 0.0842
+    - - 0.6753
+      - 0.0542
+    - - 0.7545
+      - 0.0306
+    - - 0.8354
+      - 0.0136
+    - - 0.9174
+      - 0.0034
+    - - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  holes:
+  - reference: SW1
+    role: locating
+    x: 6.74
+    y: 1.92
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 3.74
+    y: 1.92
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW2
+    role: locating
+    x: 3.75
+    y: 40.105
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW2
+    role: locating
+    x: 6.75
+    y: 40.105
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 17.0
+    y: 15.67
+  - reference: J3
+    pin: '2'
+    name: CDI
+    net: CDI
+    description: PCB net, function unverified
+    side: front
+    x: 17.0
+    y: 18.21
+  - reference: J3
+    pin: '3'
+    name: HOLD
+    net: HOLD
+    description: PCB net, function unverified
+    side: front
+    x: 17.0
+    y: 20.75
+  - reference: J3
+    pin: '4'
+    name: GND_CHIP
+    net: GND_CHIP
+    description: PCB net, function unverified
+    side: front
+    x: 17.0
+    y: 23.29
+  - reference: J3
+    pin: '5'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 17.0
+    y: 25.83
+  - reference: J3
+    pin: '6'
+    name: CDI
+    net: CDI
+    description: PCB net, function unverified
+    side: front
+    x: 17.0
+    y: 28.37
+  - reference: J3
+    pin: '7'
+    name: HOLD
+    net: HOLD
+    description: PCB net, function unverified
+    side: front
+    x: 17.0
+    y: 30.91
+  - reference: J3
+    pin: '8'
+    name: GND_CHIP
+    net: GND_CHIP
+    description: PCB net, function unverified
+    side: front
+    x: 17.0
+    y: 33.45
+  - reference: J3
+    pin: '9'
+    name: CDO
+    net: CDO
+    description: PCB net, function unverified
+    side: front
+    x: 24.62
+    y: 33.45
+  - reference: J3
+    pin: '10'
+    name: SCLK
+    net: SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 24.62
+    y: 30.91
+  - reference: J3
+    pin: '11'
+    name: HOLD
+    net: HOLD
+    description: PCB net, function unverified
+    side: front
+    x: 24.62
+    y: 28.37
+  - reference: J3
+    pin: '12'
+    name: VCC_CHIP
+    net: VCC_CHIP
+    description: PCB net, function unverified
+    side: front
+    x: 24.62
+    y: 25.83
+  - reference: J3
+    pin: '13'
+    name: CDO
+    net: CDO
+    description: PCB net, function unverified
+    side: front
+    x: 24.62
+    y: 23.29
+  - reference: J3
+    pin: '14'
+    name: SCLK
+    net: SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 24.62
+    y: 20.75
+  - reference: J3
+    pin: '15'
+    name: HOLD
+    net: HOLD
+    description: PCB net, function unverified
+    side: front
+    x: 24.62
+    y: 18.21
+  - reference: J3
+    pin: '16'
+    name: VCC_CHIP
+    net: VCC_CHIP
+    description: PCB net, function unverified
+    side: front
+    x: 24.62
+    y: 15.67
+  - reference: J1
+    pin: '1'
+    name: VOUT
+    net: VOUT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.4374
+    y: 9.4056
+  - reference: J1
+    pin: '2'
+    name: VCC_PIN
+    net: VCC_PIN
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 11.9456
+  - reference: J1
+    pin: '3'
+    name: GND_PIN
+    net: GND_PIN
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 14.4856
+  - reference: J1
+    pin: '4'
+    name: HOLD
+    net: HOLD
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 17.0256
+  - reference: J1
+    pin: '5'
+    name: WP
+    net: WP
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 19.5656
+  - reference: J1
+    pin: '6'
+    name: CDI
+    net: CDI
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 22.1056
+  - reference: J1
+    pin: '7'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 1.4374
+    y: 24.6456
+  - reference: J1
+    pin: '8'
+    name: SCLK
+    net: SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 27.1856
+  - reference: J1
+    pin: '9'
+    name: CDO
+    net: CDO
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 29.7256
+  - reference: J1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.4374
+    y: 32.2656
+  - reference: J2
+    pin: '1'
+    name: VOUT
+    net: VOUT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.24
+    y: 9.443
+  - reference: J2
+    pin: '2'
+    name: VCC_PIN
+    net: VCC_PIN
+    description: PCB net, function unverified
+    side: front
+    x: 5.24
+    y: 11.983
+  - reference: J2
+    pin: '3'
+    name: GND_PIN
+    net: GND_PIN
+    description: PCB net, function unverified
+    side: front
+    x: 5.24
+    y: 14.523
+  - reference: J2
+    pin: '4'
+    name: HOLD
+    net: HOLD
+    description: PCB net, function unverified
+    side: front
+    x: 5.24
+    y: 17.063
+  - reference: J2
+    pin: '5'
+    name: WP
+    net: WP
+    description: PCB net, function unverified
+    side: front
+    x: 5.24
+    y: 19.603
+  - reference: J2
+    pin: '6'
+    name: CDI
+    net: CDI
+    description: PCB net, function unverified
+    side: front
+    x: 5.24
+    y: 22.143
+  - reference: J2
+    pin: '7'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 5.24
+    y: 24.683
+  - reference: J2
+    pin: '8'
+    name: SCLK
+    net: SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 5.24
+    y: 27.223
+  - reference: J2
+    pin: '9'
+    name: CDO
+    net: CDO
+    description: PCB net, function unverified
+    side: front
+    x: 5.24
+    y: 29.763
+  - reference: J2
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.24
+    y: 32.303
+# END generated CAD

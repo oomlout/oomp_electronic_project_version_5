@@ -7,7 +7,7 @@ A header exposes board signals on a row or grid of contacts. Compare the purpose
 
 [Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
 
-**11 designs** · 11 uses · [Browse numbered examples](example/README.md)
+**16 designs** · 20 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -17,7 +17,7 @@ A header exposes board signals on a row or grid of contacts. Compare the purpose
 - [example_0004](example/example_0004/README.md) · tsunami · B106
 - [example_0005](example/example_0005/README.md) · Spark Fun Tsunami Qwiic · B140
 
-[All 11 examples](example/README.md)
+[All 16 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

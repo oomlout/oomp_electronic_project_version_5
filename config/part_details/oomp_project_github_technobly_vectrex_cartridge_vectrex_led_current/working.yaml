@@ -1,0 +1,299 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: technobly
+taxonomy_5: vectrex_cartridge
+project_github_user: technobly
+project_github_repository: vectrex-cartridge
+project_github_url: https://github.com/technobly/vectrex-cartridge
+project_git_url: https://github.com/technobly/vectrex-cartridge.git
+project_git_ref: 016194662e50c399f1d85521c91e988dcc1d4074
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: vectrex-led
+project_file_path: hardware/vectrex-led
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: vectrex_led
+taxonomy_7: current
+project_board: vectrex_led
+project_board_name: vectrex-led
+project_board_url: https://github.com/technobly/vectrex-cartridge/blob/016194662e50c399f1d85521c91e988dcc1d4074/hardware/vectrex-led.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - fp-lib-table
+  - sym-lib-table
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 722d9835e624
+  linked_cad: true
+  batch: 19
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 33c7ce8f294d2349858dfcbbe532bf4f6bbd7beaf531cdbfd5f325e8b250911a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 63d93868396aec9701db2cb7d43c4f58831a5c753cb8ce79ec038ea9c6b0b4b5
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R3
+    value: 150 0805
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_200_ohm
+    candidate: null
+  - reference: R2
+    value: 220 0805
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_150_ohm
+    candidate: null
+  - reference: R1
+    value: 220 0805
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_150_ohm
+    candidate: null
+  - reference: D1
+    value: ASMB-MTB0-0A3A2
+    footprint: vectrex-cartridge:LED_Avago_PLCC4_3.2x2.8mm_CW
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: SW_DIP_x03
+    footprint: Button_Switch_SMD:SW_DIP_SPSTx03_Slide_6.7x9.18mm_W8.61mm_P2.54mm_LowProfile
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 35.5
+  height: 15.25
+  thickness: 1.6
+  origin:
+  - 124.05
+  - 97.75
+  outline:
+  - - - 31.75
+      - 2.95
+    - - 1.25
+      - 2.95
+  - - - 0.0
+      - 4.2
+    - - 0.0
+      - 15.25
+  - - - 0.0
+      - 4.2
+    - - 0.0043
+      - 4.0968
+    - - 0.017
+      - 3.9943
+    - - 0.0382
+      - 3.8931
+    - - 0.0677
+      - 3.7941
+    - - 0.1053
+      - 3.6979
+    - - 0.1507
+      - 3.6051
+    - - 0.2035
+      - 3.5163
+    - - 0.2636
+      - 3.4322
+    - - 0.3303
+      - 3.3534
+    - - 0.4034
+      - 3.2803
+    - - 0.4822
+      - 3.2136
+    - - 0.5663
+      - 3.1535
+    - - 0.6551
+      - 3.1007
+    - - 0.7479
+      - 3.0553
+    - - 0.8441
+      - 3.0177
+    - - 0.9431
+      - 2.9882
+    - - 1.0443
+      - 2.967
+    - - 1.1468
+      - 2.9543
+    - - 1.25
+      - 2.95
+  - - - 0.0
+      - 15.25
+    - - 2.5
+      - 15.25
+  - - - 2.5
+      - 13.55
+    - - 2.5043
+      - 13.4468
+    - - 2.517
+      - 13.3443
+    - - 2.5382
+      - 13.2431
+    - - 2.5677
+      - 13.1441
+    - - 2.6053
+      - 13.0479
+    - - 2.6507
+      - 12.9551
+    - - 2.7035
+      - 12.8663
+    - - 2.7636
+      - 12.7822
+    - - 2.8303
+      - 12.7034
+    - - 2.9034
+      - 12.6303
+    - - 2.9822
+      - 12.5636
+    - - 3.0663
+      - 12.5035
+    - - 3.1551
+      - 12.4507
+    - - 3.2479
+      - 12.4053
+    - - 3.3441
+      - 12.3677
+    - - 3.4431
+      - 12.3382
+    - - 3.5443
+      - 12.317
+    - - 3.6468
+      - 12.3043
+    - - 3.75
+      - 12.3
+  - - - 33.0
+      - 1.7
+    - - 33.0
+      - 0.0
+  - - - 35.5
+      - 11.05
+    - - 35.5
+      - 0.0
+  - - - 33.0
+      - 1.7
+    - - 32.9957
+      - 1.8032
+    - - 32.983
+      - 1.9057
+    - - 32.9618
+      - 2.0069
+    - - 32.9323
+      - 2.1059
+    - - 32.8947
+      - 2.2021
+    - - 32.8493
+      - 2.2949
+    - - 32.7965
+      - 2.3837
+    - - 32.7364
+      - 2.4678
+    - - 32.6697
+      - 2.5466
+    - - 32.5966
+      - 2.6197
+    - - 32.5178
+      - 2.6864
+    - - 32.4337
+      - 2.7465
+    - - 32.3449
+      - 2.7993
+    - - 32.2521
+      - 2.8447
+    - - 32.1559
+      - 2.8823
+    - - 32.0569
+      - 2.9118
+    - - 31.9557
+      - 2.933
+    - - 31.8532
+      - 2.9457
+    - - 31.75
+      - 2.95
+  - - - 2.5
+      - 15.25
+    - - 2.5
+      - 13.55
+  - - - 3.75
+      - 12.3
+    - - 34.25
+      - 12.3
+  - - - 35.5
+      - 11.05
+    - - 35.4957
+      - 11.1532
+    - - 35.483
+      - 11.2557
+    - - 35.4618
+      - 11.3569
+    - - 35.4323
+      - 11.4559
+    - - 35.3947
+      - 11.5521
+    - - 35.3493
+      - 11.6449
+    - - 35.2965
+      - 11.7337
+    - - 35.2364
+      - 11.8178
+    - - 35.1697
+      - 11.8966
+    - - 35.0966
+      - 11.9697
+    - - 35.0178
+      - 12.0364
+    - - 34.9337
+      - 12.0965
+    - - 34.8449
+      - 12.1493
+    - - 34.7521
+      - 12.1947
+    - - 34.6559
+      - 12.2323
+    - - 34.5569
+      - 12.2618
+    - - 34.4557
+      - 12.283
+    - - 34.3532
+      - 12.2957
+    - - 34.25
+      - 12.3
+  - - - 33.0
+      - 0.0
+    - - 35.5
+      - 0.0
+  holes: []
+  pins: []
+# END generated CAD

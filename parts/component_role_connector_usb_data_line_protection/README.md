@@ -5,13 +5,13 @@
 
 Diverts transient energy away from the data interface.
 
-**20 distinct boards** · component_role_connector_usb_data_line_protection · [Data](working.yaml) · [AI notes](README_AI.md)
+**23 distinct boards** · component_role_connector_usb_data_line_protection · [Data](working.yaml) · [AI notes](README_AI.md)
 
 [![USB data-line protection device](summary.svg)](summary.svg)
 
 Verify the protected lines, clamp path and device function. Exclude series resistors and common-mode filters alone.
 
-## [Browse all 20 examples](example/README.md)
+## [Browse all 23 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|

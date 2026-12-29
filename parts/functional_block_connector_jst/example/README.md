@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # JST examples
 
-[Parent function](../README.md) · 141 distinct designs · 176 occurrences
+[Parent function](../README.md) · 143 distinct designs · 178 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -146,4 +146,6 @@
 | [example_0139](example_0139/README.md) | Spark Fun XRP Controller · f97338 | sparkfun | 1 | 1 |
 | [example_0140](example_0140/README.md) | Spark Fun CAN Bus Shield · fbb75d | sparkfun | 1 | 1 |
 | [example_0141](example_0141/README.md) | SparkFun Timing GNSS Breakout - mosaic-T · fbd999 | sparkfun | 1 | 1 |
+| [example_0143](example_0143/README.md) | lg_hvac_esp32 · 49f263 | jan_m321 | 1 | 1 |
+| [example_0144](example_0144/README.md) | rp2040_stamp_sculpt_interface · ad5796 | techberet | 1 | 1 |
 <!-- block-examples:end -->

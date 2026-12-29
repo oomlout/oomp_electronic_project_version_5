@@ -11,4 +11,5 @@
 | [example_0004](example_0004/README.md) | Spark Fun ESP8266 Thinga · b75af0 | sparkfun | complete |
 | [example_0005](example_0005/README.md) | ESP8266 Thing Dev · c48b8c | sparkfun | partial |
 | [example_0006](example_0006/README.md) | ESP8266 Thing Dev 4 H · f32cdc | sparkfun | partial |
+| [example_0007](example_0007/README.md) | ESP-WROOM02-Breakout_v10 · 550245 | watterott | proposed |
 <!-- pattern-examples:end -->

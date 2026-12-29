@@ -7,7 +7,7 @@ This connector exposes the I²C clock and data lines. Check the supply pin and p
 
 [Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
 
-**203 designs** · 283 uses · [Browse numbered examples](example/README.md)
+**206 designs** · 286 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -17,7 +17,7 @@ This connector exposes the I²C clock and data lines. Check the supply pin and p
 - [example_0004](example/example_0004/README.md) · Spark Fun RTK EVK · B7
 - [example_0005](example/example_0005/README.md) · Qwiic FM Transceiver Si4721 · B18
 
-[All 203 examples](example/README.md)
+[All 206 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

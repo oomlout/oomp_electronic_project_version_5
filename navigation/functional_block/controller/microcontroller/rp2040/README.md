@@ -5,7 +5,7 @@
 
 [Part record](../../../../../parts/functional_block_controller_microcontroller_rp2040/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-## [Examples · 24](../../../../../parts/functional_block_controller_microcontroller_rp2040/example/README.md)
+## [Examples · 27](../../../../../parts/functional_block_controller_microcontroller_rp2040/example/README.md)
 
 - [example_0001](../../../../../parts/functional_block_controller_microcontroller_rp2040/example/example_0001/README.md) · Adafruit RP2040 CAN Bus Feather · B5
 - [example_0002](../../../../../parts/functional_block_controller_microcontroller_rp2040/example/example_0002/README.md) · Adafruit Feather RP2040 Scorpio · B6

@@ -1,0 +1,51 @@
+title: Mic-Breakout_v10
+family: audio_microphone
+pattern:
+- board_pattern
+- audio
+- microphone
+note: A biased electret microphone drives a MAX4465 preamplifier with parallel output connectors.
+check: Confirm gain and supply limits before use.
+nodes:
+- - audio/microphone
+  - Electret capsule
+  - - MIC1
+    - R1
+    - R2
+    - C1
+    - C2
+  - A pair of 2.2 kΩ resistors feeds the capsule. C2 couples the signal into the amplifier.
+- - audio/preamplifier
+  - MAX4465 preamp
+  - - IC1
+    - R3
+    - R4
+    - R5
+    - R7
+    - C3
+    - C4
+    - C5
+  - The MAX4465 drives both connectors. R7 and C4 form a parallel feedback path.
+- - connector/header/power_data
+  - Analog output
+  - - J1
+    - J2
+  - A header and JST PH connector share supply, ground and amplified output.
+edges:
+- - 0
+  - 1
+  - Audio
+  - Net-(IC1-+)
+- - 1
+  - 2
+  - Output
+  - Net-(IC1-OUT)
+  - VCC
+nested:
+  B2:
+  - module: bias
+    label: Input reference
+    refs:
+    - R3
+    - R4
+    note: Equal 1 MΩ resistors form the input divider.

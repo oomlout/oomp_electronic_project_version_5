@@ -22,6 +22,7 @@
 - [Output filter](output_filter/README.md)
 - [Playback](playback/README.md)
 - [Player](player/README.md)
+- [Preamplifier](preamplifier/README.md)
 - [Speaker](speaker/README.md)
 - [Spectrum analyzer](spectrum_analyzer/README.md)
 - [Speech synthesizer](speech_synthesizer/README.md)

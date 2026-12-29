@@ -5,9 +5,9 @@
 
 ## Matching connectors
 
-94 connector references on 89 boards. [Classification guide](../../../../boards/functional_blocks/connectors/README.md)
+96 connector references on 91 boards. [Classification guide](../../../../boards/functional_blocks/connectors/README.md)
 
 | Group | Boards | Connectors |
 |---|---:|---:|
-| [Header](header/README.md) | 89 | 94 |
+| [Header](header/README.md) | 91 | 96 |
 <!-- block-examples:end -->

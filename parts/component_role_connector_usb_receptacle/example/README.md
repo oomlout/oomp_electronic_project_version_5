@@ -5,7 +5,7 @@
 
 Provides the physical USB connection.
 
-Open an example to see why the board appears here. 278 boards, one example per board.
+Open an example to see why the board appears here. 289 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -160,9 +160,12 @@ Open an example to see why the board appears here. 278 boards, one example per b
 | [example_0060](example_0060/README.md) | [Bus Piratea · 347e59](example_0060/README.md) | J1 |
 | [example_0036](example_0036/README.md) | [ch552 3key keyboard · 1846ab](example_0036/README.md) | USB1 |
 | [example_0075](example_0075/README.md) | [ch55x Reboot Tool · 3cfcf5](example_0075/README.md) | USB1, USB2, USB4 |
+| [example_0287](example_0287/README.md) | [CO2-Ampel-Pro_v12 · b15559](example_0287/README.md) | J1 |
+| [example_0288](example_0288/README.md) | [CP2102N-Breakout_v10 · dc450d](example_0288/README.md) | USB0 |
 | [example_0163](example_0163/README.md) | [Digital Sandbox · 92e5e4](example_0163/README.md) | X1 |
 | [example_0271](example_0271/README.md) | [Dual Port Logging Shield · fb2b56](example_0271/README.md) | J1, JP4 |
 | [example_0078](example_0078/README.md) | [Ei Bot Board · 3f9f33](example_0078/README.md) | J3 |
+| [example_0285](example_0285/README.md) | [ESP-WROOM02-Breakout_v10 · 550245](example_0285/README.md) | USB0 |
 | [example_0112](example_0112/README.md) | [ESP32 · 63cfd7](example_0112/README.md) | J1 |
 | [example_0049](example_0049/README.md) | [ESP32 BLDC Motor Driver · 2ae693](example_0049/README.md) | J1 |
 | [example_0088](example_0088/README.md) | [ESP32 Function · 49ad4d](example_0088/README.md) | J3 |
@@ -178,6 +181,7 @@ Open an example to see why the board appears here. 278 boards, one example per b
 | [example_0168](example_0168/README.md) | [FTDI Basic 5 V · 950e76](example_0168/README.md) | X2 |
 | [example_0190](example_0190/README.md) | [Gemma M0 Py Con · ab3b8c](example_0190/README.md) | X2 |
 | [example_0082](example_0082/README.md) | [GNSS Flex Breakout · 440156](example_0082/README.md) | J7 |
+| [example_0289](example_0289/README.md) | [HDMI-Display_v11 · dce910](example_0289/README.md) | USB0 |
 | [example_0028](example_0028/README.md) | [IOIO OTG · 149812](example_0028/README.md) | JP21 |
 | [example_0032](example_0032/README.md) | [Lumi Drive · 16af89](example_0032/README.md) | J8 |
 | [example_0221](example_0221/README.md) | [Machine Learning MM Carrier · c7b93c](example_0221/README.md) | J1 |
@@ -197,10 +201,12 @@ Open an example to see why the board appears here. 278 boards, one example per b
 | [example_0011](example_0011/README.md) | [Pi Servo p HAT · 0a0dcc](example_0011/README.md) | J20 |
 | [example_0007](example_0007/README.md) | [Pico Board · 05fc76](example_0007/README.md) | X1 |
 | [example_0013](example_0013/README.md) | [picodvi · 0d6455](example_0013/README.md) | J1 |
+| [example_0279](example_0279/README.md) | [PoE to USB-C PD adapter · 2579e6](example_0279/README.md) | J3 |
 | [example_0144](example_0144/README.md) | [Qwiic GPS RTK ublox NEO M8 P · 83f40f](example_0144/README.md) | J6 |
 | [example_0125](example_0125/README.md) | [Qwiic GPS RTK2 ublox ZED-F9P · 6f2213](example_0125/README.md) | J5 |
 | [example_0250](example_0250/README.md) | [Qwiic MP3 Trigger · ea41bb](example_0250/README.md) | J15 |
 | [example_0043](example_0043/README.md) | [Raspberry Pi Pico 2040 · 231741](example_0043/README.md) | J1 |
+| [example_0281](example_0281/README.md) | [reCamera B101 v1.2 · 4ee5db](example_0281/README.md) | USB1 |
 | [example_0047](example_0047/README.md) | [Red Board · 28b546](example_0047/README.md) | JP12 |
 | [example_0131](example_0131/README.md) | [Red Board Artemis · 738ab1](example_0131/README.md) | J5, JP14 |
 | [example_0266](example_0266/README.md) | [Red Board Artemis ATP · f8ee81](example_0266/README.md) | J5, JP14 |
@@ -210,6 +216,7 @@ Open an example to see why the board appears here. 278 boards, one example per b
 | [example_0264](example_0264/README.md) | [Red Five · f86e88](example_0264/README.md) | J2 |
 | [example_0185](example_0185/README.md) | [Red VThing Plus · a80b4f](example_0185/README.md) | J2 |
 | [example_0206](example_0206/README.md) | [Reference Station · b441a6](example_0206/README.md) | J1, J6 |
+| [example_0286](example_0286/README.md) | [rp2040_stamp_sculpt_interface · ad5796](example_0286/README.md) | J1 |
 | [example_0167](example_0167/README.md) | [SAMD21 Pro RF · 94df72](example_0167/README.md) | J1 |
 | [example_0184](example_0184/README.md) | [SAMD51 Thing Plus · a8012a](example_0184/README.md) | J6 |
 | [example_0249](example_0249/README.md) | [Satellite Transceiver Breakout Swarm M138 · e8a91b](example_0249/README.md) | J1, JP1 |
@@ -275,6 +282,7 @@ Open an example to see why the board appears here. 278 boards, one example per b
 | [example_0118](example_0118/README.md) | [SparkFun Thing Plus - ESP32-C5 · 69d444](example_0118/README.md) | J2 |
 | [example_0210](example_0210/README.md) | [SparkFun Thing Plus - ESP32-S3 · bdaea9](example_0210/README.md) | J1 |
 | [example_0194](example_0194/README.md) | [Spectacle Director Board · ac050a](example_0194/README.md) | J1 |
+| [example_0282](example_0282/README.md) | [stm32_board · 7ba59d](example_0282/README.md) | J1 |
 | [example_0230](example_0230/README.md) | [STM32F103 Bluepill · d245e1](example_0230/README.md) | J1 |
 | [example_0213](example_0213/README.md) | [Trinket M0 · c201c3](example_0213/README.md) | CN1 |
 | [example_0055](example_0055/README.md) | [u-blox NEO-F10N · 3053ef](example_0055/README.md) | J1 |
@@ -284,6 +292,9 @@ Open an example to see why the board appears here. 278 boards, one example per b
 | [example_0040](example_0040/README.md) | [USB C Breakout · 200d87](example_0040/README.md) | J2 |
 | [example_0198](example_0198/README.md) | [USB C Host Shield · b037fb](example_0198/README.md) | J1 |
 | [example_0117](example_0117/README.md) | [USB Type A Female Breakout · 6980f6](example_0117/README.md) | JP1 |
+| [example_0280](example_0280/README.md) | [USB-C Power Delivery Adapter · 34464a](example_0280/README.md) | J1 |
+| [example_0284](example_0284/README.md) | [usb-sniffer-lite · b40781](example_0284/README.md) | J1, J2 |
+| [example_0283](example_0283/README.md) | [usb2ps1mouse · a60e06](example_0283/README.md) | J2 |
 | [example_0224](example_0224/README.md) | [Variable Load · c92542](example_0224/README.md) | J3 |
 | [example_0245](example_0245/README.md) | [XBEE3 Thing Plus · e4681c](example_0245/README.md) | J5 |
 | [example_0065](example_0065/README.md) | [ZED F9 P NEO D9 S Combo · 38c0df](example_0065/README.md) | USB-NEO0, USB-ZED0 |

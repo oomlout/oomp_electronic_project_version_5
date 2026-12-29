@@ -1,0 +1,181 @@
+title: reCamera S401 GC2053
+family: camera_interface
+pattern:
+- board_pattern
+- interface
+- camera
+note: J2 connects an external camera module. Three discrete switches control the camera supply rails. The microphone,
+  speaker amplifier and three indicators share the host interface.
+check: Confirm the mating module against J2 before connecting it. GC2053 is the upstream assembly designation. The
+  PCB does not establish the fitted image sensor.
+nodes:
+- - connector/board_to_board
+  - Host interface
+  - J1
+  - Carries camera lanes and I2C with power and audio
+- - connector/camera
+  - Camera interface
+  - J2 R6 R11 R7 R8 C7 C8 C9 C15 C16 C17
+  - J2 carries two camera data pairs, differential clock, control bus, clock input and switched rails.
+- - power_supply/load_switch
+  - Analog supply
+  - Q8 Q9 R35 R36 R37 C28
+  - CAM_EN switches 3V3 to AVDD via Q9 and Q8.
+- - power_supply/load_switch
+  - I/O supply
+  - Q3 Q2 R22 R23 R25 C26
+  - CAM_EN switches 3V3 to IOVDD via Q2 and Q3.
+- - power_supply/load_switch
+  - Camera clock supply
+  - Q6 Q7 R24 R27 R30 C27
+  - CAM_EN switches 1V8 to CAM_1V8 for X1 and the I²C pull-ups.
+- - clock/oscillator
+  - Camera clock
+  - X1 R9 R18 C10
+  - X1 drives the J2 clock input via R18
+- - audio/microphone
+  - Microphone
+  - MIC1 R1 R2 R3 R4 C1 C2 C3 C4
+  - Bias from 3V3 with AC coupling through C4 to AUD_MIC.
+- - audio/amplifier
+  - Speaker output
+  - U3 C18 C19 C20 C21 C22 C23 C24 C25 R12 R13 R14 R15 R16 R17 J3
+  - NS4150B provides differential speaker drive
+- - mechanical/mounting
+  - Grounded mounts
+  - M3 M4
+  - Both contacts are tied to GND.
+- - indicator/status
+  - Status lights
+  - D5 R34 D6 R29 Q4 R26 R28 D7 R33 Q5 R31 R32
+  - Green VIN monitor and two switched LED channels
+- - test/contact
+  - Test points
+  - TP5 TP6 TP7 TP8 TP9 TP10 TP11 TP12
+  - Speaker outputs, ground, camera supplies and I²C probes.
+- - connector/contact
+  - Isolated contacts
+  - M1 M2
+  - Plated contacts with no assigned signal
+edges:
+- - 0
+  - 1
+  - Camera
+  - CAM_RX0_0N
+  - CAM_RX0_0P
+  - CAM_RX0_1N
+  - CAM_RX0_1P
+  - CAM_RX0_CLKN
+  - CAM_RX0_CLKP
+  - CAM_I2C2_SCL
+  - CAM_I2C2_SDA
+- - 0
+  - 2
+  - Enable
+  - 3V3
+  - CAM_EN
+- - 0
+  - 3
+  - Enable
+  - 3V3
+  - CAM_EN
+- - 0
+  - 4
+  - Enable
+  - 1V8
+  - CAM_EN
+- - 2
+  - 1
+  - Analog
+  - AVDD
+- - 3
+  - 1
+  - I/O
+  - IOVDD
+- - 4
+  - 1
+  - Bias
+  - CAM_1V8
+- - 4
+  - 5
+  - Power
+  - CAM_1V8
+- - 5
+  - 1
+  - Clock
+  - /24MHz
+- - 0
+  - 6
+  - Mic
+  - AUD_MIC
+  - 3V3
+- - 0
+  - 7
+  - Audio
+  - AUD_AOUTR
+- - 0
+  - 9
+  - Status
+  - IR_PWM
+  - GPIO15/IR_CUT
+- - 1
+  - 10
+  - Probe
+  - AVDD
+  - IOVDD
+  - CAM_1V8
+  - CAM_I2C2_SDA
+  - CAM_I2C2_SCL
+nested:
+  B2:
+  - module: i2c_pullups
+    label: Bus pull-ups
+    refs:
+    - R6
+    - R11
+    note: 4.7 kΩ to CAM_1V8.
+  - module: bypass
+    label: Local bypass
+    refs:
+    - C7
+    - C8
+    - C9
+    - C15
+    - C16
+    - C17
+    note: Local AVDD and IOVDD bypass capacitors.
+  B8:
+  - module: speaker_output
+    label: Differential output
+    refs:
+    - R16
+    - R17
+    - C24
+    - C25
+    - J3
+    note: Zero-ohm links and 1 nF shunts.
+  B10:
+  - module: indicator_led_series
+    label: Green
+    refs:
+    - D5
+    - R34
+    note: VIN supply indicator.
+  - module: switched_indicator
+    label: Red
+    refs:
+    - D6
+    - R29
+    - Q4
+    - R26
+    - R28
+    note: GPIO15 switch.
+  - module: switched_indicator
+    label: Blue
+    refs:
+    - D7
+    - R33
+    - Q5
+    - R31
+    - R32
+    note: IR_PWM switch.

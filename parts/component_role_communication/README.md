@@ -5,11 +5,11 @@
 
 Parts that bias a bus or select a device address.
 
-**558 distinct boards** · component_role_communication · [Data](working.yaml) · [AI notes](README_AI.md)
+**564 distinct boards** · component_role_communication · [Data](working.yaml) · [AI notes](README_AI.md)
 
 | Group | Boards | What to compare |
 |---|---:|---|
-| [I²C configuration](../component_role_communication_i2c/README.md) | 558 | Pull-ups and address links affect how devices share an I²C bus. |
+| [I²C configuration](../component_role_communication_i2c/README.md) | 564 | Pull-ups and address links affect how devices share an I²C bus. |
 
 One board can appear in several groups.
 

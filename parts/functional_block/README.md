@@ -17,6 +17,7 @@
 - [Data conversion](../functional_block_data_conversion/README.md)
 - [Display](../functional_block_display/README.md)
 - [Drive](../functional_block_drive/README.md)
+- [Driver](../functional_block_driver/README.md)
 - [Illumination](../functional_block_illumination/README.md)
 - [Indicator](../functional_block_indicator/README.md)
 - [Input](../functional_block_input/README.md)

@@ -48,4 +48,6 @@
 | [example_0041](example_0041/README.md) | Adafruit tfttouchshield · f142cf | adafruit | partial |
 | [example_0042](example_0042/README.md) | 1.8 Inch TFT Breakout · f23141 | adafruit | complete |
 | [example_0043](example_0043/README.md) | Adafruit 2.8 TFT Breakout · f37081 | adafruit | complete |
+| [example_0044](example_0044/README.md) | RPi-Display_Bplus_v10 · 1c2138 | watterott | proposed |
+| [example_0045](example_0045/README.md) | MI0283QT_v10 · 61900a | watterott | proposed |
 <!-- pattern-examples:end -->

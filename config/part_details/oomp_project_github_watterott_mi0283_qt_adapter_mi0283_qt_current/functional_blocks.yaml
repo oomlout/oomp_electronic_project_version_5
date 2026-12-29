@@ -1,0 +1,105 @@
+title: MI0283QT_v10
+family: display_tft
+pattern:
+- board_pattern
+- display
+- tft
+note: An MI0283QT panel and ADS7846 touch controller share a buffered serial bus.
+check: Check the LCD interface strap, supply bypass jumper and ADS reference before selecting host voltages.
+nodes:
+- - display/tft
+  - MI0283QT panel
+  - - LCD0
+    - ID(0)0
+    - C3
+    - C4
+  - The panel uses separate chip select and reset signals. ID(0) selects IM0.
+- - interface/touch
+  - ADS7846 touch
+  - - IC1
+    - C9
+    - UNK3V3-VREF0
+    - C5
+  - IC1 reads four panel electrodes and provides busy and interrupt signals. A link selects +3V3 for ADS_VREF.
+- - interface/buffer
+  - 74LVC244 bus buffer
+  - - IC2
+    - R6
+    - R7
+    - R8
+    - R9
+    - R10
+    - R11
+    - C6
+    - C7
+  - The buffer sits between host and panel control signals. SDO returns separately.
+- - connector/header/power_data
+  - Host connections
+  - - CON1
+    - CON2
+    - C8
+  - CON1 carries the bus, touch auxiliary signals and VCC. Check the ground contacts at CON2.
+- - power_supply/linear_regulator/3_3_volt
+  - TS5204 supply
+  - - U1
+    - VCC-3V3
+    - C1
+    - C2
+  - A jumper can bypass the regulator between VCC and +3V3.
+- - driver/led
+  - PWM backlight
+  - - Q1
+    - R1
+    - R2
+    - R3
+    - R4
+    - R5
+  - A switched return controls four LED feeds with separate series resistors.
+edges:
+- - 0
+  - 1
+  - Touch
+  - X+
+  - X-
+  - Y+
+  - Y-
+- - 0
+  - 2
+  - LCD
+  - LCD_CS
+  - LCD_RST
+  - SCL
+  - SDI
+- - 1
+  - 2
+  - Touch
+  - ADS_CS
+  - A-ADS_IRQ
+  - A-ADS_BUSY
+- - 2
+  - 3
+  - Host
+  - A-LCD_CS
+  - A-ADS_CS
+  - A-SCL
+  - A-SDI
+- - 3
+  - 4
+  - Power
+  - VCC
+- - 0
+  - 4
+  - Logic
+  - +3V3
+- - 0
+  - 5
+  - Light
+  - LED_A1
+  - LED_A2
+  - LED_A3
+  - LED_A4
+- - 2
+  - 5
+  - PWM
+  - LCD_LED
+nested: {}

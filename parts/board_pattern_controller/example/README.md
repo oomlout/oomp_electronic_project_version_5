@@ -16,4 +16,5 @@
 | [example_0009](example_0009/README.md) | Spectacle Director Board · ac050a | sparkfun | complete |
 | [example_0010](example_0010/README.md) | Lily Pad Dev · d5a61f | sparkfun | partial |
 | [example_0011](example_0011/README.md) | simple CH552 shell · dd6d01 | adafruit | complete |
+| [example_0012](example_0012/README.md) | goatgdo · 1e3066 | kaldek | proposed |
 <!-- pattern-examples:end -->

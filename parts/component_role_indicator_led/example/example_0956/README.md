@@ -1,0 +1,22 @@
+<!-- atlas-category:start -->
+# Indicator LED · HDMI-Display_v11
+
+[Navigation](../../../../navigation/README.md) / [Component role](../../../component_role/README.md) / [Indication](../../../component_role_indicator/README.md) / [Indicator LED](../../README.md)
+
+component_role_indicator_led · example_0956 · dce910
+
+Shows power, activity or state.
+
+[Board overview](../../../oomp_project_github_watterott_hdmi_adapter_hdmi_display_current/README.md) · [Board pattern](../../../board_pattern_display_hdmi/example/example_0004/README.md) · [Source pins and placement](../../../oomp_project_github_watterott_hdmi_adapter_hdmi_display_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+
+The sketch illustrates the general role. The table records this particular circuit.
+
+[![Indicator LED principle](summary.svg)](summary.svg)
+
+| Reference | Value or footprint | Pin → net | Evidence | Circuit |
+|---|---|---|---|---|
+| LED1 | green | A → Net-(LED1-PadA), C → GND | Two-terminal LED in an indicator circuit | [B13](../../../functional_block_indicator_status/example/example_0447/README.md) |
+| LED2 | red | A → Net-(LED2-PadA), C → GND | Two-terminal LED in an indicator circuit | [B13](../../../functional_block_indicator_status/example/example_0447/README.md) |
+
+Trace the current path to the circuit whose state it displays. These are CAD observations. Verify compatibility and fitted options separately.
+<!-- atlas-category:end -->

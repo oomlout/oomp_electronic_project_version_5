@@ -4,7 +4,7 @@
 
 Choose a board name for its component table or a block number for the interactive square.
 
-[Auto reset](#auto-reset) · [Boot](#boot) · [Boot control](#boot-control) · [Debug bias](#debug-bias) · [Debug controller](#debug-controller) · [Debug port](#debug-port) · [Isp](#isp) · [Reset](#reset) · [Reset bias](#reset-bias) · [Reset series](#reset-series) · [Test points](#test-points) · [Updi](#updi) · [Updi bias](#updi-bias)
+[Auto reset](#auto-reset) · [Avr](#avr) · [Boot](#boot) · [Boot control](#boot-control) · [Debug bias](#debug-bias) · [Debug controller](#debug-controller) · [Debug port](#debug-port) · [Debugger](#debugger) · [Isp](#isp) · [Reset](#reset) · [Reset bias](#reset-bias) · [Reset series](#reset-series) · [Test points](#test-points) · [Updi](#updi) · [Updi bias](#updi-bias)
 
 ## Auto reset
 
@@ -35,6 +35,14 @@ Choose a board name for its component table or a block number for the interactiv
 | [SparkFun IoT RedBoard - ESP32-P4 &amp; ESP32-C5 (WiFi/BLE) · 087d07](../../../parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_esp32_p4_spark_fun_io_t_red_board_esp32_p4_wi_fi_ble_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=087d07&block=B2) |
 | [SparkFun OpenScale - IoT · b49130](../../../parts/oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b49130&block=B3) |
 
+## Avr
+
+[functional_block](../../../navigation/functional_block/README.md) / [programming](../../../navigation/functional_block/programming/README.md) / [avr](../../../navigation/functional_block/programming/avr/README.md)
+
+| Board | Blocks |
+|---|---|
+| [KitTen · 18e808](../../../parts/oomp_project_github_freetronics_kit_ten_kit_ten_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=18e808&block=B3) |
+
 ## Boot
 
 [functional_block](../../../navigation/functional_block/README.md) / [programming](../../../navigation/functional_block/programming/README.md) / [boot](../../../navigation/functional_block/programming/boot/README.md)
@@ -58,15 +66,18 @@ Choose a board name for its component table or a block number for the interactiv
 | [Adafruit QT2040 Trinkey · 2b7d51](../../../parts/oomp_project_github_adafruit_adafruit_trinkey_qt2040_pcb_adafruit_qt2040_trinkey_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B2) |
 | [Adafruit Sparkle Motion Stick · 6a95c0](../../../parts/oomp_project_github_adafruit_adafruit_sparkle_motion_stick_pcb_adafruit_sparkle_motion_stick_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6a95c0&block=B1) |
 | [ch55x Reboot Tool · 3cfcf5](../../../parts/oomp_project_github_adafruit_ch55xduino_ch55x_reboot_tool_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3cfcf5&block=B1) |
+| [ESP-WROOM02-Breakout_v10 · 550245](../../../parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=550245&block=B5) |
 | [ESP32 Function · 49ad4d](../../../parts/oomp_project_github_sparkfun_spark_fun_wi_fi_function_board_esp32_esp32_function_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=49ad4d&block=B2) |
 | [ESP32 Lo Ra 1 Channel Gateway · 7c83a9](../../../parts/oomp_project_github_sparkfun_esp32_lo_ra_1_ch_gateway_esp32_lo_ra_1_channel_gateway_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c83a9&block=B1) |
 | [esp8266 ir blaster · 2e3b1e](../../../parts/oomp_project_github_sparkfun_esp8266_wi_fi_ir_blaster_esp8266_ir_blaster_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e3b1e&block=B1) |
+| [goatgdo · 1e3066](../../../parts/oomp_project_github_kaldek_rat_ratgdo_goatgdo_current/README.md#inside-the-board) | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e3066&block=B4) |
 | [Micro Mod Processor STM32 WB5 MMG · 169557](../../../parts/oomp_project_github_sparkfun_micro_mod_processor_stm32_wb5_mmg_micro_mod_processor_stm32_wb5_mmg_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=169557&block=B1) |
 | [MM Qwiic Carrier Double · 336e10](../../../parts/oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_double_current/README.md#inside-the-board) | [B18](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=336e10&block=B18) |
 | [MM Qwiic Carrier Single · 1ca519](../../../parts/oomp_project_github_sparkfun_micro_mod_qwiic_carrier_mm_qwiic_carrier_single_current/README.md#inside-the-board) | [B18](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ca519&block=B18) |
 | [nrf52840 breakout mdbt50q · 788d4a](../../../parts/oomp_project_github_sparkfun_n_rf52840_breakout_mdbt50_q_nrf52840_breakout_mdbt50q_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=788d4a&block=B5) |
 | [picodvi · caf987](../../../parts/oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=caf987&block=B3) |
 | [Qwiic Pocket Dev ESP32 C6 · 341865](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_pocket_dev_board_esp32_c6_qwiic_pocket_dev_esp32_c6_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=341865&block=B5) |
+| [rp2040_trackball_mouse · b6b4fd](../../../parts/oomp_project_github_h7ga40_rp2040_trackball_mouse_pcb_rp2040_trackball_mouse_current/README.md#inside-the-board) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b6b4fd&block=B7) |
 | [simple CH552 · 8efbda](../../../parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8efbda&block=B1) |
 | [simple CH552 shell · dd6d01](../../../parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_shell_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dd6d01&block=B1) |
 | [simple CH552 type A · 5c3298](../../../parts/oomp_project_github_adafruit_ch55xduino_simple_ch552_type_a_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c3298&block=B1) |
@@ -136,6 +147,7 @@ Choose a board name for its component table or a block number for the interactiv
 | [Bare Bones Arduino · 753580](../../../parts/oomp_project_github_sparkfun_eagle_class_tools_bare_bones_arduino_current/README.md#inside-the-board) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=753580&block=B9) |
 | [Binary Blaster · f95a45](../../../parts/oomp_project_github_sparkfun_binary_blaster_binary_blaster_current/README.md#inside-the-board) | [B24](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B24) |
 | [Christmas Kit · afccff](../../../parts/oomp_project_github_sparkfun_through_hole_christmas_kit_christmas_kit_current/README.md#inside-the-board) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=afccff&block=B7) |
+| [CO2-Ampel-Pro_v12 · b15559](../../../parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/README.md#inside-the-board) | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b15559&block=B4) |
 | [cryptoshield · 7a87b0](../../../parts/oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/README.md#inside-the-board) | [B33](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a87b0&block=B33) |
 | [Datalogger Shield · 92bf95](../../../parts/oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/README.md#inside-the-board) | [B21](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92bf95&block=B21) |
 | [Dual Port Logging Shield · fb2b56](../../../parts/oomp_project_github_sparkfun_thing_plus_dual_port_logging_shield_dual_port_logging_shield_current/README.md#inside-the-board) | [B69](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fb2b56&block=B69) |
@@ -144,6 +156,7 @@ Choose a board name for its component table or a block number for the interactiv
 | [fabfm · b5deec](../../../parts/oomp_project_github_sparkfun_fab_fm_kit_fabfm_current/README.md#inside-the-board) | [B18](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B18) |
 | [Graphic LCD Backpack · 9e331d](../../../parts/oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/README.md#inside-the-board) | [B11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9e331d&block=B11) |
 | [H2 Oh No · 9c2947](../../../parts/oomp_project_github_sparkfun_h2_oh_no_h2_oh_no_current/README.md#inside-the-board) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B7) |
+| [HDMI-Display_v11 · dce910](../../../parts/oomp_project_github_watterott_hdmi_adapter_hdmi_display_current/README.md#inside-the-board) | [B12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dce910&block=B12) |
 | [ISP Pogo Board · d278ad](../../../parts/oomp_project_github_sparkfun_isp_pogo_board_isp_pogo_board_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d278ad&block=B5) |
 | [Lily Pad MP3a · 7b2a26](../../../parts/oomp_project_github_sparkfun_lily_pad_mp3_player_lily_pad_mp3a_current/README.md#inside-the-board) | [B61](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b2a26&block=B61) |
 | [Lily Tiny · 1330e4](../../../parts/oomp_project_github_sparkfun_lily_tiny_lily_twinkle_lily_tiny_current/README.md#inside-the-board) | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1330e4&block=B4) |
@@ -175,6 +188,16 @@ Choose a board name for its component table or a block number for the interactiv
 | [Tiny Programmer · b8852d](../../../parts/oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/README.md#inside-the-board) | [B12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b8852d&block=B12) · [B13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b8852d&block=B13) |
 | [Top p HAT · 8a289e](../../../parts/oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/README.md#inside-the-board) | [B36](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a289e&block=B36) |
 | [USB Bit Whacker 18 F2553 · 46bc39](../../../parts/oomp_project_github_sparkfun_usb_bit_whacker_18_f2553_usb_bit_whacker_18_f2553_current/README.md#inside-the-board) | [B15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46bc39&block=B15) |
+
+## Debugger
+
+[functional_block](../../../navigation/functional_block/README.md) / [programming](../../../navigation/functional_block/programming/README.md) / [debugger](../../../navigation/functional_block/programming/debugger/README.md)
+
+| Board | Blocks |
+|---|---|
+| [mini-motor-controller · 8e0110](../../../parts/oomp_project_github_jana_marie_mini_motor_controller_mini_motor_controller_current/README.md#inside-the-board) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8e0110&block=B7) |
+| [stm32_board · 7ba59d](../../../parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ba59d&block=B5) |
+| [usb-sniffer-lite · b40781](../../../parts/oomp_project_github_ataradov_usb_sniffer_lite_usb_sniffer_lite_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b40781&block=B8) |
 
 ## Isp
 

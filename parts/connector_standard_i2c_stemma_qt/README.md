@@ -5,9 +5,9 @@
 
 Named STEMMA QT connections carrying I²C and power. Verify connector order and board voltage limits.
 
-**262 distinct boards** · connector_standard_i2c_stemma_qt · [Data](working.yaml) · [AI notes](README_AI.md)
+**263 distinct boards** · connector_standard_i2c_stemma_qt · [Data](working.yaml) · [AI notes](README_AI.md)
 
-## [Browse all 262 examples](example/README.md)
+## [Browse all 263 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|

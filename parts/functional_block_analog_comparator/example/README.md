@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Comparator examples
 
-[Parent function](../README.md) · 6 distinct designs · 6 occurrences
+[Parent function](../README.md) · 7 distinct designs · 7 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -11,4 +11,5 @@
 | [example_0004](example_0004/README.md) | buspirate5_hardware · ac0d97 | dangerousprototypes | 1 | 1 |
 | [example_0005](example_0005/README.md) | OBD II UART · f478e0 | sparkfun | 1 | 1 |
 | [example_0006](example_0006/README.md) | SparkFun Timing GNSS Breakout - mosaic-T · fbd999 | sparkfun | 1 | 1 |
+| [example_0009](example_0009/README.md) | rp2040_trackball_mouse · b6b4fd | h7ga40 | 1 | 1 |
 <!-- block-examples:end -->

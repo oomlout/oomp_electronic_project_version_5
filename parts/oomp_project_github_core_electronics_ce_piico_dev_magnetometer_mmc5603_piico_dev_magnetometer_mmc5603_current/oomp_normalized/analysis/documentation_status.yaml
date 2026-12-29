@@ -1,0 +1,103 @@
+id: oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current
+title: PiicoDev MMC5603
+manufacturer: core_electronics
+revision: current
+function:
+- sensor_breakout
+- breakout
+- simple_breakout
+function_source: inferred
+complexity: simple
+interface:
+- interface_digital_i2c
+form_factor: []
+block_part_id:
+- functional_block_communication_i2c_pullups
+- functional_block_connector_i2c_header
+- functional_block_connector_i2c_piicodev
+- functional_block_indicator_status_power
+- functional_block_sensor_magnetic_mmc5603
+functional_blocks: available
+width: 25.4
+height: 25.4
+components: 11
+pins: 16
+layers: 2
+tracks: 104
+vias: 15
+sheet_count: 1
+net_count: 9
+plots:
+- F.Cu
+- B.Cu
+- B.Paste
+- F.Paste
+- B.Silkscreen
+- F.Silkscreen
+- B.Mask
+- F.Mask
+- Edge.Cuts
+- B.CrtYd
+- F.CrtYd
+- B.Fab
+- F.Fab
+schematic_scope: project
+source_hashes_match: true
+source_files: 9
+pcb_hashes_agree: true
+interface_nets: {}
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/working.yaml
+    - config/part_details/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/original/source_manifest.yaml
+    - parts/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/working.yaml
+    - parts/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Resolve blank pin nets against the schematic.
+  explanation:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
+  illustrations:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/oomp_normalized/presentation/previews/board.webp
+    - parts/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_core_electronics_ce_piico_dev_magnetometer_mmc5603_piico_dev_magnetometer_mmc5603_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Assess pad and net evidence for an identification guide after the pilot.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  sheet_annotations: pending
+  outline_overlay: pending
+orientation:
+- Near square bounds
+connector_standard: []
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_sensor_magnetic_compass

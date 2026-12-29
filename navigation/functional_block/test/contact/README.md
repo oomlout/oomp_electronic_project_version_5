@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_test_contact/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 1,242](../../../../parts/functional_block_test_contact/example/README.md)
+## [Examples · 1,247](../../../../parts/functional_block_test_contact/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_test_contact/example/example_0001/README.md) · Adafruit Mini TFT Wing · B18
 - [example_0002](../../../../parts/functional_block_test_contact/example/example_0002/README.md) · Adafruit Mini TFT Wing · B19

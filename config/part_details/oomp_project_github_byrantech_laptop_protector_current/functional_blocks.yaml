@@ -1,0 +1,52 @@
+title: protector
+family: power_battery
+pattern:
+- board_pattern
+- power
+- battery
+note: A cell monitor drives two series MOSFETs on the negative lead. Cell and output share the positive rail.
+check: The labels identify the intended terminals. Thresholds and operation have not been tested.
+nodes:
+- - power_supply/protection
+  - BQ29707 cell protection
+  - - U1
+    - Q1
+    - Q2
+    - R1
+    - R2
+    - C1
+  - U1 drives the gates of two MOSFETs in the negative path between the cell and the output.
+- - connector/power
+  - Cell terminals
+  - - TP2
+    - TP3
+  - CELL_P and CELL_N connect the cell to the sense inputs.
+- - connector/power
+  - Output terminals
+  - - TP1
+    - TP4
+  - OUT_P joins the cell positive node directly. OUT_N returns through the MOSFETs.
+edges:
+- - 0
+  - 1
+  - Cell
+  - /CELL_P
+  - /VSS
+- - 0
+  - 2
+  - Output
+  - /OUT_N
+nested:
+  B1:
+  - module: filter
+    label: Cell sense filter
+    refs:
+    - R1
+    - C1
+    note: R1 feeds BAT and C1 returns the sense node to VSS.
+  - module: switch
+    label: Series MOSFETs
+    refs:
+    - Q1
+    - Q2
+    note: The two CSD16301Q2 devices share the drain net.

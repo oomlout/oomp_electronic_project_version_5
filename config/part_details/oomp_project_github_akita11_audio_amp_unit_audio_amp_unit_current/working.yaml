@@ -1,0 +1,629 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: akita11
+taxonomy_5: audio_amp_unit
+project_github_user: akita11
+project_github_repository: AudioAmpUnit
+project_github_url: https://github.com/akita11/AudioAmpUnit
+project_git_url: https://github.com/akita11/AudioAmpUnit.git
+project_git_ref: 919430ef166815d31e52859d0c345c8ebe8fd5b3
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: AudioAmpUNIT
+project_file_path: AudioAmpUNIT
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: audio_amp_unit
+taxonomy_7: current
+project_board: audio_amp_unit
+project_board_name: AudioAmpUNIT
+project_board_url: https://github.com/akita11/AudioAmpUnit/blob/919430ef166815d31e52859d0c345c8ebe8fd5b3/AudioAmpUNIT.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 2c8cac9e40b4
+  linked_cad: true
+  batch: 3
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 66b4aa7936036caed60143a05b0c7621f3f7ff7d6980998bbaa05ab8c8af580e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 51d6ed3b1f077b284a801b2b95ed61ab39479f8e26c5a97be9216fc6f0234f53
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 0.1u
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J2
+    value: Conn_01x02
+    footprint: akita:CON_HT396R_2P
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CN1
+    value: CON_GROVE
+    footprint: akita:CON_GROVE_H
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 0.1u
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: 30k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_30000_ohm
+    candidate: null
+  - reference: C1
+    value: 100u
+    footprint: Capacitor_SMD:C_1206_3216Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_1206_100_micro_farad
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: U1
+    value: AMP_HT8693
+    footprint: akita:SOP-8-EP_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: AudioJack2_Ground_Switch
+    footprint: akita:CON_AJ-1780
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 56k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_56000_ohm
+    candidate: null
+  - reference: R2
+    value: 56k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_56000_ohm
+    candidate: null
+  - reference: C4
+    value: 0.1u
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  status: ready
+  width: 20.6
+  height: 28.0
+  thickness: 1.6
+  origin:
+  - 0.0
+  - 0.0
+  outline:
+  - - - 0.0
+      - 24.6
+    - - 0.0
+      - 21.85
+  - - - 0.0
+      - 14.74
+    - - 2.3
+      - 14.74
+  - - - 20.6
+      - 21.85
+    - - 20.6
+      - 24.6
+  - - - 3.4
+      - 0.0
+    - - 17.2
+      - 0.0
+  - - - 0.0
+      - 3.4
+    - - 3.4
+      - 0.0
+  - - - 0.0
+      - 14.74
+    - - 0.0
+      - 3.4
+  - - - 0.0
+      - 24.6
+    - - 3.4
+      - 28.0
+  - - - 3.4
+      - 28.0
+    - - 17.2
+      - 28.0
+  - - - 20.6
+      - 3.4
+    - - 17.2
+      - 0.0
+  - - - 2.3
+      - 14.74
+    - - 2.5936
+      - 14.7521
+    - - 2.8851
+      - 14.7885
+    - - 3.1727
+      - 14.8488
+    - - 3.4543
+      - 14.9326
+    - - 3.728
+      - 15.0394
+    - - 3.992
+      - 15.1685
+    - - 4.2444
+      - 15.3189
+    - - 4.4835
+      - 15.4896
+    - - 4.7077
+      - 15.6795
+    - - 4.9155
+      - 15.8873
+    - - 5.1054
+      - 16.1115
+    - - 5.2761
+      - 16.3506
+    - - 5.4265
+      - 16.603
+    - - 5.5556
+      - 16.867
+    - - 5.6624
+      - 17.1407
+    - - 5.7462
+      - 17.4223
+    - - 5.8065
+      - 17.7099
+    - - 5.8429
+      - 18.0014
+    - - 5.855
+      - 18.295
+    - - 5.855
+      - 18.295
+    - - 5.8429
+      - 18.5886
+    - - 5.8065
+      - 18.8801
+    - - 5.7462
+      - 19.1677
+    - - 5.6624
+      - 19.4493
+    - - 5.5556
+      - 19.723
+    - - 5.4265
+      - 19.987
+    - - 5.2761
+      - 20.2394
+    - - 5.1054
+      - 20.4785
+    - - 4.9155
+      - 20.7027
+    - - 4.7077
+      - 20.9105
+    - - 4.4835
+      - 21.1004
+    - - 4.2444
+      - 21.2711
+    - - 3.992
+      - 21.4215
+    - - 3.728
+      - 21.5506
+    - - 3.4543
+      - 21.6574
+    - - 3.1727
+      - 21.7412
+    - - 2.8851
+      - 21.8015
+    - - 2.5936
+      - 21.8379
+    - - 2.3
+      - 21.85
+  - - - 0.0
+      - 21.85
+    - - 2.3
+      - 21.85
+  - - - 13.1
+      - 18.3
+    - - 13.0904
+      - 18.5312
+    - - 13.0618
+      - 18.7609
+    - - 13.0143
+      - 18.9874
+    - - 12.9483
+      - 19.2092
+    - - 12.8642
+      - 19.4247
+    - - 12.7625
+      - 19.6327
+    - - 12.6441
+      - 19.8315
+    - - 12.5096
+      - 20.0198
+    - - 12.36
+      - 20.1964
+    - - 12.1964
+      - 20.36
+    - - 12.0198
+      - 20.5096
+    - - 11.8315
+      - 20.6441
+    - - 11.6327
+      - 20.7625
+    - - 11.4247
+      - 20.8642
+    - - 11.2092
+      - 20.9483
+    - - 10.9874
+      - 21.0143
+    - - 10.7609
+      - 21.0618
+    - - 10.5312
+      - 21.0904
+    - - 10.3
+      - 21.1
+    - - 10.3
+      - 21.1
+    - - 10.0688
+      - 21.0904
+    - - 9.8391
+      - 21.0618
+    - - 9.6126
+      - 21.0143
+    - - 9.3908
+      - 20.9483
+    - - 9.1753
+      - 20.8642
+    - - 8.9673
+      - 20.7625
+    - - 8.7685
+      - 20.6441
+    - - 8.5802
+      - 20.5096
+    - - 8.4036
+      - 20.36
+    - - 8.24
+      - 20.1964
+    - - 8.0904
+      - 20.0198
+    - - 7.9559
+      - 19.8315
+    - - 7.8375
+      - 19.6327
+    - - 7.7358
+      - 19.4247
+    - - 7.6517
+      - 19.2092
+    - - 7.5857
+      - 18.9874
+    - - 7.5382
+      - 18.7609
+    - - 7.5096
+      - 18.5312
+    - - 7.5
+      - 18.3
+    - - 7.5
+      - 18.3
+    - - 7.5096
+      - 18.0688
+    - - 7.5382
+      - 17.8391
+    - - 7.5857
+      - 17.6126
+    - - 7.6517
+      - 17.3908
+    - - 7.7358
+      - 17.1753
+    - - 7.8375
+      - 16.9673
+    - - 7.9559
+      - 16.7685
+    - - 8.0904
+      - 16.5802
+    - - 8.24
+      - 16.4036
+    - - 8.4036
+      - 16.24
+    - - 8.5802
+      - 16.0904
+    - - 8.7685
+      - 15.9559
+    - - 8.9673
+      - 15.8375
+    - - 9.1753
+      - 15.7358
+    - - 9.3908
+      - 15.6517
+    - - 9.6126
+      - 15.5857
+    - - 9.8391
+      - 15.5382
+    - - 10.0688
+      - 15.5096
+    - - 10.3
+      - 15.5
+    - - 10.3
+      - 15.5
+    - - 10.5312
+      - 15.5096
+    - - 10.7609
+      - 15.5382
+    - - 10.9874
+      - 15.5857
+    - - 11.2092
+      - 15.6517
+    - - 11.4247
+      - 15.7358
+    - - 11.6327
+      - 15.8375
+    - - 11.8315
+      - 15.9559
+    - - 12.0198
+      - 16.0904
+    - - 12.1964
+      - 16.24
+    - - 12.36
+      - 16.4036
+    - - 12.5096
+      - 16.5802
+    - - 12.6441
+      - 16.7685
+    - - 12.7625
+      - 16.9673
+    - - 12.8642
+      - 17.1753
+    - - 12.9483
+      - 17.3908
+    - - 13.0143
+      - 17.6126
+    - - 13.0618
+      - 17.8391
+    - - 13.0904
+      - 18.0688
+    - - 13.1
+      - 18.3
+  - - - 18.3
+      - 21.85
+    - - 20.6
+      - 21.85
+  - - - 18.3
+      - 14.75
+    - - 20.6
+      - 14.75
+  - - - 20.6
+      - 14.76
+    - - 20.6
+      - 3.4
+  - - - 17.2
+      - 28.0
+    - - 20.6
+      - 24.6
+  - - - 18.3
+      - 21.85
+    - - 18.3
+      - 21.85
+    - - 18.0068
+      - 21.8379
+    - - 17.7157
+      - 21.8016
+    - - 17.4285
+      - 21.7414
+    - - 17.1473
+      - 21.6577
+    - - 16.874
+      - 21.551
+    - - 16.6104
+      - 21.4221
+    - - 16.3583
+      - 21.2719
+    - - 16.1195
+      - 21.1014
+    - - 15.8957
+      - 20.9118
+    - - 15.6882
+      - 20.7043
+    - - 15.4986
+      - 20.4805
+    - - 15.3281
+      - 20.2417
+    - - 15.1779
+      - 19.9896
+    - - 15.049
+      - 19.726
+    - - 14.9423
+      - 19.4527
+    - - 14.8586
+      - 19.1715
+    - - 14.7984
+      - 18.8843
+    - - 14.7621
+      - 18.5932
+    - - 14.75
+      - 18.3
+    - - 14.75
+      - 18.3
+    - - 14.7621
+      - 18.0068
+    - - 14.7984
+      - 17.7157
+    - - 14.8586
+      - 17.4285
+    - - 14.9423
+      - 17.1473
+    - - 15.049
+      - 16.874
+    - - 15.1779
+      - 16.6104
+    - - 15.3281
+      - 16.3583
+    - - 15.4986
+      - 16.1195
+    - - 15.6882
+      - 15.8957
+    - - 15.8957
+      - 15.6882
+    - - 16.1195
+      - 15.4986
+    - - 16.3583
+      - 15.3281
+    - - 16.6104
+      - 15.1779
+    - - 16.874
+      - 15.049
+    - - 17.1473
+      - 14.9423
+    - - 17.4285
+      - 14.8586
+    - - 17.7157
+      - 14.7984
+    - - 18.0068
+      - 14.7621
+    - - 18.3
+      - 14.75
+    - - 18.3
+      - 14.75
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: /OUT+
+    net: /OUT+
+    description: PCB net, function unverified
+    side: front
+    x: 12.28
+    y: 7.4
+  - reference: J2
+    pin: '2'
+    name: Net-(J1-PadG)
+    net: Net-(J1-PadG)
+    description: PCB net, function unverified
+    side: front
+    x: 8.32
+    y: 7.4
+  - reference: CN1
+    pin: '1'
+    name: /EN_Grove
+    net: /EN_Grove
+    description: Enable (inferred)
+    side: front
+    x: 13.3
+    y: 22.0
+  - reference: CN1
+    pin: '2'
+    name: /AIN_Grove
+    net: /AIN_Grove
+    description: PCB net, function unverified
+    side: front
+    x: 11.3
+    y: 22.0
+  - reference: CN1
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 9.3
+    y: 22.0
+  - reference: CN1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.3
+    y: 22.0
+  - reference: J1
+    pin: G
+    name: Net-(J1-PadG)
+    net: Net-(J1-PadG)
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 1.7
+  - reference: J1
+    pin: S
+    name: /OUT+
+    net: /OUT+
+    description: PCB net, function unverified
+    side: front
+    x: 16.83
+    y: 10.2
+  - reference: J1
+    pin: SN
+    name: unconnected-(J1-PadSN)
+    net: unconnected-(J1-PadSN)
+    description: No named connection in PCB
+    side: front
+    x: 14.33
+    y: 8.5
+  - reference: J1
+    pin: T
+    name: unconnected-(J1-PadT)
+    net: unconnected-(J1-PadT)
+    description: No named connection in PCB
+    side: front
+    x: 6.83
+    y: 5.2
+  - reference: J1
+    pin: TN
+    name: unconnected-(J1-PadTN)
+    net: unconnected-(J1-PadTN)
+    description: No named connection in PCB
+    side: front
+    x: 7.13
+    y: 13.0
+# END generated CAD

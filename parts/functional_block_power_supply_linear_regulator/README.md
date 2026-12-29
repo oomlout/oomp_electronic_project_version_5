@@ -5,12 +5,14 @@
 
 A linear regulator reduces an input voltage to a regulated output. Check the input and output capacitors separately.
 
-**131 designs** · 151 uses · [Browse numbered examples](example/README.md)
+**138 designs** · 160 uses · [Browse numbered examples](example/README.md)
 
 [<img width="500" src="example/example_0001/circuit.svg" alt="Circuit from example_0001">](example/example_0001/README.md)
 
 ## More specific functions
 
+- [1 5 volt](../functional_block_power_supply_linear_regulator_1_5_volt/README.md)
+- [2 8 volt](../functional_block_power_supply_linear_regulator_2_8_volt/README.md)
 - [3.3 V](../functional_block_power_supply_linear_regulator_3_3_volt/README.md)
 - [7805](../functional_block_power_supply_linear_regulator_7805/README.md)
 - [Adjustable](../functional_block_power_supply_linear_regulator_adjustable/README.md)
@@ -67,7 +69,7 @@ A linear regulator reduces an input voltage to a regulated output. Check the inp
 - [example_0004](example/example_0004/README.md) · Adafruit Feather RP2040 · B6
 - [example_0005](example/example_0005/README.md) · Adafruit Fruit Jam · B12
 
-[All 131 examples](example/README.md)
+[All 138 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

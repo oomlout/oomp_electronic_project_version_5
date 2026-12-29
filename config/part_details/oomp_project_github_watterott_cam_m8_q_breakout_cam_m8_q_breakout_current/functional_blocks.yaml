@@ -1,0 +1,62 @@
+title: CAM-M8Q-Breakout_v10
+family: gnss
+pattern:
+- board_pattern
+- gnss
+note: CAM-M8Q satellite receiver with backup power and selectable RF path.
+check: Check the RF link resistors and interface straps against the intended operating mode.
+nodes:
+- - radio/gnss
+  - CAM-M8Q receiver
+  - - GPS0
+    - C1
+    - C3
+    - C4
+    - VCC-VIO0
+    - D_SEL0
+  - The receiver connects to serial, two-wire and timing signals. A strap connects VCC to VIO.
+- - connector/battery
+  - Backup supply
+  - - BAT0
+  - Coin cell contacts supply VBCKP.
+- - connector/header/power_data
+  - Host and timing
+  - - J1
+    - J2
+  - Two six-pin headers carry serial data, clock, reset, timing and supply signals.
+- - connector/rf
+  - RF signal path
+  - - IN0
+    - OUT0
+    - R1
+    - R2
+    - R3
+  - R3 links RFIN and RFOUT. The two external links are marked nc.
+edges:
+- - 0
+  - 1
+  - Backup
+  - VBCKP
+- - 0
+  - 2
+  - Host
+  - SDA
+  - SCL
+  - TXD
+  - RXD
+  - RESET
+  - TIMEPULS
+- - 0
+  - 3
+  - RF
+  - RFIN
+  - RFOUT
+nested:
+  B1:
+  - module: bypass
+    label: Receiver supply
+    refs:
+    - C1
+    - C3
+    - C4
+    note: VCC and VIO have separate paths to ground through capacitors.

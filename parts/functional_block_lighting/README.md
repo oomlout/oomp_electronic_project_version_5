@@ -10,6 +10,7 @@
 - [Illumination](../functional_block_lighting_illumination/README.md)
 - [Led](../functional_block_lighting_led/README.md)
 - [Led driver](../functional_block_lighting_led_driver/README.md)
+- [Led string](../functional_block_lighting_led_string/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

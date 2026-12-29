@@ -1,0 +1,93 @@
+title: goatgdo
+family: controller
+pattern:
+- board_pattern
+- controller
+note: An ESP8266 board interfaces to a door opener through a voltage divider and a two-transistor circuit. The USB-C
+  connection supplies power.
+check: Check the terminal voltages and device orientation against the target opener. Neither firmware nor the external
+  device was tested.
+nodes:
+- - controller/microcontroller/esp8266
+  - ESP-12E/F controller
+  - - IC3
+    - R5
+    - R6
+    - C4
+  - The ESP module drives the terminal switches and carries the serial programming pair.
+- - connector/usb/type_c
+  - USB-C supply
+  - - J1
+    - R2
+    - R3
+  - The USB-C port supplies 5 V with individual CC pull-downs. Its data contacts have no signal nets here.
+- - power_supply/regulator
+  - 3.3 V regulator
+  - - CR1
+    - C2
+    - C3
+  - The LD1117 supplies the ESP module from 5 V. C2 and C3 bypass the two rails.
+- - programming/boot
+  - Flash and reset
+  - - J4
+    - R7
+    - S1
+    - S2
+  - J4 carries the programming UART. S2 grounds IO0 and S1 connects the reset input to ground.
+- - connector/terminal
+  - Door opener connection
+  - - J2
+  - Two signals share a three-contact screw terminal with ground.
+- - analog/divider
+  - Input divider
+  - - R1
+    - R8
+  - Two 10 kΩ resistors divide the signal from terminal 1 into IO13.
+- - interface/transistor
+  - Terminal 2 interface
+  - - Q1
+    - Q2
+    - R4
+    - R9
+  - Two field-effect transistors interface the second terminal to the ESP module. R9 pulls the Q2 gate low.
+edges:
+- - 1
+  - 2
+  - Input
+  - 5V
+- - 2
+  - 0
+  - Supply
+  - 3.3V
+- - 0
+  - 3
+  - Boot and UART
+  - /ICSP_TX
+  - /ICSP_RX
+  - /IO0_FLASH
+  - Net-(S1-2)
+- - 4
+  - 5
+  - Terminal 1
+  - Net-(J2-Pin_1)
+- - 4
+  - 6
+  - Terminal 2
+  - Net-(J2-Pin_2)
+- - 0
+  - 5
+  - Sense
+  - Net-(IC3-PadIO13)
+- - 0
+  - 6
+  - Interface
+  - Net-(Q1-D)
+  - Net-(Q2-G)
+nested:
+  B1:
+  - module: bias
+    label: Enable and boot bias
+    refs:
+    - R5
+    - R6
+    note: R5 pulls EN high and R6 pulls IO15 low.

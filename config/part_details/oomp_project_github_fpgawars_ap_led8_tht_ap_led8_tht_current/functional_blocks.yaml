@@ -1,0 +1,40 @@
+title: ap-led8-tht
+family: lighting
+pattern:
+- board_pattern
+- lighting
+note: Eight independent inputs drive eight LED positions with a common ground connection.
+check: No discrete series resistors are shown in the LED paths. Confirm the intended drive circuitry before use.
+nodes:
+- - indicator/parallel
+  - Parallel indicator bank
+  - - D0
+    - D1
+    - D2
+    - D3
+    - D4
+    - D5
+    - D6
+    - D7
+  - Each LED has its own signal line and shares the common return.
+- - connector/header/data
+  - LED inputs
+  - - J1
+  - The eight contacts route directly to led0 through led7.
+- - connector/header/power
+  - Ground return
+  - - J2
+  - J2 carries the shared ground net.
+edges:
+- - 0
+  - 1
+  - LED inputs
+  - /led0
+  - /led1
+  - /led2
+  - /led3
+  - /led4
+  - /led5
+  - /led6
+  - /led7
+nested: {}

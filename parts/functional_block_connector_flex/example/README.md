@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Flex examples
 
-[Parent function](../README.md) · 35 distinct designs · 37 occurrences
+[Parent function](../README.md) · 37 distinct designs · 39 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -40,4 +40,6 @@
 | [example_0033](example_0033/README.md) | SparkFun HSTX PTH Breakout · e22c11 | sparkfun | 1 | 1 |
 | [example_0034](example_0034/README.md) | Spark Fun RTK Express · e8310f | sparkfun | 2 | 2 |
 | [example_0035](example_0035/README.md) | SparkFun Qwiic OLED Display (1.5 in., 128x128) · e95960 | sparkfun | 1 | 1 |
+| [example_0037](example_0037/README.md) | adapter · d96261 | zephray | 1 | 1 |
+| [example_0038](example_0038/README.md) | adapter · d96261 | zephray | 1 | 1 |
 <!-- block-examples:end -->

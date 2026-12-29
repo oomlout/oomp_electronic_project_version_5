@@ -125,7 +125,7 @@ def managed(file, body, verify):
     return write(file, new, verify)
 
 
-def publish(specs, verify=False):
+def publish(specs, verify=False, *, selected=None, workers=10):
     from ..reading.working import frequency, board_contents
     from ..summary_preview.working import pattern_svg
 
@@ -346,8 +346,12 @@ def publish(specs, verify=False):
             n += managed(folder / "example/README.md", "\n".join(lines), verify)
         return n
 
-    with ThreadPoolExecutor(10) as pool:
-        count = crosswalk(circuits, verify) + sum(pool.map(family, sorted(members)))
+    selected_paths=set(members)
+    if selected is not None:
+        require(set(selected)<=circuits.keys(), "Missing pattern examples")
+        selected_paths={path for path, rows in members.items() if any(r['board'] in selected for r in rows)}
+    with ThreadPoolExecutor(workers) as pool:
+        count = crosswalk(circuits, verify) + sum(pool.map(family, sorted(selected_paths)))
     print(
         len(members),
         "technical board patterns,",

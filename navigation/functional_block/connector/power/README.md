@@ -7,14 +7,14 @@
 
 ## Connector groups
 
-624 connector references on 393 boards. [Classification guide](../../../../boards/functional_blocks/connectors/README.md)
+626 connector references on 395 boards. [Classification guide](../../../../boards/functional_blocks/connectors/README.md)
 
 | Group | Boards | Connectors |
 |---|---:|---:|
-| [Header](header/README.md) | 253 | 394 |
-| [JST](jst/README.md) | 216 | 230 |
+| [Header](header/README.md) | 254 | 395 |
+| [JST](jst/README.md) | 217 | 231 |
 
-## [Examples · 37](../../../../parts/functional_block_connector_power/example/README.md)
+## [Examples · 47](../../../../parts/functional_block_connector_power/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_connector_power/example/example_0001/README.md) · Adafruit USB Li Ion Li Poly Charger · B12
 - [example_0002](../../../../parts/functional_block_connector_power/example/example_0002/README.md) · Adafruit RGB Matrix Feather Wing · B8

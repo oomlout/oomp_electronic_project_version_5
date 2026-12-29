@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Oscillator examples
 
-[Parent function](../README.md) · 9 distinct designs · 10 occurrences
+[Parent function](../README.md) · 12 distinct designs · 13 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -14,4 +14,7 @@
 | [example_0007](example_0007/README.md) | Spark Fun Mini Gen · 76a106 | sparkfun | 1 | 1 |
 | [example_0008](example_0008/README.md) | cryptoshield · 7a87b0 | sparkfun | 1 | 1 |
 | [example_0009](example_0009/README.md) | Red VThing Plus · a80b4f | sparkfun | 2 | 2 |
+| [example_0010](example_0010/README.md) | reCamera S101 OV5647 v1.1 · 0151a1 | seeed_studio | 1 | 1 |
+| [example_0011](example_0011/README.md) | reCamera S401 GC2053 · 5abe94 | seeed_studio | 1 | 1 |
+| [example_0013](example_0013/README.md) | usb-sniffer-lite · b40781 | ataradov | 1 | 1 |
 <!-- block-examples:end -->

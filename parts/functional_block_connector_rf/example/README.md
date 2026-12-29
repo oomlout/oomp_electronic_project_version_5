@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # RF examples
 
-[Parent function](../README.md) · 22 distinct designs · 24 occurrences
+[Parent function](../README.md) · 24 distinct designs · 26 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -27,4 +27,6 @@
 | [example_0020](example_0020/README.md) | Micro Mod Asset Tracker · f72512 | sparkfun | 1 | 1 |
 | [example_0021](example_0021/README.md) | SparkFun Timing GNSS Breakout - mosaic-T · fbd999 | sparkfun | 1 | 1 |
 | [example_0022](example_0022/README.md) | SparkFun Timing GNSS Breakout - mosaic-T · fbd999 | sparkfun | 1 | 1 |
+| [example_0023](example_0023/README.md) | CAM-M8Q-Breakout_v10 · 266fb4 | watterott | 1 | 1 |
+| [example_0024](example_0024/README.md) | LoRa-Bee_v10 · 44a427 | watterott | 1 | 1 |
 <!-- block-examples:end -->

@@ -1,0 +1,417 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: franticware
+taxonomy_5: usb_to_ps1_mouse_pro
+project_github_user: franticware
+project_github_repository: usb-to-ps1-mouse-pro
+project_github_url: https://github.com/Franticware/usb-to-ps1-mouse-pro
+project_git_url: https://github.com/Franticware/usb-to-ps1-mouse-pro.git
+project_git_ref: 52dc55e40ff131f8ae9213c2c0ff6e7f68f99ae1
+project_sparse_checkout: true
+project_version: current
+project_file_folder: kicad
+project_file_basename: usb2ps1mouse
+project_file_path: kicad/usb2ps1mouse
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: usb2ps1mouse
+taxonomy_7: current
+project_board: usb2ps1mouse
+project_board_name: usb2ps1mouse
+project_board_url: https://github.com/Franticware/usb-to-ps1-mouse-pro/blob/52dc55e40ff131f8ae9213c2c0ff6e7f68f99ae1/kicad/usb2ps1mouse.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - PS1.pretty/Controller_THT90.kicad_mod
+  - RP2040_Board.pretty/RP2040-Zero.kicad_mod
+  - RP2040_board.kicad_sym
+  - fp-lib-table
+  - sym-lib-table
+  - usb2ps1mouse-specific.pretty/USB_A_Sunken.kicad_mod
+  - usb2ps1mouse_specific.kicad_sym
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  - upstream/3-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 7d715013d01e
+  linked_cad: true
+  batch: 8
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 392c8a9c1df582e4f543e291c611b6af32c3ed30768df6e77e7839ceadb37956
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9bbbb2ce078b124db8588f59a891b7a325c24fdac3017621dc4b822f1fe494e3
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 10u/16V
+    footprint: Capacitor_SMD:C_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: U1
+    value: RP2040-Zero
+    footprint: RP2040_Board:RP2040-Zero
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 22R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22_ohm
+    candidate: null
+  - reference: J1
+    value: Conn_01x09_Pin
+    footprint: PS1:Controller_THT90
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10u/16V
+    footprint: Capacitor_SMD:C_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: R1
+    value: 22R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22_ohm
+    candidate: null
+  - reference: U3
+    value: AMS1117-5.0
+    footprint: Package_TO_SOT_SMD:SOT-223-3_TabPin2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: USB_A
+    footprint: usb2ps1mouse-specific:USB_A_Sunken
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 42.7
+  height: 35.0
+  thickness: 1.6
+  origin:
+  - 159.3
+  - 82.5
+  outline:
+  - - - 0.0
+      - 10.2
+    - - 0.0
+      - 11.8
+  - - - 42.7
+      - 0.0
+    - - 37.7
+      - 0.0
+  - - - 42.7
+      - 0.0
+    - - 42.7
+      - 35.0
+  - - - 22.945
+      - 11.226
+    - - 9.991
+      - 11.226
+  - - - 24.5703
+      - 33.0
+    - - 24.0703
+      - 32.4945
+  - - - 0.0
+      - 11.8
+    - - 0.0
+      - 23.2
+  - - - 37.7
+      - 35.0
+    - - 35.7
+      - 33.0
+  - - - 8.848
+      - 12.369
+    - - 8.848
+      - 13.004
+  - - - 0.0
+      - 23.2
+    - - 0.0
+      - 24.8
+  - - - 24.0703
+      - 32.4945
+    - - 24.088
+      - 12.369
+  - - - 8.848
+      - 12.369
+    - - 8.8519
+      - 12.2746
+    - - 8.8636
+      - 12.1809
+    - - 8.883
+      - 12.0884
+    - - 8.9099
+      - 11.9979
+    - - 8.9443
+      - 11.9099
+    - - 8.9858
+      - 11.825
+    - - 9.0341
+      - 11.7438
+    - - 9.089
+      - 11.667
+    - - 9.1501
+      - 11.5949
+    - - 9.2169
+      - 11.5281
+    - - 9.289
+      - 11.467
+    - - 9.3658
+      - 11.4121
+    - - 9.447
+      - 11.3638
+    - - 9.5319
+      - 11.3223
+    - - 9.6199
+      - 11.2879
+    - - 9.7104
+      - 11.261
+    - - 9.8029
+      - 11.2416
+    - - 9.8966
+      - 11.2299
+    - - 9.991
+      - 11.226
+  - - - 35.7
+      - 33.0
+    - - 24.5703
+      - 33.0
+  - - - 0.0
+      - 2.5
+    - - 0.0
+      - 10.2
+  - - - 35.7
+      - 2.0
+    - - 0.5
+      - 2.0
+  - - - 42.7
+      - 35.0
+    - - 37.7
+      - 35.0
+  - - - 8.848
+      - 13.004
+    - - 8.848
+      - 32.5
+  - - - 0.0
+      - 24.8
+    - - 0.0
+      - 32.5
+  - - - 37.7
+      - 0.0
+    - - 35.7
+      - 2.0
+  - - - 0.5
+      - 2.0
+    - - 0.0
+      - 2.5
+  - - - 8.848
+      - 32.5
+    - - 0.0
+      - 32.5
+  - - - 22.945
+      - 11.226
+    - - 23.0394
+      - 11.2299
+    - - 23.1331
+      - 11.2416
+    - - 23.2256
+      - 11.261
+    - - 23.3161
+      - 11.2879
+    - - 23.4041
+      - 11.3223
+    - - 23.489
+      - 11.3638
+    - - 23.5702
+      - 11.4121
+    - - 23.647
+      - 11.467
+    - - 23.7191
+      - 11.5281
+    - - 23.7859
+      - 11.5949
+    - - 23.847
+      - 11.667
+    - - 23.9019
+      - 11.7438
+    - - 23.9502
+      - 11.825
+    - - 23.9917
+      - 11.9099
+    - - 24.0261
+      - 11.9979
+    - - 24.053
+      - 12.0884
+    - - 24.0724
+      - 12.1809
+    - - 24.0841
+      - 12.2746
+    - - 24.088
+      - 12.369
+  holes:
+  - reference: H1
+    role: mounting
+    x: 34.2
+    y: 17.5
+    drill_x: 3.7
+    drill_y: 3.7
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: DATA
+    net: DATA
+    description: PCB net, function unverified
+    side: front
+    x: 40.7
+    y: 33.5
+  - reference: J1
+    pin: '2'
+    name: CMD
+    net: CMD
+    description: PCB net, function unverified
+    side: front
+    x: 40.7
+    y: 29.5
+  - reference: J1
+    pin: '3'
+    name: VMOT
+    net: VMOT
+    description: PCB net, function unverified
+    side: front
+    x: 40.7
+    y: 25.5
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 40.7
+    y: 21.5
+  - reference: J1
+    pin: '5'
+    name: VCON
+    net: VCON
+    description: PCB net, function unverified
+    side: front
+    x: 40.7
+    y: 17.5
+  - reference: J1
+    pin: '6'
+    name: ATT
+    net: ATT
+    description: PCB net, function unverified
+    side: front
+    x: 40.7
+    y: 13.5
+  - reference: J1
+    pin: '7'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 40.7
+    y: 9.5
+  - reference: J1
+    pin: '8'
+    name: unconnected-(J1-Pin_8-Pad8)
+    net: unconnected-(J1-Pin_8-Pad8)
+    description: No named connection in PCB
+    side: front
+    x: 40.7
+    y: 5.5
+  - reference: J1
+    pin: '9'
+    name: ACK
+    net: ACK
+    description: PCB net, function unverified
+    side: front
+    x: 40.7
+    y: 1.5
+  - reference: J2
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 2.46
+    y: 13.99
+  - reference: J2
+    pin: '2'
+    name: DM
+    net: DM
+    description: PCB net, function unverified
+    side: back
+    x: 2.46
+    y: 16.49
+  - reference: J2
+    pin: '3'
+    name: DP
+    net: DP
+    description: PCB net, function unverified
+    side: back
+    x: 2.46
+    y: 18.49
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.46
+    y: 20.99
+  - reference: J2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.425
+    y: 24.0
+  - reference: J2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.425
+    y: 11.0
+# END generated CAD

@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_audio_microphone/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 35](../../../../parts/functional_block_audio_microphone/example/README.md)
+## [Examples · 38](../../../../parts/functional_block_audio_microphone/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_audio_microphone/example/example_0001/README.md) · Adafruit Feather n RF52840 Sense · B20
 - [example_0002](../../../../parts/functional_block_audio_microphone/example/example_0002/README.md) · Adafruit I2 S MEMS Microphone Breakout ICS 43434 · B1

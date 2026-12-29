@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_indicator_status/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 428](../../../../parts/functional_block_indicator_status/example/README.md)
+## [Examples · 438](../../../../parts/functional_block_indicator_status/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_indicator_status/example/example_0001/README.md) · Adafruit LIS3 MDL + LSM6 DSOX · B12
 - [example_0002](../../../../parts/functional_block_indicator_status/example/example_0002/README.md) · feather five · B24

@@ -1,0 +1,643 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: dangerous_prototypes
+taxonomy_5: bus_pirate5_hardware
+project_github_user: dangerous_prototypes
+project_github_repository: BusPirate5-hardware
+project_github_url: https://github.com/DangerousPrototypes/BusPirate5-hardware
+project_git_url: https://github.com/DangerousPrototypes/BusPirate5-hardware.git
+project_git_ref: acb9cd667ce608e7eb560a663938787343b424c4
+project_sparse_checkout: true
+project_version: current
+project_file_folder: adapter-sim-iccard-1REV3C
+project_file_basename: sim-rev3c
+project_file_path: adapter-sim-iccard-1REV3C/sim-rev3c
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: simc
+taxonomy_7: current
+project_board: simc
+project_board_name: SIM and IC card adapter 1 REV3C
+project_board_url: https://github.com/DangerousPrototypes/BusPirate5-hardware/blob/acb9cd667ce608e7eb560a663938787343b424c4/adapter-sim-iccard-1REV3C/sim-rev3c.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - upstream/1-LICENSE.TXT
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 3519d1bc975b
+  linked_cad: true
+  batch: 2
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 82b0501bffb89c448618f399132089678dd6e3b6a42c446ecd5631362bc5cad1
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9b0e6c36c0e6f527c8680886394eb7229d17701d4a08c541a36590c3d7af2a4b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: J3
+    value: Conn_01x10
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: R1
+    value: 2K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2000_ohm
+    candidate: null
+  - reference: J2
+    value: Conn_01x10
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: SW_SPDT
+    footprint: Button_Switch_SMD:SW_SPDT_PCM12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: SIM 8P
+    footprint: SIM_CARDS:SIM-0030
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: SIM 6P
+    footprint: SIM_CARDS:SIM-0036
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: SW_SPDT
+    footprint: Button_Switch_SMD:SW_SPDT_PCM12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: SIM 6P
+    footprint: footprints2:DGLZ-SIM-0004
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 2K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2000_ohm
+    candidate: null
+  - reference: D2
+    value: LED
+    footprint: LED_SMD:LED_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: J1
+    value: 5145300-3
+    footprint: footprints:TE_5145300-3
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 40.1355
+  height: 58.4204
+  thickness: 1.6
+  origin:
+  - 100.0748
+  - 71.12
+  outline:
+  - - - 0.0012
+      - 1.4903
+    - - 0.0012
+      - 56.8948
+  - - - 40.1352
+      - 1.524
+    - - 40.1352
+      - 56.9301
+  - - - 40.1355
+      - 56.9301
+    - - 40.1355
+      - 56.9301
+    - - 40.1308
+      - 57.0487
+    - - 40.1167
+      - 57.1665
+    - - 40.0932
+      - 57.2829
+    - - 40.0605
+      - 57.397
+    - - 40.0189
+      - 57.5081
+    - - 39.9685
+      - 57.6156
+    - - 39.9097
+      - 57.7188
+    - - 39.843
+      - 57.8169
+    - - 39.7686
+      - 57.9094
+    - - 39.6871
+      - 57.9957
+    - - 39.5989
+      - 58.0753
+    - - 39.5048
+      - 58.1475
+    - - 39.4052
+      - 58.2121
+    - - 39.3007
+      - 58.2685
+    - - 39.1921
+      - 58.3164
+    - - 39.0801
+      - 58.3555
+    - - 38.9652
+      - 58.3856
+    - - 38.8484
+      - 58.4065
+    - - 38.7302
+      - 58.418
+    - - 38.6452
+      - 58.4204
+    - - 38.6115
+      - 58.42
+  - - - 1.524
+      - 58.4188
+    - - 1.3982
+      - 58.4135
+    - - 1.2732
+      - 58.398
+    - - 1.1499
+      - 58.3721
+    - - 1.0292
+      - 58.3362
+    - - 0.9118
+      - 58.2904
+    - - 0.7987
+      - 58.2351
+    - - 0.6905
+      - 58.1706
+    - - 0.588
+      - 58.0974
+    - - 0.4918
+      - 58.016
+    - - 0.4028
+      - 57.9269
+    - - 0.3214
+      - 57.8308
+    - - 0.2482
+      - 57.7283
+    - - 0.1837
+      - 57.6201
+    - - 0.1284
+      - 57.5069
+    - - 0.0826
+      - 57.3896
+    - - 0.0466
+      - 57.2689
+    - - 0.0208
+      - 57.1456
+    - - 0.0052
+      - 57.0206
+    - - 0.0
+      - 56.8948
+  - - - 38.6452
+      - 0.0004
+    - - 38.6452
+      - 0.0004
+    - - 38.7638
+      - 0.0051
+    - - 38.8817
+      - 0.0193
+    - - 38.998
+      - 0.0427
+    - - 39.1121
+      - 0.0754
+    - - 39.2233
+      - 0.1171
+    - - 39.3308
+      - 0.1674
+    - - 39.4339
+      - 0.2262
+    - - 39.5321
+      - 0.293
+    - - 39.6246
+      - 0.3673
+    - - 39.7109
+      - 0.4488
+    - - 39.7904
+      - 0.537
+    - - 39.8627
+      - 0.6311
+    - - 39.9272
+      - 0.7308
+    - - 39.9836
+      - 0.8352
+    - - 40.0316
+      - 0.9438
+    - - 40.0707
+      - 1.0559
+    - - 40.1008
+      - 1.1707
+    - - 40.1216
+      - 1.2875
+    - - 40.1331
+      - 1.4057
+    - - 40.1355
+      - 1.4907
+    - - 40.1352
+      - 1.5244
+  - - - 1.5251
+      - 0.0004
+    - - 38.6452
+      - 0.0004
+  - - - 38.6115
+      - 58.42
+    - - 1.524
+      - 58.42
+  - - - 0.0012
+      - 1.4903
+    - - 0.0012
+      - 1.4903
+    - - 0.0059
+      - 1.3717
+    - - 0.02
+      - 1.2539
+    - - 0.0435
+      - 1.1375
+    - - 0.0762
+      - 1.0234
+    - - 0.1178
+      - 0.9122
+    - - 0.1682
+      - 0.8047
+    - - 0.227
+      - 0.7016
+    - - 0.2937
+      - 0.6035
+    - - 0.3681
+      - 0.511
+    - - 0.4496
+      - 0.4247
+    - - 0.5377
+      - 0.3451
+    - - 0.6319
+      - 0.2729
+    - - 0.7315
+      - 0.2083
+    - - 0.836
+      - 0.1519
+    - - 0.9446
+      - 0.104
+    - - 1.0566
+      - 0.0649
+    - - 1.1715
+      - 0.0348
+    - - 1.2883
+      - 0.0139
+    - - 1.4065
+      - 0.0024
+    - - 1.4915
+      - 0.0
+    - - 1.5251
+      - 0.0004
+  holes:
+  - reference: SW1
+    role: locating
+    x: 11.4252
+    y: 2.025
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 8.4252
+    y: 2.025
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: U3
+    role: locating
+    x: 32.5152
+    y: 2.73
+    drill_x: 0.95
+    drill_y: 0.95
+    plating: unplated
+  - reference: U3
+    role: locating
+    x: 23.5152
+    y: 11.03
+    drill_x: 0.75
+    drill_y: 0.75
+    plating: unplated
+  - reference: SW2
+    role: locating
+    x: 8.4252
+    y: 56.46
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW2
+    role: locating
+    x: 11.4252
+    y: 56.46
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 35.5612
+    y: 8.458
+    drill_x: 2.15
+    drill_y: 2.15
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 15.2412
+    y: 52.908
+    drill_x: 2.15
+    drill_y: 2.15
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: VOUT
+    net: VOUT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.0812
+    y: 15.24
+  - reference: J3
+    pin: '2'
+    name: /I{slash}O
+    net: /I{slash}O
+    description: PCB net, function unverified
+    side: front
+    x: 5.0812
+    y: 17.78
+  - reference: J3
+    pin: '3'
+    name: /CLK
+    net: /CLK
+    description: PCB net, function unverified
+    side: front
+    x: 5.0812
+    y: 20.32
+  - reference: J3
+    pin: '4'
+    name: /RST
+    net: /RST
+    description: Reset (inferred)
+    side: front
+    x: 5.0812
+    y: 22.86
+  - reference: J3
+    pin: '5'
+    name: /VPP
+    net: /VPP
+    description: PCB net, function unverified
+    side: front
+    x: 5.0812
+    y: 25.4
+  - reference: J3
+    pin: '6'
+    name: VCC_PIN
+    net: VCC_PIN
+    description: PCB net, function unverified
+    side: front
+    x: 5.0812
+    y: 27.94
+  - reference: J3
+    pin: '7'
+    name: GND_PIN
+    net: GND_PIN
+    description: PCB net, function unverified
+    side: front
+    x: 5.0812
+    y: 30.48
+  - reference: J3
+    pin: '8'
+    name: /C8
+    net: /C8
+    description: PCB net, function unverified
+    side: front
+    x: 5.0812
+    y: 33.02
+  - reference: J3
+    pin: '9'
+    name: /C4
+    net: /C4
+    description: PCB net, function unverified
+    side: front
+    x: 5.0812
+    y: 35.56
+  - reference: J3
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.0812
+    y: 38.1
+  - reference: J2
+    pin: '1'
+    name: VOUT
+    net: VOUT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.3532
+    y: 15.24
+  - reference: J2
+    pin: '2'
+    name: /I{slash}O
+    net: /I{slash}O
+    description: PCB net, function unverified
+    side: front
+    x: 1.3532
+    y: 17.78
+  - reference: J2
+    pin: '3'
+    name: /CLK
+    net: /CLK
+    description: PCB net, function unverified
+    side: front
+    x: 1.3532
+    y: 20.32
+  - reference: J2
+    pin: '4'
+    name: /RST
+    net: /RST
+    description: Reset (inferred)
+    side: front
+    x: 1.3532
+    y: 22.86
+  - reference: J2
+    pin: '5'
+    name: /VPP
+    net: /VPP
+    description: PCB net, function unverified
+    side: front
+    x: 1.3532
+    y: 25.4
+  - reference: J2
+    pin: '6'
+    name: VCC_PIN
+    net: VCC_PIN
+    description: PCB net, function unverified
+    side: front
+    x: 1.3532
+    y: 27.94
+  - reference: J2
+    pin: '7'
+    name: GND_PIN
+    net: GND_PIN
+    description: PCB net, function unverified
+    side: front
+    x: 1.3532
+    y: 30.48
+  - reference: J2
+    pin: '8'
+    name: /C8
+    net: /C8
+    description: PCB net, function unverified
+    side: front
+    x: 1.3532
+    y: 33.02
+  - reference: J2
+    pin: '9'
+    name: /C4
+    net: /C4
+    description: PCB net, function unverified
+    side: front
+    x: 1.3532
+    y: 35.56
+  - reference: J2
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.3532
+    y: 38.1
+  - reference: J1
+    pin: C1
+    name: /VCC
+    net: /VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 12.5812
+    y: 22.428
+  - reference: J1
+    pin: C2
+    name: /RST
+    net: /RST
+    description: Reset (inferred)
+    side: back
+    x: 12.5812
+    y: 24.968
+  - reference: J1
+    pin: C3
+    name: /CLK
+    net: /CLK
+    description: PCB net, function unverified
+    side: back
+    x: 12.5812
+    y: 27.508
+  - reference: J1
+    pin: C4
+    name: /C4
+    net: /C4
+    description: PCB net, function unverified
+    side: back
+    x: 12.5812
+    y: 30.048
+  - reference: J1
+    pin: C5
+    name: /SIM_GND
+    net: /SIM_GND
+    description: PCB net, function unverified
+    side: back
+    x: 38.2212
+    y: 22.428
+  - reference: J1
+    pin: C6
+    name: /VPP
+    net: /VPP
+    description: PCB net, function unverified
+    side: back
+    x: 38.2212
+    y: 24.968
+  - reference: J1
+    pin: C7
+    name: /I{slash}O
+    net: /I{slash}O
+    description: PCB net, function unverified
+    side: back
+    x: 38.2212
+    y: 27.508
+  - reference: J1
+    pin: C8
+    name: /C8
+    net: /C8
+    description: PCB net, function unverified
+    side: back
+    x: 38.2212
+    y: 30.048
+  - reference: J1
+    pin: SW1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 19.9112
+    y: 35.128
+  - reference: J1
+    pin: SW2
+    name: Net-(D1-K)
+    net: Net-(D1-K)
+    description: PCB net, function unverified
+    side: back
+    x: 19.9112
+    y: 37.668
+# END generated CAD

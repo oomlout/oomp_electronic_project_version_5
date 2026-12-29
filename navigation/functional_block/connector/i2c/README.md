@@ -7,12 +7,12 @@
 
 ## Connector groups
 
-1,503 connector references on 784 boards. [Classification guide](../../../../boards/functional_blocks/connectors/README.md)
+1,520 connector references on 792 boards. [Classification guide](../../../../boards/functional_blocks/connectors/README.md)
 
 | Group | Boards | Connectors |
 |---|---:|---:|
-| [Header](header/README.md) | 543 | 603 |
-| [JST](jst/README.md) | 531 | 900 |
+| [Header](header/README.md) | 549 | 610 |
+| [JST](jst/README.md) | 535 | 910 |
 
 ## [Examples · 12](../../../../parts/functional_block_connector_i2c/example/README.md)
 
@@ -25,10 +25,15 @@
 
 ## More specific functions
 
+- [Breakout garden](breakout_garden/README.md)
 - [Easyc](easyc/README.md)
+- [Gravity](gravity/README.md)
+- [Grove](grove/README.md)
 - [Header](header/README.md)
 - [Jst sh](jst_sh/README.md)
+- [Piicodev](piicodev/README.md)
 - [Qwiic](qwiic/README.md)
+- [Stemma](stemma/README.md)
 - [Stemma qt](stemma_qt/README.md)
 - [Trrs](trrs/README.md)
 <!-- block-examples:end -->

@@ -51,6 +51,8 @@ def single_contact_reason(reference, footprint):
 _PROBE_LANDS = {
     # Actual copper dimensions in mm. Some imported values name a different size.
     "TESTPOINT-0.75MM": ("1", 0.75, 0.75),
+    "TP_SMD_0.75MM": ("1", 0.75, 0.75),
+    "TP-D35MIL": ("1", 0.889, 0.889),
     "TESTPOINT-1.0MM": ("1", 1.016, 1.016),
     "TESTPOINT-1.25MM": ("1", 1.25, 1.25),
     "B1,27": ("TP", 1.27, 1.27),
@@ -86,6 +88,41 @@ def fabricated_contact_reason(fields, pcb):
 
     def smd(p):
         return p.get("type") == "smd" and not (p.get("drill") or {}).get("diameter")
+
+    # Watterott Eagle solder jumpers can be named LED+ or LED-. The
+    # designator says what they select and does not identify an LED.
+    jumper = re.fullmatch(r"JUMPER([23])(?:-(0201|0402|0603))?(?:_NC)?",name)
+    if (jumper and pcb.get("value")==name.replace("_","-")
+            and fields.get("library_id","").rsplit(":",1)[-1] == pcb["value"]
+            and len(pads)==int(jumper[1]) and all(smd(pad) for pad in pads)):
+        styles = {
+            (2,"0201"): [(0.4,0.4,-0.3),(0.4,0.4,0.3)],
+            (2,"0402"): [(0.8,0.9,-0.55),(0.8,0.9,0.55)],
+            (3,"0402"): [(0.8,0.9,-1.1),(0.8,0.9,0.0),(0.8,0.9,1.1)],
+            (2,"0603"): [(1.25,1.25,-0.76),(1.25,1.25,0.76)],
+            (3,"0603"): [(1.25,1.25,-1.4),(1.0,1.25,0.0),(1.25,1.25,1.4)],
+        }
+        expected=styles.get((len(pads),jumper[2] or "0603"))
+        if expected and all('B.Cu' in (p.get('layers') or []) and
+                            'F.Cu' not in (p.get('layers') or []) for p in pads):
+            # KiCad mirrors local Y for an Eagle jumper on the underside.
+            expected = [(w,h,-y) for w,h,y in expected]
+        observed={pad.get("number"):(*size(pad),(pad.get("local_position") or {}).get("y"))
+                  for pad in pads}
+        if (expected and observed=={str(i):point for i,point in enumerate(expected,1)}
+                and all((p.get("local_position") or {}).get("x")==0 for p in pads)):
+            return "Eagle solder jumper on the PCB. The marked circuit name is not a purchased device."
+
+    # Watterott's PASSER is a pinless optical registration mark, not a crystal.
+    if (len(pads)==1 and (name,pcb.get("value")) in {
+            ("PASSER_07MM","PASSER-07"), ("PASSER","PASSER")}
+            and re.fullmatch(r"X[0-9]+",pcb.get("reference") or "")
+            and numbers=={"X"} and smd(pads[0])
+            and (size(pads[0])==(.7,.7) or name=="PASSER" and size(pads[0])==(.762,.762))
+            and pads[0].get("shape") in {"roundrect","circle"}
+            and "net" in pads[0] and not pads[0]["net"]
+            and set(pads[0].get("layers") or ()) in ({"F.Cu"},{"F.Cu","F.Mask"},{"B.Cu"},{"B.Cu","B.Mask"})):
+        return f"Unconnected {size(pads[0])[0]} mm Eagle registration mark. No component is fitted."
 
     def bare(p):
         layers = set(p.get("layers") or [])

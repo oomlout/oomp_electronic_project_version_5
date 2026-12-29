@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_input_potentiometer/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 11](../../../../parts/functional_block_input_potentiometer/example/README.md)
+## [Examples · 12](../../../../parts/functional_block_input_potentiometer/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_input_potentiometer/example/example_0001/README.md) · Adafruit Neo Pot Breakout · B6
 - [example_0002](../../../../parts/functional_block_input_potentiometer/example/example_0002/README.md) · Adafruit Slider Trinkey · B5

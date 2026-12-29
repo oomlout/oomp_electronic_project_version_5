@@ -41,4 +41,5 @@
 | [example_0054](example_0054/README.md) | Purpletooth Jamboree · 1ea811 | sparkfun | partial |
 | [example_0055](example_0055/README.md) | Brain Machine · bf542b | adafruit | partial |
 | [example_0056](example_0056/README.md) | Adafruit VS1053 Headphone Feather Wing · f6776d | adafruit | complete |
+| [example_0057](example_0057/README.md) | fiberaudio-pm · a14664 | islandcontroller | proposed |
 <!-- pattern-examples:end -->

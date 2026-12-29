@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [logic](../functional_block_logic/README.md) / [inverter](../functional_block_logic_inverter/README.md)
 
-**15 designs** · 16 uses · [Browse numbered examples](example/README.md)
+**16 designs** · 17 uses · [Browse numbered examples](example/README.md)
 
 [<img width="500" src="example/example_0001/circuit.svg" alt="Circuit from example_0001">](example/example_0001/README.md)
 
@@ -22,7 +22,7 @@
 - [example_0004](example/example_0004/README.md) · Spark Fun Micro Mod GNSS Function Board ZED F9 P · B66
 - [example_0005](example/example_0005/README.md) · Spark Fun Micro Mod Function SARA R5 · B56
 
-[All 15 examples](example/README.md)
+[All 16 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

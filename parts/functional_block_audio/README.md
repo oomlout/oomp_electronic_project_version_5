@@ -20,6 +20,7 @@
 - [Output filter](../functional_block_audio_output_filter/README.md)
 - [Playback](../functional_block_audio_playback/README.md)
 - [Player](../functional_block_audio_player/README.md)
+- [Preamplifier](../functional_block_audio_preamplifier/README.md)
 - [Speaker](../functional_block_audio_speaker/README.md)
 - [Spectrum analyzer](../functional_block_audio_spectrum_analyzer/README.md)
 - [Speech synthesizer](../functional_block_audio_speech_synthesizer/README.md)

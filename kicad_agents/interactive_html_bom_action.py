@@ -170,16 +170,31 @@ def generate_interactive_html_bom(details):
         with tempfile.TemporaryDirectory(dir=output_directory) as directory:
             temporary = Path(directory)
             source = _compatible_board(pcb_file, temporary, target, board_format, details.get('project_kicad_cli'))
-            command = [str(python_executable), str(INTERACTIVE_HTML_BOM_SCRIPT), "--no-browser",
+            # pcbnew sends missing-font warnings to modal wx dialogs by default.
+            # Preserve the diagnostics on stderr so an unattended build can finish.
+            launcher = """import runpy,sys
+sys.argv.pop(0)
+try:
+    import wx
+except ImportError:
+    pass
+else:
+    sink=wx.LogStderr()
+    previous=wx.Log.SetActiveTarget(sink)
+runpy.run_path(sys.argv[0],run_name='__main__')"""
+            command = [str(python_executable), "-c", launcher, str(INTERACTIVE_HTML_BOM_SCRIPT), "--no-browser",
                        "--dest-dir", str(temporary), "--name-format", "ibom", str(source)]
             completed = subprocess.run(command,
                                        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
                                        cwd=data_directory,
-                env={**os.environ, "INTERACTIVE_HTML_BOM_NO_DISPLAY": "1"},
+                env={**os.environ, "INTERACTIVE_HTML_BOM_NO_DISPLAY": "1", "INTERACTIVE_HTML_BOM_CLI_MODE": "1"},
                 capture_output=True, text=True, timeout=1100)
             result = temporary/"ibom.html"
             if completed.returncode or not result.is_file() or not result.stat().st_size:
                 raise RuntimeError(completed.stderr.strip() or completed.stdout.strip() or "InteractiveHtmlBom produced no HTML")
+            for warning in dict.fromkeys(completed.stderr.splitlines()):
+                if warning.strip() and not warning.startswith("Adding duplicate image handler"):
+                    print("InteractiveHtmlBom:",warning,flush=True)
             result.replace(output_file)
             message = "InteractiveHtmlBom generated successfully."
             if source != pcb_file:

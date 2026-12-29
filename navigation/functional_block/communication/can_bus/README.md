@@ -5,9 +5,11 @@
 
 [Part record](../../../../parts/functional_block_communication_can_bus/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 1](../../../../parts/functional_block_communication_can_bus/example/README.md)
+## [Examples · 3](../../../../parts/functional_block_communication_can_bus/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_communication_can_bus/example/example_0001/README.md) · OBD II UART · B55
+- [example_0004](../../../../parts/functional_block_communication_can_bus/example/example_0004/README.md) · CANdiy-FD-Shield_v11 · B2
+- [example_0005](../../../../parts/functional_block_communication_can_bus/example/example_0005/README.md) · CANdiy-FD-Shield_v11 · B3
 
 ## More specific functions
 

@@ -136,9 +136,41 @@ def pattern(row,d):
     return ['board_pattern',kind]+([bus] if bus else [])+[row['owner'].lower()]
 
 
+def diagram_edges(edges, parts, routes=None):
+    """Resolve auto-generated PCB names only with identical schematic endpoints."""
+    schematic=defaultdict(set)
+    copper=defaultdict(set)
+    for ref,item in parts.items():
+        for p in item['pins']:
+            endpoint=ref,p['pin'],p['unit']
+            schematic[p['net']].add(endpoint)
+            for net in p['pcb_nets']:copper[net].add(endpoint)
+    names={}
+    for edge in edges:
+        for net in edge[3:]:
+            if net in schematic or len(copper[net])<2:continue
+            if routes is not None:
+                endpoints={ref+'.'+pin for ref,pin,unit in copper[net]}
+                if endpoints!=set(routes.get(net,{}).get('terminals',[])):continue
+            anonymous=net.startswith('Net-(') or re.fullmatch(r'N\$[0-9]+',net)
+            if not anonymous and '{slash}' not in net:continue
+            candidates=[name for name,terms in schematic.items() if name
+                        and (name.startswith('Net-(') if anonymous else name==net.replace('{slash}','/'))
+                        and terms==copper[net] and name not in copper]
+            if len(candidates)==1 and not any(pins & copper[net] for other,pins in copper.items() if other!=net):
+                names[net]=candidates[0]
+    return [[a,b,title,*[names.get(net,net) for net in nets]] for a,b,title,*nets in edges],names
+
+
 def partition(row,seen,decision):
     path=packet(row)/'proposal.yaml'
-    spec=read(path)[row['short']] if path.exists() else {}
+    if row['wave']=='Next':
+        from ...common.working import ROOT
+        path=ROOT/'config/part_details'/row['project_id']/'functional_blocks.yaml'
+        spec=read(path) if path.exists() else {}
+        decision=spec.get('decision',decision)
+    else:
+        spec=read(path)[row['short']] if path.exists() else {}
     evidence,routing,issues=collect(row,seen,decision,spec)
     from ..overlay.working import repair,TARGETS
     from ..families.working import active,detail
@@ -173,7 +205,12 @@ def partition(row,seen,decision):
                 node[1]=decision['label']
                 node[3]=decision['identity']+' per project owner'
         spec['check']=decision['check']
+    renamed={}
+    if row['wave']=='Next' and spec.get('edges'):
+        edges,renamed=diagram_edges(spec['edges'],parts,routing['routes'])
+        if renamed:spec=dict(spec,edges=edges)
     d,*_=analyze(dict(row,id=row['project_id']),spec,evidence=evidence)
+    if renamed:d['diagram_net_aliases']=renamed
     d.update(schema=2,routing=routing,issues=issues,pattern_path=pattern(row,d),
         membership_method='proposal' if path.exists() else 'machine',outline=seen[1].get('outline',[]),
         holes=[h for h in seen[1].get('holes',[]) if h.get('plating')=='unplated'])
@@ -192,6 +229,10 @@ def partition(row,seen,decision):
     if active(row):
         from ..families.working import update
         update(d,info,row)
+    if row['wave']=='Next':
+        path=spec.get('pattern',d['pattern_path'][:-1])
+        check(path[0]=='board_pattern' and all(re.fullmatch('[a-z0-9_]+',v) for v in path),'invalid pattern')
+        d['pattern_path']=path
     d['board_pattern']='_'.join(d['pattern_path'])
     if not d['outline']:
         d['coordinates']='Absolute PCB coordinates, mm. No verified outline.'

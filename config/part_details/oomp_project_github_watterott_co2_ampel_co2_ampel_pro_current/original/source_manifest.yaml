@@ -1,0 +1,17 @@
+format: eagle
+upstream_repository: https://github.com/watterott/CO2-Ampel.git
+upstream_commit: 74d2114c5f10070467c8033bf9d1b68115a52ff3
+upstream_ref: 74d2114c5f10070467c8033bf9d1b68115a52ff3
+upstream_design: hardware/CO2-Ampel-Pro_v12
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/watterott/CO2-Ampel/74d2114c5f10070467c8033bf9d1b68115a52ff3/hardware/CO2-Ampel-Pro_v12.brd
+  sha256: 65b8f39b0ded7bc76404938e06fa616c47ffc30e78c09417a55bd5f60806a28c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/watterott/CO2-Ampel/74d2114c5f10070467c8033bf9d1b68115a52ff3/hardware/CO2-Ampel-Pro_v12.sch
+  sha256: 5c7c0f75ce9d5696a89fa325c7fd2df2d56b739a4aab9df2528c465e90605679
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/watterott/CO2-Ampel/74d2114c5f10070467c8033bf9d1b68115a52ff3/README.md
+  sha256: 735816617c1ea39fa69c1b642c2468186b3691fd6a37e526794e764b68879ce1
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

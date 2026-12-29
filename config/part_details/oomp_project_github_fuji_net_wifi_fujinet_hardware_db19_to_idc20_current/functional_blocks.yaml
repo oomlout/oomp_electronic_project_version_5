@@ -1,0 +1,42 @@
+title: db19-to-idc20
+family: adapter_floppy
+pattern:
+- board_pattern
+- adapter
+- floppy
+note: The Apple II floppy adapter maps DB-19 signals to an IDC ribbon connector with configurable auxiliary connections.
+check: Verify jumper positions and cable orientation. The three return nets have distinct names.
+nodes:
+- - connector/data
+  - Apple II DB-19 plug
+  - - J1
+  - The plug carries drive select, read and write signals, phase lines, power and returns.
+- - connector/header/power_data
+  - IDC-20 interface
+  - - J2
+  - The IDC header routes the drive-control and data lines to the ribbon cable.
+- - configuration/jumper
+  - Rail and drive selection
+  - - JP1
+    - JP2
+    - JP4
+    - TP1
+  - JP1 and JP2 select the auxiliary power paths. JP4 selects the connection to IDC pin 17. TP1 exposes the second
+    drive signal.
+edges:
+- - 0
+  - 1
+  - Disk data
+  - /A2_RD_DATA
+  - /A2_WR_DATA
+  - /A2_WREQ
+- - 0
+  - 2
+  - Selection
+  - /DB19_DRIVE2
+  - /DB19_12V
+- - 1
+  - 2
+  - Pin 17
+  - /IDC_PIN17
+nested: {}

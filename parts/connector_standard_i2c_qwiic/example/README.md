@@ -5,7 +5,7 @@
 
 Named Qwiic connections on an I²C bus. Check the four contacts against the mating cable.
 
-Open an example to see why the board appears here. 249 boards, one example per board.
+Open an example to see why the board appears here. 251 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -16,8 +16,10 @@ Open an example to see why the board appears here. 249 boards, one example per b
 | [example_0217](example_0217/README.md) | [Black Board · e175ef](example_0217/README.md) | J4 |
 | [example_0154](example_0154/README.md) | [Black Board Artemis · 9ea8de](example_0154/README.md) | J4 |
 | [example_0075](example_0075/README.md) | [Black Board Artemis ATP · 4be990](example_0075/README.md) | J4 |
+| [example_0250](example_0250/README.md) | [Bus Pirate multi-bus adapter 1 REV1 · 44a93f](example_0250/README.md) | J1, J2, J3, J4 |
 | [example_0040](example_0040/README.md) | [CAP1203 · 25b6d0](example_0040/README.md) | J1, J2 |
 | [example_0079](example_0079/README.md) | [Capacitive Soil Moisture Sensor CY8CMBR3102 · 4dc7a7](example_0079/README.md) | J1, J2 |
+| [example_0251](example_0251/README.md) | [CO2-Ampel-Pro_v12 · b15559](example_0251/README.md) | J4 |
 | [example_0206](example_0206/README.md) | [DA16200 Thing Plus · d1a3bf](example_0206/README.md) | J3 |
 | [example_0046](example_0046/README.md) | [ESP32 BLDC Motor Driver · 2ae693](example_0046/README.md) | J7 |
 | [example_0119](example_0119/README.md) | [ESP32 Lo Ra 1 Channel Gateway · 7c83a9](example_0119/README.md) | J6 |

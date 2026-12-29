@@ -5,6 +5,7 @@
 
 ## More specific functions
 
+- [Button](../functional_block_input_button/README.md)
 - [Contact array](../functional_block_input_contact_array/README.md)
 - [Encoder](../functional_block_input_encoder/README.md)
 - [Illuminated encoder](../functional_block_input_illuminated_encoder/README.md)

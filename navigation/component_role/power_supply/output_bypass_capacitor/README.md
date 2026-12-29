@@ -5,13 +5,13 @@
 
 Supplies short load transients on the output side.
 
-**639 distinct boards** · component_role_power_supply_output_bypass_capacitor · [Data](../../../../parts/component_role_power_supply_output_bypass_capacitor/working.yaml) · [AI notes](../../../../parts/component_role_power_supply_output_bypass_capacitor/README_AI.md)
+**643 distinct boards** · component_role_power_supply_output_bypass_capacitor · [Data](../../../../parts/component_role_power_supply_output_bypass_capacitor/working.yaml) · [AI notes](../../../../parts/component_role_power_supply_output_bypass_capacitor/README_AI.md)
 
 [![Output bypass capacitor](../../../../parts/component_role_power_supply_output_bypass_capacitor/summary.svg)](../../../../parts/component_role_power_supply_output_bypass_capacitor/summary.svg)
 
 Confirm the regulator output, return and local intent before assigning the role. Exclude a downstream load bypass with no evidence of regulator association.
 
-## [Browse all 639 examples](../../../../parts/component_role_power_supply_output_bypass_capacitor/example/README.md)
+## [Browse all 643 examples](../../../../parts/component_role_power_supply_output_bypass_capacitor/example/README.md)
 
 | Example | Board | References |
 |---|---|---|

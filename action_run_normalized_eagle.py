@@ -22,7 +22,7 @@ from project_config import ROOT, COMPONENT_PARTS, COMPONENT_INDEX, ensure_compon
 from kicad_agents.kicad_cli import find_kicad_cli, supports_project_import
 from kicad_agents.normalized_readme import board_readme
 from kicad_agents.oomp_assembly import blender_executable
-from kicad_agents.project_git_action import referenced_sheets
+from kicad_agents.project_git_action import referenced_sheets, project_roots
 from kicad_agents.review_log import group_key, print_match_report, read_evidence, review_result
 from kicad_agents.work_queue import FileHashes, activity, load_json, progress, queue_lock, run_queue, save_json
 from kicad_agents.workbook_stages import WorkbookStages
@@ -56,9 +56,44 @@ def conversion_inputs(board):
             progress(f'{name} changed since migration | SHA-256 {digest}', indent=8)
         records[name] = digest
     if manifest['format'] == 'kicad' and 'working.kicad_pcb' in records:
-        return {'format': 'kicad', 'files': records}
+        item={'format': 'kicad', 'files': records}
+        pcb_data=(original/'working.kicad_pcb').read_bytes()
+        if b'(module ' in pcb_data:
+            from boards.definitions.working import read
+            cfg=ROOT/'config/part_details'/board.name/'working.yaml'
+            if cfg.is_file() and read(cfg).get('catalogue_expansion',{}).get('linked_cad'):
+                from boards.ingestion.legacy_board import working as legacy
+                item['legacy_upgrade']=checksum(Path(legacy.__file__))
+        elif b'oval' in pcb_data:
+            from boards.ingestion.expansion import oval
+            if oval.SHORT.search(pcb_data):
+                from boards.definitions.working import read
+                cfg=ROOT/'config/part_details'/board.name/'working.yaml'
+                if cfg.is_file() and read(cfg).get('catalogue_expansion',{}).get('linked_cad'):
+                    item['equal_axis_drill']=checksum(Path(oval.__file__))
+        if manifest.get('local_libraries'):
+            from boards.ingestion.local_libraries import working as libs
+            item['local_libraries']=dict(recipe=checksum(Path(libs.__file__)),tables=manifest['local_libraries'])
+        if manifest.get('legacy_sheet') in ('Eeschema 2','Eeschema 4','Eeschema 5'):
+            from boards.ingestion.legacy_schematic import working as legacy_sch
+            if not {'working.sch','working-cache.lib','working.pro'}<=records.keys():raise ValueError('Missing legacy sources')
+            item['legacy_sheet']=checksum(Path(legacy_sch.__file__))
+            from boards.ingestion.expansion import legacy_identity
+            kind=legacy_identity.applies(board.name,records)
+            if kind:item['legacy_identity']={'kind':kind,'recipe':checksum(Path(legacy_identity.__file__))}
+        return item
     if manifest['format'] == 'eagle' and {'working.brd', 'working.sch'} <= records.keys():
-        return {'format': 'eagle', 'files': records}
+        from boards.ingestion.expansion import eagle_labels
+        from boards.ingestion.expansion import eagle_nets
+        item = {'format': 'eagle', 'files': records}
+        from boards.ingestion.expansion import eagle_supply
+        if eagle_supply.applies(board.name,records):
+            item['supply_net']=checksum(Path(eagle_supply.__file__))
+        if eagle_nets.applies(board.name, records):
+            item['net_layer'] = checksum(Path(eagle_nets.__file__))
+        if eagle_labels.applies(board.name, records):
+            item['clock_label'] = checksum(Path(eagle_labels.__file__))
+        return item
     if manifest['format'] == 'eagle' and manifest.get('eagle_via_array') and 'working.brd' in records:
         from boards.ingestion.eagle.working import via_array
         array = via_array((original/'working.brd').read_bytes())
@@ -94,6 +129,8 @@ def conversion_is_current(board, inputs):
         required = ('working.kicad_pcb',)
         if (destination/'working.kicad_sch').exists():
             return False
+    if inputs.get('legacy_sheet'):
+        required=set(required)|{'working.kicad_sch','working.kicad_pro','legacy_sheet.json'}
     if any(not (destination/name).is_file() for name in set(previous or ()) | set(required)):
         return False
     if not all((destination/name).stat().st_size for name in required if name.startswith('working.kicad_')):
@@ -104,10 +141,10 @@ def conversion_is_current(board, inputs):
     elif native:
         if previous is None:
             previous = inventory(destination)  # First-time adoption of an unrecorded native copy.
-        current = previous == inputs['files']
+        current = not inputs.get('local_libraries') and not inputs.get('legacy_upgrade') and not inputs.get('legacy_sheet') and previous == inputs['files']
     else:
         files, retry = legacy_import(board)
-        current = files == inputs['files']
+        current = not inputs.get('supply_net') and not inputs.get('clock_label') and files == inputs['files']
     if current and saved.get('conversion_inputs') != inputs:
         saved.update(conversion_inputs=inputs, conversion_needs_checkpoint=retry)
         if previous is not None:
@@ -126,6 +163,24 @@ def convert_sources(board, run, inputs):
         for name in inputs['files']:
             (converted/name).parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(original/name, converted/name)
+        if inputs.get('equal_axis_drill'):
+            from boards.ingestion.expansion.oval import expanded
+            layout=converted/'working.kicad_pcb'
+            layout.write_bytes(expanded(layout.read_bytes()))
+            progress('Expanded verified equal-axis oval drill dimensions in converted copy',indent=8)
+        if inputs.get('local_libraries'):
+            from boards.ingestion.local_libraries.working import relocate
+            relocate(converted,yaml.safe_load((original/'source_manifest.yaml').read_bytes()))
+        if inputs.get('legacy_upgrade'):
+            from boards.ingestion.legacy_board.working import upgrade
+            upgrade(converted/'working.kicad_pcb')
+        if inputs.get('legacy_sheet'):
+            from boards.ingestion.legacy_schematic.working import upgrade as convert_sheet
+            if inputs.get('legacy_identity'):
+                from boards.ingestion.expansion.legacy_identity import convert
+                evidence=convert(converted,original,inputs['legacy_identity']['kind'],convert_sheet,find_kicad_cli())
+            else:evidence=convert_sheet(converted,find_kicad_cli(),original/'working.kicad_pcb')
+            progress('Verified legacy sheet '+str(evidence),indent=8)
         progress('Copied verified native KiCad sources', indent=8)
         return converted
     cli = find_kicad_cli()
@@ -138,17 +193,31 @@ def convert_sources(board, run, inputs):
         raise RuntimeError('Eagle conversion requires KiCad CLI project import')
     # CreateProcess can reject a long working directory even when Python can
     # access the same files. Keep both the import and its generated library paths short.
-    if sys.platform == 'win32' and len(str(converted.resolve()/'working.kicad_pcb')) >= 248:
+    if inputs.get('net_layer') or (sys.platform == 'win32' and len(str(converted.resolve()/'working.kicad_pcb')) >= 248):
         with tempfile.TemporaryDirectory(prefix='oomp-') as temp:
             short = Path(temp)
             for ext in ('brd', 'sch'):
                 shutil.copy2(original/f'working.{ext}', short/f'working.{ext}')
             output = short/'out'
             output.mkdir()
+            if inputs.get('net_layer'):
+                from boards.ingestion.expansion import eagle_nets
+                if not eagle_nets.applies(board.name,inputs['files']):
+                    raise ValueError('Net layer restoration requires reviewed sources')
+                expected=eagle_nets.restore(short)
             import_eagle(cli, short, output)
+            if inputs.get('net_layer'):
+                eagle_nets.verify(cli,output,expected)
+                progress('Restored missing Eagle Nets layer in temporary import and verified 19 wires across six nets',indent=8)
             shutil.copytree(output, converted, dirs_exist_ok=True)
     else:
         import_eagle(cli, original, converted)
+    if inputs.get('supply_net'):
+        from boards.ingestion.expansion import eagle_supply
+        progress(eagle_supply.restore(cli,converted,original,board.name,inputs['files']),indent=8)
+    if inputs.get('clock_label'):
+        from boards.ingestion.expansion import eagle_labels
+        progress(eagle_labels.restore(cli, converted, board.name, inputs['files']), indent=8)
     return converted
 
 
@@ -326,8 +395,15 @@ def matched_analysis(board, converted, matches, *, with_coverage=False, files=No
     if matches.get('pcb_sha256', digest) != digest:
         raise ValueError('The converted board changed. Run action_match_only.bat first.')
     scratch = board/'data_not_in_git'
+    primary=converted/'working.kicad_sch'
+    extra=project_roots(primary)[1][1:] if primary.is_file() else []
     for project in sorted(scratch.glob('run-*/workbook/data/generated_data/project.json'),
                           key=lambda path: path.stat().st_mtime_ns, reverse=True):
+        if extra:
+            child=project.parents[1]/'kicad_file_sheets'
+            if any(not (child/p.relative_to(converted.resolve())).is_file() or
+                   hash_file(child/p.relative_to(converted.resolve()))!=hash_file(p) for p in extra):
+                continue
         if with_coverage and not (project.parents[1]/'blender/coverage.json').is_file():
             continue
         if matches.get('analysis_sha256'):

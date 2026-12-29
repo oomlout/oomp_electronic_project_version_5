@@ -1,0 +1,118 @@
+id: oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current
+title: PoE to USB-C PD adapter
+manufacturer: antmicro
+revision: current
+function:
+- sensor_breakout
+- interface
+- adapter
+- breakout
+function_source: inferred
+complexity: advanced
+interface:
+- interface_digital_i2c
+- interface_digital_spi
+- interface_digital_usb
+form_factor: []
+block_part_id:
+- functional_block_communication_usb_bridge
+- functional_block_communication_usb_power_delivery
+- functional_block_connector_ethernet
+- functional_block_connector_usb_type_c
+- functional_block_drive_fan
+- functional_block_mechanical_mounting
+- functional_block_memory_flash_spi
+- functional_block_power_supply_converter
+- functional_block_power_supply_poe
+- functional_block_power_supply_regulator
+- functional_block_power_supply_switching_converter_buck
+- functional_block_sensor_current
+- functional_block_test_point
+functional_blocks: available
+width: 112.0
+height: 56.0
+components: 234
+pins: 70
+layers: 4
+tracks: 1786
+vias: 767
+sheet_count: 5
+net_count: 230
+plots:
+- F.Cu
+- In1.Cu
+- In2.Cu
+- B.Cu
+- F.Paste
+- B.Paste
+- F.Silkscreen
+- B.Silkscreen
+- F.Mask
+- B.Mask
+- Edge.Cuts
+- F.CrtYd
+- B.CrtYd
+- F.Fab
+- B.Fab
+schematic_scope: project
+source_hashes_match: true
+source_files: 10
+pcb_hashes_agree: true
+interface_nets: {}
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/working.yaml
+    - config/part_details/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/original/source_manifest.yaml
+    - parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/working.yaml
+    - parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
+  explanation:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
+  illustrations:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/oomp_normalized/presentation/previews/board.webp
+    - parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Assess pad and net evidence for an identification guide after the pilot.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  sheet_annotations: pending
+  outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_connector_usb_receptacle
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_regulating_element
+- component_role_programming_reset_bias_resistor
+board_pattern:
+- board_pattern_power_converter_usb_pd

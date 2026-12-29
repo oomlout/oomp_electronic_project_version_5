@@ -5,9 +5,9 @@
 
 A 2 × 20 GPIO expansion header. Compare the reference end, rail pins and signal numbering.
 
-**30 distinct boards** · connector_standard_expansion_raspberry_pi_40_pin · [Data](working.yaml) · [AI notes](README_AI.md)
+**32 distinct boards** · connector_standard_expansion_raspberry_pi_40_pin · [Data](working.yaml) · [AI notes](README_AI.md)
 
-## [Browse all 30 examples](example/README.md)
+## [Browse all 32 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|
@@ -16,7 +16,7 @@ A 2 × 20 GPIO expansion header. Compare the reference end, rail pins and signal
 | [example_0003](example/example_0003/README.md) | [Adafruit Ultimate GPS HAT · 1273b3](example/example_0003/README.md) | RPI1 |
 | [example_0004](example/example_0004/README.md) | [Adafruit DPI Kippah · 129b85](example/example_0004/README.md) | RPI1 |
 | [example_0005](example/example_0005/README.md) | [Adafruit Eyes Bonnet · 19b828](example/example_0005/README.md) | RPI1 |
-| [example_0006](example/example_0006/README.md) | [Adafruit Pi TFT+ 2.8in · 2221fd](example/example_0006/README.md) | JP3, RPI1 |
+| [example_0032](example/example_0032/README.md) | [RPi-Display_Bplus_v10 · 1c2138](example/example_0032/README.md) | RPI0 |
 
 The graphic shows [Adafruit Pi TFT 2.4in HAT](example/example_0001/README.md). Check the recorded evidence before reuse.
 

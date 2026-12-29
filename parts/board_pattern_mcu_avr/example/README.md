@@ -65,4 +65,5 @@
 | [example_0058](example_0058/README.md) | adafruit flora mainboard 2 · f05299 | adafruit | partial |
 | [example_0059](example_0059/README.md) | Adafruit ATtiny1616 Breakout · f98347 | adafruit | complete |
 | [example_0060](example_0060/README.md) | Qduino Mini · fa74d4 | sparkfun | complete |
+| [example_0063](example_0063/README.md) | KitTen · 18e808 | freetronics | proposed |
 <!-- pattern-examples:end -->

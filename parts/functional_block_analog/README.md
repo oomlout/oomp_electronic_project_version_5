@@ -15,6 +15,7 @@
 - [Diode](../functional_block_analog_diode/README.md)
 - [Divider](../functional_block_analog_divider/README.md)
 - [Inductor](../functional_block_analog_inductor/README.md)
+- [Input](../functional_block_analog_input/README.md)
 - [Multiplexer](../functional_block_analog_multiplexer/README.md)
 - [Op amp](../functional_block_analog_op_amp/README.md)
 - [Potentiometer](../functional_block_analog_potentiometer/README.md)

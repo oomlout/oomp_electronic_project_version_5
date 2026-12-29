@@ -5,13 +5,13 @@
 
 Returns an open-drain bus line to its high state.
 
-**479 distinct boards** · component_role_communication_i2c_bus_pull_up_resistor · [Data](working.yaml) · [AI notes](README_AI.md)
+**485 distinct boards** · component_role_communication_i2c_bus_pull_up_resistor · [Data](working.yaml) · [AI notes](README_AI.md)
 
 [![I²C bus pull-up resistor](summary.svg)](summary.svg)
 
 Verify SDA or SCL and trace any enable jumper to the correct rail. Exclude address straps and unrelated pull-ups.
 
-## [Browse all 479 examples](example/README.md)
+## [Browse all 485 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|

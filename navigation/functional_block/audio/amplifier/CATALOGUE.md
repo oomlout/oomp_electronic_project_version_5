@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_audio_amplifier/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 55](../../../../parts/functional_block_audio_amplifier/example/README.md)
+## [Examples · 59](../../../../parts/functional_block_audio_amplifier/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_audio_amplifier/example/example_0001/README.md) · Adafruit E Ink Bonnet for Raspberry Pi · B3
 - [example_0002](../../../../parts/functional_block_audio_amplifier/example/example_0002/README.md) · Adafruit I2 S Amplifier BFF · B2

@@ -5,7 +5,7 @@
 
 ## Matching connectors
 
-394 connector references on 253 boards. [Classification guide](../../../../../boards/functional_blocks/connectors/README.md)
+395 connector references on 254 boards. [Classification guide](../../../../../boards/functional_blocks/connectors/README.md)
 
 | Group | Boards | Connectors |
 |---|---:|---:|
@@ -104,5 +104,6 @@
 | 1 | Unknown | [Power](README.md) | [sparkpunk sequencer · 75cf1d · B108 · JP6](../../../../../parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/README.md#inside-the-board) | 1X01NS | [example_1435](../../../../../parts/functional_block_connector_header/example/example_1435/README.md) |
 | 1 | Unknown | [Power](README.md) | [tsunami · 66fd32 · B97 · J6](../../../../../parts/oomp_project_github_sparkfun_tsunami_tsunami_current/README.md#inside-the-board) | 1X01_NO_SILK | [example_2000](../../../../../parts/functional_block_connector_header/example/example_2000/README.md) |
 | 1 | Unknown | [Power](README.md) | [tsunami · 66fd32 · B96 · J7](../../../../../parts/oomp_project_github_sparkfun_tsunami_tsunami_current/README.md#inside-the-board) | 1X01_NO_SILK | [example_2033](../../../../../parts/functional_block_connector_header/example/example_2033/README.md) |
+| 3 | Unknown | [Power](README.md) | [XG_Station_Power · 1bc74f · B1 · J2](../../../../../parts/oomp_project_github_osy_xg_mobile_station_xg_station_power_current/README.md#inside-the-board) | 2351970-1 | [example_0058](../../../../../parts/functional_block_connector_power/example/example_0058/README.md) |
 | 16 | Unknown | [Power](README.md) | [Artemis Dev Kit · a081ce · B33 · J4](../../../../../parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/README.md#inside-the-board) | 1X08_SMD_COMBINED | [example_2450](../../../../../parts/functional_block_connector_header/example/example_2450/README.md) |
 <!-- block-examples:end -->

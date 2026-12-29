@@ -6,11 +6,13 @@
 ## More specific functions
 
 - [Auto reset](../functional_block_programming_auto_reset/README.md)
+- [AVR](../functional_block_programming_avr/README.md)
 - [Boot](../functional_block_programming_boot/README.md)
 - [Boot control](../functional_block_programming_boot_control/README.md)
 - [Debug bias](../functional_block_programming_debug_bias/README.md)
 - [Debug controller](../functional_block_programming_debug_controller/README.md)
 - [Debug port](../functional_block_programming_debug_port/README.md)
+- [Debugger](../functional_block_programming_debugger/README.md)
 - [ISP](../functional_block_programming_isp/README.md)
 - [Reset](../functional_block_programming_reset/README.md)
 - [Reset bias](../functional_block_programming_reset_bias/README.md)

@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Linear regulator examples
 
-[Parent function](../README.md) · 131 distinct designs · 151 occurrences
+[Parent function](../README.md) · 138 distinct designs · 160 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -136,4 +136,11 @@
 | [example_0129](example_0129/README.md) | Spark Fun MP3 Breakout VS1033 D · ffd8c6 | sparkfun | 1 | 1 |
 | [example_0130](example_0130/README.md) | Spark Fun MP3 Breakout VS1033 D · ffd8c6 | sparkfun | 1 | 1 |
 | [example_0131](example_0131/README.md) | Spark Fun MP3 Breakout VS1033 D · ffd8c6 | sparkfun | 1 | 1 |
+| [example_0138](example_0138/README.md) | Breadboard Power Supply · 26c918 | futureshocked | 1 | 1 |
+| [example_0139](example_0139/README.md) | Breadboard Power Supply · 26c918 | futureshocked | 1 | 1 |
+| [example_0146](example_0146/README.md) | KitTen · 18e808 | freetronics | 1 | 1 |
+| [example_0149](example_0149/README.md) | BME280-Breakout_v10 · 543deb | watterott | 3 | 3 |
+| [example_0150](example_0150/README.md) | BreadBoard-Power-Supply_v10 · 761900 | watterott | 1 | 1 |
+| [example_0151](example_0151/README.md) | BreadBoard-Power-Supply_v10 · 761900 | watterott | 1 | 1 |
+| [example_0152](example_0152/README.md) | ESP-WROOM02-Breakout_v10 · 550245 | watterott | 1 | 1 |
 <!-- block-examples:end -->

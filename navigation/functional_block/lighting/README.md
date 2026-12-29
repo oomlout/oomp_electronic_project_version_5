@@ -12,4 +12,5 @@
 - [Illumination](illumination/README.md)
 - [Led](led/README.md)
 - [Led driver](led_driver/README.md)
+- [Led string](led_string/README.md)
 <!-- block-examples:end -->

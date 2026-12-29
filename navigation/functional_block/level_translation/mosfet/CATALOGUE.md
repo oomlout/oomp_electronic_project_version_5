@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_level_translation_mosfet/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 6](../../../../parts/functional_block_level_translation_mosfet/example/README.md)
+## [Examples · 10](../../../../parts/functional_block_level_translation_mosfet/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_level_translation_mosfet/example/example_0001/README.md) · pico dev · B30
 - [example_0002](../../../../parts/functional_block_level_translation_mosfet/example/example_0002/README.md) · Audio Player Breakout MY1690X-16S · B2

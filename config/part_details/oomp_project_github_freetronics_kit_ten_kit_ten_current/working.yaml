@@ -1,0 +1,913 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: freetronics
+taxonomy_5: kit_ten
+project_github_user: freetronics
+project_github_repository: KitTen
+project_github_url: https://github.com/freetronics/KitTen
+project_git_url: https://github.com/freetronics/KitTen.git
+project_git_ref: a1b4b43b29c317db4e3cbd6d460b3b3d5dd29d35
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: KitTen
+project_file_path: KitTen
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: kit_ten
+taxonomy_7: current
+project_board: kit_ten
+project_board_name: KitTen
+project_board_url: https://github.com/freetronics/KitTen/blob/a1b4b43b29c317db4e3cbd6d460b3b3d5dd29d35/KitTen.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-README.md
+  - upstream/2-Changes.txt
+  - upstream/3-Contrib.txt
+  - upstream/4-License_CC_BY-SA.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 4925a3f3dcf6
+  linked_cad: true
+  batch: 22
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 937865209a1a8416f8abff07b673bed3075d0e410ac512ff4221282b9151ca71
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f5d9c36fcae5bca878cbd58224f755a31b7a9a2251828c797f6d146c9ab77dcc
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SCK1
+    value: DC_2_1MM
+    footprint: working-import-fps:POWER_JACK_PTH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED2
+    value: D13
+    footprint: working-import-fps:LED3MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X1
+    value: 16MHz HC49S
+    footprint: working-import-fps:HC49U-V
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C10
+    value: 100nF
+    footprint: working-import-fps:CAP-PTH-SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: 2N7000
+    footprint: working-import-fps:TO92
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: H4
+    value: M100.1
+    footprint: working-import-fps:1X10
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: H3
+    value: Digital_0_7
+    footprint: working-import-fps:1X08
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: LED1
+    value: PWR/BLUE
+    footprint: working-import-fps:LED3MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 100nF
+    footprint: working-import-fps:CAP-PTH-SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: H1
+    value: Digital_0_7
+    footprint: working-import-fps:1X08
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: D1
+    value: 1N4001
+    footprint: working-import-fps:DIODE-1N4001
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: ATMEGA328P
+    footprint: working-import-fps:DIL28-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: REG1
+    value: '7805'
+    footprint: working-import-fps:78XXL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: H5
+    value: ICSP
+    footprint: working-import-fps:2X03
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 47uF 25V
+    footprint: working-import-fps:CPOL-RADIAL-10UF-25V
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C7
+    value: 100nF
+    footprint: working-import-fps:CAP-PTH-SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C11
+    value: 100nF
+    footprint: working-import-fps:CAP-PTH-SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: PWR SELECT
+    footprint: working-import-fps:1X03
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: H2
+    value: Analog
+    footprint: working-import-fps:1X06
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: H6
+    value: USB-TTL
+    footprint: working-import-fps:1X06
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: C4
+    value: 47uF 25V
+    footprint: working-import-fps:CPOL-RADIAL-10UF-25V
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 100nF
+    footprint: working-import-fps:CAP-PTH-SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1K
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C8
+    value: 22pF
+    footprint: working-import-fps:CAP-PTH-SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 100nF
+    footprint: working-import-fps:CAP-PTH-SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: working-import-fps:CAP-PTH-SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: REG2
+    value: 78L33
+    footprint: working-import-fps:TO92
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C9
+    value: 22pF
+    footprint: working-import-fps:CAP-PTH-SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S1
+    value: RESET
+    footprint: working-import-fps:TACTILE-PTH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 2K2
+    footprint: working-import-fps:AXIAL-0.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: PGND0
+    value: ''
+    footprint: working-import-fps:LUXEON-PAD
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P5V0
+    value: ''
+    footprint: working-import-fps:LUXEON-PAD
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 68.58
+  height: 53.34
+  thickness: 1.6
+  origin:
+  - 175.7045
+  - 121.8311
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 50.8
+  - - - 0.0
+      - 2.54
+    - - 0.0436
+      - 2.3033
+    - - 0.1061
+      - 2.0708
+    - - 0.187
+      - 1.8441
+    - - 0.2859
+      - 1.6246
+    - - 0.4022
+      - 1.4138
+    - - 0.5349
+      - 1.213
+    - - 0.6834
+      - 1.0236
+    - - 0.8467
+      - 0.8467
+    - - 1.0236
+      - 0.6834
+    - - 1.213
+      - 0.5349
+    - - 1.4138
+      - 0.4022
+    - - 1.6246
+      - 0.2859
+    - - 1.8441
+      - 0.187
+    - - 2.0708
+      - 0.1061
+    - - 2.3033
+      - 0.0436
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 53.34
+    - - 2.3033
+      - 53.2964
+    - - 2.0708
+      - 53.2339
+    - - 1.8441
+      - 53.153
+    - - 1.6246
+      - 53.0541
+    - - 1.4138
+      - 52.9378
+    - - 1.213
+      - 52.8051
+    - - 1.0236
+      - 52.6566
+    - - 0.8467
+      - 52.4933
+    - - 0.6834
+      - 52.3164
+    - - 0.5349
+      - 52.127
+    - - 0.4022
+      - 51.9262
+    - - 0.2859
+      - 51.7154
+    - - 0.187
+      - 51.4959
+    - - 0.1061
+      - 51.2692
+    - - 0.0436
+      - 51.0367
+    - - 0.0
+      - 50.8
+  - - - 2.54
+      - 53.34
+    - - 63.5
+      - 53.34
+  - - - 63.5
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 63.5
+      - 0.0
+    - - 63.7098
+      - 0.0087
+    - - 63.9181
+      - 0.0346
+    - - 64.1235
+      - 0.0777
+    - - 64.3247
+      - 0.1376
+    - - 64.5203
+      - 0.2139
+    - - 64.7089
+      - 0.3061
+    - - 64.8892
+      - 0.4136
+    - - 65.0601
+      - 0.5356
+    - - 65.2203
+      - 0.6713
+    - - 65.3687
+      - 0.8197
+    - - 65.5044
+      - 0.9799
+    - - 65.6264
+      - 1.1508
+    - - 65.7339
+      - 1.3311
+    - - 65.8261
+      - 1.5197
+    - - 65.9024
+      - 1.7153
+    - - 65.9623
+      - 1.9165
+    - - 66.0054
+      - 2.1219
+    - - 66.0313
+      - 2.3302
+    - - 66.04
+      - 2.54
+  - - - 66.04
+      - 12.7
+    - - 66.04
+      - 2.54
+  - - - 66.04
+      - 50.8
+    - - 66.0313
+      - 51.0098
+    - - 66.0054
+      - 51.2181
+    - - 65.9623
+      - 51.4235
+    - - 65.9024
+      - 51.6247
+    - - 65.8261
+      - 51.8203
+    - - 65.7339
+      - 52.0089
+    - - 65.6264
+      - 52.1892
+    - - 65.5044
+      - 52.3601
+    - - 65.3687
+      - 52.5203
+    - - 65.2203
+      - 52.6687
+    - - 65.0601
+      - 52.8044
+    - - 64.8892
+      - 52.9264
+    - - 64.7089
+      - 53.0339
+    - - 64.5203
+      - 53.1261
+    - - 64.3247
+      - 53.2024
+    - - 64.1235
+      - 53.2623
+    - - 63.9181
+      - 53.3054
+    - - 63.7098
+      - 53.3313
+    - - 63.5
+      - 53.34
+  - - - 66.04
+      - 50.8
+    - - 68.58
+      - 48.26
+  - - - 68.58
+      - 15.24
+    - - 66.04
+      - 12.7
+  - - - 68.58
+      - 48.26
+    - - 68.58
+      - 15.24
+  holes:
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 15.24
+    y: 2.54
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 66.04
+    y: 17.78
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REG1
+    role: locating
+    x: 4.064
+    y: 29.21
+    drill_x: 3.302
+    drill_y: 3.302
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 66.04
+    y: 45.72
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 13.97
+    y: 50.8
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: X1
+    pin: '1'
+    name: N$7
+    net: N$7
+    description: PCB net, function unverified
+    side: front
+    x: 33.147
+    y: 27.94
+  - reference: X1
+    pin: '2'
+    name: N$5
+    net: N$5
+    description: PCB net, function unverified
+    side: front
+    x: 37.973
+    y: 27.94
+  - reference: H4
+    pin: '1'
+    name: D8
+    net: D8
+    description: PCB net, function unverified
+    side: front
+    x: 41.656
+    y: 2.54
+  - reference: H4
+    pin: '2'
+    name: D9
+    net: D9
+    description: PCB net, function unverified
+    side: front
+    x: 39.116
+    y: 2.54
+  - reference: H4
+    pin: '3'
+    name: D10
+    net: D10
+    description: PCB net, function unverified
+    side: front
+    x: 36.576
+    y: 2.54
+  - reference: H4
+    pin: '4'
+    name: D11_MOSI
+    net: D11_MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 34.036
+    y: 2.54
+  - reference: H4
+    pin: '5'
+    name: D12_MISO
+    net: D12_MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 31.496
+    y: 2.54
+  - reference: H4
+    pin: '6'
+    name: D13_SCK
+    net: D13_SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 28.956
+    y: 2.54
+  - reference: H4
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.416
+    y: 2.54
+  - reference: H4
+    pin: '8'
+    name: AREF
+    net: AREF
+    description: PCB net, function unverified
+    side: front
+    x: 23.876
+    y: 2.54
+  - reference: H4
+    pin: '9'
+    name: A4_SDA
+    net: A4_SDA
+    description: I2C data (inferred)
+    side: front
+    x: 21.336
+    y: 2.54
+  - reference: H4
+    pin: '10'
+    name: A5_SCL
+    net: A5_SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 18.796
+    y: 2.54
+  - reference: H3
+    pin: '1'
+    name: D0_RX
+    net: D0_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 63.5
+    y: 2.54
+  - reference: H3
+    pin: '2'
+    name: D1_TX
+    net: D1_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 60.96
+    y: 2.54
+  - reference: H3
+    pin: '3'
+    name: D2
+    net: D2
+    description: PCB net, function unverified
+    side: front
+    x: 58.42
+    y: 2.54
+  - reference: H3
+    pin: '4'
+    name: D3
+    net: D3
+    description: PCB net, function unverified
+    side: front
+    x: 55.88
+    y: 2.54
+  - reference: H3
+    pin: '5'
+    name: D4
+    net: D4
+    description: PCB net, function unverified
+    side: front
+    x: 53.34
+    y: 2.54
+  - reference: H3
+    pin: '6'
+    name: D5
+    net: D5
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 2.54
+  - reference: H3
+    pin: '7'
+    name: D6
+    net: D6
+    description: PCB net, function unverified
+    side: front
+    x: 48.26
+    y: 2.54
+  - reference: H3
+    pin: '8'
+    name: D7
+    net: D7
+    description: PCB net, function unverified
+    side: front
+    x: 45.72
+    y: 2.54
+  - reference: H1
+    pin: '1'
+    name: NC
+    net: NC
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 50.8
+  - reference: H1
+    pin: '2'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 30.48
+    y: 50.8
+  - reference: H1
+    pin: '3'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 33.02
+    y: 50.8
+  - reference: H1
+    pin: '4'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 35.56
+    y: 50.8
+  - reference: H1
+    pin: '5'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 38.1
+    y: 50.8
+  - reference: H1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 40.64
+    y: 50.8
+  - reference: H1
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 43.18
+    y: 50.8
+  - reference: H1
+    pin: '8'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 45.72
+    y: 50.8
+  - reference: H5
+    pin: '1'
+    name: D12_MISO
+    net: D12_MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 63.64
+    y: 22.91
+  - reference: H5
+    pin: '2'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 66.18
+    y: 22.91
+  - reference: H5
+    pin: '3'
+    name: D13_SCK
+    net: D13_SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 63.64
+    y: 25.45
+  - reference: H5
+    pin: '4'
+    name: D11_MOSI
+    net: D11_MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 66.18
+    y: 25.45
+  - reference: H5
+    pin: '5'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 63.64
+    y: 27.99
+  - reference: H5
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 66.18
+    y: 27.99
+  - reference: JP1
+    pin: '1'
+    name: USB_5V
+    net: USB_5V
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 10.16
+  - reference: JP1
+    pin: '2'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.78
+    y: 10.16
+  - reference: JP1
+    pin: '3'
+    name: EXT_5V
+    net: EXT_5V
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 10.16
+  - reference: H2
+    pin: '1'
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 50.8
+  - reference: H2
+    pin: '2'
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 53.34
+    y: 50.8
+  - reference: H2
+    pin: '3'
+    name: A2
+    net: A2
+    description: PCB net, function unverified
+    side: front
+    x: 55.88
+    y: 50.8
+  - reference: H2
+    pin: '4'
+    name: A3
+    net: A3
+    description: PCB net, function unverified
+    side: front
+    x: 58.42
+    y: 50.8
+  - reference: H2
+    pin: '5'
+    name: A4_SDA
+    net: A4_SDA
+    description: I2C data (inferred)
+    side: front
+    x: 60.96
+    y: 50.8
+  - reference: H2
+    pin: '6'
+    name: A5_SCL
+    net: A5_SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 63.5
+    y: 50.8
+  - reference: H6
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 20.32
+  - reference: H6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 17.78
+  - reference: H6
+    pin: '3'
+    name: USB_5V
+    net: USB_5V
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 15.24
+  - reference: H6
+    pin: '4'
+    name: D0_RX
+    net: D0_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 11.43
+    y: 12.7
+  - reference: H6
+    pin: '5'
+    name: D1_TX
+    net: D1_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 11.43
+    y: 10.16
+  - reference: H6
+    pin: '6'
+    name: RTS
+    net: RTS
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 7.62
+  - reference: P5V0
+    pin: P$1
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 25.019
+    y: 11.43
+# END generated CAD

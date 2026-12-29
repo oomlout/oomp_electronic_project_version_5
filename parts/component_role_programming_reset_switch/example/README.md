@@ -5,7 +5,7 @@
 
 Lets the user drive a reset input to its asserted level.
 
-Open an example to see why the board appears here. 326 boards, one example per board.
+Open an example to see why the board appears here. 329 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -210,6 +210,7 @@ Open an example to see why the board appears here. 326 boards, one example per b
 | [example_0294](example_0294/README.md) | [Itsy Bitsy 32u4 3 V · e43d58](example_0294/README.md) | SW1 |
 | [example_0011](example_0011/README.md) | [Itsy Bitsy 32u4 5 V · 0bd6e5](example_0011/README.md) | SW1 |
 | [example_0273](example_0273/README.md) | [Joypad Feather Wing · d4d705](example_0273/README.md) | SW7 |
+| [example_0329](example_0329/README.md) | [KitTen · 18e808](example_0329/README.md) | S1 |
 | [example_0007](example_0007/README.md) | [Lily Pad Arduino Simple Snap · 079796](example_0007/README.md) | S3 |
 | [example_0274](example_0274/README.md) | [Lily Pad Dev · d5a61f](example_0274/README.md) | S4 |
 | [example_0111](example_0111/README.md) | [Lily Pad Dev Simple · 5217e7](example_0111/README.md) | S4 |
@@ -245,6 +246,7 @@ Open an example to see why the board appears here. 326 boards, one example per b
 | [example_0172](example_0172/README.md) | [Pro Mini Candy · 8682bf](example_0172/README.md) | S2 |
 | [example_0056](example_0056/README.md) | [Proto Screw Shield · 2b6715](example_0056/README.md) | S1 |
 | [example_0039](example_0039/README.md) | [Purpletooth Jamboree · 1ea811](example_0039/README.md) | S8 |
+| [example_0327](example_0327/README.md) | [reCamera B101 v1.2 · 4ee5db](example_0327/README.md) | K1 |
 | [example_0051](example_0051/README.md) | [Red Board · 28b546](example_0051/README.md) | S1 |
 | [example_0301](example_0301/README.md) | [Red Board · ef4e7d](example_0301/README.md) | S1 |
 | [example_0146](example_0146/README.md) | [Red Board Artemis · 738ab1](example_0146/README.md) | S1 |
@@ -329,6 +331,7 @@ Open an example to see why the board appears here. 326 boards, one example per b
 | [example_0276](example_0276/README.md) | [The Flying Jalapeno · d8718e](example_0276/README.md) | S1 |
 | [example_0257](example_0257/README.md) | [Thing Plus MGM240 P · c84430](example_0257/README.md) | S1 |
 | [example_0247](example_0247/README.md) | [Trinket M0 · c201c3](example_0247/README.md) | Q2 |
+| [example_0328](example_0328/README.md) | [usb-sniffer-lite · b40781](example_0328/README.md) | SW1 |
 | [example_0046](example_0046/README.md) | [Wireless Motor Driver Shield · 2315f0](example_0046/README.md) | S4 |
 | [example_0264](example_0264/README.md) | [XBee Explorer Dongle · cd881f](example_0264/README.md) | S2 |
 | [example_0217](example_0217/README.md) | [XBee Explorer USB · ab2406](example_0217/README.md) | S2 |

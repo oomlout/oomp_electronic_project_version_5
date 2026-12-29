@@ -4,6 +4,7 @@
 
 | Board | Blocks |
 |---|---|
+| [Spark Fun ZED F9 R u FL · 2b6580](../../../parts/oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_zed_f9_r_spark_fun_zed_f9_r_u_fl_current/README.md#inside-the-board) | [B39](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b6580&block=B39) · [B40](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b6580&block=B40) · [B41](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b6580&block=B41) |
 | [Spark Fun ZOE M8 Q GPS · e57a8d](../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_zoe_m8_q_spark_fun_zoe_m8_q_gps_current/README.md#inside-the-board) | [B12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e57a8d&block=B12) |
 | [Spark Funws2812b Breakout · 9cb623](../../../parts/oomp_project_github_sparkfun_ws2812_breakout_spark_funws2812b_breakout_current/README.md#inside-the-board) | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9cb623&block=B4) |
 | [SparkFun 12-Bit Digital-to-Analog Converter Breakout - MCP4725 (Qwiic) · 2494f5](../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_dac_mcp4725_mcp4725_breakout_qwiic_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2494f5&block=B8) |

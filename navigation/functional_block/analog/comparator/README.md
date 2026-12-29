@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_analog_comparator/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 6](../../../../parts/functional_block_analog_comparator/example/README.md)
+## [Examples · 7](../../../../parts/functional_block_analog_comparator/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_analog_comparator/example/example_0001/README.md) · Adafruit Arcade Bonnet · B1
 - [example_0002](../../../../parts/functional_block_analog_comparator/example/example_0002/README.md) · Adafruit Cupcade · B2

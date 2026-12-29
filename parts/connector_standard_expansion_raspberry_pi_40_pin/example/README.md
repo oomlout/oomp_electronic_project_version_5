@@ -5,7 +5,7 @@
 
 A 2 × 20 GPIO expansion header. Compare the reference end, rail pins and signal numbering.
 
-Open an example to see why the board appears here. 30 boards, one example per board.
+Open an example to see why the board appears here. 32 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -33,7 +33,9 @@ Open an example to see why the board appears here. 30 boards, one example per bo
 | [example_0025](example_0025/README.md) | [Adafruit Ultimate GPS Hat · b9348e](example_0025/README.md) | RPI1 |
 | [example_0016](example_0016/README.md) | [Itsy Bitsy Keybow 04 · 71320b](example_0016/README.md) | RPI1 |
 | [example_0002](example_0002/README.md) | [Pi Servo p HAT · 0a0dcc](example_0002/README.md) | J1 |
+| [example_0031](example_0031/README.md) | [PiOled · 8981b5](example_0031/README.md) | J1 |
 | [example_0010](example_0010/README.md) | [Qwiic Shield for Raspberry Pi · 3e212d](example_0010/README.md) | U3 |
+| [example_0032](example_0032/README.md) | [RPi-Display_Bplus_v10 · 1c2138](example_0032/README.md) | RPI0 |
 | [example_0020](example_0020/README.md) | [Spark Fun Pi AVR Programmer HAT · 9abf7d](example_0020/README.md) | J1 |
 | [example_0029](example_0029/README.md) | [Spark Fun Pi Wedge 40 Pin Pre Assembled · ec6c5a](example_0029/README.md) | JP2 |
 | [example_0023](example_0023/README.md) | [Spark Fun Pi Wedge B Plus · b3ae2d](example_0023/README.md) | JP2 |

@@ -1,0 +1,677 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: futureshocked
+taxonomy_5: klp4e_breadboard_power_supply
+project_github_user: futureshocked
+project_github_repository: KLP4e_Breadboard-Power-Supply
+project_github_url: https://github.com/futureshocked/KLP4e_Breadboard-Power-Supply
+project_git_url: https://github.com/futureshocked/KLP4e_Breadboard-Power-Supply.git
+project_git_ref: be0db6eda915053b582fe7388485e4bfa8ca8d0d
+project_sparse_checkout: true
+project_version: current
+project_file_folder: BreadboardPowerSupply-Project
+project_file_basename: Breadboard Power Supply
+project_file_path: BreadboardPowerSupply-Project/Breadboard Power Supply
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: breadboard_power_supply
+taxonomy_7: current
+project_board: breadboard_power_supply
+project_board_name: Breadboard Power Supply
+project_board_url: https://github.com/futureshocked/KLP4e_Breadboard-Power-Supply/blob/be0db6eda915053b582fe7388485e4bfa8ca8d0d/BreadboardPowerSupply-Project/Breadboard%20Power%20Supply.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: d4a6cdbe0208
+  linked_cad: true
+  batch: 9
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 13a79c9feebbd788a82540ca76d06e6dd38afeb90f698478370953ede8af8bfe
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9485284462801262d7168f65cec1c96fc4e7bc171823afe3b261a5e7423b4127
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: Conn_01x03_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: R2
+    value: '330'
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Screw_Terminal_01x02
+    footprint: TerminalBlock:TerminalBlock_bornier-2_P5.08mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J7
+    value: Conn_01x03_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: J5
+    value: Screw_Terminal_01x02
+    footprint: TerminalBlock:TerminalBlock_bornier-2_P5.08mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1u
+    footprint: Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Barrel_Jack_Switch
+    footprint: Connector_BarrelJack:BarrelJack_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: Conn_01x02_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: U1
+    value: LM317_TO-220
+    footprint: Package_TO_SOT_THT:TO-220-3_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_THT:LED_D5.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '560'
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10u
+    footprint: Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: Conn_01x02_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: U2
+    value: LM7805_TO220
+    footprint: Package_TO_SOT_THT:TO-220-3_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 0.1u
+    footprint: Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: '560'
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S1
+    value: EG1218
+    footprint: digikey-footprints:Switch_Slide_11.6x4mm_EG1218
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 28.702
+  height: 52.324
+  thickness: 1.6
+  origin:
+  - 94.234
+  - 64.262
+  outline:
+  - - - 0.0
+      - 1.016
+    - - 0.0
+      - 51.308
+  - - - 0.0
+      - 1.016
+    - - 0.0035
+      - 0.9321
+    - - 0.0139
+      - 0.8488
+    - - 0.0311
+      - 0.7666
+    - - 0.0551
+      - 0.6861
+    - - 0.0856
+      - 0.6079
+    - - 0.1225
+      - 0.5324
+    - - 0.1654
+      - 0.4603
+    - - 0.2142
+      - 0.392
+    - - 0.2685
+      - 0.3279
+    - - 0.3279
+      - 0.2685
+    - - 0.392
+      - 0.2142
+    - - 0.4603
+      - 0.1654
+    - - 0.5324
+      - 0.1225
+    - - 0.6079
+      - 0.0856
+    - - 0.6861
+      - 0.0551
+    - - 0.7666
+      - 0.0311
+    - - 0.8488
+      - 0.0139
+    - - 0.9321
+      - 0.0035
+    - - 1.016
+      - 0.0
+  - - - 1.016
+      - 52.324
+    - - 0.9321
+      - 52.3205
+    - - 0.8488
+      - 52.3101
+    - - 0.7666
+      - 52.2929
+    - - 0.6861
+      - 52.2689
+    - - 0.6079
+      - 52.2384
+    - - 0.5324
+      - 52.2015
+    - - 0.4603
+      - 52.1586
+    - - 0.392
+      - 52.1098
+    - - 0.3279
+      - 52.0555
+    - - 0.2685
+      - 51.9961
+    - - 0.2142
+      - 51.932
+    - - 0.1654
+      - 51.8637
+    - - 0.1225
+      - 51.7916
+    - - 0.0856
+      - 51.7161
+    - - 0.0551
+      - 51.6379
+    - - 0.0311
+      - 51.5574
+    - - 0.0139
+      - 51.4752
+    - - 0.0035
+      - 51.3919
+    - - 0.0
+      - 51.308
+  - - - 1.016
+      - 52.324
+    - - 27.686
+      - 52.324
+  - - - 23.622
+      - 7.62
+    - - 23.6255
+      - 7.5361
+    - - 23.6359
+      - 7.4528
+    - - 23.6531
+      - 7.3706
+    - - 23.6771
+      - 7.2901
+    - - 23.7076
+      - 7.2119
+    - - 23.7445
+      - 7.1364
+    - - 23.7874
+      - 7.0643
+    - - 23.8362
+      - 6.996
+    - - 23.8905
+      - 6.9319
+    - - 23.9499
+      - 6.8725
+    - - 24.014
+      - 6.8182
+    - - 24.0823
+      - 6.7694
+    - - 24.1544
+      - 6.7265
+    - - 24.2299
+      - 6.6896
+    - - 24.3081
+      - 6.6591
+    - - 24.3886
+      - 6.6351
+    - - 24.4708
+      - 6.6179
+    - - 24.5541
+      - 6.6075
+    - - 24.638
+      - 6.604
+  - - - 23.622
+      - 44.704
+    - - 23.622
+      - 7.62
+  - - - 24.638
+      - 6.604
+    - - 27.686
+      - 6.604
+  - - - 24.638
+      - 45.72
+    - - 24.5541
+      - 45.7165
+    - - 24.4708
+      - 45.7061
+    - - 24.3886
+      - 45.6889
+    - - 24.3081
+      - 45.6649
+    - - 24.2299
+      - 45.6344
+    - - 24.1544
+      - 45.5975
+    - - 24.0823
+      - 45.5546
+    - - 24.014
+      - 45.5058
+    - - 23.9499
+      - 45.4515
+    - - 23.8905
+      - 45.3921
+    - - 23.8362
+      - 45.328
+    - - 23.7874
+      - 45.2597
+    - - 23.7445
+      - 45.1876
+    - - 23.7076
+      - 45.1121
+    - - 23.6771
+      - 45.0339
+    - - 23.6531
+      - 44.9534
+    - - 23.6359
+      - 44.8712
+    - - 23.6255
+      - 44.7879
+    - - 23.622
+      - 44.704
+  - - - 27.686
+      - 0.0
+    - - 1.016
+      - 0.0
+  - - - 27.686
+      - 0.0
+    - - 27.7699
+      - 0.0035
+    - - 27.8532
+      - 0.0139
+    - - 27.9354
+      - 0.0311
+    - - 28.0159
+      - 0.0551
+    - - 28.0941
+      - 0.0856
+    - - 28.1696
+      - 0.1225
+    - - 28.2417
+      - 0.1654
+    - - 28.31
+      - 0.2142
+    - - 28.3741
+      - 0.2685
+    - - 28.4335
+      - 0.3279
+    - - 28.4878
+      - 0.392
+    - - 28.5366
+      - 0.4603
+    - - 28.5795
+      - 0.5324
+    - - 28.6164
+      - 0.6079
+    - - 28.6469
+      - 0.6861
+    - - 28.6709
+      - 0.7666
+    - - 28.6881
+      - 0.8488
+    - - 28.6985
+      - 0.9321
+    - - 28.702
+      - 1.016
+  - - - 27.686
+      - 45.72
+    - - 24.638
+      - 45.72
+  - - - 27.686
+      - 45.72
+    - - 27.7699
+      - 45.7235
+    - - 27.8532
+      - 45.7339
+    - - 27.9354
+      - 45.7511
+    - - 28.0159
+      - 45.7751
+    - - 28.0941
+      - 45.8056
+    - - 28.1696
+      - 45.8425
+    - - 28.2417
+      - 45.8854
+    - - 28.31
+      - 45.9342
+    - - 28.3741
+      - 45.9885
+    - - 28.4335
+      - 46.0479
+    - - 28.4878
+      - 46.112
+    - - 28.5366
+      - 46.1803
+    - - 28.5795
+      - 46.2524
+    - - 28.6164
+      - 46.3279
+    - - 28.6469
+      - 46.4061
+    - - 28.6709
+      - 46.4866
+    - - 28.6881
+      - 46.5688
+    - - 28.6985
+      - 46.6521
+    - - 28.702
+      - 46.736
+  - - - 28.702
+      - 5.588
+    - - 28.6985
+      - 5.6719
+    - - 28.6881
+      - 5.7552
+    - - 28.6709
+      - 5.8374
+    - - 28.6469
+      - 5.9179
+    - - 28.6164
+      - 5.9961
+    - - 28.5795
+      - 6.0716
+    - - 28.5366
+      - 6.1437
+    - - 28.4878
+      - 6.212
+    - - 28.4335
+      - 6.2761
+    - - 28.3741
+      - 6.3355
+    - - 28.31
+      - 6.3898
+    - - 28.2417
+      - 6.4386
+    - - 28.1696
+      - 6.4815
+    - - 28.0941
+      - 6.5184
+    - - 28.0159
+      - 6.5489
+    - - 27.9354
+      - 6.5729
+    - - 27.8532
+      - 6.5901
+    - - 27.7699
+      - 6.6005
+    - - 27.686
+      - 6.604
+  - - - 28.702
+      - 5.588
+    - - 28.702
+      - 1.016
+  - - - 28.702
+      - 51.308
+    - - 28.6985
+      - 51.3919
+    - - 28.6881
+      - 51.4752
+    - - 28.6709
+      - 51.5574
+    - - 28.6469
+      - 51.6379
+    - - 28.6164
+      - 51.7161
+    - - 28.5795
+      - 51.7916
+    - - 28.5366
+      - 51.8637
+    - - 28.4878
+      - 51.932
+    - - 28.4335
+      - 51.9961
+    - - 28.3741
+      - 52.0555
+    - - 28.31
+      - 52.1098
+    - - 28.2417
+      - 52.1586
+    - - 28.1696
+      - 52.2015
+    - - 28.0941
+      - 52.2384
+    - - 28.0159
+      - 52.2689
+    - - 27.9354
+      - 52.2929
+    - - 27.8532
+      - 52.3101
+    - - 27.7699
+      - 52.3205
+    - - 27.686
+      - 52.324
+  - - - 28.702
+      - 51.308
+    - - 28.702
+      - 46.736
+  holes: []
+  pins:
+  - reference: J3
+    pin: '1'
+    name: /3.3v
+    net: /3.3v
+    description: PCB net, function unverified
+    side: front
+    x: 4.841
+    y: 2.032
+  - reference: J3
+    pin: '2'
+    name: /PWR_OUT_TOP
+    net: /PWR_OUT_TOP
+    description: PCB net, function unverified
+    side: front
+    x: 7.381
+    y: 2.032
+  - reference: J3
+    pin: '3'
+    name: /5V
+    net: /5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 9.921
+    y: 2.032
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.494
+    y: 4.232
+  - reference: J2
+    pin: '2'
+    name: /PWR_OUT_TOP
+    net: /PWR_OUT_TOP
+    description: PCB net, function unverified
+    side: front
+    x: 20.574
+    y: 4.232
+  - reference: J7
+    pin: '1'
+    name: /3.3v
+    net: /3.3v
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 50.292
+  - reference: J7
+    pin: '2'
+    name: /PWR_OUT_BOT
+    net: /PWR_OUT_BOT
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 50.292
+  - reference: J7
+    pin: '3'
+    name: /5V
+    net: /5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.16
+    y: 50.292
+  - reference: J5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.494
+    y: 48.2036
+  - reference: J5
+    pin: '2'
+    name: /PWR_OUT_BOT
+    net: /PWR_OUT_BOT
+    description: PCB net, function unverified
+    side: front
+    x: 20.574
+    y: 48.2036
+  - reference: J1
+    pin: '1'
+    name: /PWR_input
+    net: /PWR_input
+    description: PCB net, function unverified
+    side: front
+    x: 14.382
+    y: 26.9825
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.382
+    y: 26.9825
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.382
+    y: 31.6825
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.67
+    y: 2.032
+  - reference: J4
+    pin: '2'
+    name: /PWR_OUT_TOP
+    net: /PWR_OUT_TOP
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 4.572
+  - reference: J6
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.67
+    y: 47.8536
+  - reference: J6
+    pin: '2'
+    name: /PWR_OUT_BOT
+    net: /PWR_OUT_BOT
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 50.3936
+# END generated CAD

@@ -1,0 +1,55 @@
+title: usb2ps1mouse
+family: interface_usb_host
+pattern:
+- board_pattern
+- interface
+- usb_host
+note: An RP2040-Zero module connects the USB mouse socket to the PlayStation controller port. VMOT supplies the
+  5 V regulator.
+check: Check the J3 and J4 configuration. Translation firmware and operation have not been tested.
+nodes:
+- - controller/microcontroller/rp2040
+  - RP2040-Zero module
+  - - U1
+    - J3
+    - J4
+  - U1 connects the serial mouse interface to the USB pair. J3 and J4 expose connections to the +5V and VCON rails.
+- - connector/usb/type_a
+  - USB host socket
+  - - J2
+    - R1
+    - R2
+  - The two 22 ohm series resistors connect DP and DM to U1.
+- - connector/header/data
+  - PlayStation port
+  - - J1
+  - The nine contacts include ATT, CLK, CMD, ACK, DATA, VMOT, VCON and ground.
+- - power_supply/regulator
+  - USB power regulator
+  - - U3
+    - C1
+    - C2
+  - The AMS1117 takes VMOT to the +5V USB rail.
+edges:
+- - 0
+  - 1
+  - USB
+  - Net-(U1-2)
+  - Net-(U1-3)
+- - 0
+  - 2
+  - Console
+  - ATT
+  - CLK
+  - CMD
+  - ACK
+  - DATA
+- - 1
+  - 3
+  - USB supply
+  - +5V
+- - 2
+  - 3
+  - Input
+  - VMOT
+nested: {}

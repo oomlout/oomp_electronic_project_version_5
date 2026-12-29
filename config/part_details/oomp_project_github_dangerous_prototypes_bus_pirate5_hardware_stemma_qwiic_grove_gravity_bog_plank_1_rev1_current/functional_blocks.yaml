@@ -1,0 +1,106 @@
+title: Bus Pirate multi-bus adapter 1 REV1
+family: i2c_fanout
+pattern:
+- board_pattern
+- adapter
+- i2c
+note: J11 and J12 carry the same ten nets. J1–J4, J6, J8 and J9 share SCL and SDA but use three different contact orders.
+  J7 carries SDA without SCL.
+check: VOUT is a shared rail. Verify its voltage at the host before connecting a peripheral. MP marks grounded attachment
+  tabs.
+nodes:
+- - connector/header/power_data
+  - Host headers
+  - J11 J12
+  - Two ten-pin interfaces with INT and IO3 through IO7
+- - connector/i2c/qwiic
+  - Qwiic and STEMMA QT
+  - J1 J2 J3 J4
+  - Pins 1 to 4 are GND VOUT SDA SCL
+- - connector/i2c/stemma
+  - STEMMA I2C
+  - J6
+  - Pins 1 to 4 are SCL SDA VOUT GND
+- - connector/power_data/stemma
+  - STEMMA 3P
+  - J7
+  - Pins 1 to 3 are SDA VOUT GND
+- - connector/i2c/gravity
+  - Gravity
+  - J8
+  - Pins 1 to 4 are SDA SCL GND VOUT
+- - connector/i2c/grove
+  - Grove
+  - J9
+  - Pins 1 to 4 are GND VOUT SDA SCL
+- - connector/i2c/breakout_garden
+  - Breakout Garden
+  - J10
+  - Mirrored five-contact sets carry VOUT GND SDA INT and SCL
+- - indicator/status/power
+  - Power LED
+  - D1 R1
+  - R1 connects VOUT to the LED anode through 2 kΩ
+edges:
+- - 0
+  - 1
+  - I2C
+  - VOUT
+  - SDA
+  - SCL
+- - 0
+  - 2
+  - I2C
+  - VOUT
+  - SDA
+  - SCL
+- - 0
+  - 3
+  - Signal
+  - VOUT
+  - SDA
+- - 0
+  - 4
+  - I2C
+  - VOUT
+  - SDA
+  - SCL
+- - 0
+  - 5
+  - I2C
+  - VOUT
+  - SDA
+  - SCL
+- - 0
+  - 6
+  - I2C + IRQ
+  - VOUT
+  - SDA
+  - SCL
+  - INT
+- - 0
+  - 7
+  - LED
+  - VOUT
+nested:
+  B2:
+  - module: qwiic_socket
+    label: Socket 1
+    refs:
+    - J1
+    note: Shared SDA and SCL.
+  - module: qwiic_socket
+    label: Socket 2
+    refs:
+    - J2
+    note: Shared SDA and SCL.
+  - module: qwiic_socket
+    label: Socket 3
+    refs:
+    - J3
+    note: Shared SDA and SCL.
+  - module: qwiic_socket
+    label: Socket 4
+    refs:
+    - J4
+    note: Shared SDA and SCL.

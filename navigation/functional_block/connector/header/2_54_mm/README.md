@@ -5,12 +5,12 @@
 
 ## Matching connectors
 
-4,316 connector references on 1,532 boards. [Classification guide](../../../../../boards/functional_blocks/connectors/README.md)
+4,381 connector references on 1,570 boards. [Classification guide](../../../../../boards/functional_blocks/connectors/README.md)
 
 | Group | Boards | Connectors |
 |---|---:|---:|
-| [Dual row](dual_row/README.md) | 129 | 197 |
-| [Multi bank](multi_bank/README.md) | 77 | 77 |
+| [Dual row](dual_row/README.md) | 135 | 205 |
+| [Multi bank](multi_bank/README.md) | 78 | 78 |
 | [Triple row](triple_row/README.md) | 12 | 26 |
 
 ### Examples at this level
@@ -32,14 +32,15 @@
 - [Page 15 · 6 contacts](connectors_015.md) · 150 references
 - [Page 16 · 6 contacts](connectors_016.md) · 150 references
 - [Page 17 · 6 contacts](connectors_017.md) · 150 references
-- [Page 18 · 6–8 contacts](connectors_018.md) · 150 references
-- [Page 19 · 8 contacts](connectors_019.md) · 150 references
+- [Page 18 · 6–7 contacts](connectors_018.md) · 150 references
+- [Page 19 · 7–8 contacts](connectors_019.md) · 150 references
 - [Page 20 · 8 contacts](connectors_020.md) · 150 references
-- [Page 21 · 8–10 contacts](connectors_021.md) · 150 references
-- [Page 22 · 10 contacts](connectors_022.md) · 150 references
-- [Page 23 · 10–11 contacts](connectors_023.md) · 150 references
-- [Page 24 · 11–12 contacts](connectors_024.md) · 150 references
-- [Page 25 · 12–14 contacts](connectors_025.md) · 150 references
-- [Page 26 · 14–17 contacts](connectors_026.md) · 150 references
-- [Page 27 · 18–40 contacts](connectors_027.md) · 116 references
+- [Page 21 · 8–9 contacts](connectors_021.md) · 150 references
+- [Page 22 · 9–10 contacts](connectors_022.md) · 150 references
+- [Page 23 · 10 contacts](connectors_023.md) · 150 references
+- [Page 24 · 10–12 contacts](connectors_024.md) · 150 references
+- [Page 25 · 12–13 contacts](connectors_025.md) · 150 references
+- [Page 26 · 13–16 contacts](connectors_026.md) · 150 references
+- [Page 27 · 16–25 contacts](connectors_027.md) · 150 references
+- [Page 28 · 25–40 contacts](connectors_028.md) · 22 references
 <!-- block-examples:end -->

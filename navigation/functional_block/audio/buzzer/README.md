@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_audio_buzzer/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 24](../../../../parts/functional_block_audio_buzzer/example/README.md)
+## [Examples · 25](../../../../parts/functional_block_audio_buzzer/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_audio_buzzer/example/example_0001/README.md) · Adafruit RP2040 Tester Brains · B10
 - [example_0002](../../../../parts/functional_block_audio_buzzer/example/example_0002/README.md) · Adafruit CLUE n RF52840 Express · B28

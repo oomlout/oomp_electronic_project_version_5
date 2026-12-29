@@ -4,7 +4,7 @@
 
 Choose a board name for its component table or a block number for the interactive square.
 
-[Address](#address) · [Address bias](#address-bias) · [Boot](#boot) · [Chip select](#chip-select) · [Clear](#clear) · [Clock select](#clock-select) · [Current select](#current-select) · [Enable](#enable) · [Enable bias](#enable-bias) · [Enable pulldown](#enable-pulldown) · [Enable pullup](#enable-pullup) · [Ground link](#ground-link) · [Logic supply](#logic-supply) · [Mode](#mode) · [Mode bias](#mode-bias) · [Output pullup](#output-pullup) · [Pulldown](#pulldown) · [Pullup](#pullup) · [Resistor network](#resistor-network) · [Shield link](#shield-link) · [Signal link](#signal-link) · [Strap](#strap) · [Supply select](#supply-select) · [Timing](#timing) · [Uart handshake](#uart-handshake) · [Voltage divider](#voltage-divider) · [Voltage select](#voltage-select) · [Write protect](#write-protect)
+[Address](#address) · [Address bias](#address-bias) · [Boot](#boot) · [Chip select](#chip-select) · [Clear](#clear) · [Clock select](#clock-select) · [Current select](#current-select) · [Enable](#enable) · [Enable bias](#enable-bias) · [Enable pulldown](#enable-pulldown) · [Enable pullup](#enable-pullup) · [Ground link](#ground-link) · [Jumper](#jumper) · [Logic supply](#logic-supply) · [Mode](#mode) · [Mode bias](#mode-bias) · [Output pullup](#output-pullup) · [Pulldown](#pulldown) · [Pullup](#pullup) · [Resistor network](#resistor-network) · [Shield link](#shield-link) · [Signal link](#signal-link) · [Strap](#strap) · [Supply select](#supply-select) · [Switch](#switch) · [Timing](#timing) · [Uart handshake](#uart-handshake) · [Voltage divider](#voltage-divider) · [Voltage select](#voltage-select) · [Write protect](#write-protect)
 
 ## Address
 
@@ -78,6 +78,12 @@ Choose a board name for its component table or a block number for the interactiv
 
 - [Ground link](ground_link-1.md) · 8 boards
 
+## Jumper
+
+[functional_block](../../../navigation/functional_block/README.md) / [configuration](../../../navigation/functional_block/configuration/README.md) / [jumper](../../../navigation/functional_block/configuration/jumper/README.md)
+
+- [Jumper](jumper-1.md) · 1 boards
+
 ## Logic supply
 
 [functional_block](../../../navigation/functional_block/README.md) / [configuration](../../../navigation/functional_block/configuration/README.md) / [logic_supply](../../../navigation/functional_block/configuration/logic_supply/README.md)
@@ -144,6 +150,12 @@ Choose a board name for its component table or a block number for the interactiv
 [functional_block](../../../navigation/functional_block/README.md) / [configuration](../../../navigation/functional_block/configuration/README.md) / [supply_select](../../../navigation/functional_block/configuration/supply_select/README.md)
 
 - [Supply select](supply_select-1.md) · 23 boards
+
+## Switch
+
+[functional_block](../../../navigation/functional_block/README.md) / [configuration](../../../navigation/functional_block/configuration/README.md) / [switch](../../../navigation/functional_block/configuration/switch/README.md)
+
+- [Switch](switch-1.md) · 4 boards
 
 ## Timing
 

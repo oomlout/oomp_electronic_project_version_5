@@ -1,0 +1,46 @@
+title: sensors
+family: sensor_optical_reflective
+pattern:
+- board_pattern
+- sensor
+- optical
+- reflective
+note: Three RPR220 symbols form separate optical channels. The header exposes their signals independently.
+check: Confirm the resistance values before using the circuit. The input does not establish the dial decoding algorithm.
+nodes:
+- - connector/header/power_data
+  - Dial sensor header
+  - - J1
+  - The five-pin connector exposes three sensor outputs, power and ground.
+- - sensor/optical/reflective
+  - RPR220 channel 1
+  - - U1
+    - R1
+    - R2
+  - One resistor feeds the emitter and the other biases the output to VCC.
+- - sensor/optical/reflective
+  - RPR220 channel 2
+  - - U2
+    - R3
+    - R4
+  - One resistor feeds the emitter and the other biases the output to VCC.
+- - sensor/optical/reflective
+  - RPR220 channel 3
+  - - U3
+    - R5
+    - R6
+  - One resistor feeds the emitter and the other biases the output to VCC.
+edges:
+- - 0
+  - 1
+  - S1
+  - /S1
+- - 0
+  - 2
+  - S2
+  - /S2
+- - 0
+  - 3
+  - S3
+  - /S3
+nested: {}

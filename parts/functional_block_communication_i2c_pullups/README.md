@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [i2c](../functional_block_communication_i2c/README.md) / [pullups](../functional_block_communication_i2c_pullups/README.md)
 
-**348 designs** · 489 uses · [Browse numbered examples](example/README.md)
+**349 designs** · 490 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -13,7 +13,7 @@
 - [example_0004](example/example_0004/README.md) · Adafruit E Ink Bonnet for Raspberry Pi · B5
 - [example_0005](example/example_0005/README.md) · Adafruit INA219 Cur Power Monitor · B2
 
-[All 348 examples](example/README.md)
+[All 349 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

@@ -1,0 +1,104 @@
+title: SIM and IC card adapter 1 REV3C
+family: interface_bus_adapter
+pattern:
+- board_pattern
+- interface
+- bus_adapter
+note: Six- and eight-contact SIM sockets share card signals with the full-size socket.
+check: Check connector orientation, voltage levels and fitted options before reuse.
+nodes:
+- - connector/header/gpio
+  - Host interface
+  - - J2
+    - J3
+  - Ten positions carry supply, return and signal connections. Read the individual net labels for pin functions.
+- - configuration/switch
+  - Card supply selection
+  - - SW1
+    - SW2
+  - SW1 selects the card supply. SW2 selects its return.
+- - indicator/status/power
+  - VOUT indicator
+  - - D2
+    - R2
+  - D2 returns to ground through the LED circuit fed by R2.
+- - connector/smart_card
+  - Card socket
+  - - J1
+    - D1
+    - R1
+  - J1 brings out clock, reset, card I/O and the extra contacts. Its switch returns D1.
+- - connector/sim
+  - SIM sockets
+  - - U1
+    - U2
+    - U3
+  - U2 exposes the extra C4 and C8 contacts. U1 and U3 are six-contact alternatives.
+nested:
+  B4:
+  - module: contact_indicator
+    label: Socket switch indication
+    refs:
+    - D1
+    - R1
+    note: Socket switch indication. Confirm fitted options against the board.
+edges:
+- - 0
+  - 1
+  - Shared nets
+  - GND_PIN
+  - VCC_PIN
+  - VOUT
+- - 0
+  - 2
+  - VOUT
+  - VOUT
+- - 1
+  - 2
+  - VOUT
+  - VOUT
+- - 0
+  - 3
+  - Shared nets
+  - /C4
+  - /C8
+  - /CLK
+  - /I/O
+  - /RST
+  - /VPP
+  - VOUT
+- - 1
+  - 3
+  - Shared nets
+  - /SIM_GND
+  - /VCC
+  - VOUT
+- - 2
+  - 3
+  - VOUT
+  - VOUT
+- - 0
+  - 4
+  - Shared nets
+  - /C4
+  - /C8
+  - /CLK
+  - /I/O
+  - /RST
+  - /VPP
+- - 1
+  - 4
+  - Shared nets
+  - /SIM_GND
+  - /VCC
+- - 3
+  - 4
+  - Shared nets
+  - /C4
+  - /C8
+  - /CLK
+  - /I/O
+  - /RST
+  - /SIM_GND
+  - /VCC
+  - /VPP

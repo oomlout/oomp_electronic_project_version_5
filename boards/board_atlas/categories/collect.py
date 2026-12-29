@@ -92,6 +92,19 @@ def collect(d, circuit, title):
                 f"{x['basis'].capitalize()} association with {x['owner']} at {x['supply_pin']} on {x['rail']}",
                 block=bid,
             )
+    if d.get("project_id", "").startswith("oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_"):
+        for r, c in conn.items():
+            if (c.get("form"), c.get("contacts"), c.get("rows"), c.get("pitch_mm")) != ("header", 10, "single_row", 2.54):
+                continue
+            pins = {str(p["pin"]):p["net"] for p in cs[r]["pins"] if connected(p["net"])}
+            if set(pins) != {str(i) for i in range(1,11)} or len(set(pins.values()))!=10:
+                continue
+            if pins["1"] in ("VOUT","BULK_VIN","VREF_VOUT") and pins["10"]=="GND":
+                add("connector_standard/expansion/bus_pirate",r,"Bus Pirate hardware with "+pins["1"]+" at 1 and ground at 10. Middle contacts vary by accessory.")
+            elif r=="J1" and "KF141" in facts(cs.get("J2",{})):
+                pairs = {str(p["pin"]):p["net"] for p in cs["J2"]["pins"]}
+                if pairs==pins:
+                    add("connector_standard/expansion/bus_pirate",r,"Bus Pirate adapter with ten numbered nets carried straight to J2. No signal names assigned.")
     source_pattern = circuit.get("source_pattern", circuit["pattern"])
     text = title.upper()
     if re.search(r"\bFEATHER\s*WING\b", text):
@@ -131,6 +144,8 @@ def collect(d, circuit, title):
         path = b.get("category_path", "")
         primary = b.get("primary") == r
         tag = facts(c)
+        if d.get('preserve_roles') and path=="connector/i2c/qwiic" and "STEMMA QT" in b["label"].upper():
+            tag += " QWIIC STEMMA QT"
         compact = re.sub("[^A-Z0-9]", "", tag)
         header = conn.get(r, {})
         socket = bool(

@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Inverter examples
 
-[Parent function](../README.md) · 15 distinct designs · 16 occurrences
+[Parent function](../README.md) · 16 distinct designs · 17 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -20,4 +20,5 @@
 | [example_0013](example_0013/README.md) | Spark Fun GNSS NEO M9 N · f8875f | sparkfun | 1 | 1 |
 | [example_0014](example_0014/README.md) | Spark Fun RTK Express Plus · fd6c1b | sparkfun | 1 | 1 |
 | [example_0015](example_0015/README.md) | Spark Fun RTK Express Plus · fd6c1b | sparkfun | 1 | 1 |
+| [example_0016](example_0016/README.md) | debug_leds · 86e2a1 | adrienkohlbecker | 1 | 1 |
 <!-- block-examples:end -->

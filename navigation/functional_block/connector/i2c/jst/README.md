@@ -5,15 +5,15 @@
 
 ## Matching connectors
 
-900 connector references on 531 boards. [Classification guide](../../../../../boards/functional_blocks/connectors/README.md)
+910 connector references on 535 boards. [Classification guide](../../../../../boards/functional_blocks/connectors/README.md)
 
 | Group | Boards | Connectors |
 |---|---:|---:|
 | [1.25 mm](1_25_mm/README.md) | 1 | 1 |
-| [1 mm](1_mm/README.md) | 233 | 392 |
+| [1 mm](1_mm/README.md) | 234 | 393 |
 | [2 mm](2_mm/README.md) | 2 | 2 |
-| [PH](ph/README.md) | 12 | 12 |
-| [SH](sh/README.md) | 285 | 479 |
+| [PH](ph/README.md) | 13 | 14 |
+| [SH](sh/README.md) | 288 | 486 |
 
 ### Examples at this level
 

@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Ethernet examples
 
-[Parent function](../README.md) · 7 distinct designs · 7 occurrences
+[Parent function](../README.md) · 9 distinct designs · 9 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -12,4 +12,6 @@
 | [example_0005](example_0005/README.md) | Reference Station · b441a6 | sparkfun | 1 | 1 |
 | [example_0006](example_0006/README.md) | Micro Mod Ethernet Function Board W5500 · fa03be | sparkfun | 1 | 1 |
 | [example_0007](example_0007/README.md) | SparkFun Ethernet Adapter for Teensy · faafa7 | sparkfun | 1 | 1 |
+| [example_0009](example_0009/README.md) | PoE to USB-C PD adapter · 2579e6 | antmicro | 1 | 1 |
+| [example_0010](example_0010/README.md) | PoE to USB-C PD adapter · 2579e6 | antmicro | 1 | 1 |
 <!-- block-examples:end -->

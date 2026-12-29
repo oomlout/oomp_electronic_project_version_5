@@ -1,0 +1,28 @@
+title: ledboard
+family: lighting
+pattern:
+- board_pattern
+- lighting
+note: A five-LED string runs directly between the two connector terminals.
+check: No on-board current regulator is shown. Confirm the external driver and the connection of the separate LED
+  pads.
+nodes:
+- - connector/power
+  - LED power input
+  - - J1
+  - The two connector contacts terminate the positive and negative ends of the string.
+- - lighting/led_string
+  - Five series LEDs
+  - - D1
+    - D2
+    - D3
+    - D4
+    - D5
+  - Each intermediate cathode net feeds the next LED. The third contact of each LED is marked unconnected.
+edges:
+- - 0
+  - 1
+  - String terminals
+  - /led_P
+  - /led_N
+nested: {}

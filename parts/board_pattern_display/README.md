@@ -4,7 +4,7 @@
 [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md)
 
 <!-- square:start -->
-[161 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/display/README.md) · [AI notes](README_AI.md)
+[165 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/display/README.md) · [AI notes](README_AI.md)
 
 [<img src="pattern.svg" width="390" alt="Display observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_stemma_qt_current/oomp_normalized/presentation/module_square.svg" width="390" alt="08e81e board example">](example/example_0001/README.md)
 
@@ -13,17 +13,17 @@
 ## More specific patterns
 
 - [Alphanumeric](../../navigation/board_pattern/display/alphanumeric/README.md) · 5
-- [Bargraph](../../navigation/board_pattern/display/bargraph/README.md) · 1
+- [Bargraph](../../navigation/board_pattern/display/bargraph/README.md) · 2
 - [Displayport](../../navigation/board_pattern/display/displayport/README.md) · 1
 - [DVI](../../navigation/board_pattern/display/dvi/README.md) · 8
 - [E-paper](../../navigation/board_pattern/display/e_paper/README.md) · 15
-- [HDMI](../../navigation/board_pattern/display/hdmi/README.md) · 3
+- [HDMI](../../navigation/board_pattern/display/hdmi/README.md) · 4
 - [LCD](../../navigation/board_pattern/display/lcd/README.md) · 11
 - [LED matrix](../../navigation/board_pattern/display/led_matrix/README.md) · 11
 - [Memory lcd](../../navigation/board_pattern/display/memory_lcd/README.md) · 2
 - [OLED](../../navigation/board_pattern/display/oled/README.md) · 26
 - [Seven segment](../../navigation/board_pattern/display/seven_segment/README.md) · 8
-- [TFT](../../navigation/board_pattern/display/tft/README.md) · 43
+- [TFT](../../navigation/board_pattern/display/tft/README.md) · 45
 - [Vfd](../../navigation/board_pattern/display/vfd/README.md) · 1
 - [Video overlay](../../navigation/board_pattern/display/video_overlay/README.md) · 1
 

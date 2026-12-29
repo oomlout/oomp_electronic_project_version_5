@@ -1,0 +1,58 @@
+title: PiOled
+family: adapter_display
+pattern:
+- board_pattern
+- adapter
+- display
+note: The Raspberry Pi header routes I2C to a configurable OLED socket and two GPIO signals to an accessory header.
+check: Check JP1 and JP2 against the display pin order. The original uses distinct +3.3VP and +3V3 names.
+nodes:
+- - connector/header/gpio
+  - Raspberry Pi interface
+  - - J1
+  - The Pi header provides GPIO20 and GPIO21, I2C and multiple supply rails.
+- - connector/i2c/header
+  - OLED header
+  - - J3
+    - JP1
+    - JP2
+    - R1
+    - R2
+  - J3 exposes I2C and two configurable supply contacts.
+- - connector/power
+  - 5 V input
+  - - J4
+  - The two-pin connector shares the 5 V rail and ground with the Pi header.
+- - connector/header/gpio
+  - EDM RDS header
+  - - J5
+  - The three contacts expose GPIO20, GPIO21 and ground.
+edges:
+- - 0
+  - 1
+  - I2C
+  - I2C_SDA
+  - I2C_SCL
+- - 0
+  - 2
+  - Input
+  - +5V
+- - 0
+  - 3
+  - GPIO
+  - GPIO20
+  - GPIO21
+nested:
+  B2:
+  - module: bias
+    label: I2C pull-ups
+    refs:
+    - R1
+    - R2
+    note: Both bus pull-ups connect to +3.3VP.
+  - module: selector
+    label: Supply selection
+    refs:
+    - JP1
+    - JP2
+    note: The jumpers select ground or +3V3 for each supply contact.

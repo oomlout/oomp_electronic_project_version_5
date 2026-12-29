@@ -1,0 +1,120 @@
+title: rp2040_trackball_mouse
+family: input_trackball
+pattern:
+- board_pattern
+- input
+- trackball
+note: A trackball carrier with two buttons, an optical encoder and interfaces for a separate controller and tracking
+  assembly.
+check: Confirm the external module pinouts. The controller and tracking sensor are external. No motion or USB tests
+  were performed.
+nodes:
+- - connector/header/power_data
+  - Controller module sockets
+  - - J5
+    - J6
+  - The paired sockets carry USB, SWD, boot, buttons and optical signals. No controller chip is mounted on this
+    PCB.
+- - connector/usb/header
+  - USB cable connection
+  - - J1
+    - C1
+  - J1 carries D+, D−, VBUS and ground. C1 couples its fifth terminal to ground.
+- - connector/header/power_data
+  - External tracking interface
+  - - J2
+  - J2 groups NCS, clock, bidirectional data and reset with VBUS and ground.
+- - sensor/optical/encoder
+  - Optical encoder
+  - - U2
+    - R10
+    - D1
+    - R11
+    - C4
+  - U2 shares the encoder A and B signals with the controller. R11 limits current in the infrared emitter.
+- - analog/comparator
+  - Dual comparator
+  - - U1
+    - R12
+    - R13
+    - R14
+    - R15
+    - R16
+    - R17
+    - R18
+    - R19
+    - R21
+    - R22
+    - R23
+    - R26
+    - C10
+    - C11
+  - The LMV393 compares the two encoder signals with separate feedback networks. C10 and C11 are marked not mounted.
+- - input/button
+  - Left and right buttons
+  - - SW1
+    - SW2
+  - The two contacts ground L_BTN and R_BTN independently.
+- - programming/boot
+  - Run and boot controls
+  - - SW3
+    - SW4
+  - SW3 grounds BOOTSEL and SW4 grounds RUN.
+edges:
+- - 0
+  - 1
+  - USB
+  - D+
+  - D-
+- - 0
+  - 2
+  - Tracking
+  - NCS
+  - RESET
+  - SCLK
+  - SDIO
+- - 0
+  - 3
+  - Encoder
+  - ENCODER_A
+  - ENCODER_B
+- - 3
+  - 4
+  - A and B
+  - ENCODER_A
+  - ENCODER_B
+- - 0
+  - 5
+  - Buttons
+  - L_BTN
+  - R_BTN
+- - 0
+  - 6
+  - Boot
+  - BOOTSEL
+  - RUN
+nested:
+  B4:
+  - module: emitter
+    label: Emitter current
+    refs:
+    - D1
+    - R11
+    note: The emitter branch runs from VBUS to ground.
+  B5:
+  - module: bias
+    label: A reference
+    refs:
+    - R12
+    - R16
+    - R23
+    - C10
+    note: R23 feeds the A output into the reference divider.
+  - module: bias
+    label: B reference
+    refs:
+    - R18
+    - R22
+    - R26
+    - C11
+    note: R26 feeds the B output into the second divider.

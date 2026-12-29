@@ -1,0 +1,37 @@
+title: Pmod_LED
+family: lighting
+pattern:
+- board_pattern
+- lighting
+note: The two Pmod headers connect eight independent signals to a parallel bank of red LEDs.
+check: No external current-limiting resistors are shown. Confirm device and driver requirements before use.
+nodes:
+- - connector/header/gpio
+  - Pmod connections
+  - - J1
+    - J2
+  - Both 2×6 headers expose the same eight signal nets and supply rails.
+- - indicator/parallel
+  - Eight red indicators
+  - - D1
+    - D2
+    - D3
+    - D4
+    - D5
+    - D6
+    - D7
+    - D8
+  - Each red LED connects a Pmod signal to ground. The symbols show no separate series resistors.
+edges:
+- - 0
+  - 1
+  - GPIO
+  - /PMOD_P1
+  - /PMOD_P2
+  - /PMOD_P3
+  - /PMOD_P4
+  - /PMOD_P7
+  - /PMOD_P8
+  - /PMOD_P9
+  - /PMOD_P10
+nested: {}

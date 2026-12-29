@@ -10,7 +10,7 @@ Exposes a microcontroller's I/O for use in another circuit.
 **Optional** · [power supply](../functional_block_power_supply/README.md) · [programming](../functional_block_programming/README.md) · [clock](../functional_block_clock/README.md) · [indicator](../functional_block_indicator/README.md) · [communication usb uart](../functional_block_communication_usb_uart/README.md)
 
 <!-- square:start -->
-[204 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/mcu/README.md) · [AI notes](README_AI.md)
+[208 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/mcu/README.md) · [AI notes](README_AI.md)
 
 [<img src="pattern.svg" width="390" alt="MCU observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_spark_fun_lily_pad_simblee_lily_pad_simblee_current/oomp_normalized/presentation/module_square.svg" width="390" alt="00c071 board example">](example/example_0001/README.md)
 
@@ -19,11 +19,11 @@ Exposes a microcontroller's I/O for use in another circuit.
 ## More specific patterns
 
 - [Apollo3](../../navigation/board_pattern/mcu/apollo3/README.md) · 1
-- [AVR](../../navigation/board_pattern/mcu/avr/README.md) · 60
+- [AVR](../../navigation/board_pattern/mcu/avr/README.md) · 61
 - [Ch32](../../navigation/board_pattern/mcu/ch32/README.md) · 1
 - [CH55 series](../../navigation/board_pattern/mcu/ch55/README.md) · 2
 - [Esp32](../../navigation/board_pattern/mcu/esp32/README.md) · 37
-- [Esp8266](../../navigation/board_pattern/mcu/esp8266/README.md) · 6
+- [Esp8266](../../navigation/board_pattern/mcu/esp8266/README.md) · 7
 - [Fe310](../../navigation/board_pattern/mcu/fe310/README.md) · 2
 - [Imxrt](../../navigation/board_pattern/mcu/imxrt/README.md) · 3
 - [Nrf52](../../navigation/board_pattern/mcu/nrf52/README.md) · 7
@@ -31,9 +31,9 @@ Exposes a microcontroller's I/O for use in another circuit.
 - [Pic32](../../navigation/board_pattern/mcu/pic32/README.md) · 2
 - [Psoc](../../navigation/board_pattern/mcu/psoc/README.md) · 2
 - [Rp2040](../../navigation/board_pattern/mcu/rp2040/README.md) · 19
-- [Rp2350](../../navigation/board_pattern/mcu/rp2350/README.md) · 4
+- [Rp2350](../../navigation/board_pattern/mcu/rp2350/README.md) · 5
 - [Samd](../../navigation/board_pattern/mcu/samd/README.md) · 28
-- [Stm32](../../navigation/board_pattern/mcu/stm32/README.md) · 5
+- [Stm32](../../navigation/board_pattern/mcu/stm32/README.md) · 6
 
 ## What the boards share
 

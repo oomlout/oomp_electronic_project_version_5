@@ -1,0 +1,501 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: justbuchanan
+taxonomy_5: oasis
+project_github_user: justbuchanan
+project_github_repository: oasis
+project_github_url: https://github.com/justbuchanan/oasis
+project_git_url: https://github.com/justbuchanan/oasis.git
+project_git_ref: 8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6
+project_sparse_checkout: true
+project_version: current
+project_file_folder: pcb/ledboard
+project_file_basename: ledboard
+project_file_path: pcb/ledboard/ledboard
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: ledboard
+taxonomy_7: current
+project_board: ledboard
+project_board_name: ledboard
+project_board_url: https://github.com/justbuchanan/oasis/blob/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/pcb/ledboard/ledboard.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - fp-lib-table
+  - ledboard.kicad_dru
+  - sym-lib-table
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  - upstream/3-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 18a4fb30eaa2
+  linked_cad: true
+  batch: 11
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f6a982435f72bb374cd6332e4ca4c7f4c6a0affe71b97f256f3e48339c184528
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 363af99c9c81fbaec5b0d1c5e018fe33240b8bf2c68d39391b7e7528130a94fe
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: LED_Pad
+    footprint: lib:LED_XTEAWT-00-0000-000000F51
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D5
+    value: LED_Pad
+    footprint: lib:LED_XTEAWT-00-0000-000000F51
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D4
+    value: LED_Pad
+    footprint: lib:LED_XTEAWT-00-0000-000000F51
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: LED_Pad
+    footprint: lib:LED_XTEAWT-00-0000-000000F51
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x02
+    footprint: lib:wire2board_smt_justin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: LED_Pad
+    footprint: lib:LED_XTEAWT-00-0000-000000F51
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 140.0
+  height: 140.0
+  thickness: 1.6
+  origin:
+  - 30.0
+  - 30.0
+  outline:
+  - - - 140.0
+      - 70.0
+    - - 139.7609
+      - 75.7806
+    - - 139.0453
+      - 81.5216
+    - - 137.858
+      - 87.184
+    - - 136.2072
+      - 92.729
+    - - 134.1041
+      - 98.1187
+    - - 131.5632
+      - 103.3163
+    - - 128.6017
+      - 108.2864
+    - - 125.2398
+      - 112.9949
+    - - 121.5007
+      - 117.4097
+    - - 117.4097
+      - 121.5007
+    - - 112.9949
+      - 125.2398
+    - - 108.2864
+      - 128.6017
+    - - 103.3163
+      - 131.5632
+    - - 98.1187
+      - 134.1041
+    - - 92.729
+      - 136.2072
+    - - 87.184
+      - 137.858
+    - - 81.5216
+      - 139.0453
+    - - 75.7806
+      - 139.7609
+    - - 70.0
+      - 140.0
+    - - 70.0
+      - 140.0
+    - - 64.2194
+      - 139.7609
+    - - 58.4784
+      - 139.0453
+    - - 52.816
+      - 137.858
+    - - 47.271
+      - 136.2072
+    - - 41.8813
+      - 134.1041
+    - - 36.6837
+      - 131.5632
+    - - 31.7136
+      - 128.6017
+    - - 27.0051
+      - 125.2398
+    - - 22.5903
+      - 121.5007
+    - - 18.4993
+      - 117.4097
+    - - 14.7602
+      - 112.9949
+    - - 11.3983
+      - 108.2864
+    - - 8.4368
+      - 103.3163
+    - - 5.8959
+      - 98.1187
+    - - 3.7928
+      - 92.729
+    - - 2.142
+      - 87.184
+    - - 0.9547
+      - 81.5216
+    - - 0.2391
+      - 75.7806
+    - - 0.0
+      - 70.0
+    - - 0.0
+      - 70.0
+    - - 0.2391
+      - 64.2194
+    - - 0.9547
+      - 58.4784
+    - - 2.142
+      - 52.816
+    - - 3.7928
+      - 47.271
+    - - 5.8959
+      - 41.8813
+    - - 8.4368
+      - 36.6837
+    - - 11.3983
+      - 31.7136
+    - - 14.7602
+      - 27.0051
+    - - 18.4993
+      - 22.5903
+    - - 22.5903
+      - 18.4993
+    - - 27.0051
+      - 14.7602
+    - - 31.7136
+      - 11.3983
+    - - 36.6837
+      - 8.4368
+    - - 41.8813
+      - 5.8959
+    - - 47.271
+      - 3.7928
+    - - 52.816
+      - 2.142
+    - - 58.4784
+      - 0.9547
+    - - 64.2194
+      - 0.2391
+    - - 70.0
+      - 0.0
+    - - 70.0
+      - 0.0
+    - - 75.7806
+      - 0.2391
+    - - 81.5216
+      - 0.9547
+    - - 87.184
+      - 2.142
+    - - 92.729
+      - 3.7928
+    - - 98.1187
+      - 5.8959
+    - - 103.3163
+      - 8.4368
+    - - 108.2864
+      - 11.3983
+    - - 112.9949
+      - 14.7602
+    - - 117.4097
+      - 18.4993
+    - - 121.5007
+      - 22.5903
+    - - 125.2398
+      - 27.0051
+    - - 128.6017
+      - 31.7136
+    - - 131.5632
+      - 36.6837
+    - - 134.1041
+      - 41.8813
+    - - 136.2072
+      - 47.271
+    - - 137.858
+      - 52.816
+    - - 139.0453
+      - 58.4784
+    - - 139.7609
+      - 64.2194
+    - - 140.0
+      - 70.0
+  - - - 115.0
+      - 70.0
+    - - 114.8463
+      - 73.7161
+    - - 114.3863
+      - 77.4068
+    - - 113.623
+      - 81.0468
+    - - 112.5618
+      - 84.6115
+    - - 111.2098
+      - 88.0763
+    - - 109.5763
+      - 91.4176
+    - - 107.6725
+      - 94.6127
+    - - 105.5113
+      - 97.6396
+    - - 103.1076
+      - 100.4777
+    - - 100.4777
+      - 103.1076
+    - - 97.6396
+      - 105.5113
+    - - 94.6127
+      - 107.6725
+    - - 91.4176
+      - 109.5763
+    - - 88.0763
+      - 111.2098
+    - - 84.6115
+      - 112.5618
+    - - 81.0468
+      - 113.623
+    - - 77.4068
+      - 114.3863
+    - - 73.7161
+      - 114.8463
+    - - 70.0
+      - 115.0
+    - - 70.0
+      - 115.0
+    - - 66.2839
+      - 114.8463
+    - - 62.5932
+      - 114.3863
+    - - 58.9532
+      - 113.623
+    - - 55.3885
+      - 112.5618
+    - - 51.9237
+      - 111.2098
+    - - 48.5824
+      - 109.5763
+    - - 45.3873
+      - 107.6725
+    - - 42.3604
+      - 105.5113
+    - - 39.5223
+      - 103.1076
+    - - 36.8924
+      - 100.4777
+    - - 34.4887
+      - 97.6396
+    - - 32.3275
+      - 94.6127
+    - - 30.4237
+      - 91.4176
+    - - 28.7902
+      - 88.0763
+    - - 27.4382
+      - 84.6115
+    - - 26.377
+      - 81.0468
+    - - 25.6137
+      - 77.4068
+    - - 25.1537
+      - 73.7161
+    - - 25.0
+      - 70.0
+    - - 25.0
+      - 70.0
+    - - 25.1537
+      - 66.2839
+    - - 25.6137
+      - 62.5932
+    - - 26.377
+      - 58.9532
+    - - 27.4382
+      - 55.3885
+    - - 28.7902
+      - 51.9237
+    - - 30.4237
+      - 48.5824
+    - - 32.3275
+      - 45.3873
+    - - 34.4887
+      - 42.3604
+    - - 36.8924
+      - 39.5223
+    - - 39.5223
+      - 36.8924
+    - - 42.3604
+      - 34.4887
+    - - 45.3873
+      - 32.3275
+    - - 48.5824
+      - 30.4237
+    - - 51.9237
+      - 28.7902
+    - - 55.3885
+      - 27.4382
+    - - 58.9532
+      - 26.377
+    - - 62.5932
+      - 25.6137
+    - - 66.2839
+      - 25.1537
+    - - 70.0
+      - 25.0
+    - - 70.0
+      - 25.0
+    - - 73.7161
+      - 25.1537
+    - - 77.4068
+      - 25.6137
+    - - 81.0468
+      - 26.377
+    - - 84.6115
+      - 27.4382
+    - - 88.0763
+      - 28.7902
+    - - 91.4176
+      - 30.4237
+    - - 94.6127
+      - 32.3275
+    - - 97.6396
+      - 34.4887
+    - - 100.4777
+      - 36.8924
+    - - 103.1076
+      - 39.5223
+    - - 105.5113
+      - 42.3604
+    - - 107.6725
+      - 45.3873
+    - - 109.5763
+      - 48.5824
+    - - 111.2098
+      - 51.9237
+    - - 112.5618
+      - 55.3885
+    - - 113.623
+      - 58.9532
+    - - 114.3863
+      - 62.5932
+    - - 114.8463
+      - 66.2839
+    - - 115.0
+      - 70.0
+  holes:
+  - reference: H5
+    role: mounting
+    x: 13.117
+    y: 61.6
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 120.957
+    y: 43.36
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: H3
+    role: mounting
+    x: 111.082
+    y: 110.231
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: H4
+    role: mounting
+    x: 44.433
+    y: 121.503
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 19.1918
+    y: 36.2431
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 16.2766
+    y: 34.3063
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 60.411
+    y: 13.305
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /led_P
+    net: /led_P
+    description: PCB net, function unverified
+    side: front
+    x: 24.8796
+    y: 37.6209
+  - reference: J1
+    pin: '2'
+    name: /led_N
+    net: /led_N
+    description: PCB net, function unverified
+    side: front
+    x: 22.6661
+    y: 40.9526
+# END generated CAD

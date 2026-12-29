@@ -1,0 +1,275 @@
+title: HDMI-Display_v11
+family: display_hdmi
+pattern:
+- board_pattern
+- display
+- hdmi
+note: A TFP401A converts HDMI input into parallel RGB for a TFT panel. An ATmega32U4 connects USB, touch and backlight
+  control.
+check: Check the panel orientation, backlight current selection, touch routing and VCCIO before assembly.
+nodes:
+- - connector/hdmi
+  - HDMI input
+  - - HDMI0
+    - R1
+    - R2
+    - HPWR0
+    - C23
+  - The connector carries differential data, clock, DDC and detection signals. HPWR selects the supply path.
+- - display/hdmi
+  - TFP401A receiver
+  - - IC1
+    - R5
+    - R6
+    - R7
+    - R8
+    - R9
+    - R10
+    - OCK0
+    - STAG0
+    - PIXS0
+    - ST0
+    - C1
+    - C2
+    - C3
+    - C4
+    - C5
+    - C6
+  - IC1 decodes three data pairs to parallel RGB and timing signals.
+- - memory/eeprom
+  - Display identification
+  - - IC2
+    - R3
+    - R4
+    - SDA0
+    - SCL0
+  - The 24LC02B shares the DDC bus. Jumpers allow access from the controller.
+- - display/tft
+  - Panel connectors
+  - - LCD_TOP0
+    - LCD_BOT0
+  - The upper panel footprint carries RGB, timing, touch and backlight pins. Check the lower FPC pin mapping separately.
+- - driver/led
+  - Backlight supply
+  - - IC3
+    - L1
+    - D6
+    - RS1
+    - RS2
+    - RS3
+    - RS4
+    - RS5
+    - J20_1
+    - J20_2
+    - J30_1
+    - J30_2
+    - C9
+    - RE1
+    - RE2
+    - LED+0
+    - LED-0
+  - A switching driver feeds the panel backlight. PWM1 reaches IC3.
+- - controller/microcontroller
+  - ATmega32U4
+  - - IC4
+    - C10
+    - C11
+    - C12
+    - C13
+    - C14
+    - C15
+    - Q1
+    - R12
+    - R15
+    - L2
+  - IC4 connects USB, touch inputs and PWM with a 16 MHz clock.
+- - connector/usb/micro_b
+  - USB data and power
+  - - USB0
+    - R13
+    - R14
+    - R17
+    - L3
+    - D1
+    - C7
+    - C8
+  - Two 22 Ω resistors connect USB data to the controller. L3 connects VBUS to +5V.
+- - power_supply/linear_regulator/3_3_volt
+  - Panel logic supply
+  - - IC5
+    - C17
+    - C18
+    - C19
+    - C20
+    - C21
+    - C22
+    - C24
+    - L4
+    - GND0
+    - UNK5V0
+  - The TS1117 feeds +3V3 through L4. The two pads expose +5V and ground.
+- - interface/level_translation
+  - Logic translation
+  - - T6
+    - T7
+    - T8
+    - R20
+    - R21
+    - R22
+    - R23
+    - R24
+    - R25
+    - VCCIO0
+  - BSS138PS devices bridge serial, GPIO and PWM signals. VCCIO biases the low-side lines.
+- - connector/header/power_data
+  - External control
+  - - RPI0
+    - C16
+    - R16
+  - The RPI header carries translated signals, PWM and the LIGHT input.
+- - interface/touch
+  - Touch options
+  - - TP_BOT0
+    - TP_SDA0
+    - TP_SCL0
+    - TP_INT0
+    - R11
+  - Jumpers route selected panel electrodes to the external bus and GPIO.
+- - programming/debug_port
+  - AVR programming
+  - - ISP0
+  - The six programming signals include reset and SPI.
+- - indicator/status
+  - Indicators and switch
+  - - LED1
+    - LED2
+    - R18
+    - R19
+    - SW1
+    - R26
+  - Two visible LEDs and the SW1 input connect to IC4.
+edges:
+- - 0
+  - 1
+  - Video
+  - CLK_N
+  - CLK_P
+  - D0_N
+  - D0_P
+  - D1_N
+  - D1_P
+  - D2_N
+  - D2_P
+- - 0
+  - 2
+  - DDC
+  - DDC_SCL
+  - DDC_SDA
+- - 1
+  - 3
+  - RGB
+  - B0
+  - R0
+  - G0
+  - DE
+  - VSYNC
+  - HSYNC
+- - 3
+  - 4
+  - Backlight
+  - LEDA
+  - LEDC
+- - 4
+  - 5
+  - Dimming
+  - PWM1
+- - 5
+  - 6
+  - USB
+  - D_P
+  - D_N
+- - 6
+  - 7
+  - Power
+  - +5V
+- - 1
+  - 7
+  - Supply
+  - +3V3
+- - 5
+  - 8
+  - Control
+  - SDA
+  - SCL
+  - TXD
+  - RXD
+  - GPIO
+  - PWM2
+- - 8
+  - 9
+  - Host
+  - LV_TXD
+  - LV_RXD
+  - LV_SCL
+  - LV_SDA
+  - LV_GPIO
+- - 3
+  - 10
+  - Touch
+  - X+
+  - X-
+  - Y+
+  - Y-
+- - 5
+  - 10
+  - Touch
+  - X+
+  - X-
+  - Y+
+  - Y-
+- - 5
+  - 11
+  - ISP
+  - MISO
+  - MOSI
+  - SCK
+  - RST
+- - 5
+  - 12
+  - Controls
+  - LED1
+  - LED2
+  - SW1
+- - 2
+  - 5
+  - I2C
+  - SDA
+  - SCL
+nested:
+  B2:
+  - module: selection
+    label: Receiver mode
+    refs:
+    - OCK0
+    - STAG0
+    - PIXS0
+    - ST0
+    - R5
+    - R6
+    - R7
+    - R8
+    note: Four jumpers and bias resistors set receiver inputs.
+  B5:
+  - module: selection
+    label: Current settings
+    refs:
+    - RS1
+    - RS2
+    - RS3
+    - RS4
+    - RS5
+    - J20_1
+    - J20_2
+    - J30_1
+    - J30_2
+    note: Jumpers change the LED return resistance.

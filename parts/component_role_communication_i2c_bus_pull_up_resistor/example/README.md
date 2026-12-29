@@ -5,7 +5,7 @@
 
 Returns an open-drain bus line to its high state.
 
-Open an example to see why the board appears here. 479 boards, one example per board.
+Open an example to see why the board appears here. 485 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -156,8 +156,10 @@ Open an example to see why the board appears here. 479 boards, one example per b
 | [example_0445](example_0445/README.md) | [BBB Breakout Cape · ee108f](example_0445/README.md) | R4, R5 |
 | [example_0422](example_0422/README.md) | [Black Board · e175ef](example_0422/README.md) | R11, R5 |
 | [example_0238](example_0238/README.md) | [BMP085 Breakout · 7e9199](example_0238/README.md) | R1, R2 |
+| [example_0483](example_0483/README.md) | [BMP280-Breakout_v10 · 8d51b3](example_0483/README.md) | R1, R2, R3, R4 |
 | [example_0069](example_0069/README.md) | [CAP1203 · 25b6d0](example_0069/README.md) | R4, R5 |
 | [example_0145](example_0145/README.md) | [Capacitive Soil Moisture Sensor CY8CMBR3102 · 4dc7a7](example_0145/README.md) | R2, R3 |
+| [example_0484](example_0484/README.md) | [CO2-Ampel-Pro_v12 · b15559](example_0484/README.md) | R13, R14, R8, R9 |
 | [example_0178](example_0178/README.md) | [cryptocape · 5ced6c](example_0178/README.md) | R10, R11 |
 | [example_0229](example_0229/README.md) | [cryptoshield · 7a87b0](example_0229/README.md) | R4, R5, R6, R7 |
 | [example_0041](example_0041/README.md) | [CSS811 CO2 TVOC Breakout · 14f250](example_0041/README.md) | R13, R14 |
@@ -181,6 +183,7 @@ Open an example to see why the board appears here. 479 boards, one example per b
 | [example_0163](example_0163/README.md) | [Hall Effect Analog Output qwiic · 57dea1](example_0163/README.md) | R1, R2 |
 | [example_0169](example_0169/README.md) | [Hall Effect Digital Output easyC · 5a36e3](example_0169/README.md) | R1, R2 |
 | [example_0058](example_0058/README.md) | [Hall Effect Digital Output qwiic · 206ba1](example_0058/README.md) | R1, R2 |
+| [example_0485](example_0485/README.md) | [HDMI-Display_v11 · dce910](example_0485/README.md) | R20, R21, R3, R4 |
 | [example_0084](example_0084/README.md) | [HIH6130 Breakout · 2db3b8](example_0084/README.md) | R1, R2 |
 | [example_0022](example_0022/README.md) | [HX711 Load Cell easyC · 0b3ba5](example_0022/README.md) | R5, R6 |
 | [example_0075](example_0075/README.md) | [HX711 Load Cell qwiic · 29ad9a](example_0075/README.md) | R5, R6 |
@@ -203,6 +206,7 @@ Open an example to see why the board appears here. 479 boards, one example per b
 | [example_0460](example_0460/README.md) | [Micro Mod Asset Tracker · f72512](example_0460/README.md) | R1, R12, R4, R7 |
 | [example_0276](example_0276/README.md) | [Micro Mod Environmental · 92a57e](example_0276/README.md) | R1, R2 |
 | [example_0165](example_0165/README.md) | [Micro Mod Weather Carrier · 58bfda](example_0165/README.md) | R1, R4 |
+| [example_0482](example_0482/README.md) | [mini-motor-controller · 8e0110](example_0482/README.md) | R1, R2 |
 | [example_0089](example_0089/README.md) | [Monochron Ratt · 31474c](example_0089/README.md) | R8, R9 |
 | [example_0200](example_0200/README.md) | [MPL3115 A2 · 6d2494](example_0200/README.md) | R3, R4, R5, R6 |
 | [example_0071](example_0071/README.md) | [MPL3115 A2 breakout · 27abe3](example_0071/README.md) | R1, R2 |
@@ -464,6 +468,7 @@ Open an example to see why the board appears here. 479 boards, one example per b
 | [example_0402](example_0402/README.md) | [Spectacle LED Control Board · d4099b](example_0402/README.md) | R3, R4 |
 | [example_0396](example_0396/README.md) | [Spectacle Motion Board · cfd3a9](example_0396/README.md) | R3, R4 |
 | [example_0054](example_0054/README.md) | [Stereo Audio Codec Breakout WM8960 · 1e04fb](example_0054/README.md) | R2, R3 |
+| [example_0481](example_0481/README.md) | [stm32_board · 7ba59d](example_0481/README.md) | R4, R5 |
 | [example_0451](example_0451/README.md) | [Tapestry · f1cf7e](example_0451/README.md) | R25 |
 | [example_0013](example_0013/README.md) | [Thing Plus ESP32 C6 · 073941](example_0013/README.md) | R12, R6 |
 | [example_0386](example_0386/README.md) | [Thing Plus MGM240 P · c84430](example_0386/README.md) | R12, R16, R7, R8 |
@@ -480,6 +485,7 @@ Open an example to see why the board appears here. 479 boards, one example per b
 | [example_0467](example_0467/README.md) | [UDB5 · f9d0af](example_0467/README.md) | R13, R14, R7, R9 |
 | [example_0006](example_0006/README.md) | [Ultrasonic Sensor easyC · 03080f](example_0006/README.md) | R1, R2 |
 | [example_0478](example_0478/README.md) | [Ultrasonic Sensor qwiic · ff2e08](example_0478/README.md) | R1, R2 |
+| [example_0480](example_0480/README.md) | [USB-C Power Delivery Adapter · 34464a](example_0480/README.md) | R31, R32 |
 | [example_0283](example_0283/README.md) | [VCNL4000 · 95a41b](example_0283/README.md) | R1, R2 |
 | [example_0055](example_0055/README.md) | [VCNL4010 · 1edd22](example_0055/README.md) | R1, R2 |
 | [example_0168](example_0168/README.md) | [Weather Shield · 59aae8](example_0168/README.md) | R2, R3, R4, R5 |

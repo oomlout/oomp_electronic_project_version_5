@@ -21,6 +21,12 @@ def canonical_block(path):
         values[2] = "e_paper"
     if values[:3] == ["functional_block", "lighting", "addressable"]:
         values[2] = "addressable_led"
+    # Keep the published usb_hub family intact. A split spelling flattens to
+    # the same public ID but would give the family two different parents.
+    if values[:4] == ["functional_block", "communication", "usb", "hub"]:
+        values[2:4] = ["usb_hub"]
+    if values[:4] == ["functional_block", "connector", "arduino", "shield"]:
+        values[2:4] = ["arduino_shield"]
     return tuple(values)
 
 

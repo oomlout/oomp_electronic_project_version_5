@@ -5,7 +5,7 @@
 
 [Part record](../../../../../parts/functional_block_communication_i2c_pullups/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-## [Examples · 348](../../../../../parts/functional_block_communication_i2c_pullups/example/README.md)
+## [Examples · 349](../../../../../parts/functional_block_communication_i2c_pullups/example/README.md)
 
 - [example_0001](../../../../../parts/functional_block_communication_i2c_pullups/example/example_0001/README.md) · Adafruit Mini TFT Wing · B2
 - [example_0002](../../../../../parts/functional_block_communication_i2c_pullups/example/example_0002/README.md) · Adafruit Eye Lights LED Glasses · B2

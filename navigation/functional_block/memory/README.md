@@ -11,6 +11,7 @@
 - [Embedded sd](embedded_sd/README.md)
 - [Flash](flash/README.md)
 - [Fram](fram/README.md)
+- [Microsd](microsd/README.md)
 - [Psram](psram/README.md)
 - [Ram](ram/README.md)
 - [Removable](removable/README.md)

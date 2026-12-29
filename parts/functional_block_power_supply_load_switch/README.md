@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [load_switch](../functional_block_power_supply_load_switch/README.md)
 
-**31 designs** · 32 uses · [Browse numbered examples](example/README.md)
+**36 designs** · 38 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -13,7 +13,7 @@
 - [example_0004](example/example_0004/README.md) · ch55x Reboot Tool · B21
 - [example_0005](example/example_0005/README.md) · ch55x Reboot Tool · B22
 
-[All 31 examples](example/README.md)
+[All 36 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

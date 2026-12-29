@@ -1,0 +1,110 @@
+title: CP2102N-Breakout_v10
+family: interface_usb_uart
+pattern:
+- board_pattern
+- interface
+- usb_uart
+note: The CP2102N converts USB to a serial interface. A switch selects the FTDI header supply.
+check: Verify switch position, logic levels and whether the exposed control pads are populated.
+nodes:
+- - connector/usb/micro_b
+  - USB input
+  - - USB0
+    - RU0
+    - F1
+    - D1
+    - C1
+  - VBUS feeds the 5 V rail through F1. RU ties the shield to ground.
+- - communication/usb_uart
+  - CP2102N bridge
+  - - IC1
+    - R1
+    - C2
+    - C3
+    - C4
+    - C5
+  - The bridge receives the USB pair and provides serial and activity signals.
+- - level_translation/mosfet
+  - DTR and TX translation
+  - - T1
+    - R4
+    - R5
+  - BSS138PS connects the low-voltage DTR and TX signals to VIO pull-ups.
+- - connector/header/power_data
+  - Serial header
+  - - FTDI0
+    - SW0
+    - C6
+    - R6
+    - R7
+    - R8
+    - R9
+  - The serial header has series resistors on its four logic connections and selectable VIO.
+- - indicator/status
+  - RX and TX activity
+  - - RX0
+    - TX0
+    - R2
+    - R3
+  - Each red LED has a 1 kΩ series resistor to 3.3 V.
+- - test/contact
+  - Bridge pads
+  - - CLK0
+    - IO2
+    - RTS0
+  - Individual pads expose CLK, IO2 and RTS.
+edges:
+- - 0
+  - 1
+  - USB
+  - D_P
+  - D_N
+  - +5V
+- - 1
+  - 2
+  - Logic
+  - DTR_LV
+  - TXD_LV
+- - 2
+  - 3
+  - Translated
+  - DTR
+  - TXD
+- - 1
+  - 3
+  - Direct
+  - RXD
+  - CTS
+- - 1
+  - 4
+  - Activity
+  - RXLED
+  - TXLED
+- - 1
+  - 5
+  - Signals
+  - CLK
+  - IO2
+  - RTS
+nested:
+  B1:
+  - module: protection
+    label: Data line protection
+    refs:
+    - D1
+    note: The ESD device connects both USB data lines to ground.
+  B2:
+  - module: bypass
+    label: Supply filtering
+    refs:
+    - C2
+    - C3
+    - C4
+    - C5
+    note: Two pairs of capacitors bypass 5 V and 3.3 V.
+  B4:
+  - module: selection
+    label: VIO setting
+    refs:
+    - SW0
+    note: The switch connects VIO to 5 V or 3.3 V.

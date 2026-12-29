@@ -3,6 +3,7 @@
 import argparse
 import copy
 import json
+import os
 import shutil
 import subprocess
 import tempfile
@@ -29,6 +30,8 @@ def pcb_invariants(source, output, report):
     """Assert all board fields except approved IDs/new text are unchanged."""
     before = sx.parse(source.read_text(encoding='utf-8'))
     after = sx.parse(output.read_text(encoding='utf-8'))
+    from boards.build.linked.fields import check_links
+    check_links(after,report)
     source_footprints = {sx.value(fp, 'uuid', sx.value(fp, 'tstamp')): fp for fp in sx.children(before, 'footprint')}
     for fp in sx.children(after, 'footprint'):
         key = sx.value(fp, 'uuid', sx.value(fp, 'tstamp'))
@@ -78,7 +81,7 @@ def validate_design(project_directory, basename, masters=None):
             shutil.copy2(original / relative, destination)
         for label, source in [('original', baseline / f'{basename}.kicad_sch'), ('oomp', output / f'{basename}.kicad_sch')]:
             netlist = Path(temporary) / f'{label}.net.xml'
-            result = subprocess.run([str(masters.root / 'bin/kicad-cli.exe'), 'sch', 'export', 'netlist',
+            result = subprocess.run([os.environ.get('KICAD_CLI') or str(masters.root / 'bin/kicad-cli.exe'), 'sch', 'export', 'netlist',
                                      '--format', 'kicadxml', '--output', str(netlist), str(source)],
                                     creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
                                     capture_output=True, text=True, timeout=180)

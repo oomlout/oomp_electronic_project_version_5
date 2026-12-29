@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_connector_sim/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 12](../../../../parts/functional_block_connector_sim/example/README.md)
+## [Examples · 13](../../../../parts/functional_block_connector_sim/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_connector_sim/example/example_0001/README.md) · Adafruit SIM808 Shield · B47
 - [example_0002](../../../../parts/functional_block_connector_sim/example/example_0002/README.md) · Adafruit SIM808 Breakout · B21

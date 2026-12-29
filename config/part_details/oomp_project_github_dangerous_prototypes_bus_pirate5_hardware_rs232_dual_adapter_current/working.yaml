@@ -1,0 +1,738 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: dangerous_prototypes
+taxonomy_5: bus_pirate5_hardware
+project_github_user: dangerous_prototypes
+project_github_repository: BusPirate5-hardware
+project_github_url: https://github.com/DangerousPrototypes/BusPirate5-hardware
+project_git_url: https://github.com/DangerousPrototypes/BusPirate5-hardware.git
+project_git_ref: acb9cd667ce608e7eb560a663938787343b424c4
+project_sparse_checkout: true
+project_version: current
+project_file_folder: adapter-rs232-dual-1REV0
+project_file_basename: rs232-dual-adapter
+project_file_path: adapter-rs232-dual-1REV0/rs232-dual-adapter
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: rs232_dual_adapter
+taxonomy_7: current
+project_board: rs232_dual_adapter
+project_board_name: Dual RS-232 adapter 1 REV0
+project_board_url: https://github.com/DangerousPrototypes/BusPirate5-hardware/blob/acb9cd667ce608e7eb560a663938787343b424c4/adapter-rs232-dual-1REV0/rs232-dual-adapter.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - upstream/1-LICENSE.TXT
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 3ac35ac5ff9e
+  linked_cad: true
+  batch: 1
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      '0':
+        name: Shell
+        description: DE9 mounting contact, separate from pins 1 to 9
+  J2:
+    include: true
+    pins:
+      '0':
+        name: Shell
+        description: DE9 mounting contact, separate from pins 1 to 9
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 543d44fa059817b2d592e1a0075541f320dde0222d13e8c2525e15d2f71f79d9
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 42157cd841a94918c54e685bedcd05a551b14467b4f8aa6439121b72a03fc60a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: COM1
+    footprint: Connector_Dsub:DSUB-9_Male_Horizontal_P2.77x2.84mm_EdgePinOffset7.70mm_Housed_MountingHolesOffset9.12mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 0.47uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_470_nano_farad
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: J3
+    value: Conn_01x10
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: J2
+    value: COM2
+    footprint: Connector_Dsub:DSUB-9_Female_Horizontal_P2.77x2.84mm_EdgePinOffset7.70mm_Housed_MountingHolesOffset9.12mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 0.47uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_470_nano_farad
+    candidate: null
+  - reference: J4
+    value: Conn_01x10
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: MAX3232
+    footprint: Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 0.47uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_470_nano_farad
+    candidate: null
+  - reference: C8
+    value: 0.47uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_470_nano_farad
+    candidate: null
+  - reference: U1
+    value: MAX3232
+    footprint: Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C10
+    value: 0.47uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_470_nano_farad
+    candidate: null
+  - reference: C9
+    value: 0.47uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_470_nano_farad
+    candidate: null
+  - reference: C7
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: 2K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2000_ohm
+    candidate: null
+  - reference: D2
+    value: LED
+    footprint: LED_SMD:LED_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  status: ready
+  width: 40.0
+  height: 51.0
+  thickness: 1.6
+  origin:
+  - 99.75
+  - 72.0
+  outline:
+  - - - 40.0
+      - 49.5
+    - - 40.0
+      - 1.5339
+  - - - 1.4999
+      - 50.9999
+    - - 1.3761
+      - 50.9948
+    - - 1.2531
+      - 50.9795
+    - - 1.1317
+      - 50.954
+    - - 1.0129
+      - 50.9187
+    - - 0.8974
+      - 50.8736
+    - - 0.786
+      - 50.8191
+    - - 0.6795
+      - 50.7557
+    - - 0.5787
+      - 50.6836
+    - - 0.4841
+      - 50.6035
+    - - 0.3964
+      - 50.5158
+    - - 0.3163
+      - 50.4212
+    - - 0.2442
+      - 50.3204
+    - - 0.1808
+      - 50.2139
+    - - 0.1263
+      - 50.1025
+    - - 0.0813
+      - 49.987
+    - - 0.0459
+      - 49.8682
+    - - 0.0205
+      - 49.7468
+    - - 0.0051
+      - 49.6238
+    - - 0.0
+      - 49.4999
+  - - - 38.5
+      - 0.0
+    - - 38.5
+      - 0.0
+    - - 38.6194
+      - 0.0048
+    - - 38.738
+      - 0.019
+    - - 38.8551
+      - 0.0426
+    - - 38.97
+      - 0.0755
+    - - 39.0818
+      - 0.1174
+    - - 39.19
+      - 0.1681
+    - - 39.2938
+      - 0.2273
+    - - 39.3926
+      - 0.2945
+    - - 39.4857
+      - 0.3694
+    - - 39.5726
+      - 0.4514
+    - - 39.6526
+      - 0.5401
+    - - 39.7254
+      - 0.6349
+    - - 39.7903
+      - 0.7351
+    - - 39.8471
+      - 0.8403
+    - - 39.8954
+      - 0.9496
+    - - 39.9347
+      - 1.0624
+    - - 39.965
+      - 1.1779
+    - - 39.986
+      - 1.2955
+    - - 39.9976
+      - 1.4145
+    - - 40.0
+      - 1.5
+    - - 39.9996
+      - 1.5339
+  - - - 0.0
+      - 49.4999
+    - - 0.0
+      - 1.5
+  - - - 40.0
+      - 49.5
+    - - 40.0
+      - 49.5
+    - - 39.9952
+      - 49.6194
+    - - 39.981
+      - 49.738
+    - - 39.9574
+      - 49.8551
+    - - 39.9245
+      - 49.97
+    - - 39.8826
+      - 50.0818
+    - - 39.8319
+      - 50.19
+    - - 39.7727
+      - 50.2938
+    - - 39.7055
+      - 50.3926
+    - - 39.6306
+      - 50.4857
+    - - 39.5486
+      - 50.5726
+    - - 39.4599
+      - 50.6526
+    - - 39.3651
+      - 50.7254
+    - - 39.2649
+      - 50.7903
+    - - 39.1597
+      - 50.8471
+    - - 39.0504
+      - 50.8954
+    - - 38.9376
+      - 50.9347
+    - - 38.8221
+      - 50.965
+    - - 38.7045
+      - 50.986
+    - - 38.5855
+      - 50.9976
+    - - 38.5
+      - 51.0
+    - - 38.4661
+      - 50.9996
+  - - - 1.5339
+      - 0.0004
+    - - 38.5
+      - 0.0004
+  - - - 38.4661
+      - 50.9996
+    - - 1.4999
+      - 50.9996
+  - - - 0.0
+      - 1.5
+    - - 0.0
+      - 1.5
+    - - 0.0048
+      - 1.3806
+    - - 0.019
+      - 1.262
+    - - 0.0426
+      - 1.1449
+    - - 0.0755
+      - 1.03
+    - - 0.1174
+      - 0.9182
+    - - 0.1681
+      - 0.81
+    - - 0.2273
+      - 0.7062
+    - - 0.2945
+      - 0.6074
+    - - 0.3694
+      - 0.5143
+    - - 0.4514
+      - 0.4274
+    - - 0.5401
+      - 0.3474
+    - - 0.6349
+      - 0.2746
+    - - 0.7351
+      - 0.2097
+    - - 0.8403
+      - 0.1529
+    - - 0.9496
+      - 0.1046
+    - - 1.0624
+      - 0.0653
+    - - 1.1779
+      - 0.035
+    - - 1.2955
+      - 0.014
+    - - 1.4145
+      - 0.0024
+    - - 1.5
+      - 0.0
+    - - 1.5339
+      - 0.0004
+  holes: []
+  pins:
+  - reference: J1
+    pin: '0'
+    name: Shell
+    net: unconnected-(J1-PAD-Pad0)
+    description: DE9 mounting contact, separate from pins 1 to 9
+    side: front
+    x: 36.01
+    y: 9.1603
+  - reference: J1
+    pin: '0'
+    name: Shell
+    net: unconnected-(J1-PAD-Pad0)
+    description: DE9 mounting contact, separate from pins 1 to 9
+    side: front
+    x: 11.01
+    y: 9.1603
+  - reference: J1
+    pin: '1'
+    name: /DTE_DCD
+    net: /DTE_DCD
+    description: PCB net, function unverified
+    side: front
+    x: 29.05
+    y: 10.5803
+  - reference: J1
+    pin: '2'
+    name: /DTE_RXD
+    net: /DTE_RXD
+    description: PCB net, function unverified
+    side: front
+    x: 26.28
+    y: 10.5803
+  - reference: J1
+    pin: '3'
+    name: /DTE_TXD
+    net: /DTE_TXD
+    description: PCB net, function unverified
+    side: front
+    x: 23.51
+    y: 10.5803
+  - reference: J1
+    pin: '4'
+    name: /DTE_DTR
+    net: /DTE_DTR
+    description: PCB net, function unverified
+    side: front
+    x: 20.74
+    y: 10.5803
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.97
+    y: 10.5803
+  - reference: J1
+    pin: '6'
+    name: /DTE_DSR
+    net: /DTE_DSR
+    description: PCB net, function unverified
+    side: front
+    x: 27.665
+    y: 7.7403
+  - reference: J1
+    pin: '7'
+    name: /DTE_RTS
+    net: /DTE_RTS
+    description: PCB net, function unverified
+    side: front
+    x: 24.895
+    y: 7.7403
+  - reference: J1
+    pin: '8'
+    name: /DTE_CTS
+    net: /DTE_CTS
+    description: PCB net, function unverified
+    side: front
+    x: 22.125
+    y: 7.7403
+  - reference: J1
+    pin: '9'
+    name: /DTE_RI
+    net: /DTE_RI
+    description: PCB net, function unverified
+    side: front
+    x: 19.355
+    y: 7.7403
+  - reference: J3
+    pin: '1'
+    name: VOUT
+    net: VOUT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.25
+    y: 14.075
+  - reference: J3
+    pin: '2'
+    name: UART1TX
+    net: UART1TX
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 16.615
+  - reference: J3
+    pin: '3'
+    name: UART1RX
+    net: UART1RX
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 19.155
+  - reference: J3
+    pin: '4'
+    name: UART1CTS
+    net: UART1CTS
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 21.695
+  - reference: J3
+    pin: '5'
+    name: UART1RTS
+    net: UART1RTS
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 24.235
+  - reference: J3
+    pin: '6'
+    name: UART0TX
+    net: UART0TX
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 26.775
+  - reference: J3
+    pin: '7'
+    name: UART0RX
+    net: UART0RX
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 29.315
+  - reference: J3
+    pin: '8'
+    name: UART0CTS
+    net: UART0CTS
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 31.855
+  - reference: J3
+    pin: '9'
+    name: UART0RTS
+    net: UART0RTS
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 34.395
+  - reference: J3
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.25
+    y: 36.935
+  - reference: J2
+    pin: '0'
+    name: Shell
+    net: unconnected-(J2-PAD-Pad0)
+    description: DE9 mounting contact, separate from pins 1 to 9
+    side: front
+    x: 11.01
+    y: 41.7397
+  - reference: J2
+    pin: '0'
+    name: Shell
+    net: unconnected-(J2-PAD-Pad0)
+    description: DE9 mounting contact, separate from pins 1 to 9
+    side: front
+    x: 36.01
+    y: 41.7397
+  - reference: J2
+    pin: '1'
+    name: /DCE_DCD
+    net: /DCE_DCD
+    description: PCB net, function unverified
+    side: front
+    x: 29.05
+    y: 40.3197
+  - reference: J2
+    pin: '2'
+    name: /DCE_RXD
+    net: /DCE_RXD
+    description: PCB net, function unverified
+    side: front
+    x: 26.28
+    y: 40.3197
+  - reference: J2
+    pin: '3'
+    name: /DCE_TXD
+    net: /DCE_TXD
+    description: PCB net, function unverified
+    side: front
+    x: 23.51
+    y: 40.3197
+  - reference: J2
+    pin: '4'
+    name: /DCE_DTR
+    net: /DCE_DTR
+    description: PCB net, function unverified
+    side: front
+    x: 20.74
+    y: 40.3197
+  - reference: J2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.97
+    y: 40.3197
+  - reference: J2
+    pin: '6'
+    name: /DCE_DSR
+    net: /DCE_DSR
+    description: PCB net, function unverified
+    side: front
+    x: 27.665
+    y: 43.1597
+  - reference: J2
+    pin: '7'
+    name: /DCE_RTS
+    net: /DCE_RTS
+    description: PCB net, function unverified
+    side: front
+    x: 24.895
+    y: 43.1597
+  - reference: J2
+    pin: '8'
+    name: /DCE_CTS
+    net: /DCE_CTS
+    description: PCB net, function unverified
+    side: front
+    x: 22.125
+    y: 43.1597
+  - reference: J2
+    pin: '9'
+    name: /DCE_RI
+    net: /DCE_RI
+    description: PCB net, function unverified
+    side: front
+    x: 19.355
+    y: 43.1597
+  - reference: J4
+    pin: '1'
+    name: VOUT
+    net: VOUT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.65
+    y: 14.05
+  - reference: J4
+    pin: '2'
+    name: UART1TX
+    net: UART1TX
+    description: PCB net, function unverified
+    side: front
+    x: 1.65
+    y: 16.59
+  - reference: J4
+    pin: '3'
+    name: UART1RX
+    net: UART1RX
+    description: PCB net, function unverified
+    side: front
+    x: 1.65
+    y: 19.13
+  - reference: J4
+    pin: '4'
+    name: UART1CTS
+    net: UART1CTS
+    description: PCB net, function unverified
+    side: front
+    x: 1.65
+    y: 21.67
+  - reference: J4
+    pin: '5'
+    name: UART1RTS
+    net: UART1RTS
+    description: PCB net, function unverified
+    side: front
+    x: 1.65
+    y: 24.21
+  - reference: J4
+    pin: '6'
+    name: UART0TX
+    net: UART0TX
+    description: PCB net, function unverified
+    side: front
+    x: 1.65
+    y: 26.75
+  - reference: J4
+    pin: '7'
+    name: UART0RX
+    net: UART0RX
+    description: PCB net, function unverified
+    side: front
+    x: 1.65
+    y: 29.29
+  - reference: J4
+    pin: '8'
+    name: UART0CTS
+    net: UART0CTS
+    description: PCB net, function unverified
+    side: front
+    x: 1.65
+    y: 31.83
+  - reference: J4
+    pin: '9'
+    name: UART0RTS
+    net: UART0RTS
+    description: PCB net, function unverified
+    side: front
+    x: 1.65
+    y: 34.37
+  - reference: J4
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.65
+    y: 36.91
+# END generated CAD

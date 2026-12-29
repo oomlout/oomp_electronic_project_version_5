@@ -5,7 +5,7 @@
 
 Shows power, activity or state.
 
-Open an example to see why the board appears here. 933 boards, one example per board.
+Open an example to see why the board appears here. 956 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -333,6 +333,7 @@ Open an example to see why the board appears here. 933 boards, one example per b
 | [example_0692](example_0692/README.md) | [Adfruit LSM6 DS33 · bd17f2](example_0692/README.md) | D1 |
 | [example_0743](example_0743/README.md) | [ADXL345 Eval Board v11 · ca26dd](example_0743/README.md) | LED1, LED2, LED3 |
 | [example_0381](example_0381/README.md) | [ADXL345 STEMMA QT · 6afc22](example_0381/README.md) | D1 |
+| [example_0947](example_0947/README.md) | [ap-led8-tht · cf8471](example_0947/README.md) | D0, D1, D2, D3, D4, D5, D6 … |
 | [example_0001](example_0001/README.md) | [arduino block · 0020e4](example_0001/README.md) | D3, LED1 |
 | [example_0368](example_0368/README.md) | [Arduino Fio · 683280](example_0368/README.md) | D1, D2, D3, D4 |
 | [example_0469](example_0469/README.md) | [Arduino Fio · 82f4ff](example_0469/README.md) | D1, D2, D3, D4, D5, D6, LED1 |
@@ -347,6 +348,7 @@ Open an example to see why the board appears here. 933 boards, one example per b
 | [example_0735](example_0735/README.md) | [ATmega328P Arduino Uno · c82784](example_0735/README.md) | D4, D5 |
 | [example_0077](example_0077/README.md) | [ATSAMD09 D14 Breakout · 14b339](example_0077/README.md) | D1, D2 |
 | [example_0204](example_0204/README.md) | [Audio Player Breakout MY1690X-16S · 382cdb](example_0204/README.md) | D1, D4 |
+| [example_0938](example_0938/README.md) | [AudioAmpUNIT · 4a17f9](example_0938/README.md) | D1 |
 | [example_0295](example_0295/README.md) | [AVR ISP Shield · 52b35e](example_0295/README.md) | LED1, LED2, LED3, LED4 |
 | [example_0363](example_0363/README.md) | [AVR Pocket Programmer · 65e460](example_0363/README.md) | D1, D2, D3, LED1, LED2 |
 | [example_0418](example_0418/README.md) | [Bare Bones Arduino · 753580](example_0418/README.md) | LED1, LED2, LED3 |
@@ -362,11 +364,15 @@ Open an example to see why the board appears here. 933 boards, one example per b
 | [example_0273](example_0273/README.md) | [Blue SMi RF Chip Ant · 4cdfb9](example_0273/README.md) | D1, D2 |
 | [example_0239](example_0239/README.md) | [Bluetooth Mate · 426b34](example_0239/README.md) | D1, D2 |
 | [example_0578](example_0578/README.md) | [Boost · a03977](example_0578/README.md) | D3 |
+| [example_0951](example_0951/README.md) | [BreadBoard-Power-Supply_v10 · 761900](example_0951/README.md) | D3, D4 |
 | [example_0602](example_0602/README.md) | [Buck Regulator AP3429 A 1 V8 · a74c23](example_0602/README.md) | D1 |
 | [example_0568](example_0568/README.md) | [Buck Regulator AP3429 A 3 V3 · 9cde42](example_0568/README.md) | D1 |
+| [example_0937](example_0937/README.md) | [Bus Pirate multi-bus adapter 1 REV1 · 44a93f](example_0937/README.md) | D1 |
 | [example_0191](example_0191/README.md) | [Bus Piratea · 347e59](example_0191/README.md) | LED1, LED2, LED3, LED4, LED5, LED6, LED7 … |
+| [example_0952](example_0952/README.md) | [CANdiy-FD-Shield_v11 · 809c12](example_0952/README.md) | D2, D3 |
 | [example_0140](example_0140/README.md) | [CAP1203 · 25b6d0](example_0140/README.md) | D2, D3 |
 | [example_0276](example_0276/README.md) | [Capacitive Soil Moisture Sensor CY8CMBR3102 · 4dc7a7](example_0276/README.md) | D1, D2 |
+| [example_0954](example_0954/README.md) | [cardspansion-rpi · 9a3451](example_0954/README.md) | D1 |
 | [example_0207](example_0207/README.md) | [CC3000 Wi Fi Breakout · 38c507](example_0207/README.md) | D1 |
 | [example_0788](example_0788/README.md) | [CC3000 Wi Fi Shield · d93c28](example_0788/README.md) | D1 |
 | [example_0690](example_0690/README.md) | [CH549 type C Power Delivery · bd018a](example_0690/README.md) | LED1, LED2 |
@@ -374,6 +380,7 @@ Open an example to see why the board appears here. 933 boards, one example per b
 | [example_0294](example_0294/README.md) | [CH552 type C Power Delivery · 52a5d4](example_0294/README.md) | LED1, LED2 |
 | [example_0223](example_0223/README.md) | [ch55x Reboot Tool · 3cfcf5](example_0223/README.md) | LED1, LED2 |
 | [example_0638](example_0638/README.md) | [Christmas Kit · afccff](example_0638/README.md) | LED1, LED10, LED2, LED3, LED4, LED5, LED6 … |
+| [example_0955](example_0955/README.md) | [CO2-Ampel-Pro_v12 · b15559](example_0955/README.md) | D2 |
 | [example_0468](example_0468/README.md) | [Console Block · 82a277](example_0468/README.md) | D1, D2, D3 |
 | [example_0146](example_0146/README.md) | [Conway Game of Life 1.3 · 27263e](example_0146/README.md) | LED1, LED10, LED11, LED12, LED13, LED14, LED15 … |
 | [example_0059](example_0059/README.md) | [CP2102 USB to Serial Breakout · 120de7](example_0059/README.md) | LED1 |
@@ -381,9 +388,11 @@ Open an example to see why the board appears here. 933 boards, one example per b
 | [example_0759](example_0759/README.md) | [DA16200 Thing Plus · d1a3bf](example_0759/README.md) | D1, D3, D4, LED0 |
 | [example_0549](example_0549/README.md) | [Danger Shield · 9831a2](example_0549/README.md) | LED1, LED2, LED3 |
 | [example_0528](example_0528/README.md) | [Digital Sandbox · 92e5e4](example_0528/README.md) | D1, D2, LED1, LED2, LED3, LED4, LED5 … |
+| [example_0949](example_0949/README.md) | [DIP flash ZIF 1 REV3 · e25dbd](example_0949/README.md) | D1 |
 | [example_0024](example_0024/README.md) | [DS1841 · 073f53](example_0024/README.md) | D1 |
 | [example_0085](example_0085/README.md) | [Dual H Bridge Block · 168772](example_0085/README.md) | D2, D3, D4, D5 |
 | [example_0911](example_0911/README.md) | [Dual Port Logging Shield · fb2b56](example_0911/README.md) | D1, D2, LED1, LED2 |
+| [example_0935](example_0935/README.md) | [Dual RS-232 adapter 1 REV0 · 280b17](example_0935/README.md) | D2 |
 | [example_0229](example_0229/README.md) | [Ei Bot Board · 3f9f33](example_0229/README.md) | LED1, LED2 |
 | [example_0333](example_0333/README.md) | [EL Sequencer · 5cf2a6](example_0333/README.md) | LED1, LED2 |
 | [example_0681](example_0681/README.md) | [electric imp shield · ba2ca5](example_0681/README.md) | LED1, LED2, LED3 |
@@ -424,14 +433,17 @@ Open an example to see why the board appears here. 933 boards, one example per b
 | [example_0674](example_0674/README.md) | [GPS Shield · b7e900](example_0674/README.md) | D1, D2 |
 | [example_0724](example_0724/README.md) | [Gram Piano · c5c9af](example_0724/README.md) | LED1, LED2 |
 | [example_0566](example_0566/README.md) | [H2 Oh No · 9c2947](example_0566/README.md) | LED1 |
+| [example_0956](example_0956/README.md) | [HDMI-Display_v11 · dce910](example_0956/README.md) | LED1, LED2 |
 | [example_0577](example_0577/README.md) | [I2C SPI LCD STEMMA Backpack · 9ffbca](example_0577/README.md) | D1 |
 | [example_0456](example_0456/README.md) | [iCufflinks · 7fafdc](example_0456/README.md) | LED1 |
 | [example_0382](example_0382/README.md) | [Interactive Spark Fun Badge · 6b1106](example_0382/README.md) | D1, D2 |
 | [example_0075](example_0075/README.md) | [IOIO OTG · 149812](example_0075/README.md) | D3, D5 |
 | [example_0060](example_0060/README.md) | [IR STEMMA LED Emitter · 120f10](example_0060/README.md) | D1, D2 |
+| [example_0953](example_0953/README.md) | [IR Toy 3 REV3 · 82dc8d](example_0953/README.md) | D1 |
 | [example_0646](example_0646/README.md) | [ISD1932 Breakout · b15875](example_0646/README.md) | LED1 |
 | [example_0194](example_0194/README.md) | [Jed Parsons LIS3DH · 3530cc](example_0194/README.md) | D1 |
 | [example_0771](example_0771/README.md) | [Joypad Feather Wing · d4d705](example_0771/README.md) | D1 |
+| [example_0950](example_0950/README.md) | [KitTen · 18e808](example_0950/README.md) | LED1, LED2 |
 | [example_0893](example_0893/README.md) | [L86-M33 GNSS · f7d9d3](example_0893/README.md) | D3, D4 |
 | [example_0591](example_0591/README.md) | [L86-M33 GNSS easyC · a40f06](example_0591/README.md) | D3, D4 |
 | [example_0467](example_0467/README.md) | [LCD TFT Breakout 1in8 128x160 · 82a1da](example_0467/README.md) | D1 |
@@ -492,6 +504,7 @@ Open an example to see why the board appears here. 933 boards, one example per b
 | [example_0309](example_0309/README.md) | [Micro Mod Weather Carrier · 58bfda](example_0309/README.md) | D11, D2 |
 | [example_0481](example_0481/README.md) | [micro SD Shield · 85d77b](example_0481/README.md) | LED1 |
 | [example_0844](example_0844/README.md) | [Microtouch · ea755f](example_0844/README.md) | LED1 |
+| [example_0943](example_0943/README.md) | [mini-motor-controller · 8e0110](example_0943/README.md) | D1, D2 |
 | [example_0071](example_0071/README.md) | [MM Mikro BUS Carrier · 1452b7](example_0071/README.md) | D2, D4 |
 | [example_0187](example_0187/README.md) | [MM Qwiic Carrier Double · 336e10](example_0187/README.md) | D2, D4 |
 | [example_0110](example_0110/README.md) | [MM Qwiic Carrier Single · 1ca519](example_0110/README.md) | D2, D4 |
@@ -562,9 +575,11 @@ Open an example to see why the board appears here. 933 boards, one example per b
 | [example_0664](example_0664/README.md) | [pico hub75 · b5f219](example_0664/README.md) | D2 |
 | [example_0043](example_0043/README.md) | [picodvi · 0d6455](example_0043/README.md) | D1, D2 |
 | [example_0745](example_0745/README.md) | [picodvi · caf987](example_0745/README.md) | D1 |
+| [example_0941](example_0941/README.md) | [PiicoDev MMC5603 · 60647e](example_0941/README.md) | D1 |
 | [example_0041](example_0041/README.md) | [Pioneer Kit Shield · 0cf8dd](example_0041/README.md) | LED1, LED2 |
 | [example_0716](example_0716/README.md) | [PIR Movement Sensor easyC · c34e50](example_0716/README.md) | D1 |
 | [example_0091](example_0091/README.md) | [PIR Movement Sensor qwiic · 177d20](example_0091/README.md) | D1 |
+| [example_0948](example_0948/README.md) | [Pmod_LED · dbc53e](example_0948/README.md) | D1, D2, D3, D4, D5, D6, D7 … |
 | [example_0482](example_0482/README.md) | [Pro Mini Candy · 8682bf](example_0482/README.md) | D3, LED1 |
 | [example_0722](example_0722/README.md) | [Proto Pedal · c56e67](example_0722/README.md) | D1 |
 | [example_0157](example_0157/README.md) | [Proto Screw Shield · 2b6715](example_0157/README.md) | LED1 |
@@ -622,6 +637,9 @@ Open an example to see why the board appears here. 933 boards, one example per b
 | [example_0310](example_0310/README.md) | [Qwiic UV Sensor VEML6075 · 58e346](example_0310/README.md) | D1 |
 | [example_0130](example_0130/README.md) | [Raspberry Pi Pico 2040 · 231741](example_0130/README.md) | D2, D3, D4 |
 | [example_0030](example_0030/README.md) | [Raspi Robot Board · 089c8d](example_0030/README.md) | LED1, LED2 |
+| [example_0939](example_0939/README.md) | [reCamera B101 v1.2 · 4ee5db](example_0939/README.md) | D10 |
+| [example_0934](example_0934/README.md) | [reCamera S101 OV5647 v1.1 · 0151a1](example_0934/README.md) | D5, D6, D7 |
+| [example_0940](example_0940/README.md) | [reCamera S401 GC2053 · 5abe94](example_0940/README.md) | D5, D6, D7 |
 | [example_0151](example_0151/README.md) | [Red Board · 28b546](example_0151/README.md) | LED1, LED2, LED3, LED4 |
 | [example_0861](example_0861/README.md) | [Red Board · ef4e7d](example_0861/README.md) | LED1, LED2, LED3, LED4 |
 | [example_0410](example_0410/README.md) | [Red Board Artemis · 738ab1](example_0410/README.md) | D2, D3, LED1, LED2 |
@@ -651,6 +669,7 @@ Open an example to see why the board appears here. 933 boards, one example per b
 | [example_0503](example_0503/README.md) | [SGP30 Breakout · 8be24d](example_0503/README.md) | D1 |
 | [example_0896](example_0896/README.md) | [SGP40 Breakout · f87bba](example_0896/README.md) | D1 |
 | [example_0519](example_0519/README.md) | [SHTC3 Breakout · 8ffae4](example_0519/README.md) | D1 |
+| [example_0944](example_0944/README.md) | [SIM and IC card adapter 1 REV3C · 92749c](example_0944/README.md) | D2 |
 | [example_0209](example_0209/README.md) | [Simon Tilts · 39bdac](example_0209/README.md) | LED0, LED1, LED2, LED3, LED4, LED5 |
 | [example_0512](example_0512/README.md) | [simple CH552 · 8efbda](example_0512/README.md) | LED1, LED2 |
 | [example_0808](example_0808/README.md) | [simple CH552 shell · dd6d01](example_0808/README.md) | LED1, LED2 |
@@ -667,6 +686,7 @@ Open an example to see why the board appears here. 933 boards, one example per b
 | [example_0123](example_0123/README.md) | [SMT Datalogger Shield Rev B · 20dabe](example_0123/README.md) | LED1, LED2, LED3, LED4 |
 | [example_0416](example_0416/README.md) | [SMT Datalogger Shield Rev C · 74b4f3](example_0416/README.md) | LED1, LED2, LED3, LED4 |
 | [example_0496](example_0496/README.md) | [Soldered MQ135 Breakout · 8a0ace](example_0496/README.md) | D1 |
+| [example_0945](example_0945/README.md) | [SOP flash 1 REV3 · 97bad0](example_0945/README.md) | D1 |
 | [example_0211](example_0211/README.md) | [sound detector · 39cfa9](example_0211/README.md) | D3 |
 | [example_0362](example_0362/README.md) | [Spark Fun 6 Do F ISM330 DHCX · 65c499](example_0362/README.md) | D1, LED0 |
 | [example_0392](example_0392/README.md) | [Spark Fun 6 Do F ISM330 DHCX Qwiic Micro · 6ffae7](example_0392/README.md) | D1, LED0 |
@@ -929,11 +949,14 @@ Open an example to see why the board appears here. 933 boards, one example per b
 | [example_0253](example_0253/README.md) | [USB Bit Whacker 18 F2553 · 46bc39](example_0253/README.md) | LED1, LED2, LED3 |
 | [example_0036](example_0036/README.md) | [USB Boarduino 2.0 · 0a443d](example_0036/README.md) | D1, D2 |
 | [example_0642](example_0642/README.md) | [USB C Host Shield · b037fb](example_0642/README.md) | D1 |
+| [example_0936](example_0936/README.md) | [USB-C Power Delivery Adapter · 34464a](example_0936/README.md) | D3, D4, D6, D7, D8, D9 |
+| [example_0946](example_0946/README.md) | [usb-sniffer-lite · b40781](example_0946/README.md) | LED1, LED2, LED3 |
 | [example_0740](example_0740/README.md) | [Variable Load · c92542](example_0740/README.md) | D1 |
 | [example_0371](example_0371/README.md) | [wavtrigger · 68b822](example_0371/README.md) | LED1 |
 | [example_0317](example_0317/README.md) | [Weather Shield · 59aae8](example_0317/README.md) | D1, D3 |
 | [example_0562](example_0562/README.md) | [WiFly Shield · 9b7230](example_0562/README.md) | LED1, LED2, LED3, LED4 |
 | [example_0129](example_0129/README.md) | [Wireless Motor Driver Shield · 2315f0](example_0129/README.md) | D1, D2, D3, D4, D5, D6, D7 … |
+| [example_0942](example_0942/README.md) | [WSON flash 1 REV3 · 71db77](example_0942/README.md) | D1 |
 | [example_0748](example_0748/README.md) | [XBee Explorer Dongle · cd881f](example_0748/README.md) | D1, D2, D3, D4 |
 | [example_0614](example_0614/README.md) | [XBee Explorer USB · ab2406](example_0614/README.md) | D1, D2, D3, D4 |
 | [example_0083](example_0083/README.md) | [XBee Regulated · 15f983](example_0083/README.md) | LED1, LED2, LED3, LED4 |

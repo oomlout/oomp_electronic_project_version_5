@@ -4,7 +4,7 @@
 [board_pattern](../README.md) / [gnss](README.md)
 
 <!-- square:start -->
-[58 boards in this branch](../../../parts/board_pattern_gnss/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_gnss/README_AI.md)
+[59 boards in this branch](../../../parts/board_pattern_gnss/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_gnss/README_AI.md)
 
 [<img src="../../../parts/board_pattern_gnss/pattern.svg" width="390" alt="GNSS observed module frequencies">](../../../parts/board_pattern_gnss/pattern.svg) [<img src="../../../parts/oomp_project_github_adafruit_adafruit_ultimate_gps_hat_pcb_adafruit_ultimate_gps_hat_current/oomp_normalized/presentation/module_square.svg" width="390" alt="1273b3 board example">](../../../parts/board_pattern_gnss/example/example_0001/README.md)
 
@@ -23,18 +23,18 @@
 
 ## What the boards share
 
-Most frequent functions across 42 examples at this level. Each board counts once per function. These counts describe the saved designs.
+Most frequent functions across 43 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
 | Function | Boards | Share |
 |---|---:|---:|
-| [Communication](../../functional_block/communication/README.md) | 42 | 100% |
-| [Connector](../../functional_block/connector/README.md) | 42 | 100% |
-| [Indicator](../../functional_block/indicator/README.md) | 39 | 93% |
-| [Power circuits](../../functional_block/power_supply/README.md) | 34 | 81% |
-| [Analog](../../functional_block/analog/README.md) | 34 | 81% |
-| [Battery](../../functional_block/battery/README.md) | 32 | 76% |
+| [Connector](../../functional_block/connector/README.md) | 43 | 100% |
+| [Communication](../../functional_block/communication/README.md) | 42 | 98% |
+| [Indicator](../../functional_block/indicator/README.md) | 39 | 91% |
+| [Power circuits](../../functional_block/power_supply/README.md) | 34 | 79% |
+| [Analog](../../functional_block/analog/README.md) | 34 | 79% |
+| [Battery](../../functional_block/battery/README.md) | 32 | 74% |
 
-## [Examples · 42](../../../parts/board_pattern_gnss/example/README.md)
+## [Examples · 43](../../../parts/board_pattern_gnss/example/README.md)
 
 - [example_0001](../../../parts/board_pattern_gnss/example/example_0001/README.md) · Adafruit Ultimate GPS HAT · 1273b3
 - [example_0002](../../../parts/board_pattern_gnss/example/example_0002/README.md) · Spark Fun GPS NEO M9 N ANT · 12e84b

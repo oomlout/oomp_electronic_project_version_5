@@ -15,4 +15,6 @@
 | [example_0008](example_0008/README.md) | Adafruit VS1053 Amp Feather Wing · a88a2d | adafruit | complete |
 | [example_0009](example_0009/README.md) | Spark Fun Mono Audio Amp TPA2005 D1 · b7aa94 | sparkfun | complete |
 | [example_0010](example_0010/README.md) | Adafruit TS2012 TPA2012 Class D Audio Amp · f5dc78 | adafruit | complete |
+| [example_0011](example_0011/README.md) | AudioAmpUNIT · 4a17f9 | akita11 | proposed |
+| [example_0012](example_0012/README.md) | simple-audio-out · 919c06 | sporniket | proposed |
 <!-- pattern-examples:end -->

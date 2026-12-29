@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [can_bus](../functional_block_communication_can_bus/README.md)
 
-**1 design** · 1 use · [Browse numbered examples](example/README.md)
+**3 designs** · 3 uses · [Browse numbered examples](example/README.md)
 
 [<img width="500" src="example/example_0001/circuit.svg" alt="Circuit from example_0001">](example/example_0001/README.md)
 
@@ -17,6 +17,8 @@
 ## Examples
 
 - [example_0001](example/example_0001/README.md) · OBD II UART · B55
+- [example_0004](example/example_0004/README.md) · CANdiy-FD-Shield_v11 · B2
+- [example_0005](example/example_0005/README.md) · CANdiy-FD-Shield_v11 · B3
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

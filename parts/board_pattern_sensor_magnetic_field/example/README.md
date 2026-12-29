@@ -19,4 +19,5 @@
 | [example_0012](example_0012/README.md) | Adafruit TMAG5273 A1 3 D Hall Effect Magnetometer Breakout · dab711 | adafruit | complete |
 | [example_0013](example_0013/README.md) | Adafruit LIS3 MDL · e84a77 | adafruit | complete |
 | [example_0014](example_0014/README.md) | Spark Fun HMC5883 L Breakout · ffc22d | sparkfun | complete |
+| [example_0015](example_0015/README.md) | sensor2 · 4bedd3 | daveatpanic | proposed |
 <!-- pattern-examples:end -->

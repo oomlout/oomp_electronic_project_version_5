@@ -4,7 +4,7 @@
 [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md)
 
 <!-- square:start -->
-[133 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/adapter/README.md) · [AI notes](README_AI.md)
+[144 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/adapter/README.md) · [AI notes](README_AI.md)
 
 [<img src="pattern.svg" width="390" alt="Adapter observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_sparkfun_blocks_template_block_template_current/oomp_normalized/presentation/module_square.svg" width="390" alt="049b61 board example">](example/example_0001/README.md)
 
@@ -12,20 +12,20 @@
 
 ## More specific patterns
 
-- [Carrier](../../navigation/board_pattern/adapter/carrier/README.md) · 15
+- [Carrier](../../navigation/board_pattern/adapter/carrier/README.md) · 18
 - [Debug](../../navigation/board_pattern/adapter/debug/README.md) · 2
-- [Display](../../navigation/board_pattern/adapter/display/README.md) · 3
+- [Display](../../navigation/board_pattern/adapter/display/README.md) · 5
 - [Flex](../../navigation/board_pattern/adapter/flex/README.md) · 1
-- [Floppy](../../navigation/board_pattern/adapter/floppy/README.md) · 1
-- [I²C](../../navigation/board_pattern/adapter/i2c/README.md) · 15
+- [Floppy](../../navigation/board_pattern/adapter/floppy/README.md) · 2
+- [I²C](../../navigation/board_pattern/adapter/i2c/README.md) · 16
 - [ISP](../../navigation/board_pattern/adapter/isp/README.md) · 2
 - [JST](../../navigation/board_pattern/adapter/jst/README.md) · 1
 - [Rfid](../../navigation/board_pattern/adapter/rfid/README.md) · 1
 - [Sd](../../navigation/board_pattern/adapter/sd/README.md) · 3
 - [Serial](../../navigation/board_pattern/adapter/serial/README.md) · 1
-- [Terminal](../../navigation/board_pattern/adapter/terminal/README.md) · 2
+- [Terminal](../../navigation/board_pattern/adapter/terminal/README.md) · 4
 - [Textile](../../navigation/board_pattern/adapter/textile/README.md) · 1
-- [USB](../../navigation/board_pattern/adapter/usb/README.md) · 9
+- [USB](../../navigation/board_pattern/adapter/usb/README.md) · 11
 - [Video](../../navigation/board_pattern/adapter/video/README.md) · 1
 
 ## What the boards share

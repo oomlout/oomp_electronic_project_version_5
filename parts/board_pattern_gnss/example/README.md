@@ -47,4 +47,5 @@
 | [example_0040](example_0040/README.md) | Adafruit Ultimate GPS Flora · f06207 | adafruit | complete |
 | [example_0041](example_0041/README.md) | L86-M33 GNSS · f7d9d3 | soldered_electronics | complete |
 | [example_0042](example_0042/README.md) | Spark Fun GNSS NEO M9 N · f8875f | sparkfun | complete |
+| [example_0043](example_0043/README.md) | CAM-M8Q-Breakout_v10 · 266fb4 | watterott | proposed |
 <!-- pattern-examples:end -->

@@ -14,4 +14,5 @@
 | [example_0007](example_0007/README.md) | Spark Fun Analog MEMS Microphone Breakout VM2020 · ca5d96 | sparkfun | complete |
 | [example_0008](example_0008/README.md) | Adafruit I2 S Mic SPK0415 HM4 H · d66589 | adafruit | complete |
 | [example_0009](example_0009/README.md) | Spark Fun Analog MEMS Microphone Breakout ICS40180 · eb7747 | sparkfun | complete |
+| [example_0010](example_0010/README.md) | Mic-Breakout_v10 · 6abecb | watterott | proposed |
 <!-- pattern-examples:end -->

@@ -5,7 +5,7 @@
 
 Provides local charge at the supply input.
 
-Open an example to see why the board appears here. 585 boards, one example per board.
+Open an example to see why the board appears here. 590 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -365,14 +365,17 @@ Open an example to see why the board appears here. 585 boards, one example per b
 | [example_0186](example_0186/README.md) | [Blue SMi RF Chip Ant · 4cdfb9](example_0186/README.md) | C1 |
 | [example_0162](example_0162/README.md) | [Bluetooth Mate · 426b34](example_0162/README.md) | C1 |
 | [example_0180](example_0180/README.md) | [BMP388 Breakout · 4b1a72](example_0180/README.md) | C3 |
+| [example_0589](example_0589/README.md) | [BreadBoard-Power-Supply_v10 · 761900](example_0589/README.md) | C1, C3, C2, C4 |
 | [example_0374](example_0374/README.md) | [Buck Regulator AP3429 A 1 V8 · a74c23](example_0374/README.md) | C1 |
 | [example_0351](example_0351/README.md) | [Buck Regulator AP3429 A 3 V3 · 9cde42](example_0351/README.md) | C1 |
 | [example_0128](example_0128/README.md) | [Bus Piratea · 347e59](example_0128/README.md) | C4 |
 | [example_0104](example_0104/README.md) | [CCS811 · 2b98c6](example_0104/README.md) | C2 |
+| [example_0590](example_0590/README.md) | [CO2-Ampel-Pro_v12 · b15559](example_0590/README.md) | C10, C9 |
 | [example_0329](example_0329/README.md) | [Datalogger Shield · 92bf95](example_0329/README.md) | C1 |
 | [example_0160](example_0160/README.md) | [electric imp breakout · 424502](example_0160/README.md) | C1 |
 | [example_0400](example_0400/README.md) | [Electric Imp imp002 Breakout · b0afee](example_0400/README.md) | C1 |
 | [example_0426](example_0426/README.md) | [electric imp shield · ba2ca5](example_0426/README.md) | C3 |
+| [example_0588](example_0588/README.md) | [ESP-WROOM02-Breakout_v10 · 550245](example_0588/README.md) | C7 |
 | [example_0100](example_0100/README.md) | [ESP32 BLDC Motor Driver · 2ae693](example_0100/README.md) | C10, C12, C13, C14 |
 | [example_0177](example_0177/README.md) | [ESP32 Function · 49ad4d](example_0177/README.md) | C6 |
 | [example_0056](example_0056/README.md) | [ESP32 S2 Thing Plus · 16a614](example_0056/README.md) | C7 |
@@ -430,6 +433,7 @@ Open an example to see why the board appears here. 585 boards, one example per b
 | [example_0174](example_0174/README.md) | [PCM1803 A Breakout · 47af0e](example_0174/README.md) | C1, C2 |
 | [example_0462](example_0462/README.md) | [picodvi · caf987](example_0462/README.md) | C7 |
 | [example_0240](example_0240/README.md) | [PIR Movement Sensor · 69b36d](example_0240/README.md) | C1 |
+| [example_0587](example_0587/README.md) | [PoE to USB-C PD adapter · 2579e6](example_0587/README.md) | C3, C4, C5, C6, C17, C18, C19 … |
 | [example_0075](example_0075/README.md) | [Purpletooth Jamboree · 1ea811](example_0075/README.md) | C3 |
 | [example_0085](example_0085/README.md) | [Qwiic GNSS SAM-M8Q · 237f4c](example_0085/README.md) | C1 |
 | [example_0461](example_0461/README.md) | [Qwiic GNSS SAM-M8Q · caa9fc](example_0461/README.md) | C1 |
@@ -440,6 +444,7 @@ Open an example to see why the board appears here. 585 boards, one example per b
 | [example_0168](example_0168/README.md) | [Qwiic Quad Relay · 449dd6](example_0168/README.md) | C1 |
 | [example_0148](example_0148/README.md) | [Qwiic Shield for Raspberry Pi · 3e212d](example_0148/README.md) | C1 |
 | [example_0020](example_0020/README.md) | [Raspi Robot Board · 089c8d](example_0020/README.md) | C2 |
+| [example_0586](example_0586/README.md) | [reCamera S101 OV5647 v1.1 · 0151a1](example_0586/README.md) | C5, C12 |
 | [example_0096](example_0096/README.md) | [Red Board · 28b546](example_0096/README.md) | C3 |
 | [example_0538](example_0538/README.md) | [Red Board · ef4e7d](example_0538/README.md) | C3 |
 | [example_0266](example_0266/README.md) | [Red Board Artemis · 738ab1](example_0266/README.md) | C3 |

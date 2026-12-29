@@ -119,6 +119,111 @@ def routes(features,issues):
     return pads,groups,result
 
 
+def isolated_contact(pin, ref, nets, signals):
+    """Older KiCad assigns Net-(R1-Pad1) even to an explicitly unused pin."""
+    if len(nets)!=1 or 'no_connect' not in (pin.get('electrical_type') or '').split('+'):
+        return False
+    number=pin['pin']
+    if not pin['net'].startswith('unconnected-('+ref+'-') or not pin['net'].endswith('-Pad'+number+')'):
+        return False
+    if nets[0]!='Net-('+ref+'-Pad'+number+')':return False
+    items=signals.get(nets[0],[])
+    return len(items)==1 and (items[0].get('kind'),items[0].get('reference'),items[0].get('number'))==('pad',ref,number)
+
+
+def floating_legacy_contact(pin,ref,nets,signals,sheet_counts,original,converted):
+    """Prove physical isolation separately from an explicit no-connect instruction."""
+    number=pin['pin']
+    label=pin['net']
+    if not label or sheet_counts.get(label)!=1 or not label.startswith('unconnected-('+ref+'-'):
+        return None
+    if not label.endswith('-Pad'+number+')') or nets!=[f'Net-({ref}-Pad{number})']:return None
+    term=(ref,number)
+    net=nets[0]
+    if original.get(net)!=term or converted.get(net)!=term:return None
+    items=signals.get(net,[])
+    if len(items)!=1 or (items[0].get('kind'),items[0].get('reference'),items[0].get('number'))!=('pad',ref,number):
+        return None
+    return dict(schematic=label,reference=ref,pin=number,original_label=net,
+                evidence='One schematic terminal. Original and converted layouts each have the same isolated pad with no assigned tracks, vias, arcs or zones. No design intent inferred.')
+
+
+def named_legacy_contact(pin,ref,nets,signals,original,manifest):
+    """Confirm three named, isolated pads against the recovered WLED symbol and sheet."""
+    if ref!='U1' or len(nets)!=1:return None
+    number=pin['pin']
+    details={'1':('~{RST}','/RST','~RST',400),'15':('RX','/RX','RX',100),'16':('TX','/TX','TX',0)}
+    if number not in details:return None
+    label,net,raw,y=details[number]
+    if (pin.get('name')!=label or nets[0]!=net or 'no_connect' not in (pin.get('electrical_type') or '').split('+')
+            or pin['net']!=f'unconnected-(U1-{label}-Pad{number})'):return None
+    pads=signals.get(net,[])
+    if len(pads)!=1 or (pads[0].get('kind'),pads[0].get('reference'),pads[0].get('number'))!=('pad',ref,number):
+        return None
+    required={'working.sch':'a39ac7ff835976d99f93a19bf98c650ae6e1fd2cb999054f8f301e561940b59b',
+              'working-cache.lib':'6a2296acc0dd437334bc25b76c6e7524728de13347fbaa27c5516908452e7eb4',
+              'working.kicad_pcb':'b2454824f1b64f4912eab9e56713a4fcea6075b77427cd3cea7b628089426ef1'}
+    hashes={f['path']:f['sha256'] for f in manifest['files']}
+    if any(hashes.get(n)!=h or digest(original/n)!=h for n,h in required.items()):return None
+    sheet=(original/'working.sch').read_text('utf-8-sig')
+    cache=(original/'working-cache.lib').read_text('utf-8-sig')
+    marker=f'NoConn ~ 2950 {3200-y}'
+    if ('L MCU_Module:WeMos_D1_mini U1\nU 1 1 60B48798\nP 3350 3200' not in sheet or
+            marker not in sheet.splitlines() or f'X {raw} {number} -400 {y} ' not in cache or
+            unrouted_legacy_nets(original/'working.kicad_pcb').get(net)!=(ref,number)):
+        return None
+    return dict(schematic=pin['net'],reference=ref,pin=number,source_marker=marker,original_label=net,
+                evidence='Explicit no-connect at the recovered symbol pin. Original and converted PCB each contain one pad and no assigned tracks, arcs, vias or zones.')
+
+
+def unrouted_legacy_nets(file):
+    """Reject even a single extra pad, track, arc, via or zone in the PCB itself."""
+    from kicad_agents import kicad_sexpr as sx
+    tree=sx.parse(file.read_text('utf-8-sig'))
+    names={n[1]:n[2] for n in sx.children(tree,'net') if len(n)>2}
+    pads=defaultdict(list)
+    blocked=set()
+    def names_for(obj):
+        for n in sx.children(obj,'net'):
+            yield names.get(n[1],n[1])
+            if len(n)>2:yield n[2]
+        for n in sx.children(obj,'net_name'):yield n[1]
+    for kind in ('segment','via','arc','zone'):
+        for obj in sx.children(tree,kind):blocked.update(names_for(obj))
+    for fp in sx.children(tree,'footprint')+sx.children(tree,'module'):
+        ref=next((f[2] for f in sx.children(fp,'property')+sx.children(fp,'fp_text')
+                  if len(f)>2 and f[1].lower()=='reference'),None)
+        for zone in sx.children(fp,'zone'):blocked.update(names_for(zone))
+        for pad in sx.children(fp,'pad'):
+            for net in set(names_for(pad)):pads[net].append((ref,pad[1]))
+    return {n:terms[0] for n,terms in pads.items() if len(terms)==1 and n not in blocked}
+
+
+def numeric_eagle_aliases(doc, pads, aliases):
+    """A numeric Eagle designator gets UNK in KiCad, plus 0 if it ends in text."""
+    names={x.get('name') for x in doc.findall('.//board/elements/element')}
+    candidates={}
+    for ref in names:
+        if not ref or not ref[0].isdigit() or ref in aliases or ref in pads:
+            continue
+        target='UNK'+ref+('' if ref[-1].isdigit() else '0')
+        if target in names or target in aliases.values() or target not in pads:
+            continue
+        candidates.setdefault(target,[]).append(ref)
+    result={}
+    for target,refs in candidates.items():
+        if len(refs)!=1:continue
+        ref=refs[0]
+        # Identical Eagle contactref records can repeat within one signal.
+        # Preserve different nets on the same pad as distinct evidence.
+        contacts=sorted({(c.get('pad'),s.get('name')) for s in doc.findall('.//board/signals/signal')
+                         for c in s.findall('contactref') if c.get('element')==ref})
+        landed=sorted((p['number'],p['net']) for p in pads[target] if p['net'])
+        if contacts and contacts==landed:
+            result[ref]=target
+    return result
+
+
 def collect(row,inputs_read,decision,spec):
     files,cad,manifest,sch=inputs_read
     b=base(row)
@@ -142,6 +247,10 @@ def collect(row,inputs_read,decision,spec):
     alternatives=[]
     site_evidence=None
     isolated={}
+    unused_legacy={}
+    unused_eagle={}
+    eagle_pair=None
+    solitary=None
     if (b/'presentation/bom.csv').exists():
         with (b/'presentation/bom.csv').open(encoding='utf-8-sig',newline='') as f:
             for r in csv.DictReader(f):
@@ -168,6 +277,16 @@ def collect(row,inputs_read,decision,spec):
         symbols,recovered=recover(row,sch)
     from ..recovery.shield.working import CASES as SHIELDS,verify as verify_shield
     shield=verify_shield(row,symbols,pads) if row['short'] in SHIELDS else None
+    special={}
+    adjustment=None
+    if row.get('wave')=='Next' and manifest.get('legacy_sheet'):
+        from boards.ingestion.expansion.legacy_sites import CASES,reconcile
+        if row['short'] in CASES:
+            symbols,special,adjustment=reconcile(row['short'],manifest,
+                ROOT/'config/part_details'/row['project_id']/'original/working.kicad_pcb',
+                b/cad['pcb'],symbols,bom,spec,unrouted_legacy_nets)
+    source_solitary=None
+    sheet_counts=Counter(p['net'] for symbol in symbols for p in symbol['pins'])
     rename=decision.get('schematic_to_pcb',(sch or {}).get('legacy',{}).get('path_aliases',{}))
     origin=cad.get('origin',[0,0])
     parts={}
@@ -200,6 +319,54 @@ def collect(row,inputs_read,decision,spec):
                 groups[net].add(term)
                 if len(nets)!=1 or not connected(nets[0]) or aliases.setdefault(net,nets[0])!=nets[0]:
                     issues.append('split or absent net '+net+' at '+'.'.join(term))
+            elif (row.get('wave')=='Next' and manifest.get('format')=='kicad'
+                  and len(mapped)==1 and (isolated_contact(p,ref,nets,signals) or (
+                      row['short']=='273d57' and adjustment and term==('SW1','3') and net=='unconnected-(SW1A-C-Pad3)'
+                      and isolated_contact(dict(p,net='unconnected-(SW1-C-Pad3)'),ref,nets,signals)))):
+                if solitary is None:solitary=unrouted_legacy_nets(b/cad['pcb'])
+                if solitary.get(nets[0])==term:
+                    isolated[nets[0]]=net
+                    unused_legacy[nets[0]]=dict(schematic=net,reference=ref,pin=number,
+                        evidence='Explicit no-connect. One PCB pad without tracks, vias, arcs or zones.')
+                else:issues.append('unexpected copper '+'.'.join(term))
+            elif (row.get('wave')=='Next' and manifest.get('legacy_sheet') and len(mapped)>1
+                  and len(nets)==1 and nets[0]==f'Net-({ref}-Pad{number})' and (p.get('name') or '').upper()=='SHIELD'):
+                from boards.ingestion.expansion.shield_tabs import evidence as tab_evidence
+                source=ROOT/'config/part_details'/row['project_id']/'original/working.kicad_pcb'
+                proof=tab_evidence(p,ref,nets,signals,sheet_counts,source,b/cad['pcb'])
+                if proof:
+                    isolated[nets[0]]=net
+                    unused_legacy[nets[0]]=proof
+                else:issues.append('unexpected copper '+'.'.join(term))
+            elif (row.get('wave')=='Next' and manifest.get('legacy_sheet') and len(mapped)==1
+                  and len(nets)==1 and nets[0]==f'Net-({ref}-Pad{number})' and net and net.startswith('unconnected-')):
+                if solitary is None:solitary=unrouted_legacy_nets(b/cad['pcb'])
+                if source_solitary is None:
+                    source_solitary=unrouted_legacy_nets(ROOT/'config/part_details'/row['project_id']/'original/working.kicad_pcb')
+                proof=floating_legacy_contact(p,ref,nets,signals,sheet_counts,source_solitary,solitary)
+                if proof:
+                    isolated[nets[0]]=net
+                    unused_legacy[nets[0]]=proof
+                else:issues.append('unexpected copper '+'.'.join(term))
+            elif (row.get('wave')=='Next' and row.get('short')=='fa7df6' and manifest.get('format')=='kicad'
+                  and len(mapped)==1 and (proof:=named_legacy_contact(p,ref,nets,signals,
+                        ROOT/'config/part_details'/row['project_id']/'original',manifest))):
+                if solitary is None:solitary=unrouted_legacy_nets(b/cad['pcb'])
+                if solitary.get(nets[0])==term:
+                    isolated[nets[0]]=net
+                    unused_legacy[nets[0]]=proof
+                else:issues.append('unexpected copper '+'.'.join(term))
+            elif (row.get('wave')=='Next' and manifest.get('format')=='eagle'
+                  and len(mapped)==1 and len(nets)==1 and re.fullmatch(r'N\$\d+',nets[0])
+                  and net and net.startswith('unconnected-')):
+                from boards.ingestion.expansion.isolated_eagle import original_pair,evidence as solitary_pin
+                if solitary is None:solitary=unrouted_legacy_nets(b/cad['pcb'])
+                if eagle_pair is None:eagle_pair=original_pair(ROOT/'config/part_details'/row['project_id']/'original')
+                proof=solitary_pin(eagle_pair,p,ref,nets[0],signals.get(nets[0],[]),solitary)
+                if proof:
+                    isolated[nets[0]]=net
+                    unused_eagle[nets[0]]=proof
+                else:issues.append('unexpected copper '+'.'.join(term))
             elif any(connected(n) and isolated.get(n)!=net for n in nets):
                 issues.append('unexpected copper '+'.'.join(term))
     if sch:
@@ -212,6 +379,10 @@ def collect(row,inputs_read,decision,spec):
             issues.append('unmapped nets '+str(sorted(extra)))
     from ..pinless.working import inspect as pinless
     samples,non_electrical=pinless(row,bom,pads,parts)
+    non_electrical.update(special)
+    if adjustment:
+        for ref in adjustment.get('references',[]):
+            ignored[ref]=adjustment['reason']
     if row['short']=='4ccab6':
         original=ROOT/'config/part_details'/row['project_id']/'original'
         ruler=ET.parse(original/'working.brd')
@@ -284,6 +455,8 @@ def collect(row,inputs_read,decision,spec):
         issues.append('Binary Eagle source. Exported schematic and copper only, original terminal groups unverified.')
     elif eagle.exists():
         doc=ET.parse(eagle)
+        if row.get('wave')=='Next':
+            original_aliases.update(numeric_eagle_aliases(doc,pads,original_aliases))
         original=[]
         for sig in doc.findall('.//board/signals/signal'):
             group=set()
@@ -305,6 +478,9 @@ def collect(row,inputs_read,decision,spec):
         schematic_sha256=(sch or {}).get('source_sha256'),schematic_to_pcb=rename,eagle_aliases=original_aliases,
         sheets=[{k:s.get(k) for k in ('page','name','source','size_mm','buses','wires','placed_units')} for s in (sch or {}).get('sheets',[])],
         warnings=(sch or {}).get('warnings',[]),legacy=(sch or {}).get('legacy'),decision=decision,origin_mm=cad.get('origin'),bom=bom)
+    if adjustment:provenance['legacy_sites']=adjustment
+    if unused_legacy:provenance['isolated_legacy_pads']=unused_legacy
+    if unused_eagle:provenance['isolated_eagle_pads']=unused_eagle
     if recovered:
         provenance['recovered_placements']=recovered
     if shield:

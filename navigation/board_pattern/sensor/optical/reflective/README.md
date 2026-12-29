@@ -6,7 +6,7 @@
 Use reflected light for line following, encoders or obstacle sensing.
 
 <!-- square:start -->
-[8 boards in this branch](../../../../../parts/board_pattern_sensor_optical_reflective/README.md) · [Navigation](README.md) · [AI notes](../../../../../parts/board_pattern_sensor_optical_reflective/README_AI.md)
+[9 boards in this branch](../../../../../parts/board_pattern_sensor_optical_reflective/README.md) · [Navigation](README.md) · [AI notes](../../../../../parts/board_pattern_sensor_optical_reflective/README_AI.md)
 
 [<img src="../../../../../parts/board_pattern_sensor_optical_reflective/pattern.svg" width="390" alt="Reflective sensing observed module frequencies">](../../../../../parts/board_pattern_sensor_optical_reflective/pattern.svg) [<img src="../../../../../parts/oomp_project_github_sparkfun_qre1113_line_sensor_breakout_digital_spark_fun_qre1113_line_sensor_breakout_digital_current/oomp_normalized/presentation/module_square.svg" width="390" alt="242986 board example">](../../../../../parts/board_pattern_sensor_optical_reflective/example/example_0001/README.md)
 
@@ -14,18 +14,18 @@ Use reflected light for line following, encoders or obstacle sensing.
 
 ## What the boards share
 
-Most frequent functions across 8 examples at this level. Each board counts once per function. These counts describe the saved designs.
+Most frequent functions across 9 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
 | Function | Boards | Share |
 |---|---:|---:|
-| [Connector](../../../../functional_block/connector/README.md) | 8 | 100% |
-| [Sensor](../../../../functional_block/sensor/README.md) | 8 | 100% |
-| [Indicator](../../../../functional_block/indicator/README.md) | 4 | 50% |
-| [Communication](../../../../functional_block/communication/README.md) | 2 | 25% |
-| [Configuration](../../../../functional_block/configuration/README.md) | 2 | 25% |
-| [Controller](../../../../functional_block/controller/README.md) | 2 | 25% |
+| [Connector](../../../../functional_block/connector/README.md) | 9 | 100% |
+| [Sensor](../../../../functional_block/sensor/README.md) | 9 | 100% |
+| [Indicator](../../../../functional_block/indicator/README.md) | 4 | 44% |
+| [Communication](../../../../functional_block/communication/README.md) | 2 | 22% |
+| [Configuration](../../../../functional_block/configuration/README.md) | 2 | 22% |
+| [Controller](../../../../functional_block/controller/README.md) | 2 | 22% |
 
-## [Examples · 8](../../../../../parts/board_pattern_sensor_optical_reflective/example/README.md)
+## [Examples · 9](../../../../../parts/board_pattern_sensor_optical_reflective/example/README.md)
 
 - [example_0001](../../../../../parts/board_pattern_sensor_optical_reflective/example/example_0001/README.md) · Spark Fun QRE1113 Line Sensor Breakout Digital · 242986
 - [example_0002](../../../../../parts/board_pattern_sensor_optical_reflective/example/example_0002/README.md) · Obstacle Sensor qwiic · 5b04df

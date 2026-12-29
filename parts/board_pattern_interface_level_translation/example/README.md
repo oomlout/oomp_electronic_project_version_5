@@ -16,4 +16,5 @@
 | [example_0009](example_0009/README.md) | TXB0104 breakout · 7b50df | sparkfun | complete |
 | [example_0010](example_0010/README.md) | Spark Fun Level Translator PCA9306 · 9f54c2 | sparkfun | complete |
 | [example_0011](example_0011/README.md) | Adafruit QT 5 3 V Shifter · de6f60 | adafruit | complete |
+| [example_0015](example_0015/README.md) | Level-Shifter-4_v11 · 4c9375 | watterott | proposed |
 <!-- pattern-examples:end -->

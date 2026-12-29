@@ -107,7 +107,7 @@ def _natural_reference_key(reference):
     current = ""
     current_is_number = None
     for character in str(reference):
-        is_number = character.isdigit()
+        is_number = character.isdecimal()
         if current != "" and is_number != current_is_number:
             sections.append(int(current) if current_is_number else current.lower())
             current = ""
@@ -115,7 +115,7 @@ def _natural_reference_key(reference):
         current_is_number = is_number
     if current != "":
         sections.append(int(current) if current_is_number else current.lower())
-    return sections
+    return [(0, p) if isinstance(p, int) else (1, p) for p in sections]
 
 
 def _available_bbox(record):
@@ -1281,7 +1281,7 @@ def _flatten_css_variables(svg_text):
     return re.sub(r"var\(\s*--[A-Za-z0-9_-]+\s*,\s*([^()]*?)\s*\)", r"\1", svg_text)
 
 
-def _make_board_png(svg_path, png_path, maximum_dimension=1600, regenerate_pngs=False):
+def _make_board_png(svg_path, png_path, maximum_dimension=1600, regenerate_pngs=False, pending=None):
     """Render one board PNG, preserving an existing file unless requested."""
     image_file = f"data/generated_data/src/{png_path.name}"
     if png_path.is_file() and not regenerate_pngs:
@@ -1358,30 +1358,33 @@ def _make_board_png(svg_path, png_path, maximum_dimension=1600, regenerate_pngs=
                 "image_file": "",
                 "reason": "Neither CairoSVG nor Inkscape is available; the generated SVG remains available.",
             }
-        # Inkscape can fail to create PNGs in deeply nested Windows workbooks.
-        with tempfile.TemporaryDirectory(prefix="oomp-") as temp:
-            output = Path(temp) / "board.png"
-            completed = subprocess.run(
-                [
-                    inkscape,
-                    "--pipe",
-                    "--export-type=png",
-                    f"--export-filename={output}",
-                    f"--export-width={output_width}",
-                    f"--export-height={output_height}",
-                ],
-                creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
-                input=png_svg_text,
-                capture_output=True,
-                text=True,
-                encoding="utf-8",
-                errors="replace",
-                timeout=120,
-            )
-            if completed.returncode != 0 or not output.is_file() or not output.stat().st_size:
-                reason = completed.stderr.strip() or completed.stdout.strip() or "Inkscape PNG rendering failed."
-                return {"available": False, "image_file": "", "reason": reason}
-            shutil.copyfile(output, png_path)
+        if pending is not None:
+            pending.append((png_svg_text, png_path, output_width, output_height))
+        else:
+            # Inkscape can fail to create PNGs in deeply nested Windows workbooks.
+            with tempfile.TemporaryDirectory(prefix="oomp-") as temp:
+                output = Path(temp) / "board.png"
+                completed = subprocess.run(
+                    [
+                        inkscape,
+                        "--pipe",
+                        "--export-type=png",
+                        f"--export-filename={output}",
+                        f"--export-width={output_width}",
+                        f"--export-height={output_height}",
+                    ],
+                    creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+                    input=png_svg_text,
+                    capture_output=True,
+                    text=True,
+                    encoding="utf-8",
+                    errors="replace",
+                    timeout=120,
+                )
+                if completed.returncode != 0 or not output.is_file() or not output.stat().st_size:
+                    reason = completed.stderr.strip() or completed.stdout.strip() or "Inkscape PNG rendering failed."
+                    return {"available": False, "image_file": "", "reason": reason}
+                shutil.copyfile(output, png_path)
     return {
         "available": True,
         "image_file": image_file,
@@ -1616,36 +1619,47 @@ def generate_project_summary(
         style,
     )
     schematic = _make_schematic_svg(asset_directory, project_directory, project_data, components)
+    pending = []
     board_png = _make_board_png(
         asset_directory / "board.svg",
         asset_directory / "board.png",
         maximum_dimension=int(style["board_svg"].get("png_maximum_dimension", 1600)),
-        regenerate_pngs=regenerate_pngs,
+        regenerate_pngs=regenerate_pngs, pending=pending,
     )
     board_pins_png = _make_board_png(
         asset_directory / "board_pins.svg",
         asset_directory / "board_pins.png",
         maximum_dimension=int(style["board_svg"].get("png_maximum_dimension", 1600)),
-        regenerate_pngs=regenerate_pngs,
+        regenerate_pngs=regenerate_pngs, pending=pending,
     )
     board_bottom_png = _make_board_png(
         asset_directory / "board_bottom.svg",
         asset_directory / "board_bottom.png",
         maximum_dimension=int(style["board_svg"].get("png_maximum_dimension", 1600)),
-        regenerate_pngs=regenerate_pngs,
+        regenerate_pngs=regenerate_pngs, pending=pending,
     )
     board_pins_bottom_png = _make_board_png(
         asset_directory / "board_pins_bottom.svg",
         asset_directory / "board_pins_bottom.png",
         maximum_dimension=int(style["board_svg"].get("png_maximum_dimension", 1600)),
-        regenerate_pngs=regenerate_pngs,
+        regenerate_pngs=regenerate_pngs, pending=pending,
     )
     board_mechanical_png = _make_board_png(
         asset_directory / "board_mechanical.svg",
         asset_directory / "board_mechanical.png",
         maximum_dimension=int(style["board_svg"].get("png_maximum_dimension", 1600)),
-        regenerate_pngs=regenerate_pngs,
+        regenerate_pngs=regenerate_pngs, pending=pending,
     )
+    if pending:
+        from boards.build.sheets.working import export
+        try:
+            export(shutil.which('inkscape.com') or shutil.which('inkscape'),pending)
+        except (RuntimeError, OSError, ValueError, subprocess.TimeoutExpired) as exc:
+            print(f'Batch sheet export failed. Retrying individually. {exc}',flush=True)
+            for _, dest, w, h in pending:
+                generated = _make_board_png(dest.with_suffix('.svg'),dest,max(w,h),True)
+                if not generated['available']:
+                    raise RuntimeError('Sheet export failed '+str(dest)) from exc
     board_bounds = {
         "min_x": board.get("min_x", 0.0),
         "min_y": board.get("min_y", 0.0),

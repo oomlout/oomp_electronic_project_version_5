@@ -11,6 +11,7 @@
 - [Cc bias](../functional_block_communication_usb_cc_bias/README.md)
 - [Cc pulldown](../functional_block_communication_usb_cc_pulldown/README.md)
 - [Data bias](../functional_block_communication_usb_data_bias/README.md)
+- [Power delivery](../functional_block_communication_usb_power_delivery/README.md)
 - [Series](../functional_block_communication_usb_series/README.md)
 - [Series resistor](../functional_block_communication_usb_series_resistor/README.md)
 - [Vbus detection](../functional_block_communication_usb_vbus_detection/README.md)

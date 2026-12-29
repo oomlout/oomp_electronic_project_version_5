@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md)
 
-**5 designs** · 5 uses · [Browse numbered examples](example/README.md)
+**7 designs** · 7 uses · [Browse numbered examples](example/README.md)
 
 [<img width="500" src="example/example_0003/circuit.svg" alt="Circuit from example_0003">](example/example_0003/README.md)
 
@@ -90,6 +90,7 @@
 - [Rp2350](../functional_block_controller_microcontroller_rp2350/README.md)
 - [Samd11](../functional_block_controller_microcontroller_samd11/README.md)
 - [Samd51](../functional_block_controller_microcontroller_samd51/README.md)
+- [Stm32](../functional_block_controller_microcontroller_stm32/README.md)
 - [Stm32f103c8tx](../functional_block_controller_microcontroller_stm32f103c8tx/README.md)
 - [Stm32f405r](../functional_block_controller_microcontroller_stm32f405r/README.md)
 - [Stm32f405rg](../functional_block_controller_microcontroller_stm32f405rg/README.md)
@@ -105,6 +106,8 @@
 - [example_0003](example/example_0003/README.md) · esp8266 ir blaster · B5
 - [example_0004](example/example_0004/README.md) · Red Board Edge · B60
 - [example_0005](example/example_0005/README.md) · Micro ATX · B22
+
+[All 7 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

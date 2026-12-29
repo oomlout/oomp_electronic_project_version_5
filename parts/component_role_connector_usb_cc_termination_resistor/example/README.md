@@ -5,7 +5,7 @@
 
 Biases a configuration channel for connection detection.
 
-Open an example to see why the board appears here. 86 boards, one example per board.
+Open an example to see why the board appears here. 87 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -67,6 +67,7 @@ Open an example to see why the board appears here. 86 boards, one example per bo
 | [example_0060](example_0060/README.md) | [Black Board Artemis · 9ea8de](example_0060/README.md) | R7, R8 |
 | [example_0033](example_0033/README.md) | [Black Board Artemis ATP · 4be990](example_0033/README.md) | R7, R8 |
 | [example_0078](example_0078/README.md) | [BLM Badge · e2dc2f](example_0078/README.md) | R5, R6 |
+| [example_0087](example_0087/README.md) | [CO2-Ampel-Pro_v12 · b15559](example_0087/README.md) | R3, R4 |
 | [example_0040](example_0040/README.md) | [ESP32 · 63cfd7](example_0040/README.md) | R2, R3 |
 | [example_0013](example_0013/README.md) | [ESP32 S2 Thing Plus · 16a614](example_0013/README.md) | R11, R12 |
 | [example_0066](example_0066/README.md) | [ESP32S3 · b2b6b3](example_0066/README.md) | R2, R3, R7, R8 |

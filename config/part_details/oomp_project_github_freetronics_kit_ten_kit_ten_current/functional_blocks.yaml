@@ -1,0 +1,104 @@
+title: KitTen
+family: mcu_avr
+pattern:
+- board_pattern
+- mcu
+- avr
+note: The ATmega328P connects to shield headers, serial programming and an ICSP header. A jumper selects the 5 V
+  source.
+check: Check JP1 before applying separate USB and barrel supplies. The pinned Eagle board and schematic place IC1.19
+  on D13_SCK. The converter checks the full netlist and restores a misplaced clock label in the converted copy if
+  needed.
+nodes:
+- - controller/avr
+  - ATmega328P
+  - - IC1
+    - S1
+    - R3
+    - C6
+    - C7
+    - C8
+    - C9
+    - C10
+    - X1
+  - The AVR uses a 16 MHz crystal, reset switch and capacitive RTS coupling.
+- - connector/arduino/shield
+  - Expansion headers
+  - - H1
+    - H2
+    - H3
+    - H4
+  - The headers expose analogue and digital lines, SPI, I2C, reset and supply rails.
+- - programming/avr
+  - ICSP and serial
+  - - H5
+    - H6
+  - H5 exposes SPI and reset. H6 carries serial data, RTS and the USB supply.
+- - power_supply/linear_regulator
+  - Supply selection
+  - - SCK1
+    - D1
+    - C1
+    - C2
+    - C3
+    - C4
+    - C5
+    - REG1
+    - REG2
+    - JP1
+    - C11
+    - P5V0
+    - PGND0
+  - A protected barrel input supplies REG1. JP1 selects EXT_5V or USB_5V for the board.
+- - indicator/led
+  - Power and D13
+  - - LED1
+    - R1
+    - LED2
+    - R2
+    - Q1
+  - Q1 switches the D13 branch. The blue indicator monitors 5 V.
+edges:
+- - 0
+  - 1
+  - I/O
+  - A0
+  - A4_SDA
+  - A5_SCL
+  - D2
+- - 0
+  - 2
+  - Programming
+  - RESET
+  - D13_SCK
+  - D12_MISO
+  - D11_MOSI
+  - RTS
+- - 0
+  - 3
+  - Supply
+  - 5V
+- - 0
+  - 4
+  - Activity
+  - D13_SCK
+- - 2
+  - 3
+  - Supply
+  - USB_5V
+nested:
+  B1:
+  - module: clock
+    label: Crystal circuit
+    refs:
+    - X1
+    - C8
+    - C9
+    note: Each crystal pin has a 22 pF capacitor.
+  B4:
+  - module: regulation
+    label: 3.3 V branch
+    refs:
+    - REG2
+    - C11
+    note: REG2 supplies the 3V3 rail from 5 V.

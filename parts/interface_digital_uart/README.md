@@ -5,9 +5,9 @@
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-**533 distinct boards** · interface_digital_uart · [Data](working.yaml) · [AI notes](README_AI.md)
+**548 distinct boards** · interface_digital_uart · [Data](working.yaml) · [AI notes](README_AI.md)
 
-## [Browse all 533 examples](example/README.md)
+## [Browse all 548 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|

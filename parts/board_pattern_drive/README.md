@@ -4,7 +4,7 @@
 [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md)
 
 <!-- square:start -->
-[63 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/drive/README.md) · [AI notes](README_AI.md)
+[65 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/drive/README.md) · [AI notes](README_AI.md)
 
 [<img src="pattern.svg" width="390" alt="Drive observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_raspi_robot_raspi_robot_board_current/oomp_normalized/presentation/module_square.svg" width="390" alt="089c8d board example">](example/example_0001/README.md)
 
@@ -21,7 +21,7 @@
 - [Relay](../../navigation/board_pattern/drive/relay/README.md) · 8
 - [Servo](../../navigation/board_pattern/drive/servo/README.md) · 7
 - [Solenoid](../../navigation/board_pattern/drive/solenoid/README.md) · 2
-- [Stepper](../../navigation/board_pattern/drive/stepper/README.md) · 9
+- [Stepper](../../navigation/board_pattern/drive/stepper/README.md) · 11
 
 ## What the boards share
 

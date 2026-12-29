@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Rp2040 examples
 
-[Parent function](../README.md) · 24 distinct designs · 24 occurrences
+[Parent function](../README.md) · 27 distinct designs · 27 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -29,4 +29,7 @@
 | [example_0022](example_0022/README.md) | Micro Mod RP2040 Processor Board · 73492a | sparkfun | 1 | 1 |
 | [example_0023](example_0023/README.md) | RP2040 Mikro BUS · a476ca | sparkfun | 1 | 1 |
 | [example_0024](example_0024/README.md) | Spark Fun Pro Micro RP2040 · f3ec36 | sparkfun | 1 | 1 |
+| [example_0026](example_0026/README.md) | usb-sniffer-lite · b40781 | ataradov | 1 | 1 |
+| [example_0030](example_0030/README.md) | RP2040-Joystick · 4f45ce | dan_tappan | 1 | 1 |
+| [example_0031](example_0031/README.md) | usb2ps1mouse · a60e06 | franticware | 1 | 1 |
 <!-- block-examples:end -->

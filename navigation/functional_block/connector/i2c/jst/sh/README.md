@@ -7,11 +7,11 @@
 
 ## Connector groups
 
-479 connector references on 285 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
+486 connector references on 288 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
 
 | Group | Boards | Connectors |
 |---|---:|---:|
-| [1 mm](1_mm/README.md) | 283 | 476 |
+| [1 mm](1_mm/README.md) | 286 | 483 |
 
 ### Examples at this level
 

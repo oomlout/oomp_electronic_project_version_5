@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_connector_audio/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 54](../../../../parts/functional_block_connector_audio/example/README.md)
+## [Examples · 55](../../../../parts/functional_block_connector_audio/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_connector_audio/example/example_0001/README.md) · Adafruit SIM808 Shield · B31
 - [example_0002](../../../../parts/functional_block_connector_audio/example/example_0002/README.md) · Adafruit Hallowing M4 · B39

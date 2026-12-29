@@ -7,31 +7,31 @@
 
 ## Connector groups
 
-6,577 connector references on 1,702 boards. [Classification guide](../../../boards/functional_blocks/connectors/README.md)
+6,671 connector references on 1,751 boards. [Classification guide](../../../boards/functional_blocks/connectors/README.md)
 
 Choose a use or browse by physical format. Both routes lead to the same numbered examples.
 
 | Group | Boards | Connectors |
 |---|---:|---:|
-| [Arduino shield](arduino_shield/README.md) | 80 | 80 |
+| [Arduino shield](arduino_shield/README.md) | 81 | 81 |
 | [CAN](can/README.md) | 4 | 4 |
-| [Data only](data/README.md) | 456 | 853 |
-| [GPIO](gpio/README.md) | 463 | 981 |
-| [Return only](ground/README.md) | 100 | 159 |
-| [Header](header/README.md) | 1,639 | 5,248 |
-| [I²C](i2c/README.md) | 784 | 1,503 |
+| [Data only](data/README.md) | 466 | 865 |
+| [GPIO](gpio/README.md) | 473 | 998 |
+| [Return only](ground/README.md) | 101 | 160 |
+| [Header](header/README.md) | 1,685 | 5,324 |
+| [I²C](i2c/README.md) | 792 | 1,520 |
 | [I²S](i2s/README.md) | 11 | 13 |
 | [ISP](isp/README.md) | 45 | 49 |
-| [JST](jst/README.md) | 740 | 1,329 |
+| [JST](jst/README.md) | 748 | 1,347 |
 | [JTAG](jtag/README.md) | 11 | 11 |
 | [One wire](one_wire/README.md) | 2 | 2 |
-| [Power](power/README.md) | 393 | 624 |
-| [Power and data](power_and_data/README.md) | 508 | 783 |
+| [Power](power/README.md) | 395 | 626 |
+| [Power and data](power_and_data/README.md) | 522 | 802 |
 | [RS-485](rs485/README.md) | 2 | 2 |
-| [SPI](spi/README.md) | 170 | 197 |
-| [SWD](swd/README.md) | 89 | 94 |
-| [UART](uart/README.md) | 216 | 259 |
-| [Unclassified](unclassified/README.md) | 211 | 855 |
+| [SPI](spi/README.md) | 172 | 199 |
+| [SWD](swd/README.md) | 91 | 96 |
+| [UART](uart/README.md) | 221 | 265 |
+| [Unclassified](unclassified/README.md) | 222 | 870 |
 | [UPDI](updi/README.md) | 56 | 59 |
 | [USB](usb/README.md) | 39 | 49 |
 
@@ -40,11 +40,13 @@ Choose a use or browse by physical format. Both routes lead to the same numbered
 - [Alligator](alligator/README.md)
 - [Antenna](antenna/README.md)
 - [Arduino](arduino/README.md)
+- [Arduino shield](arduino_shield/README.md)
 - [Audio](audio/README.md)
 - [Barrel](barrel/README.md)
 - [Battery](battery/README.md)
 - [Beaglebone](beaglebone/README.md)
 - [Binding post](binding_post/README.md)
+- [Board to board](board_to_board/README.md)
 - [Breakaway](breakaway/README.md)
 - [Breakout](breakout/README.md)
 - [Camera](camera/README.md)
@@ -55,6 +57,7 @@ Choose a use or browse by physical format. Both routes lead to the same numbered
 - [Coaxial](coaxial/README.md)
 - [Contact](contact/README.md)
 - [D sub](d_sub/README.md)
+- [Data](data/README.md)
 - [De9](de9/README.md)
 - [Display](display/README.md)
 - [Displayport](displayport/README.md)
@@ -66,6 +69,7 @@ Choose a use or browse by physical format. Both routes lead to the same numbered
 - [Flex](flex/README.md)
 - [Floppy](floppy/README.md)
 - [Fpc](fpc/README.md)
+- [GPIO](gpio/README.md)
 - [HDMI](hdmi/README.md)
 - [Header](header/README.md)
 - [Host](host/README.md)
@@ -88,10 +92,12 @@ Choose a use or browse by physical format. Both routes lead to the same numbered
 - [Pico](pico/README.md)
 - [Picowbell](picowbell/README.md)
 - [Power](power/README.md)
+- [Power data](power_data/README.md)
 - [Prototype strip](prototype_strip/README.md)
 - [Qwiic](qwiic/README.md)
 - [Raspberry pi](raspberry_pi/README.md)
 - [RF](rf/README.md)
+- [Rj45](rj45/README.md)
 - [Satellite](satellite/README.md)
 - [Sd card](sd_card/README.md)
 - [Sd card edge](sd_card_edge/README.md)
@@ -100,12 +106,16 @@ Choose a use or browse by physical format. Both routes lead to the same numbered
 - [Serial](serial/README.md)
 - [Sew tab](sew_tab/README.md)
 - [Sim](sim/README.md)
+- [Smart card](smart_card/README.md)
 - [Socket](socket/README.md)
 - [Solder pad](solder_pad/README.md)
 - [Speaker](speaker/README.md)
+- [SPI](spi/README.md)
 - [Teensy](teensy/README.md)
 - [Terminal](terminal/README.md)
+- [Terminal block](terminal_block/README.md)
 - [Test fixture](test_fixture/README.md)
+- [Test socket](test_socket/README.md)
 - [Touchscreen](touchscreen/README.md)
 - [Trrs](trrs/README.md)
 - [UART](uart/README.md)

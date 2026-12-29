@@ -1,0 +1,150 @@
+title: RPi-Display_Bplus_v10
+family: display_tft
+pattern:
+- board_pattern
+- display
+- tft
+note: Raspberry Pi display with SPI panel, resistive touch controller, identification EEPROM and three buttons.
+check: Check the panel mode, SPI jumpers and EEPROM write protection.
+nodes:
+- - connector/raspberry_pi
+  - Pi host and expansion
+  - - RPI0
+    - GPIO0
+    - MOSI0
+    - MISO0
+    - SCK0
+  - Host and FPC share GPIO signals. Three links route SPI to the FPC.
+- - display/tft
+  - MI0283QT panel
+  - - LCD0
+    - IM0
+    - IM1
+    - IO24-RS0
+    - C6
+  - The panel shares SPI with the touch IC. IO24-RS links IO24 to the panel control input.
+- - interface/touch
+  - ADS7846 touch
+  - - IC1
+    - UNK3V3-VREF0
+    - R7
+    - C5
+    - C8
+  - Four electrode signals reach IC1. A jumper ties VREF to +3V3.
+- - memory/eeprom
+  - HAT identification
+  - - IC2
+    - R8
+    - R9
+    - R10
+    - WP0
+  - The 24LC32A uses ID_SC and ID_SD. WP controls the bias on its protection input.
+- - driver/led
+  - PWM backlight
+  - - R1
+    - R2
+    - R3
+    - R4
+    - R5
+    - R6
+    - Q1
+  - GPIO18 drives Q1 through R5. Each anode has a 47 Ω series resistor.
+- - power_supply/linear_regulator/3_3_volt
+  - TS5204 supply
+  - - U1
+    - C1
+    - C2
+    - C3
+    - C4
+    - C7
+  - U1 supplies the logic rail from +5V.
+- - connector/header/power_data
+  - Service pads
+  - - UNK5V-3V3
+    - SDA0
+    - SCL0
+    - VCC0
+    - VCC.0
+    - GND0
+    - GND.0
+    - TX0
+    - RX0
+    - CTS0
+    - NC1
+    - NC2
+    - DTR0
+  - Pads expose I²C, UART and jumper-selected power. CTS, DTR, NC1 and NC2 are isolated pads.
+- - input/switch
+  - Three buttons
+  - - SW1
+    - SW2
+    - SW3
+  - Button contacts ground IO17, IO27 and IO22 respectively.
+edges:
+- - 0
+  - 1
+  - Screen
+  - IO8
+  - IO23
+  - MOSI
+  - SCK
+- - 0
+  - 2
+  - Touch
+  - IO7
+  - IO25
+  - MISO
+  - MOSI
+  - SCK
+- - 1
+  - 2
+  - Panel
+  - X+
+  - X-
+  - Y+
+  - Y-
+- - 0
+  - 3
+  - ID
+  - ID_SC
+  - ID_SD
+- - 0
+  - 4
+  - PWM
+  - IO18
+- - 1
+  - 4
+  - Backlight
+  - LED_A1
+  - LED_A2
+  - LED_A3
+  - LED_A4
+- - 0
+  - 5
+  - Supply
+  - +5V
+- - 1
+  - 5
+  - Logic
+  - +3V3
+- - 0
+  - 6
+  - Ports
+  - SDA
+  - SCL
+  - TXD
+  - RXD
+- - 0
+  - 7
+  - Keys
+  - IO17
+  - IO27
+  - IO22
+nested:
+  B2:
+  - module: selection
+    label: Interface pins
+    refs:
+    - IM0
+    - IM1
+    note: Two straps select the interface mode.

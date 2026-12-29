@@ -5,10 +5,13 @@
 
 [Part record](../../../../parts/functional_block_sensor_environmental/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 2](../../../../parts/functional_block_sensor_environmental/example/README.md)
+## [Examples · 5](../../../../parts/functional_block_sensor_environmental/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_sensor_environmental/example/example_0001/README.md) · Adafruit Fun House · B10
 - [example_0002](../../../../parts/functional_block_sensor_environmental/example/example_0002/README.md) · Spark Fun Artemis Global Tracker · B13
+- [example_0004](../../../../parts/functional_block_sensor_environmental/example/example_0004/README.md) · BME280-Breakout_v10 · B1
+- [example_0005](../../../../parts/functional_block_sensor_environmental/example/example_0005/README.md) · BME680-Breakout_v10 · B1
+- [example_0006](../../../../parts/functional_block_sensor_environmental/example/example_0006/README.md) · BMP280-Breakout_v10 · B1
 
 ## More specific functions
 
@@ -29,6 +32,7 @@
 - [Bmp581](bmp581/README.md)
 - [Bmp585](bmp585/README.md)
 - [Bmv080](bmv080/README.md)
+- [Carbon dioxide](carbon_dioxide/README.md)
 - [Ccs811](ccs811/README.md)
 - [Ens160](ens160/README.md)
 - [Ens161](ens161/README.md)
@@ -69,6 +73,7 @@
 - [Ms8607](ms8607/README.md)
 - [Pasco2](pasco2/README.md)
 - [Pct2075](pct2075/README.md)
+- [Pressure](pressure/README.md)
 - [Scd30](scd30/README.md)
 - [Scd41](scd41/README.md)
 - [Scd43](scd43/README.md)

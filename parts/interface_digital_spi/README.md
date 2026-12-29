@@ -5,9 +5,9 @@
 
 A clock and one or two data lines move serial data. Check chip select and read or write direction.
 
-**447 distinct boards** · interface_digital_spi · [Data](working.yaml) · [AI notes](README_AI.md)
+**453 distinct boards** · interface_digital_spi · [Data](working.yaml) · [AI notes](README_AI.md)
 
-## [Browse all 447 examples](example/README.md)
+## [Browse all 453 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|

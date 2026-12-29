@@ -5,7 +5,7 @@
 
 [Interfaces](interface/README.md) · [Form factors](form_factor/README.md) · [Connector standards](connector_standard/README.md) · [Component roles](component_role/README.md)
 
-The project tree contains 1883 boards.
+The project tree contains 1947 boards.
 
 ## Categories
 

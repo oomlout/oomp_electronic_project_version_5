@@ -155,4 +155,9 @@
 | [example_0748](example_0748/README.md) | Spark Fun Thing Plus ESP32 WROOM C · feec75 | sparkfun | 1 | 1 |
 | [example_0749](example_0749/README.md) | Base Block · ff5855 | sparkfun | 1 | 1 |
 | [example_0750](example_0750/README.md) | Spark Fun Blackberry Trackballer Breakout · ff6def | sparkfun | 1 | 1 |
+| [example_0751](example_0751/README.md) | reCamera B101 v1.2 · 4ee5db | seeed_studio | 1 | 1 |
+| [example_0758](example_0758/README.md) | RP2040-Joystick · 4f45ce | dan_tappan | 1 | 1 |
+| [example_0760](example_0760/README.md) | XG_Station_Power · 1bc74f | osy | 1 | 1 |
+| [example_0761](example_0761/README.md) | vectrex-led · 4fe01d | technobly | 1 | 1 |
+| [example_0766](example_0766/README.md) | RPi-Display_Bplus_v10 · 1c2138 | watterott | 1 | 1 |
 <!-- block-examples:end -->

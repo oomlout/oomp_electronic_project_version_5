@@ -33,6 +33,11 @@ def canonical(path):
         path,
     )
     pos = [i for i, v in enumerate(path) if v in MAKERS]
+    # New publishers have an explicit provenance pair beside a board hash.
+    # Only remove that pair when the tag agrees with the publisher prefix.
+    if not pos and len(path)>=5 and re.fullmatch(
+            re.escape(path[-2][:4])+r"_[0-9a-f]{6}(?:_b[0-9]+(?:_revision_[0-9]+)?)?",path[-1]):
+        pos=[len(path)-2]
     require(len(pos) == 1 and 2 < pos[0] < len(path) - 1, path)
     return canonical_block(path[: pos[0]])
 
@@ -329,6 +334,16 @@ def entry(data, name):
                     notes.append(
                         f"| {board} | {clean(c['owner'])} · {clean(c['supply_pin'])} | {clean(description(c))} | [{c['source_block']}]({PAGES_URL}/functional_blocks/squares/?board={board}&block={c['source_block']}) |"
                     )
+            elif h.get("expansion") and bid in circuit.get("names", {}):
+                identity=circuit["names"][bid]
+                occurrences[-1].update(circuit=identity,bypass=[])
+                if not notes:
+                    label_text=clean(identity["name"])
+                    model=clean(identity.get("model") or "")
+                    lines[0]=f"# {label_text} · Example {int(ex[8:])}"
+                    notes.extend(["", "## Circuit", "",
+                        f'[<img src="circuit.svg" width="540" alt="{label_text} on {board} {bid}">](circuit.svg)',
+                        "",f"Shown on [{board}](../../../{h['project']}/README.md#inside-the-board) · {bid} · {model}",""])
             where = f"[{label}]({label}/README.md)" if len(layouts) > 1 else label
             lines.append(
                 f"| [{clean(h['title'])} · {board}](../../../{h['project']}/README.md#inside-the-board) | [{bid}]({PAGES_URL}/functional_blocks/squares/?board={board}&block={bid}) | {where} | {', '.join(clean(r) for r in h['references'])} | {clean(h['review'])} |"
@@ -491,7 +506,7 @@ def family_files(data, name):
     yield "example/README.md", md("\n".join(head))
 
 
-def publish(data, root, verify=False, selected=None, workers=12):
+def publish(data, root, verify=False, selected=None, workers=12, only_examples=None):
     from ..circuits.working import published
     from ..circuits.diagram import example_svg
 
@@ -548,6 +563,9 @@ def publish(data, root, verify=False, selected=None, workers=12):
     with ThreadPoolExecutor(workers) as pool:
         total = sum(pool.map(parent, sorted(subset)))
         examples = [k for n in sorted(subset) for k in direct.get(n, [])]
+        if only_examples is not None:
+            require(set(only_examples)<=set(examples), "Missing selected example")
+            examples = [name for name in examples if name in only_examples]
         for i, n in enumerate(pool.map(example, examples), 1):
             total += n
             if i % 5000 == 0:

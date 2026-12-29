@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Bypass examples
 
-[Parent function](../README.md) · 1,469 distinct designs · 3,637 occurrences
+[Parent function](../README.md) · 1,470 distinct designs · 3,638 occurrences
 
 - [example_0001 to example_0200](page_001.md)
 - [example_0201 to example_0400](page_002.md)
@@ -10,5 +10,5 @@
 - [example_0801 to example_1000](page_005.md)
 - [example_1001 to example_1200](page_006.md)
 - [example_1201 to example_1400](page_007.md)
-- [example_1401 to example_1469](page_008.md)
+- [example_1401 to example_1484](page_008.md)
 <!-- block-examples:end -->

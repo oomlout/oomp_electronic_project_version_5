@@ -5,10 +5,10 @@
 
 ## Matching connectors
 
-783 connector references on 508 boards. [Classification guide](../../../../boards/functional_blocks/connectors/README.md)
+802 connector references on 522 boards. [Classification guide](../../../../boards/functional_blocks/connectors/README.md)
 
 | Group | Boards | Connectors |
 |---|---:|---:|
-| [Header](header/README.md) | 467 | 683 |
-| [JST](jst/README.md) | 67 | 100 |
+| [Header](header/README.md) | 478 | 698 |
+| [JST](jst/README.md) | 70 | 104 |
 <!-- block-examples:end -->

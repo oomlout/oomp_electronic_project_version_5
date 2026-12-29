@@ -1,0 +1,249 @@
+{
+  "catalogue_sha256": "2f0c7d1392aa002f095071449e8a49724232630e769a2f8d3ddd7cc7375766af",
+  "analysis_sha256": "e0624d1e77de302458e27ba3912e0014d27c2abae0767abbb9bce7c350b7209a",
+  "pcb_sha256": "f0276f6aa56543c352ad257754cd67a8c2429d5ff4215ffa14de725ec297439a",
+  "references": {
+    "C1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0402",
+        "value": "0.1uF",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "Q1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "transistor",
+        "package_size": null,
+        "value": "CSD16301Q2",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
+          "score": 0.0962,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
+          "score": 0.0962,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
+          "score": 0.0878,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_to_204_bipolar_npn_250_volt_16_amp_onsemi_mj15024g",
+          "score": 0.0873,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_to_204_bipolar_pnp_250_volt_16_amp_onsemi_mj15025g",
+          "score": 0.0873,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "Q2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "transistor",
+        "package_size": null,
+        "value": "CSD16301Q2",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
+          "score": 0.0962,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
+          "score": 0.0962,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
+          "score": 0.0878,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_to_204_bipolar_npn_250_volt_16_amp_onsemi_mj15024g",
+          "score": 0.0873,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_to_204_bipolar_pnp_250_volt_16_amp_onsemi_mj15025g",
+          "score": 0.0873,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "R1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_330_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0402_330_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0402",
+        "value": "330R",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R2": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_2200_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0402_2200_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0402",
+        "value": "2.2k",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "TP1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "OUT_P",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "TP2": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "CELL_P",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "TP3": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "CELL_N",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "TP4": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "OUT_N",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "U1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "BQ29707",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    }
+  }
+}

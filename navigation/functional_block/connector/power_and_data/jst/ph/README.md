@@ -5,11 +5,11 @@
 
 ## Matching connectors
 
-58 connector references on 41 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
+61 connector references on 43 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
 
 | Group | Boards | Connectors |
 |---|---:|---:|
-| [2 mm](2_mm/README.md) | 40 | 57 |
+| [2 mm](2_mm/README.md) | 42 | 60 |
 
 ### Examples at this level
 

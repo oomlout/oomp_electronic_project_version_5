@@ -5,6 +5,10 @@
 
 **145 designs** · 378 uses · [Browse numbered examples](example/README.md)
 
+## More specific functions
+
+- [White](../functional_block_lighting_led_white/README.md)
+
 ## Examples
 
 - [example_0001](example/example_0001/README.md) · Adafruit AS7341 · B8

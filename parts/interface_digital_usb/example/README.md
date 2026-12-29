@@ -5,7 +5,7 @@
 
 Look for a differential data pair. A USB-shaped power input alone does not establish a data connection.
 
-Open an example to see why the board appears here. 365 boards, one example per board.
+Open an example to see why the board appears here. 376 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -167,6 +167,7 @@ Open an example to see why the board appears here. 365 boards, one example per b
 | [example_0171](example_0171/README.md) | [Adafruit WICED Wi Fi Feather · 761f00](example_0171/README.md) | U1, X3 |
 | [example_0360](example_0360/README.md) | [Adafruitrsible USB Type A Plug Connector Breakout · fcfd4b](example_0360/README.md) | JP2, X1 |
 | [example_0196](example_0196/README.md) | [ADC Block · 89d6be](example_0196/README.md) | JP2, JP3 |
+| [example_0372](example_0372/README.md) | [ae-rp2040_to_pico_a · d583d4](example_0372/README.md) | J1 |
 | [example_0002](example_0002/README.md) | [arduino block · 0020e4](example_0002/README.md) | U2, U3 |
 | [example_0188](example_0188/README.md) | [Arduino Fio · 82f4ff](example_0188/README.md) | U5 |
 | [example_0229](example_0229/README.md) | [Artemis Dev Kit · a081ce](example_0229/README.md) | D6, J1, U1 |
@@ -192,10 +193,12 @@ Open an example to see why the board appears here. 365 boards, one example per b
 | [example_0125](example_0125/README.md) | [CH552 type C Power Delivery · 52a5d4](example_0125/README.md) | J3, U2 |
 | [example_0092](example_0092/README.md) | [ch55x Reboot Tool · 3cfcf5](example_0092/README.md) | IC3, U2, USB1, USB2, USB3, USB4, USB5 |
 | [example_0187](example_0187/README.md) | [Console Block · 82a277](example_0187/README.md) | E1, U$3 |
+| [example_0375](example_0375/README.md) | [CP2102N-Breakout_v10 · dc450d](example_0375/README.md) | D1, IC1, USB0 |
 | [example_0211](example_0211/README.md) | [Digital Sandbox · 92e5e4](example_0211/README.md) | U5, X1 |
 | [example_0037](example_0037/README.md) | [Dual H Bridge Block · 168772](example_0037/README.md) | U2, U3 |
 | [example_0357](example_0357/README.md) | [Dual Port Logging Shield · fb2b56](example_0357/README.md) | D3, IC1, J1, JP4 |
 | [example_0096](example_0096/README.md) | [Ei Bot Board · 3f9f33](example_0096/README.md) | IC3, J3 |
+| [example_0373](example_0373/README.md) | [ESP-WROOM02-Breakout_v10 · 550245](example_0373/README.md) | D2, IC1, USB0 |
 | [example_0145](example_0145/README.md) | [ESP32 · 63cfd7](example_0145/README.md) | D1, J1, U1 |
 | [example_0061](example_0061/README.md) | [ESP32 BLDC Motor Driver · 2ae693](example_0061/README.md) | J1, U4, U5 |
 | [example_0109](example_0109/README.md) | [ESP32 Function · 49ad4d](example_0109/README.md) | J3, U4 |
@@ -216,6 +219,7 @@ Open an example to see why the board appears here. 365 boards, one example per b
 | [example_0245](example_0245/README.md) | [Gemma M0 Py Con · ab3b8c](example_0245/README.md) | IC1, X2 |
 | [example_0100](example_0100/README.md) | [GNSS Flex Breakout · 440156](example_0100/README.md) | D17, J11, J7, TR2, U2 |
 | [example_0112](example_0112/README.md) | [GPIO Block · 4b4b51](example_0112/README.md) | U2, U3 |
+| [example_0376](example_0376/README.md) | [HDMI-Display_v11 · dce910](example_0376/README.md) | D1, IC4, USB0 |
 | [example_0054](example_0054/README.md) | [I2 C Breakout Block · 239f55](example_0054/README.md) | U$2, U$3 |
 | [example_0034](example_0034/README.md) | [IOIO OTG · 149812](example_0034/README.md) | JP21, U1 |
 | [example_0325](example_0325/README.md) | [Itsy Bitsy 32u4 3 V · e43d58](example_0325/README.md) | IC1 |
@@ -263,6 +267,7 @@ Open an example to see why the board appears here. 365 boards, one example per b
 | [example_0011](example_0011/README.md) | [Pico Board · 05fc76](example_0011/README.md) | U1, X1 |
 | [example_0018](example_0018/README.md) | [picodvi · 0d6455](example_0018/README.md) | J1 |
 | [example_0294](example_0294/README.md) | [picodvi · caf987](example_0294/README.md) | J1 |
+| [example_0366](example_0366/README.md) | [PoE to USB-C PD adapter · 2579e6](example_0366/README.md) | J3, U10, U5 |
 | [example_0020](example_0020/README.md) | [PWM Block · 0fade8](example_0020/README.md) | U3, U4 |
 | [example_0201](example_0201/README.md) | [Qduino Mini · 8cdc26](example_0201/README.md) | U1 |
 | [example_0354](example_0354/README.md) | [Qduino Mini · fa74d4](example_0354/README.md) | U1 |
@@ -271,6 +276,7 @@ Open an example to see why the board appears here. 365 boards, one example per b
 | [example_0332](example_0332/README.md) | [Qwiic MP3 Trigger · ea41bb](example_0332/README.md) | J15, U2 |
 | [example_0282](example_0282/README.md) | [Qwiic Shield for Teensy Extended · c601ee](example_0282/README.md) | J1 |
 | [example_0053](example_0053/README.md) | [Raspberry Pi Pico 2040 · 231741](example_0053/README.md) | J1, U2 |
+| [example_0367](example_0367/README.md) | [reCamera B101 v1.2 · 4ee5db](example_0367/README.md) | J1, USB1 |
 | [example_0059](example_0059/README.md) | [Red Board · 28b546](example_0059/README.md) | JP12 |
 | [example_0336](example_0336/README.md) | [Red Board · ef4e7d](example_0336/README.md) | JP12 |
 | [example_0168](example_0168/README.md) | [Red Board Artemis · 738ab1](example_0168/README.md) | J5, JP14, U5 |
@@ -281,6 +287,8 @@ Open an example to see why the board appears here. 365 boards, one example per b
 | [example_0349](example_0349/README.md) | [Red Five · f86e88](example_0349/README.md) | J2, U6 |
 | [example_0239](example_0239/README.md) | [Red VThing Plus · a80b4f](example_0239/README.md) | J2, U4 |
 | [example_0265](example_0265/README.md) | [Reference Station · b441a6](example_0265/README.md) | D10, D8, J1, J6, U2 |
+| [example_0374](example_0374/README.md) | [rp2040_stamp_sculpt_interface · ad5796](example_0374/README.md) | J1, J2 |
+| [example_0371](example_0371/README.md) | [rp2040_trackball_mouse · b6b4fd](example_0371/README.md) | J1, J5 |
 | [example_0215](example_0215/README.md) | [SAMD21 Pro RF · 94df72](example_0215/README.md) | J1, U4 |
 | [example_0238](example_0238/README.md) | [SAMD51 Thing Plus · a8012a](example_0238/README.md) | J6, U2 |
 | [example_0331](example_0331/README.md) | [Satellite Transceiver Breakout Swarm M138 · e8a91b](example_0331/README.md) | D1, J1, JP1, U1 |
@@ -360,6 +368,7 @@ Open an example to see why the board appears here. 365 boards, one example per b
 | [example_0269](example_0269/README.md) | [SparkFun Thing Plus - RP2350 (Ding and Dent) · b96645](example_0269/README.md) | U1 |
 | [example_0358](example_0358/README.md) | [SparkFun Timing GNSS Breakout - mosaic-T · fbd999](example_0358/README.md) | TR1, U1 |
 | [example_0249](example_0249/README.md) | [Spectacle Director Board · ac050a](example_0249/README.md) | J1, U2 |
+| [example_0368](example_0368/README.md) | [stm32_board · 7ba59d](example_0368/README.md) | J1, U2 |
 | [example_0304](example_0304/README.md) | [STM32F103 Bluepill · d245e1](example_0304/README.md) | J1, J2, U2 |
 | [example_0268](example_0268/README.md) | [Tiny Programmer · b8852d](example_0268/README.md) | U1 |
 | [example_0276](example_0276/README.md) | [Trinket M0 · c201c3](example_0276/README.md) | CN1, IC3 |
@@ -371,6 +380,8 @@ Open an example to see why the board appears here. 365 boards, one example per b
 | [example_0049](example_0049/README.md) | [USB C Breakout · 200d87](example_0049/README.md) | J2, J3 |
 | [example_0256](example_0256/README.md) | [USB C Host Shield · b037fb](example_0256/README.md) | J1 |
 | [example_0151](example_0151/README.md) | [USB Type A Female Breakout · 6980f6](example_0151/README.md) | JP1, JP2 |
+| [example_0370](example_0370/README.md) | [usb-sniffer-lite · b40781](example_0370/README.md) | IC2, IC5, J1, J2 |
+| [example_0369](example_0369/README.md) | [usb2ps1mouse · a60e06](example_0369/README.md) | J2 |
 | [example_0291](example_0291/README.md) | [Variable Load · c92542](example_0291/README.md) | J3 |
 | [example_0326](example_0326/README.md) | [XBEE3 Thing Plus · e4681c](example_0326/README.md) | J5, U4 |
 | [example_0081](example_0081/README.md) | [ZED F9 P NEO D9 S Combo · 38c0df](example_0081/README.md) | U5, U6, USB-NEO0, USB-ZED0 |

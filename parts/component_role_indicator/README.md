@@ -5,12 +5,12 @@
 
 Components that display a board state and set the indicator current.
 
-**933 distinct boards** · component_role_indicator · [Data](working.yaml) · [AI notes](README_AI.md)
+**956 distinct boards** · component_role_indicator · [Data](working.yaml) · [AI notes](README_AI.md)
 
 | Group | Boards | What to compare |
 |---|---:|---|
-| [Indicator LED](../component_role_indicator_led/README.md) | 933 | Shows power, activity or state. |
-| [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/README.md) | 836 | Limits current flowing through an LED. |
+| [Indicator LED](../component_role_indicator_led/README.md) | 956 | Shows power, activity or state. |
+| [LED current-limiting resistor](../component_role_indicator_current_limiting_resistor/README.md) | 857 | Limits current flowing through an LED. |
 
 One board can appear in several groups.
 

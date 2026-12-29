@@ -5,6 +5,14 @@
 
 [Part record](../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
+## [Examples · 5](../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt/example/README.md)
+
+- [example_0001](../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt/example/example_0001/README.md) · CO2-Ampel-Pro_v12 · B3
+- [example_0002](../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt/example/example_0002/README.md) · HDMI-Display_v11 · B8
+- [example_0003](../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt/example/example_0003/README.md) · MI0283QT_v10 · B5
+- [example_0004](../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt/example/example_0004/README.md) · RedFly-Shield_v11 · B4
+- [example_0006](../../../../../parts/functional_block_power_supply_linear_regulator_3_3_volt/example/example_0006/README.md) · RPi-Display_Bplus_v10 · B6
+
 ## More specific functions
 
 - [AP2112K](ap2112k/README.md)

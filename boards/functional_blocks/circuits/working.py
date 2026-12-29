@@ -262,10 +262,16 @@ def project(d, web):
                 dimension += " · 3.3 V in"
             if dimension:
                 value = dimension
+        curated = d.get("membership_method")=="proposal" and d.get("preserve_roles",False)
+        if curated:
+            what=b["label"]
+            path=paths[bid]
+            if value=="~":
+                value=components[ref].get("footprint","").split(":")[-1]
         names[bid] = dict(name=what, model=value, ref=ref)
         if bid not in attached:
             separate = (
-                bid if path[2] in REGULATORS else what if path[2] == "bypass" else ""
+                bid if curated or path[2] in REGULATORS else what if path[2] == "bypass" else ""
             )
             by_path[path, separate].append(bid)
     groups = []

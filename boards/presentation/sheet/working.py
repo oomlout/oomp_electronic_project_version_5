@@ -84,15 +84,23 @@ def draw_outline(p,cad,box):
             field.draw_circle(xy(x,y),drill*scale/2)
         field.finish(width=.45,color=ACCENT,closePath=False)
         field.commit()
+    # Preserve stroke order, but commit the full drill layer once. Appending a
+    # stream to a page for every line becomes quadratic on key matrices.
+    marks=p.new_shape()
     for hole in cad["holes"]:
         x,y=xy(hole["x"],hole["y"])
         if not BOX.contains(pdf.Point(x,y)):
             continue
         r=max(1,(hole["drill_x"] or .2)*scale/2)
         h=max(1,(hole["drill_y"] or .2)*scale/2)
-        p.draw_oval((x-r,y-h,x+r,y+h),color=INK,width=.8)
-        line(p,x-r-2,y,x+r+2,y,DIM,.45)
-        line(p,x,y-h-2,x,y+h+2,DIM,.45)
+        marks.draw_oval((x-r,y-h,x+r,y+h))
+        marks.finish(color=INK,width=.8)
+        marks.draw_line((x-r-2,y),(x+r+2,y))
+        marks.finish(color=DIM,width=.45,closePath=False)
+        marks.draw_line((x,y-h-2),(x,y+h+2))
+        marks.finish(color=DIM,width=.45,closePath=False)
+    if marks.totalcont:
+        marks.commit()
     return xy,scale
 
 

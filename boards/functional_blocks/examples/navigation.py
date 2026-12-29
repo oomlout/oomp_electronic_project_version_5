@@ -89,7 +89,7 @@ def directory(data, path, connectors=None, pages=None):
     return md("\n".join(lines))
 
 
-def navigation(data, dest=NAV, check=False):
+def navigation(data, dest=NAV, check=False, *, selected=None, workers=10):
     from ..connectors.navigation import index
 
     connectors = index(data)
@@ -117,7 +117,10 @@ def navigation(data, dest=NAV, check=False):
             n += write(base / "CATALOGUE.md", text, check)
         return n
 
-    with ThreadPoolExecutor(10) as pool:
+    if selected is not None:
+        require(set(selected) <= paths, "Missing navigation path")
+        paths = set(selected)
+    with ThreadPoolExecutor(workers) as pool:
         total = 0
         for i, n in enumerate(pool.map(output, sorted(paths)), 1):
             total += n

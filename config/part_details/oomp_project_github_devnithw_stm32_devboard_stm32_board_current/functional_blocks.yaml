@@ -1,0 +1,119 @@
+title: stm32_board
+family: mcu_stm32
+pattern:
+- board_pattern
+- mcu
+- stm32
+note: The STM32F103 board has independent I2C, serial and debug headers and a USB power input.
+check: Verify connector orientation and BOOT0 switch position before programming.
+nodes:
+- - controller/microcontroller/stm32
+  - STM32F103 controller
+  - - U2
+    - C3
+    - C4
+    - C5
+    - C6
+    - C7
+    - C10
+    - C11
+    - FB1
+    - C8
+    - C9
+  - The STM32 connects USB, I2C, USART1 and SWD.
+- - connector/usb/micro_b
+  - USB Micro-B input
+  - - J1
+    - R3
+  - VBUS feeds the regulator. R3 pulls D+ to the 3.3 V rail.
+- - power_supply/regulator
+  - AMS1117 regulator
+  - - U1
+    - C1
+    - C2
+    - D1
+    - R1
+  - The regulator provides 3.3 V from VBUS.
+- - clock/crystal
+  - 16 MHz reference
+  - - Y1
+    - C12
+    - C13
+  - Each oscillator pin has a dedicated load capacitor.
+- - programming/debugger
+  - SWD and boot
+  - - J3
+    - R2
+    - SW1
+  - J3 carries SWD and the switch sets BOOT0 through R2.
+- - connector/i2c/header
+  - I2C2 port
+  - - J4
+    - R4
+    - R5
+  - R4 and R5 bias the clock and data lines high.
+- - connector/uart
+  - USART1 port
+  - - J2
+  - J2 exposes transmit, receive, supply and ground.
+edges:
+- - 0
+  - 1
+  - USB
+  - /USB_D-
+  - /USB_D+
+- - 1
+  - 2
+  - Input
+  - VBUS
+- - 0
+  - 2
+  - Supply
+  - +3.3V
+- - 0
+  - 3
+  - Clock
+  - /HSE_IN
+  - /HSE_OUT
+- - 0
+  - 4
+  - Debug
+  - /SWDIO
+  - /SWCLK
+  - /BOOT0
+- - 0
+  - 5
+  - I2C
+  - /I2C2_SDA
+  - /I2C2_SCL
+- - 0
+  - 6
+  - UART
+  - /USART1_TX
+  - /USART1_RX
+nested:
+  B1:
+  - module: bypass
+    label: Controller supply
+    refs:
+    - C3
+    - C4
+    - C5
+    - C6
+    - C7
+    - C10
+    note: The capacitor bank bypasses +3.3V.
+  - module: filter
+    label: Analogue supply
+    refs:
+    - FB1
+    - C8
+    - C9
+    note: FB1 separates +3.3VA from the digital rail.
+  B3:
+  - module: indicator
+    label: Power indicator
+    refs:
+    - D1
+    - R1
+    note: The LED and resistor connect across the regulated output.

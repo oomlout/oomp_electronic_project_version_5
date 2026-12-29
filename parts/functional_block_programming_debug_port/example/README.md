@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Debug port examples
 
-[Parent function](../README.md) · 62 distinct designs · 62 occurrences
+[Parent function](../README.md) · 64 distinct designs · 64 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -67,4 +67,6 @@
 | [example_0060](example_0060/README.md) | Binary Blaster · f95a45 | sparkfun | 1 | 1 |
 | [example_0061](example_0061/README.md) | Dual Port Logging Shield · fb2b56 | sparkfun | 1 | 1 |
 | [example_0062](example_0062/README.md) | sparkfun photon redboard · fe0019 | sparkfun | 1 | 1 |
+| [example_0063](example_0063/README.md) | CO2-Ampel-Pro_v12 · b15559 | watterott | 1 | 1 |
+| [example_0064](example_0064/README.md) | HDMI-Display_v11 · dce910 | watterott | 1 | 1 |
 <!-- block-examples:end -->

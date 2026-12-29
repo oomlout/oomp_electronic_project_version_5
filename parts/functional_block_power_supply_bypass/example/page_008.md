@@ -74,4 +74,5 @@
 | [example_1467](example_1467/README.md) | Spark Fun MP3 Breakout VS1033 D · ffd8c6 | sparkfun | 1 | 1 |
 | [example_1468](example_1468/README.md) | SparkFun Qwiic 24 Bit ADC - 4 Channel (ADS1219) · 6b40b5 | sparkfun_x | 1 | 1 |
 | [example_1469](example_1469/README.md) | SparkFun Qwiic 24 Bit ADC - 4 Channel (ADS1219) · 6b40b5 | sparkfun_x | 1 | 1 |
+| [example_1484](example_1484/README.md) | adapter · d96261 | zephray | 1 | 1 |
 <!-- block-examples:end -->

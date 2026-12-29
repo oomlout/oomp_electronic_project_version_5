@@ -4,7 +4,7 @@
 [board_pattern](../../README.md) / [adapter](../README.md) / [carrier](README.md)
 
 <!-- square:start -->
-[15 boards in this branch](../../../../parts/board_pattern_adapter_carrier/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_adapter_carrier/README_AI.md)
+[18 boards in this branch](../../../../parts/board_pattern_adapter_carrier/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_adapter_carrier/README_AI.md)
 
 [<img src="../../../../parts/board_pattern_adapter_carrier/pattern.svg" width="390" alt="Carrier observed module frequencies">](../../../../parts/board_pattern_adapter_carrier/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_spark_fun_cellular_function_board_blues_wireless_notecarrier_spark_fun_micro_mod_function_board_blues_notecarrier_current/oomp_normalized/presentation/module_square.svg" width="390" alt="02d549 board example">](../../../../parts/board_pattern_adapter_carrier/example/example_0001/README.md)
 
@@ -12,18 +12,18 @@
 
 ## What the boards share
 
-Most frequent functions across 15 examples at this level. Each board counts once per function. These counts describe the saved designs.
+Most frequent functions across 18 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
 | Function | Boards | Share |
 |---|---:|---:|
-| [Configuration](../../../functional_block/configuration/README.md) | 15 | 100% |
-| [Connector](../../../functional_block/connector/README.md) | 15 | 100% |
-| [Indicator](../../../functional_block/indicator/README.md) | 15 | 100% |
-| [Power circuits](../../../functional_block/power_supply/README.md) | 15 | 100% |
-| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 13 | 87% |
-| [Battery](../../../functional_block/battery/README.md) | 13 | 87% |
+| [Connector](../../../functional_block/connector/README.md) | 18 | 100% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 17 | 94% |
+| [Indicator](../../../functional_block/indicator/README.md) | 16 | 89% |
+| [Configuration](../../../functional_block/configuration/README.md) | 15 | 83% |
+| [Input](../../../functional_block/input/README.md) | 13 | 72% |
+| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 13 | 72% |
 
-## [Examples · 15](../../../../parts/board_pattern_adapter_carrier/example/README.md)
+## [Examples · 18](../../../../parts/board_pattern_adapter_carrier/example/README.md)
 
 - [example_0001](../../../../parts/board_pattern_adapter_carrier/example/example_0001/README.md) · Spark Fun Micro Mod Function Board Blues Notecarrier · 02d549
 - [example_0002](../../../../parts/board_pattern_adapter_carrier/example/example_0002/README.md) · Micro Mod Datalogging Carrier Board · 0833c8

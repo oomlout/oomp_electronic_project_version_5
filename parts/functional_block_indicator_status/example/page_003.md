@@ -33,4 +33,14 @@
 | [example_0426](example_0426/README.md) | SHTC3 Breakout Bottom Jig · fc42ea | sparkfun | 1 | 1 |
 | [example_0427](example_0427/README.md) | SHTC3 Breakout Bottom Jig · fc42ea | sparkfun | 1 | 1 |
 | [example_0428](example_0428/README.md) | SHTC3 Breakout Bottom Jig · fc42ea | sparkfun | 1 | 1 |
+| [example_0429](example_0429/README.md) | reCamera S401 GC2053 · 5abe94 | seeed_studio | 2 | 2 |
+| [example_0431](example_0431/README.md) | USB-C Power Delivery Adapter · 34464a | antmicro | 1 | 1 |
+| [example_0437](example_0437/README.md) | usb-sniffer-lite · b40781 | ataradov | 1 | 1 |
+| [example_0440](example_0440/README.md) | mini-motor-controller · 8e0110 | jana_marie | 1 | 1 |
+| [example_0443](example_0443/README.md) | CO2-Ampel-Pro_v12 · b15559 | watterott | 1 | 1 |
+| [example_0444](example_0444/README.md) | CANdiy-FD-Shield_v11 · 809c12 | watterott | 1 | 1 |
+| [example_0445](example_0445/README.md) | CP2102N-Breakout_v10 · dc450d | watterott | 1 | 1 |
+| [example_0446](example_0446/README.md) | ESP-WROOM02-Breakout_v10 · 550245 | watterott | 1 | 1 |
+| [example_0447](example_0447/README.md) | HDMI-Display_v11 · dce910 | watterott | 1 | 1 |
+| [example_0448](example_0448/README.md) | RedFly-Shield_v11 · db3c16 | watterott | 1 | 1 |
 <!-- block-examples:end -->

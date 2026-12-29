@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_audio_speaker/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 12](../../../../parts/functional_block_audio_speaker/example/README.md)
+## [Examples · 13](../../../../parts/functional_block_audio_speaker/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_audio_speaker/example/example_0001/README.md) · Monochron Ratt · B19
 - [example_0002](../../../../parts/functional_block_audio_speaker/example/example_0002/README.md) · Adafruit Py Portal Titano · B33

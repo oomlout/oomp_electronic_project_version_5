@@ -116,12 +116,20 @@ def plot(pcb, missing, temp):
     # Some KiCad 5 designs preserve the older SilkS/CrtYd suffixes and
     # custom copper names. Only accept files inside the temporary directory.
     drawings = {}
+    # KiCad names SVGs after the user-defined layer label when present.
+    # Accept only simple labels read from the board's layer table.
+    with local.open('r',encoding='utf-8-sig') as handle:
+        head=handle.read(65536)
+    table=re.search(r'\(layers\s+((?:\s*\(\s*\d+\s+[^()]*\))+)\s*\)',head)
+    labels=dict(re.findall(r'\(\s*\d+\s+"([^"]+)"\s+\w+\s+"([\w .+-]+)"\s*\)',table[1])) if table else {}
     for name in missing:
         aliases = [name, name.replace(".Silkscreen",".SilkS"), name.replace(".CrtYd",".Courtyard")]
         aliases.extend({"F.Cu":["Top"],"B.Cu":["Bottom"]}.get(name,[]))
+        if name in labels:aliases.append(labels[name])
         for label in aliases:
             path = temp/("working-"+label.replace(".","_")+".svg")
             if path.is_file():
+                if path in drawings.values():raise ValueError('Ambiguous layer export '+name)
                 drawings[name] = path
                 break
         else:

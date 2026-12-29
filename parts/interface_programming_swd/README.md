@@ -5,9 +5,9 @@
 
 A debug clock and bidirectional data line connect to the target.
 
-**157 distinct boards** · interface_programming_swd · [Data](working.yaml) · [AI notes](README_AI.md)
+**163 distinct boards** · interface_programming_swd · [Data](working.yaml) · [AI notes](README_AI.md)
 
-## [Browse all 157 examples](example/README.md)
+## [Browse all 163 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|

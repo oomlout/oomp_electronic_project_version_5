@@ -5,7 +5,7 @@
 
 The MOSFET circuit connects signals that use different logic voltages.
 
-**6 designs** · 6 uses · [Browse numbered examples](example/README.md)
+**10 designs** · 12 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 
@@ -24,7 +24,7 @@ The MOSFET circuit connects signals that use different logic voltages.
 - [example_0004](example/example_0004/README.md) · Red Board Edge · B45
 - [example_0005](example/example_0005/README.md) · Spark Fun Red Stick · B3
 
-[All 6 examples](example/README.md)
+[All 10 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [sensor](../functional_block_sensor/README.md) / [optical](../functional_block_sensor_optical/README.md)
 
-**4 designs** · 4 uses · [Browse numbered examples](example/README.md)
+**5 designs** · 5 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 
@@ -20,6 +20,7 @@
 - [As7341](../functional_block_sensor_optical_as7341/README.md)
 - [As7343](../functional_block_sensor_optical_as7343/README.md)
 - [Bh1750](../functional_block_sensor_optical_bh1750/README.md)
+- [Encoder](../functional_block_sensor_optical_encoder/README.md)
 - [Ga1a1s202wp](../functional_block_sensor_optical_ga1a1s202wp/README.md)
 - [Infrared](../functional_block_sensor_optical_infrared/README.md)
 - [Infrared receiver](../functional_block_sensor_optical_infrared_receiver/README.md)
@@ -80,6 +81,7 @@
 - [example_0002](example/example_0002/README.md) · Spark Fun APDS 9960 RGB and Gesture Sensor · B12
 - [example_0003](example/example_0003/README.md) · Spark Fun APDS 9960 RGB and Gesture Sensor 2 · B12
 - [example_0004](example/example_0004/README.md) · Digital Sandbox · B13
+- [example_0008](example/example_0008/README.md) · CO2-Ampel-Pro_v12 · B9
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

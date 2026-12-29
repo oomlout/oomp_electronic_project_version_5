@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Load switch examples
 
-[Parent function](../README.md) · 31 distinct designs · 32 occurrences
+[Parent function](../README.md) · 36 distinct designs · 38 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -36,4 +36,9 @@
 | [example_0029](example_0029/README.md) | ADXL362 Wake On Shake · fd0a22 | sparkfun | 1 | 1 |
 | [example_0030](example_0030/README.md) | Gator Particle · fef171 | sparkfun | 1 | 1 |
 | [example_0031](example_0031/README.md) | Base Block · ff5855 | sparkfun | 1 | 1 |
+| [example_0032](example_0032/README.md) | reCamera B101 v1.2 · 4ee5db | seeed_studio | 1 | 1 |
+| [example_0034](example_0034/README.md) | reCamera S401 GC2053 · 5abe94 | seeed_studio | 2 | 2 |
+| [example_0036](example_0036/README.md) | reCamera S401 GC2053 · 5abe94 | seeed_studio | 1 | 1 |
+| [example_0037](example_0037/README.md) | reCamera S401 GC2053 · 5abe94 | seeed_studio | 1 | 1 |
+| [example_0038](example_0038/README.md) | USB-C Power Delivery Adapter · 34464a | antmicro | 1 | 1 |
 <!-- block-examples:end -->

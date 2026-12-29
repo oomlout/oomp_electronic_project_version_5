@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [switch](../functional_block_input_switch/README.md)
 
-**750 designs** · 861 uses · [Browse numbered examples](example/README.md)
+**755 designs** · 866 uses · [Browse numbered examples](example/README.md)
 
 [<img width="500" src="example/example_0735/circuit.svg" alt="Circuit from example_0735">](example/example_0735/README.md)
 
@@ -20,7 +20,7 @@
 - [example_0004](example/example_0004/README.md) · pmod qspi psram · B5
 - [example_0005](example/example_0005/README.md) · pmod qspi psram · B6
 
-[All 750 examples](example/README.md)
+[All 755 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

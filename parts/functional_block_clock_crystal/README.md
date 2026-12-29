@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [clock](../functional_block_clock/README.md) / [crystal](../functional_block_clock_crystal/README.md)
 
-**199 designs** · 220 uses · [Browse numbered examples](example/README.md)
+**200 designs** · 221 uses · [Browse numbered examples](example/README.md)
 
 [<img width="500" src="example/example_0114/circuit.svg" alt="Circuit from example_0114">](example/example_0114/README.md)
 
@@ -19,7 +19,7 @@
 - [example_0004](example/example_0004/README.md) · Adafruit Feather RP2040 Scorpio · B22
 - [example_0005](example/example_0005/README.md) · USB Boarduino 2.0 · B2
 
-[All 199 examples](example/README.md)
+[All 200 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

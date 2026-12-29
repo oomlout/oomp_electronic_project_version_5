@@ -1,0 +1,46 @@
+title: XG_Station_Power
+family: power_distribution
+pattern:
+- board_pattern
+- power
+- distribution
+note: The slot adapter routes the power rail separately from an illuminated switch.
+check: The button operates the control line. It does not directly interrupt the 20 V rail.
+nodes:
+- - connector/power
+  - Slot power connection
+  - - J1
+    - J2
+    - J3
+  - The slot and two-pin connector share +20V and ground. J3 only shows ground.
+- - input/switch
+  - Illuminated power switch
+  - - SW1
+    - R1
+    - R2
+    - R3
+    - R4
+    - C1
+  - SW1 connects the switch and LED paths to ground.
+edges:
+- - 0
+  - 1
+  - Control
+  - /PWR_SW
+  - /PWR_LED
+  - +3V3
+nested:
+  B2:
+  - module: filter
+    label: Switch line
+    refs:
+    - R2
+    - R3
+    - R4
+    - C1
+    note: R3 and C1 form the pull-up and filter between two zero-ohm links.
+  - module: indicator
+    label: Lamp resistor
+    refs:
+    - R1
+    note: R1 connects PWR_LED to SW1.

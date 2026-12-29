@@ -4,7 +4,7 @@
 [board_pattern](../README.md) / [adapter](README.md)
 
 <!-- square:start -->
-[133 boards in this branch](../../../parts/board_pattern_adapter/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_adapter/README_AI.md)
+[144 boards in this branch](../../../parts/board_pattern_adapter/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_adapter/README_AI.md)
 
 [<img src="../../../parts/board_pattern_adapter/pattern.svg" width="390" alt="Adapter observed module frequencies">](../../../parts/board_pattern_adapter/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_sparkfun_blocks_template_block_template_current/oomp_normalized/presentation/module_square.svg" width="390" alt="049b61 board example">](../../../parts/board_pattern_adapter/example/example_0001/README.md)
 
@@ -12,20 +12,20 @@
 
 ## More specific patterns
 
-- [Carrier](carrier/README.md) · 15
+- [Carrier](carrier/README.md) · 18
 - [Debug](debug/README.md) · 2
-- [Display](display/README.md) · 3
+- [Display](display/README.md) · 5
 - [Flex](flex/README.md) · 1
-- [Floppy](floppy/README.md) · 1
-- [I²C](i2c/README.md) · 15
+- [Floppy](floppy/README.md) · 2
+- [I²C](i2c/README.md) · 16
 - [ISP](isp/README.md) · 2
 - [JST](jst/README.md) · 1
 - [Rfid](rfid/README.md) · 1
 - [Sd](sd/README.md) · 3
 - [Serial](serial/README.md) · 1
-- [Terminal](terminal/README.md) · 2
+- [Terminal](terminal/README.md) · 4
 - [Textile](textile/README.md) · 1
-- [USB](usb/README.md) · 9
+- [USB](usb/README.md) · 11
 - [Video](video/README.md) · 1
 
 ## What the boards share

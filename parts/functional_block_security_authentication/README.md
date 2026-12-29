@@ -3,7 +3,9 @@
 
 [functional_block](../functional_block/README.md) / [security](../functional_block_security/README.md) / [authentication](../functional_block_security_authentication/README.md)
 
-**9 designs** · 10 uses · [Browse numbered examples](example/README.md)
+**10 designs** · 11 uses · [Browse numbered examples](example/README.md)
+
+[<img width="500" src="example/example_0010/circuit.svg" alt="Circuit from example_0010">](example/example_0010/README.md)
 
 ## More specific functions
 
@@ -19,7 +21,7 @@
 - [example_0004](example/example_0004/README.md) · Metro M4 Express Air Lift · B60
 - [example_0005](example/example_0005/README.md) · cryptocape · B39
 
-[All 9 examples](example/README.md)
+[All 10 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

@@ -1,0 +1,613 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: aptimex
+taxonomy_5: free_ms
+project_github_user: aptimex
+project_github_repository: FreeMS
+project_github_url: https://github.com/Aptimex/FreeMS
+project_git_url: https://github.com/Aptimex/FreeMS.git
+project_git_ref: 69346418e1ba09387d687231f7809b12851eacf6
+project_sparse_checkout: true
+project_version: current
+project_file_folder: PCB
+project_file_basename: ESP32-D1-SPIx4
+project_file_path: PCB/ESP32-D1-SPIx4
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: esp32_d1_spix4
+taxonomy_7: current
+project_board: esp32_d1_spix4
+project_board_name: ESP32-D1-SPIx4
+project_board_url: https://github.com/Aptimex/FreeMS/blob/69346418e1ba09387d687231f7809b12851eacf6/PCB/ESP32-D1-SPIx4.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - upstream/1-README.md
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: afef80371525
+  linked_cad: true
+  batch: 4
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9099751918f5d436d1ea777b84524ea1dde078db18a00255806921f5ce4325bb
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9bc644c1c157e077613d4a6ed43f0405fa8148c17726c95af377a92de288a437
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J4
+    value: Conn_01x06
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: R4
+    value: R
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x06
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: R1
+    value: R
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x06
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: J2
+    value: Conn_01x06
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: U1
+    value: esp32-wemos-d1-mini
+    footprint: esp32-wemos-d1-mini:esp32-wemos-d1-mini
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: R
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: R
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 33.02
+  height: 35.56
+  thickness: 1.6
+  origin:
+  - 109.22
+  - 55.88
+  outline:
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 26.035
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 1.27
+    - - 0.0043
+      - 1.1651
+    - - 0.0173
+      - 1.061
+    - - 0.0389
+      - 0.9582
+    - - 0.0688
+      - 0.8576
+    - - 0.107
+      - 0.7598
+    - - 0.1531
+      - 0.6655
+    - - 0.2068
+      - 0.5754
+    - - 0.2678
+      - 0.4899
+    - - 0.3356
+      - 0.4099
+    - - 0.4099
+      - 0.3356
+    - - 0.4899
+      - 0.2678
+    - - 0.5754
+      - 0.2068
+    - - 0.6655
+      - 0.1531
+    - - 0.7598
+      - 0.107
+    - - 0.8576
+      - 0.0688
+    - - 0.9582
+      - 0.0389
+    - - 1.061
+      - 0.0173
+    - - 1.1651
+      - 0.0043
+    - - 1.27
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 1.27
+      - 0.0
+    - - 31.75
+      - 0.0
+  - - - 1.27
+      - 27.305
+    - - 1.27
+      - 27.305
+    - - 1.1652
+      - 27.3007
+    - - 1.061
+      - 27.2877
+    - - 0.9583
+      - 27.2661
+    - - 0.8577
+      - 27.2362
+    - - 0.7599
+      - 27.198
+    - - 0.6656
+      - 27.1519
+    - - 0.5754
+      - 27.0982
+    - - 0.49
+      - 27.0372
+    - - 0.4099
+      - 26.9694
+    - - 0.3356
+      - 26.8952
+    - - 0.2678
+      - 26.8151
+    - - 0.2068
+      - 26.7296
+    - - 0.1531
+      - 26.6395
+    - - 0.107
+      - 26.5451
+    - - 0.0688
+      - 26.4474
+    - - 0.0389
+      - 26.3468
+    - - 0.0173
+      - 26.244
+    - - 0.0043
+      - 26.1399
+    - - 0.0
+      - 26.035
+    - - 0.0
+      - 26.035
+  - - - 6.35
+      - 27.305
+    - - 1.27
+      - 27.305
+  - - - 6.35
+      - 27.305
+    - - 6.35
+      - 27.305
+    - - 6.4549
+      - 27.3093
+    - - 6.5591
+      - 27.3223
+    - - 6.6618
+      - 27.3438
+    - - 6.7624
+      - 27.3738
+    - - 6.8602
+      - 27.4119
+    - - 6.9545
+      - 27.458
+    - - 7.0447
+      - 27.5118
+    - - 7.1301
+      - 27.5728
+    - - 7.2102
+      - 27.6406
+    - - 7.2844
+      - 27.7148
+    - - 7.3522
+      - 27.7949
+    - - 7.4132
+      - 27.8803
+    - - 7.467
+      - 27.9705
+    - - 7.5131
+      - 28.0648
+    - - 7.5512
+      - 28.1626
+    - - 7.5812
+      - 28.2632
+    - - 7.6027
+      - 28.3659
+    - - 7.6157
+      - 28.4701
+    - - 7.62
+      - 28.575
+    - - 7.62
+      - 28.575
+  - - - 7.62
+      - 34.29
+    - - 7.62
+      - 28.575
+  - - - 8.89
+      - 35.56
+    - - 8.89
+      - 35.56
+    - - 8.7851
+      - 35.5557
+    - - 8.681
+      - 35.5427
+    - - 8.5782
+      - 35.5211
+    - - 8.4776
+      - 35.4912
+    - - 8.3798
+      - 35.453
+    - - 8.2855
+      - 35.4069
+    - - 8.1954
+      - 35.3532
+    - - 8.1099
+      - 35.2922
+    - - 8.0299
+      - 35.2244
+    - - 7.9556
+      - 35.1501
+    - - 7.8878
+      - 35.0701
+    - - 7.8268
+      - 34.9846
+    - - 7.7731
+      - 34.8945
+    - - 7.727
+      - 34.8002
+    - - 7.6888
+      - 34.7024
+    - - 7.6589
+      - 34.6018
+    - - 7.6373
+      - 34.499
+    - - 7.6243
+      - 34.3949
+    - - 7.62
+      - 34.29
+    - - 7.62
+      - 34.29
+  - - - 31.75
+      - 0.0
+    - - 31.75
+      - 0.0
+    - - 31.8549
+      - 0.0043
+    - - 31.959
+      - 0.0173
+    - - 32.0618
+      - 0.0389
+    - - 32.1624
+      - 0.0688
+    - - 32.2602
+      - 0.107
+    - - 32.3545
+      - 0.1531
+    - - 32.4446
+      - 0.2068
+    - - 32.5301
+      - 0.2678
+    - - 32.6101
+      - 0.3356
+    - - 32.6844
+      - 0.4099
+    - - 32.7522
+      - 0.4899
+    - - 32.8132
+      - 0.5754
+    - - 32.8669
+      - 0.6655
+    - - 32.913
+      - 0.7598
+    - - 32.9512
+      - 0.8576
+    - - 32.9811
+      - 0.9582
+    - - 33.0027
+      - 1.061
+    - - 33.0157
+      - 1.1651
+    - - 33.02
+      - 1.27
+    - - 33.02
+      - 1.27
+  - - - 31.75
+      - 35.56
+    - - 8.89
+      - 35.56
+  - - - 33.02
+      - 1.27
+    - - 33.02
+      - 34.29
+  - - - 33.02
+      - 34.29
+    - - 33.02
+      - 34.29
+    - - 33.0157
+      - 34.3949
+    - - 33.0027
+      - 34.499
+    - - 32.9811
+      - 34.6018
+    - - 32.9512
+      - 34.7024
+    - - 32.913
+      - 34.8002
+    - - 32.8669
+      - 34.8945
+    - - 32.8132
+      - 34.9846
+    - - 32.7522
+      - 35.0701
+    - - 32.6844
+      - 35.1501
+    - - 32.6101
+      - 35.2244
+    - - 32.5301
+      - 35.2922
+    - - 32.4446
+      - 35.3532
+    - - 32.3545
+      - 35.4069
+    - - 32.2602
+      - 35.453
+    - - 32.1624
+      - 35.4912
+    - - 32.0618
+      - 35.5211
+    - - 31.959
+      - 35.5427
+    - - 31.8549
+      - 35.5557
+    - - 31.75
+      - 35.56
+    - - 31.75
+      - 35.56
+  holes: []
+  pins:
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.86
+    y: 2.62
+  - reference: J4
+    pin: '2'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 5.16
+  - reference: J4
+    pin: '3'
+    name: Net-(J4-Pin_3)
+    net: Net-(J4-Pin_3)
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 7.7
+  - reference: J4
+    pin: '4'
+    name: Net-(J1-Pin_4)
+    net: Net-(J1-Pin_4)
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 10.24
+  - reference: J4
+    pin: '5'
+    name: Net-(J1-Pin_5)
+    net: Net-(J1-Pin_5)
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 12.78
+  - reference: J4
+    pin: '6'
+    name: Net-(J1-Pin_6)
+    net: Net-(J1-Pin_6)
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 15.32
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.86
+    y: 33.02
+  - reference: J3
+    pin: '2'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 30.48
+  - reference: J3
+    pin: '3'
+    name: Net-(J3-Pin_3)
+    net: Net-(J3-Pin_3)
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 27.94
+  - reference: J3
+    pin: '4'
+    name: Net-(J1-Pin_4)
+    net: Net-(J1-Pin_4)
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 25.4
+  - reference: J3
+    pin: '5'
+    name: Net-(J1-Pin_5)
+    net: Net-(J1-Pin_5)
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 22.86
+  - reference: J3
+    pin: '6'
+    name: Net-(J1-Pin_6)
+    net: Net-(J1-Pin_6)
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 20.32
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.16
+    y: 2.54
+  - reference: J1
+    pin: '2'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 5.08
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pin_3)
+    net: Net-(J1-Pin_3)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 7.62
+  - reference: J1
+    pin: '4'
+    name: Net-(J1-Pin_4)
+    net: Net-(J1-Pin_4)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 10.16
+  - reference: J1
+    pin: '5'
+    name: Net-(J1-Pin_5)
+    net: Net-(J1-Pin_5)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 12.7
+  - reference: J1
+    pin: '6'
+    name: Net-(J1-Pin_6)
+    net: Net-(J1-Pin_6)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 15.24
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.16
+    y: 33.02
+  - reference: J2
+    pin: '2'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 30.48
+  - reference: J2
+    pin: '3'
+    name: Net-(J2-Pin_3)
+    net: Net-(J2-Pin_3)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 27.94
+  - reference: J2
+    pin: '4'
+    name: Net-(J1-Pin_4)
+    net: Net-(J1-Pin_4)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 25.4
+  - reference: J2
+    pin: '5'
+    name: Net-(J1-Pin_5)
+    net: Net-(J1-Pin_5)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 22.86
+  - reference: J2
+    pin: '6'
+    name: Net-(J1-Pin_6)
+    net: Net-(J1-Pin_6)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 20.32
+# END generated CAD

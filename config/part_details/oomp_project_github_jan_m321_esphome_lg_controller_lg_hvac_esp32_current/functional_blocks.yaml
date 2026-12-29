@@ -1,0 +1,75 @@
+title: lg_hvac_esp32
+family: interface_bus_adapter
+pattern:
+- board_pattern
+- interface
+- bus_adapter
+note: A LIN interface and regulator provide a serial connection to an external controller.
+check: The 12-contact J3 footprint has no named connected pads in the source PCB. Review module fit and supply polarity
+  against the original assembly.
+nodes:
+- - communication/lin
+  - TJA1027 LIN transceiver
+  - - U2
+    - R4
+    - C5
+    - R5
+    - D2
+  - U2 links TXD and RXD to LINBUS. R4 pulls RXD up to 3.3 V.
+- - connector/jst
+  - Three-way HVAC port
+  - - J1
+    - D1
+  - J1 carries the LIN signal, input supply and return. D1 is in series with the +12V rail.
+- - power_supply/converter/buck
+  - TPS82130 converter
+  - - U1
+    - C1
+    - C2
+    - C3
+    - R1
+    - R2
+    - R3
+  - The converter feeds +3V3 from +12V. R3 pulls the PG output high.
+- - connector/uart/header
+  - Feather serial interface
+  - - J2
+  - The populated signal nets are RXD, TXD, supply and return.
+- - connector/header
+  - Unused socket
+  - - J3
+  - The 12 contacts on J3 are unconnected in the schematic. None has a named PCB signal.
+edges:
+- - 0
+  - 1
+  - LIN
+  - LINBUS
+- - 1
+  - 2
+  - Input
+  - +12V
+- - 2
+  - 3
+  - Logic
+  - +3V3
+- - 0
+  - 3
+  - Serial
+  - TXD
+  - RXD
+nested:
+  B1:
+  - module: bias
+    label: LIN bias
+    refs:
+    - D2
+    - R5
+    - C5
+    note: D2 and R5 connect the bus to the supply. C5 shunts LINBUS to ground.
+  B3:
+  - module: feedback
+    label: Feedback network
+    refs:
+    - R1
+    - R2
+    note: The resistor divider feeds FB.

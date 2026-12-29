@@ -5,7 +5,7 @@
 
 [Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
 
-**8 designs** · 8 uses · [Browse numbered examples](example/README.md)
+**9 designs** · 9 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 
@@ -20,7 +20,7 @@
 - [example_0004](example/example_0004/README.md) · Spark Fun Micro Mod Function ADIN1110 · B52
 - [example_0005](example/example_0005/README.md) · Micro Mod Processor Board n RF52840 · B10
 
-[All 8 examples](example/README.md)
+[All 9 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

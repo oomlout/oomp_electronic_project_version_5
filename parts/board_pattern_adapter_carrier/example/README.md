@@ -20,4 +20,7 @@
 | [example_0013](example_0013/README.md) | Micro Mod ATP Carrier Board · b48389 | sparkfun | complete |
 | [example_0014](example_0014/README.md) | F9 P Carrier Board · c66d18 | sparkfun | partial |
 | [example_0015](example_0015/README.md) | Machine Learning MM Carrier · c7b93c | sparkfun | complete |
+| [example_0017](example_0017/README.md) | reCamera B101 v1.2 · 4ee5db | seeed | proposed |
+| [example_0019](example_0019/README.md) | ESP32-D1-SPIx4 · d4df8b | aptimex | proposed |
+| [example_0020](example_0020/README.md) | ae-rp2040_to_pico_a · d583d4 | kenyahiro | proposed |
 <!-- pattern-examples:end -->

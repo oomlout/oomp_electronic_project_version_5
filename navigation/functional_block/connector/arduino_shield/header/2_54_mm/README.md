@@ -5,9 +5,9 @@
 
 ## Matching connectors
 
-77 connector references on 77 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
+78 connector references on 78 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
 
 | Group | Boards | Connectors |
 |---|---:|---:|
-| [Multi bank](multi_bank/README.md) | 77 | 77 |
+| [Multi bank](multi_bank/README.md) | 78 | 78 |
 <!-- block-examples:end -->

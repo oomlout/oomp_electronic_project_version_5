@@ -5,11 +5,11 @@
 
 Pull-ups and address links affect how devices share an I²C bus.
 
-**558 distinct boards** · component_role_communication_i2c · [Data](../../../../parts/component_role_communication_i2c/working.yaml) · [AI notes](../../../../parts/component_role_communication_i2c/README_AI.md)
+**564 distinct boards** · component_role_communication_i2c · [Data](../../../../parts/component_role_communication_i2c/working.yaml) · [AI notes](../../../../parts/component_role_communication_i2c/README_AI.md)
 
 | Group | Boards | What to compare |
 |---|---:|---|
-| [I²C bus pull-up resistor](../../../../parts/component_role_communication_i2c_bus_pull_up_resistor/README.md) | 479 | Returns an open-drain bus line to its high state. |
+| [I²C bus pull-up resistor](../../../../parts/component_role_communication_i2c_bus_pull_up_resistor/README.md) | 485 | Returns an open-drain bus line to its high state. |
 | [Address strap](../../../../parts/component_role_communication_i2c_address_strap/README.md) | 160 | Selects a hardware bus address. |
 
 One board can appear in several groups.

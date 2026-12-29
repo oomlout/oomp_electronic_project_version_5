@@ -1,0 +1,93 @@
+id: oomp_project_github_byrantech_laptop_protector_current
+title: protector
+manufacturer: byrantech
+revision: current
+function:
+- other
+function_source: inferred
+complexity: simple
+interface: []
+form_factor: []
+block_part_id:
+- functional_block_connector_power
+- functional_block_power_supply_protection
+functional_blocks: available
+width: 32.2
+height: 15.36
+components: 6
+pins: 0
+layers: 2
+tracks: 37
+vias: 97
+sheet_count: 1
+net_count: 9
+plots:
+- F.Cu
+- B.Cu
+- F.Paste
+- B.Silkscreen
+- F.Silkscreen
+- B.Mask
+- F.Mask
+- Edge.Cuts
+- B.CrtYd
+- F.CrtYd
+- B.Fab
+- F.Fab
+schematic_scope: project
+source_hashes_match: true
+source_files: 6
+pcb_hashes_agree: true
+interface_nets: {}
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_byrantech_laptop_protector_current/working.yaml
+    - config/part_details/oomp_project_github_byrantech_laptop_protector_current/original/source_manifest.yaml
+    - parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_byrantech_laptop_protector_current/working.yaml
+    - parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Inspect both faces for edge contacts and custom connectors.
+  explanation:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
+  illustrations:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/presentation/previews/board.webp
+    - parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Assess pad and net evidence for an identification guide after the pilot.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  sheet_annotations: pending
+  outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role: []
+board_pattern:
+- board_pattern_power_battery

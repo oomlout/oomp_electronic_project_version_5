@@ -5,13 +5,13 @@
 
 Provides local charge at the supply input.
 
-**585 distinct boards** · component_role_power_supply_input_bypass_capacitor · [Data](working.yaml) · [AI notes](README_AI.md)
+**590 distinct boards** · component_role_power_supply_input_bypass_capacitor · [Data](working.yaml) · [AI notes](README_AI.md)
 
 [![Input bypass capacitor](summary.svg)](summary.svg)
 
 Confirm the input rail, return, placement and circuit context. Exclude a remote capacitor that merely shares the rail.
 
-## [Browse all 585 examples](example/README.md)
+## [Browse all 590 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|

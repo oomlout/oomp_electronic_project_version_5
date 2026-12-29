@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Boot examples
 
-[Parent function](../README.md) · 28 distinct designs · 32 occurrences
+[Parent function](../README.md) · 31 distinct designs · 35 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -33,4 +33,7 @@
 | [example_0026](example_0026/README.md) | ESP32 Lo Ra 1 Channel Gateway · 7c83a9 | sparkfun | 1 | 1 |
 | [example_0027](example_0027/README.md) | Spark Fun Micro Mod Input and Display Carrier · eaa3a9 | sparkfun | 1 | 1 |
 | [example_0028](example_0028/README.md) | sparkfun photon redboard · fe0019 | sparkfun | 1 | 1 |
+| [example_0029](example_0029/README.md) | rp2040_trackball_mouse · b6b4fd | h7ga40 | 1 | 1 |
+| [example_0031](example_0031/README.md) | goatgdo · 1e3066 | kaldek | 1 | 1 |
+| [example_0033](example_0033/README.md) | ESP-WROOM02-Breakout_v10 · 550245 | watterott | 1 | 1 |
 <!-- block-examples:end -->

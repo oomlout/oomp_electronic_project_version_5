@@ -1,0 +1,361 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: watterott
+taxonomy_5: red_fly_shield
+project_github_user: watterott
+project_github_repository: RedFly-Shield
+project_github_url: https://github.com/watterott/RedFly-Shield
+project_git_url: https://github.com/watterott/RedFly-Shield.git
+project_git_ref: 8780bdff55749634d0986f1b4b9a291d4b94ac51
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: RedFly-Shield_v11
+project_file_path: hardware/RedFly-Shield_v11
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: red_fly_shield
+taxonomy_7: current
+project_board: red_fly_shield
+project_board_name: RedFly-Shield_v11
+project_board_url: https://github.com/watterott/RedFly-Shield/blob/8780bdff55749634d0986f1b4b9a291d4b94ac51/hardware/RedFly-Shield_v11.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 8d90212f5841
+  linked_cad: true
+  batch: 24
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2ee22656d823bfa729576bb7733afde4da0c577878e37d07e0cd14a03d1d355e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a29d631f69c48ccfa2e540cd9f091934b3bac51ec11c5826cd9455fb975cfc9e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C8
+    value: 2uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0603_2_micro_farad
+  - reference: IC1
+    value: 74LVC244
+    footprint: working-import-fps:SO20W
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R0
+    value: 100k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R1
+    value: 100k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: GND0
+    value: ''
+    footprint: working-import-fps:SMD1,27-2,54
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: '220'
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_220_ohm
+    candidate: null
+  - reference: R5
+    value: 100k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: C7
+    value: 100nF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R9
+    value: '220'
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_220_ohm
+    candidate: null
+  - reference: R6
+    value: 1k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: A6
+    value: UNO
+    footprint: working-import-fps:DUEMILANOVE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: working-import-fps:153CLV-0505
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R10
+    value: 1k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R4
+    value: 100k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: UART_WIFI0
+    value: FTDI-3V3
+    footprint: working-import-fps:FTDI
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 100nF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C6
+    value: 100nF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C9
+    value: 2uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0603_2_micro_farad
+  - reference: R2
+    value: 100k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R3
+    value: 1k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: C3
+    value: 100nF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: RESET0
+    value: ''
+    footprint: working-import-fps:SMD1,27-2,54
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 1k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:153CLV-0505
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: TS1117-3.3V
+    footprint: working-import-fps:SOT223
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: WLAN0
+    value: ''
+    footprint: working-import-fps:CHIPLED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: WIFI0
+    value: RS9110-N-11-22
+    footprint: working-import-fps:RS9110-N-11-21
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 68.58
+  height: 53.34
+  thickness: 1.6
+  origin:
+  - 175.7045
+  - 121.8311
+  outline:
+  - - - 0.0
+      - 0.635
+    - - 0.0
+      - 52.705
+  - - - 0.0
+      - 52.705
+    - - 0.635
+      - 53.34
+  - - - 0.635
+      - 0.0
+    - - 0.0
+      - 0.635
+  - - - 0.635
+      - 53.34
+    - - 66.04
+      - 53.34
+  - - - 64.77
+      - 0.0
+    - - 0.635
+      - 0.0
+  - - - 66.04
+      - 1.27
+    - - 64.77
+      - 0.0
+  - - - 66.04
+      - 12.7
+    - - 66.04
+      - 1.27
+  - - - 66.04
+      - 50.8
+    - - 68.58
+      - 48.26
+  - - - 66.04
+      - 53.34
+    - - 66.04
+      - 50.8
+  - - - 68.58
+      - 15.24
+    - - 66.04
+      - 12.7
+  - - - 68.58
+      - 48.26
+    - - 68.58
+      - 15.24
+  holes:
+  - reference: A6
+    role: locating
+    x: 15.24
+    y: 2.54
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: A6
+    role: locating
+    x: 66.04
+    y: 17.78
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: A6
+    role: locating
+    x: 66.04
+    y: 45.72
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  pins:
+  - reference: X4
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 66.04
+    y: 48.26
+  - reference: X2
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 2.54
+    y: 2.54
+  - reference: X1
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 2.54
+    y: 50.8
+  - reference: X3
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 66.04
+    y: 15.24
+# END generated CAD

@@ -17,15 +17,23 @@ def log(message):
 
 
 def build(root, key, *, fetch=False, full=False, assets_only=False, cad_exports=False, force=False):
-    from action_run_normalized_eagle import run_action
-    from boards.population.working import populate
-    from boards.presentation.working import generate
-
     if not re.fullmatch(r"oomp_project_github_[a-z0-9_]+", key):
         raise ValueError("Use the complete project folder name")
     path = definition_path(root, key)
     if not path.is_file() or identifier(read(path)) != key:
         raise ValueError(f"Missing or inconsistent board definition: {path}")
+    options=dict(fetch=fetch,full=full,assets_only=assets_only,cad_exports=cad_exports,force=force)
+    if read(path).get('catalogue_expansion',{}).get('linked_cad'):
+        from boards.ingestion.expansion.live_validation import validation_cli
+        with validation_cli(read(path.parent/'original/source_manifest.yaml')):
+            return _build_project(root,key,path,**options)
+    return _build_project(root,key,path,**options)
+
+
+def _build_project(root,key,path,*,fetch,full,assets_only,cad_exports,force):
+    from action_run_normalized_eagle import run_action
+    from boards.population.working import populate
+    from boards.presentation.working import generate
     log(key)
     if fetch:
         from boards.definitions.download.working import fetch as acquire
@@ -38,6 +46,9 @@ def build(root, key, *, fetch=False, full=False, assets_only=False, cad_exports=
         for stage in (("full",) if full else ("convert", "match")):
             log("    Running " + stage)
             run_action(board, stage, force=force)
+    if not full and not assets_only and read(path).get("catalogue_expansion",{}).get("linked_cad"):
+        from boards.build.linked.working import generate as prepare
+        log("    Linked CAD and 2D viewers " + prepare(board,force=force))
     export_changed = False
     if cad_exports or full:
         from boards.cad.exports.working import export
@@ -50,7 +61,7 @@ def build(root, key, *, fetch=False, full=False, assets_only=False, cad_exports=
     # Keep them in place when refreshing match evidence on a local reference build.
     page = existing.read_text(encoding="utf8") if existing.is_file() else ""
     in_place = (not full and "## Component matching" in page
-                and "<!-- square:start -->" in page)
+                and ("<!-- square:start -->" in page or "<!-- catalogue-blocks:start -->" in page))
     if not in_place and ((not assets_only and not full) or export_changed):
         log("    Publishing board README and reference sheets")
         run_action(board, "readme")

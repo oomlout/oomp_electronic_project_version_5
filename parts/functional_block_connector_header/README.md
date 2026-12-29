@@ -7,7 +7,7 @@ A header exposes board signals on a row or grid of contacts. Compare the purpose
 
 [Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
 
-**3,055 designs** · 4,201 uses · [Browse numbered examples](example/README.md)
+**3,057 designs** · 4,204 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 
@@ -17,6 +17,7 @@ A header exposes board signals on a row or grid of contacts. Compare the purpose
 - [Beaglebone](../functional_block_connector_header_beaglebone/README.md)
 - [Breakout](../functional_block_connector_header_breakout/README.md)
 - [Control](../functional_block_connector_header_control/README.md)
+- [Data](../functional_block_connector_header_data/README.md)
 - [Dual six pin](../functional_block_connector_header_dual_six_pin/README.md)
 - [Edison](../functional_block_connector_header_edison/README.md)
 - [Encoder](../functional_block_connector_header_encoder/README.md)
@@ -42,6 +43,7 @@ A header exposes board signals on a row or grid of contacts. Compare the purpose
 - [Picowbell](../functional_block_connector_header_picowbell/README.md)
 - [Pixel](../functional_block_connector_header_pixel/README.md)
 - [Power](../functional_block_connector_header_power/README.md)
+- [Power data](../functional_block_connector_header_power_data/README.md)
 - [Power enable](../functional_block_connector_header_power_enable/README.md)
 - [Qt py](../functional_block_connector_header_qt_py/README.md)
 - [Raspberry pi](../functional_block_connector_header_raspberry_pi/README.md)
@@ -64,7 +66,7 @@ A header exposes board signals on a row or grid of contacts. Compare the purpose
 - [example_0004](example/example_0004/README.md) · Adafruit DVI Sock for Pico · B3
 - [example_0005](example/example_0005/README.md) · Adafruit DVI Sock for Pico · B4
 
-[All 3,055 examples](example/README.md)
+[All 3,057 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

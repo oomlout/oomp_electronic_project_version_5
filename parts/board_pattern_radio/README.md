@@ -4,7 +4,7 @@
 [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md)
 
 <!-- square:start -->
-[84 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/radio/README.md) · [AI notes](README_AI.md)
+[86 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/radio/README.md) · [AI notes](README_AI.md)
 
 [<img src="pattern.svg" width="390" alt="Radio observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_esp8266_wi_fi_shield_spark_fun_esp8266_wi_fi_shield_current/oomp_normalized/presentation/module_square.svg" width="390" alt="14ee5a board example">](example/example_0003/README.md)
 
@@ -18,11 +18,11 @@
 - [Cellular](../../navigation/board_pattern/radio/cellular/README.md) · 11
 - [Fm](../../navigation/board_pattern/radio/fm/README.md) · 5
 - [Fm transmitter](../../navigation/board_pattern/radio/fm_transmitter/README.md) · 1
-- [Lora](../../navigation/board_pattern/radio/lora/README.md) · 7
+- [Lora](../../navigation/board_pattern/radio/lora/README.md) · 8
 - [Nfc](../../navigation/board_pattern/radio/nfc/README.md) · 2
 - [Rfid reader](../../navigation/board_pattern/radio/rfid_reader/README.md) · 3
 - [Satellite](../../navigation/board_pattern/radio/satellite/README.md) · 2
-- [Wifi](../../navigation/board_pattern/radio/wifi/README.md) · 8
+- [Wifi](../../navigation/board_pattern/radio/wifi/README.md) · 9
 - [Xbee](../../navigation/board_pattern/radio/xbee/README.md) · 9
 
 ## What the boards share

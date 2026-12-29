@@ -7,12 +7,12 @@
 
 ## Connector groups
 
-603 connector references on 543 boards. [Classification guide](../../../../../boards/functional_blocks/connectors/README.md)
+610 connector references on 549 boards. [Classification guide](../../../../../boards/functional_blocks/connectors/README.md)
 
 | Group | Boards | Connectors |
 |---|---:|---:|
 | [1.27 mm](1_27_mm/README.md) | 1 | 1 |
-| [2.54 mm](2_54_mm/README.md) | 523 | 577 |
+| [2.54 mm](2_54_mm/README.md) | 529 | 584 |
 
 ### Examples at this level
 
@@ -44,9 +44,12 @@
 | 58 | Unknown | [I²C](README.md) | [Qwiic Shield for Teensy Extended · c601ee · B5 · J1](../../../../../parts/oomp_project_github_sparkfun_qwiic_shield_for_teensy_extended_qwiic_shield_for_teensy_extended_current/README.md#inside-the-board) | TEENSY_EXTENDED_NO_SILK | [example_0001](../../../../../parts/functional_block_connector_header_teensy/example/example_0001/README.md) |
 | 82 | Unknown | [I²C](README.md) | [Adafruit Charlie Plex Bonnet · 457be5 · B5 · RPI1](../../../../../parts/oomp_project_github_adafruit_adafruit_charlie_plex_bonnet_pcbs_adafruit_charlie_plex_bonnet_current/README.md#inside-the-board) | PI_BONNET_THMSMT | [example_0005](../../../../../parts/functional_block_connector_header_raspberry_pi/example/example_0005/README.md) |
 
-## [Examples · 3](../../../../../parts/functional_block_connector_i2c_header/example/README.md)
+## [Examples · 8](../../../../../parts/functional_block_connector_i2c_header/example/README.md)
 
 - [example_0001](../../../../../parts/functional_block_connector_i2c_header/example/example_0001/README.md) · sparkfun battery babysitter · B12
 - [example_0002](../../../../../parts/functional_block_connector_i2c_header/example/example_0002/README.md) · RFD77402 To F Sensor · B3
 - [example_0003](../../../../../parts/functional_block_connector_i2c_header/example/example_0003/README.md) · SparkFun Si7021 Breakout · B1
+- [example_0004](../../../../../parts/functional_block_connector_i2c_header/example/example_0004/README.md) · PiicoDev MMC5603 · B3
+- [example_0010](../../../../../parts/functional_block_connector_i2c_header/example/example_0010/README.md) · PiOled · B2
+- [example_0012](../../../../../parts/functional_block_connector_i2c_header/example/example_0012/README.md) · sensor2 · B2
 <!-- block-examples:end -->

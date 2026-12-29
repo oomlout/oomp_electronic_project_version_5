@@ -1,0 +1,1006 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: watterott
+taxonomy_5: hdmi_adapter
+project_github_user: watterott
+project_github_repository: HDMI-Adapter
+project_github_url: https://github.com/watterott/HDMI-Adapter
+project_git_url: https://github.com/watterott/HDMI-Adapter.git
+project_git_ref: 716418adbbdae5ec985fe9fb4dd2db454d2c32d6
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: HDMI-Display_v11
+project_file_path: hardware/HDMI-Display_v11
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: hdmi_display
+taxonomy_7: current
+project_board: hdmi_display
+project_board_name: HDMI-Display_v11
+project_board_url: https://github.com/watterott/HDMI-Adapter/blob/716418adbbdae5ec985fe9fb4dd2db454d2c32d6/hardware/HDMI-Display_v11.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 2b2ed37f2e02
+  linked_cad: true
+  batch: 24
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4efa422f99b970adaacf85e712929dbb43f37d9717d81e30c31df7cc497f4436
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: fc5c9b47cf76a60b8dfd22627f4a55204ee89bf9d2c27b6c9b8609b55e4276d8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R26
+    value: 1k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: Q1
+    value: 16MHz
+    footprint: working-import-fps:CRYSTAL_32X13
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C20
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: RE2
+    value: NM
+    footprint: working-import-fps:C0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C11
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C15
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: USB0
+    value: USB-MICROB
+    footprint: working-import-fps:USB-MICROB-10103594
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R15
+    value: 10k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: RS4
+    value: '10'
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10_ohm
+    candidate: null
+  - reference: C6
+    value: 4u7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: C19
+    value: 4u7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: D6
+    value: DIODE-SOD106
+    footprint: working-import-fps:SOD106
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R25
+    value: 4k7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R22
+    value: 4k7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: IC4
+    value: ATMEGA32U4-MU
+    footprint: working-import-fps:QFN44
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '0'
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: LCD_BOT0
+    value: FPC40
+    footprint: working-import-fps:FPC40
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: HDMI0
+    value: HDMI-A
+    footprint: working-import-fps:HDMI_10029449
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R23
+    value: 4k7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R20
+    value: 4k7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: C23
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C16
+    value: tbd
+    footprint: working-import-fps:C0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R13
+    value: '22'
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_22_ohm
+    candidate: null
+  - reference: C24
+    value: 4u7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: D1
+    value: D_ESD5V3U2U-03F
+    footprint: working-import-fps:SOT723
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RS1
+    value: '15'
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_15_ohm
+    candidate: null
+  - reference: RS5
+    value: '10'
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10_ohm
+    candidate: null
+  - reference: C4
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R10
+    value: '22'
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_22_ohm
+    candidate: null
+  - reference: R21
+    value: 4k7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R12
+    value: 10k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: RPI0
+    value: MA08-2
+    footprint: working-import-fps:MA08-2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C8
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C12
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R5
+    value: 10k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: T6
+    value: BSS138PS
+    footprint: working-import-fps:SOT363
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C13
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R11
+    value: nc
+    footprint: working-import-fps:C0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LCD_TOP0
+    value: ER-TFT050-3
+    footprint: working-import-fps:FPC40
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R14
+    value: '22'
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_22_ohm
+    candidate: null
+  - reference: C17
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C22
+    value: 4u7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: SW1
+    value: SW-TACTILE-PTS840P
+    footprint: working-import-fps:PTS840P
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C9
+    value: 1u @ 40V
+    footprint: working-import-fps:C0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: GND0
+    value: PAD-1.27X2.54_NC
+    footprint: working-import-fps:PAD-1.27X2.54_NC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP_BOT0
+    value: FPC04
+    footprint: working-import-fps:FPC04
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C14
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: UNK5V0
+    value: PAD-1.27X2.54_NC
+    footprint: working-import-fps:PAD-1.27X2.54_NC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: green
+    footprint: working-import-fps:C0603_1
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: R24
+    value: 4k7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: RE1
+    value: 100k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: C7
+    value: 2u
+    footprint: working-import-fps:C0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_2_micro_farad
+  - reference: R6
+    value: 10k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R17
+    value: '0'
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: L1
+    value: 10u@500mA
+    footprint: working-import-fps:L_1212
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC5
+    value: LDO-TS1117CW-3V3
+    footprint: working-import-fps:SOT223
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R9
+    value: 1k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: IC1
+    value: TFP401A-PAD
+    footprint: working-import-fps:TQFP100-PAD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L3
+    value: BLM18PG221SH1D
+    footprint: working-import-fps:C0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R19
+    value: 4k7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: C10
+    value: 1u
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: T8
+    value: BSS138PS
+    footprint: working-import-fps:SOT363
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED2
+    value: red
+    footprint: working-import-fps:C0603_1
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: IC3
+    value: IS31BL3506A-TTLS2
+    footprint: working-import-fps:SOT23-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R16
+    value: tbd
+    footprint: working-import-fps:C0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: L4
+    value: BLM18PG221SH1D
+    footprint: working-import-fps:C0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: R18
+    value: 4k7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R7
+    value: 10k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: L2
+    value: ''
+    footprint: working-import-fps:C0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C21
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: 4u7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: T7
+    value: BSS138PS
+    footprint: working-import-fps:SOT363
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: ISP0
+    value: ISP
+    footprint: working-import-fps:ISP-2X3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: 10k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: RS3
+    value: '15'
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_15_ohm
+    candidate: null
+  - reference: C18
+    value: 4u7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: RS2
+    value: '15'
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_15_ohm
+    candidate: null
+  - reference: IC2
+    value: 24LC02B
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 52.0
+  height: 52.0
+  thickness: 1.6
+  origin:
+  - 183.9945
+  - 122.5011
+  outline:
+  - - - 0.0
+      - 2.0
+    - - 0.0
+      - 50.0
+  - - - 0.0
+      - 2.0
+    - - 0.0
+      - 2.0
+    - - 0.0068
+      - 1.8348
+    - - 0.0273
+      - 1.6708
+    - - 0.0612
+      - 1.509
+    - - 0.1084
+      - 1.3506
+    - - 0.1685
+      - 1.1966
+    - - 0.2411
+      - 1.0481
+    - - 0.3257
+      - 0.9061
+    - - 0.4217
+      - 0.7716
+    - - 0.5286
+      - 0.6454
+    - - 0.6454
+      - 0.5286
+    - - 0.7716
+      - 0.4217
+    - - 0.9061
+      - 0.3257
+    - - 1.0481
+      - 0.2411
+    - - 1.1966
+      - 0.1685
+    - - 1.3506
+      - 0.1084
+    - - 1.509
+      - 0.0612
+    - - 1.6708
+      - 0.0273
+    - - 1.8348
+      - 0.0068
+    - - 2.0
+      - 0.0
+    - - 2.0
+      - 0.0
+  - - - 2.0
+      - 52.0
+    - - 2.0
+      - 52.0
+    - - 1.8348
+      - 51.9932
+    - - 1.6708
+      - 51.9727
+    - - 1.509
+      - 51.9388
+    - - 1.3506
+      - 51.8916
+    - - 1.1966
+      - 51.8315
+    - - 1.0481
+      - 51.7589
+    - - 0.9061
+      - 51.6743
+    - - 0.7716
+      - 51.5783
+    - - 0.6454
+      - 51.4714
+    - - 0.5286
+      - 51.3546
+    - - 0.4217
+      - 51.2284
+    - - 0.3257
+      - 51.0939
+    - - 0.2411
+      - 50.9519
+    - - 0.1685
+      - 50.8034
+    - - 0.1084
+      - 50.6494
+    - - 0.0612
+      - 50.491
+    - - 0.0273
+      - 50.3292
+    - - 0.0068
+      - 50.1652
+    - - 0.0
+      - 50.0
+    - - 0.0
+      - 50.0
+  - - - 2.0
+      - 52.0
+    - - 50.0
+      - 52.0
+  - - - 50.0
+      - 0.0
+    - - 2.0
+      - 0.0
+  - - - 50.0
+      - 0.0
+    - - 50.0
+      - 0.0
+    - - 50.1652
+      - 0.0068
+    - - 50.3292
+      - 0.0273
+    - - 50.491
+      - 0.0612
+    - - 50.6494
+      - 0.1084
+    - - 50.8034
+      - 0.1685
+    - - 50.9519
+      - 0.2411
+    - - 51.0939
+      - 0.3257
+    - - 51.2284
+      - 0.4217
+    - - 51.3546
+      - 0.5286
+    - - 51.4714
+      - 0.6454
+    - - 51.5783
+      - 0.7716
+    - - 51.6743
+      - 0.9061
+    - - 51.7589
+      - 1.0481
+    - - 51.8315
+      - 1.1966
+    - - 51.8916
+      - 1.3506
+    - - 51.9388
+      - 1.509
+    - - 51.9727
+      - 1.6708
+    - - 51.9932
+      - 1.8348
+    - - 52.0
+      - 2.0
+    - - 52.0
+      - 2.0
+  - - - 52.0
+      - 50.0
+    - - 52.0
+      - 50.0
+    - - 51.9932
+      - 50.1652
+    - - 51.9727
+      - 50.3292
+    - - 51.9388
+      - 50.491
+    - - 51.8916
+      - 50.6494
+    - - 51.8315
+      - 50.8034
+    - - 51.7589
+      - 50.9519
+    - - 51.6743
+      - 51.0939
+    - - 51.5783
+      - 51.2284
+    - - 51.4714
+      - 51.3546
+    - - 51.3546
+      - 51.4714
+    - - 51.2284
+      - 51.5783
+    - - 51.0939
+      - 51.6743
+    - - 50.9519
+      - 51.7589
+    - - 50.8034
+      - 51.8315
+    - - 50.6494
+      - 51.8916
+    - - 50.491
+      - 51.9388
+    - - 50.3292
+      - 51.9727
+    - - 50.1652
+      - 51.9932
+    - - 50.0
+      - 52.0
+    - - 50.0
+      - 52.0
+  - - - 52.0
+      - 50.0
+    - - 52.0
+      - 2.0
+  holes:
+  - reference: USB0
+    role: locating
+    x: 46.5
+    y: 26.575
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: unplated
+  - reference: USB0
+    role: locating
+    x: 46.5
+    y: 31.425
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: unplated
+  - reference: USB0
+    role: locating
+    x: 49.53
+    y: 26.275
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: USB0
+    role: locating
+    x: 49.53
+    y: 31.725
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 3.5
+    y: 48.5
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 51.2
+    y: 43.5
+    drill_x: 0.7
+    drill_y: 0.7
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 51.2
+    y: 39.5
+    drill_x: 0.7
+    drill_y: 0.7
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 48.5
+    y: 48.5
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 3.5
+    y: 3.5
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 48.5
+    y: 23.0
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  pins:
+  - reference: USB0
+    pin: D+
+    name: USBD_P
+    net: USBD_P
+    description: PCB net, function unverified
+    side: front
+    x: 46.615
+    y: 29.0
+  - reference: USB0
+    pin: D-
+    name: USBD_N
+    net: USBD_N
+    description: PCB net, function unverified
+    side: front
+    x: 46.615
+    y: 29.65
+  - reference: USB0
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 46.615
+    y: 27.7
+  - reference: USB0
+    pin: ID
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 46.615
+    y: 28.35
+  - reference: USB0
+    pin: SHLD1
+    name: SHLD1
+    net: SHLD1
+    description: PCB net, function unverified
+    side: front
+    x: 49.75
+    y: 29.9625
+  - reference: USB0
+    pin: SHLD2
+    name: SHLD1
+    net: SHLD1
+    description: PCB net, function unverified
+    side: front
+    x: 49.75
+    y: 28.0375
+  - reference: USB0
+    pin: VBUS
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 46.615
+    y: 30.3
+  - reference: X1
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.8738
+    y: 50.095
+  - reference: X2
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.62
+    y: 4.375
+  - reference: X3
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 48.895
+    y: 16.44
+  - reference: X4
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 46.0375
+    y: 50.095
+# END generated CAD

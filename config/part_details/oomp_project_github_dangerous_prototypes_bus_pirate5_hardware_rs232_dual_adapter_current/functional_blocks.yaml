@@ -1,0 +1,98 @@
+title: Dual RS-232 adapter 1 REV0
+family: dual_rs232
+pattern:
+- board_pattern
+- interface
+- rs232
+note: U1 translates UART1 to the DTE connector and U2 translates UART0 to DCE. The schematic and PCB swap J2 and J4.
+  PCB references are shown here.
+check: The two connector UUIDs and footprint types establish the alias. Confirm serial levels before connecting hardware.
+nodes:
+- - connector/header/power_data
+  - UART headers
+  - J3 J4
+  - Ten pins per header carrying both UARTs and power
+- - communication/rs232/max3232
+  - DTE transceiver
+  - U1 C1 C2 C3 C4 C5
+  - MAX3232 on UART1
+- - communication/rs232/max3232
+  - DCE transceiver
+  - U2 C7 C6 C9 C8 C10
+  - MAX3232 on UART0
+- - connector/serial/de9
+  - DE9 plug
+  - J1
+  - COM1 with DTE signals
+- - connector/serial/de9
+  - DE9 socket
+  - J2
+  - COM2 with DCE signals
+- - indicator/status/power
+  - Power indicator
+  - D2 R2
+  - 2 kΩ resistor feeding D2 from VOUT
+nested:
+  B2:
+  - module: charge_pump
+    label: Flying capacitors
+    refs:
+    - C2
+    - C4
+    note: U1 C1 and C2 pairs.
+  - module: reservoir
+    label: Reservoirs
+    refs:
+    - C3
+    - C5
+    note: U1 VS+ and VS- rails.
+  B3:
+  - module: charge_pump
+    label: Flying capacitors
+    refs:
+    - C6
+    - C8
+    note: U2 C1 and C2 pairs.
+  - module: reservoir
+    label: Reservoirs
+    refs:
+    - C9
+    - C10
+    note: U2 VS+ and VS- rails.
+edges:
+- - 0
+  - 1
+  - UART1
+  - UART1TX
+  - UART1RX
+  - UART1CTS
+  - UART1RTS
+- - 0
+  - 2
+  - UART0
+  - UART0TX
+  - UART0RX
+  - UART0CTS
+  - UART0RTS
+- - 1
+  - 3
+  - DTE
+  - /DTE_TXD
+  - /DTE_RXD
+  - /DTE_CTS
+  - /DTE_RTS
+- - 2
+  - 4
+  - DCE
+  - /DCE_TXD
+  - /DCE_RXD
+  - /DCE_CTS
+  - /DCE_RTS
+- - 0
+  - 5
+  - Power
+  - VOUT
+decision:
+  schematic_to_pcb:
+    J2: J4
+    J4: J2

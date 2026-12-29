@@ -8,11 +8,13 @@
 ## More specific functions
 
 - [Auto reset](auto_reset/README.md)
+- [AVR](avr/README.md)
 - [Boot](boot/README.md)
 - [Boot control](boot_control/README.md)
 - [Debug bias](debug_bias/README.md)
 - [Debug controller](debug_controller/README.md)
 - [Debug port](debug_port/README.md)
+- [Debugger](debugger/README.md)
 - [ISP](isp/README.md)
 - [Reset](reset/README.md)
 - [Reset bias](reset_bias/README.md)

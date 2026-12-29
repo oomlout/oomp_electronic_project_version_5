@@ -13,4 +13,8 @@
 - [example_0004](../../../../parts/functional_block_lighting_led/example/example_0004/README.md) · Adafruit IS31 FL3731 Charlie Plex Grid · B100
 - [example_0005](../../../../parts/functional_block_lighting_led/example/example_0005/README.md) · Adafruit IS31 FL3731 Charlie Plex Grid · B101
 - [example_0006](../../../../parts/functional_block_lighting_led/example/example_0006/README.md) · Adafruit IS31 FL3731 Charlie Plex Grid · B102
+
+## More specific functions
+
+- [White](white/README.md)
 <!-- block-examples:end -->

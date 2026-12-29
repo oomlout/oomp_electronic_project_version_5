@@ -1,0 +1,120 @@
+title: CANdiy-FD-Shield_v11
+family: interface_can
+pattern:
+- board_pattern
+- interface
+- can
+note: CAN FD shield with an SPI controller, bus transceiver and two parallel RJ45 connectors.
+check: Verify the VIO setting, cable pinout, termination and power jumpers before connecting a bus.
+nodes:
+- - connector/arduino_shield
+  - UNO and test pads
+  - - U1
+    - RESET0
+    - UNK0
+    - UNK1
+    - UNK2
+    - UNK3
+    - UNK4
+    - UNK5
+    - UNK6
+    - UNK7
+    - UNK8
+    - UNK9
+    - UNK10
+    - UNK11
+    - UNK12
+    - UNK13
+    - SDA0
+    - SCL0
+    - A0
+    - A1
+    - A2
+    - A3
+    - A4
+    - A5
+    - AREF0
+    - VIN0
+    - GND0
+    - GND.0
+    - UNK3V3
+    - UNK5V0
+  - U1 supplies power and SPI. The reset switch grounds RESET and individual pads expose header signals.
+- - communication/can_bus
+  - MCP2517FD controller
+  - - IC1
+    - Q1
+    - C3
+    - C4
+    - JP4
+  - An SPI peripheral exchanges logic signals with the CAN transceiver. Q1 is marked 20 MHz.
+- - communication/can_bus
+  - MCP2562FD bus driver
+  - - IC3
+    - C1
+    - C2
+    - R2
+  - IC3 translates transmit and receive logic to the differential pair. R2 ties its control input to ground.
+- - connector/rj45
+  - Two CAN sockets
+  - - CAN1
+    - CAN2
+    - JP1
+    - JP2
+    - JP3
+    - D1
+    - R1
+  - Both sockets carry the same pair. JP2 and JP3 control the supply paths.
+- - indicator/status
+  - Power and GPIO LEDs
+  - - PWR0
+    - D2
+    - D3
+    - R4
+    - R5
+    - R6
+  - The supply and pins 7 and 8 each drive an LED through 1 kΩ.
+edges:
+- - 0
+  - 1
+  - SPI
+  - CS
+  - SCK
+  - SI
+  - SO
+  - INT
+- - 1
+  - 2
+  - Logic
+  - CAN_RX
+  - CAN_TX
+  - VIO
+- - 2
+  - 3
+  - Bus
+  - CANH
+  - CANL
+- - 0
+  - 4
+  - Status
+  - '7'
+  - '8'
+  - 5V
+- - 0
+  - 3
+  - Supply
+  - VIN
+nested:
+  B2:
+  - module: selection
+    label: I/O rail
+    refs:
+    - JP4
+    note: VIO can connect to 3V3 or 5V.
+  B4:
+  - module: termination
+    label: Bus termination
+    refs:
+    - R1
+    - JP1
+    note: JP1 can put 120 ohms across CANH and CANL.

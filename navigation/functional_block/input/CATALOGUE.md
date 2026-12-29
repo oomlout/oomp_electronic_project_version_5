@@ -7,6 +7,7 @@
 
 ## More specific functions
 
+- [Button](button/README.md)
 - [Contact array](contact_array/README.md)
 - [Encoder](encoder/README.md)
 - [Illuminated encoder](illuminated_encoder/README.md)

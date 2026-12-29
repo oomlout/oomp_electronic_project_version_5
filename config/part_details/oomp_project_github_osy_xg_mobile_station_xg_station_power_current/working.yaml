@@ -1,0 +1,407 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: osy
+taxonomy_5: xg_mobile_station
+project_github_user: osy
+project_github_repository: XG_Mobile_Station
+project_github_url: https://github.com/osy/XG_Mobile_Station
+project_git_url: https://github.com/osy/XG_Mobile_Station.git
+project_git_ref: e60648361e3b87b0deefc6b327f89e04db2a7bb7
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: XG_Station_Power
+project_file_path: XG_Station_Power
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: xg_station_power
+taxonomy_7: current
+project_board: xg_station_power
+project_board_name: XG_Station_Power
+project_board_url: https://github.com/osy/XG_Mobile_Station/blob/e60648361e3b87b0deefc6b327f89e04db2a7bb7/XG_Station_Power.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - fp-lib-table
+  - sym-lib-table
+  - upstream/1-LICENSE.txt
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: ab331311449f
+  linked_cad: true
+  batch: 15
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 61b20b8e3a1dcdd24766d7903f155211d86327b56a41ef2d1d0cbb51b90a018b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 17f3b25b421a50585cbf4f9ae2a4ef56095342d6784e2e3cb8a2dd81a6271af7
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: '8730'
+    footprint: KEYSTONE_8730:KEYSTONE_8730
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: TL1260BQRBLK
+    footprint: TL1260_EWI:TL1260_EWI
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 0R
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: J2
+    value: Conn_01x02
+    footprint: XG_Mobile:2351970-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 90nF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_90_nano_farad
+  - reference: J1
+    value: 20P_Slot_Power
+    footprint: XG_Mobile:20P_Slot_Power
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '300'
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_300_ohm
+    candidate: null
+  - reference: R4
+    value: 0R
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  status: ready
+  width: 54.25
+  height: 90.986
+  thickness: 1.6
+  origin:
+  - 20.0
+  - 20.0
+  outline:
+  - - - 54.25
+      - 90.75
+    - - 54.25
+      - 0.0
+  - - - 0.0
+      - 0.0
+    - - 54.25
+      - 0.0
+  - - - 50.0
+      - 83.346
+    - - 52.25
+      - 83.346
+  - - - 52.25
+      - 90.75
+    - - 52.25
+      - 83.346
+  - - - 22.187
+      - 83.346
+    - - 22.187
+      - 80.0
+  - - - 22.187
+      - 80.0
+    - - 0.0
+      - 80.0
+  - - - 52.25
+      - 90.75
+    - - 54.25
+      - 90.75
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 80.0
+  - - - 22.187
+      - 90.486
+    - - 22.187
+      - 83.346
+  - - - 22.687
+      - 90.986
+    - - 22.187
+      - 90.486
+  - - - 22.687
+      - 90.986
+    - - 49.5
+      - 90.986
+  - - - 49.5
+      - 90.986
+    - - 50.0
+      - 90.486
+  - - - 50.0
+      - 90.486
+    - - 50.0
+      - 83.346
+  holes:
+  - reference: Hole
+    role: mounting
+    x: 15.0
+    y: 44.0
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: Hole
+    role: mounting
+    x: 15.0
+    y: 58.0
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 31.325
+    y: 54.5
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 31.325
+    y: 47.5
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.63
+    y: 78.0
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 34.495
+    y: 54.6
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 34.495
+    y: 47.4
+  - reference: J2
+    pin: '2'
+    name: +20V
+    net: +20V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 36.0
+    y: 51.0
+  - reference: J1
+    pin: '1'
+    name: +20V
+    net: +20V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 24.6
+    y: 87.1
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 24.6
+    y: 87.1
+  - reference: J1
+    pin: '3'
+    name: +20V
+    net: +20V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 27.14
+    y: 87.1
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 27.14
+    y: 87.1
+  - reference: J1
+    pin: '5'
+    name: +20V
+    net: +20V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 29.68
+    y: 87.1
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 29.68
+    y: 87.1
+  - reference: J1
+    pin: '7'
+    name: +20V
+    net: +20V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 32.22
+    y: 87.1
+  - reference: J1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 32.22
+    y: 87.1
+  - reference: J1
+    pin: '9'
+    name: +20V
+    net: +20V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 34.76
+    y: 87.1
+  - reference: J1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 34.76
+    y: 87.1
+  - reference: J1
+    pin: '11'
+    name: +20V
+    net: +20V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 37.3
+    y: 87.1
+  - reference: J1
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 37.3
+    y: 87.1
+  - reference: J1
+    pin: '13'
+    name: +20V
+    net: +20V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 39.84
+    y: 87.1
+  - reference: J1
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 39.84
+    y: 87.1
+  - reference: J1
+    pin: '15'
+    name: +20V
+    net: +20V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 42.38
+    y: 87.1
+  - reference: J1
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 42.38
+    y: 87.1
+  - reference: J1
+    pin: '17'
+    name: /PWR_LED
+    net: /PWR_LED
+    description: PCB net, function unverified
+    side: front
+    x: 44.92
+    y: 87.1
+  - reference: J1
+    pin: '18'
+    name: unconnected-(J1-Pin_18-Pad18)
+    net: unconnected-(J1-Pin_18-Pad18)
+    description: No named connection in PCB
+    side: back
+    x: 44.92
+    y: 87.1
+  - reference: J1
+    pin: '19'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 47.46
+    y: 87.1
+  - reference: J1
+    pin: '20'
+    name: /PWR_SW
+    net: /PWR_SW
+    description: PCB net, function unverified
+    side: back
+    x: 47.46
+    y: 87.1
+# END generated CAD

@@ -1,0 +1,41 @@
+title: simple-audio-out
+family: audio_amplifier
+pattern:
+- board_pattern
+- audio
+- amplifier
+note: A single-transistor stage drives a capacitor-coupled speaker.
+check: The speaker load, input bias and output capability need independent checks.
+nodes:
+- - connector/header/power_data
+  - Audio and power
+  - - J1
+  - The header carries AUDIO_IN, VCC and ground.
+- - audio/amplifier
+  - 2N3904 output stage
+  - - Q1
+    - R1
+    - RV1
+  - A potentiometer feeds the transistor base. R1 connects the emitter to ground.
+- - audio/speaker
+  - Speaker coupling
+  - - LS1
+    - C1
+  - A 470 µF capacitor couples the emitter node to the speaker.
+edges:
+- - 0
+  - 1
+  - Input
+  - /VCC
+  - /AUDIO_IN
+- - 1
+  - 2
+  - Output
+  - Net-(Q1-E)
+nested:
+  B2:
+  - module: control
+    label: Level control
+    refs:
+    - RV1
+    note: The wiper drives the transistor base.

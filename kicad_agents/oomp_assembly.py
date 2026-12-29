@@ -70,16 +70,59 @@ def pad_groups(footprint):
     return positions
 
 
+def _single_header_axes(footprint, kind):
+    """Register the plated centre and all four measured body faces, in local axes."""
+    pads = list(sx.children(footprint, 'pad'))
+    if (len(pads) != 1 or pads[0][1:3] != ['1','thru_hole']
+            or sx.value(pads[0], 'drill') not in ('1','1.016')
+            or pad_groups(footprint) != {'1':[0j]}):
+        raise ValueError('Expected a centred 1 mm header drill')
+    layer = 'F.SilkS' if kind == '1X01' else 'F.Fab'
+    lines = [p for p in sx.children(footprint,'fp_line') if sx.value(p,'layer') == layer]
+    if len(lines) != (8 if kind == '1X01' else 5):
+        raise ValueError('Unexpected single header outline')
+    anchors = {'pin': 0j}
+    endpoints = defaultdict(int)
+    for line in lines:
+        a,b = [complex(*map(float,sx.child(line,field)[1:3])) for field in ('start','end')]
+        for pt in (a,b):
+            if not (abs(pt.real)<=1.27 and abs(pt.imag)<=1.27):
+                raise ValueError('Header outline outside reviewed envelope')
+            endpoints[pt]+=1
+        # Only sides crossing an axis constrain that axis. Ignore corner chamfers.
+        if a.real==b.real and a.imag*b.imag<0:
+            anchors['left' if a.real<0 else 'right']=complex(a.real,0)
+        if a.imag==b.imag and a.real*b.real<0:
+            anchors['top' if a.imag<0 else 'bottom']=complex(0,a.imag)
+    if (len(endpoints)!=len(lines) or set(endpoints.values())!={2} or len(anchors)!=5
+            or set(anchors.values())!={0j,1.27,-1.27,1.27j,-1.27j}):
+        raise ValueError('Missing closed 2.54 mm header outline')
+    return anchors
+
+
 def registration(master, placed, identifier=''):
     """Fit numbered pad centres by rigid rotation and translation in footprint-local mm."""
     groups = pad_groups(placed)
     footprint = str(placed[1]).split(':')[-1].upper()
     back = sx.value(placed, 'layer') == 'B.Cu'
+    if (identifier == 'electronic_connector_header_2_54_mm_pitch_through_hole_1_pin'
+            and footprint in ('1X01','PINHEADER_1X01_P2.54MM_VERTICAL')
+            and sx.value(placed,'layer')=='F.Cu' and str(master[1])==identifier):
+        return fit_pads(_single_header_axes(master,'master'),_single_header_axes(placed,footprint))
     if identifier == JST_SH4 and footprint in ('JST_SH4', 'JST04_1MM_RA'):
         return fit_pads(sh4_centres(pad_groups(master)), sh4_centres(groups), back)
     if (re.fullmatch(r'electronic_led_0603(?:_(?:blue|green|red|white|yellow))?', identifier)
-            and footprint in ('LED-0603', 'CHIPLED_0603', 'CHIPLED_0603_NOOUTLINE')
+            and (footprint in ('LED-0603', 'CHIPLED_0603', 'CHIPLED_0603_NOOUTLINE')
+                 or (re.fullmatch(r'C0603(?:_\d+)?', footprint)
+                     and groups.get('A')==[.75j] and groups.get('C')==[-.75j]))
             and set(groups) == {'A', 'C'} and all(len(p) == 1 for p in groups.values())):
+        groups = {'1': groups['C'], '2': groups['A']}
+    # OOMP LED_0805_2012Metric has cathode on 1. Check both Eagle lands
+    # before fitting the package. Do not infer polarity from axis order.
+    if (identifier == 'electronic_led_0805' and footprint == 'CHIPLED_0805'
+            and groups == {'A': [1.05j], 'C': [-1.05j]}
+            and all(p[2]=='smd' and sx.child(p, 'size')==['size','1.2','1.2']
+                    for p in sx.children(placed, 'pad'))):
         groups = {'1': groups['C'], '2': groups['A']}
     source = {k: sum(v)/len(v) for k, v in pad_groups(master).items()}
     target = {k: sum(v)/len(v) for k, v in groups.items()}

@@ -1,0 +1,28 @@
+title: PS2-adapter
+family: interface_bus_adapter
+pattern:
+- board_pattern
+- interface
+- bus_adapter
+note: Two six-contact headers adapt the mechanical connection for the upstream PS/2 project.
+check: Do not infer signal order or connector direction from the generic symbols. Confirm pin mapping on both headers.
+nodes:
+- - connector/header/data
+  - PS/2 adapter input
+  - - J1
+  - J1 exposes six contacts. The schematic uses numbered nets without signal labels.
+- - connector/header/data
+  - PS/2 adapter output
+  - - J2
+  - The output shares all six nets with J1. No active translation is present.
+edges:
+- - 0
+  - 1
+  - Six contacts
+  - Net-(J1-Pin_1)
+  - Net-(J1-Pin_2)
+  - Net-(J1-Pin_3)
+  - Net-(J1-Pin_4)
+  - Net-(J1-Pin_5)
+  - Net-(J1-Pin_6)
+nested: {}

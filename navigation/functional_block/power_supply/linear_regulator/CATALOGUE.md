@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_power_supply_linear_regulator/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 131](../../../../parts/functional_block_power_supply_linear_regulator/example/README.md)
+## [Examples · 138](../../../../parts/functional_block_power_supply_linear_regulator/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_power_supply_linear_regulator/example/example_0001/README.md) · Adafruit Matrix Portal S3 · B8
 - [example_0002](../../../../parts/functional_block_power_supply_linear_regulator/example/example_0002/README.md) · Adafruit ESP32 S3rse TFT Feather · B9
@@ -16,6 +16,8 @@
 
 ## More specific functions
 
+- [1 5 volt](1_5_volt/README.md)
+- [2 8 volt](2_8_volt/README.md)
 - [3.3 V](3_3_volt/README.md)
 - [7805](7805/README.md)
 - [Adjustable](adjustable/README.md)

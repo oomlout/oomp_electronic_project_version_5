@@ -5,7 +5,11 @@
 
 ## Matching connectors
 
-28 connector references on 28 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
+30 connector references on 30 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
+
+| Group | Boards | Connectors |
+|---|---:|---:|
+| [Dual row](dual_row/README.md) | 1 | 1 |
 
 ### Examples at this level
 
@@ -23,6 +27,7 @@
 | 4 | 2.54 mm | [SWD](README.md) | [STM32F103 Bluepill · d245e1 · B14 · J4](../../../../../../parts/oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/README.md#inside-the-board) | PINHEADER_1X04_P2.54MM_VERTICAL | [example_0012](../../../../../../parts/functional_block_connector_header_swd/example/example_0012/README.md) |
 | 4 | 2.54 mm | [SWD](README.md) | [pico dev · 308c4f · B16 · J2](../../../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_pico_dev_current/README.md#inside-the-board) | PINHEADER_1X04_P2.54MM_VERTICAL | [example_0274](../../../../../../parts/functional_block_connector_header/example/example_0274/README.md) |
 | 4 | 2.54 mm | [SWD](README.md) | [pico dev · e556e4 · B18 · J2](../../../../../../parts/oomp_project_github_adafruit_u2if_pico_dev_current/README.md#inside-the-board) | PINHEADER_1X04_P2.54MM_VERTICAL | [example_1160](../../../../../../parts/functional_block_connector_header/example/example_1160/README.md) |
+| 4 | 2.54 mm | [SWD](README.md) | [stm32_board · 7ba59d · B5 · J3](../../../../../../parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/README.md#inside-the-board) | PINHEADER_1X04_P2.54MM_VERTICAL | [example_0006](../../../../../../parts/functional_block_programming_debugger/example/example_0006/README.md) |
 | 5 | 2.54 mm | [SWD](README.md) | [Adafruit Itsy Bitsy M0 · f501be · B11 · JP1](../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/README.md#inside-the-board) | 1X05_ROUND_70 | [example_1225](../../../../../../parts/functional_block_connector_header/example/example_1225/README.md) |
 | 5 | 2.54 mm | [SWD](README.md) | [Adafruit Itsy Bitsy M4 · 4f26bd · B12 · JP1](../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_m4_express_pcb_adafruit_itsy_bitsy_m4_current/README.md#inside-the-board) | 1X05_ROUND_70 | [example_0429](../../../../../../parts/functional_block_connector_header/example/example_0429/README.md) |
 | 5 | 2.54 mm | [SWD](README.md) | [Adafruit Itsy Bitsy RP2040 · 1f2a53 · B12 · JP1](../../../../../../parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/README.md#inside-the-board) | 1X05_ROUND_70 | [example_0167](../../../../../../parts/functional_block_connector_header/example/example_0167/README.md) |

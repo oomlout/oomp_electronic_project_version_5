@@ -115,8 +115,7 @@ class WorkbookStages:
             matching_index()
             paths.append(COMPONENT_INDEX)
         if name == 'match':
-            if (board/'working.yaml').is_file() and 'project_board_features:' in (board/'working.yaml').read_text(encoding='utf-8'):
-                paths.append(ROOT/'boards/cad/features/working.py')
+            paths.extend([ROOT/'boards/cad/features/working.py', ROOT/'boards/matching/structured/working.py'])
             paths += [cache/'extracted.json', ROOT/'component_taxonomy.py', ROOT/'working_oomp_populate_category.py']
         if name in ('docs', 'production', 'assembly'):
             paths.append(board/PROJECT)

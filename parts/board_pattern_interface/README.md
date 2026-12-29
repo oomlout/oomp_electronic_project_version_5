@@ -4,7 +4,7 @@
 [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md)
 
 <!-- square:start -->
-[135 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/interface/README.md) · [AI notes](README_AI.md)
+[147 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/interface/README.md) · [AI notes](README_AI.md)
 
 [<img src="pattern.svg" width="390" alt="Interface observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_sparkfun_spark_fun_eslov_to_qwiic_bridge_spark_fun_eslov_to_qwiic_bridge_current/oomp_normalized/presentation/module_square.svg" width="390" alt="114d07 board example">](example/example_0001/README.md)
 
@@ -12,10 +12,10 @@
 
 ## More specific patterns
 
-- [Bus adapter](../../navigation/board_pattern/interface/bus_adapter/README.md) · 1
-- [Bus analyzer](../../navigation/board_pattern/interface/bus_analyzer/README.md) · 2
-- [Camera](../../navigation/board_pattern/interface/camera/README.md) · 1
-- [Can](../../navigation/board_pattern/interface/can/README.md) · 4
+- [Bus adapter](../../navigation/board_pattern/interface/bus_adapter/README.md) · 4
+- [Bus analyzer](../../navigation/board_pattern/interface/bus_analyzer/README.md) · 3
+- [Camera](../../navigation/board_pattern/interface/camera/README.md) · 3
+- [Can](../../navigation/board_pattern/interface/can/README.md) · 5
 - [Differential i2c](../../navigation/board_pattern/interface/differential_i2c/README.md) · 3
 - [Ethernet](../../navigation/board_pattern/interface/ethernet/README.md) · 4
 - [Floppy](../../navigation/board_pattern/interface/floppy/README.md) · 1
@@ -24,26 +24,26 @@
 - [I²C hub](../../navigation/board_pattern/interface/i2c_hub/README.md) · 6
 - [I²C multiplexer](../../navigation/board_pattern/interface/i2c_multiplexer/README.md) · 4
 - [I²C one wire](../../navigation/board_pattern/interface/i2c_one_wire/README.md) · 2
-- [Infrared](../../navigation/board_pattern/interface/infrared/README.md) · 5
+- [Infrared](../../navigation/board_pattern/interface/infrared/README.md) · 6
 - [Io expander](../../navigation/board_pattern/interface/io_expander/README.md) · 8
 - [Isolation](../../navigation/board_pattern/interface/isolation/README.md) · 1
-- [Level translation](../../navigation/board_pattern/interface/level_translation/README.md) · 11
+- [Level translation](../../navigation/board_pattern/interface/level_translation/README.md) · 12
 - [Midi](../../navigation/board_pattern/interface/midi/README.md) · 2
 - [Obd](../../navigation/board_pattern/interface/obd/README.md) · 1
-- [Rs232](../../navigation/board_pattern/interface/rs232/README.md) · 4
+- [Rs232](../../navigation/board_pattern/interface/rs232/README.md) · 5
 - [Rs485](../../navigation/board_pattern/interface/rs485/README.md) · 2
 - [Rtk adapter](../../navigation/board_pattern/interface/rtk_adapter/README.md) · 2
 - [Scanner](../../navigation/board_pattern/interface/scanner/README.md) · 1
 - [Trrs usb](../../navigation/board_pattern/interface/trrs_usb/README.md) · 1
 - [USB bridge](../../navigation/board_pattern/interface/usb_bridge/README.md) · 6
 - [USB cc](../../navigation/board_pattern/interface/usb_cc/README.md) · 1
-- [USB host](../../navigation/board_pattern/interface/usb_host/README.md) · 3
+- [USB host](../../navigation/board_pattern/interface/usb_host/README.md) · 4
 - [USB hub](../../navigation/board_pattern/interface/usb_hub/README.md) · 3
 - [USB i2c](../../navigation/board_pattern/interface/usb_i2c/README.md) · 1
 - [USB isolator](../../navigation/board_pattern/interface/usb_isolator/README.md) · 1
 - [USB spi](../../navigation/board_pattern/interface/usb_spi/README.md) · 1
 - [USB switch](../../navigation/board_pattern/interface/usb_switch/README.md) · 2
-- [USB to UART](../../navigation/board_pattern/interface/usb_uart/README.md) · 23
+- [USB to UART](../../navigation/board_pattern/interface/usb_uart/README.md) · 24
 
 ## What the boards share
 

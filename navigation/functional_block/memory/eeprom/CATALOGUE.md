@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_memory_eeprom/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 26](../../../../parts/functional_block_memory_eeprom/example/README.md)
+## [Examples · 28](../../../../parts/functional_block_memory_eeprom/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_memory_eeprom/example/example_0001/README.md) · Adafruit 24 LC32 I2 C EEPROM · B10
 - [example_0002](../../../../parts/functional_block_memory_eeprom/example/example_0002/README.md) · Adafruit 24 LC32 I2 C EEPROM · B11

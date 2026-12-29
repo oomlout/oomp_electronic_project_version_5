@@ -1,0 +1,112 @@
+id: oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current
+title: USB-C Power Delivery Adapter
+manufacturer: antmicro
+revision: current
+function:
+- power
+- interface
+- adapter
+function_source: inferred
+complexity: advanced
+interface:
+- interface_digital_i2c
+form_factor: []
+block_part_id:
+- functional_block_connector_i2c_qwiic
+- functional_block_connector_power
+- functional_block_connector_usb_type_c
+- functional_block_indicator_status
+- functional_block_indicator_status_power
+- functional_block_mechanical_mounting
+- functional_block_power_supply_load_switch
+- functional_block_power_supply_switching_converter_buck
+- functional_block_power_supply_usb_pd
+- functional_block_test_contact
+functional_blocks: available
+width: 21.8862
+height: 52.4806
+components: 99
+pins: 34
+layers: 4
+tracks: 600
+vias: 229
+sheet_count: 3
+net_count: 70
+plots:
+- F.Cu
+- In1.Cu
+- In2.Cu
+- B.Cu
+- F.Paste
+- B.Paste
+- F.Silkscreen
+- B.Silkscreen
+- F.Mask
+- B.Mask
+- Edge.Cuts
+- F.CrtYd
+- B.CrtYd
+- F.Fab
+- B.Fab
+schematic_scope: project
+source_hashes_match: true
+source_files: 7
+pcb_hashes_agree: true
+interface_nets: {}
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/working.yaml
+    - config/part_details/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/original/source_manifest.yaml
+    - parts/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/working.yaml
+    - parts/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
+  explanation:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
+  illustrations:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/oomp_normalized/presentation/previews/board.webp
+    - parts/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_antmicro_usb_c_power_adapter_usb_c_power_adapter_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Assess pad and net evidence for an identification guide after the pilot.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  sheet_annotations: pending
+  outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role:
+- component_role_communication_i2c_bus_pull_up_resistor
+- component_role_connector_usb_receptacle
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_regulating_element
+board_pattern:
+- board_pattern_power_converter_usb_pd

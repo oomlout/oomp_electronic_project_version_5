@@ -1,0 +1,56 @@
+title: adapter
+family: adapter_display
+pattern:
+- board_pattern
+- adapter
+- display
+note: The NekoInk adapter maps a 40-contact flex to a 34-contact display connector with eight common data lines.
+check: ED8 through ED15 do not reach J2. Check panel supply requirements and flex orientation.
+nodes:
+- - connector/flex
+  - 40-contact flex
+  - - J1
+  - The host flex connector carries sixteen ED signals and the panel control lines.
+- - connector/flex
+  - 34-contact flex
+  - - J2
+  - The smaller flex uses ED0 through ED7 and shares the control and supply nets.
+- - power_supply/bypass
+  - Display rail bypass
+  - - C8
+    - C9
+    - C10
+    - C11
+    - C12
+    - C13
+    - C14
+  - Each capacitor shunts a panel rail to ground. VCOM has two capacitors.
+edges:
+- - 0
+  - 1
+  - Panel bus
+  - /ED0
+  - /ED1
+  - /ED2
+  - /ED3
+  - /ED4
+  - /ED5
+  - /ED6
+  - /ED7
+  - /GDOE
+  - /GDCLK
+  - /GDSP
+  - /ESDLE
+  - /ESDOE
+  - /ESDCLK
+  - /SDCE0
+- - 1
+  - 2
+  - Display rails
+  - VPOS
+  - VNEG
+  - VGL
+  - VGH
+  - VCOM
+  - +3V3
+nested: {}

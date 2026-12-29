@@ -1,0 +1,774 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: adrienkohlbecker
+taxonomy_5: bb816
+project_github_user: adrienkohlbecker
+project_github_repository: BB816
+project_github_url: https://github.com/adrienkohlbecker/BB816
+project_git_url: https://github.com/adrienkohlbecker/BB816.git
+project_git_ref: 7cd52d3e5fd7cdf47ea94bcc063ab2456148a424
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware/debug_leds
+project_file_basename: debug_leds
+project_file_path: hardware/debug_leds/debug_leds
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: debug_leds
+taxonomy_7: current
+project_board: debug_leds
+project_board_name: debug_leds
+project_board_url: https://github.com/adrienkohlbecker/BB816/blob/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/debug_leds/debug_leds.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - debugs_led.kicad_sym
+  - sym-lib-table
+  - upstream/1-README.md
+  - upstream/2-LICENSE.txt
+  - upstream/3-LICENSE.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: dc67c3336492
+  linked_cad: true
+  batch: 3
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e618f5a2bb6cc5d5a62b522a7fa5b777c0ab7c7da416412a9d8fcc2018eec195
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e57c1e9792e53d21fa8902f43437f9d4a83b433db42a793ab6435e3e12fe4ece
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R16
+    value: 6.8k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_6800_ohm
+    candidate: null
+  - reference: R1
+    value: 3.3k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_3300_ohm
+    candidate: null
+  - reference: R13
+    value: 1k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_1000_ohm
+    candidate: null
+  - reference: R8
+    value: 1k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_1000_ohm
+    candidate: null
+  - reference: R14
+    value: 6.8k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_6800_ohm
+    candidate: null
+  - reference: BAR1
+    value: LED-Array-10-BGYR
+    footprint: Package_DIP:DIP-20_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R18
+    value: 6.8k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_6800_ohm
+    candidate: null
+  - reference: R4
+    value: 6.8k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_6800_ohm
+    candidate: null
+  - reference: R6
+    value: 1k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_1000_ohm
+    candidate: null
+  - reference: R3
+    value: 6.8k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_6800_ohm
+    candidate: null
+  - reference: R9
+    value: 1.5k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_1500_ohm
+    candidate: null
+  - reference: R17
+    value: 6.8k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_6800_ohm
+    candidate: null
+  - reference: R12
+    value: 1k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_1000_ohm
+    candidate: null
+  - reference: R7
+    value: 1k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_1000_ohm
+    candidate: null
+  - reference: R10
+    value: 1.5k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_1500_ohm
+    candidate: null
+  - reference: R11
+    value: 1.5k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_1500_ohm
+    candidate: null
+  - reference: R2
+    value: 6.8k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_6800_ohm
+    candidate: null
+  - reference: R5
+    value: 6.8k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_6800_ohm
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R15
+    value: 6.8k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_6800_ohm
+    candidate: null
+  - reference: BAR2
+    value: LED-Array-8-GYR
+    footprint: Package_DIP:DIP-16_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x20
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_20_pin
+    candidate: null
+  - reference: J2
+    value: Conn_01x20
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_20_pin
+    candidate: null
+  - reference: U2
+    value: 74HC04
+    footprint: Package_DIP:DIP-14_W7.62mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: 74HC04
+    footprint: Package_DIP:DIP-14_W7.62mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: 74HC04
+    footprint: Package_DIP:DIP-14_W7.62mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 54.356
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 103.632
+  - 50.8
+  outline:
+  - - - 53.086
+      - 0.0
+    - - 53.086
+      - 0.0
+    - - 53.1909
+      - 0.0043
+    - - 53.295
+      - 0.0173
+    - - 53.3978
+      - 0.0389
+    - - 53.4984
+      - 0.0688
+    - - 53.5962
+      - 0.107
+    - - 53.6905
+      - 0.1531
+    - - 53.7806
+      - 0.2068
+    - - 53.8661
+      - 0.2678
+    - - 53.9461
+      - 0.3356
+    - - 54.0204
+      - 0.4099
+    - - 54.0882
+      - 0.4899
+    - - 54.1492
+      - 0.5754
+    - - 54.2029
+      - 0.6655
+    - - 54.249
+      - 0.7598
+    - - 54.2872
+      - 0.8576
+    - - 54.3171
+      - 0.9582
+    - - 54.3387
+      - 1.061
+    - - 54.3517
+      - 1.1651
+    - - 54.356
+      - 1.27
+    - - 54.356
+      - 1.27
+  - - - 1.27
+      - 25.4
+    - - 53.086
+      - 25.4
+  - - - 54.356
+      - 24.13
+    - - 54.356
+      - 1.27
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 24.13
+  - - - 54.356
+      - 24.13
+    - - 54.356
+      - 24.13
+    - - 54.3517
+      - 24.2349
+    - - 54.3387
+      - 24.339
+    - - 54.3171
+      - 24.4418
+    - - 54.2872
+      - 24.5424
+    - - 54.249
+      - 24.6402
+    - - 54.2029
+      - 24.7345
+    - - 54.1492
+      - 24.8246
+    - - 54.0882
+      - 24.9101
+    - - 54.0204
+      - 24.9901
+    - - 53.9461
+      - 25.0644
+    - - 53.8661
+      - 25.1322
+    - - 53.7806
+      - 25.1932
+    - - 53.6905
+      - 25.2469
+    - - 53.5962
+      - 25.293
+    - - 53.4984
+      - 25.3312
+    - - 53.3978
+      - 25.3611
+    - - 53.295
+      - 25.3827
+    - - 53.1909
+      - 25.3957
+    - - 53.086
+      - 25.4
+    - - 53.086
+      - 25.4
+  - - - 1.27
+      - 0.0
+    - - 53.086
+      - 0.0
+  - - - 1.27
+      - 25.4
+    - - 1.27
+      - 25.4
+    - - 1.1651
+      - 25.3957
+    - - 1.061
+      - 25.3827
+    - - 0.9582
+      - 25.3611
+    - - 0.8576
+      - 25.3312
+    - - 0.7598
+      - 25.293
+    - - 0.6655
+      - 25.2469
+    - - 0.5754
+      - 25.1932
+    - - 0.4899
+      - 25.1322
+    - - 0.4099
+      - 25.0644
+    - - 0.3356
+      - 24.9901
+    - - 0.2678
+      - 24.9101
+    - - 0.2068
+      - 24.8246
+    - - 0.1531
+      - 24.7345
+    - - 0.107
+      - 24.6402
+    - - 0.0688
+      - 24.5424
+    - - 0.0389
+      - 24.4418
+    - - 0.0173
+      - 24.339
+    - - 0.0043
+      - 24.2349
+    - - 0.0
+      - 24.13
+    - - 0.0
+      - 24.13
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 1.27
+    - - 0.0043
+      - 1.1651
+    - - 0.0173
+      - 1.061
+    - - 0.0389
+      - 0.9582
+    - - 0.0688
+      - 0.8576
+    - - 0.107
+      - 0.7598
+    - - 0.1531
+      - 0.6655
+    - - 0.2068
+      - 0.5754
+    - - 0.2678
+      - 0.4899
+    - - 0.3356
+      - 0.4099
+    - - 0.4099
+      - 0.3356
+    - - 0.4899
+      - 0.2678
+    - - 0.5754
+      - 0.2068
+    - - 0.6655
+      - 0.1531
+    - - 0.7598
+      - 0.107
+    - - 0.8576
+      - 0.0688
+    - - 0.9582
+      - 0.0389
+    - - 1.061
+      - 0.0173
+    - - 1.1651
+      - 0.0043
+    - - 1.27
+      - 0.0
+    - - 1.27
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 3.048
+    y: 24.13
+  - reference: J1
+    pin: '2'
+    name: /CLK
+    net: /CLK
+    description: PCB net, function unverified
+    side: back
+    x: 5.588
+    y: 24.13
+  - reference: J1
+    pin: '3'
+    name: /R~{W}
+    net: /R~{W}
+    description: PCB net, function unverified
+    side: back
+    x: 8.128
+    y: 24.13
+  - reference: J1
+    pin: '4'
+    name: /SYNC
+    net: /SYNC
+    description: PCB net, function unverified
+    side: back
+    x: 10.668
+    y: 24.13
+  - reference: J1
+    pin: '5'
+    name: /VA
+    net: /VA
+    description: PCB net, function unverified
+    side: back
+    x: 13.208
+    y: 24.13
+  - reference: J1
+    pin: '6'
+    name: /~{IRQ}
+    net: /~{IRQ}
+    description: PCB net, function unverified
+    side: back
+    x: 15.748
+    y: 24.13
+  - reference: J1
+    pin: '7'
+    name: /~{NMI}
+    net: /~{NMI}
+    description: PCB net, function unverified
+    side: back
+    x: 18.288
+    y: 24.13
+  - reference: J1
+    pin: '8'
+    name: /RDY_IN
+    net: /RDY_IN
+    description: PCB net, function unverified
+    side: back
+    x: 20.828
+    y: 24.13
+  - reference: J1
+    pin: '9'
+    name: /BE
+    net: /BE
+    description: PCB net, function unverified
+    side: back
+    x: 23.368
+    y: 24.13
+  - reference: J1
+    pin: '10'
+    name: /~{WAI}
+    net: /~{WAI}
+    description: PCB net, function unverified
+    side: back
+    x: 25.908
+    y: 24.13
+  - reference: J1
+    pin: '11'
+    name: /~{RST}
+    net: /~{RST}
+    description: Reset (inferred)
+    side: back
+    x: 28.448
+    y: 24.13
+  - reference: J1
+    pin: '12'
+    name: /~{ABORT}
+    net: /~{ABORT}
+    description: PCB net, function unverified
+    side: back
+    x: 30.988
+    y: 24.13
+  - reference: J1
+    pin: '13'
+    name: /~{CLK_EN}
+    net: /~{CLK_EN}
+    description: Enable (inferred)
+    side: back
+    x: 33.528
+    y: 24.13
+  - reference: J1
+    pin: '14'
+    name: /~{ROM_WE}
+    net: /~{ROM_WE}
+    description: PCB net, function unverified
+    side: back
+    x: 36.068
+    y: 24.13
+  - reference: J1
+    pin: '15'
+    name: /E
+    net: /E
+    description: PCB net, function unverified
+    side: back
+    x: 38.608
+    y: 24.13
+  - reference: J1
+    pin: '16'
+    name: /M
+    net: /M
+    description: PCB net, function unverified
+    side: back
+    x: 41.148
+    y: 24.13
+  - reference: J1
+    pin: '17'
+    name: /X
+    net: /X
+    description: PCB net, function unverified
+    side: back
+    x: 43.688
+    y: 24.13
+  - reference: J1
+    pin: '18'
+    name: /~{VP}
+    net: /~{VP}
+    description: PCB net, function unverified
+    side: back
+    x: 46.228
+    y: 24.13
+  - reference: J1
+    pin: '19'
+    name: /~{ML}
+    net: /~{ML}
+    description: PCB net, function unverified
+    side: back
+    x: 48.768
+    y: 24.13
+  - reference: J1
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 51.308
+    y: 24.13
+  - reference: J2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 3.048
+    y: 1.27
+  - reference: J2
+    pin: '2'
+    name: /CLK
+    net: /CLK
+    description: PCB net, function unverified
+    side: back
+    x: 5.588
+    y: 1.27
+  - reference: J2
+    pin: '3'
+    name: /R~{W}
+    net: /R~{W}
+    description: PCB net, function unverified
+    side: back
+    x: 8.128
+    y: 1.27
+  - reference: J2
+    pin: '4'
+    name: /SYNC
+    net: /SYNC
+    description: PCB net, function unverified
+    side: back
+    x: 10.668
+    y: 1.27
+  - reference: J2
+    pin: '5'
+    name: /VA
+    net: /VA
+    description: PCB net, function unverified
+    side: back
+    x: 13.208
+    y: 1.27
+  - reference: J2
+    pin: '6'
+    name: /~{IRQ}
+    net: /~{IRQ}
+    description: PCB net, function unverified
+    side: back
+    x: 15.748
+    y: 1.27
+  - reference: J2
+    pin: '7'
+    name: /~{NMI}
+    net: /~{NMI}
+    description: PCB net, function unverified
+    side: back
+    x: 18.288
+    y: 1.27
+  - reference: J2
+    pin: '8'
+    name: /RDY_IN
+    net: /RDY_IN
+    description: PCB net, function unverified
+    side: back
+    x: 20.828
+    y: 1.27
+  - reference: J2
+    pin: '9'
+    name: /BE
+    net: /BE
+    description: PCB net, function unverified
+    side: back
+    x: 23.368
+    y: 1.27
+  - reference: J2
+    pin: '10'
+    name: /~{WAI}
+    net: /~{WAI}
+    description: PCB net, function unverified
+    side: back
+    x: 25.908
+    y: 1.27
+  - reference: J2
+    pin: '11'
+    name: /~{RST}
+    net: /~{RST}
+    description: Reset (inferred)
+    side: back
+    x: 28.448
+    y: 1.27
+  - reference: J2
+    pin: '12'
+    name: /~{ABORT}
+    net: /~{ABORT}
+    description: PCB net, function unverified
+    side: back
+    x: 30.988
+    y: 1.27
+  - reference: J2
+    pin: '13'
+    name: /~{CLK_EN}
+    net: /~{CLK_EN}
+    description: Enable (inferred)
+    side: back
+    x: 33.528
+    y: 1.27
+  - reference: J2
+    pin: '14'
+    name: /~{ROM_WE}
+    net: /~{ROM_WE}
+    description: PCB net, function unverified
+    side: back
+    x: 36.068
+    y: 1.27
+  - reference: J2
+    pin: '15'
+    name: /E
+    net: /E
+    description: PCB net, function unverified
+    side: back
+    x: 38.608
+    y: 1.27
+  - reference: J2
+    pin: '16'
+    name: /M
+    net: /M
+    description: PCB net, function unverified
+    side: back
+    x: 41.148
+    y: 1.27
+  - reference: J2
+    pin: '17'
+    name: /X
+    net: /X
+    description: PCB net, function unverified
+    side: back
+    x: 43.688
+    y: 1.27
+  - reference: J2
+    pin: '18'
+    name: /~{VP}
+    net: /~{VP}
+    description: PCB net, function unverified
+    side: back
+    x: 46.228
+    y: 1.27
+  - reference: J2
+    pin: '19'
+    name: /~{ML}
+    net: /~{ML}
+    description: PCB net, function unverified
+    side: back
+    x: 48.768
+    y: 1.27
+  - reference: J2
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 51.308
+    y: 1.27
+# END generated CAD

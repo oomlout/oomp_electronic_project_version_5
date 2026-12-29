@@ -5,7 +5,7 @@
 
 [Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
 
-**35 designs** · 37 uses · [Browse numbered examples](example/README.md)
+**37 designs** · 39 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -15,7 +15,7 @@
 - [example_0004](example/example_0004/README.md) · Adafruit TFP401 to 40pin TFT · B39
 - [example_0005](example/example_0005/README.md) · Adafruit 40pin TFT friend · B4
 
-[All 35 examples](example/README.md)
+[All 37 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

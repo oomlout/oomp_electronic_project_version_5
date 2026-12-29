@@ -1,5 +1,7 @@
 # Project import agent
 
+For the pinned catalogue expansion, follow the [sequential expansion and recovery guide](../boards/ingestion/expansion/README.md). The staged queue has its own supervisor, evidence checks and restart command.
+
 For a sustained queue run use `py -3 -u -m boards.ingestion.intake.working` from the repository root after checking for a live supervisor. It invokes the helper once per repository and stops for review or a failed check. If TODO rows remain at exhaustion, follow [the existing-repository checks](../boards/ingestion/README.md#repositories-already-in-config) for additional boards sharing a GitHub repository.
 
 For a multi-repository Terra run, follow [the ingestion runbook](../boards/ingestion/README.md). Keep a single queue writer. Use a unique `--run-root` per invocation and preserve the result and inspection together. One result can cover multiple designs even though `definition_file` points to just the first one. The source worker reads every entry in `boards_added` and uses the inspected revision.
@@ -85,3 +87,34 @@ For a batch, check the [guides without contacts](../boards/ingestion/README.md#r
 Never import more than one repository per invocation. Never create historical
 version records: every selected board receives exactly one `version: current`
 record, and Python chooses the newest revision within a detected board family.
+
+## Pinned source recovery
+
+Read the [catalogue recovery notes](../boards/ingestion/expansion/README.md#recovering-earlier-catalogue-entries) before retrying a held source. Distinguish an incomplete tree listing from an incomplete design. Keep the previous decision when a source already has a proposed ID. Confirm licence scope against the actual CAD folder. Preserve both the original and project-relative library mappings. Compare net endpoints before using a generated alias on a diagram. If evidence differs, keep the discrepancy with the affected reference and pin.
+
+Before approving the linked project, [check every schematic root and the package evidence](../boards/ingestion/expansion/README.md#complete-schematic-projects). Compare the source project directly with the linked project. Include underside jumpers in circuit membership even when they have no purchased component.
+
+See [missing legacy KiCad symbol caches](../boards/ingestion/expansion/README.md#missing-legacy-kicad-symbol-caches). For legacy KiCad, distinguish the project-generated <stem>-cache.lib from the libraries that shipped with KiCad. Inspect path history back from the exact source commit. Check the deletion parent. Compare the schematic, layout and project bytes and record the earlier cache URL and digest separately. Treat changed inputs, reconstructed symbols and name mappings as diagnostics. Verify timestamps, footprint, value and unique one-to-one pin membership before proposing a reference alias. For Eagle, inspect multiline sheet and board text and adjacent credit lines in plain sections. Check README.markdown and _rewrite_README.md. Reject package-only credits, mixed statements and unrelated sibling licences.
+
+## Public hardware intake
+
+A publicly reachable schematic and board at the recorded GitHub revision qualify for local intake. Verify repository, revision, path, Git blob and SHA-256. Keep each available upstream notice and record specific hardware restrictions or conflicting claims separately. An absent notice, software-only terms or an uncertain hardware licence no longer blocks analysis. Public access alone does not identify an open-source licence or confer redistribution rights. Do not assign software terms to the board or publish a claim that the designer granted permission.
+
+See [public hardware intake and legacy diagnostics](../boards/ingestion/expansion/README.md#public-hardware-intake).
+
+## Technical hold recovery
+
+Use the isolated workspace for these commands. Run `python -m boards.ingestion.expansion.tech_scan` and then `python -m boards.ingestion.expansion.technical_retry`. Check `expansion/reports/hold_recovery.md` after each batch. Keep the original queue and historical reasons. A reopened receipt still requires all CAD, pattern, module, documentation and integration checks.
+
+* For zero-byte files, allow only verified empty README.md, README.rst or optional KiCad design rules. Preserve the bytes and both hashes. Never extend this to a schematic, layout, project or cache.
+* For obsolete or external library paths, never follow the workstation path. Confirm native embedded symbols on every sheet and placed footprint geometry. Retain the exact library tables under `original/dependency_evidence` as inert text. Use the embedded definitions to build the local OOMP libraries. Record missing instances, a missing root sheet or old modules for investigation.
+* For Eeschema version 5, require one sheet, an exact cache, a verified PCB conversion and matching connected pin groups. Keep missing and ambiguous symbols blocked. Retain conversion warnings and any zone-fill caveat.
+* A legacy one-pad net may be physically isolated without an explicit no-connect marker. Require one generated unconnected schematic terminal, the same sole pad in the source, converted PCB and routing export, and no assigned track, arc, via or zone. Record the evidence without inferring design intent. A routed pad, missing pad or split net still needs review.
+* Verify the primary pattern with an independent CAD signal, such as a specific IC, footprint or named net. Use a narrow project rule for ambiguous titles. Recheck the actual partition and generated diagram.
+
+### Checks for recovered projects
+
+- Resolve the original primary layout, project and sheet names from the source manifest before resolving child sheets. Multiple roots in one repository can be distinct boards. Verify the exact tree paths and every child before normalization.
+- Keep a legacy warning in the evidence. Proceed when the exported electrical membership, placement and routing all agree. Confirm purely mechanical holes, unused symbol units and shield tabs against both source and converted CAD. A missing connection, ambiguous reference or zero-height pad remains a discrepancy.
+- Eagle supply partitions need both XML files, the exact hashes, and a complete KiCad netlist comparison. See `boards/ingestion/expansion/eagle_supply.py` for HBridge and StepDuino. Never globally alias 5V and +5V. Preserve the original CAD and compare every other net again after rebuilding the derived schematic.
+- Check `expansion/reports/hold_recovery.md` before counting remaining holds. Reopened means eligible for the local build. Use the registration proof for completion and the separate model audit for render readiness.

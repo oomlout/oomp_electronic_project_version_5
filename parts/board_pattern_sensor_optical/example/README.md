@@ -1,5 +1,5 @@
 <!-- pattern-examples:start -->
-# Optical · 105 boards
+# Optical · 106 boards
 
 [Pattern](../README.md)
 
@@ -90,6 +90,7 @@
 | Reflective sensing | [Obstacle Sensor qwiic · 5b04df](../../board_pattern_sensor_optical_reflective/example/example_0002/README.md) | soldered_electronics | complete |
 | Reflective sensing | [Obstacle Sensor TCRT5000 · abd0ec](../../board_pattern_sensor_optical_reflective/example/example_0006/README.md) | soldered_electronics | complete |
 | Reflective sensing | [Red Bot Line Sensor · 5eaea7](../../board_pattern_sensor_optical_reflective/example/example_0003/README.md) | sparkfun | complete |
+| Reflective sensing | [sensors · 9050d5](../../board_pattern_sensor_optical_reflective/example/example_0009/README.md) | google | proposed |
 | Reflective sensing | [Spark Fun QRE1113 Line Sensor Breakout Digital · 242986](../../board_pattern_sensor_optical_reflective/example/example_0001/README.md) | sparkfun | complete |
 | Reflective sensing | [SparkFun QRE1113 Analog · 8309b6](../../board_pattern_sensor_optical_reflective/example/example_0004/README.md) | sparkfun | complete |
 | Spectral sensing | [Adafruit AS7341 · bf6679](../../board_pattern_sensor_optical_spectral/example/example_0006/README.md) | adafruit | complete |

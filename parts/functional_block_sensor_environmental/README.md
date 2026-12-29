@@ -5,7 +5,7 @@
 
 The sensor measures environmental conditions and makes the readings available to the host.
 
-**2 designs** · 2 uses · [Browse numbered examples](example/README.md)
+**5 designs** · 5 uses · [Browse numbered examples](example/README.md)
 
 [<img width="500" src="example/example_0002/circuit.svg" alt="Circuit from example_0002">](example/example_0002/README.md)
 
@@ -28,6 +28,7 @@ The sensor measures environmental conditions and makes the readings available to
 - [Bmp581](../functional_block_sensor_environmental_bmp581/README.md)
 - [Bmp585](../functional_block_sensor_environmental_bmp585/README.md)
 - [Bmv080](../functional_block_sensor_environmental_bmv080/README.md)
+- [Carbon dioxide](../functional_block_sensor_environmental_carbon_dioxide/README.md)
 - [Ccs811](../functional_block_sensor_environmental_ccs811/README.md)
 - [Ens160](../functional_block_sensor_environmental_ens160/README.md)
 - [Ens161](../functional_block_sensor_environmental_ens161/README.md)
@@ -68,6 +69,7 @@ The sensor measures environmental conditions and makes the readings available to
 - [Ms8607](../functional_block_sensor_environmental_ms8607/README.md)
 - [Pasco2](../functional_block_sensor_environmental_pasco2/README.md)
 - [Pct2075](../functional_block_sensor_environmental_pct2075/README.md)
+- [Pressure](../functional_block_sensor_environmental_pressure/README.md)
 - [Scd30](../functional_block_sensor_environmental_scd30/README.md)
 - [Scd41](../functional_block_sensor_environmental_scd41/README.md)
 - [Scd43](../functional_block_sensor_environmental_scd43/README.md)
@@ -103,6 +105,9 @@ The sensor measures environmental conditions and makes the readings available to
 
 - [example_0001](example/example_0001/README.md) · Adafruit Fun House · B10
 - [example_0002](example/example_0002/README.md) · Spark Fun Artemis Global Tracker · B13
+- [example_0004](example/example_0004/README.md) · BME280-Breakout_v10 · B1
+- [example_0005](example/example_0005/README.md) · BME680-Breakout_v10 · B1
+- [example_0006](example/example_0006/README.md) · BMP280-Breakout_v10 · B1
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

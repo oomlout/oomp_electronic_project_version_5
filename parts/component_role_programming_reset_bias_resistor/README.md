@@ -5,13 +5,13 @@
 
 Sets the reset line's resting voltage.
 
-**371 distinct boards** · component_role_programming_reset_bias_resistor · [Data](working.yaml) · [AI notes](README_AI.md)
+**380 distinct boards** · component_role_programming_reset_bias_resistor · [Data](working.yaml) · [AI notes](README_AI.md)
 
 [![Reset bias resistor](summary.svg)](summary.svg)
 
 Verify a direct path from the reset pin through the resistor to supply or ground. Exclude a resistor in series with a boot switch.
 
-## [Browse all 371 examples](example/README.md)
+## [Browse all 380 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|

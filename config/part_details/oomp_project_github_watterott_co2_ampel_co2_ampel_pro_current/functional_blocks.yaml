@@ -1,0 +1,224 @@
+title: CO2-Ampel-Pro_v12
+family: sensor_environmental_carbon_dioxide
+pattern:
+- board_pattern
+- sensor
+- environmental
+- carbon_dioxide
+note: A SAMD21 reads CO₂ and light sensors and controls a four-pixel indicator and sounder. Two radio interfaces
+  share SPI.
+check: The CO₂ and pressure circuits each show two sensor options. Verify fitted devices and antenna connections.
+nodes:
+- - controller/microcontroller
+  - SAMD21 controller
+  - - IC1
+    - C2
+    - C3
+    - C4
+    - C5
+    - C6
+    - C7
+    - C8
+    - L1
+  - IC1 connects the sensor buses, USB, radios and annunciators.
+- - connector/usb/type_c
+  - USB and input protection
+  - - J1
+    - R3
+    - R4
+    - R5
+    - F1
+    - D1
+  - Two 5.1 kΩ resistors terminate CC. F1 feeds +5V and D1 protects the data lines.
+- - power_supply/linear_regulator/3_3_volt
+  - AP2111H supply
+  - - IC2
+    - C9
+    - C10
+    - C11
+    - C12
+  - IC2 supplies +3V3 from +5V with capacitors on both rails.
+- - programming/debug_port
+  - SWD and reset
+  - - J2
+    - J3
+    - R1
+    - R2
+    - R6
+    - SW1
+    - C1
+  - Two programming footprints share SWD and reset.
+- - sensor/environmental/carbon_dioxide
+  - CO₂ sensor options
+  - - IC3A0
+    - IC3B0
+    - R8
+    - R9
+    - C13
+    - C15
+    - C16
+  - SCD30 and SCD4X use the same pulled-up bus.
+- - connector/i2c/qwiic
+  - Qwiic port
+  - - J4
+  - The port exposes the CO₂ bus and +3V3.
+- - sensor/environmental/pressure
+  - Pressure sensor options
+  - - IC7A0
+    - IC7B0
+    - C28
+    - R13
+    - R14
+  - BMP280 and LPS22HB footprints share the second pulled-up bus.
+- - security/authentication
+  - ATECC608A
+  - - IC4
+    - C18
+  - The authentication IC shares the pressure sensor bus.
+- - sensor/optical
+  - Light input
+  - - T1
+    - R10
+    - C14
+  - D1_LIGHTSENS_PWR feeds T1. R10 and C14 connect the signal to ground.
+- - radio/wifi
+  - WINC1500 radio
+  - - IC5
+    - R16
+    - C23
+    - C24
+    - C25
+  - SPI and UART lines connect the module to IC1. R16 sets CFG.
+- - radio/lora
+  - RFM9XW radio
+  - - IC6
+    - ANT0
+    - R17
+    - C26
+    - C27
+  - A second chip select and two interrupt lines serve IC6. The antenna connects to the module.
+- - lighting/addressable_led
+  - Four WS2812B pixels
+  - - D3
+    - D4
+    - D5
+    - D6
+    - D7
+    - C19
+    - C20
+    - C21
+    - C22
+    - R15
+    - J5
+  - R15 feeds the first pixel. The last output continues to J5.
+- - audio/buzzer
+  - Sounder and driver
+  - - T2
+    - R11
+    - R12
+    - LS1
+  - T2 switches the return of LS1 under D4_BUZZER control.
+- - indicator/status
+  - Status and input
+  - - D2
+    - R7
+    - SW2
+    - C17
+  - D2 shows the status signal and SW2 grounds the switch input. C17 bypasses +3V3.
+edges:
+- - 0
+  - 1
+  - USB
+  - USB_N
+  - USB_P
+- - 1
+  - 2
+  - Input
+  - +5V
+- - 0
+  - 2
+  - Supply
+  - +3V3
+- - 0
+  - 3
+  - Debug
+  - SWCLK
+  - SWDIO
+  - RST
+- - 0
+  - 4
+  - Sensor
+  - D6_SDA
+  - D7_SCL
+- - 4
+  - 5
+  - Expansion
+  - D6_SDA
+  - D7_SCL
+- - 0
+  - 6
+  - Pressure
+  - D8_SDA
+  - D9_SCL
+- - 6
+  - 7
+  - I2C
+  - D8_SDA
+  - D9_SCL
+- - 0
+  - 8
+  - Light
+  - D0_LIGHTSENS
+  - D1_LIGHTSENS_PWR
+- - 0
+  - 9
+  - WiFi
+  - D14_WINC_CS
+  - D16_WINC_SCK
+- - 0
+  - 10
+  - Radio
+  - D20_LORA_CS
+  - D16_WINC_SCK
+- - 0
+  - 11
+  - Pixels
+  - D5_WS2812
+- - 0
+  - 12
+  - Sound
+  - D4_BUZZER
+- - 0
+  - 13
+  - Status
+  - D3_STATUSLED
+  - D2_SWITCH
+nested:
+  B1:
+  - module: bypass
+    label: Analogue rail
+    refs:
+    - L1
+    - C5
+    - C6
+    - C7
+    note: A ferrite bead feeds the VCCANA capacitor bank.
+  B4:
+  - module: reset
+    label: Manual reset
+    refs:
+    - SW1
+    - R2
+    - R1
+    - C1
+    note: The red button pulls RST low through R2.
+  B12:
+  - module: supply
+    label: Pixel supply
+    refs:
+    - D3
+    - C19
+    - C20
+    - C21
+    - C22
+    note: A diode separates 5V_LED from +5V.

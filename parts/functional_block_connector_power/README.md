@@ -7,7 +7,7 @@ The connector carries power. Verify polarity, ratings and whether the board supp
 
 [Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
 
-**37 designs** · 42 uses · [Browse numbered examples](example/README.md)
+**47 designs** · 53 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 
@@ -22,7 +22,7 @@ The connector carries power. Verify polarity, ratings and whether the board supp
 - [example_0004](example/example_0004/README.md) · Adafruit BQ24074 · B19
 - [example_0005](example/example_0005/README.md) · Motor Shield v1.1 · B30
 
-[All 37 examples](example/README.md)
+[All 47 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

@@ -5,9 +5,9 @@
 
 Named Qwiic connections on an I²C bus. Check the four contacts against the mating cable.
 
-**249 distinct boards** · connector_standard_i2c_qwiic · [Data](../../../../parts/connector_standard_i2c_qwiic/working.yaml) · [AI notes](../../../../parts/connector_standard_i2c_qwiic/README_AI.md)
+**251 distinct boards** · connector_standard_i2c_qwiic · [Data](../../../../parts/connector_standard_i2c_qwiic/working.yaml) · [AI notes](../../../../parts/connector_standard_i2c_qwiic/README_AI.md)
 
-## [Browse all 249 examples](../../../../parts/connector_standard_i2c_qwiic/example/README.md)
+## [Browse all 251 examples](../../../../parts/connector_standard_i2c_qwiic/example/README.md)
 
 | Example | Board | References |
 |---|---|---|

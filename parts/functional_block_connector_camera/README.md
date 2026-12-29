@@ -5,7 +5,7 @@
 
 [Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
 
-**6 designs** · 7 uses · [Browse numbered examples](example/README.md)
+**8 designs** · 9 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -15,7 +15,7 @@
 - [example_0004](example/example_0004/README.md) · SparkFun IoT RedBoard - ESP32-P4 &amp; ESP32-C5 (WiFi/BLE) · B1
 - [example_0005](example/example_0005/README.md) · Spark Fun Tensor Flow Ambiq Apollo3 · B25
 
-[All 6 examples](example/README.md)
+[All 8 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

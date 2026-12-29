@@ -28,4 +28,5 @@
 | [example_0021](example_0021/README.md) | Serial Basic CH340C · d44969 | sparkfun | complete |
 | [example_0022](example_0022/README.md) | Spark Fun Serial USB Adapter i Pod Nike · d7f939 | sparkfun | complete |
 | [example_0023](example_0023/README.md) | Serial Basic CH340G · dac161 | sparkfun | complete |
+| [example_0025](example_0025/README.md) | CP2102N-Breakout_v10 · dc450d | watterott | proposed |
 <!-- pattern-examples:end -->

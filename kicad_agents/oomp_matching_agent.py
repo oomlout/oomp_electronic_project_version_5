@@ -700,8 +700,23 @@ def proposed_oomp_id(component):
         return "electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch343g"
     if "esp8285h16" in value_normalized:
         return "electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16"
-    if "1n4148w" in value_normalized:
-        return "electronic_diode_switching_sod_123_onsemi_1n4148w"
+    # Do not truncate WS or WT to W. Their bodies and land patterns differ.
+    # Keep exact catalogue aliases behind independent package evidence.
+    diode = re.search(r"(?:^|_)(1n4148w[a-z0-9]*)(?:_|$)", value_normalized)
+    if diode:
+        code = diode[1]
+        package = {"1n4148w": "123", "1n4148ws": "323"}.get(code)
+        if not package or mpn_normalized not in ("", code):
+            return ""
+        if normalize_text(fields["manufacturer"]) not in ("", "onsemi", "on_semiconductor"):
+            return ""
+        pattern = rf"(?:^|_)sod_?{package}(?:_|$)"
+        if not re.search(pattern, footprint_name):
+            return ""
+        board_name = normalize_text(pcb.get("library_id") or "")
+        if board_name and not re.search(pattern, board_name):
+            return ""
+        return KNOWN_PART_ALIASES[code]
     if "2n3904" in value_normalized and "sot_23" in footprint_name:
         return "electronic_transistor_sot_23_bipolar_npn"
     # Common imported footprints carry the exact switch or capacitor identity
@@ -1312,6 +1327,28 @@ def _rank_candidates(index, component, proposed_id, kind, maximum=5):
     return ranked
 
 
+def _conflicting_package(fields, pcb, proposed):
+    """Withhold inferred parts when the physical evidence contradicts the label."""
+    sources = [normalize_text(str(name).split(':')[-1])
+               for name in (fields['footprint'], pcb.get('library_id', '')) if name]
+    if proposed == 'electronic_diode_schottky_sod_323_bat54w':
+        pins = {str(p['number']) for p in pcb.get('pads', []) if p.get('number')}
+        if len(pins) > 2 or any(re.search(r'(?:^|_)sot_?23(?:_|$)', n) for n in sources):
+            return 'BAT54W SOD-323 has two terminals. The PCB footprint indicates a different package.'
+    if re.fullmatch(r'electronic_capacitor_1206_[0-9_]+[a-z_]*farad', proposed or ''):
+        evidence = normalize_text(fields['value'] + ' ' + fields['library_id'])
+        if (any(re.fullmatch(r'eia_?3216(?:_\d+)?', n) for n in sources)
+                and re.search(r'(?:^|_)(?:tant(?:alum)?|cap_pol1206|c_polarized)(?:_|$)', evidence)):
+            return 'Polarized EIA-3216 requires a compatible polarized capacitor with a verified voltage rating.'
+    size = re.fullmatch(r'electronic_led_(0402|0603|0805|1206)(?:_(?:blue|red|white|green|yellow))?', proposed or '')
+    if size:
+        for n in sources:
+            evidence = re.fullmatch(r'(?:chip)?led_?(0402|0603|0805|1206)(?:_\d+)?', n)
+            if evidence and evidence[1] != size[1]:
+                return 'LED package in the value conflicts with the land pattern.'
+    return ''
+
+
 def match_component(index, component, overrides=None, blocked=None):
     overrides = overrides or {}
     reference = component.get("reference", "")
@@ -1394,6 +1431,18 @@ def match_component(index, component, overrides=None, blocked=None):
             result.update(status="ambiguous", reasons=["Conflicting or unavailable explicit OOMP library identifiers."])
         return result
 
+    conflict = _conflicting_package(fields, pcb, proposed_id)
+    if conflict:
+        result.update(proposed_oomp_id=None, reasons=[conflict])
+        return result
+
+    from boards.matching.structured.working import exact_order
+    order = exact_order(index, fields, component)
+    if order:
+        result.update(order)
+        result['inferred']['kind'] = order['proposed_oomp_id'].split('_')[1]
+        return result
+
     # Resolve qualified package identities before applying a reference-only
     # resistor guess (RESET0 and RIGHTAMP0 both start with R). Preserve
     # explicit choices and successful existing proposals.
@@ -1433,6 +1482,14 @@ def match_component(index, component, overrides=None, blocked=None):
             if not fields["mpn"]:
                 result["identity_scope"] = "generic_family"
         return result
+
+    if not proposed_id and fields['footprint'].startswith('antmicro-footprints:'):
+        from boards.matching.structured.working import resolve as structured_passive
+        proposal = structured_passive(index, fields, kind, package_size, pads,
+                                      component.get('connectivity_cross_check') or {})
+        if proposal:
+            result.update(proposal)
+            return result
 
     if kind == "resistor_array" and not proposed_id:
         result["reasons"].append("Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance.")

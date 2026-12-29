@@ -5,7 +5,7 @@
 
 [Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
 
-**22 designs** · 24 uses · [Browse numbered examples](example/README.md)
+**24 designs** · 26 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 
@@ -20,7 +20,7 @@
 - [example_0004](example/example_0004/README.md) · Spark Fun RTK EVK · B154
 - [example_0005](example/example_0005/README.md) · Spark Fun RTK EVK · B155
 
-[All 22 examples](example/README.md)
+[All 24 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

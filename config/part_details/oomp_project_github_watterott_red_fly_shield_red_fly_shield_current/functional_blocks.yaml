@@ -1,0 +1,110 @@
+title: RedFly-Shield_v11
+family: radio_wifi
+pattern:
+- board_pattern
+- radio
+- wifi
+note: A Redpine RS9110 module connects to selectable UNO serial pins through a 74LVC244. A separate FTDI port reaches
+  the radio directly through series resistors.
+check: Check the 3V3 source, UART straps and reset link before using an external adapter.
+nodes:
+- - connector/arduino_shield
+  - UNO host
+  - - A6
+    - RESET0
+    - GND0
+  - The shield uses the host supply, select line, reset input and two candidate serial pin pairs.
+- - interface/buffer
+  - Host buffer and straps
+  - - IC1
+    - R4
+    - R5
+    - R8
+    - R9
+    - TX0
+    - RX0
+    - RST0
+    - C5
+  - A 74LVC244 separates host and module signalling. RST links the buffered reset path.
+- - radio/wifi
+  - RS9110 module
+  - - WIFI0
+    - R0
+    - R1
+    - R2
+    - R10
+    - C6
+    - C7
+    - C8
+    - C9
+  - The module receives UART signals from IC1 and a separate reset path.
+- - power_supply/linear_regulator/3_3_volt
+  - TS1117 supply
+  - - U1
+    - C1
+    - C2
+    - C3
+    - C4
+    - UNK3V3
+  - The selector connects +3V3 to the host rail or local regulator output.
+- - connector/header/data
+  - FTDI access
+  - - UART_WIFI0
+    - R6
+    - R7
+  - Both UART signals pass through 1 kΩ resistors to the auxiliary connector.
+- - indicator/status
+  - WLAN LED
+  - - WLAN0
+    - R3
+  - A module output reaches the LED through R3.
+edges:
+- - 0
+  - 1
+  - Serial
+  - '0'
+  - '1'
+  - A0
+  - A1
+  - WIFI_CS
+  - WIFI_RSTI
+- - 1
+  - 2
+  - Radio
+  - WIFI_TX
+  - WIFI_RX
+  - WIFI_RST
+- - 0
+  - 3
+  - Power
+  - 5V
+  - 3V3
+- - 2
+  - 3
+  - Supply
+  - +3V3
+- - 2
+  - 4
+  - UART
+  - WIFI_TX
+  - WIFI_RX
+- - 2
+  - 5
+  - Status
+  - Net-(WIFI0-WLAN_ACTIVE)
+nested:
+  B2:
+  - module: selection
+    label: Serial routing
+    refs:
+    - TX0
+    - RX0
+    note: The jumpers select pins 0 and 1 or A0 and A1.
+  B3:
+  - module: reset
+    label: Reset timing
+    refs:
+    - R2
+    - R10
+    - C6
+    note: R2 biases WIFI_RST2 and R10 links it to WIFI_RST.

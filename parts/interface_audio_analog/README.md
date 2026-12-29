@@ -5,9 +5,9 @@
 
 Audio enters or leaves through a named audio connection. Confirm signal level and return path.
 
-**8 distinct boards** · interface_audio_analog · [Data](working.yaml) · [AI notes](README_AI.md)
+**9 distinct boards** · interface_audio_analog · [Data](working.yaml) · [AI notes](README_AI.md)
 
-## [Browse all 8 examples](example/README.md)
+## [Browse all 9 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|

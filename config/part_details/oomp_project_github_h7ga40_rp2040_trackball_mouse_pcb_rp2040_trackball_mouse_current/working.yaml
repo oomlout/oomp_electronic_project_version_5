@@ -1,0 +1,1839 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: h7ga40
+taxonomy_5: rp2040_trackball_mouse_pcb
+project_github_user: h7ga40
+project_github_repository: rp2040_trackball_mouse_pcb
+project_github_url: https://github.com/h7ga40/rp2040_trackball_mouse_pcb
+project_git_url: https://github.com/h7ga40/rp2040_trackball_mouse_pcb.git
+project_git_ref: 434e5679232e30da1ac35df7cd60d7097d9f3235
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: rp2040_trackball_mouse
+project_file_path: rp2040_trackball_mouse
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: rp2040_trackball_mouse
+taxonomy_7: current
+project_board: rp2040_trackball_mouse
+project_board_name: rp2040_trackball_mouse
+project_board_url: https://github.com/h7ga40/rp2040_trackball_mouse_pcb/blob/434e5679232e30da1ac35df7cd60d7097d9f3235/rp2040_trackball_mouse.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - rp2040_trackball_mouse.kicad_sym
+  - sym-lib-table
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 5addc6aa8c73
+  linked_cad: true
+  batch: 9
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a22ee562c436f92b3f678be3588051c6b04e35ec41e9891c501c6a499524a0a2
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 569dd3d6ca05bb0beaed527a3aa16d3aea7d8cb59d6d28df80492739bab193af
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: IR928-6C-F
+    footprint: LED_THT:LED_D2.0mm_W4.8mm_H2.5mm_FlatTop
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x06
+    footprint: Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x05
+    footprint: Connector_JST:JST_PH_S5B-PH-K_1x05_P2.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: SW_Push
+    footprint: keyswitches:CMI6273
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: PT5529B/L2/H3
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: SW_Push
+    footprint: keyswitches:CMI6273
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: Conn_02x08_Odd_Even
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_16_pin
+  - reference: J5
+    value: Conn_02x08_Odd_Even
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_16_pin
+  - reference: SW3
+    value: SW_Push
+    footprint: Button_Switch_SMD:SW_SPST_PTS810
+    side: front
+    status: matched
+    oomp_id: electronic_switch_tactile_surface_mount_pts810
+    candidate: null
+  - reference: SW4
+    value: SW_Push
+    footprint: Button_Switch_SMD:SW_SPST_PTS810
+    side: front
+    status: matched
+    oomp_id: electronic_switch_tactile_surface_mount_pts810
+    candidate: null
+  - reference: R10
+    value: '0'
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  - reference: R11
+    value: '270'
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_270_ohm
+    candidate: null
+  - reference: C4
+    value: 0.1u
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R15
+    value: 15k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_15000_ohm
+    candidate: null
+  - reference: C11
+    value: (not Mount)
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R13
+    value: '0'
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  - reference: R16
+    value: 20k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_20000_ohm
+    candidate: null
+  - reference: R14
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R12
+    value: 47k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_47000_ohm
+    candidate: null
+  - reference: C10
+    value: (not Mount)
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R18
+    value: 47k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_47000_ohm
+    candidate: null
+  - reference: R19
+    value: '0'
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  - reference: R21
+    value: 15k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_15000_ohm
+    candidate: null
+  - reference: R17
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R26
+    value: 390k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_390000_ohm
+    candidate: null
+  - reference: R23
+    value: 390k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_390000_ohm
+    candidate: null
+  - reference: R22
+    value: 20k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_20000_ohm
+    candidate: null
+  - reference: U1
+    value: LMV393D
+    footprint: Package_SO:SOP-8_3.9x4.9mm_P1.27mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1u
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  status: ready
+  width: 92.0
+  height: 57.0
+  thickness: 1.6
+  origin:
+  - 98.5
+  - 94.0
+  outline:
+  - - - 0.0
+      - 33.5
+    - - 11.5
+      - 57.0
+  - - - 47.118
+      - 32.5
+    - - 47.1142
+      - 32.5923
+    - - 47.1028
+      - 32.684
+    - - 47.0838
+      - 32.7745
+    - - 47.0575
+      - 32.863
+    - - 47.0239
+      - 32.9491
+    - - 46.9833
+      - 33.0321
+    - - 46.936
+      - 33.1115
+    - - 46.8823
+      - 33.1867
+    - - 46.8226
+      - 33.2572
+    - - 46.7572
+      - 33.3226
+    - - 46.6867
+      - 33.3823
+    - - 46.6115
+      - 33.436
+    - - 46.5321
+      - 33.4833
+    - - 46.4491
+      - 33.5239
+    - - 46.363
+      - 33.5575
+    - - 46.2745
+      - 33.5838
+    - - 46.184
+      - 33.6028
+    - - 46.0923
+      - 33.6142
+    - - 46.0
+      - 33.618
+    - - 46.0
+      - 33.618
+    - - 45.9077
+      - 33.6142
+    - - 45.816
+      - 33.6028
+    - - 45.7255
+      - 33.5838
+    - - 45.637
+      - 33.5575
+    - - 45.5509
+      - 33.5239
+    - - 45.4679
+      - 33.4833
+    - - 45.3885
+      - 33.436
+    - - 45.3133
+      - 33.3823
+    - - 45.2428
+      - 33.3226
+    - - 45.1774
+      - 33.2572
+    - - 45.1177
+      - 33.1867
+    - - 45.064
+      - 33.1115
+    - - 45.0167
+      - 33.0321
+    - - 44.9761
+      - 32.9491
+    - - 44.9425
+      - 32.863
+    - - 44.9162
+      - 32.7745
+    - - 44.8972
+      - 32.684
+    - - 44.8858
+      - 32.5923
+    - - 44.882
+      - 32.5
+    - - 44.882
+      - 32.5
+    - - 44.8858
+      - 32.4077
+    - - 44.8972
+      - 32.316
+    - - 44.9162
+      - 32.2255
+    - - 44.9425
+      - 32.137
+    - - 44.9761
+      - 32.0509
+    - - 45.0167
+      - 31.9679
+    - - 45.064
+      - 31.8885
+    - - 45.1177
+      - 31.8133
+    - - 45.1774
+      - 31.7428
+    - - 45.2428
+      - 31.6774
+    - - 45.3133
+      - 31.6177
+    - - 45.3885
+      - 31.564
+    - - 45.4679
+      - 31.5167
+    - - 45.5509
+      - 31.4761
+    - - 45.637
+      - 31.4425
+    - - 45.7255
+      - 31.4162
+    - - 45.816
+      - 31.3972
+    - - 45.9077
+      - 31.3858
+    - - 46.0
+      - 31.382
+    - - 46.0
+      - 31.382
+    - - 46.0923
+      - 31.3858
+    - - 46.184
+      - 31.3972
+    - - 46.2745
+      - 31.4162
+    - - 46.363
+      - 31.4425
+    - - 46.4491
+      - 31.4761
+    - - 46.5321
+      - 31.5167
+    - - 46.6115
+      - 31.564
+    - - 46.6867
+      - 31.6177
+    - - 46.7572
+      - 31.6774
+    - - 46.8226
+      - 31.7428
+    - - 46.8823
+      - 31.8133
+    - - 46.936
+      - 31.8885
+    - - 46.9833
+      - 31.9679
+    - - 47.0239
+      - 32.0509
+    - - 47.0575
+      - 32.137
+    - - 47.0838
+      - 32.2255
+    - - 47.1028
+      - 32.316
+    - - 47.1142
+      - 32.4077
+    - - 47.118
+      - 32.5
+  - - - 54.0
+      - 29.5
+    - - 21.0
+      - 29.5
+  - - - 58.0
+      - 33.5
+    - - 54.0
+      - 29.5
+  - - - 21.0
+      - 12.5
+    - - 25.0
+      - 12.5
+  - - - 70.5
+      - 45.5
+    - - 79.5
+      - 45.5
+  - - - 3.5
+      - 0.0
+    - - 0.0
+      - 3.5
+  - - - 76.0
+      - 0.0
+    - - 76.0
+      - 33.5
+  - - - 25.0
+      - 0.0
+    - - 3.5
+      - 0.0
+  - - - 83.4142
+      - 32.5
+    - - 83.4094
+      - 32.6168
+    - - 83.3949
+      - 32.7328
+    - - 83.3709
+      - 32.8472
+    - - 83.3376
+      - 32.9592
+    - - 83.2951
+      - 33.0681
+    - - 83.2438
+      - 33.1731
+    - - 83.1839
+      - 33.2735
+    - - 83.116
+      - 33.3686
+    - - 83.0405
+      - 33.4578
+    - - 82.9578
+      - 33.5405
+    - - 82.8686
+      - 33.616
+    - - 82.7735
+      - 33.6839
+    - - 82.6731
+      - 33.7438
+    - - 82.5681
+      - 33.7951
+    - - 82.4592
+      - 33.8376
+    - - 82.3472
+      - 33.8709
+    - - 82.2328
+      - 33.8949
+    - - 82.1168
+      - 33.9094
+    - - 82.0
+      - 33.9142
+    - - 82.0
+      - 33.9142
+    - - 81.8832
+      - 33.9094
+    - - 81.7672
+      - 33.8949
+    - - 81.6528
+      - 33.8709
+    - - 81.5408
+      - 33.8376
+    - - 81.4319
+      - 33.7951
+    - - 81.3269
+      - 33.7438
+    - - 81.2265
+      - 33.6839
+    - - 81.1314
+      - 33.616
+    - - 81.0422
+      - 33.5405
+    - - 80.9595
+      - 33.4578
+    - - 80.884
+      - 33.3686
+    - - 80.8161
+      - 33.2735
+    - - 80.7562
+      - 33.1731
+    - - 80.7049
+      - 33.0681
+    - - 80.6624
+      - 32.9592
+    - - 80.6291
+      - 32.8472
+    - - 80.6051
+      - 32.7328
+    - - 80.5906
+      - 32.6168
+    - - 80.5858
+      - 32.5
+    - - 80.5858
+      - 32.5
+    - - 80.5906
+      - 32.3832
+    - - 80.6051
+      - 32.2672
+    - - 80.6291
+      - 32.1528
+    - - 80.6624
+      - 32.0408
+    - - 80.7049
+      - 31.9319
+    - - 80.7562
+      - 31.8269
+    - - 80.8161
+      - 31.7265
+    - - 80.884
+      - 31.6314
+    - - 80.9595
+      - 31.5422
+    - - 81.0422
+      - 31.4595
+    - - 81.1314
+      - 31.384
+    - - 81.2265
+      - 31.3161
+    - - 81.3269
+      - 31.2562
+    - - 81.4319
+      - 31.2049
+    - - 81.5408
+      - 31.1624
+    - - 81.6528
+      - 31.1291
+    - - 81.7672
+      - 31.1051
+    - - 81.8832
+      - 31.0906
+    - - 82.0
+      - 31.0858
+    - - 82.0
+      - 31.0858
+    - - 82.1168
+      - 31.0906
+    - - 82.2328
+      - 31.1051
+    - - 82.3472
+      - 31.1291
+    - - 82.4592
+      - 31.1624
+    - - 82.5681
+      - 31.2049
+    - - 82.6731
+      - 31.2562
+    - - 82.7735
+      - 31.3161
+    - - 82.8686
+      - 31.384
+    - - 82.9578
+      - 31.4595
+    - - 83.0405
+      - 31.5422
+    - - 83.116
+      - 31.6314
+    - - 83.1839
+      - 31.7265
+    - - 83.2438
+      - 31.8269
+    - - 83.2951
+      - 31.9319
+    - - 83.3376
+      - 32.0408
+    - - 83.3709
+      - 32.1528
+    - - 83.3949
+      - 32.2672
+    - - 83.4094
+      - 32.3832
+    - - 83.4142
+      - 32.5
+  - - - 70.5
+      - 57.0
+    - - 65.5
+      - 57.0
+  - - - 92.0
+      - 33.5
+    - - 92.0
+      - 6.5
+  - - - 70.5
+      - 57.0
+    - - 70.5
+      - 45.5
+  - - - 79.5
+      - 45.5
+    - - 92.0
+      - 33.5
+  - - - 11.5
+      - 57.0
+    - - 65.5
+      - 57.0
+  - - - 11.4142
+      - 32.5
+    - - 11.4094
+      - 32.6168
+    - - 11.3949
+      - 32.7328
+    - - 11.3709
+      - 32.8472
+    - - 11.3376
+      - 32.9592
+    - - 11.2951
+      - 33.0681
+    - - 11.2438
+      - 33.1731
+    - - 11.1839
+      - 33.2735
+    - - 11.116
+      - 33.3686
+    - - 11.0405
+      - 33.4578
+    - - 10.9578
+      - 33.5405
+    - - 10.8686
+      - 33.616
+    - - 10.7735
+      - 33.6839
+    - - 10.6731
+      - 33.7438
+    - - 10.5681
+      - 33.7951
+    - - 10.4592
+      - 33.8376
+    - - 10.3472
+      - 33.8709
+    - - 10.2328
+      - 33.8949
+    - - 10.1168
+      - 33.9094
+    - - 10.0
+      - 33.9142
+    - - 10.0
+      - 33.9142
+    - - 9.8832
+      - 33.9094
+    - - 9.7672
+      - 33.8949
+    - - 9.6528
+      - 33.8709
+    - - 9.5408
+      - 33.8376
+    - - 9.4319
+      - 33.7951
+    - - 9.3269
+      - 33.7438
+    - - 9.2265
+      - 33.6839
+    - - 9.1314
+      - 33.616
+    - - 9.0422
+      - 33.5405
+    - - 8.9595
+      - 33.4578
+    - - 8.884
+      - 33.3686
+    - - 8.8161
+      - 33.2735
+    - - 8.7562
+      - 33.1731
+    - - 8.7049
+      - 33.0681
+    - - 8.6624
+      - 32.9592
+    - - 8.6291
+      - 32.8472
+    - - 8.6051
+      - 32.7328
+    - - 8.5906
+      - 32.6168
+    - - 8.5858
+      - 32.5
+    - - 8.5858
+      - 32.5
+    - - 8.5906
+      - 32.3832
+    - - 8.6051
+      - 32.2672
+    - - 8.6291
+      - 32.1528
+    - - 8.6624
+      - 32.0408
+    - - 8.7049
+      - 31.9319
+    - - 8.7562
+      - 31.8269
+    - - 8.8161
+      - 31.7265
+    - - 8.884
+      - 31.6314
+    - - 8.9595
+      - 31.5422
+    - - 9.0422
+      - 31.4595
+    - - 9.1314
+      - 31.384
+    - - 9.2265
+      - 31.3161
+    - - 9.3269
+      - 31.2562
+    - - 9.4319
+      - 31.2049
+    - - 9.5408
+      - 31.1624
+    - - 9.6528
+      - 31.1291
+    - - 9.7672
+      - 31.1051
+    - - 9.8832
+      - 31.0906
+    - - 10.0
+      - 31.0858
+    - - 10.0
+      - 31.0858
+    - - 10.1168
+      - 31.0906
+    - - 10.2328
+      - 31.1051
+    - - 10.3472
+      - 31.1291
+    - - 10.4592
+      - 31.1624
+    - - 10.5681
+      - 31.2049
+    - - 10.6731
+      - 31.2562
+    - - 10.7735
+      - 31.3161
+    - - 10.8686
+      - 31.384
+    - - 10.9578
+      - 31.4595
+    - - 11.0405
+      - 31.5422
+    - - 11.116
+      - 31.6314
+    - - 11.1839
+      - 31.7265
+    - - 11.2438
+      - 31.8269
+    - - 11.2951
+      - 31.9319
+    - - 11.3376
+      - 32.0408
+    - - 11.3709
+      - 32.1528
+    - - 11.3949
+      - 32.2672
+    - - 11.4094
+      - 32.3832
+    - - 11.4142
+      - 32.5
+  - - - 0.0
+      - 3.5
+    - - 0.0
+      - 33.5
+  - - - 82.118
+      - 3.5
+    - - 82.1142
+      - 3.5923
+    - - 82.1028
+      - 3.684
+    - - 82.0838
+      - 3.7745
+    - - 82.0575
+      - 3.863
+    - - 82.0239
+      - 3.9491
+    - - 81.9833
+      - 4.0321
+    - - 81.936
+      - 4.1115
+    - - 81.8823
+      - 4.1867
+    - - 81.8226
+      - 4.2572
+    - - 81.7572
+      - 4.3226
+    - - 81.6867
+      - 4.3823
+    - - 81.6115
+      - 4.436
+    - - 81.5321
+      - 4.4833
+    - - 81.4491
+      - 4.5239
+    - - 81.363
+      - 4.5575
+    - - 81.2745
+      - 4.5838
+    - - 81.184
+      - 4.6028
+    - - 81.0923
+      - 4.6142
+    - - 81.0
+      - 4.618
+    - - 81.0
+      - 4.618
+    - - 80.9077
+      - 4.6142
+    - - 80.816
+      - 4.6028
+    - - 80.7255
+      - 4.5838
+    - - 80.637
+      - 4.5575
+    - - 80.5509
+      - 4.5239
+    - - 80.4679
+      - 4.4833
+    - - 80.3885
+      - 4.436
+    - - 80.3133
+      - 4.3823
+    - - 80.2428
+      - 4.3226
+    - - 80.1774
+      - 4.2572
+    - - 80.1177
+      - 4.1867
+    - - 80.064
+      - 4.1115
+    - - 80.0167
+      - 4.0321
+    - - 79.9761
+      - 3.9491
+    - - 79.9425
+      - 3.863
+    - - 79.9162
+      - 3.7745
+    - - 79.8972
+      - 3.684
+    - - 79.8858
+      - 3.5923
+    - - 79.882
+      - 3.5
+    - - 79.882
+      - 3.5
+    - - 79.8858
+      - 3.4077
+    - - 79.8972
+      - 3.316
+    - - 79.9162
+      - 3.2255
+    - - 79.9425
+      - 3.137
+    - - 79.9761
+      - 3.0509
+    - - 80.0167
+      - 2.9679
+    - - 80.064
+      - 2.8885
+    - - 80.1177
+      - 2.8133
+    - - 80.1774
+      - 2.7428
+    - - 80.2428
+      - 2.6774
+    - - 80.3133
+      - 2.6177
+    - - 80.3885
+      - 2.564
+    - - 80.4679
+      - 2.5167
+    - - 80.5509
+      - 2.4761
+    - - 80.637
+      - 2.4425
+    - - 80.7255
+      - 2.4162
+    - - 80.816
+      - 2.3972
+    - - 80.9077
+      - 2.3858
+    - - 81.0
+      - 2.382
+    - - 81.0
+      - 2.382
+    - - 81.0923
+      - 2.3858
+    - - 81.184
+      - 2.3972
+    - - 81.2745
+      - 2.4162
+    - - 81.363
+      - 2.4425
+    - - 81.4491
+      - 2.4761
+    - - 81.5321
+      - 2.5167
+    - - 81.6115
+      - 2.564
+    - - 81.6867
+      - 2.6177
+    - - 81.7572
+      - 2.6774
+    - - 81.8226
+      - 2.7428
+    - - 81.8823
+      - 2.8133
+    - - 81.936
+      - 2.8885
+    - - 81.9833
+      - 2.9679
+    - - 82.0239
+      - 3.0509
+    - - 82.0575
+      - 3.137
+    - - 82.0838
+      - 3.2255
+    - - 82.1028
+      - 3.316
+    - - 82.1142
+      - 3.4077
+    - - 82.118
+      - 3.5
+  - - - 11.4142
+      - 12.0
+    - - 11.4094
+      - 12.1168
+    - - 11.3949
+      - 12.2328
+    - - 11.3709
+      - 12.3472
+    - - 11.3376
+      - 12.4592
+    - - 11.2951
+      - 12.5681
+    - - 11.2438
+      - 12.6731
+    - - 11.1839
+      - 12.7735
+    - - 11.116
+      - 12.8686
+    - - 11.0405
+      - 12.9578
+    - - 10.9578
+      - 13.0405
+    - - 10.8686
+      - 13.116
+    - - 10.7735
+      - 13.1839
+    - - 10.6731
+      - 13.2438
+    - - 10.5681
+      - 13.2951
+    - - 10.4592
+      - 13.3376
+    - - 10.3472
+      - 13.3709
+    - - 10.2328
+      - 13.3949
+    - - 10.1168
+      - 13.4094
+    - - 10.0
+      - 13.4142
+    - - 10.0
+      - 13.4142
+    - - 9.8832
+      - 13.4094
+    - - 9.7672
+      - 13.3949
+    - - 9.6528
+      - 13.3709
+    - - 9.5408
+      - 13.3376
+    - - 9.4319
+      - 13.2951
+    - - 9.3269
+      - 13.2438
+    - - 9.2265
+      - 13.1839
+    - - 9.1314
+      - 13.116
+    - - 9.0422
+      - 13.0405
+    - - 8.9595
+      - 12.9578
+    - - 8.884
+      - 12.8686
+    - - 8.8161
+      - 12.7735
+    - - 8.7562
+      - 12.6731
+    - - 8.7049
+      - 12.5681
+    - - 8.6624
+      - 12.4592
+    - - 8.6291
+      - 12.3472
+    - - 8.6051
+      - 12.2328
+    - - 8.5906
+      - 12.1168
+    - - 8.5858
+      - 12.0
+    - - 8.5858
+      - 12.0
+    - - 8.5906
+      - 11.8832
+    - - 8.6051
+      - 11.7672
+    - - 8.6291
+      - 11.6528
+    - - 8.6624
+      - 11.5408
+    - - 8.7049
+      - 11.4319
+    - - 8.7562
+      - 11.3269
+    - - 8.8161
+      - 11.2265
+    - - 8.884
+      - 11.1314
+    - - 8.9595
+      - 11.0422
+    - - 9.0422
+      - 10.9595
+    - - 9.1314
+      - 10.884
+    - - 9.2265
+      - 10.8161
+    - - 9.3269
+      - 10.7562
+    - - 9.4319
+      - 10.7049
+    - - 9.5408
+      - 10.6624
+    - - 9.6528
+      - 10.6291
+    - - 9.7672
+      - 10.6051
+    - - 9.8832
+      - 10.5906
+    - - 10.0
+      - 10.5858
+    - - 10.0
+      - 10.5858
+    - - 10.1168
+      - 10.5906
+    - - 10.2328
+      - 10.6051
+    - - 10.3472
+      - 10.6291
+    - - 10.4592
+      - 10.6624
+    - - 10.5681
+      - 10.7049
+    - - 10.6731
+      - 10.7562
+    - - 10.7735
+      - 10.8161
+    - - 10.8686
+      - 10.884
+    - - 10.9578
+      - 10.9595
+    - - 11.0405
+      - 11.0422
+    - - 11.116
+      - 11.1314
+    - - 11.1839
+      - 11.2265
+    - - 11.2438
+      - 11.3269
+    - - 11.2951
+      - 11.4319
+    - - 11.3376
+      - 11.5408
+    - - 11.3709
+      - 11.6528
+    - - 11.3949
+      - 11.7672
+    - - 11.4094
+      - 11.8832
+    - - 11.4142
+      - 12.0
+  - - - 21.0
+      - 29.5
+    - - 21.0
+      - 12.5
+  - - - 83.4142
+      - 12.0
+    - - 83.4094
+      - 12.1168
+    - - 83.3949
+      - 12.2328
+    - - 83.3709
+      - 12.3472
+    - - 83.3376
+      - 12.4592
+    - - 83.2951
+      - 12.5681
+    - - 83.2438
+      - 12.6731
+    - - 83.1839
+      - 12.7735
+    - - 83.116
+      - 12.8686
+    - - 83.0405
+      - 12.9578
+    - - 82.9578
+      - 13.0405
+    - - 82.8686
+      - 13.116
+    - - 82.7735
+      - 13.1839
+    - - 82.6731
+      - 13.2438
+    - - 82.5681
+      - 13.2951
+    - - 82.4592
+      - 13.3376
+    - - 82.3472
+      - 13.3709
+    - - 82.2328
+      - 13.3949
+    - - 82.1168
+      - 13.4094
+    - - 82.0
+      - 13.4142
+    - - 82.0
+      - 13.4142
+    - - 81.8832
+      - 13.4094
+    - - 81.7672
+      - 13.3949
+    - - 81.6528
+      - 13.3709
+    - - 81.5408
+      - 13.3376
+    - - 81.4319
+      - 13.2951
+    - - 81.3269
+      - 13.2438
+    - - 81.2265
+      - 13.1839
+    - - 81.1314
+      - 13.116
+    - - 81.0422
+      - 13.0405
+    - - 80.9595
+      - 12.9578
+    - - 80.884
+      - 12.8686
+    - - 80.8161
+      - 12.7735
+    - - 80.7562
+      - 12.6731
+    - - 80.7049
+      - 12.5681
+    - - 80.6624
+      - 12.4592
+    - - 80.6291
+      - 12.3472
+    - - 80.6051
+      - 12.2328
+    - - 80.5906
+      - 12.1168
+    - - 80.5858
+      - 12.0
+    - - 80.5858
+      - 12.0
+    - - 80.5906
+      - 11.8832
+    - - 80.6051
+      - 11.7672
+    - - 80.6291
+      - 11.6528
+    - - 80.6624
+      - 11.5408
+    - - 80.7049
+      - 11.4319
+    - - 80.7562
+      - 11.3269
+    - - 80.8161
+      - 11.2265
+    - - 80.884
+      - 11.1314
+    - - 80.9595
+      - 11.0422
+    - - 81.0422
+      - 10.9595
+    - - 81.1314
+      - 10.884
+    - - 81.2265
+      - 10.8161
+    - - 81.3269
+      - 10.7562
+    - - 81.4319
+      - 10.7049
+    - - 81.5408
+      - 10.6624
+    - - 81.6528
+      - 10.6291
+    - - 81.7672
+      - 10.6051
+    - - 81.8832
+      - 10.5906
+    - - 82.0
+      - 10.5858
+    - - 82.0
+      - 10.5858
+    - - 82.1168
+      - 10.5906
+    - - 82.2328
+      - 10.6051
+    - - 82.3472
+      - 10.6291
+    - - 82.4592
+      - 10.6624
+    - - 82.5681
+      - 10.7049
+    - - 82.6731
+      - 10.7562
+    - - 82.7735
+      - 10.8161
+    - - 82.8686
+      - 10.884
+    - - 82.9578
+      - 10.9595
+    - - 83.0405
+      - 11.0422
+    - - 83.116
+      - 11.1314
+    - - 83.1839
+      - 11.2265
+    - - 83.2438
+      - 11.3269
+    - - 83.2951
+      - 11.4319
+    - - 83.3376
+      - 11.5408
+    - - 83.3709
+      - 11.6528
+    - - 83.3949
+      - 11.7672
+    - - 83.4094
+      - 11.8832
+    - - 83.4142
+      - 12.0
+  - - - 25.0
+      - 12.5
+    - - 25.0
+      - 0.0
+  - - - 7.118
+      - 3.5
+    - - 7.1142
+      - 3.5923
+    - - 7.1028
+      - 3.684
+    - - 7.0838
+      - 3.7745
+    - - 7.0575
+      - 3.863
+    - - 7.0239
+      - 3.9491
+    - - 6.9833
+      - 4.0321
+    - - 6.936
+      - 4.1115
+    - - 6.8823
+      - 4.1867
+    - - 6.8226
+      - 4.2572
+    - - 6.7572
+      - 4.3226
+    - - 6.6867
+      - 4.3823
+    - - 6.6115
+      - 4.436
+    - - 6.5321
+      - 4.4833
+    - - 6.4491
+      - 4.5239
+    - - 6.363
+      - 4.5575
+    - - 6.2745
+      - 4.5838
+    - - 6.184
+      - 4.6028
+    - - 6.0923
+      - 4.6142
+    - - 6.0
+      - 4.618
+    - - 6.0
+      - 4.618
+    - - 5.9077
+      - 4.6142
+    - - 5.816
+      - 4.6028
+    - - 5.7255
+      - 4.5838
+    - - 5.637
+      - 4.5575
+    - - 5.5509
+      - 4.5239
+    - - 5.4679
+      - 4.4833
+    - - 5.3885
+      - 4.436
+    - - 5.3133
+      - 4.3823
+    - - 5.2428
+      - 4.3226
+    - - 5.1774
+      - 4.2572
+    - - 5.1177
+      - 4.1867
+    - - 5.064
+      - 4.1115
+    - - 5.0167
+      - 4.0321
+    - - 4.9761
+      - 3.9491
+    - - 4.9425
+      - 3.863
+    - - 4.9162
+      - 3.7745
+    - - 4.8972
+      - 3.684
+    - - 4.8858
+      - 3.5923
+    - - 4.882
+      - 3.5
+    - - 4.882
+      - 3.5
+    - - 4.8858
+      - 3.4077
+    - - 4.8972
+      - 3.316
+    - - 4.9162
+      - 3.2255
+    - - 4.9425
+      - 3.137
+    - - 4.9761
+      - 3.0509
+    - - 5.0167
+      - 2.9679
+    - - 5.064
+      - 2.8885
+    - - 5.1177
+      - 2.8133
+    - - 5.1774
+      - 2.7428
+    - - 5.2428
+      - 2.6774
+    - - 5.3133
+      - 2.6177
+    - - 5.3885
+      - 2.564
+    - - 5.4679
+      - 2.5167
+    - - 5.5509
+      - 2.4761
+    - - 5.637
+      - 2.4425
+    - - 5.7255
+      - 2.4162
+    - - 5.816
+      - 2.3972
+    - - 5.9077
+      - 2.3858
+    - - 6.0
+      - 2.382
+    - - 6.0
+      - 2.382
+    - - 6.0923
+      - 2.3858
+    - - 6.184
+      - 2.3972
+    - - 6.2745
+      - 2.4162
+    - - 6.363
+      - 2.4425
+    - - 6.4491
+      - 2.4761
+    - - 6.5321
+      - 2.5167
+    - - 6.6115
+      - 2.564
+    - - 6.6867
+      - 2.6177
+    - - 6.7572
+      - 2.6774
+    - - 6.8226
+      - 2.7428
+    - - 6.8823
+      - 2.8133
+    - - 6.936
+      - 2.8885
+    - - 6.9833
+      - 2.9679
+    - - 7.0239
+      - 3.0509
+    - - 7.0575
+      - 3.137
+    - - 7.0838
+      - 3.2255
+    - - 7.1028
+      - 3.316
+    - - 7.1142
+      - 3.4077
+    - - 7.118
+      - 3.5
+  - - - 76.0
+      - 33.5
+    - - 58.0
+      - 33.5
+  - - - 85.5
+      - 0.0
+    - - 76.0
+      - 0.0
+  - - - 92.0
+      - 6.5
+    - - 85.5
+      - 0.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.5
+    y: 45.5
+  - reference: J2
+    pin: '2'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 22.5
+    y: 45.5
+  - reference: J2
+    pin: '3'
+    name: NCS
+    net: NCS
+    description: PCB net, function unverified
+    side: front
+    x: 24.5
+    y: 45.5
+  - reference: J2
+    pin: '4'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 26.5
+    y: 45.5
+  - reference: J2
+    pin: '5'
+    name: SCLK
+    net: SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 28.5
+    y: 45.5
+  - reference: J2
+    pin: '6'
+    name: SDIO
+    net: SDIO
+    description: PCB net, function unverified
+    side: front
+    x: 30.5
+    y: 45.5
+  - reference: J1
+    pin: '1'
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 59.5
+    y: 49.0
+  - reference: J1
+    pin: '2'
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 61.5
+    y: 49.0
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 49.0
+  - reference: J1
+    pin: '4'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 65.5
+    y: 49.0
+  - reference: J1
+    pin: '5'
+    name: Net-(C1-Pad1)
+    net: Net-(C1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 67.5
+    y: 49.0
+  - reference: U2
+    pin: '1'
+    name: ENCODER_A
+    net: ENCODER_A
+    description: PCB net, function unverified
+    side: front
+    x: 12.498
+    y: 1.623
+  - reference: U2
+    pin: '2'
+    name: Net-(R10-Pad2)
+    net: Net-(R10-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 12.498
+    y: 4.163
+  - reference: U2
+    pin: '3'
+    name: ENCODER_B
+    net: ENCODER_B
+    description: PCB net, function unverified
+    side: front
+    x: 12.498
+    y: 6.703
+  - reference: J6
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 37.136
+    y: 52.939
+  - reference: J6
+    pin: '2'
+    name: NCS
+    net: NCS
+    description: PCB net, function unverified
+    side: front
+    x: 37.136
+    y: 50.399
+  - reference: J6
+    pin: '3'
+    name: ENCODER_B
+    net: ENCODER_B
+    description: PCB net, function unverified
+    side: front
+    x: 39.676
+    y: 52.939
+  - reference: J6
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 39.676
+    y: 50.399
+  - reference: J6
+    pin: '5'
+    name: L_BTN
+    net: L_BTN
+    description: PCB net, function unverified
+    side: front
+    x: 42.216
+    y: 52.939
+  - reference: J6
+    pin: '6'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 42.216
+    y: 50.399
+  - reference: J6
+    pin: '7'
+    name: unconnected-(J6-Pad7)
+    net: unconnected-(J6-Pad7)
+    description: No named connection in PCB
+    side: front
+    x: 44.756
+    y: 52.939
+  - reference: J6
+    pin: '8'
+    name: SCLK
+    net: SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 44.756
+    y: 50.399
+  - reference: J6
+    pin: '9'
+    name: unconnected-(J6-Pad9)
+    net: unconnected-(J6-Pad9)
+    description: No named connection in PCB
+    side: front
+    x: 47.296
+    y: 52.939
+  - reference: J6
+    pin: '10'
+    name: SDIO
+    net: SDIO
+    description: PCB net, function unverified
+    side: front
+    x: 47.296
+    y: 50.399
+  - reference: J6
+    pin: '11'
+    name: unconnected-(J6-Pad11)
+    net: unconnected-(J6-Pad11)
+    description: No named connection in PCB
+    side: front
+    x: 49.836
+    y: 52.939
+  - reference: J6
+    pin: '12'
+    name: ENCODER_A
+    net: ENCODER_A
+    description: PCB net, function unverified
+    side: front
+    x: 49.836
+    y: 50.399
+  - reference: J6
+    pin: '13'
+    name: unconnected-(J6-Pad13)
+    net: unconnected-(J6-Pad13)
+    description: No named connection in PCB
+    side: front
+    x: 52.376
+    y: 52.939
+  - reference: J6
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 52.376
+    y: 50.399
+  - reference: J6
+    pin: '15'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 54.916
+    y: 52.939
+  - reference: J6
+    pin: '16'
+    name: R_BTN
+    net: R_BTN
+    description: PCB net, function unverified
+    side: front
+    x: 54.916
+    y: 50.399
+  - reference: J5
+    pin: '1'
+    name: unconnected-(J5-Pad1)
+    net: unconnected-(J5-Pad1)
+    description: No named connection in PCB
+    side: front
+    x: 37.136
+    y: 37.699
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 37.136
+    y: 35.159
+  - reference: J5
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 39.676
+    y: 37.699
+  - reference: J5
+    pin: '4'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 39.676
+    y: 35.159
+  - reference: J5
+    pin: '5'
+    name: unconnected-(J5-Pad5)
+    net: unconnected-(J5-Pad5)
+    description: No named connection in PCB
+    side: front
+    x: 42.216
+    y: 37.699
+  - reference: J5
+    pin: '6'
+    name: unconnected-(J5-Pad6)
+    net: unconnected-(J5-Pad6)
+    description: No named connection in PCB
+    side: front
+    x: 42.216
+    y: 35.159
+  - reference: J5
+    pin: '7'
+    name: unconnected-(J5-Pad7)
+    net: unconnected-(J5-Pad7)
+    description: No named connection in PCB
+    side: front
+    x: 44.756
+    y: 37.699
+  - reference: J5
+    pin: '8'
+    name: RUN
+    net: RUN
+    description: PCB net, function unverified
+    side: front
+    x: 44.756
+    y: 35.159
+  - reference: J5
+    pin: '9'
+    name: SWCLK
+    net: SWCLK
+    description: PCB net, function unverified
+    side: front
+    x: 47.296
+    y: 37.699
+  - reference: J5
+    pin: '10'
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 47.296
+    y: 35.159
+  - reference: J5
+    pin: '11'
+    name: SWDIO
+    net: SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 49.836
+    y: 37.699
+  - reference: J5
+    pin: '12'
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 49.836
+    y: 35.159
+  - reference: J5
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 52.376
+    y: 37.699
+  - reference: J5
+    pin: '14'
+    name: BOOTSEL
+    net: BOOTSEL
+    description: PCB net, function unverified
+    side: front
+    x: 52.376
+    y: 35.159
+  - reference: J5
+    pin: '15'
+    name: unconnected-(J5-Pad15)
+    net: unconnected-(J5-Pad15)
+    description: No named connection in PCB
+    side: front
+    x: 54.916
+    y: 37.699
+  - reference: J5
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 54.916
+    y: 35.159
+# END generated CAD

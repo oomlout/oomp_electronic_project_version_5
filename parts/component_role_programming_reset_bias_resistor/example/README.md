@@ -5,7 +5,7 @@
 
 Sets the reset line's resting voltage.
 
-Open an example to see why the board appears here. 371 boards, one example per board.
+Open an example to see why the board appears here. 380 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -182,6 +182,8 @@ Open an example to see why the board appears here. 371 boards, one example per b
 | [example_0222](example_0222/README.md) | [Black Board Artemis · 9ea8de](example_0222/README.md) | R3 |
 | [example_0104](example_0104/README.md) | [Black Board Artemis ATP · 4be990](example_0104/README.md) | R3 |
 | [example_0251](example_0251/README.md) | [Christmas Kit · afccff](example_0251/README.md) | R1 |
+| [example_0377](example_0377/README.md) | [CO2-Ampel-Pro_v12 · b15559](example_0377/README.md) | R1 |
+| [example_0379](example_0379/README.md) | [CP2102N-Breakout_v10 · dc450d](example_0379/README.md) | R1 |
 | [example_0131](example_0131/README.md) | [cryptocape · 5ced6c](example_0131/README.md) | R1 |
 | [example_0026](example_0026/README.md) | [CSS811 CO2 TVOC Breakout · 14f250](example_0026/README.md) | R2 |
 | [example_0300](example_0300/README.md) | [DA16200 Thing Plus · d1a3bf](example_0300/README.md) | R13 |
@@ -190,6 +192,7 @@ Open an example to see why the board appears here. 371 boards, one example per b
 | [example_0057](example_0057/README.md) | [Easy Driver · 2b196a](example_0057/README.md) | R15 |
 | [example_0132](example_0132/README.md) | [EL Sequencer · 5cf2a6](example_0132/README.md) | R8 |
 | [example_0248](example_0248/README.md) | [Electrolama 12-pin SPI TPM A1 · af098b](example_0248/README.md) | R3 |
+| [example_0375](example_0375/README.md) | [ESP-WROOM02-Breakout_v10 · 550245](example_0375/README.md) | R1, R5 |
 | [example_0142](example_0142/README.md) | [ESP32 · 63cfd7](example_0142/README.md) | R8 |
 | [example_0056](example_0056/README.md) | [ESP32 BLDC Motor Driver · 2ae693](example_0056/README.md) | R16 |
 | [example_0183](example_0183/README.md) | [ESP32 Lo Ra 1 Channel Gateway · 7c83a9](example_0183/README.md) | R1, R4 |
@@ -206,7 +209,9 @@ Open an example to see why the board appears here. 371 boards, one example per b
 | [example_0111](example_0111/README.md) | [Geiger Counter · 510018](example_0111/README.md) | R11 |
 | [example_0285](example_0285/README.md) | [Gram Piano · c5c9af](example_0285/README.md) | R2 |
 | [example_0220](example_0220/README.md) | [Graphic LCD Backpack · 9e331d](example_0220/README.md) | R1 |
+| [example_0380](example_0380/README.md) | [HDMI-Display_v11 · dce910](example_0380/README.md) | R12 |
 | [example_0155](example_0155/README.md) | [Interactive Spark Fun Badge · 6b1106](example_0155/README.md) | R1 |
+| [example_0373](example_0373/README.md) | [KitTen · 18e808](example_0373/README.md) | R3 |
 | [example_0010](example_0010/README.md) | [Lily Pad Arduino Simple Snap · 079796](example_0010/README.md) | R3 |
 | [example_0302](example_0302/README.md) | [Lily Pad Dev · d5a61f](example_0302/README.md) | R2 |
 | [example_0114](example_0114/README.md) | [Lily Pad Dev Simple · 5217e7](example_0114/README.md) | R2 |
@@ -218,6 +223,7 @@ Open an example to see why the board appears here. 371 boards, one example per b
 | [example_0022](example_0022/README.md) | [Lily Tiny · 1330e4](example_0022/README.md) | R1 |
 | [example_0083](example_0083/README.md) | [Lilypad Arduino USB · 3b730e](example_0083/README.md) | R3 |
 | [example_0112](example_0112/README.md) | [Logomatic · 510205](example_0112/README.md) | R1 |
+| [example_0374](example_0374/README.md) | [LoRa-Bee_v10 · 44a427](example_0374/README.md) | R1 |
 | [example_0031](example_0031/README.md) | [Lumi Drive · 16af89](example_0031/README.md) | R10 |
 | [example_0259](example_0259/README.md) | [makey makey · b245f0](example_0259/README.md) | R3 |
 | [example_0239](example_0239/README.md) | [Menta · a8a860](example_0239/README.md) | R1 |
@@ -226,6 +232,7 @@ Open an example to see why the board appears here. 371 boards, one example per b
 | [example_0282](example_0282/README.md) | [Metro Mini 328 STEMMA QT · c07e74](example_0282/README.md) | R8 |
 | [example_0078](example_0078/README.md) | [Metro THM+LDO · 3a104c](example_0078/README.md) | R8 |
 | [example_0096](example_0096/README.md) | [Metro THM+LDO CP2104 · 472399](example_0096/README.md) | R8 |
+| [example_0376](example_0376/README.md) | [MI0283QT_v10 · 61900a](example_0376/README.md) | R7 |
 | [example_0312](example_0312/README.md) | [Micro ATX · db9253](example_0312/README.md) | R3 |
 | [example_0098](example_0098/README.md) | [Micro Mod Artemis Processor Board · 484015](example_0098/README.md) | R14 |
 | [example_0356](example_0356/README.md) | [Micro Mod Asset Tracker · f72512](example_0356/README.md) | R15 |
@@ -246,6 +253,7 @@ Open an example to see why the board appears here. 371 boards, one example per b
 | [example_0021](example_0021/README.md) | [Papa Soundie · 12f2a8](example_0021/README.md) | R9 |
 | [example_0047](example_0047/README.md) | [PCA9546 Breakout · 222e28](example_0047/README.md) | R6 |
 | [example_0294](example_0294/README.md) | [picodvi · caf987](example_0294/README.md) | R1 |
+| [example_0372](example_0372/README.md) | [PoE to USB-C PD adapter · 2579e6](example_0372/README.md) | R32 |
 | [example_0196](example_0196/README.md) | [Pro Mini Candy · 8682bf](example_0196/README.md) | R2 |
 | [example_0040](example_0040/README.md) | [Purpletooth Jamboree · 1ea811](example_0040/README.md) | R10 |
 | [example_0203](example_0203/README.md) | [Qduino Mini · 8cdc26](example_0203/README.md) | R8 |
@@ -282,6 +290,7 @@ Open an example to see why the board appears here. 371 boards, one example per b
 | [example_0280](example_0280/README.md) | [Red Bot · bef3a8](example_0280/README.md) | R1 |
 | [example_0358](example_0358/README.md) | [Red Five · f86e88](example_0358/README.md) | R20, R6 |
 | [example_0236](example_0236/README.md) | [Red VThing Plus · a80b4f](example_0236/README.md) | R20, R6 |
+| [example_0378](example_0378/README.md) | [RedFly-Shield_v11 · db3c16](example_0378/README.md) | R2 |
 | [example_0265](example_0265/README.md) | [Reference Station · b441a6](example_0265/README.md) | R3, R64 |
 | [example_0341](example_0341/README.md) | [RG Medium Matrix · f1478a](example_0341/README.md) | R1 |
 | [example_0238](example_0238/README.md) | [RGB Matrix · a89e9f](example_0238/README.md) | R1 |

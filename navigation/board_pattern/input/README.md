@@ -4,7 +4,7 @@
 [board_pattern](../README.md) / [input](README.md)
 
 <!-- square:start -->
-[87 boards in this branch](../../../parts/board_pattern_input/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_input/README_AI.md)
+[89 boards in this branch](../../../parts/board_pattern_input/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_input/README_AI.md)
 
 [<img src="../../../parts/board_pattern_input/pattern.svg" width="390" alt="Input observed module frequencies">](../../../parts/board_pattern_input/pattern.svg) [<img src="../../../parts/oomp_project_github_adafruit_adafruit_standalone_capacitive_sensor_pcb_adafruit_at42_qt1070_breakout_current/oomp_normalized/presentation/module_square.svg" width="390" alt="05aa0a board example">](../../../parts/board_pattern_input/example/example_0001/README.md)
 
@@ -16,13 +16,13 @@
 - [Button](button/README.md) · 9
 - [Encoder](encoder/README.md) · 9
 - [Gamepad](gamepad/README.md) · 2
-- [Joystick](joystick/README.md) · 8
+- [Joystick](joystick/README.md) · 9
 - [Keyboard](keyboard/README.md) · 2
 - [Keypad](keypad/README.md) · 9
 - [Potentiometer](potentiometer/README.md) · 3
 - [Switch](switch/README.md) · 8
 - [Touch](touch/README.md) · 15
-- [Trackball](trackball/README.md) · 1
+- [Trackball](trackball/README.md) · 2
 
 ## What the boards share
 

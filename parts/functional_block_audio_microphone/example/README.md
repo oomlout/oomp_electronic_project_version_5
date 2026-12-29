@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Microphone examples
 
-[Parent function](../README.md) · 35 distinct designs · 43 occurrences
+[Parent function](../README.md) · 38 distinct designs · 46 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -40,4 +40,7 @@
 | [example_0033](example_0033/README.md) | Spark Fun ADMP401 Breakout · c87bc7 | sparkfun | 1 | 1 |
 | [example_0034](example_0034/README.md) | Spark Fun Analog MEMS Microphone Breakout VM2020 · ca5d96 | sparkfun | 1 | 1 |
 | [example_0035](example_0035/README.md) | Spark Fun Analog MEMS Microphone Breakout ICS40180 · eb7747 | sparkfun | 1 | 1 |
+| [example_0036](example_0036/README.md) | reCamera S101 OV5647 v1.1 · 0151a1 | seeed_studio | 1 | 1 |
+| [example_0037](example_0037/README.md) | reCamera S401 GC2053 · 5abe94 | seeed_studio | 1 | 1 |
+| [example_0038](example_0038/README.md) | Mic-Breakout_v10 · 6abecb | watterott | 1 | 1 |
 <!-- block-examples:end -->

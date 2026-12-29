@@ -11,22 +11,22 @@ adapter: ["049b61", "056a18", "06c65d", "0d20bd", "132808", "14819a", "1c2269", 
   "d78236", "d8dc85", "e05911", "ebc133", "ec6c5a", "ed1169", "f1c482", "f4f799",
   "f94001", "faafa7", "ff3378"]
 adapter/carrier: ["02d549", "0833c8", "1452b7", "1ca519", "2ba73a", "336e10", "565d7b", "58bfda",
-  "6fc0aa", "847aee", "938029", "95be97", "b48389", "c66d18", "c7b93c"]
+  "6fc0aa", "847aee", "938029", "95be97", "b48389", "c66d18", "c7b93c", "4ee5db", "d4df8b", "d583d4"]
 adapter/debug: ["8f77e9", "a549fc"]
-adapter/display: ["2bf1b3", "4e059b", "ce27df"]
+adapter/display: ["2bf1b3", "4e059b", "ce27df", "8981b5", "d96261"]
 adapter/flex: ["d66e53"]
-adapter/floppy: ["6e57e9"]
+adapter/floppy: ["6e57e9", "3dcc4c"]
 adapter/i2c: ["0ae113", "3ab93e", "4d15a5", "83930e", "ae7454", "b3985d", "b7835b", "bec89a",
-  "c3628b", "c389e3", "c601ee", "c6327b", "e22c11", "f8fdb2", "fb812e"]
+  "c3628b", "c389e3", "c601ee", "c6327b", "e22c11", "f8fdb2", "fb812e", "44a93f"]
 adapter/isp: ["74750a", "ede7ba"]
 adapter/jst: ["42ba34"]
 adapter/rfid: ["56f114"]
 adapter/sd: ["27fb54", "60dc98", "d20234"]
 adapter/serial: ["4c593d"]
-adapter/terminal: ["5d81ff", "b3aa8c"]
+adapter/terminal: ["5d81ff", "b3aa8c", "483e45", "8f295d"]
 adapter/textile: ["901b1b"]
 adapter/usb: ["200d87", "4f370a", "5c502f", "6980f6", "6ac7f5", "86e26b", "b4374c", "fb5503",
-  "fcfd4b"]
+  "fcfd4b", "4d9885", "ad5796"]
 adapter/video: ["8a2c27"]
 analog/adc: ["037c7e", "04b716", "0ad2ba", "214b07", "362da6", "53b2a4", "5e1955", "6b40b5",
   "89d6be", "8afcd2", "993167", "cc5ea6", "edd1bf"]
@@ -44,9 +44,9 @@ audio: ["12f2a8", "135f0c", "16b84b", "1ea811", "22d015", "307847", "39cfa9", "3
   "416d50", "47af0e", "4b8b8d", "4eaf0d", "56df63", "59bf70", "702cc9", "73232b",
   "7b2a26", "8b0441", "92e5f0", "96af0a", "a451b6", "ac7323", "b32588", "bf542b",
   "c23608", "c87bc7", "d9dc20", "e46747", "ea41bb", "ed33ff", "f00eb8", "f1cf7e",
-  "f4a3ff", "f6776d", "f73558", "ffd8c6"]
+  "f4a3ff", "f6776d", "f73558", "ffd8c6", "a14664"]
 audio/amplifier: ["0ca2cf", "2e5374", "3bd3a0", "6f5c5e", "95f0d6", "9e0caa", "a88a2d", "b7aa94",
-  "df1d59", "f5dc78"]
+  "df1d59", "f5dc78", "4a17f9", "919c06"]
 audio/analyzer: ["ce1ace"]
 audio/buzzer: ["0c8ef1", "b4dc42"]
 audio/codec: ["1e04fb", "e029f8", "e32465"]
@@ -54,7 +54,7 @@ audio/dac: ["3ac638"]
 audio/effects: ["c56e67"]
 audio/equalizer: ["ff3de6"]
 audio/microphone: ["2a57cf", "2c77ef", "6552fa", "6cb421", "9f7f76", "bae3f6", "ca5d96", "d66589",
-  "eb7747"]
+  "eb7747", "6abecb"]
 audio/midi: ["1b296c"]
 audio/pedal: ["a16cb4", "b41db7"]
 audio/piano: ["c5c9af"]
@@ -70,7 +70,7 @@ clock/realtime: ["041ec4", "08d4ed", "0fbea0", "2400cf", "246972", "2ca178", "3e
   "9af218", "ae8db1", "be6574", "c93838", "d99f8e", "eb1a4c", "fc2ba5"]
 clock/timer: ["594594", "8f0e80", "a99137", "adfaa1"]
 controller: ["1823f8", "30d43c", "46bc39", "4d8396", "5c3298", "8d11ce", "8dc4e5", "8efbda",
-  "ac050a", "d5a61f", "dd6d01"]
+  "ac050a", "d5a61f", "dd6d01", "1e3066"]
 controller/autopilot: ["f9d0af"]
 controller/badge: ["1a3356", "6b1106", "e2dc2f"]
 controller/cnc: ["fcf525"]
@@ -95,12 +95,12 @@ display: ["08e81e", "129b85", "19b828", "295755", "29d15f", "2bd9c4", "31474c", 
   "cef1e7", "df672c", "e05817", "e2a1e0", "e34631", "e718e4", "eaa3a9", "f69bf0",
   "fe42b9"]
 display/alphanumeric: ["32cc1e", "4145b6", "7a1585", "936b9e", "b0362f"]
-display/bargraph: ["3c691f"]
+display/bargraph: ["3c691f", "86e2a1"]
 display/displayport: ["f8eb08"]
 display/dvi: ["00ebb6", "4e1154", "6f4016", "9df1fd", "b078c7", "caf987", "dcd7eb", "e1d9e5"]
 display/e_paper: ["0ab7f0", "0b993b", "184dd4", "2b5c6e", "2cd28a", "301115", "322084", "480f35",
   "4b0ba4", "5c5bfd", "6e5095", "7ed2bc", "b95aa8", "e11881", "f32d71"]
-display/hdmi: ["4f78bc", "84953d", "fb127e"]
+display/hdmi: ["4f78bc", "84953d", "fb127e", "dce910"]
 display/lcd: ["16803c", "252661", "265590", "5abc24", "9e2667", "9e331d", "9ffbca", "ae0438",
   "bda88a", "c12fa0", "fa8031"]
 display/led_matrix: ["0e03b6", "1af776", "23b822", "33d726", "35001a", "922455", "ab7069", "b7d1fe",
@@ -116,7 +116,7 @@ display/tft: ["00503b", "00b3fe", "09231e", "0b79b4", "142eff", "15d860", "179d2
   "5771f0", "578811", "5838b1", "5a22eb", "5a5393", "5e9daf", "6d2da6", "8277b4",
   "82a1da", "945ab4", "9c8c5a", "9d2db0", "9f757f", "a7745b", "aa4a21", "b20408",
   "b2ad74", "b8ff7a", "c4e37d", "c5c867", "d9150f", "dc5d6d", "e01f0b", "e177d4",
-  "f142cf", "f23141", "f37081"]
+  "f142cf", "f23141", "f37081", "1c2138", "61900a"]
 display/vfd: ["c3db2e"]
 display/video_overlay: ["f6adaf"]
 drive: ["089c8d", "802a07"]
@@ -132,13 +132,13 @@ drive/relay: ["161b11", "38cf35", "449dd6", "695ff4", "acfd49", "d41792", "f5e93
 drive/servo: ["0a0dcc", "171381", "382da2", "46993b", "9c99c2", "bdef94", "cfd3a9"]
 drive/solenoid: ["8697da", "8e789c"]
 drive/stepper: ["2b196a", "3f2b60", "3f9f33", "6a1dc0", "6aaae5", "89dc16", "8fbb61", "a60d16",
-  "f91a07"]
+  "f91a07", "8e0110", "18a0d5"]
 gnss: ["1273b3", "12e84b", "199a35", "217bd6", "237f4c", "252cb3", "2ddc54", "300ec9",
   "3053ef", "32d6f5", "3b55c3", "440156", "4afdf5", "53b5b4", "55b93e", "565307",
   "6f2213", "7b8ce7", "806170", "83f40f", "842db6", "877a76", "87ed09", "89a165",
   "9d5c3b", "a40f06", "b7e900", "b9348e", "bb6998", "c6254f", "c9636b", "caa9fc",
   "ce13b9", "d0db7f", "d7258c", "d81fcc", "e57a8d", "e972c7", "f05798", "f06207",
-  "f7d9d3", "f8875f"]
+  "f7d9d3", "f8875f", "266fb4"]
 gnss/correction_receiver: ["1478c3"]
 gnss/dead_reckoning: ["2b6580", "47fe07", "bd1177", "c6fe3e"]
 gnss/dual_receiver: ["38c0df"]
@@ -157,7 +157,7 @@ input/button: ["1ec6dc", "27913e", "31f777", "33eb21", "37e80f", "73382d", "8e35
 input/encoder: ["13f1cb", "209126", "6244e9", "640186", "787475", "8499d8", "b4b4d2", "ce15bc",
   "e77461"]
 input/gamepad: ["26d0b0", "f7795e"]
-input/joystick: ["17a6a7", "7c9cc0", "7fe888", "a304ef", "a3d564", "c39d42", "ca582c", "d4d705"]
+input/joystick: ["17a6a7", "7c9cc0", "7fe888", "a304ef", "a3d564", "c39d42", "ca582c", "d4d705", "4f45ce"]
 input/keyboard: ["1846ab", "8a7ed4"]
 input/keypad: ["16958c", "41bc90", "4c8425", "71320b", "94dbeb", "a19e9f", "b726e5", "dd3878",
   "fd40db"]
@@ -165,14 +165,14 @@ input/potentiometer: ["997a33", "a43969", "c12373"]
 input/switch: ["2a4232", "39e6ce", "46431a", "892843", "a5b736", "a5d427", "e2dc1f", "f6d889"]
 input/touch: ["05e55d", "25b6d0", "2a641e", "4ca6db", "598fea", "5f9cc6", "7f0f0e", "897d5d",
   "967bab", "b245f0", "d87c7e", "daa10f", "e253fa", "e347ff", "ff5647"]
-input/trackball: ["ff6def"]
+input/trackball: ["ff6def", "b6b4fd"]
 interface: ["114d07", "149ef8", "2c8761", "2f9318", "409e78", "424502", "468122", "46b6bf",
   "50ee58", "60bece", "754d32", "7f2605", "94386e", "b0afee", "c38e76", "ebf53f",
   "ecd2e3", "fdb77b"]
-interface/bus_adapter: ["347e59"]
-interface/bus_analyzer: ["a452a8", "ac0d97"]
-interface/camera: ["5b44ab"]
-interface/can: ["411239", "772258", "d66458", "fbb75d"]
+interface/bus_adapter: ["347e59", "12aced", "92749c", "49f263"]
+interface/bus_analyzer: ["a452a8", "ac0d97", "b40781"]
+interface/camera: ["5b44ab", "0151a1", "5abe94"]
+interface/can: ["411239", "772258", "d66458", "fbb75d", "809c12"]
 interface/differential_i2c: ["090baa", "893dfb", "af47ff"]
 interface/ethernet: ["7eda92", "866b8d", "e20dae", "fa03be"]
 interface/floppy: ["c5824e"]
@@ -182,21 +182,21 @@ interface/i2c_buffer: ["87fa78"]
 interface/i2c_hub: ["32affd", "540383", "73f71d", "7e3bca", "e4112f", "ee71e1"]
 interface/i2c_multiplexer: ["222e28", "40c8f9", "c20efe", "ce29e4"]
 interface/i2c_one_wire: ["1d2135", "a5277a"]
-interface/infrared: ["120f10", "2e3b1e", "663666", "99532e", "b685e6"]
+interface/infrared: ["120f10", "2e3b1e", "663666", "99532e", "b685e6", "82dc8d"]
 interface/io_expander: ["1c4eea", "4153c5", "98872c", "a60268", "aedf2a", "aef311", "b260b6", "bb13ba"]
 interface/isolation: ["bec5fd"]
 interface/level_translation: ["2b8278", "3b7028", "4b4b51", "5c63b8", "7b50df", "7ca0f4", "82a7cf", "8acd85",
-  "9f54c2", "de6f60", "ee0387"]
+  "9f54c2", "de6f60", "ee0387", "4c9375"]
 interface/midi: ["2528e1", "85c7ea"]
 interface/obd: ["f478e0"]
-interface/rs232: ["0582d0", "51200b", "6ff8dd", "ef25de"]
+interface/rs232: ["0582d0", "51200b", "6ff8dd", "ef25de", "280b17"]
 interface/rs485: ["542366", "c27bdb"]
 interface/rtk_adapter: ["173bc5", "8bb00f"]
 interface/scanner: ["5e9350"]
 interface/trrs_usb: ["7db4f9"]
 interface/usb_bridge: ["33555c", "3fe99a", "7b2ba0", "b60507", "db5d71", "e2fd1b"]
 interface/usb_cc: ["2bd33e"]
-interface/usb_host: ["b037fb", "bb6eef", "fa5936"]
+interface/usb_host: ["b037fb", "bb6eef", "fa5936", "a60e06"]
 interface/usb_hub: ["635d73", "7b2916", "fad230"]
 interface/usb_i2c: ["2b7d51"]
 interface/usb_isolator: ["5b8893"]
@@ -204,10 +204,10 @@ interface/usb_spi: ["530b6d"]
 interface/usb_switch: ["7c4382", "873d63"]
 interface/usb_uart: ["0d8397", "120de7", "29f99e", "3bc986", "40d394", "44e0a0", "597d60", "701cca",
   "75c7ec", "7cf135", "82a277", "8be6d6", "90b4c5", "950e76", "aa39e5", "aa615d",
-  "acfa90", "c0bf4b", "d13797", "d44969", "d7f939", "dac161", "ff5855"]
+  "acfa90", "c0bf4b", "d13797", "d44969", "d7f939", "dac161", "ff5855", "dc450d"]
 lighting: ["1193dd", "1e7d3b", "2838d1", "400ede", "45de4d", "5cf2a6", "72edaa", "76b9e6",
   "7fafdc", "8aeb4f", "8d5501", "9c7a1f", "9dd640", "afccff", "b20c55", "c3a957",
-  "c6a3c4", "cc30f0", "d70410", "daddf8", "eb3fd2", "eb4900", "f60678"]
+  "c6a3c4", "cc30f0", "d70410", "daddf8", "eb3fd2", "eb4900", "f60678", "953fb7", "cf8471", "dbc53e"]
 lighting/addressable_led: ["01bcb6", "08649f", "178a0c", "276bef", "45da63", "4eefaa", "4f1814", "581097",
   "656b0b", "67295b", "6d3a76", "789acf", "7aa9d2", "7c106a", "830891", "9795d8",
   "9cb623", "a2b68b", "a8e67b", "aa1677", "b0c79b", "b7060d", "c318ea", "c4add0",
@@ -218,7 +218,7 @@ lighting/controller: ["0bf51b", "16af89", "6a95c0", "848244", "8f8b04", "a7e35e"
 lighting/led_driver: ["40c0ec", "8abfba", "a14eab", "fd5afe"]
 lighting/level_shifter: ["03d93b", "f8ff1a"]
 lighting/matrix: ["0577e4", "27263e", "297563", "457be5", "a89e9f", "baccbe"]
-lighting/rgb: ["7d7007", "d56100", "e683d8"]
+lighting/rgb: ["7d7007", "d56100", "e683d8", "4fe01d"]
 logic: ["9aeeef"]
 logic/and: ["9d4c8a"]
 logic/or: ["e7b816"]
@@ -234,7 +234,7 @@ mcu/avr: ["0020e4", "079796", "0a443d", "0bd6e5", "0d9e63", "10a0b7", "1330e4", 
   "789ec8", "80430a", "82f4ff", "8682bf", "8b2f51", "8cdc26", "90c707", "9b1a52",
   "9e3c8c", "a4d0c8", "a7d846", "a8a860", "a8c1f3", "ab207e", "c07e74", "c3475d",
   "c82784", "ca1156", "cdf6ac", "cfb632", "d2c3a7", "e175ef", "e43d58", "ee2afd",
-  "ef4e7d", "f05299", "f98347", "fa74d4"]
+  "ef4e7d", "f05299", "f98347", "fa74d4", "18e808"]
 mcu/ch32: ["6cb89c"]
 mcu/ch55: ["52a5d4", "5fe10d"]
 mcu/esp32: ["073941", "087d07", "0fbcce", "11d49f", "14743f", "14e1bf", "16a614", "27b301",
@@ -242,7 +242,7 @@ mcu/esp32: ["073941", "087d07", "0fbcce", "11d49f", "14743f", "14e1bf", "16a614"
   "4edbf9", "61f093", "63cfd7", "69d444", "6a76ad", "7c6de6", "968dca", "9b9739",
   "9f97d4", "a2d62c", "aa550e", "afcd33", "b2b6b3", "bb6a49", "bdaea9", "c2218f",
   "c6839c", "cd4e92", "e2d1f7", "f454df", "feec75"]
-mcu/esp8266: ["73e883", "a3a917", "b5d738", "b75af0", "c48b8c", "f32cdc"]
+mcu/esp8266: ["73e883", "a3a917", "b5d738", "b75af0", "c48b8c", "f32cdc", "550245"]
 mcu/fe310: ["a80b4f", "f86e88"]
 mcu/imxrt: ["3339c7", "3c3c17", "521f34"]
 mcu/nrf52: ["09ee16", "788d4a", "7a1676", "a2973c", "e43785", "e5aa26", "f552a2"]
@@ -252,15 +252,15 @@ mcu/psoc: ["5fa4ef", "c8cbe4"]
 mcu/rp2040: ["02a790", "040a10", "167c64", "1f2a53", "22118c", "231741", "27c9b5", "358d68",
   "4b4266", "4cf6f1", "52d1e8", "68dfdc", "73492a", "89d7b0", "a476ca", "dc3a29",
   "ef9673", "f3ec36", "faf9a0"]
-mcu/rp2350: ["001761", "933e6f", "b96645", "f46aa4"]
+mcu/rp2350: ["001761", "933e6f", "b96645", "f46aa4", "9a3451"]
 mcu/samd: ["137e36", "14b339", "181d79", "48b7ab", "4ccab6", "4da17b", "4f26bd", "639bac",
   "6e5c66", "70557d", "82375b", "91c64b", "941068", "94df72", "a8012a", "ab3b8c",
   "abf90f", "c074e0", "c201c3", "c822b8", "c9570e", "cd5469", "dc39eb", "df88bd",
   "e2d77b", "e47843", "f501be", "f63960"]
-mcu/stm32: ["169557", "6411bb", "8c696e", "d245e1", "d861a8"]
+mcu/stm32: ["169557", "6411bb", "8c696e", "d245e1", "d861a8", "7ba59d"]
 non_electrical/artwork: ["1fdb9b", "2c24b4", "5f79b7", "8cc394", "b8d908", "c38baa", "c7b7fc", "fb34e8"]
 non_electrical/mechanical: ["29bd80", "52f4eb", "986f04", "b37b1b", "c05c24", "c5ecba"]
-power/battery: ["319c6a", "3523b4"]
+power/battery: ["319c6a", "3523b4", "bf72fb"]
 power/battery/charger: ["0bcb93", "0edc6b", "10fe82", "125567", "268023", "3246a5", "381cf8", "4dc58d",
   "505800", "544594", "5586cc", "618f3d", "6839c7", "713775", "72d352", "76efbe",
   "88053a", "917c75", "959f58", "95d659", "9b8a20", "ab4e62", "b00aaf", "b99ff2",
@@ -277,16 +277,16 @@ power/converter/buck: ["006fa0", "0706d6", "2ba6f5", "5d081c", "778ebc", "92f702
   "a74c23", "f5aa88"]
 power/converter/buck_boost: ["35dcd4", "7b93a2"]
 power/converter/led_driver: ["60a77e", "8a377d"]
-power/converter/linear: ["037203", "15c374", "2c11ac"]
+power/converter/linear: ["037203", "15c374", "2c11ac", "26c918", "761900"]
 power/converter/split_rail: ["e3d0a2"]
-power/converter/usb_pd: ["5be84f", "b2418a", "fa3245"]
-power/distribution: ["8a645f"]
+power/converter/usb_pd: ["5be84f", "b2418a", "fa3245", "2579e6", "34464a"]
+power/distribution: ["8a645f", "1bc74f"]
 power/electronic_load: ["c92542"]
 power/protection: ["41e253"]
 power/switch: ["739098", "745911", "75a700", "9bd48c"]
 power/switch/ideal_diode: ["89b582", "ee6433", "eee778"]
 programming: ["3cfcf5", "5e11f3", "7ffbf1"]
-programming/adapter: ["d278ad"]
+programming/adapter: ["d278ad", "71db77", "97bad0", "e25dbd"]
 programming/avr: ["65e460", "b6d224", "b8852d"]
 programming/isp: ["52b35e", "9abf7d"]
 programming/test_fixture: ["2b4cf7"]
@@ -306,11 +306,11 @@ radio/cellular: ["10b229", "2ed476", "336550", "3c01c2", "6963e5", "a8b1af", "ae
   "e20525", "f40de6", "f72512"]
 radio/fm: ["01fa45", "55f248", "7e0f2f", "b26e97", "b5deec"]
 radio/fm_transmitter: ["e15d81"]
-radio/lora: ["7c83a9", "81c270", "8702d6", "afe258", "da55cc", "f00edd", "f350ea"]
+radio/lora: ["7c83a9", "81c270", "8702d6", "afe258", "da55cc", "f00edd", "f350ea", "44a427"]
 radio/nfc: ["1a6b8b", "292f56"]
 radio/rfid_reader: ["449334", "ad1466", "c0e8d2"]
 radio/satellite: ["501c71", "e8a91b"]
-radio/wifi: ["16be4b", "19650e", "1c50ce", "3449bf", "38c507", "7179e5", "c14ced", "d93c28"]
+radio/wifi: ["16be4b", "19650e", "1c50ce", "3449bf", "38c507", "7179e5", "c14ced", "d93c28", "db3c16"]
 radio/xbee: ["15f983", "1ac96f", "499383", "814b21", "ab2406", "ba2df0", "cd881f", "dcfccf",
   "e73d07"]
 review: ["033b43", "03505a", "0cdb2d", "0cf8dd", "0d6455", "0e8ea7", "14e497", "164d24",
@@ -326,7 +326,7 @@ sensor: ["161694", "36cce0", "7f454c", "a26beb", "abc215", "cc8a6e", "f03a49"]
 sensor/capacitive: ["ac2a45"]
 sensor/current: ["0d8736", "10983b", "12c54e", "13a568", "1d317c", "2f9043", "35ee05", "579fca",
   "717cfa", "80cdc7", "9228d8", "995e57", "9cdaa2", "a23334", "a706c6", "ad9943",
-  "c29c2f", "d2d359", "e9043f"]
+  "c29c2f", "d2d359", "e9043f", "4d8c83"]
 sensor/environmental: ["d94306"]
 sensor/environmental/air_quality: ["14f250", "27af3f", "2b98c6", "2e68ee", "72b0b1", "815252", "87b53c", "8be24d",
   "aa717a", "b56a90", "b68908", "d8e676", "f87bba"]
@@ -334,16 +334,16 @@ sensor/environmental/airflow: ["1bcbd2"]
 sensor/environmental/atmospheric_pressure: ["00896c", "0c4fe4", "18cbbd", "266e44", "27abe3", "32819d", "382387", "4b1a72",
   "4db339", "522cc1", "527216", "60a096", "6baba4", "6d2494", "712b5c", "78ac17",
   "7e9199", "84e4f3", "8e6160", "95a7a2", "b8811a", "c88f3e", "d6cbe3", "d97155",
-  "dd98c7", "ebe5b9", "ef5e47", "f5b026", "fa909c", "fc6419", "fe1d7b"]
+  "dd98c7", "ebe5b9", "ef5e47", "f5b026", "fa909c", "fc6419", "fe1d7b", "8d51b3"]
 sensor/environmental/carbon_dioxide: ["059954", "30c6a1", "31610c", "6972ad", "758303", "7a27aa", "a4c0ba", "b9d961",
-  "c686ca"]
+  "c686ca", "b15559"]
 sensor/environmental/fluid_pressure: ["267362", "900173", "b9c573"]
 sensor/environmental/humidity: ["1fc662", "226edc", "2db3b8", "31c2ca", "32a0b8", "4e669e", "5ccc33", "769e3e",
   "8d7372", "8ffae4", "939e98", "94b584", "973ab4", "b94c7d", "bcd36b", "d42faa",
   "dc1e87", "e4254e", "e59407", "f0f01d", "f15f3f", "fe589a"]
 sensor/environmental/lightning: ["b4b9cb"]
 sensor/environmental/multi_parameter: ["0322ac", "11c933", "603e7e", "655b72", "91f4a3", "92a57e", "9a9482", "a1aca7",
-  "a733a2", "abac98", "acbc76", "b0e3c4", "c26c82", "d42e21"]
+  "a733a2", "abac98", "acbc76", "b0e3c4", "c26c82", "d42e21", "543deb", "8cf6b9"]
 sensor/environmental/particulate_matter: ["2e25e9", "6609c1", "eb536c", "fef171"]
 sensor/environmental/weather: ["489b92", "59aae8", "6d244f"]
 sensor/fire: ["5a084e", "b247a9", "dd9bc6"]
@@ -363,9 +363,9 @@ sensor/gas/volatile_organic_compounds: ["4ca406", "4cec37", "697fc3", "69bc0b"]
 sensor/heart_rate: ["3062dd", "4ed183"]
 sensor/heart_rate/optical: ["381743", "733f16"]
 sensor/load_cell: ["0b3ba5", "29ad9a", "3bf145", "53c111", "5959c7", "63ac24", "6af9ea", "b49130"]
-sensor/magnetic/compass: ["08dc25", "3f2db9", "7342c3", "94bd53", "a36d49", "f567c0"]
+sensor/magnetic/compass: ["08dc25", "3f2db9", "7342c3", "94bd53", "a36d49", "f567c0", "60647e"]
 sensor/magnetic/field: ["408fd1", "4ccd4a", "5ce53e", "752be4", "8c38e5", "904c9d", "b879c5", "bab5bb",
-  "cce162", "d4ce5a", "d63727", "dab711", "e84a77", "ffc22d"]
+  "cce162", "d4ce5a", "d63727", "dab711", "e84a77", "ffc22d", "4bedd3"]
 sensor/magnetic/hall_switch: ["206ba1", "5a36e3", "ac9e2d"]
 sensor/magnetic/imaging: ["6e8748"]
 sensor/magnetic/linear_hall: ["566391", "57dea1", "abde34"]
@@ -400,7 +400,7 @@ sensor/optical/infrared/receiver: ["204662", "7e0ec4", "b0cdff"]
 sensor/optical/interrupter: ["8de0aa"]
 sensor/optical/proximity: ["059356", "15c4c0", "1edd22", "217b5a", "3f3a63", "95a41b", "abc78d", "abd199",
   "abdced", "aee917", "b2ff66", "e418fa"]
-sensor/optical/reflective: ["242986", "5b04df", "5eaea7", "8309b6", "906b14", "abd0ec", "b08476", "ccb118"]
+sensor/optical/reflective: ["242986", "5b04df", "5eaea7", "8309b6", "906b14", "abd0ec", "b08476", "ccb118", "9050d5"]
 sensor/optical/spectral: ["2e133d", "7024c6", "80ec79", "8cf001", "a2f44d", "bf6679", "f4dbc1"]
 sensor/optical/ultraviolet: ["0d1b47", "34ad5f", "34ff80", "572018", "58e346", "6bf0fa", "a39afc", "aa77f9",
   "b5e3d2", "c5865a", "e8b92a"]

@@ -5,7 +5,7 @@
 
 ## Matching connectors
 
-19 connector references on 15 boards. [Classification guide](../../../../../../../boards/functional_blocks/connectors/README.md)
+21 connector references on 17 boards. [Classification guide](../../../../../../../boards/functional_blocks/connectors/README.md)
 
 ### Examples at this level
 
@@ -26,6 +26,8 @@
 | 2 × 6 | 2.54 mm | [Power and data](README.md) | [pmod hyperram · b77063 · B4 · J1](../../../../../../../parts/oomp_project_github_adafruit_pico_dvi_pmod_hyperram_current/README.md#inside-the-board) | PINSOCKET_2X06_P2.54MM_HORIZONTAL | [example_0940](../../../../../../../parts/functional_block_connector_header/example/example_0940/README.md) |
 | 2 × 6 | 2.54 mm | [Power and data](README.md) | [pmod hyperram · b77063 · B5 · J2](../../../../../../../parts/oomp_project_github_adafruit_pico_dvi_pmod_hyperram_current/README.md#inside-the-board) | PINSOCKET_2X06_P2.54MM_HORIZONTAL | [example_0941](../../../../../../../parts/functional_block_connector_header/example/example_0941/README.md) |
 | 2 × 7 | 2.54 mm | [Power and data](README.md) | [TPM Module 14 Pin LPC · 79e3a5 · B2 · J1](../../../../../../../parts/oomp_project_github_electrolama_tpm_modules_tpm_module_14pin_lpc_current/README.md#inside-the-board) | PINSOCKET_2X07_P2.54MM_HORIZONTAL | [example_1287](../../../../../../../parts/functional_block_connector_header/example/example_1287/README.md) |
+| 2 × 8 | 2.54 mm | [Power and data](README.md) | [HDMI-Display_v11 · dce910 · B10 · RPI0](../../../../../../../parts/oomp_project_github_watterott_hdmi_adapter_hdmi_display_current/README.md#inside-the-board) | MA08-2 | [example_0055](../../../../../../../parts/functional_block_connector_header_power_data/example/example_0055/README.md) |
+| 2 × 8 | 2.54 mm | [Power and data](README.md) | [MI0283QT_v10 · 61900a · B4 · CON1](../../../../../../../parts/oomp_project_github_watterott_mi0283_qt_adapter_mi0283_qt_current/README.md#inside-the-board) | FE08-2 | [example_0058](../../../../../../../parts/functional_block_connector_header_power_data/example/example_0058/README.md) |
 | 2 × 10 | 2.54 mm | [Power and data](README.md) | [Adafruit tftlcd8bit · 260c02 · B7 · UNK2X10BREAKOUT0](../../../../../../../parts/oomp_project_github_adafruit_2_8_tft_breakout_pcb_adafruit_tftlcd8bit_current/README.md#inside-the-board) | 2X10 | [example_0193](../../../../../../../parts/functional_block_connector_header/example/example_0193/README.md) |
 | 2 × 20 | 2.54 mm | [Power and data](README.md) | [Pi GRRL Button PCB · bfcb4b · B3 · HEADER0](../../../../../../../parts/oomp_project_github_adafruit_adafruit_pi_grrl_pcb_pi_grrl_button_pcb_current/README.md#inside-the-board) | 2X20 | [example_0990](../../../../../../../parts/functional_block_connector_header/example/example_0990/README.md) |
 | 2 × 20 | 2.54 mm | [Power and data](README.md) | [Pi Servo p HAT · 0a0dcc · B59 · J1](../../../../../../../parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/README.md#inside-the-board) | 2X20 | [example_0015](../../../../../../../parts/functional_block_connector_header_raspberry_pi/example/example_0015/README.md) |

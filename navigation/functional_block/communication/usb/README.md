@@ -15,6 +15,7 @@
 - [Cc bias](cc_bias/README.md)
 - [Cc pulldown](cc_pulldown/README.md)
 - [Data bias](data_bias/README.md)
+- [Power delivery](power_delivery/README.md)
 - [Series](series/README.md)
 - [Series resistor](series_resistor/README.md)
 - [Vbus detection](vbus_detection/README.md)

@@ -17,6 +17,7 @@
 - [Diode](diode/README.md)
 - [Divider](divider/README.md)
 - [Inductor](inductor/README.md)
+- [Input](input/README.md)
 - [Multiplexer](multiplexer/README.md)
 - [Op amp](op_amp/README.md)
 - [Potentiometer](potentiometer/README.md)

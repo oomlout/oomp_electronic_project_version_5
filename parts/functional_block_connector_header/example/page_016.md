@@ -60,4 +60,6 @@
 | [example_3053](example_3053/README.md) | SparkFun Power Meter - ACS37800 (Qwiic) · a706c6 | sparkfun_x | 1 | 1 |
 | [example_3054](example_3054/README.md) | SparkFun Power Meter - ACS37800 (Qwiic) · a706c6 | sparkfun_x | 1 | 1 |
 | [example_3055](example_3055/README.md) | SparkFun Power Meter - ACS37800 (Qwiic) · a706c6 | sparkfun_x | 1 | 1 |
+| [example_3056](example_3056/README.md) | KF141R quick-connect 1 REV0 · 483e45 | dangerous_prototypes | 1 | 2 |
+| [example_3058](example_3058/README.md) | lg_hvac_esp32 · 49f263 | jan_m321 | 1 | 1 |
 <!-- block-examples:end -->

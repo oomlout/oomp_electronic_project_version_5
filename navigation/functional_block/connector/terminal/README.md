@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_connector_terminal/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 260](../../../../parts/functional_block_connector_terminal/example/README.md)
+## [Examples · 262](../../../../parts/functional_block_connector_terminal/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_connector_terminal/example/example_0001/README.md) · Adafruit MCP3421 ADC · B4
 - [example_0002](../../../../parts/functional_block_connector_terminal/example/example_0002/README.md) · Motor Shield v1.2 · B19

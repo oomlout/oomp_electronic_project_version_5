@@ -5,13 +5,13 @@
 
 Provides the physical USB connection.
 
-**278 distinct boards** · component_role_connector_usb_receptacle · [Data](working.yaml) · [AI notes](README_AI.md)
+**289 distinct boards** · component_role_connector_usb_receptacle · [Data](working.yaml) · [AI notes](README_AI.md)
 
 [![USB receptacle](summary.svg)](summary.svg)
 
 Verify the connector pinout and distinguish data from power-only use. Exclude unverified footprints or host-side plugs.
 
-## [Browse all 278 examples](example/README.md)
+## [Browse all 289 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|

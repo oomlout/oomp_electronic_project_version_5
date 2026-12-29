@@ -5,11 +5,12 @@
 
 ## Matching connectors
 
-838 connector references on 196 boards. [Classification guide](../../../../../boards/functional_blocks/connectors/README.md)
+852 connector references on 206 boards. [Classification guide](../../../../../boards/functional_blocks/connectors/README.md)
 
 | Group | Boards | Connectors |
 |---|---:|---:|
-| [2.54 mm](2_54_mm/README.md) | 167 | 768 |
+| [1 mm](1_mm/README.md) | 1 | 1 |
+| [2.54 mm](2_54_mm/README.md) | 174 | 778 |
 | [2 mm](2_mm/README.md) | 1 | 2 |
 | [5.08 mm](5_08_mm/README.md) | 1 | 1 |
 
@@ -84,4 +85,7 @@
 | 1 | Unknown | [Unclassified](README.md) | [teensy pedal · b41db7 · B1 · J2](../../../../../parts/oomp_project_github_sparkfun_proto_pedal_teensy_pedal_current/README.md#inside-the-board) | 1X01NS-KIT | [example_0050](../../../../../parts/functional_block_audio_amplifier/example/example_0050/README.md) |
 | 1 | Unknown | [Unclassified](README.md) | [teensy pedal example · a16cb4 · B1 · J1](../../../../../parts/oomp_project_github_sparkfun_proto_pedal_teensy_pedal_example_current/README.md#inside-the-board) | 1X01NS-KIT | [example_0048](../../../../../parts/functional_block_audio_amplifier/example/example_0048/README.md) |
 | 1 | Unknown | [Unclassified](README.md) | [teensy pedal example · a16cb4 · B1 · J2](../../../../../parts/oomp_project_github_sparkfun_proto_pedal_teensy_pedal_example_current/README.md#inside-the-board) | 1X01NS-KIT | [example_0048](../../../../../parts/functional_block_audio_amplifier/example/example_0048/README.md) |
+| 3 | Unknown | [Unclassified](README.md) | [RPi-Display_Bplus_v10 · 1c2138 · B7 · UNK5V-3V3](../../../../../parts/oomp_project_github_watterott_rpi_display_rpi_display_bplus_current/README.md#inside-the-board) | JUMPER3_NC | [example_0061](../../../../../parts/functional_block_connector_header_power_data/example/example_0061/README.md) |
+| 6 | Unknown | [Unclassified](README.md) | [PS2-adapter · 12aced · B1 · J1](../../../../../parts/oomp_project_github_bleroy_3d_junkyard_ps2_adapter_current/README.md#inside-the-board) | PS2 | [example_0003](../../../../../parts/functional_block_connector_header_data/example/example_0003/README.md) |
+| 6 | Unknown | [Unclassified](README.md) | [PS2-adapter · 12aced · B2 · J2](../../../../../parts/oomp_project_github_bleroy_3d_junkyard_ps2_adapter_current/README.md#inside-the-board) | PS2 | [example_0003](../../../../../parts/functional_block_connector_header_data/example/example_0003/README.md) |
 <!-- block-examples:end -->

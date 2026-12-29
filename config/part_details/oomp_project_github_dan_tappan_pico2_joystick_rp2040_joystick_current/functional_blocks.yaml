@@ -1,0 +1,45 @@
+title: RP2040-Joystick
+family: input_joystick
+pattern:
+- board_pattern
+- input
+- joystick
+note: The design connects four potentiometers and five independent switches to the RP2040-Zero module.
+check: Confirm analogue input ranges and firmware mapping before using the joystick.
+nodes:
+- - controller/microcontroller/rp2040
+  - RP2040-Zero module
+  - - U1
+  - The module samples four analogue axes and five button inputs.
+- - input/switch
+  - Five buttons
+  - - Button1
+    - Button2
+    - Button3
+    - Button4
+    - Button5
+  - Each input closes to ground.
+- - input/potentiometer
+  - Four axes
+  - - Pot1
+    - Pot2
+    - Pot3
+    - Pot4
+  - Each potentiometer connects between VRef and ground and feeds one ADC input.
+edges:
+- - 0
+  - 1
+  - Buttons
+  - /GP_B0
+  - /GP_B1
+  - /GP_B2
+  - /GP_B3
+  - /GP_B4
+- - 0
+  - 2
+  - Axes
+  - /ADC0
+  - /ADC1
+  - /ADC2
+  - /ADC3
+nested: {}

@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Amplifier examples
 
-[Parent function](../README.md) · 55 distinct designs · 56 occurrences
+[Parent function](../README.md) · 59 distinct designs · 60 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -60,4 +60,8 @@
 | [example_0053](example_0053/README.md) | Spark Fun ADMP401 Breakout · c87bc7 | sparkfun | 1 | 1 |
 | [example_0054](example_0054/README.md) | Spark Fun Analog MEMS Microphone Breakout ICS40180 · eb7747 | sparkfun | 1 | 1 |
 | [example_0055](example_0055/README.md) | gyrator eq · ff3de6 | sparkfun | 1 | 1 |
+| [example_0056](example_0056/README.md) | reCamera S101 OV5647 v1.1 · 0151a1 | seeed_studio | 1 | 1 |
+| [example_0057](example_0057/README.md) | reCamera S401 GC2053 · 5abe94 | seeed_studio | 1 | 1 |
+| [example_0058](example_0058/README.md) | AudioAmpUNIT · 4a17f9 | akita11 | 1 | 1 |
+| [example_0060](example_0060/README.md) | simple-audio-out · 919c06 | sporniket | 1 | 1 |
 <!-- block-examples:end -->

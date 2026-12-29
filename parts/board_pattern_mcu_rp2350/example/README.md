@@ -9,4 +9,5 @@
 | [example_0002](example_0002/README.md) | SparkFun IoT RedBoard - RP2350 · 933e6f | sparkfun | complete |
 | [example_0003](example_0003/README.md) | SparkFun Thing Plus - RP2350 (Ding and Dent) · b96645 | sparkfun | complete |
 | [example_0004](example_0004/README.md) | Adafruit Feather RP2350 · f46aa4 | adafruit | partial |
+| [example_0005](example_0005/README.md) | cardspansion-rpi · 9a3451 | xyrus | proposed |
 <!-- pattern-examples:end -->

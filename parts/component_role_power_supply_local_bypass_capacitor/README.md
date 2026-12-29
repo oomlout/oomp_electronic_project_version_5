@@ -5,11 +5,11 @@
 
 Stores charge near an IC supply pin. Proximity suggests an association but cannot prove design intent.
 
-**926 distinct boards** · component_role_power_supply_local_bypass_capacitor · [Data](working.yaml) · [AI notes](README_AI.md)
+**951 distinct boards** · component_role_power_supply_local_bypass_capacitor · [Data](working.yaml) · [AI notes](README_AI.md)
 
 [![Local bypass capacitor](summary.svg)](summary.svg)
 
-## [Browse all 926 examples](example/README.md)
+## [Browse all 951 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|

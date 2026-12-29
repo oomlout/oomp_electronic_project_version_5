@@ -1,0 +1,139 @@
+title: ESP-WROOM02-Breakout_v10
+family: mcu_esp8266
+pattern:
+- board_pattern
+- mcu
+- esp8266
+note: ESP-WROOM02 exposes its I/O on two headers. A CP2102N provides a USB serial link and boot controls.
+check: Verify boot straps, regulator loading and reset behaviour before use.
+nodes:
+- - controller/microcontroller/esp8266
+  - ESP-WROOM02
+  - - ESP8266
+    - R9
+    - R10
+    - R11
+  - The radio module exposes serial, analog and GPIO lines.
+- - connector/usb/micro_b
+  - USB input
+  - - USB0
+    - RU0
+    - D1
+    - D2
+    - C1
+  - VBUS connects to the 5 V rail through D1. D2 spans the data lines and ground.
+- - power_supply/linear_regulator
+  - 3.3 V regulator
+  - - IC2
+    - C6
+    - C7
+    - C8
+    - C9
+  - The TS1117 connects 5 V to the module supply. C9 is marked nc.
+- - communication/usb_uart
+  - CP2102N bridge
+  - - IC1
+    - R1
+    - R12
+    - C2
+    - C3
+    - C4
+    - C5
+  - The bridge transmits via R12 to RXD0 and provides modem control signals.
+- - programming/boot
+  - Reset and boot selection
+  - - T1
+    - R5
+    - R6
+    - R7
+    - R8
+    - R13
+    - R14
+    - BOOT0
+    - RST0
+  - DTR and RTS feed the MOSFET network that controls reset and IO0.
+- - indicator/status
+  - Power and serial activity
+  - - RX0
+    - TX0
+    - PWR0
+    - R2
+    - R3
+    - R4
+  - Two red LEDs show bridge activity and a green LED connects to 3.3 V.
+- - connector/header/power_data
+  - GPIO headers
+  - - J1
+    - J2
+  - Two ten-pin headers expose GPIO, serial, reset and supply contacts.
+edges:
+- - 1
+  - 2
+  - Power
+  - +5V
+- - 1
+  - 3
+  - USB
+  - D_P
+  - D_N
+- - 0
+  - 2
+  - Supply
+  - +3V3
+- - 0
+  - 3
+  - Serial
+  - TXD0
+  - RXD0
+- - 3
+  - 4
+  - Control
+  - CPDTR
+  - CPRTS
+- - 0
+  - 4
+  - Boot
+  - IO0
+  - RST
+- - 3
+  - 5
+  - Activity
+  - RXLED
+  - TXLED
+- - 0
+  - 6
+  - GPIO
+  - IO12
+  - IO13
+  - IO14
+  - IO15
+  - IO16
+  - IO4
+  - IO5
+nested:
+  B1:
+  - module: bias
+    label: Enable and boot straps
+    refs:
+    - R9
+    - R10
+    - R11
+    note: EN and IO2 pull high, while IO15 pulls low.
+  B4:
+  - module: bypass
+    label: Supply filtering
+    refs:
+    - C2
+    - C3
+    - C4
+    - C5
+    note: The two supply rails have separate capacitor pairs.
+  B5:
+  - module: manual
+    label: Manual switches
+    refs:
+    - BOOT0
+    - RST0
+    - R6
+    - R8
+    note: Two grounded pushbuttons operate via 220 Ω resistors.

@@ -4,7 +4,7 @@
 [board_pattern](../../README.md) / [drive](../README.md) / [stepper](README.md)
 
 <!-- square:start -->
-[9 boards in this branch](../../../../parts/board_pattern_drive_stepper/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_drive_stepper/README_AI.md)
+[11 boards in this branch](../../../../parts/board_pattern_drive_stepper/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_drive_stepper/README_AI.md)
 
 [<img src="../../../../parts/board_pattern_drive_stepper/pattern.svg" width="390" alt="Stepper observed module frequencies">](../../../../parts/board_pattern_drive_stepper/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_easy_driver_easy_driver_current/oomp_normalized/presentation/module_square.svg" width="390" alt="2b196a board example">](../../../../parts/board_pattern_drive_stepper/example/example_0001/README.md)
 
@@ -12,18 +12,18 @@
 
 ## What the boards share
 
-Most frequent functions across 9 examples at this level. Each board counts once per function. These counts describe the saved designs.
+Most frequent functions across 11 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
 | Function | Boards | Share |
 |---|---:|---:|
-| [Analog](../../../functional_block/analog/README.md) | 9 | 100% |
-| [Connector](../../../functional_block/connector/README.md) | 9 | 100% |
-| [Drive](../../../functional_block/drive/README.md) | 8 | 89% |
-| [Configuration](../../../functional_block/configuration/README.md) | 7 | 78% |
-| [Indicator](../../../functional_block/indicator/README.md) | 7 | 78% |
-| [Power circuits](../../../functional_block/power_supply/README.md) | 6 | 67% |
+| [Connector](../../../functional_block/connector/README.md) | 11 | 100% |
+| [Analog](../../../functional_block/analog/README.md) | 10 | 91% |
+| [Drive](../../../functional_block/drive/README.md) | 10 | 91% |
+| [Indicator](../../../functional_block/indicator/README.md) | 8 | 73% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 8 | 73% |
+| [Configuration](../../../functional_block/configuration/README.md) | 7 | 64% |
 
-## [Examples · 9](../../../../parts/board_pattern_drive_stepper/example/README.md)
+## [Examples · 11](../../../../parts/board_pattern_drive_stepper/example/README.md)
 
 - [example_0001](../../../../parts/board_pattern_drive_stepper/example/example_0001/README.md) · Easy Driver · 2b196a
 - [example_0002](../../../../parts/board_pattern_drive_stepper/example/example_0002/README.md) · L6470 Auto Driver · 3f2b60

@@ -200,4 +200,5 @@
 | [example_0393](example_0393/README.md) | Spark Fun Thing Plus ESP32 WROOM C · feec75 | sparkfun | 1 | 1 |
 | [example_0394](example_0394/README.md) | Base Block · ff5855 | sparkfun | 1 | 1 |
 | [example_0395](example_0395/README.md) | Base Block · ff5855 | sparkfun | 1 | 1 |
+| [example_0402](example_0402/README.md) | pcb · 4d9885 | modos_labs | 1 | 1 |
 <!-- block-examples:end -->

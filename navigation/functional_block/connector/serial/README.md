@@ -13,4 +13,8 @@
 - [example_0004](../../../../parts/functional_block_connector_serial/example/example_0004/README.md) · Spark Fun MIDI Shield · B16
 - [example_0005](../../../../parts/functional_block_connector_serial/example/example_0005/README.md) · Spark Fun MIDI Shield · B17
 - [example_0006](../../../../parts/functional_block_connector_serial/example/example_0006/README.md) · weather bit · B22
+
+## More specific functions
+
+- [De9](de9/README.md)
 <!-- block-examples:end -->

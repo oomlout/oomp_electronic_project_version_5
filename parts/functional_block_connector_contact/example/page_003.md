@@ -62,4 +62,5 @@
 | [example_0455](example_0455/README.md) | SparkFun Portability Shield · fe42b9 | sparkfun | 1 | 1 |
 | [example_0456](example_0456/README.md) | Gator Particle · fef171 | sparkfun | 2 | 2 |
 | [example_0457](example_0457/README.md) | AT42 QT1010 Capacitive Touch Breakout · ff5647 | sparkfun | 1 | 1 |
+| [example_0458](example_0458/README.md) | reCamera S401 GC2053 · 5abe94 | seeed_studio | 1 | 2 |
 <!-- block-examples:end -->

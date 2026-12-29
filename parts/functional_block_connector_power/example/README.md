@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Power examples
 
-[Parent function](../README.md) · 37 distinct designs · 42 occurrences
+[Parent function](../README.md) · 47 distinct designs · 53 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -42,4 +42,14 @@
 | [example_0035](example_0035/README.md) | ATX Power Connector Breakout · ebc133 | sparkfun | 1 | 1 |
 | [example_0036](example_0036/README.md) | Red Board · ef4e7d | sparkfun | 1 | 1 |
 | [example_0037](example_0037/README.md) | sparkfun photon redboard · fe0019 | sparkfun | 1 | 1 |
+| [example_0038](example_0038/README.md) | USB-C Power Delivery Adapter · 34464a | antmicro | 1 | 1 |
+| [example_0039](example_0039/README.md) | USB-C Power Delivery Adapter · 34464a | antmicro | 1 | 1 |
+| [example_0041](example_0041/README.md) | protector · bf72fb | byrantech | 1 | 1 |
+| [example_0042](example_0042/README.md) | protector · bf72fb | byrantech | 1 | 1 |
+| [example_0043](example_0043/README.md) | PiOled · 8981b5 | computergeek1507 | 1 | 1 |
+| [example_0048](example_0048/README.md) | Breadboard Power Supply · 26c918 | futureshocked | 1 | 1 |
+| [example_0049](example_0049/README.md) | Breadboard Power Supply · 26c918 | futureshocked | 2 | 2 |
+| [example_0052](example_0052/README.md) | ledboard · 953fb7 | justbuchanan | 1 | 1 |
+| [example_0058](example_0058/README.md) | XG_Station_Power · 1bc74f | osy | 1 | 1 |
+| [example_0064](example_0064/README.md) | vectrex-led · 4fe01d | technobly | 1 | 1 |
 <!-- block-examples:end -->

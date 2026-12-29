@@ -14,4 +14,6 @@
 | [example_0007](example_0007/README.md) | Adafruit TMC2209 Stepper Motor Driver · 8fbb61 | adafruit | complete |
 | [example_0008](example_0008/README.md) | TMC2209 Camera Slider PCB · a60d16 | adafruit | complete |
 | [example_0009](example_0009/README.md) | Adafruit A4988 Breakout · f91a07 | adafruit | complete |
+| [example_0011](example_0011/README.md) | mini-motor-controller · 8e0110 | jana | proposed |
+| [example_0012](example_0012/README.md) | FabScan-Shield_v10 · 18a0d5 | watterott | proposed |
 <!-- pattern-examples:end -->

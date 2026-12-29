@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_input_switch/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 750](../../../../parts/functional_block_input_switch/example/README.md)
+## [Examples · 755](../../../../parts/functional_block_input_switch/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_input_switch/example/example_0001/README.md) · Adafruit Mini TFT Wing · B13
 - [example_0002](../../../../parts/functional_block_input_switch/example/example_0002/README.md) · Adafruit Mini TFT Wing · B14

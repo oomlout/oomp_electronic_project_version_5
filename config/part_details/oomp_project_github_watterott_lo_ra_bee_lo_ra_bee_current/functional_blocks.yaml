@@ -1,0 +1,47 @@
+title: LoRa-Bee_v10
+family: radio_lora
+pattern:
+- board_pattern
+- radio
+- lora
+note: An RFM9XW radio connects to an XBee-style host interface over SPI with a separate antenna pad.
+check: Confirm the fitted radio variant and antenna before use.
+nodes:
+- - radio/transceiver
+  - RFM9XW radio
+  - - IC1
+    - C1
+    - C2
+    - R1
+    - R2
+  - The radio connects to ANT and the host bus.
+- - connector/spi
+  - Host interface
+  - - XBEE0
+  - XBee-format contacts carry SPI, reset, DIO0 and power.
+- - connector/rf
+  - Antenna pad
+  - - ANT0
+  - The external pad connects directly to the radio ANT net.
+edges:
+- - 0
+  - 1
+  - Host
+  - MISO
+  - MOSI
+  - SCK
+  - CS
+  - RST
+  - DIO0
+- - 0
+  - 2
+  - Antenna
+  - ANT
+nested:
+  B1:
+  - module: pullups
+    label: Control bias
+    refs:
+    - R1
+    - R2
+    note: Reset and chip select pull up to 3.3 V through 100 kΩ.

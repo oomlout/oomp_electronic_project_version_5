@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [programming](../functional_block_programming/README.md) / [debug_port](../functional_block_programming_debug_port/README.md)
 
-**62 designs** · 62 uses · [Browse numbered examples](example/README.md)
+**64 designs** · 64 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -13,7 +13,7 @@
 - [example_0004](example/example_0004/README.md) · Adafruit QT Py CH32 V203 · B15
 - [example_0005](example/example_0005/README.md) · Adafruit Bluefruit LE USB Friend · B18
 
-[All 62 examples](example/README.md)
+[All 64 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

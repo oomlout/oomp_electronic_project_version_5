@@ -5,7 +5,7 @@
 
 [Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
 
-**260 designs** · 283 uses · [Browse numbered examples](example/README.md)
+**262 designs** · 285 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -15,7 +15,7 @@
 - [example_0004](example/example_0004/README.md) · Motor Shield v1.2 · B21
 - [example_0005](example/example_0005/README.md) · Adafruit RGB Matrix Feather Wing · B9
 
-[All 260 examples](example/README.md)
+[All 262 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

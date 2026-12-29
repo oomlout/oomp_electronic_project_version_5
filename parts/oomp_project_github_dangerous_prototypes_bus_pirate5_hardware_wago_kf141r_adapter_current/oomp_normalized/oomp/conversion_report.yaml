@@ -1,0 +1,51 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: bdbfda5f83f16e59ca4024663c299756994d5f410ef97ebfa9893c4236c6b2aa
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-mlsew336\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 967c70f53a15c2b3658fd7781c0fff601fec9119d5889ec5e9620ed736530641
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-mlsew336\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 8974538507288fdff5e427463d1828c7ac8702a0565eded6ae379d40252e8266
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-mlsew336\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: c5a53a73469e2e4825a385115a67e5aa394a99fc7df45bc6547dc93cff74515f
+  working.kicad_sch: 7f906881f71d34e2198da14bf13b4db6d5aaaf80d0e2bf882126eb44adea6414
+  working.kicad_pro: 8974538507288fdff5e427463d1828c7ac8702a0565eded6ae379d40252e8266
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 2
+  symbols_converted: 0
+  symbols_skipped: 2
+footprints:
+- reference: J1
+  source: Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: dp_connector:wago_kf141r_2.54
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J2
+  source: Connector_Generic:Conn_01x10
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_01x10
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 2
+  netlist_nets: 10
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

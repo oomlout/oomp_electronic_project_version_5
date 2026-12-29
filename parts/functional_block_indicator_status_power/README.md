@@ -5,7 +5,7 @@
 
 The indicator makes the state of a supply or signal visible.
 
-**376 designs** · 620 uses · [Browse numbered examples](example/README.md)
+**382 designs** · 632 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -15,7 +15,7 @@ The indicator makes the state of a supply or signal visible.
 - [example_0004](example/example_0004/README.md) · Adafruit Matrix Portal S3 · B4
 - [example_0005](example/example_0005/README.md) · Adafruit Matrix Portal S3 · B5
 
-[All 376 examples](example/README.md)
+[All 382 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

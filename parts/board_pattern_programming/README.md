@@ -4,7 +4,7 @@
 [board_pattern](../../navigation/board_pattern/README.md) / [programming](../../navigation/board_pattern/programming/README.md)
 
 <!-- square:start -->
-[13 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/programming/README.md) · [AI notes](README_AI.md)
+[16 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/programming/README.md) · [AI notes](README_AI.md)
 
 [<img src="pattern.svg" width="390" alt="Programming observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_ch55xduino_ch55x_reboot_tool_current/oomp_normalized/presentation/module_square.svg" width="390" alt="3cfcf5 board example">](example/example_0001/README.md)
 
@@ -12,7 +12,7 @@
 
 ## More specific patterns
 
-- [Adapter](../../navigation/board_pattern/programming/adapter/README.md) · 1
+- [Adapter](../../navigation/board_pattern/programming/adapter/README.md) · 4
 - [AVR](../../navigation/board_pattern/programming/avr/README.md) · 3
 - [ISP](../../navigation/board_pattern/programming/isp/README.md) · 2
 - [Test fixture](../../navigation/board_pattern/programming/test_fixture/README.md) · 1

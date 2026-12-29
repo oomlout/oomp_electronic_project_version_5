@@ -4,7 +4,7 @@
 [board_pattern](../README.md) / [display](README.md)
 
 <!-- square:start -->
-[161 boards in this branch](../../../parts/board_pattern_display/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_display/README_AI.md)
+[165 boards in this branch](../../../parts/board_pattern_display/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_display/README_AI.md)
 
 [<img src="../../../parts/board_pattern_display/pattern.svg" width="390" alt="Display observed module frequencies">](../../../parts/board_pattern_display/pattern.svg) [<img src="../../../parts/oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_stemma_qt_current/oomp_normalized/presentation/module_square.svg" width="390" alt="08e81e board example">](../../../parts/board_pattern_display/example/example_0001/README.md)
 
@@ -13,17 +13,17 @@
 ## More specific patterns
 
 - [Alphanumeric](alphanumeric/README.md) · 5
-- [Bargraph](bargraph/README.md) · 1
+- [Bargraph](bargraph/README.md) · 2
 - [Displayport](displayport/README.md) · 1
 - [DVI](dvi/README.md) · 8
 - [E-paper](e_paper/README.md) · 15
-- [HDMI](hdmi/README.md) · 3
+- [HDMI](hdmi/README.md) · 4
 - [LCD](lcd/README.md) · 11
 - [LED matrix](led_matrix/README.md) · 11
 - [Memory lcd](memory_lcd/README.md) · 2
 - [OLED](oled/README.md) · 26
 - [Seven segment](seven_segment/README.md) · 8
-- [TFT](tft/README.md) · 43
+- [TFT](tft/README.md) · 45
 - [Vfd](vfd/README.md) · 1
 - [Video overlay](video_overlay/README.md) · 1
 

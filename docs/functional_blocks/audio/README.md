@@ -4,7 +4,7 @@
 
 Choose a board name for its component table or a block number for the interactive square.
 
-[Adc](#adc) · [Amplifier](#amplifier) · [Buzzer](#buzzer) · [Codec](#codec) · [Coupling](#coupling) · [Dac](#dac) · [Decoder](#decoder) · [Filter](#filter) · [Input](#input) · [Input filter](#input-filter) · [Microphone](#microphone) · [Output](#output) · [Output filter](#output-filter) · [Playback](#playback) · [Player](#player) · [Speaker](#speaker) · [Spectrum analyzer](#spectrum-analyzer) · [Speech synthesizer](#speech-synthesizer)
+[Adc](#adc) · [Amplifier](#amplifier) · [Buzzer](#buzzer) · [Codec](#codec) · [Coupling](#coupling) · [Dac](#dac) · [Decoder](#decoder) · [Filter](#filter) · [Input](#input) · [Input filter](#input-filter) · [Microphone](#microphone) · [Output](#output) · [Output filter](#output-filter) · [Playback](#playback) · [Player](#player) · [Preamplifier](#preamplifier) · [Speaker](#speaker) · [Spectrum analyzer](#spectrum-analyzer) · [Speech synthesizer](#speech-synthesizer)
 
 ## Adc
 
@@ -61,6 +61,7 @@ Choose a board name for its component table or a block number for the interactiv
 | [Adafruit TPA2016 D2 · df1d59](../../../parts/oomp_project_github_adafruit_adafruit_tpa2016_pcb_adafruit_tpa2016_d2_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=df1d59&block=B1) |
 | [Adafruit TS2012 TPA2012 Class D Audio Amp · f5dc78](../../../parts/oomp_project_github_adafruit_adafruit_tpa2012_or_ts2012_breakout_pcb_adafruit_ts2012_tpa2012_class_d_audio_amp_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5dc78&block=B1) |
 | [Adafruit VS1053 Amp Feather Wing · a88a2d](../../../parts/oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_amp_feather_wing_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a88a2d&block=B2) |
+| [AudioAmpUNIT · 4a17f9](../../../parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4a17f9&block=B1) |
 | [Circuit Playground Tri color E Ink Gizmo · e11881](../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_tri_color_e_ink_gizmo_pcb_circuit_playground_tri_color_e_ink_gizmo_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e11881&block=B3) |
 | [fabfm · b5deec](../../../parts/oomp_project_github_sparkfun_fab_fm_kit_fabfm_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5deec&block=B2) |
 | [gatormicrophone · bae3f6](../../../parts/oomp_project_github_sparkfun_gator_microphone_gatormicrophone_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bae3f6&block=B2) |
@@ -70,6 +71,9 @@ Choose a board name for its component table or a block number for the interactiv
 | [Purpletooth Jamboree · 1ea811](../../../parts/oomp_project_github_sparkfun_purpletooth_jamboree_purpletooth_jamboree_current/README.md#inside-the-board) | [B57](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ea811&block=B57) |
 | [Qwiic FM Transceiver Si4721 · 01fa45](../../../parts/oomp_project_github_sparkfun_qwiic_fm_transceiver_si4721_qwiic_fm_transceiver_si4721_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=01fa45&block=B3) |
 | [Qwiic MP3 Trigger · ea41bb](../../../parts/oomp_project_github_sparkfun_qwiic_mp3_trigger_qwiic_mp3_trigger_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ea41bb&block=B2) |
+| [reCamera S101 OV5647 v1.1 · 0151a1](../../../parts/oomp_project_github_seeed_studio_oshw_re_camera_series_re_camera_s101_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0151a1&block=B8) |
+| [reCamera S401 GC2053 · 5abe94](../../../parts/oomp_project_github_seeed_studio_oshw_re_camera_series_re_camera_2002_s4_gc2053_sensor_board_sch_pcb_250905_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abe94&block=B8) |
+| [simple-audio-out · 919c06](../../../parts/oomp_project_github_sporniket_simple_audio_out_simple_audio_out_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=919c06&block=B2) |
 | [sound detector · 39cfa9](../../../parts/oomp_project_github_sparkfun_sound_detector_sound_detector_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39cfa9&block=B2) |
 | [Spark Fun ADMP401 Breakout · c87bc7](../../../parts/oomp_project_github_sparkfun_mems_mic_breakout_admp401_spark_fun_admp401_breakout_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c87bc7&block=B2) |
 | [Spark Fun Analog MEMS Microphone Breakout ICS40180 · eb7747](../../../parts/oomp_project_github_sparkfun_spark_fun_analog_mems_microphone_breakout_ics_40180_spark_fun_analog_mems_microphone_breakout_ics40180_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eb7747&block=B2) |
@@ -101,6 +105,7 @@ Choose a board name for its component table or a block number for the interactiv
 | [Ardu Sensor Shield · 31485b](../../../parts/oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_ardu_sensor_shield_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=31485b&block=B5) |
 | [Arduino Pro · 32d0db](../../../parts/oomp_project_github_sparkfun_arduino_pro_328_arduino_pro_current/README.md#inside-the-board) | [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=32d0db&block=B9) |
 | [Binary Blaster · f95a45](../../../parts/oomp_project_github_sparkfun_binary_blaster_binary_blaster_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f95a45&block=B5) |
+| [CO2-Ampel-Pro_v12 · b15559](../../../parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/README.md#inside-the-board) | [B13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b15559&block=B13) |
 | [Danger Shield · 9831a2](../../../parts/oomp_project_github_sparkfun_danger_shield_danger_shield_current/README.md#inside-the-board) | [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B8) |
 | [gator bit · 5d778d](../../../parts/oomp_project_github_sparkfun_gator_bit_gator_bit_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d778d&block=B3) |
 | [H2 Oh No · 9c2947](../../../parts/oomp_project_github_sparkfun_h2_oh_no_h2_oh_no_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947&block=B2) |
@@ -251,7 +256,10 @@ Choose a board name for its component table or a block number for the interactiv
 | [gatormicrophone · bae3f6](../../../parts/oomp_project_github_sparkfun_gator_microphone_gatormicrophone_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bae3f6&block=B1) |
 | [ISD1932 Breakout · b15875](../../../parts/oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b15875&block=B2) |
 | [Machine Learning MM Carrier · c7b93c](../../../parts/oomp_project_github_sparkfun_micro_mod_machine_learning_carrier_machine_learning_mm_carrier_current/README.md#inside-the-board) | [B16](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7b93c&block=B16) · [B17](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c7b93c&block=B17) |
+| [Mic-Breakout_v10 · 6abecb](../../../parts/oomp_project_github_watterott_mic_breakout_mic_breakout_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6abecb&block=B1) |
 | [Micro Mod Asset Tracker · f72512](../../../parts/oomp_project_github_sparkfun_micro_mod_asset_tracker_micro_mod_asset_tracker_current/README.md#inside-the-board) | [B84](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f72512&block=B84) |
+| [reCamera S101 OV5647 v1.1 · 0151a1](../../../parts/oomp_project_github_seeed_studio_oshw_re_camera_series_re_camera_s101_current/README.md#inside-the-board) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0151a1&block=B7) |
+| [reCamera S401 GC2053 · 5abe94](../../../parts/oomp_project_github_seeed_studio_oshw_re_camera_series_re_camera_2002_s4_gc2053_sensor_board_sch_pcb_250905_current/README.md#inside-the-board) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5abe94&block=B7) |
 | [Red Board Artemis · 738ab1](../../../parts/oomp_project_github_sparkfun_red_board_artemis_red_board_artemis_current/README.md#inside-the-board) | [B27](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=738ab1&block=B27) |
 | [Red Board Artemis ATP · f8ee81](../../../parts/oomp_project_github_sparkfun_red_board_artemis_atp_red_board_artemis_atp_current/README.md#inside-the-board) | [B23](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8ee81&block=B23) |
 | [Red Board Artemis Nano · 3547f8](../../../parts/oomp_project_github_sparkfun_red_board_artemis_nano_red_board_artemis_nano_current/README.md#inside-the-board) | [B23](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3547f8&block=B23) |
@@ -322,6 +330,14 @@ Choose a board name for its component table or a block number for the interactiv
 | [ISD1932 Breakout · b15875](../../../parts/oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b15875&block=B1) |
 | [SparkFun Serial MP3 Player Shield - MY1690X-16S · ef529a](../../../parts/oomp_project_github_sparkfun_spark_fun_serial_mp3_player_shield_my1690_x_spark_fun_serial_mp3_player_shield_my1690_x_current/README.md#inside-the-board) | [B13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef529a&block=B13) |
 
+## Preamplifier
+
+[functional_block](../../../navigation/functional_block/README.md) / [audio](../../../navigation/functional_block/audio/README.md) / [preamplifier](../../../navigation/functional_block/audio/preamplifier/README.md)
+
+| Board | Blocks |
+|---|---|
+| [Mic-Breakout_v10 · 6abecb](../../../parts/oomp_project_github_watterott_mic_breakout_mic_breakout_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6abecb&block=B2) |
+
 ## Speaker
 
 [functional_block](../../../navigation/functional_block/README.md) / [audio](../../../navigation/functional_block/audio/README.md) / [speaker](../../../navigation/functional_block/audio/speaker/README.md)
@@ -340,6 +356,7 @@ Choose a board name for its component table or a block number for the interactiv
 | [Adafruit Py Portal Titano · 48d350](../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_titano_current/README.md#inside-the-board) | [B33](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=48d350&block=B33) |
 | [Ice Tube Clock · c3db2e](../../../parts/oomp_project_github_adafruit_ice_tube_clock_ice_tube_clock_current/README.md#inside-the-board) | [B14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c3db2e&block=B14) |
 | [Monochron Ratt · 31474c](../../../parts/oomp_project_github_adafruit_monochron_monochron_ratt_current/README.md#inside-the-board) | [B19](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=31474c&block=B19) |
+| [simple-audio-out · 919c06](../../../parts/oomp_project_github_sporniket_simple_audio_out_simple_audio_out_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=919c06&block=B3) |
 | [Top p HAT · 8a289e](../../../parts/oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/README.md#inside-the-board) | [B17](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a289e&block=B17) |
 
 ## Spectrum analyzer

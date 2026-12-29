@@ -1,0 +1,38 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/poe-usb-c-pd-converter.git
+upstream_commit: f9fdd79ce0428b7c195dcbecbb56e55076da3324
+upstream_ref: f9fdd79ce0428b7c195dcbecbb56e55076da3324
+upstream_design: antmicro-poe-to-usbc-pd-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/poe-usb-c-pd-converter/f9fdd79ce0428b7c195dcbecbb56e55076da3324/antmicro-poe-to-usbc-pd-adapter.kicad_pcb
+  sha256: 16faaeb29795ae603cee465f580b673af53c16102d103f748ec72c782cf61e2b
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/poe-usb-c-pd-converter/f9fdd79ce0428b7c195dcbecbb56e55076da3324/antmicro-poe-to-usbc-pd-adapter.kicad_sch
+  sha256: a36bde5c50e2617d08bef50a53e1b4e8927ef13f7ec7f9d2f5dbe6b900e9b726
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/poe-usb-c-pd-converter/f9fdd79ce0428b7c195dcbecbb56e55076da3324/antmicro-poe-to-usbc-pd-adapter.kicad_pro
+  sha256: d3db74e340dd9f64a9b582a6ae44db819f7956bd44ddefcfc47ad5361abcd720
+- path: main-power-stage.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/poe-usb-c-pd-converter/f9fdd79ce0428b7c195dcbecbb56e55076da3324/main-power-stage.kicad_sch
+  sha256: 123e3e105ba6face68a32e048daae4d0a3274fbe375d7329724d5e76ff08ad62
+- path: usbpd-output.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/poe-usb-c-pd-converter/f9fdd79ce0428b7c195dcbecbb56e55076da3324/usbpd-output.kicad_sch
+  sha256: dab667e76f21bdecf3408694835ace511b09e35fb5eaf7493ce94084bb9a5291
+- path: ftdi.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/poe-usb-c-pd-converter/f9fdd79ce0428b7c195dcbecbb56e55076da3324/ftdi.kicad_sch
+  sha256: 98e14abdf98d36105afb27ecb141899bfa50e41c7faef91f328fec4f8d154133
+- path: poe-supply.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/poe-usb-c-pd-converter/f9fdd79ce0428b7c195dcbecbb56e55076da3324/poe-supply.kicad_sch
+  sha256: 6bdc366a09f85b3afe60cfbc8d7c8123991dd150d49cadd96e255966f7e2720c
+- path: antmicro-poe-to-usbc-pd-adapter.kicad_dru
+  source_url: https://raw.githubusercontent.com/antmicro/poe-usb-c-pd-converter/f9fdd79ce0428b7c195dcbecbb56e55076da3324/antmicro-poe-to-usbc-pd-adapter.kicad_dru
+  sha256: a193219249063623cd7a169b7e1bf81b898395457c748066f5879758cbe98c1c
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/poe-usb-c-pd-converter/f9fdd79ce0428b7c195dcbecbb56e55076da3324/LICENSE
+  sha256: 143d552f75f2f7534e00f0662f1c60ea9429d5aa3739f0937c5ce700159494b3
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/poe-usb-c-pd-converter/f9fdd79ce0428b7c195dcbecbb56e55076da3324/README.md
+  sha256: 141c377a76b4deffb9c8dbb0ab7a25097564a506c25d4073f585f99c028b056a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

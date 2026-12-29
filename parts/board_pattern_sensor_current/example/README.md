@@ -24,4 +24,5 @@
 | [example_0017](example_0017/README.md) | Adafruit USB Power Gauge · c29c2f | adafruit | complete |
 | [example_0018](example_0018/README.md) | Spark Fun ACS712 Breakout · d2d359 | sparkfun | complete |
 | [example_0019](example_0019/README.md) | ACS723 Low Current Sensor · e9043f | sparkfun | complete |
+| [example_0020](example_0020/README.md) | ACS72X-Breakout_v10 · 4d8c83 | watterott | proposed |
 <!-- pattern-examples:end -->

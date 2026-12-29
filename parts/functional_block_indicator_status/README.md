@@ -5,7 +5,7 @@
 
 The indicator makes the state of a supply or signal visible.
 
-**428 designs** · 487 uses · [Browse numbered examples](example/README.md)
+**438 designs** · 498 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 
@@ -24,7 +24,7 @@ The indicator makes the state of a supply or signal visible.
 - [example_0004](example/example_0004/README.md) · Adafruit Eye Lights LED Glasses · B45
 - [example_0005](example/example_0005/README.md) · Adafruit Eye Lights LED Glasses · B100
 
-[All 428 examples](example/README.md)
+[All 438 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

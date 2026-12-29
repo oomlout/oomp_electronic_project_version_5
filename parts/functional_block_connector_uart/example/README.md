@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # UART examples
 
-[Parent function](../README.md) · 42 distinct designs · 45 occurrences
+[Parent function](../README.md) · 43 distinct designs · 46 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -47,4 +47,5 @@
 | [example_0040](example_0040/README.md) | Big Time · e7ebc1 | sparkfun | 1 | 1 |
 | [example_0041](example_0041/README.md) | Qwiic Open Log · eb0a75 | sparkfun | 1 | 1 |
 | [example_0042](example_0042/README.md) | ADXL362 Wake On Shake · fd0a22 | sparkfun | 1 | 1 |
+| [example_0044](example_0044/README.md) | stm32_board · 7ba59d | devnithw | 1 | 1 |
 <!-- block-examples:end -->

@@ -5,7 +5,7 @@
 
 ## Matching connectors
 
-14 connector references on 2 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
+15 connector references on 3 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
 
 ### Examples at this level
 
@@ -25,4 +25,5 @@
 | 2 | 2.5 mm | [Power and data](../../../power_and_data/jst/xh/2_5_mm/README.md) | [Adafruit LED Arcade Button 1x4 · 0f0c32 · B3 · X4](../../../../../../parts/oomp_project_github_adafruit_adafruit_led_arcade_button_1x4_pcb_adafruit_led_arcade_button_1x4_current/README.md#inside-the-board) | JST-XH-2-SV | [example_0002](../../../../../../parts/functional_block_drive_low_side_transistor/example/example_0002/README.md) |
 | 2 | 2.5 mm | [Power and data](../../../power_and_data/jst/xh/2_5_mm/README.md) | [Adafruit LED Arcade Button 1x4 · 0f0c32 · B2 · X6](../../../../../../parts/oomp_project_github_adafruit_adafruit_led_arcade_button_1x4_pcb_adafruit_led_arcade_button_1x4_current/README.md#inside-the-board) | JST-XH-2-SV | [example_0001](../../../../../../parts/functional_block_drive_low_side_transistor/example/example_0001/README.md) |
 | 2 | 2.5 mm | [Power and data](../../../power_and_data/jst/xh/2_5_mm/README.md) | [Adafruit LED Arcade Button 1x4 · 0f0c32 · B2 · X8](../../../../../../parts/oomp_project_github_adafruit_adafruit_led_arcade_button_1x4_pcb_adafruit_led_arcade_button_1x4_current/README.md#inside-the-board) | JST-XH-2-SV | [example_0001](../../../../../../parts/functional_block_drive_low_side_transistor/example/example_0001/README.md) |
+| 3 | 2.5 mm | [Data only](../../../data/jst/xh/2_5_mm/README.md) | [lg_hvac_esp32 · 49f263 · B2 · J1](../../../../../../parts/oomp_project_github_jan_m321_esphome_lg_controller_lg_hvac_esp32_current/README.md#inside-the-board) | JST_XH_S3B-XH-A-1_1X03_P2.50MM_HORIZONTAL | [example_0143](../../../../../../parts/functional_block_connector_jst/example/example_0143/README.md) |
 <!-- block-examples:end -->

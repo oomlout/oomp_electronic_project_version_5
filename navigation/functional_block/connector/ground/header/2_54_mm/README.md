@@ -5,7 +5,7 @@
 
 ## Matching connectors
 
-80 connector references on 49 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
+81 connector references on 50 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
 
 ### Examples at this level
 
@@ -78,6 +78,7 @@
 | 8 | 2.54 mm | [Return only](README.md) | [Spark Fun Clock Generator 5 PV49 V60 · 5d777c · B12 · J5](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_clock_generator_5_p49_v60_spark_fun_clock_generator_5_pv49_v60_current/README.md#inside-the-board) | 1X08_NO_SILK | [example_1965](../../../../../../parts/functional_block_connector_header/example/example_1965/README.md) |
 | 8 | 2.54 mm | [Return only](README.md) | [Sparkfun Mi P Pro Mini Pack · 43bf0b · B18 · JP4](../../../../../../parts/oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/README.md#inside-the-board) | 1X08 | [example_1742](../../../../../../parts/functional_block_connector_header/example/example_1742/README.md) |
 | 8 | 2.54 mm | [Return only](README.md) | [Sparkfun Mi P Pro Mini Pack · 43bf0b · B19 · JP5](../../../../../../parts/oomp_project_github_sparkfun_mi_p_pro_mini_pack_sparkfun_mi_p_pro_mini_pack_current/README.md#inside-the-board) | 1X08 | [example_1742](../../../../../../parts/functional_block_connector_header/example/example_1742/README.md) |
+| 8 | 2.54 mm | [Return only](README.md) | [ap-led8-tht · cf8471 · B3 · J2](../../../../../../parts/oomp_project_github_fpgawars_ap_led8_tht_ap_led8_tht_current/README.md#inside-the-board) | PINSOCKET_1X08_P2.54MM_VERTICAL | [example_0004](../../../../../../parts/functional_block_connector_header_power/example/example_0004/README.md) |
 | 9 | 2.54 mm | [Return only](README.md) | [SAMD21 Pro RF · 94df72 · B34 · J5](../../../../../../parts/oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/README.md#inside-the-board) | 1X09_NO_SILK | [example_2378](../../../../../../parts/functional_block_connector_header/example/example_2378/README.md) |
 | 10 | 2.54 mm | [Return only](README.md) | [GPS Shield · b7e900 · B27 · JP10](../../../../../../parts/oomp_project_github_sparkfun_gps_shield_gps_shield_current/README.md#inside-the-board) | 1X10_NO_SILK | [example_2580](../../../../../../parts/functional_block_connector_header/example/example_2580/README.md) |
 | 10 | 2.54 mm | [Return only](README.md) | [SAMD21 Pro RF · 94df72 · B36 · J6](../../../../../../parts/oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/README.md#inside-the-board) | 1X10_NO_SILK | [example_2380](../../../../../../parts/functional_block_connector_header/example/example_2380/README.md) |

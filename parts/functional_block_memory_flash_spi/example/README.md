@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # SPI examples
 
-[Parent function](../README.md) · 7 distinct designs · 8 occurrences
+[Parent function](../README.md) · 8 distinct designs · 9 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -12,4 +12,5 @@
 | [example_0005](example_0005/README.md) | Adafruit EZ SFX Mini · ed33ff | adafruit | 1 | 2 |
 | [example_0006](example_0006/README.md) | Spark Fun Lil Soundie Audio Player · 4bbca2 | sparkfun | 1 | 1 |
 | [example_0007](example_0007/README.md) | SAMD51 Thing Plus · a8012a | sparkfun | 1 | 1 |
+| [example_0008](example_0008/README.md) | PoE to USB-C PD adapter · 2579e6 | antmicro | 1 | 1 |
 <!-- block-examples:end -->

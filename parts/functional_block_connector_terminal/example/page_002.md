@@ -65,4 +65,6 @@
 | [example_0258](example_0258/README.md) | Spark Fun Stepoko · fcf525 | sparkfun | 1 | 1 |
 | [example_0259](example_0259/README.md) | Spark Fun Stepoko · fcf525 | sparkfun | 1 | 1 |
 | [example_0260](example_0260/README.md) | Spark Fun Stepoko · fcf525 | sparkfun | 1 | 1 |
+| [example_0262](example_0262/README.md) | goatgdo · 1e3066 | kaldek | 1 | 1 |
+| [example_0267](example_0267/README.md) | ACS72X-Breakout_v10 · 4d8c83 | watterott | 1 | 1 |
 <!-- block-examples:end -->

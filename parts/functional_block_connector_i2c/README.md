@@ -11,10 +11,15 @@ This connector exposes the I²C clock and data lines. Check the supply pin and p
 
 ## More specific functions
 
+- [Breakout garden](../functional_block_connector_i2c_breakout_garden/README.md)
 - [Easyc](../functional_block_connector_i2c_easyc/README.md)
+- [Gravity](../functional_block_connector_i2c_gravity/README.md)
+- [Grove](../functional_block_connector_i2c_grove/README.md)
 - [Header](../functional_block_connector_i2c_header/README.md)
 - [Jst sh](../functional_block_connector_i2c_jst_sh/README.md)
+- [Piicodev](../functional_block_connector_i2c_piicodev/README.md)
 - [Qwiic](../functional_block_connector_i2c_qwiic/README.md)
+- [Stemma](../functional_block_connector_i2c_stemma/README.md)
 - [Stemma qt](../functional_block_connector_i2c_stemma_qt/README.md)
 - [Trrs](../functional_block_connector_i2c_trrs/README.md)
 

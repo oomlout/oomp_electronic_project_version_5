@@ -4,7 +4,7 @@
 [board_pattern](../../README.md) / [radio](../README.md) / [lora](README.md)
 
 <!-- square:start -->
-[7 boards in this branch](../../../../parts/board_pattern_radio_lora/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_radio_lora/README_AI.md)
+[8 boards in this branch](../../../../parts/board_pattern_radio_lora/README.md) · [Navigation](README.md) · [AI notes](../../../../parts/board_pattern_radio_lora/README_AI.md)
 
 [<img src="../../../../parts/board_pattern_radio_lora/pattern.svg" width="390" alt="Lora observed module frequencies">](../../../../parts/board_pattern_radio_lora/pattern.svg) [<img src="../../../../parts/oomp_project_github_sparkfun_esp32_lo_ra_1_ch_gateway_esp32_lo_ra_1_channel_gateway_current/oomp_normalized/presentation/module_square.svg" width="390" alt="7c83a9 board example">](../../../../parts/board_pattern_radio_lora/example/example_0001/README.md)
 
@@ -12,18 +12,18 @@
 
 ## What the boards share
 
-Most frequent functions across 7 examples at this level. Each board counts once per function. These counts describe the saved designs.
+Most frequent functions across 8 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
 | Function | Boards | Share |
 |---|---:|---:|
-| [Communication](../../../functional_block/communication/README.md) | 7 | 100% |
-| [Connector](../../../functional_block/connector/README.md) | 7 | 100% |
-| [Power circuits](../../../functional_block/power_supply/README.md) | 7 | 100% |
-| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 7 | 100% |
-| [Analog](../../../functional_block/analog/README.md) | 6 | 86% |
-| [Configuration](../../../functional_block/configuration/README.md) | 6 | 86% |
+| [Connector](../../../functional_block/connector/README.md) | 8 | 100% |
+| [Communication](../../../functional_block/communication/README.md) | 7 | 88% |
+| [Power circuits](../../../functional_block/power_supply/README.md) | 7 | 88% |
+| [Rail bypass](../../../functional_block/power_supply/bypass/README.md) | 7 | 88% |
+| [Analog](../../../functional_block/analog/README.md) | 6 | 75% |
+| [Configuration](../../../functional_block/configuration/README.md) | 6 | 75% |
 
-## [Examples · 7](../../../../parts/board_pattern_radio_lora/example/README.md)
+## [Examples · 8](../../../../parts/board_pattern_radio_lora/example/README.md)
 
 - [example_0001](../../../../parts/board_pattern_radio_lora/example/example_0001/README.md) · ESP32 Lo Ra 1 Channel Gateway · 7c83a9
 - [example_0002](../../../../parts/board_pattern_radio_lora/example/example_0002/README.md) · Spark Fun Lo Ra Serial 868 MHz 1 W · 81c270

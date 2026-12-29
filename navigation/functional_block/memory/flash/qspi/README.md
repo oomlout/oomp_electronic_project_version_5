@@ -5,7 +5,7 @@
 
 [Part record](../../../../../parts/functional_block_memory_flash_qspi/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-## [Examples · 6](../../../../../parts/functional_block_memory_flash_qspi/example/README.md)
+## [Examples · 7](../../../../../parts/functional_block_memory_flash_qspi/example/README.md)
 
 - [example_0001](../../../../../parts/functional_block_memory_flash_qspi/example/example_0001/README.md) · Adafruit Feather RP2040 · B30
 - [example_0002](../../../../../parts/functional_block_memory_flash_qspi/example/example_0002/README.md) · Adafruit Feather RP2040 DVI · B40

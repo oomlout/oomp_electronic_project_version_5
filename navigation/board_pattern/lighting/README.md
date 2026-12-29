@@ -4,7 +4,7 @@
 [board_pattern](../README.md) / [lighting](README.md)
 
 <!-- square:start -->
-[81 boards in this branch](../../../parts/board_pattern_lighting/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_lighting/README_AI.md)
+[85 boards in this branch](../../../parts/board_pattern_lighting/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_lighting/README_AI.md)
 
 [<img src="../../../parts/board_pattern_lighting/pattern.svg" width="390" alt="Lighting observed module frequencies">](../../../parts/board_pattern_lighting/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_lily_pad_led_5pcs_lily_pad_led_5pcs_current/oomp_normalized/presentation/module_square.svg" width="390" alt="1193dd board example">](../../../parts/board_pattern_lighting/example/example_0016/README.md)
 
@@ -18,22 +18,22 @@
 - [Led driver](led_driver/README.md) · 4
 - [Level shifter](level_shifter/README.md) · 2
 - [Matrix](matrix/README.md) · 6
-- [Rgb](rgb/README.md) · 3
+- [Rgb](rgb/README.md) · 4
 
 ## What the boards share
 
-Most frequent functions across 23 examples at this level. Each board counts once per function. These counts describe the saved designs.
+Most frequent functions across 26 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
 | Function | Boards | Share |
 |---|---:|---:|
-| [Connector](../../functional_block/connector/README.md) | 18 | 78% |
-| [Indicator](../../functional_block/indicator/README.md) | 17 | 74% |
-| [Power circuits](../../functional_block/power_supply/README.md) | 10 | 43% |
-| [Configuration](../../functional_block/configuration/README.md) | 8 | 35% |
-| [Controller](../../functional_block/controller/README.md) | 8 | 35% |
-| [Drive](../../functional_block/drive/README.md) | 8 | 35% |
+| [Connector](../../functional_block/connector/README.md) | 21 | 81% |
+| [Indicator](../../functional_block/indicator/README.md) | 19 | 73% |
+| [Power circuits](../../functional_block/power_supply/README.md) | 10 | 38% |
+| [Configuration](../../functional_block/configuration/README.md) | 8 | 31% |
+| [Controller](../../functional_block/controller/README.md) | 8 | 31% |
+| [Drive](../../functional_block/drive/README.md) | 8 | 31% |
 
-## [Examples · 23](../../../parts/board_pattern_lighting/example/README.md)
+## [Examples · 26](../../../parts/board_pattern_lighting/example/README.md)
 
 - [example_0001](../../../parts/board_pattern_lighting/example/example_0001/README.md) · Spark Fun Lily Pad Tricolor LED · 2838d1
 - [example_0002](../../../parts/board_pattern_lighting/example/example_0002/README.md) · EL Sequencer · 5cf2a6

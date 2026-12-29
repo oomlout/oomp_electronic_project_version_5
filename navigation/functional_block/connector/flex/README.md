@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_connector_flex/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 35](../../../../parts/functional_block_connector_flex/example/README.md)
+## [Examples · 37](../../../../parts/functional_block_connector_flex/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_connector_flex/example/example_0001/README.md) · Adafruit Metro RP2350 · B34
 - [example_0002](../../../../parts/functional_block_connector_flex/example/example_0002/README.md) · Adafruit 3.5 inch 480x320 Capacitive Touch Display · B15

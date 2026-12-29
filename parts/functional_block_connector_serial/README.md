@@ -7,6 +7,10 @@
 
 **6 designs** · 7 uses · [Browse numbered examples](example/README.md)
 
+## More specific functions
+
+- [De9](../functional_block_connector_serial_de9/README.md)
+
 ## Examples
 
 - [example_0001](example/example_0001/README.md) · Adafruit MIDI Feather Wing · B6

@@ -54,6 +54,12 @@ def generate_catalogue(root, log):
 
     from .stages import pipeline
 
+    if any((root / 'config/part_details').glob('oomp_project_github_*/functional_blocks.yaml')):
+        from boards.build.expansion.working import refresh
+        from project_config import ROOT
+        if root.resolve() != ROOT.resolve():
+            raise ValueError('Run the catalogue build in its own checkout')
+        refresh()
     rows = inventory(root)
     total = time.monotonic()
     timings = []

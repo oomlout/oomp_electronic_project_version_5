@@ -47,4 +47,9 @@
 | [example_1240](example_1240/README.md) | Spark Fun Thing Plus ESP32 WROOM C · feec75 | sparkfun | 1 | 1 |
 | [example_1241](example_1241/README.md) | Spark Fun Thing Plus ESP32 WROOM C · feec75 | sparkfun | 1 | 1 |
 | [example_1242](example_1242/README.md) | Spark Fun Thing Plus ESP32 WROOM C · feec75 | sparkfun | 1 | 1 |
+| [example_1243](example_1243/README.md) | reCamera B101 v1.2 · 4ee5db | seeed_studio | 1 | 1 |
+| [example_1245](example_1245/README.md) | reCamera S101 OV5647 v1.1 · 0151a1 | seeed_studio | 1 | 1 |
+| [example_1246](example_1246/README.md) | reCamera S401 GC2053 · 5abe94 | seeed_studio | 1 | 1 |
+| [example_1247](example_1247/README.md) | USB-C Power Delivery Adapter · 34464a | antmicro | 1 | 1 |
+| [example_1283](example_1283/README.md) | CP2102N-Breakout_v10 · dc450d | watterott | 1 | 1 |
 <!-- block-examples:end -->

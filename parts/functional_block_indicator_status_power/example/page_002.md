@@ -181,4 +181,10 @@
 | [example_0374](example_0374/README.md) | Spark Fun Micro Temperature Sensor STTS22 H · ff180b | sparkfun | 2 | 2 |
 | [example_0375](example_0375/README.md) | Spark Fun MP3 Breakout VS1033 D · ffd8c6 | sparkfun | 1 | 1 |
 | [example_0376](example_0376/README.md) | SparkFun Qwiic 24 Bit ADC - 4 Channel (ADS1219) · 6b40b5 | sparkfun_x | 1 | 1 |
+| [example_0377](example_0377/README.md) | reCamera B101 v1.2 · 4ee5db | seeed_studio | 1 | 1 |
+| [example_0378](example_0378/README.md) | IR Toy 3 REV3 · 82dc8d | dangerous_prototypes | 6 | 7 |
+| [example_0381](example_0381/README.md) | PiicoDev MMC5603 · 60647e | core_electronics | 1 | 1 |
+| [example_0382](example_0382/README.md) | USB-C Power Delivery Adapter · 34464a | antmicro | 1 | 1 |
+| [example_0388](example_0388/README.md) | AudioAmpUNIT · 4a17f9 | akita11 | 1 | 1 |
+| [example_0392](example_0392/README.md) | BreadBoard-Power-Supply_v10 · 761900 | watterott | 1 | 1 |
 <!-- block-examples:end -->

@@ -1,0 +1,147 @@
+title: reCamera B101 v1.2
+family: camera_base
+pattern:
+- board_pattern
+- adapter
+- carrier
+note: J1 brings the compute module to USB-C, a switched microSD socket and Ethernet magnetics. No image sensor is fitted
+  on this base.
+check: Check fitted protection parts and the cable pin order before reuse. KiCad netlist export and PCB pad membership
+  take precedence over graphical pin guesses.
+nodes:
+- - connector/board_to_board
+  - Compute module
+  - J1
+  - Board-to-board interface carrying power and signal pairs
+- - connector/usb/type_c
+  - USB-C
+  - USB1 R7 R12 D1 D2 D3
+  - USB data and 5 V input with CC pull-downs and protection
+- - protection/overcurrent
+  - Input protection
+  - F1 C6 C7 C11 R4 R5
+  - F1 separates +5V from VIN. R5 and R4 divide VIN for USB_DET.
+- - indicator/status/power
+  - VIN indicator
+  - D10 R1
+  - R1 limits current through D10
+- - power_supply/load_switch
+  - SD card power
+  - Q2 Q1 R2 R3 R20 R21 R22 R24 C8
+  - SD0_PWR_EN controls the Q1 and Q2 gate network
+- - memory/microsd
+  - microSD
+  - J2 R23 C1 C2 D4 D5 D6 D7 D8 D9
+  - Four data lines with clock and command and card detect
+- - communication/ethernet/magnetics
+  - Ethernet
+  - T1 J3 C3 C4 C5 C10 R6 R13 R14 D11 D12
+  - T1 connects the EPHY pairs to the cable side of J3
+- - input/switch
+  - Reset and upgrade
+  - K1 K2 C9
+  - K1 grounds nRESET and K2 grounds UPGRAD_KEY
+- - test/contact
+  - Probe pads
+  - TP1 TP2 TP3 TP4 TP5 TP6 TP7 TP8
+  - Debug UART and USB lines plus supplies and ground
+edges:
+- - 1
+  - 0
+  - USB
+  - USB_DN
+  - USB_DP
+- - 1
+  - 2
+  - Supply
+  - +5V
+- - 2
+  - 0
+  - Input
+  - VIN
+  - USB_DET
+- - 2
+  - 3
+  - LED
+  - VIN
+- - 0
+  - 4
+  - Enable
+  - SD0_PWR_EN
+  - +3V3
+- - 4
+  - 5
+  - Supply
+  - SD_PWR_3V3
+- - 0
+  - 5
+  - SDIO
+  - SDIO_D0/3V3
+  - SDIO_D1/3V3
+  - SDIO_D2/3V3
+  - SDIO_D3/3V3
+  - SDIO_CMD/3V3
+  - SDIO_CLK/3V3
+- - 0
+  - 6
+  - PHY
+  - EPHY_TXP
+  - EPHY_TXN
+  - EPHY_RXP
+  - EPHY_RXN
+- - 0
+  - 7
+  - Keys
+  - nRESET
+  - UPGRAD_KEY
+- - 0
+  - 8
+  - UART
+  - DEBUG_UART0_RX
+  - DEBUG_UART0_TX
+nested:
+  B2:
+  - module: usb_type_c_sink
+    label: CC pull-downs
+    refs:
+    - R7
+    - R12
+    note: Separate 5.1 kΩ returns to ground.
+  - module: transient_suppression
+    label: USB protection
+    refs:
+    - D1
+    - D2
+    - D3
+    note: One device per protected net.
+  B3:
+  - module: voltage_divider
+    label: USB detect
+    refs:
+    - R4
+    - R5
+    note: 20 kΩ over 10 kΩ.
+  B6:
+  - module: transient_suppression
+    label: SDIO protection
+    refs:
+    - D4
+    - D5
+    - D6
+    - D7
+    - D8
+    - D9
+    note: Six signal-to-ground devices.
+  - module: bypass
+    label: Socket bypass
+    refs:
+    - C1
+    - C2
+    note: 1 µF and 100 nF on SD_PWR_3V3.
+  B7:
+  - module: transient_suppression
+    label: Ethernet protection
+    refs:
+    - D11
+    - D12
+    note: Devices across TX and RX pairs.

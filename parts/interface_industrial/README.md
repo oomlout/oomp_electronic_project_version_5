@@ -5,11 +5,11 @@
 
 Compare differential communications links between devices.
 
-**10 distinct boards** · interface_industrial · [Data](working.yaml) · [AI notes](README_AI.md)
+**11 distinct boards** · interface_industrial · [Data](working.yaml) · [AI notes](README_AI.md)
 
 | Group | Boards | What to compare |
 |---|---:|---|
-| [CAN](../interface_industrial_can/README.md) | 7 | CAN high and CAN low form the differential bus. Check the transceiver and termination separately. |
+| [CAN](../interface_industrial_can/README.md) | 8 | CAN high and CAN low form the differential bus. Check the transceiver and termination separately. |
 | [RS-485](../interface_industrial_rs485/README.md) | 3 | A differential pair carries serial signals through a transceiver. Verify polarity and termination. |
 
 One board can appear in several groups.

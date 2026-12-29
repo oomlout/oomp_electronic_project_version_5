@@ -1,0 +1,336 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: techberet
+taxonomy_5: msft_sculpt_rp2040_stamp_hw
+project_github_user: techberet
+project_github_repository: msft_sculpt_rp2040_stamp_hw
+project_github_url: https://github.com/techberet/msft_sculpt_rp2040_stamp_hw
+project_git_url: https://github.com/techberet/msft_sculpt_rp2040_stamp_hw.git
+project_git_ref: 56b358b9d32ce7f8c3a6cc3b9eee0cca4aea336f
+project_sparse_checkout: true
+project_version: current
+project_file_folder: KiCad_Projects/rp2040_stamp_sculpt_interface
+project_file_basename: rp2040_stamp_sculpt_interface
+project_file_path: KiCad_Projects/rp2040_stamp_sculpt_interface/rp2040_stamp_sculpt_interface
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: rp2040_stamp_sculpt_interface
+taxonomy_7: current
+project_board: rp2040_stamp_sculpt_interface
+project_board_name: rp2040_stamp_sculpt_interface
+project_board_url: https://github.com/techberet/msft_sculpt_rp2040_stamp_hw/blob/56b358b9d32ce7f8c3a6cc3b9eee0cca4aea336f/KiCad_Projects/rp2040_stamp_sculpt_interface/rp2040_stamp_sculpt_interface.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - fp-lib-table
+  - sym-lib-table
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: fe751c161fe2
+  linked_cad: true
+  batch: 19
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7b532a1d0e6c8ee582da4d63c921295fcc1477cc1d24bd8e544c3273baf5a237
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b387f09d5af8c4b1b4791c92e32e2ecd63cba3480519dba9a9407e72195c058c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: S5B-PH-SM4-TB
+    footprint: connector:S5B_PH_SM4_TB
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: USB4110GFA
+    footprint: connector:USB4110_GF_A
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 5.1K
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_5100_ohm
+    candidate: null
+  - reference: S1
+    value: TS-1187A-B-A-B
+    footprint: button:TS_1187A_B_A_B
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 5.1K
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_5100_ohm
+    candidate: null
+  status: ready
+  width: 30.0
+  height: 21.1
+  thickness: 1.6
+  origin:
+  - 94.3
+  - 64.2
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 30.0
+      - 0.0
+    - - 30.0
+      - 21.1
+    - - 0.0
+      - 21.1
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: J1
+    role: locating
+    x: 12.51
+    y: 14.5375
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 18.29
+    y: 14.5375
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 27.3
+    y: 18.5
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: H3
+    role: mounting
+    x: 2.8
+    y: 3.0
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 2.8
+    y: 18.5
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.1
+    y: 8.0384
+  - reference: J2
+    pin: '2'
+    name: USB_D-
+    net: USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 17.1
+    y: 8.0384
+  - reference: J2
+    pin: '3'
+    name: USB_D+
+    net: USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 15.1
+    y: 8.0384
+  - reference: J2
+    pin: '4'
+    name: BOOTSEL
+    net: BOOTSEL
+    description: PCB net, function unverified
+    side: front
+    x: 13.1
+    y: 8.0384
+  - reference: J2
+    pin: '5'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 11.1
+    y: 8.0384
+  - reference: J2
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.75
+    y: 2.3384
+  - reference: J2
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 21.45
+    y: 2.3384
+  - reference: J1
+    pin: A1/B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.2
+    y: 13.4625
+  - reference: J1
+    pin: A4/B9
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.0
+    y: 13.4625
+  - reference: J1
+    pin: A5
+    name: Net-(J1-CC1)
+    net: Net-(J1-CC1)
+    description: PCB net, function unverified
+    side: front
+    x: 14.15
+    y: 13.4625
+  - reference: J1
+    pin: A6
+    name: USB_D+
+    net: USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 15.15
+    y: 13.4625
+  - reference: J1
+    pin: A7
+    name: USB_D-
+    net: USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 15.65
+    y: 13.4625
+  - reference: J1
+    pin: A8
+    name: unconnected-(J1-SBU1-PadA8)
+    net: unconnected-(J1-SBU1-PadA8)
+    description: No named connection in PCB
+    side: front
+    x: 16.65
+    y: 13.4625
+  - reference: J1
+    pin: B1/A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.6
+    y: 13.4625
+  - reference: J1
+    pin: B4/A9
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.8
+    y: 13.4625
+  - reference: J1
+    pin: B5
+    name: Net-(J1-CC2)
+    net: Net-(J1-CC2)
+    description: PCB net, function unverified
+    side: front
+    x: 17.15
+    y: 13.4625
+  - reference: J1
+    pin: B6
+    name: USB_D+
+    net: USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 16.15
+    y: 13.4625
+  - reference: J1
+    pin: B7
+    name: USB_D-
+    net: USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 14.65
+    y: 13.4625
+  - reference: J1
+    pin: B8
+    name: unconnected-(J1-SBU2-PadB8)
+    net: unconnected-(J1-SBU2-PadB8)
+    description: No named connection in PCB
+    side: front
+    x: 13.65
+    y: 13.4625
+  - reference: J1
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.29
+    y: 14.0375
+  - reference: J1
+    pin: S2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.51
+    y: 14.0375
+  - reference: J1
+    pin: S3
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.29
+    y: 17.9675
+  - reference: J1
+    pin: S4
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.51
+    y: 17.9675
+# END generated CAD

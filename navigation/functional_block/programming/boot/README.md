@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_programming_boot/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 28](../../../../parts/functional_block_programming_boot/example/README.md)
+## [Examples · 31](../../../../parts/functional_block_programming_boot/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_programming_boot/example/example_0001/README.md) · Adafruit KB2040 · B2
 - [example_0002](../../../../parts/functional_block_programming_boot/example/example_0002/README.md) · Adafruit Itsy Bitsy RP2040 · B3

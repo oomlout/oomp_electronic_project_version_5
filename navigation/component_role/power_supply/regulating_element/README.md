@@ -5,13 +5,13 @@
 
 Maintains the output rail as the load changes.
 
-**830 distinct boards** · component_role_power_supply_regulating_element · [Data](../../../../parts/component_role_power_supply_regulating_element/working.yaml) · [AI notes](../../../../parts/component_role_power_supply_regulating_element/README_AI.md)
+**844 distinct boards** · component_role_power_supply_regulating_element · [Data](../../../../parts/component_role_power_supply_regulating_element/working.yaml) · [AI notes](../../../../parts/component_role_power_supply_regulating_element/README_AI.md)
 
 [![Regulating element](../../../../parts/component_role_power_supply_regulating_element/summary.svg)](../../../../parts/component_role_power_supply_regulating_element/summary.svg)
 
 Identify input, output, control or reference connections and verify the device function. Exclude a series diode that merely drops voltage.
 
-## [Browse all 830 examples](../../../../parts/component_role_power_supply_regulating_element/example/README.md)
+## [Browse all 844 examples](../../../../parts/component_role_power_supply_regulating_element/example/README.md)
 
 | Example | Board | References |
 |---|---|---|

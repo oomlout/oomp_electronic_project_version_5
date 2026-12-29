@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_connector_ethernet/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 7](../../../../parts/functional_block_connector_ethernet/example/README.md)
+## [Examples · 9](../../../../parts/functional_block_connector_ethernet/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_connector_ethernet/example/example_0001/README.md) · Adafruit Wiz5500 Ethernet Co Processor Breakout Board · B21
 - [example_0002](../../../../parts/functional_block_connector_ethernet/example/example_0002/README.md) · Spark Fun RTK EVK · B150

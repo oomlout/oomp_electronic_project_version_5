@@ -5,17 +5,17 @@
 
 The job a component performs within one circuit. The same part can serve different roles on different nets.
 
-**1,536 distinct boards** · component_role · [Data](working.yaml) · [AI notes](README_AI.md)
+**1,577 distinct boards** · component_role · [Data](working.yaml) · [AI notes](README_AI.md)
 
 [See all circuit sketches](../../report/board_atlas/component_roles.png)
 
 | Group | Boards | What to compare |
 |---|---:|---|
-| [Supply and bypass](../component_role_power_supply/README.md) | 1279 | Trace the regulating device and capacitors from the input rail to the load. |
-| [Reset and programming](../component_role_programming/README.md) | 515 | Components that establish the reset state or let a user trigger a reset. |
-| [Indication](../component_role_indicator/README.md) | 933 | Components that display a board state and set the indicator current. |
-| [Bus configuration](../component_role_communication/README.md) | 558 | Parts that bias a bus or select a device address. |
-| [Connector circuitry](../component_role_connector/README.md) | 278 | Components at a physical interface, including connection detection and protection. |
+| [Supply and bypass](../component_role_power_supply/README.md) | 1307 | Trace the regulating device and capacitors from the input rail to the load. |
+| [Reset and programming](../component_role_programming/README.md) | 526 | Components that establish the reset state or let a user trigger a reset. |
+| [Indication](../component_role_indicator/README.md) | 956 | Components that display a board state and set the indicator current. |
+| [Bus configuration](../component_role_communication/README.md) | 564 | Parts that bias a bus or select a device address. |
+| [Connector circuitry](../component_role_connector/README.md) | 289 | Components at a physical interface, including connection detection and protection. |
 
 One board can appear in several groups.
 

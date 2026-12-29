@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_connector_hdmi/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 7](../../../../parts/functional_block_connector_hdmi/example/README.md)
+## [Examples · 8](../../../../parts/functional_block_connector_hdmi/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_connector_hdmi/example/example_0001/README.md) · Adafruit Fruit Jam · B56
 - [example_0002](../../../../parts/functional_block_connector_hdmi/example/example_0002/README.md) · Adafruit Feather RP2040 DVI · B31

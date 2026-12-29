@@ -5,7 +5,7 @@
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-Open an example to see why the board appears here. 533 boards, one example per board.
+Open an example to see why the board appears here. 548 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -229,14 +229,20 @@ Open an example to see why the board appears here. 533 boards, one example per b
 | [example_0164](example_0164/README.md) | [Blue SMi RF Chip Ant · 4cdfb9](example_0164/README.md) | JP1, U1 |
 | [example_0141](example_0141/README.md) | [Bluetooth Mate · 426b34](example_0141/README.md) | JP3, U1 |
 | [example_0112](example_0112/README.md) | [Bus Piratea · 347e59](example_0112/README.md) | U3, U5 |
+| [example_0541](example_0541/README.md) | [CAM-M8Q-Breakout_v10 · 266fb4](example_0541/README.md) | GPS0, J1 |
+| [example_0544](example_0544/README.md) | [CANdiy-FD-Shield_v11 · 809c12](example_0544/README.md) | IC1, IC3 |
 | [example_0119](example_0119/README.md) | [CC3000 Wi Fi Breakout · 38c507](example_0119/README.md) | JP1, U5 |
 | [example_0450](example_0450/README.md) | [CC3000 Wi Fi Shield · d93c28](example_0450/README.md) | JP1, U5 |
+| [example_0545](example_0545/README.md) | [CO2-Ampel-Pro_v12 · b15559](example_0545/README.md) | IC1, IC5 |
 | [example_0277](example_0277/README.md) | [Console Block · 82a277](example_0277/README.md) | E1, U$3 |
 | [example_0035](example_0035/README.md) | [CP2102 USB to Serial Breakout · 120de7](example_0035/README.md) | JP3, U1 |
+| [example_0547](example_0547/README.md) | [CP2102N-Breakout_v10 · dc450d](example_0547/README.md) | FTDI0, IC1 |
 | [example_0313](example_0313/README.md) | [Digital Sandbox · 92e5e4](example_0313/README.md) | U2, U5 |
 | [example_0047](example_0047/README.md) | [Dual H Bridge Block · 168772](example_0047/README.md) | U2, U3 |
 | [example_0522](example_0522/README.md) | [Dual Port Logging Shield · fb2b56](example_0522/README.md) | U3 |
+| [example_0535](example_0535/README.md) | [Dual RS-232 adapter 1 REV0 · 280b17](example_0535/README.md) | J1, J2, J3, J4, U1, U2 |
 | [example_0199](example_0199/README.md) | [EL Sequencer · 5cf2a6](example_0199/README.md) | JP3, U3, U4-DNP0 |
+| [example_0543](example_0543/README.md) | [ESP-WROOM02-Breakout_v10 · 550245](example_0543/README.md) | ESP8266, J2 |
 | [example_0156](example_0156/README.md) | [ESP32 Function · 49ad4d](example_0156/README.md) | J1, U2, U4 |
 | [example_0242](example_0242/README.md) | [ESP32 GPS Motion Shield · 713a8d](example_0242/README.md) | B1, J3, J4 |
 | [example_0262](example_0262/README.md) | [ESP32 Lo Ra 1 Channel Gateway · 7c83a9](example_0262/README.md) | J5, U2, U3 |
@@ -248,6 +254,7 @@ Open an example to see why the board appears here. 533 boards, one example per b
 | [example_0498](example_0498/README.md) | [ESP8266 Thing Dev 4 H · f32cdc](example_0498/README.md) | U4 |
 | [example_0412](example_0412/README.md) | [F9 P Carrier Board · c66d18](example_0412/README.md) | J10, J6, J9, R12, R13 |
 | [example_0385](example_0385/README.md) | [fabfm · b5deec](example_0385/README.md) | IC2, JP1 |
+| [example_0538](example_0538/README.md) | [fiberaudio-pm · a14664](example_0538/README.md) | J1 |
 | [example_0234](example_0234/README.md) | [floppy featherwing · 6e57e9](example_0234/README.md) | JP3, MS1 |
 | [example_0193](example_0193/README.md) | [ft231x breakout · 597d60](example_0193/README.md) | JP1, U1 |
 | [example_0147](example_0147/README.md) | [FT232 R Breakout · 44e0a0](example_0147/README.md) | JP2, JP3, U1 |
@@ -261,16 +268,20 @@ Open an example to see why the board appears here. 533 boards, one example per b
 | [example_0364](example_0364/README.md) | [Gemma M0 Py Con · ab3b8c](example_0364/README.md) | IC1 |
 | [example_0423](example_0423/README.md) | [GNSS DAN-F10N · c9636b](example_0423/README.md) | J2, U6 |
 | [example_0143](example_0143/README.md) | [GNSS Flex Breakout · 440156](example_0143/README.md) | D10, D11, D12, D13, D14, D16, J12 … |
+| [example_0534](example_0534/README.md) | [goatgdo · 1e3066](example_0534/README.md) | IC3, J4 |
 | [example_0158](example_0158/README.md) | [GPIO Block · 4b4b51](example_0158/README.md) | U2, U3, U4 |
 | [example_0388](example_0388/README.md) | [GPS Shield · b7e900](example_0388/README.md) | J1, JP13, JP14, JP21, S2, U2, U3 |
 | [example_0409](example_0409/README.md) | [Gram Piano · c5c9af](example_0409/README.md) | JP9, U3 |
 | [example_0332](example_0332/README.md) | [Graphic LCD Backpack · 9e331d](example_0332/README.md) | JP1, JP2, U2 |
+| [example_0548](example_0548/README.md) | [HDMI-Display_v11 · dce910](example_0548/README.md) | IC4, RPI0, T7 |
 | [example_0076](example_0076/README.md) | [I2 C Breakout Block · 239f55](example_0076/README.md) | U$2, U$3 |
 | [example_0031](example_0031/README.md) | [INA219 Feather Wing · 10983b](example_0031/README.md) | JP3, MS1 |
 | [example_0227](example_0227/README.md) | [Interactive Spark Fun Badge · 6b1106](example_0227/README.md) | JP1, U1 |
 | [example_0241](example_0241/README.md) | [Itsy Bitsy Keybow 04 · 71320b](example_0241/README.md) | RPI1 |
+| [example_0539](example_0539/README.md) | [KitTen · 18e808](example_0539/README.md) | H3, H6, IC1 |
 | [example_0509](example_0509/README.md) | [L86-M33 GNSS · f7d9d3](example_0509/README.md) | K3, U1 |
 | [example_0341](example_0341/README.md) | [L86-M33 GNSS easyC · a40f06](example_0341/README.md) | U5 |
+| [example_0542](example_0542/README.md) | [lg_hvac_esp32 · 49f263](example_0542/README.md) | J2, U2 |
 | [example_0014](example_0014/README.md) | [Lily Pad Arduino Simple Snap · 079796](example_0014/README.md) | JP2, U1 |
 | [example_0442](example_0442/README.md) | [Lily Pad Dev · d5a61f](example_0442/README.md) | JP2, U1 |
 | [example_0177](example_0177/README.md) | [Lily Pad Dev Simple · 5217e7](example_0177/README.md) | JP2, U1 |
@@ -354,6 +365,7 @@ Open an example to see why the board appears here. 533 boards, one example per b
 | [example_0092](example_0092/README.md) | [Qwiic Spectral Sensor AS7265x · 2e133d](example_0092/README.md) | J1, J2, J4, J8, U1 |
 | [example_0271](example_0271/README.md) | [Qwiic Spectral Sensor AS726x · 80ec79](example_0271/README.md) | J1, J2, J4, J8, U1 |
 | [example_0017](example_0017/README.md) | [Raspi Robot Board · 089c8d](example_0017/README.md) | JP9 |
+| [example_0536](example_0536/README.md) | [reCamera B101 v1.2 · 4ee5db](example_0536/README.md) | J1 |
 | [example_0084](example_0084/README.md) | [Red Board · 28b546](example_0084/README.md) | JP11, U1, U4 |
 | [example_0488](example_0488/README.md) | [Red Board · ef4e7d](example_0488/README.md) | JP11, U1, U4 |
 | [example_0268](example_0268/README.md) | [Red Board Edge · 80114c](example_0268/README.md) | U1, U4 |
@@ -363,11 +375,13 @@ Open an example to see why the board appears here. 533 boards, one example per b
 | [example_0395](example_0395/README.md) | [Red Bot · bef3a8](example_0395/README.md) | JP10, MOD1, S3, U1, U5 |
 | [example_0510](example_0510/README.md) | [Red Five · f86e88](example_0510/README.md) | JP11, U4, U6 |
 | [example_0351](example_0351/README.md) | [Red VThing Plus · a80b4f](example_0351/README.md) | J7, U4, U6 |
+| [example_0546](example_0546/README.md) | [RedFly-Shield_v11 · db3c16](example_0546/README.md) | IC1, WIFI0 |
 | [example_0379](example_0379/README.md) | [Reference Station · b441a6](example_0379/README.md) | J13, U1 |
 | [example_0215](example_0215/README.md) | [RN41 · 6640e3](example_0215/README.md) | JP2, U1 |
 | [example_0473](example_0473/README.md) | [RN41 Rootooth · e63b88](example_0473/README.md) | JP2, U2 |
 | [example_0343](example_0343/README.md) | [RP2040 Mikro BUS · a476ca](example_0343/README.md) | J7, J9, U5 |
 | [example_0083](example_0083/README.md) | [RP2040 Thing Plus · 27c9b5](example_0083/README.md) | J7, U5 |
+| [example_0540](example_0540/README.md) | [RPi-Display_Bplus_v10 · 1c2138](example_0540/README.md) | GPIO0, RPI0 |
 | [example_0182](example_0182/README.md) | [RS485 Breakout · 542366](example_0182/README.md) | JP9, U2 |
 | [example_0319](example_0319/README.md) | [SAMD21 Pro RF · 94df72](example_0319/README.md) | J3, U4 |
 | [example_0350](example_0350/README.md) | [SAMD51 Thing Plus · a8012a](example_0350/README.md) | U2 |
@@ -517,6 +531,7 @@ Open an example to see why the board appears here. 533 boards, one example per b
 | [example_0366](example_0366/README.md) | [Spectacle Director Board · ac050a](example_0366/README.md) | U2 |
 | [example_0438](example_0438/README.md) | [Spectacle LED Control Board · d4099b](example_0438/README.md) | J9, U1 |
 | [example_0432](example_0432/README.md) | [Spectacle Motion Board · cfd3a9](example_0432/README.md) | J11, U1 |
+| [example_0537](example_0537/README.md) | [stm32_board · 7ba59d](example_0537/README.md) | J2, U2 |
 | [example_0497](example_0497/README.md) | [Tapestry · f1cf7e](example_0497/README.md) | JP2, U1 |
 | [example_0155](example_0155/README.md) | [Teensy 3 1 XBee Adapter · 499383](example_0155/README.md) | JP1, JP4, S2 |
 | [example_0449](example_0449/README.md) | [The Flying Jalapeno · d8718e](example_0449/README.md) | JP4, U1 |

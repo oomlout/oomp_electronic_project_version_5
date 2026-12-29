@@ -47,8 +47,9 @@ def draw(job):
     # The original harvest is immutable. Project the current technical names only
     # into the diagram, keeping the source-specific example addresses in the tables.
     d["pattern_path"]=technical(d["pattern_path"])
-    for block in d["blocks"]:
-        block["design_path"]=list(canonical(block["design_path"]))
+    if not d.get("preserve_roles"):
+        for block in d["blocks"]:
+            block["design_path"]=list(canonical(block["design_path"]))
     content=render(d)
     expected={p.relative_to(ROOT).as_posix():digest(data) for p,data in zip(paths,content,strict=True)}
     if actual!=expected:

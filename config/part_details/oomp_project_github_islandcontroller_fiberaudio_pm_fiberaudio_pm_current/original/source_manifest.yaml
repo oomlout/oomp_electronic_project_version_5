@@ -1,0 +1,38 @@
+format: kicad
+upstream_repository: https://github.com/islandcontroller/fiberaudio-pm.git
+upstream_commit: 7be519af1b6305db7ed45f4ee86b7e9a9f13ae82
+upstream_ref: 7be519af1b6305db7ed45f4ee86b7e9a9f13ae82
+upstream_design: pcb/fiberaudio-pm
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/islandcontroller/fiberaudio-pm/7be519af1b6305db7ed45f4ee86b7e9a9f13ae82/pcb/fiberaudio-pm.kicad_pcb
+  sha256: b958ebf64167fec28a806835fa98a482bec8193c6a8c2e57cfed830775d44b14
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/islandcontroller/fiberaudio-pm/7be519af1b6305db7ed45f4ee86b7e9a9f13ae82/pcb/fiberaudio-pm.kicad_sch
+  sha256: ba1616b44ee80ccdf44efef23777288b95bf123186f2c7b129c8aa177ca492f4
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/islandcontroller/fiberaudio-pm/7be519af1b6305db7ed45f4ee86b7e9a9f13ae82/pcb/fiberaudio-pm.kicad_pro
+  sha256: 14f7245e0529fe2641d9550baf5a71f2c095100fb0c2d2f8d95677eb5e5ba782
+- path: custom.kicad_sym
+  source_url: https://raw.githubusercontent.com/islandcontroller/fiberaudio-pm/7be519af1b6305db7ed45f4ee86b7e9a9f13ae82/pcb/custom.kicad_sym
+  sha256: c08e124664867a7d561c91a5d288253b716c4f39ae483b9328721f3c7931d4d6
+- path: custom.pretty/Everlight_T10W.kicad_mod
+  source_url: https://raw.githubusercontent.com/islandcontroller/fiberaudio-pm/7be519af1b6305db7ed45f4ee86b7e9a9f13ae82/pcb/custom.pretty/Everlight_T10W.kicad_mod
+  sha256: 4faff7390411bde78fa1cba985cc0665ccd59c1f180f29bee5e6e7fb96317b20
+- path: custom.pretty/PinHeader_1x06_P2.54mm_Horizontal_Mirrored.kicad_mod
+  source_url: https://raw.githubusercontent.com/islandcontroller/fiberaudio-pm/7be519af1b6305db7ed45f4ee86b7e9a9f13ae82/pcb/custom.pretty/PinHeader_1x06_P2.54mm_Horizontal_Mirrored.kicad_mod
+  sha256: 4165fbff1c4c8b96edccb9dc04467cb2923f1592701afce236cbcce21b960a6a
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/islandcontroller/fiberaudio-pm/7be519af1b6305db7ed45f4ee86b7e9a9f13ae82/pcb/fp-lib-table
+  sha256: 9b0821ea9af6d4e00b762c09ab8edb96ffd3bafbd89cd882b8caecb41c5a215b
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/islandcontroller/fiberaudio-pm/7be519af1b6305db7ed45f4ee86b7e9a9f13ae82/pcb/sym-lib-table
+  sha256: a668c8e8fd8ff0c24fe3b2d773c61e1febb8ad86442abd10e2acaabbb2cbd55b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/islandcontroller/fiberaudio-pm/7be519af1b6305db7ed45f4ee86b7e9a9f13ae82/LICENSE
+  sha256: 5c8149e92ec5135af9bea711435bdc57ec9eb71a0afc1f99ec7be59b5391466c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/islandcontroller/fiberaudio-pm/7be519af1b6305db7ed45f4ee86b7e9a9f13ae82/README.md
+  sha256: 5bf3f5fd48733f9fdef723764a5aabe459fa1e3c69b49a892ee323e6148da2a4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

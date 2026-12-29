@@ -5,7 +5,7 @@
 
 ## Matching connectors
 
-25 connector references on 17 boards. [Classification guide](../../../../../../../boards/functional_blocks/connectors/README.md)
+26 connector references on 18 boards. [Classification guide](../../../../../../../boards/functional_blocks/connectors/README.md)
 
 ### Examples at this level
 
@@ -30,6 +30,7 @@
 | 2 × 8 | 2.54 mm | [Data only](README.md) | [Adafruit Triple LED Matrix Bonnet · dbeb55 · B3 · M2](../../../../../../../parts/oomp_project_github_adafruit_adafruit_triple_led_matrix_bonnet_pcb_adafruit_triple_led_matrix_bonnet_current/README.md#inside-the-board) | 2X08_SHROUDED | [example_1107](../../../../../../../parts/functional_block_connector_header/example/example_1107/README.md) |
 | 2 × 8 | 2.54 mm | [Data only](README.md) | [Adafruit Triple LED Matrix Bonnet · dbeb55 · B4 · M3](../../../../../../../parts/oomp_project_github_adafruit_adafruit_triple_led_matrix_bonnet_pcb_adafruit_triple_led_matrix_bonnet_current/README.md#inside-the-board) | 2X08_SHROUDED | [example_1108](../../../../../../../parts/functional_block_connector_header/example/example_1108/README.md) |
 | 2 × 8 | 2.54 mm | [Data only](README.md) | [pico hub75 · b5f219 · B10 · J1](../../../../../../../parts/oomp_project_github_adafruit_u2if_pico_hub75_current/README.md#inside-the-board) | IDC-HEADER_2X08_P2.54MM_VERTICAL | [example_0924](../../../../../../../parts/functional_block_connector_header/example/example_0924/README.md) |
+| 2 × 8 | 2.54 mm | [Data only](README.md) | [rp2040_trackball_mouse · b6b4fd · B1 · J6](../../../../../../../parts/oomp_project_github_h7ga40_rp2040_trackball_mouse_pcb_rp2040_trackball_mouse_current/README.md#inside-the-board) | PINHEADER_2X08_P2.54MM_VERTICAL | [example_0010](../../../../../../../parts/functional_block_connector_header_power_data/example/example_0010/README.md) |
 | 2 × 8 | 2.54 mm | [Data only](README.md) | [wavtrigger · 68b822 · B89 · J6](../../../../../../../parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/README.md#inside-the-board) | 2X8 | [example_0011](../../../../../../../parts/functional_block_connector_header_io/example/example_0011/README.md) |
 | 2 × 8 | 2.54 mm | [Data only](README.md) | [wavtrigger · 68b822 · B90 · J7](../../../../../../../parts/oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/README.md#inside-the-board) | 2X8 | [example_0010](../../../../../../../parts/functional_block_connector_header_io/example/example_0010/README.md) |
 | 2 × 10 | 2.54 mm | [Data only](README.md) | [Ice Tube Clock · c3db2e · B22 · JP1](../../../../../../../parts/oomp_project_github_adafruit_ice_tube_clock_ice_tube_clock_current/README.md#inside-the-board) | 2X10 | [example_1013](../../../../../../../parts/functional_block_connector_header/example/example_1013/README.md) |

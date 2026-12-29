@@ -86,6 +86,7 @@ Choose a board name for its component table or a block number for the interactiv
 | Board | Blocks |
 |---|---|
 | [Adafruit EMC2101 · 03e6f7](../../../parts/oomp_project_github_adafruit_adafruit_emc2101_pcb_adafruit_emc2101_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03e6f7&block=B1) |
+| [PoE to USB-C PD adapter · 2579e6](../../../parts/oomp_project_github_antmicro_poe_usb_c_pd_converter_antmicro_poe_to_usbc_pd_adapter_current/README.md#inside-the-board) | [B13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2579e6&block=B13) |
 
 ## Haptic
 
@@ -287,6 +288,8 @@ Choose a board name for its component table or a block number for the interactiv
 | Board | Blocks |
 |---|---|
 | [Ei Bot Board · 3f9f33](../../../parts/oomp_project_github_sparkfun_ei_bot_board_ei_bot_board_current/README.md#inside-the-board) | [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f9f33&block=B7) · [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f9f33&block=B8) |
+| [FabScan-Shield_v10 · 18a0d5](../../../parts/oomp_project_github_watterott_fab_scan_shield_fab_scan_shield_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=18a0d5&block=B3) · [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=18a0d5&block=B4) · [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=18a0d5&block=B5) |
+| [mini-motor-controller · 8e0110](../../../parts/oomp_project_github_jana_marie_mini_motor_controller_mini_motor_controller_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8e0110&block=B2) |
 
 ## Triac
 

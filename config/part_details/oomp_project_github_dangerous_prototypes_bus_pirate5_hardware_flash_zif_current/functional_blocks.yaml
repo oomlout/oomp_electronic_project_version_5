@@ -1,0 +1,65 @@
+title: DIP flash ZIF 1 REV3
+family: programming_adapter
+pattern:
+- board_pattern
+- programming
+- adapter
+note: Two switches select chip power and return. The serial bus reaches the socket directly.
+check: WP appears at the host headers. J3 has HOLD on multiple contacts. Check the socket pinout against the intended
+  memory before use.
+nodes:
+- - connector/header/gpio
+  - Host interface
+  - - J1
+    - J2
+  - Ten positions carry supply, return and signal connections. Read the individual net labels for pin functions.
+- - configuration/switch
+  - Chip supply selection
+  - - SW1
+    - SW2
+  - SW1 selects VCC_PIN or VOUT for VCC_CHIP. SW2 selects GND or GND_PIN for GND_CHIP.
+- - indicator/status/power
+  - VOUT indicator
+  - - D1
+    - R1
+  - R1 limits current from VOUT through D1 to ground.
+- - connector/test_socket/dip
+  - DIP socket interface
+  - - J3
+    - C1
+  - CS, SCLK, CDI and CDO go to the test positions. Capacitors bridge the selected chip rails.
+nested:
+  B4:
+  - module: bypass
+    label: Socket bypass
+    refs:
+    - C1
+    note: Socket bypass. Confirm fitted options against the board.
+edges:
+- - 0
+  - 1
+  - Shared nets
+  - GND_PIN
+  - VCC_PIN
+  - VOUT
+- - 0
+  - 2
+  - VOUT
+  - VOUT
+- - 1
+  - 2
+  - VOUT
+  - VOUT
+- - 0
+  - 3
+  - Shared nets
+  - CDI
+  - CDO
+  - CS
+  - HOLD
+  - SCLK
+- - 1
+  - 3
+  - Shared nets
+  - GND_CHIP
+  - VCC_CHIP

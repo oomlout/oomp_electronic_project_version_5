@@ -5,13 +5,16 @@
 
 Diverts transient energy away from the data interface.
 
-Open an example to see why the board appears here. 20 boards, one example per board.
+Open an example to see why the board appears here. 23 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
 | [example_0017](example_0017/README.md) | [Adafruit Newxie Nine Controller Board - No Displays Included · cef1e7](example_0017/README.md) | ESD0 |
+| [example_0022](example_0022/README.md) | [CP2102N-Breakout_v10 · dc450d](example_0022/README.md) | D1 |
+| [example_0021](example_0021/README.md) | [ESP-WROOM02-Breakout_v10 · 550245](example_0021/README.md) | D2 |
 | [example_0004](example_0004/README.md) | [ESP32 BLDC Motor Driver · 2ae693](example_0004/README.md) | U5 |
 | [example_0008](example_0008/README.md) | [GNSS Flex Breakout · 440156](example_0008/README.md) | D17 |
+| [example_0023](example_0023/README.md) | [HDMI-Display_v11 · dce910](example_0023/README.md) | D1 |
 | [example_0015](example_0015/README.md) | [Reference Station · b441a6](example_0015/README.md) | D10, D8 |
 | [example_0014](example_0014/README.md) | [Spark Fun Digi XBee Development Board · 938029](example_0014/README.md) | U3, U5 |
 | [example_0009](example_0009/README.md) | [Spark Fun Digi XBee Explorer USB C · 565d7b](example_0009/README.md) | U5 |

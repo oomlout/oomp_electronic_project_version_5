@@ -5,7 +5,7 @@
 
 Named STEMMA QT connections carrying I²C and power. Verify connector order and board voltage limits.
 
-Open an example to see why the board appears here. 262 boards, one example per board.
+Open an example to see why the board appears here. 263 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -263,6 +263,7 @@ Open an example to see why the board appears here. 262 boards, one example per b
 | [example_0195](example_0195/README.md) | [Adfruit LSM6 DS33 · bd17f2](example_0195/README.md) | CONN3, CONN4 |
 | [example_0112](example_0112/README.md) | [ADXL345 STEMMA QT · 6afc22](example_0112/README.md) | CONN3, CONN4 |
 | [example_0232](example_0232/README.md) | [BLM Badge · e2dc2f](example_0232/README.md) | CONN1 |
+| [example_0263](example_0263/README.md) | [Bus Pirate multi-bus adapter 1 REV1 · 44a93f](example_0263/README.md) | J1, J2, J3, J4 |
 | [example_0013](example_0013/README.md) | [DS1841 · 073f53](example_0013/README.md) | CONN1, CONN2 |
 | [example_0052](example_0052/README.md) | [Gamepad Seesaw QT · 26d0b0](example_0052/README.md) | CONN3 |
 | [example_0025](example_0025/README.md) | [LIS3 MDL + LSM6 DS3 · 130393](example_0025/README.md) | CONN3, CONN4 |

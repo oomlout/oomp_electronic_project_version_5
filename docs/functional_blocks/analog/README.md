@@ -4,7 +4,7 @@
 
 Choose a board name for its component table or a block number for the interactive square.
 
-[Adc](#adc) · [Amplifier](#amplifier) · [Capacitor](#capacitor) · [Comparator](#comparator) · [Converter](#converter) · [Current sense](#current-sense) · [Current sink](#current-sink) · [Diode](#diode) · [Divider](#divider) · [Inductor](#inductor) · [Multiplexer](#multiplexer) · [Op amp](#op-amp) · [Potentiometer](#potentiometer) · [Rail bias](#rail-bias) · [Rc filter](#rc-filter) · [Reference filter](#reference-filter) · [Resistor](#resistor) · [Series resistor](#series-resistor) · [Shunt reference](#shunt-reference) · [Switch](#switch) · [Transistor](#transistor) · [Trimmer](#trimmer) · [Voltage divider](#voltage-divider)
+[Adc](#adc) · [Amplifier](#amplifier) · [Capacitor](#capacitor) · [Comparator](#comparator) · [Converter](#converter) · [Current sense](#current-sense) · [Current sink](#current-sink) · [Diode](#diode) · [Divider](#divider) · [Inductor](#inductor) · [Input](#input) · [Multiplexer](#multiplexer) · [Op amp](#op-amp) · [Potentiometer](#potentiometer) · [Rail bias](#rail-bias) · [Rc filter](#rc-filter) · [Reference filter](#reference-filter) · [Resistor](#resistor) · [Series resistor](#series-resistor) · [Shunt reference](#shunt-reference) · [Switch](#switch) · [Transistor](#transistor) · [Trimmer](#trimmer) · [Voltage divider](#voltage-divider)
 
 ## Adc
 
@@ -30,7 +30,7 @@ Choose a board name for its component table or a block number for the interactiv
 
 [functional_block](../../../navigation/functional_block/README.md) / [analog](../../../navigation/functional_block/analog/README.md) / [comparator](../../../navigation/functional_block/analog/comparator/README.md)
 
-- [Comparator](comparator-1.md) · 24 boards
+- [Comparator](comparator-1.md) · 25 boards
 
 ## Converter
 
@@ -60,13 +60,19 @@ Choose a board name for its component table or a block number for the interactiv
 
 [functional_block](../../../navigation/functional_block/README.md) / [analog](../../../navigation/functional_block/analog/README.md) / [divider](../../../navigation/functional_block/analog/divider/README.md)
 
-- [Divider](divider-1.md) · 1 boards
+- [Divider](divider-1.md) · 2 boards
 
 ## Inductor
 
 [functional_block](../../../navigation/functional_block/README.md) / [analog](../../../navigation/functional_block/analog/README.md) / [inductor](../../../navigation/functional_block/analog/inductor/README.md)
 
 - [Inductor](inductor-1.md) · 2 boards
+
+## Input
+
+[functional_block](../../../navigation/functional_block/README.md) / [analog](../../../navigation/functional_block/analog/README.md) / [input](../../../navigation/functional_block/analog/input/README.md)
+
+- [Input](input-1.md) · 1 boards
 
 ## Multiplexer
 

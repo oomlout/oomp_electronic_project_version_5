@@ -5,7 +5,7 @@
 
 A debug clock and bidirectional data line connect to the target.
 
-Open an example to see why the board appears here. 157 boards, one example per board.
+Open an example to see why the board appears here. 163 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -98,6 +98,8 @@ Open an example to see why the board appears here. 157 boards, one example per b
 | [example_0044](example_0044/README.md) | [Black Board Artemis ATP · 4be990](example_0044/README.md) | J2, U4 |
 | [example_0093](example_0093/README.md) | [buspirate5_hardware · a452a8](example_0093/README.md) | J201, U103 |
 | [example_0104](example_0104/README.md) | [buspirate5_hardware · ac0d97](example_0104/README.md) | J201, U103 |
+| [example_0162](example_0162/README.md) | [cardspansion-rpi · 9a3451](example_0162/README.md) | J1, U1 |
+| [example_0163](example_0163/README.md) | [CO2-Ampel-Pro_v12 · b15559](example_0163/README.md) | IC1, J2, J3 |
 | [example_0010](example_0010/README.md) | [exp Lo Ra BLE Thing Plus · 11dbdf](example_0010/README.md) | J2, U3 |
 | [example_0117](example_0117/README.md) | [F9 P Carrier Board · c66d18](example_0117/README.md) | J6, J8 |
 | [example_0004](example_0004/README.md) | [feather five · 03505a](example_0004/README.md) | J7, U5 |
@@ -119,6 +121,7 @@ Open an example to see why the board appears here. 157 boards, one example per b
 | [example_0124](example_0124/README.md) | [Micro Mod SAMD51 · c9570e](example_0124/README.md) | J2, U2 |
 | [example_0131](example_0131/README.md) | [Micro Mod STM32 Processor · d861a8](example_0131/README.md) | J1, U1 |
 | [example_0050](example_0050/README.md) | [Micro Mod Weather Carrier · 58bfda](example_0050/README.md) | J15, J2 |
+| [example_0159](example_0159/README.md) | [mini-motor-controller · 8e0110](example_0159/README.md) | P1, U2 |
 | [example_0012](example_0012/README.md) | [MM Mikro BUS Carrier · 1452b7](example_0012/README.md) | J15, J9 |
 | [example_0115](example_0115/README.md) | [n RF9160 Thing Plus · c3fda1](example_0115/README.md) | J8, U1 |
 | [example_0069](example_0069/README.md) | [nrf52840 breakout mdbt50q · 788d4a](example_0069/README.md) | J4, J8, U1 |
@@ -134,6 +137,7 @@ Open an example to see why the board appears here. 157 boards, one example per b
 | [example_0098](example_0098/README.md) | [Red VThing Plus · a80b4f](example_0098/README.md) | J1, U4 |
 | [example_0094](example_0094/README.md) | [RP2040 Mikro BUS · a476ca](example_0094/README.md) | J1, U5 |
 | [example_0025](example_0025/README.md) | [RP2040 Thing Plus · 27c9b5](example_0025/README.md) | J1, U5 |
+| [example_0161](example_0161/README.md) | [rp2040_trackball_mouse · b6b4fd](example_0161/README.md) | J5 |
 | [example_0087](example_0087/README.md) | [SAMD21 Pro RF · 94df72](example_0087/README.md) | U4 |
 | [example_0097](example_0097/README.md) | [SAMD51 Thing Plus · a8012a](example_0097/README.md) | U2 |
 | [example_0057](example_0057/README.md) | [Spark Fun Artemis · 67fd51](example_0057/README.md) | U1 |
@@ -161,9 +165,11 @@ Open an example to see why the board appears here. 157 boards, one example per b
 | [example_0116](example_0116/README.md) | [SparkFun Thing Plus - RA6M5 · c6430b](example_0116/README.md) | J4, J5, U1, U2 |
 | [example_0110](example_0110/README.md) | [SparkFun Thing Plus - RP2350 (Ding and Dent) · b96645](example_0110/README.md) | J5, U1 |
 | [example_0103](example_0103/README.md) | [Spectacle Director Board · ac050a](example_0103/README.md) | U2 |
+| [example_0158](example_0158/README.md) | [stm32_board · 7ba59d](example_0158/README.md) | J3, U2 |
 | [example_0128](example_0128/README.md) | [STM32F103 Bluepill · d245e1](example_0128/README.md) | J4, U2 |
 | [example_0146](example_0146/README.md) | [Tapestry · f1cf7e](example_0146/README.md) | J1, U1 |
 | [example_0121](example_0121/README.md) | [Thing Plus MGM240 P · c84430](example_0121/README.md) | J7, U1, U3 |
 | [example_0056](example_0056/README.md) | [tsunami · 66fd32](example_0056/README.md) | J5, U3 |
+| [example_0160](example_0160/README.md) | [usb-sniffer-lite · b40781](example_0160/README.md) | IC2 |
 | [example_0123](example_0123/README.md) | [Variable Load · c92542](example_0123/README.md) | J5, U1 |
 <!-- atlas-category:end -->

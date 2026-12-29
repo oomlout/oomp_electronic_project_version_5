@@ -1,0 +1,33 @@
+title: KF141R quick-connect 1 REV0
+family: adapter_terminal
+pattern:
+- board_pattern
+- adapter
+- terminal
+note: Ten distinct nets connect a single-row host socket to the KF141R terminal block. The source does not assign
+  signal functions.
+check: Check connector orientation, voltage levels and fitted options before reuse.
+nodes:
+- - connector/header
+  - Host socket
+  - - J1
+  - Ten positions on a 2.54 mm pitch. Preserve the numbered nets.
+- - connector/terminal_block
+  - KF141R terminal
+  - - J2
+  - The two physical pads at each terminal carry one net.
+nested: {}
+edges:
+- - 0
+  - 1
+  - Shared nets
+  - Net-(J1-Pin_1)
+  - Net-(J1-Pin_10)
+  - Net-(J1-Pin_2)
+  - Net-(J1-Pin_3)
+  - Net-(J1-Pin_4)
+  - Net-(J1-Pin_5)
+  - Net-(J1-Pin_6)
+  - Net-(J1-Pin_7)
+  - Net-(J1-Pin_8)
+  - Net-(J1-Pin_9)

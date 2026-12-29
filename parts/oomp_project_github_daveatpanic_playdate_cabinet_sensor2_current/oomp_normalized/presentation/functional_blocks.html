@@ -1,0 +1,147 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>sensor2 · OOMP</title><main></main><script>window.root="../../../../report/functional_blocks/harvest/catalogue/web/";window.pages={};window.pictures={};window.peers={};window.board="4bedd3";pages["4bedd3"]={"title":"sensor2","short":"4bedd3","id":"oomp_project_github_daveatpanic_playdate_cabinet_sensor2_current","pattern":["board_pattern","sensor","magnetic","field"],"note":"A TLV493D sensor shares a 3.3 V supply and two signal connections with the socket.","question":"Confirm which of the unnamed signal nets is clock before attaching a cable. No separate pull-ups are shown.","issues":[],"blocks":[{"id":"B1","title":"TLV493D field sensor","description":"C1 bypasses the 3.3 V rail at the six-pin magnetic sensor.","path":["functional_block","sensor","magnetic","daveatpanic","dave_4bedd3"],"role":"sensor/magnetic","address":"functional_block_sensor_magnetic/example/example_0001","color":"#74449c","items":[{"ref":"U1","value":"TLV493D","match":null,"candidate":null,"warning":null,"pads":[[13.838,12.7,1.325,0.6,-180.0],[13.838,11.75,1.325,0.6,-180.0],[11.562,12.7,1.325,0.6,-180.0],[11.562,11.75,1.325,0.6,-180.0],[11.562,13.65,1.325,0.6,-180.0],[13.838,13.65,1.325,0.6,-180.0]],"pins":[["4","VDD","+3.3V","B1"],["2","GND","GND","B1"],["3","GND","GND","B1"],["5","GND","GND","B1"],["1","SCL/INT","Net-(J3-Pin_2)","B1"],["6","SDA/ADDR","Net-(J3-Pin_3)","B1"]],"sheet":[[1,138.43,106.68]]},{"ref":"C1","value":"0.1uF","match":"electronic_capacitor_0603_100_nano_farad","candidate":null,"warning":null,"pads":[[13.475,10.16,0.9,0.95,0],[11.925,10.16,0.9,0.95,0]],"pins":[["1","","+3.3V","B1"],["2","","GND","B1"]],"sheet":[[1,149.86,105.41]]}],"nets":[["+3.3V",["B2"],11.1656,0],["GND",["B2"],3.0923,2],["Net-(J3-Pin_2)",["B2"],12.5146,1],["Net-(J3-Pin_3)",["B2"],8.5981,0]],"layout":"layout_001","signature":"e574b62a1f514c2e","nested":[]},{"id":"B2","title":"Four-contact socket","description":"The two centre contacts connect directly to U1. The outer contacts provide supply and return.","path":["functional_block","connector","i2c","header","daveatpanic","dave_4bedd3"],"role":"connector/i2c/header","address":"functional_block_connector_i2c_header/example/example_0012","color":"#315e99","items":[{"ref":"J3","value":"Conn_01x04_Socket","match":null,"candidate":null,"warning":null,"pads":[[3.835,16.52,1.7,1.7,-180.0],[3.835,8.9,1.7,1.7,-180.0],[3.835,13.98,1.7,1.7,-180.0],[3.835,11.44,1.7,1.7,-180.0]],"pins":[["1","Pin_1","+3.3V","B2"],["4","Pin_4","GND","B2"],["2","Pin_2","Net-(J3-Pin_2)","B2"],["3","Pin_3","Net-(J3-Pin_3)","B2"]],"sheet":[[1,121.92,104.14]]}],"nets":[["+3.3V",["B1"],11.1656,0],["GND",["B1"],3.0923,2],["Net-(J3-Pin_2)",["B1"],12.5146,1],["Net-(J3-Pin_3)",["B1"],8.5981,0]],"layout":"layout_001","signature":"122139dff1f4558e","nested":[{"module":"pinout_header","label":"Pinout J3","refs":["J3"],"note":"1 +3.3V · 2 Net-(J3-Pin_2) · 3 Net-(J3-Pin_3) · 4 GND"}]}],"outline":[[[25.4,12.7],[25.3566,13.7488],[25.2268,14.7904],[25.0114,15.8177],[24.7119,16.8237],[24.3303,17.8015],[23.8693,18.7445],[23.332,19.6462],[22.7221,20.5005],[22.0437,21.3015],[21.3015,22.0437],[20.5005,22.7221],[19.6462,23.332],[18.7445,23.8693],[17.8015,24.3303],[16.8237,24.7119],[15.8177,25.0114],[14.7904,25.2268],[13.7488,25.3566],[12.7,25.4],[12.7,25.4],[11.6512,25.3566],[10.6096,25.2268],[9.5823,25.0114],[8.5763,24.7119],[7.5985,24.3303],[6.6555,23.8693],[5.7538,23.332],[4.8995,22.7221],[4.0985,22.0437],[3.3563,21.3015],[2.6779,20.5005],[2.068,19.6462],[1.5307,18.7445],[1.0697,17.8015],[0.6881,16.8237],[0.3886,15.8177],[0.1732,14.7904],[0.0434,13.7488],[0.0,12.7],[0.0,12.7],[0.0434,11.6512],[0.1732,10.6096],[0.3886,9.5823],[0.6881,8.5763],[1.0697,7.5985],[1.5307,6.6555],[2.068,5.7538],[2.6779,4.8995],[3.3563,4.0985],[4.0985,3.3563],[4.8995,2.6779],[5.7538,2.068],[6.6555,1.5307],[7.5985,1.0697],[8.5763,0.6881],[9.5823,0.3886],[10.6096,0.1732],[11.6512,0.0434],[12.7,0.0],[12.7,0.0],[13.7488,0.0434],[14.7904,0.1732],[15.8177,0.3886],[16.8237,0.6881],[17.8015,1.0697],[18.7445,1.5307],[19.6462,2.068],[20.5005,2.6779],[21.3015,3.3563],[22.0437,4.0985],[22.7221,4.8995],[23.332,5.7538],[23.8693,6.6555],[24.3303,7.5985],[24.7119,8.5763],[25.0114,9.5823],[25.2268,10.6096],[25.3566,11.6512],[25.4,12.7]]],"nav":"https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/navigation/","repo":"https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/","components":"https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/"};
+pictures["4bedd3"]={"1":[297.002,210.007,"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"]};
+
+(() => {
+'use strict';
+const $=q=>document.querySelector(q), esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const data=pages[board], id=b=>b.path.join('_');
+const style=document.createElement('style');
+style.textContent=`
+*{box-sizing:border-box}body{margin:0;background:#f5f4ee;color:#1a3035;font:15px/1.45 system-ui,sans-serif}
+main{max-width:1550px;margin:auto;padding:3vw}h1{font-size:clamp(24px,3.6vw,52px);line-height:1.1;margin:.35em 0}
+h2,h3,p{margin:.45em 0}h2{font-size:20px}a{color:#155f77;text-underline-offset:3px}small,.path{font:13px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}
+.grid,.pair{display:grid;grid-template-columns:minmax(270px,1fr) minmax(0,1.65fr);gap:20px;margin-top:22px}
+.pair{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+article,.panel{background:white;border:1px solid #dedfd9;padding:16px;min-width:0;overflow-wrap:anywhere}
+article{border-left:6px solid var(--c);margin-bottom:6px;cursor:pointer}
+article.active,article:focus-visible{background:color-mix(in srgb,var(--c) 8%,white);outline:2px solid var(--c);outline-offset:-2px}
+article strong{color:var(--c)}.list{max-height:81vh;overflow:auto;padding:2px}.panel{align-self:start}
+svg{display:block;width:100%;height:clamp(165px,27vh,340px);background:#f7f9f7;margin:.6em 0}
+svg g{opacity:.22;cursor:pointer}svg g.on{opacity:1}svg g.on rect{stroke:#162d34;stroke-width:.06}
+details{margin:.55em 0}summary{cursor:pointer}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{border-bottom:1px solid #dedfd9;text-align:left;padding:5px 3px}select,button{max-width:100%;font:inherit;padding:6px}
+.warn{color:#8d451e}.muted{color:#4f6668}.path a{color:inherit}#compare{scroll-margin-top:10px}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.list{max-height:37vh}article{padding:9px}}
+`;
+document.head.append(style);
+const trail=path=>{
+ if(path[0]==='board_pattern' && ['adafruit','sparkfun','sparkfun_x','soldered_electronics','electrolama','jedp','dangerousprototypes','hanqaqa'].includes(path.at(-1)))path=path.slice(0,-1);
+ const b=path[0]==='functional_block' && Object.values(pages).flatMap(d=>d.blocks).find(b=>b.path===path);
+ const stop=b ? b.role.split('/').length+1 : path.length;
+ const family=path.slice(0,stop);
+ const dest=b && b.address ? data.repo+b.address : data.nav+family.join('/');
+ return path.map((s,i)=>`<a href="${esc(i>=stop?dest:data.nav+path.slice(0,i+1).join('/'))}">${esc(s)}</a>`).join('_');
+};
+function bounds(pts,margin){
+ if(!pts.length)return [0,0,1,1];
+ const l=pts.reduce(([x,y,X,Y],[a,b])=>[Math.min(a,x),Math.min(b,y),Math.max(a,X),Math.max(b,Y)],[Infinity,Infinity,-Infinity,-Infinity]);
+ return [l[0]-margin,l[1]-margin,l[2]-l[0]+2*margin,l[3]-l[1]+2*margin];
+}
+const pads=b=>b.items.flatMap(x=>x.pads);
+function pcb(d,b,zoom){
+ const pts=zoom?pads(b):d.outline.flat().concat(d.blocks.flatMap(pads));
+ if(!pts.length)return '<p>No mapped copper pads.</p>';
+ const box=bounds(pts,2);
+ return `<svg class="pcb" aria-label="PCB pad locations" viewBox="${box.join(' ')}">${d.outline.map(a=>`<polyline fill="none" stroke="#819693" stroke-width=".16" points="${a.map(x=>x.join(',')).join(' ')}"/>`).join('')}${d.blocks.map(k=>`<g fill="${esc(k.color)}" data-block="${k.id}" class="${k.id===b.id?'on':''}">${k.items.map(i=>i.pads.map(([x,y,w,h,angle])=>`<rect transform="rotate(${angle} ${x} ${y})" x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}"><title>${esc(i.ref)}</title></rect>`).join('')).join('')}</g>`).join('')}</svg>`;
+}
+function sheet(d,b){
+ const positions=b.items.flatMap(i=>i.sheet.map(x=>[...x,i.ref]));
+ return [...new Set(positions.map(x=>x[0]))].map(n=>{
+  const pts=positions.filter(p=>p[0]===n).map(p=>p.slice(1));
+  const pic=pictures[d.short]?.[n];
+  if(!pic)return `<small>Sheet ${n} · ${esc(pts.map(x=>x[2]).join(', '))}</small>`;
+  const box=bounds(pts,b.items.some(i=>i.pins.length>20)?38:18);
+  return `<small>Sheet ${n} · schematic placement</small><svg viewBox="${box.join(' ')}"><image href="data:image/webp;base64,${pic[2]}" width="${pic[0]}" height="${pic[1]}"/>${pts.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="none" stroke="${b.color}" stroke-width=".45"/>`).join('')}</svg>`;
+ }).join('');
+}
+const component=i=>{
+ const pid=i.match||i.candidate;
+ return `<details><summary>${esc(i.ref)} · ${esc(i.value)} · ${i.pins.length} pins</summary>${i.warning?`<p class="warn">${esc(i.warning)}</p>`:''}${pid?`${i.candidate?'Candidate only · ':''}<a href="https://oom.lt/${esc(pid)}">${esc(pid)}</a> · <a href="${esc(data.components+pid)}">Part</a>`:'No confirmed match'}<table><tr><th>Pin</th><th>Signal</th><th>Net</th><th>Leaf</th></tr>${i.pins.map(p=>'<tr>'+p.map(v=>`<td>${esc(v)||'—'}</td>`).join('')+'</tr>').join('')}</table></details>`;
+};
+function describe(d,b,zoom=false){
+ return `<h2>${esc(d.title)} · ${b.id}</h2><div class="path">${trail(b.path)}</div><small>${esc(b.layout)} · ${esc(b.signature)}</small>${pcb(d,b,zoom)}<p class="muted">Pad centres and approximate sizes · front view</p>${zoom?sheet(d,b):''}${b.nested.map(x=>`<p><b>${esc(x.label)}</b> · ${esc(x.note)}</p>`).join('')}${b.items.map(component).join('')}<details><summary>${b.nets.length} nets · whole-net segments</summary><table><tr><th>Net</th><th>Shared with</th><th>mm</th><th>Vias</th></tr>${b.nets.map(([n,p,l,v])=>`<tr><td>${esc(n)}</td><td>${esc(p.join(', '))}</td><td>${l??'—'}</td><td>${v??'—'}</td></tr>`).join('')}</table>Excludes zones and via barrels. Connectivity has not been physically tested.</details>`;
+}
+$('main').innerHTML=`<a href="https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=${esc(board)}">Board square</a> · <small>OOMP / ${esc(board)} · ${data.blocks.length} functional blocks</small><h1>${esc(data.title)}</h1><div class="path">${trail(data.pattern)}</div><p>${esc(data.note)}</p><p class="warn">${esc(data.question)} ${esc(data.issues.slice(0,3).join(' · '))}</p>
+<div class="grid"><div class="list">${data.blocks.map(b=>`<article tabindex="0" id="${b.id}" style="--c:${esc(b.color)}"><strong>${b.id} · ${esc(b.title)}</strong> · ${esc(b.description)}<div class="path">${trail(b.path)}</div><small>${esc(b.items.map(i=>i.ref).join(' · '))}</small><div>${esc(b.nets.filter(n=>n[1].length).map(n=>n[0]).slice(0,6).join(' · '))}</div></article>`).join('')}</div><section class="panel" id="detail"></section></div><section id="compare"></section>`;
+let selected,token=0;
+const scripts={};
+function include(file){
+ if(!scripts[file])scripts[file]=new Promise((resolve,reject)=>{
+  const s=document.createElement('script');s.src=root+file+'.js';s.onload=resolve;s.onerror=reject;document.body.appendChild(s);
+ });
+ return scripts[file];
+}
+if(data.sheetIndex){
+ const dock=document.createElement('details');
+ dock.id='sheets';
+ dock.innerHTML='<summary>Full schematic · '+data.sheetIndex.length+' sheets</summary><div class="panel"><div role="group" aria-label="Schematic pages">'+data.sheetIndex.map(([n])=>'<button type="button" data-page="'+n+'" aria-pressed="false">Sheet '+n+'</button>').join(' ')+'</div><p aria-live="polite"></p><img style="display:block;max-width:100%;margin:auto" alt=""></div>';
+ $('.grid').before(dock);
+ const caption=dock.querySelector('p'),picture=dock.querySelector('img');
+ const buttons=dock.querySelectorAll('button');
+ let chosen;
+ async function openSheet(n){
+  chosen=n;
+  buttons.forEach(b=>{
+   const pressed=Number(b.dataset.page)===n;
+   b.setAttribute('aria-pressed',String(pressed));
+   b.style.backgroundColor=pressed?'#174b50':'white';
+   b.style.color=pressed?'white':'#174b50';
+  });
+  caption.textContent='Loading sheet '+n;
+  try{
+   if(!pictures[board])await include(board+'.sheet');
+   if(chosen!==n)return;
+   const [,source,wires]=data.sheetIndex.find(a=>Number(a[0])===n);
+   const blocks=data.blocks.filter(b=>b.items.some(i=>i.sheet.some(p=>Number(p[0])===n)));
+   caption.textContent=source+' · '+wires+' wires · '+(blocks.length?blocks.length+' blocks with placements':'No block placements on this sheet');
+   picture.alt='Sheet '+n+' of '+data.title;
+   picture.src='data:image/webp;base64,'+pictures[board][n][2];
+  }catch{picture.removeAttribute('src');caption.textContent='Could not load sheet '+n+'. Open the local board file.';}
+ }
+ buttons.forEach(b=>b.onclick=()=>openSheet(Number(b.dataset.page)));
+ dock.ontoggle=()=>{if(dock.open&&!chosen)buttons[0].click();};
+}
+function show(b){
+ if(selected===b)return;
+ selected=b;token++;
+ document.querySelectorAll('article').forEach(a=>a.classList.toggle('active',a.id===b.id));
+ $('#detail').innerHTML=`<a href="https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=${esc(board)}&amp;block=${esc(b.id)}">Inside this block</a> · <button id="compareButton">Compare examples and schematics</button> ${describe(data,b)}`;
+ $('#compare').innerHTML='';
+ $('#compareButton').onclick=()=>compare(b);
+ $('#detail').querySelectorAll('g').forEach(g=>g.onclick=()=>show(data.blocks.find(x=>x.id===g.dataset.block)));
+}
+async function compare(b){
+ const own=++token,section=$('#compare');
+ section.innerHTML=`<h2>${esc(b.title)} · example comparison</h2><div id="choices"></div><div class="pair"><section class="panel" id="left"></section><section id="right"></section></div>`;
+ section.scrollIntoView();
+ try{
+  if(!pictures[board])await include(board+'.sheet');
+  if(own!==token)return;
+  $('#left').innerHTML=describe(data,b,true);
+  const key=b.role.replaceAll('/','_');
+  if(!peers[key])await include('roles/'+key);
+  if(own!==token)return;
+  const list=peers[key].filter(([s,k])=>s!==board||k!==b.id);
+  if(!list.length){$('#choices').textContent='Single example in this role.';return;}
+  $('#choices').innerHTML=`<select aria-label="Comparison board">${list.map(([s,k,t],i)=>`<option value="${i}">${esc(t)} · ${s} / ${k}</option>`).join('')}</select>`;
+  const choose=async()=>{
+   const index=$('select').value,[s,k]=list[index];
+   try{
+    if(!pages[s])await include(s);
+    if(!pictures[s])await include(s+'.sheet');
+    if(own!==token||$('select').value!==index)return;
+    const other=pages[s],peer=other.blocks.find(x=>x.id===k);
+    $('#right').className='panel';
+    $('#right').innerHTML=`<strong>${id(b)===id(peer)?'Same design':b.signature===peer.signature?'Matching circuit signature · review bindings':'Different circuit signature'}</strong>${describe(other,peer,true)}`;
+   }catch{if(own===token)$('#right').textContent='Peer unavailable. Open the complete local catalogue.';}
+  };
+  $('select').onchange=choose;await choose();
+ }catch{if(own===token)$('#choices').textContent='Open the full catalogue for other boards.';}
+}
+document.querySelectorAll('article').forEach((a,i)=>{
+ ['mouseenter','focus','click'].forEach(name=>a.addEventListener(name,()=>show(data.blocks[i])));
+ a.onkeydown=e=>{if(e.key==='Enter')show(data.blocks[i]);};
+});
+if(data.blocks.length)show(data.blocks.find(b=>b.id===location.hash.slice(1))||data.blocks[0]);
+else $('#detail').textContent='No supported electrical partition. See evidence and review notes.';
+})();</script></html>

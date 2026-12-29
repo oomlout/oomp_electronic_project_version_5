@@ -1,5 +1,7 @@
 # Terra project ingestion
 
+For the pinned catalogue expansion, follow the [sequential expansion and recovery guide](expansion/README.md). The staged queue has its own supervisor, evidence checks and restart command.
+
 Work from the repository root. Read [AGENTS.md](../../AGENTS.md), [README_AI.md](../../README_AI.md), [the importer guide](../../kicad_agents/PROJECT_IMPORT_AGENT.md) and [board definitions](../../config/part_details/README.md).
 
 ## Resume first

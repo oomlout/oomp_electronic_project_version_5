@@ -12,6 +12,7 @@
 - [Bicolor led](bicolor_led/README.md)
 - [Bidirectional](bidirectional/README.md)
 - [Charlieplex](charlieplex/README.md)
+- [Led](led/README.md)
 - [LED matrix](led_matrix/README.md)
 - [Parallel](parallel/README.md)
 - [Port status](port_status/README.md)

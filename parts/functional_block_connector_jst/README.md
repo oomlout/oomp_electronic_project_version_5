@@ -7,7 +7,7 @@ JST covers several connector series. Confirm the series, pitch, polarity and con
 
 [Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
 
-**141 designs** · 176 uses · [Browse numbered examples](example/README.md)
+**143 designs** · 178 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -17,7 +17,7 @@ JST covers several connector series. Confirm the series, pitch, polarity and con
 - [example_0004](example/example_0004/README.md) · Adafruit Feather RP2040 · B25
 - [example_0005](example/example_0005/README.md) · Adafruit Hallowing M4 · B44
 
-[All 141 examples](example/README.md)
+[All 143 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

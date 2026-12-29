@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Buzzer examples
 
-[Parent function](../README.md) · 24 distinct designs · 24 occurrences
+[Parent function](../README.md) · 25 distinct designs · 25 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -29,4 +29,5 @@
 | [example_0022](example_0022/README.md) | Lily Pad Dev · d5a61f | sparkfun | 1 | 1 |
 | [example_0023](example_0023/README.md) | Spark Fun Micro Mod Input and Display Carrier · eaa3a9 | sparkfun | 1 | 1 |
 | [example_0024](example_0024/README.md) | Binary Blaster · f95a45 | sparkfun | 1 | 1 |
+| [example_0026](example_0026/README.md) | CO2-Ampel-Pro_v12 · b15559 | watterott | 1 | 1 |
 <!-- block-examples:end -->

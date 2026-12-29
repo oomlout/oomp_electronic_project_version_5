@@ -5,6 +5,11 @@
 
 [Part record](../../../../parts/functional_block_sensor_current/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
+## [Examples · 2](../../../../parts/functional_block_sensor_current/example/README.md)
+
+- [example_0001](../../../../parts/functional_block_sensor_current/example/example_0001/README.md) · PoE to USB-C PD adapter · B10
+- [example_0004](../../../../parts/functional_block_sensor_current/example/example_0004/README.md) · ACS72X-Breakout_v10 · B1
+
 ## More specific functions
 
 - [Acs37800](acs37800/README.md)

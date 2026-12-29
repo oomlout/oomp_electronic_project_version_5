@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Qspi examples
 
-[Parent function](../README.md) · 6 distinct designs · 12 occurrences
+[Parent function](../README.md) · 7 distinct designs · 13 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -11,4 +11,5 @@
 | [example_0004](example_0004/README.md) | Adafruit Feather M4 Express · 82375b | adafruit | 2 | 2 |
 | [example_0005](example_0005/README.md) | Adafruit Feather RP2350 · f46aa4 | adafruit | 1 | 1 |
 | [example_0006](example_0006/README.md) | Adafruit Feather RP2040 Original · faf9a0 | adafruit | 1 | 1 |
+| [example_0007](example_0007/README.md) | usb-sniffer-lite · b40781 | ataradov | 1 | 1 |
 <!-- block-examples:end -->

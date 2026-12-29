@@ -28,4 +28,7 @@
 | [example_0029](example_0029/README.md) | Spark Fun EL Escudo Dos · d70410 | sparkfun | complete |
 | [example_0030](example_0030/README.md) | 5050 LED · daddf8 | adafruit | complete |
 | [example_0031](example_0031/README.md) | Adafruit Mini POV4 Kit · eb4900 | adafruit | complete |
+| [example_0032](example_0032/README.md) | Pmod_LED · dbc53e | ciniml | proposed |
+| [example_0033](example_0033/README.md) | ap-led8-tht · cf8471 | fpgawars | proposed |
+| [example_0034](example_0034/README.md) | ledboard · 953fb7 | justbuchanan | proposed |
 <!-- pattern-examples:end -->

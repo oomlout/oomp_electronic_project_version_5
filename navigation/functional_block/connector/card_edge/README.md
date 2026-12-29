@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_connector_card_edge/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 8](../../../../parts/functional_block_connector_card_edge/example/README.md)
+## [Examples · 9](../../../../parts/functional_block_connector_card_edge/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_connector_card_edge/example/example_0001/README.md) · Micro Mod Sno Processor · B16
 - [example_0002](../../../../parts/functional_block_connector_card_edge/example/example_0002/README.md) · Micro Mod Artemis Processor Board · B22

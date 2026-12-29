@@ -1,0 +1,69 @@
+title: AudioAmpUNIT
+family: audio_amplifier
+pattern:
+- board_pattern
+- audio
+- amplifier
+note: The HT8693 is a single amplifier with two physical output choices.
+check: Verify jumper positions and the return contact at the audio jack. The return is shared with J2 and is not
+  labelled ground.
+nodes:
+- - audio/amplifier
+  - HT8693 amplifier
+  - - U1
+    - C1
+    - C2
+    - C3
+    - C4
+    - R2
+    - R3
+    - R4
+    - JP1
+  - Couples the input to the amplifier and selects its operating mode.
+- - connector/header/power_data
+  - Grove connection
+  - - CN1
+    - JP3
+    - JP4
+  - The two solder bridges select the routing of audio and enable signals.
+- - connector/audio
+  - Speaker outputs
+  - - J1
+    - J2
+  - The audio jack and two-pin output share both speaker connections.
+- - indicator/status/power
+  - Supply indicator
+  - - D1
+    - R1
+  - A series resistor feeds D1 from +5V.
+edges:
+- - 0
+  - 1
+  - Input
+  - /AIN
+  - /EN
+- - 0
+  - 2
+  - Speaker
+  - /OUT+
+  - Net-(J2-Pin_2)
+- - 0
+  - 3
+  - Supply
+  - +5V
+nested:
+  B1:
+  - module: bypass
+    label: Supply filtering
+    refs:
+    - C1
+    - C2
+    note: Both capacitors bypass +5V.
+  - module: filter
+    label: Input coupling
+    refs:
+    - C3
+    - C4
+    - R2
+    - R3
+    note: RC pairs connect the input and reference to the amplifier.

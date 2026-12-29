@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_power_supply_input_switch/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 40](../../../../parts/functional_block_power_supply_input_switch/example/README.md)
+## [Examples · 41](../../../../parts/functional_block_power_supply_input_switch/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_power_supply_input_switch/example/example_0001/README.md) · Adafruit Metro RP2350 · B75
 - [example_0002](../../../../parts/functional_block_power_supply_input_switch/example/example_0002/README.md) · Adafruit Metro RP2350 · B76

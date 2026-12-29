@@ -5,9 +5,9 @@
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-**1,030 distinct boards** · interface_digital_i2c · [Data](../../../../parts/interface_digital_i2c/working.yaml) · [AI notes](../../../../parts/interface_digital_i2c/README_AI.md)
+**1,046 distinct boards** · interface_digital_i2c · [Data](../../../../parts/interface_digital_i2c/working.yaml) · [AI notes](../../../../parts/interface_digital_i2c/README_AI.md)
 
-## [Browse all 1,030 examples](../../../../parts/interface_digital_i2c/example/README.md)
+## [Browse all 1,046 examples](../../../../parts/interface_digital_i2c/example/README.md)
 
 | Example | Board | References |
 |---|---|---|

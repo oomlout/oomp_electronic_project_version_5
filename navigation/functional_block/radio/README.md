@@ -8,5 +8,9 @@
 ## More specific functions
 
 - [Antenna](antenna/README.md)
+- [GNSS](gnss/README.md)
+- [Lora](lora/README.md)
 - [Rf choke](rf_choke/README.md)
+- [Transceiver](transceiver/README.md)
+- [Wifi](wifi/README.md)
 <!-- block-examples:end -->

@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Audio examples
 
-[Parent function](../README.md) · 54 distinct designs · 57 occurrences
+[Parent function](../README.md) · 55 distinct designs · 58 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -59,4 +59,5 @@
 | [example_0052](example_0052/README.md) | Papilio Audio Wing · f00eb8 | sparkfun | 1 | 1 |
 | [example_0053](example_0053/README.md) | Papilio Audio Wing · f00eb8 | sparkfun | 1 | 1 |
 | [example_0054](example_0054/README.md) | THAT 1206 Breakout · f73558 | sparkfun | 1 | 1 |
+| [example_0055](example_0055/README.md) | AudioAmpUNIT · 4a17f9 | akita11 | 1 | 1 |
 <!-- block-examples:end -->

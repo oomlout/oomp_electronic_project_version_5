@@ -1,0 +1,2053 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: seeed_studio
+taxonomy_5: oshw_re_camera_series
+project_github_user: seeed_studio
+project_github_repository: OSHW-reCamera-Series
+project_github_url: https://github.com/Seeed-Studio/OSHW-reCamera-Series
+project_git_url: https://github.com/Seeed-Studio/OSHW-reCamera-Series.git
+project_git_ref: f5fcf0abce794806ffbd7a274686f022bb0acd4b
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware/recamera-2002/sensors/s101-ov5647/PCB/V1.1
+project_file_basename: reCamera S101 v1.1
+project_file_path: hardware/recamera-2002/sensors/s101-ov5647/PCB/V1.1/reCamera S101 v1.1
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: re_camera_s101
+taxonomy_7: current
+project_board: re_camera_s101
+project_board_name: reCamera S101 OV5647 v1.1
+project_board_url: https://github.com/Seeed-Studio/OSHW-reCamera-Series/blob/f5fcf0abce794806ffbd7a274686f022bb0acd4b/hardware/recamera-2002/sensors/s101-ov5647/PCB/V1.1/reCamera%20S101%20v1.1.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - upstream/1-LICENSE
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 9f04ed43c5c7
+  linked_cad: true
+  batch: 1
+connector_overrides:
+  X1:
+    include: false
+  M1:
+    pins:
+      '1':
+        name: NC
+        description: Isolated plated contact with no signal assigned
+  M2:
+    pins:
+      '1':
+        name: NC
+        description: Isolated plated contact with no signal assigned
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 18a90968f729d5e4127b7d9c917b036016fc2a447090f0e41e48cb5652af6120
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7c4be75e948e732a7b41ad1943da2ded2ffb75dcf1e6903a517130ecbde083d7
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R20
+    value: 100R
+    footprint: Resistor:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: Q1
+    value: YJL2102W
+    footprint: Mosfet:SOT-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X1
+    value: 24MHz
+    footprint: Crystal:X4-SMD-2.0X1.6MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100pF
+    footprint: Capacitor:C0201
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_100_pico_farad
+  - reference: R11
+    value: 4.7K
+    footprint: Resistor:R0201
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_4700_ohm
+    candidate: null
+  - reference: C7
+    value: 100nF
+    footprint: Capacitor:C0201
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_100_nano_farad
+  - reference: D3
+    value: White
+    footprint: Diode:LED2-2.54-4.15MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C16
+    value: 1uF
+    footprint: Capacitor:C0201
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_1_micro_farad
+  - reference: R21
+    value: 47K
+    footprint: Resistor:R0201
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_47000_ohm
+    candidate: null
+  - reference: R6
+    value: 4.7K
+    footprint: Resistor:R0201
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_4700_ohm
+    candidate: null
+  - reference: D7
+    value: Blue
+    footprint: Diode:LED-0402
+    side: front
+    status: matched
+    oomp_id: electronic_led_0402_blue
+    candidate: null
+  - reference: R31
+    value: 1K
+    footprint: Resistor:R0201
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_1000_ohm
+    candidate: null
+  - reference: C9
+    value: 100nF
+    footprint: Capacitor:C0201
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_100_nano_farad
+  - reference: R14
+    value: 0R
+    footprint: Resistor:R0201
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_0_ohm
+    candidate: null
+  - reference: R26
+    value: 1K
+    footprint: Resistor:R0201
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_1000_ohm
+    candidate: null
+  - reference: C20
+    value: 10uF
+    footprint: Capacitor:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: C4
+    value: 2.2uF
+    footprint: Capacitor:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_2_2_micro_farad
+    candidate: null
+  - reference: MIC1
+    value: B4013AM422-42
+    footprint: Misc:MIC-5P-SMD-4X4MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: DF30FC-24DS-0.4V
+    footprint: Connector:BTB2x12P_0d4_7_02x3_76x0_9mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: 1.25-2A-WT
+    footprint: Connector:GH2-1.25-7.4X5.3X3.5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R16
+    value: 0R
+    footprint: Resistor:R0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: R28
+    value: 47K
+    footprint: Resistor:R0201
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_47000_ohm
+    candidate: null
+  - reference: C15
+    value: 1uF
+    footprint: Capacitor:C0201
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_1_micro_farad
+  - reference: C2
+    value: 22uF
+    footprint: Capacitor:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_22_micro_farad
+    candidate: null
+  - reference: D6
+    value: Red
+    footprint: Diode:LED-0402
+    side: front
+    status: matched
+    oomp_id: electronic_led_0402_red
+    candidate: null
+  - reference: R2
+    value: 2.2R
+    footprint: Resistor:R0201
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0201_2_2_ohm
+  - reference: Q5
+    value: LBSS138WT1G
+    footprint: Mosfet:SOT-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C21
+    value: 100nF
+    footprint: Capacitor:C0201
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_100_nano_farad
+  - reference: R17
+    value: 0R
+    footprint: Resistor:R0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: R7
+    value: 10K
+    footprint: Resistor:R0201
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_10000_ohm
+    candidate: null
+  - reference: C22
+    value: 1uF
+    footprint: Capacitor:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: R9
+    value: 1K
+    footprint: Resistor:R0201
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_1000_ohm
+    candidate: null
+  - reference: D1
+    value: White
+    footprint: Diode:LED2-2.54-4.15MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 2.2K
+    footprint: Resistor:R0201
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_2200_ohm
+    candidate: null
+  - reference: D5
+    value: Green
+    footprint: Diode:LED-0402
+    side: front
+    status: matched
+    oomp_id: electronic_led_0402_green
+    candidate: null
+  - reference: C17
+    value: 1uF
+    footprint: Capacitor:C0201
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_1_micro_farad
+  - reference: C12
+    value: 4.7uF
+    footprint: Capacitor:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: R18
+    value: 0R
+    footprint: Resistor:R0201
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_0_ohm
+    candidate: null
+  - reference: Q4
+    value: LBSS138WT1G
+    footprint: Mosfet:SOT-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 1K
+    footprint: Resistor:R0201
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_1000_ohm
+    candidate: null
+  - reference: R27
+    value: 100R
+    footprint: Resistor:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: M1
+    value: PTH_5X2MM
+    footprint: Connector:PTH_5X2MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C10
+    value: 1uF
+    footprint: Capacitor:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: R32
+    value: 47K
+    footprint: Resistor:R0201
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_47000_ohm
+    candidate: null
+  - reference: C8
+    value: 100nF
+    footprint: Capacitor:C0201
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_100_nano_farad
+  - reference: R19
+    value: 1K
+    footprint: Resistor:R0201
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_1000_ohm
+    candidate: null
+  - reference: D4
+    value: White
+    footprint: Diode:LED2-2.54-4.15MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: M2
+    value: PTH_5X2MM
+    footprint: Connector:PTH_5X2MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 330R
+    footprint: Resistor:R0201
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_330_ohm
+    candidate: null
+  - reference: C3
+    value: 100nF
+    footprint: Capacitor:C0201
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_100_nano_farad
+  - reference: D2
+    value: White
+    footprint: Diode:LED2-2.54-4.15MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 4.7uF
+    footprint: Capacitor:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: R25
+    value: 1K
+    footprint: Resistor:R0201
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0201_1000_ohm
+    candidate: null
+  - reference: R30
+    value: 100R
+    footprint: Resistor:R0603
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: R22
+    value: 100K
+    footprint: Resistor:R0201
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0201_100000_ohm
+    candidate: null
+  - reference: C11
+    value: 100nF
+    footprint: Capacitor:C0201
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_100_nano_farad
+  - reference: C13
+    value: 100nF
+    footprint: Capacitor:C0201
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_100_nano_farad
+  - reference: C28
+    value: 100nF
+    footprint: Capacitor:C0201
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_100_nano_farad
+  - reference: R5
+    value: 1K
+    footprint: Resistor:R0201
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0201_1000_ohm
+    candidate: null
+  - reference: Q2
+    value: LBSS138WT1G
+    footprint: Mosfet:SOT-323
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R12
+    value: 30K
+    footprint: Resistor:R0402
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_30000_ohm
+  - reference: U3
+    value: NS4150B
+    footprint: Ic:MSOP8-0.65-3X3X1MM
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C14
+    value: 10uF
+    footprint: Capacitor:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_micro_farad
+    candidate: null
+  - reference: C23
+    value: 100nF
+    footprint: Capacitor:C0201
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_100_nano_farad
+  - reference: R13
+    value: 30K
+    footprint: Resistor:R0402
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_30000_ohm
+  - reference: R23
+    value: 100K
+    footprint: Resistor:R0201
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0201_100000_ohm
+    candidate: null
+  - reference: R34
+    value: 1K
+    footprint: Resistor:R0201
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0201_1000_ohm
+    candidate: null
+  - reference: U2
+    value: SGM2036S-1.5XXDH4G/TR
+    footprint: Ic:X2SON4-0.625-1x1x0.6mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R33
+    value: 1K
+    footprint: Resistor:R0201
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0201_1000_ohm
+    candidate: null
+  - reference: R15
+    value: 10K
+    footprint: Resistor:R0201
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0201_10000_ohm
+    candidate: null
+  - reference: U1
+    value: SGM2036S-2.8XXDH4G/TR
+    footprint: Ic:X2SON4-0.625-1x1x0.6mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 10uF
+    footprint: Capacitor:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_micro_farad
+    candidate: null
+  - reference: R10
+    value: 100K
+    footprint: Resistor:R0201
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0201_100000_ohm
+    candidate: null
+  - reference: Q3
+    value: CJ2101
+    footprint: Mosfet:SOT-323
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: ST-BTB-058060-B
+    footprint: Connector:BTB60-Male-Female-0.5-17.7x4.4mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R24
+    value: 100R
+    footprint: Resistor:R0603
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: C18
+    value: 2.2uF
+    footprint: Capacitor:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_2_2_micro_farad
+    candidate: null
+  - reference: C19
+    value: 2.2uF
+    footprint: Capacitor:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_2_2_micro_farad
+    candidate: null
+  - reference: R29
+    value: 1K
+    footprint: Resistor:R0201
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0201_1000_ohm
+    candidate: null
+  status: ready
+  width: 30.0
+  height: 30.0042
+  thickness: 1.6
+  origin:
+  - 105.005
+  - 59.0
+  outline:
+  - - - 25.6992
+      - 30.0042
+    - - 25.6166
+      - 30.0008
+    - - 25.5346
+      - 29.9906
+    - - 25.4537
+      - 29.9736
+    - - 25.3745
+      - 29.95
+    - - 25.2975
+      - 29.92
+    - - 25.2233
+      - 29.8837
+    - - 25.1523
+      - 29.8414
+    - - 25.085
+      - 29.7934
+    - - 25.0219
+      - 29.7399
+    - - 24.9635
+      - 29.6815
+    - - 24.9101
+      - 29.6184
+    - - 24.862
+      - 29.5512
+    - - 24.8197
+      - 29.4802
+    - - 24.7834
+      - 29.4059
+    - - 24.7534
+      - 29.3289
+    - - 24.7298
+      - 29.2497
+    - - 24.7129
+      - 29.1688
+    - - 24.7026
+      - 29.0868
+    - - 24.6992
+      - 29.0042
+  - - - 2.0
+      - 30.0
+    - - 2.0
+      - 30.0
+    - - 1.8354
+      - 29.9932
+    - - 1.6719
+      - 29.9729
+    - - 1.5106
+      - 29.9392
+    - - 1.3527
+      - 29.8924
+    - - 1.1991
+      - 29.8327
+    - - 1.051
+      - 29.7605
+    - - 0.9094
+      - 29.6765
+    - - 0.7751
+      - 29.581
+    - - 0.6491
+      - 29.4748
+    - - 0.5323
+      - 29.3586
+    - - 0.4255
+      - 29.2332
+    - - 0.3293
+      - 29.0995
+    - - 0.2445
+      - 28.9582
+    - - 0.1716
+      - 28.8105
+    - - 0.1111
+      - 28.6573
+    - - 0.0634
+      - 28.4996
+    - - 0.0288
+      - 28.3385
+    - - 0.0077
+      - 28.1751
+    - - 0.0
+      - 28.0106
+  - - - 3.0
+      - 2.0
+    - - 2.9966
+      - 2.0826
+    - - 2.9864
+      - 2.1646
+    - - 2.9694
+      - 2.2455
+    - - 2.9458
+      - 2.3247
+    - - 2.9158
+      - 2.4017
+    - - 2.8795
+      - 2.4759
+    - - 2.8372
+      - 2.5469
+    - - 2.7891
+      - 2.6142
+    - - 2.7357
+      - 2.6773
+    - - 2.6773
+      - 2.7357
+    - - 2.6142
+      - 2.7891
+    - - 2.5469
+      - 2.8372
+    - - 2.4759
+      - 2.8795
+    - - 2.4017
+      - 2.9158
+    - - 2.3247
+      - 2.9458
+    - - 2.2455
+      - 2.9694
+    - - 2.1646
+      - 2.9864
+    - - 2.0826
+      - 2.9966
+    - - 2.0
+      - 3.0
+    - - 2.0
+      - 3.0
+    - - 1.9174
+      - 2.9966
+    - - 1.8354
+      - 2.9864
+    - - 1.7545
+      - 2.9694
+    - - 1.6753
+      - 2.9458
+    - - 1.5983
+      - 2.9158
+    - - 1.5241
+      - 2.8795
+    - - 1.4531
+      - 2.8372
+    - - 1.3858
+      - 2.7891
+    - - 1.3227
+      - 2.7357
+    - - 1.2643
+      - 2.6773
+    - - 1.2109
+      - 2.6142
+    - - 1.1628
+      - 2.5469
+    - - 1.1205
+      - 2.4759
+    - - 1.0842
+      - 2.4017
+    - - 1.0542
+      - 2.3247
+    - - 1.0306
+      - 2.2455
+    - - 1.0136
+      - 2.1646
+    - - 1.0034
+      - 2.0826
+    - - 1.0
+      - 2.0
+    - - 1.0
+      - 2.0
+    - - 1.0034
+      - 1.9174
+    - - 1.0136
+      - 1.8354
+    - - 1.0306
+      - 1.7545
+    - - 1.0542
+      - 1.6753
+    - - 1.0842
+      - 1.5983
+    - - 1.1205
+      - 1.5241
+    - - 1.1628
+      - 1.4531
+    - - 1.2109
+      - 1.3858
+    - - 1.2643
+      - 1.3227
+    - - 1.3227
+      - 1.2643
+    - - 1.3858
+      - 1.2109
+    - - 1.4531
+      - 1.1628
+    - - 1.5241
+      - 1.1205
+    - - 1.5983
+      - 1.0842
+    - - 1.6753
+      - 1.0542
+    - - 1.7545
+      - 1.0306
+    - - 1.8354
+      - 1.0136
+    - - 1.9174
+      - 1.0034
+    - - 2.0
+      - 1.0
+    - - 2.0
+      - 1.0
+    - - 2.0826
+      - 1.0034
+    - - 2.1646
+      - 1.0136
+    - - 2.2455
+      - 1.0306
+    - - 2.3247
+      - 1.0542
+    - - 2.4017
+      - 1.0842
+    - - 2.4759
+      - 1.1205
+    - - 2.5469
+      - 1.1628
+    - - 2.6142
+      - 1.2109
+    - - 2.6773
+      - 1.2643
+    - - 2.7357
+      - 1.3227
+    - - 2.7891
+      - 1.3858
+    - - 2.8372
+      - 1.4531
+    - - 2.8795
+      - 1.5241
+    - - 2.9158
+      - 1.5983
+    - - 2.9458
+      - 1.6753
+    - - 2.9694
+      - 1.7545
+    - - 2.9864
+      - 1.8354
+    - - 2.9966
+      - 1.9174
+    - - 3.0
+      - 2.0
+  - - - 0.0
+      - 2.0
+    - - 0.0
+      - 28.0106
+  - - - 5.2992
+      - 29.0042
+    - - 5.2992
+      - 29.0042
+    - - 5.2958
+      - 29.0868
+    - - 5.2856
+      - 29.1688
+    - - 5.2686
+      - 29.2497
+    - - 5.245
+      - 29.3289
+    - - 5.215
+      - 29.4059
+    - - 5.1787
+      - 29.4802
+    - - 5.1364
+      - 29.5512
+    - - 5.0884
+      - 29.6184
+    - - 5.0349
+      - 29.6815
+    - - 4.9765
+      - 29.7399
+    - - 4.9134
+      - 29.7934
+    - - 4.8462
+      - 29.8414
+    - - 4.7752
+      - 29.8837
+    - - 4.7009
+      - 29.92
+    - - 4.6239
+      - 29.95
+    - - 4.5447
+      - 29.9736
+    - - 4.4638
+      - 29.9906
+    - - 4.3818
+      - 30.0008
+    - - 4.2992
+      - 30.0042
+    - - 4.2992
+      - 30.0042
+  - - - 5.2992
+      - 25.0042
+    - - 5.3009
+      - 24.9629
+    - - 5.306
+      - 24.9219
+    - - 5.3145
+      - 24.8815
+    - - 5.3263
+      - 24.8419
+    - - 5.3413
+      - 24.8034
+    - - 5.3595
+      - 24.7662
+    - - 5.3806
+      - 24.7307
+    - - 5.4046
+      - 24.6971
+    - - 5.4314
+      - 24.6656
+    - - 5.4606
+      - 24.6364
+    - - 5.4921
+      - 24.6096
+    - - 5.5257
+      - 24.5856
+    - - 5.5612
+      - 24.5645
+    - - 5.5984
+      - 24.5463
+    - - 5.6369
+      - 24.5313
+    - - 5.6765
+      - 24.5195
+    - - 5.7169
+      - 24.511
+    - - 5.7579
+      - 24.5059
+    - - 5.7992
+      - 24.5042
+  - - - 1.9992
+      - 30.0042
+    - - 4.2992
+      - 30.0042
+  - - - 5.7992
+      - 24.5042
+    - - 24.1992
+      - 24.5042
+  - - - 0.0
+      - 2.0
+    - - 0.0
+      - 2.0
+    - - 0.0068
+      - 1.8353
+    - - 0.0271
+      - 1.6718
+    - - 0.0608
+      - 1.5105
+    - - 0.1077
+      - 1.3526
+    - - 0.1674
+      - 1.199
+    - - 0.2396
+      - 1.0509
+    - - 0.3237
+      - 0.9092
+    - - 0.4191
+      - 0.7749
+    - - 0.5253
+      - 0.6489
+    - - 0.6416
+      - 0.5321
+    - - 0.767
+      - 0.4253
+    - - 0.9008
+      - 0.3291
+    - - 1.0421
+      - 0.2443
+    - - 1.1899
+      - 0.1714
+    - - 1.3431
+      - 0.1109
+    - - 1.5009
+      - 0.0633
+    - - 1.662
+      - 0.0287
+    - - 1.8254
+      - 0.0076
+    - - 1.99
+      - 0.0
+  - - - 28.0
+      - 0.0
+    - - 28.1652
+      - 0.0068
+    - - 28.3292
+      - 0.0273
+    - - 28.491
+      - 0.0612
+    - - 28.6494
+      - 0.1084
+    - - 28.8034
+      - 0.1685
+    - - 28.9519
+      - 0.2411
+    - - 29.0939
+      - 0.3257
+    - - 29.2284
+      - 0.4217
+    - - 29.3546
+      - 0.5286
+    - - 29.4714
+      - 0.6454
+    - - 29.5783
+      - 0.7716
+    - - 29.6743
+      - 0.9061
+    - - 29.7589
+      - 1.0481
+    - - 29.8315
+      - 1.1966
+    - - 29.8916
+      - 1.3506
+    - - 29.9388
+      - 1.509
+    - - 29.9727
+      - 1.6708
+    - - 29.9932
+      - 1.8348
+    - - 30.0
+      - 2.0
+  - - - 3.0
+      - 28.0
+    - - 2.9966
+      - 28.0826
+    - - 2.9864
+      - 28.1646
+    - - 2.9694
+      - 28.2455
+    - - 2.9458
+      - 28.3247
+    - - 2.9158
+      - 28.4017
+    - - 2.8795
+      - 28.4759
+    - - 2.8372
+      - 28.5469
+    - - 2.7891
+      - 28.6142
+    - - 2.7357
+      - 28.6773
+    - - 2.6773
+      - 28.7357
+    - - 2.6142
+      - 28.7891
+    - - 2.5469
+      - 28.8372
+    - - 2.4759
+      - 28.8795
+    - - 2.4017
+      - 28.9158
+    - - 2.3247
+      - 28.9458
+    - - 2.2455
+      - 28.9694
+    - - 2.1646
+      - 28.9864
+    - - 2.0826
+      - 28.9966
+    - - 2.0
+      - 29.0
+    - - 2.0
+      - 29.0
+    - - 1.9174
+      - 28.9966
+    - - 1.8354
+      - 28.9864
+    - - 1.7545
+      - 28.9694
+    - - 1.6753
+      - 28.9458
+    - - 1.5983
+      - 28.9158
+    - - 1.5241
+      - 28.8795
+    - - 1.4531
+      - 28.8372
+    - - 1.3858
+      - 28.7891
+    - - 1.3227
+      - 28.7357
+    - - 1.2643
+      - 28.6773
+    - - 1.2109
+      - 28.6142
+    - - 1.1628
+      - 28.5469
+    - - 1.1205
+      - 28.4759
+    - - 1.0842
+      - 28.4017
+    - - 1.0542
+      - 28.3247
+    - - 1.0306
+      - 28.2455
+    - - 1.0136
+      - 28.1646
+    - - 1.0034
+      - 28.0826
+    - - 1.0
+      - 28.0
+    - - 1.0
+      - 28.0
+    - - 1.0034
+      - 27.9174
+    - - 1.0136
+      - 27.8354
+    - - 1.0306
+      - 27.7545
+    - - 1.0542
+      - 27.6753
+    - - 1.0842
+      - 27.5983
+    - - 1.1205
+      - 27.5241
+    - - 1.1628
+      - 27.4531
+    - - 1.2109
+      - 27.3858
+    - - 1.2643
+      - 27.3227
+    - - 1.3227
+      - 27.2643
+    - - 1.3858
+      - 27.2109
+    - - 1.4531
+      - 27.1628
+    - - 1.5241
+      - 27.1205
+    - - 1.5983
+      - 27.0842
+    - - 1.6753
+      - 27.0542
+    - - 1.7545
+      - 27.0306
+    - - 1.8354
+      - 27.0136
+    - - 1.9174
+      - 27.0034
+    - - 2.0
+      - 27.0
+    - - 2.0
+      - 27.0
+    - - 2.0826
+      - 27.0034
+    - - 2.1646
+      - 27.0136
+    - - 2.2455
+      - 27.0306
+    - - 2.3247
+      - 27.0542
+    - - 2.4017
+      - 27.0842
+    - - 2.4759
+      - 27.1205
+    - - 2.5469
+      - 27.1628
+    - - 2.6142
+      - 27.2109
+    - - 2.6773
+      - 27.2643
+    - - 2.7357
+      - 27.3227
+    - - 2.7891
+      - 27.3858
+    - - 2.8372
+      - 27.4531
+    - - 2.8795
+      - 27.5241
+    - - 2.9158
+      - 27.5983
+    - - 2.9458
+      - 27.6753
+    - - 2.9694
+      - 27.7545
+    - - 2.9864
+      - 27.8354
+    - - 2.9966
+      - 27.9174
+    - - 3.0
+      - 28.0
+  - - - 30.0
+      - 28.0
+    - - 30.0
+      - 28.0
+    - - 29.9932
+      - 28.1651
+    - - 29.9727
+      - 28.3292
+    - - 29.9388
+      - 28.4909
+    - - 29.8916
+      - 28.6494
+    - - 29.8315
+      - 28.8034
+    - - 29.7589
+      - 28.9519
+    - - 29.6743
+      - 29.0939
+    - - 29.5783
+      - 29.2284
+    - - 29.4714
+      - 29.3545
+    - - 29.3546
+      - 29.4714
+    - - 29.2284
+      - 29.5783
+    - - 29.0939
+      - 29.6743
+    - - 28.9519
+      - 29.7589
+    - - 28.8034
+      - 29.8315
+    - - 28.6494
+      - 29.8916
+    - - 28.491
+      - 29.9388
+    - - 28.3292
+      - 29.9727
+    - - 28.1652
+      - 29.9931
+    - - 28.0
+      - 30.0
+    - - 28.0
+      - 30.0
+  - - - 24.6992
+      - 29.0042
+    - - 24.6992
+      - 25.0042
+  - - - 24.1992
+      - 24.5042
+    - - 24.2405
+      - 24.5059
+    - - 24.2815
+      - 24.511
+    - - 24.322
+      - 24.5195
+    - - 24.3616
+      - 24.5313
+    - - 24.4001
+      - 24.5463
+    - - 24.4372
+      - 24.5645
+    - - 24.4727
+      - 24.5856
+    - - 24.5063
+      - 24.6096
+    - - 24.5379
+      - 24.6364
+    - - 24.5671
+      - 24.6656
+    - - 24.5938
+      - 24.6971
+    - - 24.6178
+      - 24.7307
+    - - 24.6389
+      - 24.7662
+    - - 24.6571
+      - 24.8034
+    - - 24.6721
+      - 24.8419
+    - - 24.6839
+      - 24.8815
+    - - 24.6924
+      - 24.9219
+    - - 24.6975
+      - 24.9629
+    - - 24.6992
+      - 25.0042
+  - - - 30.0
+      - 28.0
+    - - 30.0
+      - 2.0
+  - - - 5.2992
+      - 29.0042
+    - - 5.2992
+      - 25.0042
+  - - - 28.0
+      - 0.0
+    - - 1.99
+      - 0.0
+  - - - 25.6992
+      - 30.0042
+    - - 27.9992
+      - 30.0042
+  holes:
+  - reference: J1
+    role: locating
+    x: 23.195
+    y: 4.45
+    drill_x: 0.6
+    drill_y: 0.6
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 6.795
+    y: 4.45
+    drill_x: 0.6
+    drill_y: 0.6
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: CAM_I2C2_SDA
+    net: CAM_I2C2_SDA
+    description: I2C data (inferred)
+    side: front
+    x: 12.795
+    y: 6.6306
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.795
+    y: 2.4706
+  - reference: J2
+    pin: '3'
+    name: CAM_I2C2_SCL
+    net: CAM_I2C2_SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 13.195
+    y: 6.6306
+  - reference: J2
+    pin: '4'
+    name: /24MHz
+    net: /24MHz
+    description: PCB net, function unverified
+    side: front
+    x: 13.195
+    y: 2.4706
+  - reference: J2
+    pin: '5'
+    name: CAM_RX0_0N
+    net: CAM_RX0_0N
+    description: PCB net, function unverified
+    side: front
+    x: 13.595
+    y: 6.6306
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.595
+    y: 2.4706
+  - reference: J2
+    pin: '7'
+    name: CAM_RX0_0P
+    net: CAM_RX0_0P
+    description: PCB net, function unverified
+    side: front
+    x: 13.995
+    y: 6.6306
+  - reference: J2
+    pin: '8'
+    name: unconnected-(J2-Pad8)
+    net: unconnected-(J2-Pad8)
+    description: No named connection in PCB
+    side: front
+    x: 13.995
+    y: 2.4706
+  - reference: J2
+    pin: '9'
+    name: CAM_RX0_CLKN
+    net: CAM_RX0_CLKN
+    description: PCB net, function unverified
+    side: front
+    x: 14.395
+    y: 6.6306
+  - reference: J2
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.395
+    y: 2.4706
+  - reference: J2
+    pin: '11'
+    name: CAM_RX0_CLKP
+    net: CAM_RX0_CLKP
+    description: PCB net, function unverified
+    side: front
+    x: 14.795
+    y: 6.6306
+  - reference: J2
+    pin: '12'
+    name: CAM_2V8
+    net: CAM_2V8
+    description: PCB net, function unverified
+    side: front
+    x: 14.795
+    y: 2.4706
+  - reference: J2
+    pin: '13'
+    name: CAM_RX0_1N
+    net: CAM_RX0_1N
+    description: PCB net, function unverified
+    side: front
+    x: 15.195
+    y: 6.6306
+  - reference: J2
+    pin: '14'
+    name: CAM_1V8
+    net: CAM_1V8
+    description: PCB net, function unverified
+    side: front
+    x: 15.195
+    y: 2.4706
+  - reference: J2
+    pin: '15'
+    name: CAM_RX0_1P
+    net: CAM_RX0_1P
+    description: PCB net, function unverified
+    side: front
+    x: 15.595
+    y: 6.6306
+  - reference: J2
+    pin: '16'
+    name: CAM_1V5
+    net: CAM_1V5
+    description: PCB net, function unverified
+    side: front
+    x: 15.595
+    y: 2.4706
+  - reference: J2
+    pin: '17'
+    name: unconnected-(J2-Pad17)
+    net: unconnected-(J2-Pad17)
+    description: No named connection in PCB
+    side: front
+    x: 15.995
+    y: 6.6306
+  - reference: J2
+    pin: '18'
+    name: unconnected-(J2-Pad18)
+    net: unconnected-(J2-Pad18)
+    description: No named connection in PCB
+    side: front
+    x: 15.995
+    y: 2.4706
+  - reference: J2
+    pin: '19'
+    name: unconnected-(J2-Pad19)
+    net: unconnected-(J2-Pad19)
+    description: No named connection in PCB
+    side: front
+    x: 16.395
+    y: 6.6306
+  - reference: J2
+    pin: '20'
+    name: unconnected-(J2-Pad20)
+    net: unconnected-(J2-Pad20)
+    description: No named connection in PCB
+    side: front
+    x: 16.395
+    y: 2.4706
+  - reference: J2
+    pin: '21'
+    name: unconnected-(J2-Pad21)
+    net: unconnected-(J2-Pad21)
+    description: No named connection in PCB
+    side: front
+    x: 16.795
+    y: 6.6306
+  - reference: J2
+    pin: '22'
+    name: unconnected-(J2-Pad22)
+    net: unconnected-(J2-Pad22)
+    description: No named connection in PCB
+    side: front
+    x: 16.795
+    y: 2.4706
+  - reference: J2
+    pin: '23'
+    name: unconnected-(J2-Pad23)
+    net: unconnected-(J2-Pad23)
+    description: No named connection in PCB
+    side: front
+    x: 17.195
+    y: 6.6306
+  - reference: J2
+    pin: '24'
+    name: Net-(J2-Pad24)
+    net: Net-(J2-Pad24)
+    description: PCB net, function unverified
+    side: front
+    x: 17.195
+    y: 2.4706
+  - reference: J3
+    pin: '1'
+    name: Net-(TP5-T)
+    net: Net-(TP5-T)
+    description: PCB net, function unverified
+    side: front
+    x: 26.652
+    y: 11.27
+  - reference: J3
+    pin: '2'
+    name: Net-(TP6-T)
+    net: Net-(TP6-T)
+    description: PCB net, function unverified
+    side: front
+    x: 25.402
+    y: 11.27
+  - reference: J3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.902
+    y: 14.17
+  - reference: J3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.152
+    y: 14.17
+  - reference: M1
+    pin: '1'
+    name: NC
+    net: unconnected-(M1-Pad1)
+    description: Isolated plated contact with no signal assigned
+    side: front
+    x: 28.0
+    y: 2.0
+  - reference: M2
+    pin: '1'
+    name: NC
+    net: unconnected-(M2-Pad1)
+    description: Isolated plated contact with no signal assigned
+    side: front
+    x: 28.0
+    y: 28.0
+  - reference: J1
+    pin: '1'
+    name: RESERVE2
+    net: RESERVE2
+    description: PCB net, function unverified
+    side: back
+    x: 22.245
+    y: 1.2
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 22.245
+    y: 5.2
+  - reference: J1
+    pin: '3'
+    name: RESERVE1
+    net: RESERVE1
+    description: PCB net, function unverified
+    side: back
+    x: 21.745
+    y: 1.2
+  - reference: J1
+    pin: '4'
+    name: CAM_RX0_4N
+    net: CAM_RX0_4N
+    description: PCB net, function unverified
+    side: back
+    x: 21.745
+    y: 5.2
+  - reference: J1
+    pin: '5'
+    name: WH_PWM
+    net: WH_PWM
+    description: PCB net, function unverified
+    side: back
+    x: 21.245
+    y: 1.2
+  - reference: J1
+    pin: '6'
+    name: CAM_RX0_4P
+    net: CAM_RX0_4P
+    description: PCB net, function unverified
+    side: back
+    x: 21.245
+    y: 5.2
+  - reference: J1
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 20.745
+    y: 1.2
+  - reference: J1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 20.745
+    y: 5.2
+  - reference: J1
+    pin: '9'
+    name: CAM_I2C2_SCL
+    net: CAM_I2C2_SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 20.245
+    y: 1.2
+  - reference: J1
+    pin: '10'
+    name: CAM_RX0_CLKN
+    net: CAM_RX0_CLKN
+    description: PCB net, function unverified
+    side: back
+    x: 20.245
+    y: 5.2
+  - reference: J1
+    pin: '11'
+    name: CAM_I2C2_SDA
+    net: CAM_I2C2_SDA
+    description: I2C data (inferred)
+    side: back
+    x: 19.745
+    y: 1.2
+  - reference: J1
+    pin: '12'
+    name: CAM_RX0_CLKP
+    net: CAM_RX0_CLKP
+    description: PCB net, function unverified
+    side: back
+    x: 19.745
+    y: 5.2
+  - reference: J1
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 19.245
+    y: 1.2
+  - reference: J1
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 19.245
+    y: 5.2
+  - reference: J1
+    pin: '15'
+    name: IR_PWM
+    net: IR_PWM
+    description: PCB net, function unverified
+    side: back
+    x: 18.745
+    y: 1.2
+  - reference: J1
+    pin: '16'
+    name: CAM_RX0_0N
+    net: CAM_RX0_0N
+    description: PCB net, function unverified
+    side: back
+    x: 18.745
+    y: 5.2
+  - reference: J1
+    pin: '17'
+    name: LIGHT_SENSE
+    net: LIGHT_SENSE
+    description: PCB net, function unverified
+    side: back
+    x: 18.245
+    y: 1.2
+  - reference: J1
+    pin: '18'
+    name: CAM_RX0_0P
+    net: CAM_RX0_0P
+    description: PCB net, function unverified
+    side: back
+    x: 18.245
+    y: 5.2
+  - reference: J1
+    pin: '19'
+    name: unconnected-(J1-Pad19)
+    net: unconnected-(J1-Pad19)
+    description: No named connection in PCB
+    side: back
+    x: 17.745
+    y: 1.2
+  - reference: J1
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.745
+    y: 5.2
+  - reference: J1
+    pin: '21'
+    name: unconnected-(J1-Pad21)
+    net: unconnected-(J1-Pad21)
+    description: No named connection in PCB
+    side: back
+    x: 17.245
+    y: 1.2
+  - reference: J1
+    pin: '22'
+    name: CAM_RX0_1N
+    net: CAM_RX0_1N
+    description: PCB net, function unverified
+    side: back
+    x: 17.245
+    y: 5.2
+  - reference: J1
+    pin: '23'
+    name: unconnected-(J1-Pad23)
+    net: unconnected-(J1-Pad23)
+    description: No named connection in PCB
+    side: back
+    x: 16.745
+    y: 1.2
+  - reference: J1
+    pin: '24'
+    name: CAM_RX0_1P
+    net: CAM_RX0_1P
+    description: PCB net, function unverified
+    side: back
+    x: 16.745
+    y: 5.2
+  - reference: J1
+    pin: '25'
+    name: unconnected-(J1-Pad25)
+    net: unconnected-(J1-Pad25)
+    description: No named connection in PCB
+    side: back
+    x: 16.245
+    y: 1.2
+  - reference: J1
+    pin: '26'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 16.245
+    y: 5.2
+  - reference: J1
+    pin: '27'
+    name: unconnected-(J1-Pad27)
+    net: unconnected-(J1-Pad27)
+    description: No named connection in PCB
+    side: back
+    x: 15.745
+    y: 1.2
+  - reference: J1
+    pin: '28'
+    name: CAM_RX0_3N
+    net: CAM_RX0_3N
+    description: PCB net, function unverified
+    side: back
+    x: 15.745
+    y: 5.2
+  - reference: J1
+    pin: '29'
+    name: unconnected-(J1-Pad29)
+    net: unconnected-(J1-Pad29)
+    description: No named connection in PCB
+    side: back
+    x: 15.245
+    y: 1.2
+  - reference: J1
+    pin: '30'
+    name: CAM_RX0_3P
+    net: CAM_RX0_3P
+    description: PCB net, function unverified
+    side: back
+    x: 15.245
+    y: 5.2
+  - reference: J1
+    pin: '31'
+    name: unconnected-(J1-Pad31)
+    net: unconnected-(J1-Pad31)
+    description: No named connection in PCB
+    side: back
+    x: 14.745
+    y: 1.2
+  - reference: J1
+    pin: '32'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 14.745
+    y: 5.2
+  - reference: J1
+    pin: '33'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 14.245
+    y: 1.2
+  - reference: J1
+    pin: '34'
+    name: GPIO15{slash}IR_CUT
+    net: GPIO15{slash}IR_CUT
+    description: PCB net, function unverified
+    side: back
+    x: 14.245
+    y: 5.2
+  - reference: J1
+    pin: '35'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 13.745
+    y: 1.2
+  - reference: J1
+    pin: '36'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 13.745
+    y: 5.2
+  - reference: J1
+    pin: '37'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 13.245
+    y: 1.2
+  - reference: J1
+    pin: '38'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 13.245
+    y: 5.2
+  - reference: J1
+    pin: '39'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 12.745
+    y: 1.2
+  - reference: J1
+    pin: '40'
+    name: AUD_MIC
+    net: AUD_MIC
+    description: PCB net, function unverified
+    side: back
+    x: 12.745
+    y: 5.2
+  - reference: J1
+    pin: '41'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 12.245
+    y: 1.2
+  - reference: J1
+    pin: '42'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 12.245
+    y: 5.2
+  - reference: J1
+    pin: '43'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 11.745
+    y: 1.2
+  - reference: J1
+    pin: '44'
+    name: AUD_AOUTR
+    net: AUD_AOUTR
+    description: PCB net, function unverified
+    side: back
+    x: 11.745
+    y: 5.2
+  - reference: J1
+    pin: '45'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 11.245
+    y: 1.2
+  - reference: J1
+    pin: '46'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 11.245
+    y: 5.2
+  - reference: J1
+    pin: '47'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 10.745
+    y: 1.2
+  - reference: J1
+    pin: '48'
+    name: CAM_EN
+    net: CAM_EN
+    description: Enable (inferred)
+    side: back
+    x: 10.745
+    y: 5.2
+  - reference: J1
+    pin: '49'
+    name: 1V8
+    net: 1V8
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 10.245
+    y: 1.2
+  - reference: J1
+    pin: '50'
+    name: unconnected-(J1-Pad50)
+    net: unconnected-(J1-Pad50)
+    description: No named connection in PCB
+    side: back
+    x: 10.245
+    y: 5.2
+  - reference: J1
+    pin: '51'
+    name: 1V8
+    net: 1V8
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 9.745
+    y: 1.2
+  - reference: J1
+    pin: '52'
+    name: unconnected-(J1-Pad52)
+    net: unconnected-(J1-Pad52)
+    description: No named connection in PCB
+    side: back
+    x: 9.745
+    y: 5.2
+  - reference: J1
+    pin: '53'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 9.245
+    y: 1.2
+  - reference: J1
+    pin: '54'
+    name: unconnected-(J1-Pad54)
+    net: unconnected-(J1-Pad54)
+    description: No named connection in PCB
+    side: back
+    x: 9.245
+    y: 5.2
+  - reference: J1
+    pin: '55'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 8.745
+    y: 1.2
+  - reference: J1
+    pin: '56'
+    name: unconnected-(J1-Pad56)
+    net: unconnected-(J1-Pad56)
+    description: No named connection in PCB
+    side: back
+    x: 8.745
+    y: 5.2
+  - reference: J1
+    pin: '57'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 8.245
+    y: 1.2
+  - reference: J1
+    pin: '58'
+    name: unconnected-(J1-Pad58)
+    net: unconnected-(J1-Pad58)
+    description: No named connection in PCB
+    side: back
+    x: 8.245
+    y: 5.2
+  - reference: J1
+    pin: '59'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 7.745
+    y: 1.2
+  - reference: J1
+    pin: '60'
+    name: unconnected-(J1-Pad60)
+    net: unconnected-(J1-Pad60)
+    description: No named connection in PCB
+    side: back
+    x: 7.745
+    y: 5.2
+# END generated CAD

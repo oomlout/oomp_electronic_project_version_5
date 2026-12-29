@@ -1,0 +1,230 @@
+title: USB-C Power Delivery Adapter
+family: usb_pd
+pattern:
+- board_pattern
+- power
+- converter
+- usb_pd
+note: The STUSB4500 negotiates at J1. The DC converter sheet contains a 12 V stage and separate 5 V and 3.3 V converters.
+  A protected two-pin output and a low-voltage header provide the external connections.
+check: Check the selected PD profile, FB2 stuffing and regulator options before energizing. FB2 lies between VCC
+  and +12V in the source. The CAD does not verify actual fitted options.
+nodes:
+- - connector/usb/type_c
+  - USB-C input
+  - J1 U5 U7 U8 C11 C27
+  - VBUS and both CC lines have suppression devices. No USB data connection is shown.
+- - power_supply/usb_pd
+  - PD negotiation
+  - U1 R3 R4 R19 R20 C7 C8 C9 D1
+  - U1 monitors CC1 and CC2 and controls the VBUS switch.
+- - power_supply/load_switch
+  - VBUS switch
+  - Q1 R21 R22 R33 C19
+  - The gate network couples VBUS_EN to Q1 between VBUS and VCC.
+- - connector/i2c/qwiic
+  - Configuration bus
+  - J2 R31 R32 R38 U6 C28
+  - R31 and R32 pull the bus up. R38 supplies QWIIC_VCC from +3V3.
+- - power_supply/switching_converter/buck
+  - 12 V stage
+  - U2 L1 FB1 FB2 C1 C2 C3 C4 C5 C6 C10 C12 C13 C14 C15 C16 C17 C18 C20 C29 C30 C31 C32 C33 C34 C35 C36 C37 C38
+    C39 C43 C44 D2 R5 R6 R7 R8 R9 R12 R13 R14 R15 R16 R17 R18
+  - SIC477 with L1 and the +12V capacitor bank. Check FB2 before assuming a regulated output.
+- - power_supply/switching_converter/buck
+  - 5 V stage
+  - U3 L2 C21 C23 C25 R10 R23 R2 R41
+  - AP62301 from +12V through L2 to +5V.
+- - power_supply/switching_converter/buck
+  - 3.3 V stage
+  - U4 L3 C22 C24 C26 R11 R24 R1 R27
+  - AP62301 from +12V through L3 to +3V3.
+- - connector/power
+  - Protected output
+  - J4 F1 D5 C40
+  - F1 feeds the output connector from +12V. D5 is connected across the output.
+- - connector/power
+  - Low-voltage header
+  - J3 C41 C42
+  - J3 exposes both lower rails and return.
+- - indicator/status/power
+  - Supply indicators
+  - D3 R34 D4 R28 D8 R29 D9 R30
+  - Dedicated indicators connect to VBUS, +12V, +5V and +3V3.
+- - indicator/status
+  - Power delivery status
+  - D6 R25 D7 R26
+  - LEDs connect +5V through series resistors to POWER_OK2 and POWER_OK3.
+- - test/contact
+  - Test access
+  - TP1 TP2 TP3 TP4 TP5 TP6 TP7 TP8 TP9 TP10 TP11 TP12 TP13
+  - Probe points cover the power rails, control bus and PD status.
+- - mechanical/mounting
+  - Mounting pad
+  - MP1
+  - Mechanical pad, no signal assignment.
+edges:
+- - 0
+  - 1
+  - CC
+  - /USB PD/CC1
+  - /USB PD/CC2
+- - 0
+  - 2
+  - Input
+  - VBUS
+- - 1
+  - 2
+  - Enable
+  - /USB PD/VBUS_EN
+- - 1
+  - 3
+  - I²C
+  - /USB PD/SDA
+  - /USB PD/SCL
+- - 2
+  - 4
+  - Power
+  - VCC
+- - 4
+  - 5
+  - Input
+  - +12V
+- - 4
+  - 6
+  - Input
+  - +12V
+- - 4
+  - 7
+  - Output
+  - +12V
+- - 5
+  - 8
+  - Output
+  - +5V
+- - 6
+  - 8
+  - Output
+  - +3V3
+- - 6
+  - 3
+  - Bus supply
+  - +3V3
+- - 1
+  - 10
+  - Status
+  - POWER_OK2
+  - POWER_OK3
+- - 8
+  - 9
+  - Indicators
+  - +5V
+  - +3V3
+- - 4
+  - 11
+  - Probe
+  - +12V
+nested:
+  B1:
+  - module: protection
+    label: Transient suppression
+    refs:
+    - U5
+    - U7
+    - U8
+    note: Check transient suppression in the schematic.
+  B4:
+  - module: pullup
+    label: Bus pull-ups
+    refs:
+    - R31
+    - R32
+    note: Check bus pull-ups in the schematic.
+  B5:
+  - module: filter
+    label: Input filter
+    refs:
+    - FB1
+    - C3
+    - C4
+    - C6
+    - C16
+    - C43
+    - C44
+    note: Check input filter in the schematic.
+  - module: feedback
+    label: Feedback divider
+    refs:
+    - R17
+    - R18
+    note: Check feedback divider in the schematic.
+  - module: output_filter
+    label: Output bank
+    refs:
+    - C15
+    - C17
+    - C18
+    - C20
+    - C29
+    - C30
+    - C31
+    - C32
+    - C33
+    - C34
+    - C35
+    - C36
+    - C37
+    - C38
+    - C39
+    note: Check output bank in the schematic.
+  B6:
+  - module: feedback
+    label: 5 V feedback
+    refs:
+    - R2
+    - R41
+    note: Check 5 v feedback in the schematic.
+  - module: enable
+    label: Enable bias
+    refs:
+    - R10
+    - R23
+    note: Check enable bias in the schematic.
+  B7:
+  - module: feedback
+    label: 3.3 V feedback
+    refs:
+    - R1
+    - R27
+    note: Check 3.3 v feedback in the schematic.
+  - module: enable
+    label: Enable bias
+    refs:
+    - R11
+    - R24
+    note: Check enable bias in the schematic.
+  B10:
+  - module: indicator_led_series
+    label: VBUS
+    refs:
+    - D3
+    - R34
+    note: Check vbus in the schematic.
+  - module: indicator_led_series
+    label: 12 V
+    refs:
+    - D4
+    - R28
+    note: Check 12 v in the schematic.
+  - module: indicator_led_series
+    label: 5 V
+    refs:
+    - D8
+    - R29
+    note: Check 5 v in the schematic.
+  - module: indicator_led_series
+    label: 3.3 V
+    refs:
+    - D9
+    - R30
+    note: Check 3.3 v in the schematic.

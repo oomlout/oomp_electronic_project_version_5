@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Authentication examples
 
-[Parent function](../README.md) · 9 distinct designs · 10 occurrences
+[Parent function](../README.md) · 10 distinct designs · 11 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -14,4 +14,5 @@
 | [example_0007](example_0007/README.md) | cryptocape · 5ced6c | sparkfun | 1 | 1 |
 | [example_0008](example_0008/README.md) | Reference Station · b441a6 | sparkfun | 1 | 1 |
 | [example_0009](example_0009/README.md) | Spark Fun ESP8266 Thinga · b75af0 | sparkfun | 1 | 1 |
+| [example_0010](example_0010/README.md) | CO2-Ampel-Pro_v12 · b15559 | watterott | 1 | 1 |
 <!-- block-examples:end -->

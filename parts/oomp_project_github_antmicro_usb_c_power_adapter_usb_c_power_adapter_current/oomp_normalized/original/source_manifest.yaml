@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/usb-c-power-adapter.git
+upstream_commit: 4d3e9e289a294f7953bf48dde6c96af8327a0611
+upstream_ref: 4d3e9e289a294f7953bf48dde6c96af8327a0611
+upstream_design: usb-c-power-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/usb-c-power-adapter/4d3e9e289a294f7953bf48dde6c96af8327a0611/usb-c-power-adapter.kicad_pcb
+  sha256: f2ca55189e62f4f2638b7bde1058085ea6ab8bce9f7d846ca6946c1174d9c0e3
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/usb-c-power-adapter/4d3e9e289a294f7953bf48dde6c96af8327a0611/usb-c-power-adapter.kicad_sch
+  sha256: 0e49c2cfcf850b9bca5c10f5eb72d6c224c25c1ff87c1b6fc24027cddac33726
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/usb-c-power-adapter/4d3e9e289a294f7953bf48dde6c96af8327a0611/usb-c-power-adapter.kicad_pro
+  sha256: 476bf8cd737b462be8c040a238e15b162974479f178afa20f5ccc305f657306c
+- path: dc-dc_converters.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/usb-c-power-adapter/4d3e9e289a294f7953bf48dde6c96af8327a0611/dc-dc_converters.kicad_sch
+  sha256: 3b8453ce42791f042b4f2783e32aeb3aea2afe708b374e9585c73faff2099414
+- path: usb_pd.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/usb-c-power-adapter/4d3e9e289a294f7953bf48dde6c96af8327a0611/usb_pd.kicad_sch
+  sha256: bea32922ffb1265e29024f91da8e029d0eaa06b795e259bfb18fde25893c06bf
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/usb-c-power-adapter/4d3e9e289a294f7953bf48dde6c96af8327a0611/LICENSE
+  sha256: 43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/usb-c-power-adapter/4d3e9e289a294f7953bf48dde6c96af8327a0611/README.md
+  sha256: 3aec95da36126698674e1dd7262c4c47898b574c31424e2cfff85073d70f0546
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

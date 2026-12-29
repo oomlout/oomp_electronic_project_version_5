@@ -5,13 +5,13 @@
 
 Lets the user drive a reset input to its asserted level.
 
-**326 distinct boards** · component_role_programming_reset_switch · [Data](../../../../parts/component_role_programming_reset_switch/working.yaml) · [AI notes](../../../../parts/component_role_programming_reset_switch/README_AI.md)
+**329 distinct boards** · component_role_programming_reset_switch · [Data](../../../../parts/component_role_programming_reset_switch/working.yaml) · [AI notes](../../../../parts/component_role_programming_reset_switch/README_AI.md)
 
 [![Reset switch](../../../../parts/component_role_programming_reset_switch/summary.svg)](../../../../parts/component_role_programming_reset_switch/summary.svg)
 
 Trace the switch to the reset pin and establish the other contact's rail. Exclude boot-select switches and general-purpose buttons.
 
-## [Browse all 326 examples](../../../../parts/component_role_programming_reset_switch/example/README.md)
+## [Browse all 329 examples](../../../../parts/component_role_programming_reset_switch/example/README.md)
 
 | Example | Board | References |
 |---|---|---|

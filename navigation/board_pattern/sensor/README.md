@@ -8,27 +8,27 @@ Measures a physical quantity or connects a dedicated external transducer. Check 
 **Optional** · [power supply](../../../parts/functional_block_power_supply/README.md) · [level translation](../../../parts/functional_block_level_translation/README.md) · [indicator](../../../parts/functional_block_indicator/README.md)
 
 <!-- square:start -->
-[466 boards in this branch](../../../parts/board_pattern_sensor/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_sensor/README_AI.md)
+[474 boards in this branch](../../../parts/board_pattern_sensor/README.md) · [Navigation](README.md) · [AI notes](../../../parts/board_pattern_sensor/README_AI.md)
 
 [<img src="../../../parts/board_pattern_sensor/pattern.svg" width="390" alt="Sensor observed module frequencies">](../../../parts/board_pattern_sensor/pattern.svg) [<img src="../../../parts/oomp_project_github_sparkfun_qtechknow_ardu_sensor_learning_kit_sensor_board_current/oomp_normalized/presentation/module_square.svg" width="390" alt="161694 board example">](../../../parts/board_pattern_sensor/example/example_0002/README.md)
 
 <!-- square:end -->
 
-[All 466 sensor boards](../../../parts/board_pattern_sensor/boards.md) · [I²C](../../../parts/board_pattern_sensor/boards.md#i2c) · [SPI](../../../parts/board_pattern_sensor/boards.md#spi) · [Shields](../../../parts/board_pattern_sensor/boards.md#shield) · [Adapters](../../../parts/board_pattern_sensor/boards.md#adapter)
+[All 474 sensor boards](../../../parts/board_pattern_sensor/boards.md) · [I²C](../../../parts/board_pattern_sensor/boards.md#i2c) · [SPI](../../../parts/board_pattern_sensor/boards.md#spi) · [Shields](../../../parts/board_pattern_sensor/boards.md#shield) · [Adapters](../../../parts/board_pattern_sensor/boards.md#adapter)
 
 ## More specific patterns
 
 - [Capacitive](capacitive/README.md) · 1
-- [Current](current/README.md) · 19
-- [Environmental sensor](environmental/README.md) · 102
+- [Current](current/README.md) · 20
+- [Environmental sensor](environmental/README.md) · 106
 - [Fire](fire/README.md) · 3
 - [Gas](gas/README.md) · 50
 - [Heart rate](heart_rate/README.md) · 4
 - [Load cell](load_cell/README.md) · 8
-- [Magnetic](magnetic/README.md) · 27
+- [Magnetic](magnetic/README.md) · 29
 - [Moisture](moisture/README.md) · 8
 - [Motion sensor](motion/README.md) · 91
-- [Optical](optical/README.md) · 105
+- [Optical](optical/README.md) · 106
 - [Radar](radar/README.md) · 1
 - [Radiation](radiation/README.md) · 1
 - [Temperature](temperature/README.md) · 36

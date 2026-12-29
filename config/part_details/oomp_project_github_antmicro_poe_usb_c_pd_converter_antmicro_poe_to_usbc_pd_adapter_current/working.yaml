@@ -1,0 +1,2353 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: antmicro
+taxonomy_5: poe_usb_c_pd_converter
+project_github_user: antmicro
+project_github_repository: poe-usb-c-pd-converter
+project_github_url: https://github.com/antmicro/poe-usb-c-pd-converter
+project_git_url: https://github.com/antmicro/poe-usb-c-pd-converter.git
+project_git_ref: f9fdd79ce0428b7c195dcbecbb56e55076da3324
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: antmicro-poe-to-usbc-pd-adapter
+project_file_path: antmicro-poe-to-usbc-pd-adapter
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: antmicro_poe_to_usbc_pd_adapter
+taxonomy_7: current
+project_board: antmicro_poe_to_usbc_pd_adapter
+project_board_name: PoE to USB-C PD adapter
+project_board_url: https://github.com/antmicro/poe-usb-c-pd-converter/blob/f9fdd79ce0428b7c195dcbecbb56e55076da3324/antmicro-poe-to-usbc-pd-adapter.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - main-power-stage.kicad_sch
+  - usbpd-output.kicad_sch
+  - ftdi.kicad_sch
+  - poe-supply.kicad_sch
+  - antmicro-poe-to-usbc-pd-adapter.kicad_dru
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: e9f241bebb36
+  linked_cad: true
+  batch: 3
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: dffd6f382e83293c51cb3d9a82531566a0c51df83df0fcfd68eab1ad2aa25adb
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 16faaeb29795ae603cee465f580b673af53c16102d103f748ec72c782cf61e2b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C53
+    value: C_22u_100V_2220
+    footprint: antmicro-footprints:C_2220_5650Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R85
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R72
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: U12
+    value: 74LVC06ABQ
+    footprint: antmicro-footprints:DHVQFN-14-1EP_2.5x3mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RT1
+    value: RT_NTC_10k_0603
+    footprint: antmicro-footprints:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R52
+    value: R_10R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_10_ohm
+  - reference: R42
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: C50
+    value: C_22u_100V_2220
+    footprint: antmicro-footprints:C_2220_5650Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: LV14540DDAR
+    footprint: antmicro-footprints:SOIC-8-1EP_3.9x4.9x1.75mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C47
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C35
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R15
+    value: R_2k7_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_2700_ohm
+  - reference: R108
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: U6
+    value: TPS65987DDHRSHR
+    footprint: antmicro-footprints:IC_TPS65987DDHRSHR
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C30
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_100_nano_farad
+  - reference: C18
+    value: C_4u7_1210_100V
+    footprint: antmicro-footprints:C_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D14
+    value: LED_R_0603_KP-1608EC
+    footprint: antmicro-footprints:LED_0603_1608Metric_R
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: C2
+    value: C_10n_50V_X7R_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_10_nano_farad
+  - reference: R50
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: FB4
+    value: FB_120Z_2A_Murata-BLM18E_0603
+    footprint: antmicro-footprints:FB_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_ferrite_bead_0603_600_ohm_500_milliamp
+    candidate: null
+  - reference: C32
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_100_nano_farad
+  - reference: C19
+    value: C_4u7_1210_100V
+    footprint: antmicro-footprints:C_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q4
+    value: BSS123
+    footprint: antmicro-footprints:SOT-23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R19
+    value: R_12k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_12000_ohm
+    candidate: null
+  - reference: U5
+    value: FT4232H_VQFN
+    footprint: antmicro-footprints:QFN-56-1EP_8x8mm_P0.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R96
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: U11
+    value: AP7366-33W5-7
+    footprint: antmicro-footprints:SOT-23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R92
+    value: R_3k3_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_3300_ohm
+    candidate: null
+  - reference: R70
+    value: R_270k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_270000_ohm
+  - reference: R7
+    value: R_10k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_10000_ohm
+  - reference: C17
+    value: C_4u7_1210_100V
+    footprint: antmicro-footprints:C_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Bus_RJ45_7499111121A
+    footprint: antmicro-footprints:RJ45_7499111121A_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C36
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C34
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C58
+    value: C_4u7_1210_100V
+    footprint: antmicro-footprints:C_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R66
+    value: R_100k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: C21
+    value: C_3n3_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_3_3_nano_farad
+    candidate: null
+  - reference: R80
+    value: R_0R_22.4A_0603
+    footprint: antmicro-footprints:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_0_ohm
+  - reference: Q3
+    value: BSS123
+    footprint: antmicro-footprints:SOT-23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R77
+    value: R_12k_2010
+    footprint: antmicro-footprints:R_2010_5025Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R17
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R55
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R109
+    value: R_0R_22.4A_0603
+    footprint: antmicro-footprints:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_0_ohm
+  - reference: MP2
+    value: MP_Pad5.4mm_Drill2.7mm
+    footprint: antmicro-footprints:MP_Pad5.4mm_Drill2.7mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R24
+    value: R_27k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_27000_ohm
+    candidate: null
+  - reference: U1
+    value: TPS2372-3RGWR
+    footprint: antmicro-footprints:VQFN-20_5x5x1mm_P0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R69
+    value: R_10k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R48
+    value: R_270R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: U10
+    value: TPD4E05U06QDQARQ1
+    footprint: antmicro-footprints:USON-10_2.5x1mm_P0.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: FB1
+    value: FB_600Z_0.5A_Murata-BLM18AG_0603
+    footprint: antmicro-footprints:FB_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_ferrite_bead_0603_600_ohm_500_milliamp
+    candidate: null
+  - reference: R78
+    value: R_0R_22.4A_0603
+    footprint: antmicro-footprints:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_0_ohm
+  - reference: R16
+    value: R_7k5_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_7500_ohm
+  - reference: C26
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: C_4u7_1210_100V
+    footprint: antmicro-footprints:C_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C64
+    value: C_10n_50V_X7R_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_10_nano_farad
+  - reference: R6
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R60
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R79
+    value: R_100k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_100000_ohm
+  - reference: R40
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: C62
+    value: C_10n_50V_X7R_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_10_nano_farad
+  - reference: C42
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C20
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R38
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R30
+    value: R_270R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: C29
+    value: C_4u7_25V_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_4_7_micro_farad
+  - reference: C51
+    value: C_10u_10V_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_10_micro_farad
+  - reference: C3
+    value: C_4u7_1210_100V
+    footprint: antmicro-footprints:C_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D6
+    value: RB521S30T1G
+    footprint: antmicro-footprints:SOD-523
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_rectifier_sod_523
+  - reference: U14
+    value: MAX31740ATA+T
+    footprint: antmicro-footprints:TDFN-8-1EP_2x3x0.75mm_P0.5mm_EP1.75x1.63mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R65
+    value: R_270R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: R81
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: R9
+    value: R_27k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_27000_ohm
+    candidate: null
+  - reference: R90
+    value: R_27k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_27000_ohm
+    candidate: null
+  - reference: R68
+    value: R_51k_0603
+    footprint: antmicro-footprints:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_51000_ohm
+  - reference: D9
+    value: LED_R_0603_KP-1608EC
+    footprint: antmicro-footprints:LED_0603_1608Metric_R
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: R46
+    value: R_270R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_270_ohm
+    candidate: null
+  - reference: D1
+    value: CD-MMBL110S
+    footprint: antmicro-footprints:DFN3538
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: R_24k9_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q2
+    value: BSS123
+    footprint: antmicro-footprints:SOT-23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R28
+    value: R_4k7_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_4700_ohm
+  - reference: R102
+    value: R_100k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: R37
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: D18
+    value: LED_R_0603_KP-1608EC
+    footprint: antmicro-footprints:LED_0603_1608Metric_R
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: C41
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R100
+    value: R_9k1_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q6
+    value: SSM3J332R
+    footprint: antmicro-footprints:SOT-23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R76
+    value: R_0R_22.4A_0603
+    footprint: antmicro-footprints:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_0_ohm
+  - reference: C52
+    value: C_10u_10V_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_10_micro_farad
+  - reference: C49
+    value: C_2u2_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_2_2_micro_farad
+    candidate: null
+  - reference: C14
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_100_nano_farad
+  - reference: C8
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: D12
+    value: LED_R_0603_KP-1608EC
+    footprint: antmicro-footprints:LED_0603_1608Metric_R
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: C23
+    value: C_47u_25V_1206
+    footprint: antmicro-footprints:C_1206_3216Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_1206_47_micro_farad
+  - reference: R45
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: C46
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C9
+    value: C_47u_25V_1206
+    footprint: antmicro-footprints:C_1206_3216Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_1206_47_micro_farad
+  - reference: J5
+    value: Tag-Connect_TC2050-IDC-NL_2x5_P1.27mm
+    footprint: antmicro-footprints:Tag-Connect_TC2050-IDC-NL_2x5_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R91
+    value: R_3k3_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_3300_ohm
+    candidate: null
+  - reference: D4
+    value: PDS760
+    footprint: antmicro-footprints:PowerDI5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C43
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: Y1
+    value: Resonator_12MHz_ABM8G
+    footprint: antmicro-footprints:Resonator_SMD_Abracon_ABM8G_3.2x2.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C57
+    value: C_22u_100V_2220
+    footprint: antmicro-footprints:C_2220_5650Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R105
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: C15
+    value: C_4u7_25V_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_4_7_micro_farad
+  - reference: C13
+    value: C_4u7_25V_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_4_7_micro_farad
+  - reference: D15
+    value: DF2S30FS_SOD
+    footprint: antmicro-footprints:SOD-923
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R47
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: C65
+    value: C_10n_50V_X7R_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_10_nano_farad
+  - reference: R11
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R104
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: C61
+    value: C_1u_25V_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_1_micro_farad
+  - reference: R3
+    value: R_0R_22.4A_0603
+    footprint: antmicro-footprints:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_0_ohm
+  - reference: R1
+    value: R_1k3_0603
+    footprint: antmicro-footprints:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C45
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C25
+    value: C_10u_10V_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_10_micro_farad
+  - reference: C54
+    value: C_22u_100V_2220
+    footprint: antmicro-footprints:C_2220_5650Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R101
+    value: R_33k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_33000_ohm
+    candidate: null
+  - reference: R21
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: R31
+    value: R_100k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_100000_ohm
+  - reference: R84
+    value: R_1k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: D7
+    value: LED_R_0603_KP-1608EC
+    footprint: antmicro-footprints:LED_0603_1608Metric_R
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: R26
+    value: R_33k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_33000_ohm
+    candidate: null
+  - reference: R94
+    value: R_3k3_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_3300_ohm
+    candidate: null
+  - reference: D13
+    value: LED_R_0603_KP-1608EC
+    footprint: antmicro-footprints:LED_0603_1608Metric_R
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: R34
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R43
+    value: R_1k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: R36
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R97
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: C33
+    value: C_4u7_25V_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_4_7_micro_farad
+  - reference: R25
+    value: R_200k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_200000_ohm
+    candidate: null
+  - reference: R44
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: SW1
+    value: CAS-120TA
+    footprint: antmicro-footprints:Switch_Slide_CAS-120TA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D8
+    value: LED_R_0603_KP-1608EC
+    footprint: antmicro-footprints:LED_0603_1608Metric_R
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: U13
+    value: ACPL-217-500E
+    footprint: antmicro-footprints:SOIC-4_4.55x2.6mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R10
+    value: R_100k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_100000_ohm
+  - reference: C55
+    value: C_47p_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_47_pico_farad
+    candidate: null
+  - reference: C11
+    value: C_4u7_25V_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_4_7_micro_farad
+  - reference: R98
+    value: R_5k6_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_5600_ohm
+    candidate: null
+  - reference: R64
+    value: R_90R9_0603
+    footprint: antmicro-footprints:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D10
+    value: LED_R_0603_KP-1608EC
+    footprint: antmicro-footprints:LED_0603_1608Metric_R
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: C10
+    value: C_47u_25V_1206
+    footprint: antmicro-footprints:C_1206_3216Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_1206_47_micro_farad
+  - reference: C39
+    value: C_4u7_1210_100V
+    footprint: antmicro-footprints:C_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: BSS123
+    footprint: antmicro-footprints:SOT-23-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D5
+    value: 1N5819HW-7-F
+    footprint: antmicro-footprints:D_SOD-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_rectifier_sod_123
+  - reference: J1
+    value: Bus_RJ45_5-2337992-8
+    footprint: antmicro-footprints:RJ45_X-2337992-8_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: C_100n_100V_0805
+    footprint: antmicro-footprints:C_0805_2012Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0805_100_nano_farad
+  - reference: R86
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: C56
+    value: C_47p_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_47_pico_farad
+    candidate: null
+  - reference: R59
+    value: R_1k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_1000_ohm
+  - reference: D3
+    value: PTVS58VS1UR,115
+    footprint: antmicro-footprints:D_SOD-123F
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_tvs_sod_123
+  - reference: R99
+    value: R_100k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: R27
+    value: R_51k_0603
+    footprint: antmicro-footprints:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_51000_ohm
+  - reference: C63
+    value: C_10n_50V_X7R_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_10_nano_farad
+  - reference: C4
+    value: C_4u7_1210_100V
+    footprint: antmicro-footprints:C_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R88
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: MP1
+    value: MP_Pad5.4mm_Drill2.7mm
+    footprint: antmicro-footprints:MP_Pad5.4mm_Drill2.7mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U7
+    value: LV14540DDAR
+    footprint: antmicro-footprints:SOIC-8-1EP_3.9x4.9x1.75mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D11
+    value: LED_R_0603_KP-1608EC
+    footprint: antmicro-footprints:LED_0603_1608Metric_R
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: C31
+    value: C_18p_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_18_pico_farad
+  - reference: R20
+    value: R_1k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: L3
+    value: L_4u7_1.55A_Bourns-SRP2512A
+    footprint: antmicro-footprints:L_Bourns-SRP2512A
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R49
+    value: R_63R4_0603
+    footprint: antmicro-footprints:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C28
+    value: C_10u_10V_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_10_micro_farad
+  - reference: C60
+    value: C_1u_25V_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_1_micro_farad
+  - reference: R107
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: R67
+    value: R_150k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_150000_ohm
+    candidate: null
+  - reference: R14
+    value: R_7k68_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C40
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C37
+    value: C_10n_50V_X7R_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_10_nano_farad
+  - reference: R35
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R75
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: R71
+    value: R_51k_0603
+    footprint: antmicro-footprints:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_51000_ohm
+  - reference: R63
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: C48
+    value: C_390p_50V_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: FB5
+    value: FB_120Z_2A_Murata-BLM18E_0603
+    footprint: antmicro-footprints:FB_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_ferrite_bead_0603_600_ohm_500_milliamp
+    candidate: null
+  - reference: MP3
+    value: MP_Pad5.4mm_Drill2.7mm
+    footprint: antmicro-footprints:MP_Pad5.4mm_Drill2.7mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R51
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R58
+    value: R_1k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: U8
+    value: 74CBTLV3257_VQFN
+    footprint: antmicro-footprints:DHVQFN-16-1EP_2.5x3.5mm_P0.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R33
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: MP4
+    value: MP_Pad5.4mm_Drill2.7mm
+    footprint: antmicro-footprints:MP_Pad5.4mm_Drill2.7mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R61
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: C24
+    value: C_47u_25V_1206
+    footprint: antmicro-footprints:C_1206_3216Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_1206_47_micro_farad
+  - reference: U3
+    value: INA230AIRGTR
+    footprint: antmicro-footprints:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: R_470k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_470000_ohm
+  - reference: J3
+    value: USB-C_GCT_USB4105-GF-A
+    footprint: antmicro-footprints:USB-C_Receptacle_GCT_USB4105-GF-A
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: R89
+    value: R_10R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_10_ohm
+  - reference: R103
+    value: R_12k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_12000_ohm
+    candidate: null
+  - reference: R13
+    value: R_200k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_200000_ohm
+    candidate: null
+  - reference: L1
+    value: L_6u8_6.1A_MPS-MPL-AL5050
+    footprint: antmicro-footprints:L_MPS-MPL-AL5050
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C16
+    value: C_1u_25V_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_1_micro_farad
+  - reference: R23
+    value: R_4k7_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R93
+    value: R_6k8_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_6800_ohm
+  - reference: R106
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: R41
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R54
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R39
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R110
+    value: R_0R_22.4A_0603
+    footprint: antmicro-footprints:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_0_ohm
+  - reference: D19
+    value: LED_R_0603_KP-1608EC
+    footprint: antmicro-footprints:LED_0603_1608Metric_R
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: D16
+    value: LED_R_0603_KP-1608EC
+    footprint: antmicro-footprints:LED_0603_1608Metric_R
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: U9
+    value: W25Q80DV_SOIC-8
+    footprint: antmicro-footprints:SOIC-8_3.9x4.9x1.75mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C12
+    value: C_18p_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_18_pico_farad
+  - reference: R53
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R5
+    value: R_49k9_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_49900_ohm
+  - reference: D17
+    value: LED_R_0603_KP-1608EC
+    footprint: antmicro-footprints:LED_0603_1608Metric_R
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: C38
+    value: C_10n_50V_X7R_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_10_nano_farad
+  - reference: R22
+    value: R_4k7_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R83
+    value: R_1k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: R62
+    value: R_1k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: R4
+    value: R_10k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_10000_ohm
+  - reference: R18
+    value: R_17k4_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C22
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: FB3
+    value: FB_600Z_0.5A_Murata-BLM18AG_0603
+    footprint: antmicro-footprints:FB_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_ferrite_bead_0603_600_ohm_500_milliamp
+    candidate: null
+  - reference: R57
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: D2
+    value: CD-MMBL110S
+    footprint: antmicro-footprints:DFN3538
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R12
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: R56
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: R73
+    value: R_0R01_0603
+    footprint: antmicro-footprints:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R74
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: FB2
+    value: FB_600Z_0.5A_Murata-BLM18AG_0603
+    footprint: antmicro-footprints:FB_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_ferrite_bead_0603_600_ohm_500_milliamp
+    candidate: null
+  - reference: R29
+    value: R_1k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: U4
+    value: IEA48003A280V-001-R
+    footprint: antmicro-footprints:IEA48003A280V-001-R
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C44
+    value: C_100n_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R95
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: R82
+    value: R_470k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_470000_ohm
+  - reference: Q5
+    value: BC817-25W
+    footprint: antmicro-footprints:SOT-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R87
+    value: R_0R_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_0_ohm
+  - reference: C27
+    value: C_10u_10V_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_10_micro_farad
+  - reference: C59
+    value: C_10u_10V_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_10_micro_farad
+  - reference: R32
+    value: R_10k_0402
+    footprint: antmicro-footprints:R_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0402_10000_ohm
+  - reference: C7
+    value: C_3n3_0402
+    footprint: antmicro-footprints:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_3_3_nano_farad
+    candidate: null
+  - reference: J4
+    value: Molex_KK_1x4_0470531000
+    footprint: antmicro-footprints:Conn_Molex_KK_1x4_0470531000
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: H1
+    value: Heatsink_Fischer_FK250_08_LF_PAK_15x8mm
+    footprint: antmicro-footprints:Heatsink_Fischer_FK250_08_LF_PAK_15x8mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 112.0
+  height: 56.0
+  thickness: 1.6
+  origin:
+  - 128.2
+  - 124.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 112.0
+      - 0.0
+    - - 112.0
+      - 56.0
+    - - 0.0
+      - 56.0
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: J2
+    role: locating
+    x: 100.52
+    y: 22.405
+    drill_x: 3.25
+    drill_y: 3.25
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 100.52
+    y: 10.975
+    drill_x: 3.25
+    drill_y: 3.25
+    plating: unplated
+  - reference: J5
+    role: locating
+    x: 96.729
+    y: 31.69
+    drill_x: 0.9906
+    drill_y: 0.9906
+    plating: unplated
+  - reference: J5
+    role: locating
+    x: 89.11
+    y: 32.706
+    drill_x: 0.9906
+    drill_y: 0.9906
+    plating: unplated
+  - reference: J5
+    role: locating
+    x: 89.11
+    y: 30.675
+    drill_x: 0.9906
+    drill_y: 0.9906
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 11.334
+    y: 9.903
+    drill_x: 3.25
+    drill_y: 3.25
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 11.334
+    y: 21.332
+    drill_x: 3.25
+    drill_y: 3.25
+    plating: unplated
+  - reference: J3
+    role: locating
+    x: 105.539
+    y: 37.489
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: J3
+    role: locating
+    x: 105.539
+    y: 31.708
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: J4
+    role: locating
+    x: 57.0215
+    y: 16.9918
+    drill_x: 1.1
+    drill_y: 1.1
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: /PoE_supply_and_ETH/MDI0_P
+    net: /PoE_supply_and_ETH/MDI0_P
+    description: PCB net, function unverified
+    side: front
+    x: 91.629
+    y: 22.405
+  - reference: J2
+    pin: '2'
+    name: /PoE_supply_and_ETH/MDI0_N
+    net: /PoE_supply_and_ETH/MDI0_N
+    description: PCB net, function unverified
+    side: front
+    x: 94.17
+    y: 21.135
+  - reference: J2
+    pin: '3'
+    name: /PoE_supply_and_ETH/MDI1_P
+    net: /PoE_supply_and_ETH/MDI1_P
+    description: PCB net, function unverified
+    side: front
+    x: 91.629
+    y: 19.865
+  - reference: J2
+    pin: '4'
+    name: /PoE_supply_and_ETH/MDI2_P
+    net: /PoE_supply_and_ETH/MDI2_P
+    description: PCB net, function unverified
+    side: front
+    x: 94.17
+    y: 18.595
+  - reference: J2
+    pin: '5'
+    name: /PoE_supply_and_ETH/MDI2_N
+    net: /PoE_supply_and_ETH/MDI2_N
+    description: PCB net, function unverified
+    side: front
+    x: 91.629
+    y: 17.325
+  - reference: J2
+    pin: '6'
+    name: /PoE_supply_and_ETH/MDI1_N
+    net: /PoE_supply_and_ETH/MDI1_N
+    description: PCB net, function unverified
+    side: front
+    x: 94.17
+    y: 16.054
+  - reference: J2
+    pin: '7'
+    name: /PoE_supply_and_ETH/MDI3_P
+    net: /PoE_supply_and_ETH/MDI3_P
+    description: PCB net, function unverified
+    side: front
+    x: 91.629
+    y: 14.785
+  - reference: J2
+    pin: '8'
+    name: /PoE_supply_and_ETH/MDI3_N
+    net: /PoE_supply_and_ETH/MDI3_N
+    description: PCB net, function unverified
+    side: front
+    x: 94.17
+    y: 13.514
+  - reference: J2
+    pin: '9'
+    name: Net-(J2-VCC)
+    net: Net-(J2-VCC)
+    description: PCB net, function unverified
+    side: front
+    x: 91.629
+    y: 12.245
+  - reference: J2
+    pin: '10'
+    name: Net-(J2-GND)
+    net: Net-(J2-GND)
+    description: PCB net, function unverified
+    side: front
+    x: 94.17
+    y: 10.975
+  - reference: J2
+    pin: '11'
+    name: unconnected-(J2-LED1_Y+-Pad11)
+    net: unconnected-(J2-LED1_Y+-Pad11)
+    description: No named connection in PCB
+    side: front
+    x: 104.6
+    y: 23.32
+  - reference: J2
+    pin: '12'
+    name: unconnected-(J2-LED1_Y--Pad12)
+    net: unconnected-(J2-LED1_Y--Pad12)
+    description: No named connection in PCB
+    side: front
+    x: 104.6
+    y: 20.78
+  - reference: J2
+    pin: '13'
+    name: unconnected-(J2-LED2_G+-Pad13)
+    net: unconnected-(J2-LED2_G+-Pad13)
+    description: No named connection in PCB
+    side: front
+    x: 104.6
+    y: 12.6
+  - reference: J2
+    pin: '14'
+    name: unconnected-(J2-LED2_G--Pad14)
+    net: unconnected-(J2-LED2_G--Pad14)
+    description: No named connection in PCB
+    side: front
+    x: 104.6
+    y: 10.059
+  - reference: J2
+    pin: SH
+    name: Net-(C36-Pad1)
+    net: Net-(C36-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 97.471
+    y: 24.435
+  - reference: J2
+    pin: SH
+    name: Net-(C36-Pad1)
+    net: Net-(C36-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 97.471
+    y: 8.943
+  - reference: J5
+    pin: '1'
+    name: Net-(J5-Pad1)
+    net: Net-(J5-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 95.459
+    y: 31.056
+  - reference: J5
+    pin: '2'
+    name: /main_power_stage/FLASH_CS
+    net: /main_power_stage/FLASH_CS
+    description: Chip select (inferred)
+    side: front
+    x: 94.189
+    y: 31.056
+  - reference: J5
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 92.919
+    y: 31.056
+  - reference: J5
+    pin: '4'
+    name: /main_power_stage/FLASH_SCK
+    net: /main_power_stage/FLASH_SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 91.65
+    y: 31.056
+  - reference: J5
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 90.38
+    y: 31.056
+  - reference: J5
+    pin: '6'
+    name: /main_power_stage/FLASH_MISO
+    net: /main_power_stage/FLASH_MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 90.38
+    y: 32.325
+  - reference: J5
+    pin: '7'
+    name: unconnected-(J5-Pad7)
+    net: unconnected-(J5-Pad7)
+    description: No named connection in PCB
+    side: front
+    x: 91.65
+    y: 32.325
+  - reference: J5
+    pin: '8'
+    name: /main_power_stage/FLASH_MOSI
+    net: /main_power_stage/FLASH_MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 92.919
+    y: 32.325
+  - reference: J5
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 94.189
+    y: 32.325
+  - reference: J5
+    pin: '10'
+    name: unconnected-(J5-Pad10)
+    net: unconnected-(J5-Pad10)
+    description: No named connection in PCB
+    side: front
+    x: 95.459
+    y: 32.325
+  - reference: J1
+    pin: '1'
+    name: /PoE_supply_and_ETH/MDI0_P
+    net: /PoE_supply_and_ETH/MDI0_P
+    description: PCB net, function unverified
+    side: front
+    x: 20.234
+    y: 9.903
+  - reference: J1
+    pin: '2'
+    name: /PoE_supply_and_ETH/MDI0_N
+    net: /PoE_supply_and_ETH/MDI0_N
+    description: PCB net, function unverified
+    side: front
+    x: 17.695
+    y: 11.172
+  - reference: J1
+    pin: '3'
+    name: /PoE_supply_and_ETH/MDI1_P
+    net: /PoE_supply_and_ETH/MDI1_P
+    description: PCB net, function unverified
+    side: front
+    x: 20.234
+    y: 12.442
+  - reference: J1
+    pin: '4'
+    name: Net-(J1-P4)
+    net: Net-(J1-P4)
+    description: PCB net, function unverified
+    side: front
+    x: 17.695
+    y: 13.712
+  - reference: J1
+    pin: '5'
+    name: Net-(J1-P4)
+    net: Net-(J1-P4)
+    description: PCB net, function unverified
+    side: front
+    x: 20.234
+    y: 14.981
+  - reference: J1
+    pin: '6'
+    name: /PoE_supply_and_ETH/MDI1_N
+    net: /PoE_supply_and_ETH/MDI1_N
+    description: PCB net, function unverified
+    side: front
+    x: 17.695
+    y: 16.252
+  - reference: J1
+    pin: '7'
+    name: /PoE_supply_and_ETH/MDI2_P
+    net: /PoE_supply_and_ETH/MDI2_P
+    description: PCB net, function unverified
+    side: front
+    x: 20.234
+    y: 17.521
+  - reference: J1
+    pin: '8'
+    name: /PoE_supply_and_ETH/MDI2_N
+    net: /PoE_supply_and_ETH/MDI2_N
+    description: PCB net, function unverified
+    side: front
+    x: 17.695
+    y: 18.793
+  - reference: J1
+    pin: '9'
+    name: /PoE_supply_and_ETH/MDI3_P
+    net: /PoE_supply_and_ETH/MDI3_P
+    description: PCB net, function unverified
+    side: front
+    x: 20.234
+    y: 20.062
+  - reference: J1
+    pin: '10'
+    name: /PoE_supply_and_ETH/MDI3_N
+    net: /PoE_supply_and_ETH/MDI3_N
+    description: PCB net, function unverified
+    side: front
+    x: 17.695
+    y: 21.332
+  - reference: J1
+    pin: '11'
+    name: /PoE_supply_and_ETH/VC1
+    net: /PoE_supply_and_ETH/VC1
+    description: PCB net, function unverified
+    side: front
+    x: 15.156
+    y: 9.903
+  - reference: J1
+    pin: '12'
+    name: /PoE_supply_and_ETH/VC2
+    net: /PoE_supply_and_ETH/VC2
+    description: PCB net, function unverified
+    side: front
+    x: 13.895
+    y: 12.442
+  - reference: J1
+    pin: '13'
+    name: /PoE_supply_and_ETH/VC3
+    net: /PoE_supply_and_ETH/VC3
+    description: PCB net, function unverified
+    side: front
+    x: 13.895
+    y: 18.793
+  - reference: J1
+    pin: '14'
+    name: /PoE_supply_and_ETH/VC4
+    net: /PoE_supply_and_ETH/VC4
+    description: PCB net, function unverified
+    side: front
+    x: 15.164
+    y: 21.332
+  - reference: J1
+    pin: '15'
+    name: Net-(J1-LED_GRN+)
+    net: Net-(J1-LED_GRN+)
+    description: PCB net, function unverified
+    side: front
+    x: 7.276
+    y: 8.976
+  - reference: J1
+    pin: '16'
+    name: /PoE_supply_and_ETH/GRN_led
+    net: /PoE_supply_and_ETH/GRN_led
+    description: PCB net, function unverified
+    side: front
+    x: 7.276
+    y: 11.517
+  - reference: J1
+    pin: '17'
+    name: Net-(J1-LED_YEL+)
+    net: Net-(J1-LED_YEL+)
+    description: PCB net, function unverified
+    side: front
+    x: 7.276
+    y: 19.717
+  - reference: J1
+    pin: '18'
+    name: /PoE_supply_and_ETH/YEL_led
+    net: /PoE_supply_and_ETH/YEL_led
+    description: PCB net, function unverified
+    side: front
+    x: 7.276
+    y: 22.258
+  - reference: J1
+    pin: '19'
+    name: Net-(C35-Pad1)
+    net: Net-(C35-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 14.384
+    y: 7.767
+  - reference: J1
+    pin: '20'
+    name: Net-(C35-Pad1)
+    net: Net-(C35-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 14.384
+    y: 23.466
+  - reference: J3
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 104.465
+    y: 37.8
+  - reference: J3
+    pin: A4
+    name: /USBPD_and_ETH_output/IN-
+    net: /USBPD_and_ETH_output/IN-
+    description: PCB net, function unverified
+    side: front
+    x: 104.465
+    y: 36.998
+  - reference: J3
+    pin: A5
+    name: /USBPD_and_ETH_output/C1_CC1
+    net: /USBPD_and_ETH_output/C1_CC1
+    description: PCB net, function unverified
+    side: front
+    x: 104.465
+    y: 35.848
+  - reference: J3
+    pin: A6
+    name: /FTDI/D+
+    net: /FTDI/D+
+    description: PCB net, function unverified
+    side: front
+    x: 104.465
+    y: 34.848
+  - reference: J3
+    pin: A7
+    name: /FTDI/D-
+    net: /FTDI/D-
+    description: PCB net, function unverified
+    side: front
+    x: 104.465
+    y: 34.35
+  - reference: J3
+    pin: A8
+    name: unconnected-(J3-SBU_{1}-PadA8)
+    net: unconnected-(J3-SBU_{1}-PadA8)
+    description: No named connection in PCB
+    side: front
+    x: 104.465
+    y: 33.349
+  - reference: J3
+    pin: A9
+    name: /USBPD_and_ETH_output/IN-
+    net: /USBPD_and_ETH_output/IN-
+    description: PCB net, function unverified
+    side: front
+    x: 104.465
+    y: 32.2
+  - reference: J3
+    pin: A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 104.465
+    y: 31.398
+  - reference: J3
+    pin: B1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 104.465
+    y: 31.398
+  - reference: J3
+    pin: B4
+    name: /USBPD_and_ETH_output/IN-
+    net: /USBPD_and_ETH_output/IN-
+    description: PCB net, function unverified
+    side: front
+    x: 104.465
+    y: 32.2
+  - reference: J3
+    pin: B5
+    name: /USBPD_and_ETH_output/C1_CC2
+    net: /USBPD_and_ETH_output/C1_CC2
+    description: PCB net, function unverified
+    side: front
+    x: 104.465
+    y: 32.849
+  - reference: J3
+    pin: B6
+    name: /FTDI/D+
+    net: /FTDI/D+
+    description: PCB net, function unverified
+    side: front
+    x: 104.465
+    y: 33.85
+  - reference: J3
+    pin: B7
+    name: /FTDI/D-
+    net: /FTDI/D-
+    description: PCB net, function unverified
+    side: front
+    x: 104.465
+    y: 35.348
+  - reference: J3
+    pin: B8
+    name: unconnected-(J3-SBU_{2}-PadB8)
+    net: unconnected-(J3-SBU_{2}-PadB8)
+    description: No named connection in PCB
+    side: front
+    x: 104.465
+    y: 36.348
+  - reference: J3
+    pin: B9
+    name: /USBPD_and_ETH_output/IN-
+    net: /USBPD_and_ETH_output/IN-
+    description: PCB net, function unverified
+    side: front
+    x: 104.465
+    y: 36.998
+  - reference: J3
+    pin: B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 104.465
+    y: 37.8
+  - reference: J3
+    pin: SH
+    name: Net-(FB1-Pad1)
+    net: Net-(FB1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 105.039
+    y: 38.919
+  - reference: J3
+    pin: SH
+    name: Net-(FB1-Pad1)
+    net: Net-(FB1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 109.22
+    y: 38.919
+  - reference: J3
+    pin: SH
+    name: Net-(FB1-Pad1)
+    net: Net-(FB1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 105.039
+    y: 30.278
+  - reference: J3
+    pin: SH
+    name: Net-(FB1-Pad1)
+    net: Net-(FB1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 109.22
+    y: 30.278
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 51.9415
+    y: 14.8318
+  - reference: J4
+    pin: '2'
+    name: Net-(Q6-D)
+    net: Net-(Q6-D)
+    description: PCB net, function unverified
+    side: back
+    x: 54.4815
+    y: 14.8318
+  - reference: J4
+    pin: '3'
+    name: unconnected-(J4-Pad3)
+    net: unconnected-(J4-Pad3)
+    description: No named connection in PCB
+    side: back
+    x: 57.0215
+    y: 14.8318
+  - reference: J4
+    pin: '4'
+    name: Net-(J4-Pad4)
+    net: Net-(J4-Pad4)
+    description: PCB net, function unverified
+    side: back
+    x: 59.5615
+    y: 14.8318
+# END generated CAD

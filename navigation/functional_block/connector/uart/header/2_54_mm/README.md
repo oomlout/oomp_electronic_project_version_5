@@ -5,7 +5,7 @@
 
 ## Matching connectors
 
-247 connector references on 208 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
+253 connector references on 213 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
 
 | Group | Boards | Connectors |
 |---|---:|---:|
@@ -14,5 +14,5 @@
 ### Examples at this level
 
 - [Page 1 · 2–6 contacts](connectors_001.md) · 150 references
-- [Page 2 · 6–19 contacts](connectors_002.md) · 96 references
+- [Page 2 · 6–19 contacts](connectors_002.md) · 102 references
 <!-- block-examples:end -->

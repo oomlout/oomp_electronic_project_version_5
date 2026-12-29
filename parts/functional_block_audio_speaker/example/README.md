@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Speaker examples
 
-[Parent function](../README.md) · 12 distinct designs · 13 occurrences
+[Parent function](../README.md) · 13 distinct designs · 14 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -17,4 +17,5 @@
 | [example_0010](example_0010/README.md) | Ice Tube Clock · c3db2e | adafruit | 1 | 1 |
 | [example_0011](example_0011/README.md) | Adafruit Mag Tag 2.9in · f32d71 | adafruit | 2 | 2 |
 | [example_0012](example_0012/README.md) | Top p HAT · 8a289e | sparkfun | 1 | 1 |
+| [example_0013](example_0013/README.md) | simple-audio-out · 919c06 | sporniket | 1 | 1 |
 <!-- block-examples:end -->

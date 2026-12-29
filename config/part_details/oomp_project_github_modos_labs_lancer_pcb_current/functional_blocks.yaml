@@ -1,0 +1,35 @@
+title: pcb
+family: adapter_usb
+pattern:
+- board_pattern
+- adapter
+- usb
+note: The two ports connect directly to separate four-pin headers.
+check: The headers appear in reverse reference order. Verify polarity before cabling.
+nodes:
+- - connector/usb
+  - Stacked USB-A ports
+  - - J101
+  - Two USB-A ports share ground and have separate power and data nets.
+- - connector/header/power_data
+  - Port 1 header
+  - - J103
+  - Four contacts carry one USB data pair, VBUS and ground.
+- - connector/header/power_data
+  - Port 2 header
+  - - J102
+  - Four contacts carry one USB data pair, VBUS and ground.
+edges:
+- - 0
+  - 1
+  - Port 1
+  - /VBUS1
+  - /D1+
+  - /D1-
+- - 0
+  - 2
+  - Port 2
+  - /VBUS2
+  - /D2+
+  - /D2-
+nested: {}

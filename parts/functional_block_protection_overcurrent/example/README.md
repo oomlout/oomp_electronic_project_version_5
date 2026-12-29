@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Overcurrent examples
 
-[Parent function](../README.md) · 87 distinct designs · 107 occurrences
+[Parent function](../README.md) · 88 distinct designs · 108 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -92,4 +92,5 @@
 | [example_0085](example_0085/README.md) | Red Five · f86e88 | sparkfun | 1 | 1 |
 | [example_0086](example_0086/README.md) | Red Board Artemis ATP · f8ee81 | sparkfun | 1 | 1 |
 | [example_0087](example_0087/README.md) | Spark Fun Stepoko · fcf525 | sparkfun | 1 | 1 |
+| [example_0088](example_0088/README.md) | reCamera B101 v1.2 · 4ee5db | seeed_studio | 1 | 1 |
 <!-- block-examples:end -->

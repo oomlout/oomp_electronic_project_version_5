@@ -1,0 +1,42 @@
+title: fiberaudio-pm
+family: audio
+pattern:
+- board_pattern
+- audio
+note: An optical audio interface pairs separate transmit and receive modules with a six-position header.
+check: J3 pin 1 is labelled VCC in the PCB pad data despite its generated net name referring to ground. Confirm
+  against the schematic. Pins 1 and 4 of J1 are unused.
+nodes:
+- - connector/header/power_data
+  - Six-pin interface
+  - - J1
+  - Pins 2 and 3 carry TX and RX. Pins 5 and 6 carry ground and VCC.
+- - communication/optical/transmitter
+  - PLT237 optical transmitter
+  - - J2
+    - C21
+  - TX drives the transmitter input. C21 bypasses VCC.
+- - communication/optical/receiver
+  - PLR237 optical receiver
+  - - J3
+    - L31
+    - C31
+    - C32
+  - RX returns from pin 3. C32 shunts the receive signal to ground.
+edges:
+- - 0
+  - 1
+  - Transmit
+  - /TX
+- - 0
+  - 2
+  - Receive
+  - /RX
+nested:
+  B3:
+  - module: filter
+    label: Receiver supply
+    refs:
+    - L31
+    - C31
+    note: L31 and C31 filter VCC feeding pin 1.

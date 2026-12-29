@@ -5,12 +5,12 @@
 
 Components that establish the reset state or let a user trigger a reset.
 
-**515 distinct boards** · component_role_programming · [Data](working.yaml) · [AI notes](README_AI.md)
+**526 distinct boards** · component_role_programming · [Data](working.yaml) · [AI notes](README_AI.md)
 
 | Group | Boards | What to compare |
 |---|---:|---|
-| [Reset switch](../component_role_programming_reset_switch/README.md) | 326 | Lets the user drive a reset input to its asserted level. |
-| [Reset bias resistor](../component_role_programming_reset_bias_resistor/README.md) | 371 | Sets the reset line's resting voltage. |
+| [Reset switch](../component_role_programming_reset_switch/README.md) | 329 | Lets the user drive a reset input to its asserted level. |
+| [Reset bias resistor](../component_role_programming_reset_bias_resistor/README.md) | 380 | Sets the reset line's resting voltage. |
 
 One board can appear in several groups.
 

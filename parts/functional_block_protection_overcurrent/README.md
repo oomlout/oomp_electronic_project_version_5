@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [protection](../functional_block_protection/README.md) / [overcurrent](../functional_block_protection_overcurrent/README.md)
 
-**87 designs** · 107 uses · [Browse numbered examples](example/README.md)
+**88 designs** · 108 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -13,7 +13,7 @@
 - [example_0004](example/example_0004/README.md) · ch55x Reboot Tool · B25
 - [example_0005](example/example_0005/README.md) · Adafruit Sparkle Motion Stick · B16
 
-[All 87 examples](example/README.md)
+[All 88 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

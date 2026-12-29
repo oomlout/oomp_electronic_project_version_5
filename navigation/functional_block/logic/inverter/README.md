@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_logic_inverter/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 15](../../../../parts/functional_block_logic_inverter/example/README.md)
+## [Examples · 16](../../../../parts/functional_block_logic_inverter/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_logic_inverter/example/example_0001/README.md) · Adafruit Chainable DS18 B20 Extender Breakout · B10
 - [example_0002](../../../../parts/functional_block_logic_inverter/example/example_0002/README.md) · Spark Fun RTK EVK · B162

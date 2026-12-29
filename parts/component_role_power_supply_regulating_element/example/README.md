@@ -5,7 +5,7 @@
 
 Maintains the output rail as the load changes.
 
-Open an example to see why the board appears here. 830 boards, one example per board.
+Open an example to see why the board appears here. 844 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -457,7 +457,12 @@ Open an example to see why the board appears here. 830 boards, one example per b
 | [example_0723](example_0723/README.md) | [BLM Badge · e2dc2f](example_0723/README.md) | IC1, U1 |
 | [example_0246](example_0246/README.md) | [Blue SMi RF Chip Ant · 4cdfb9](example_0246/README.md) | U3 |
 | [example_0217](example_0217/README.md) | [Bluetooth Mate · 426b34](example_0217/README.md) | U3 |
+| [example_0836](example_0836/README.md) | [BME280-Breakout_v10 · 543deb](example_0836/README.md) | IC2 |
+| [example_0840](example_0840/README.md) | [BME680-Breakout_v10 · 8cf6b9](example_0840/README.md) | IC2 |
+| [example_0841](example_0841/README.md) | [BMP280-Breakout_v10 · 8d51b3](example_0841/README.md) | IC1 |
 | [example_0239](example_0239/README.md) | [BMP388 Breakout · 4b1a72](example_0239/README.md) | U3 |
+| [example_0833](example_0833/README.md) | [Breadboard Power Supply · 26c918](example_0833/README.md) | U1, U2 |
+| [example_0839](example_0839/README.md) | [BreadBoard-Power-Supply_v10 · 761900](example_0839/README.md) | IC1, IC2 |
 | [example_0526](example_0526/README.md) | [Buck Regulator AP3429 A 1 V8 · a74c23](example_0526/README.md) | U1 |
 | [example_0491](example_0491/README.md) | [Buck Regulator AP3429 A 3 V3 · 9cde42](example_0491/README.md) | U1 |
 | [example_0172](example_0172/README.md) | [Bus Piratea · 347e59](example_0172/README.md) | U1, U2, U4 |
@@ -469,6 +474,7 @@ Open an example to see why the board appears here. 830 boards, one example per b
 | [example_0127](example_0127/README.md) | [CCS811 Breakout · 27af3f](example_0127/README.md) | U3 |
 | [example_0601](example_0601/README.md) | [CH549 type C Power Delivery · bd018a](example_0601/README.md) | U1 |
 | [example_0268](example_0268/README.md) | [CH552 type C Power Delivery · 52a5d4](example_0268/README.md) | U1 |
+| [example_0842](example_0842/README.md) | [CO2-Ampel-Pro_v12 · b15559](example_0842/README.md) | IC2 |
 | [example_0118](example_0118/README.md) | [Color LCD Shield · 252661](example_0118/README.md) | U1 |
 | [example_0407](example_0407/README.md) | [Console Block · 82a277](example_0407/README.md) | U4 |
 | [example_0125](example_0125/README.md) | [Conway Game of Life 1.3 · 27263e](example_0125/README.md) | IC2 |
@@ -482,6 +488,7 @@ Open an example to see why the board appears here. 830 boards, one example per b
 | [example_0215](example_0215/README.md) | [electric imp breakout · 424502](example_0215/README.md) | U2 |
 | [example_0564](example_0564/README.md) | [Electric Imp imp002 Breakout · b0afee](example_0564/README.md) | U2 |
 | [example_0595](example_0595/README.md) | [electric imp shield · ba2ca5](example_0595/README.md) | U3 |
+| [example_0837](example_0837/README.md) | [ESP-WROOM02-Breakout_v10 · 550245](example_0837/README.md) | IC2 |
 | [example_0312](example_0312/README.md) | [ESP32 · 63cfd7](example_0312/README.md) | U3 |
 | [example_0135](example_0135/README.md) | [ESP32 BLDC Motor Driver · 2ae693](example_0135/README.md) | U2, U6 |
 | [example_0236](example_0236/README.md) | [ESP32 Function · 49ad4d](example_0236/README.md) | U3 |
@@ -506,6 +513,7 @@ Open an example to see why the board appears here. 830 boards, one example per b
 | [example_0222](example_0222/README.md) | [GNSS Flex Breakout · 440156](example_0222/README.md) | U1, U4 |
 | [example_0588](example_0588/README.md) | [GPS Shield · b7e900](example_0588/README.md) | U1 |
 | [example_0495](example_0495/README.md) | [Graphic LCD Backpack · 9e331d](example_0495/README.md) | U1 |
+| [example_0844](example_0844/README.md) | [HDMI-Display_v11 · dce910](example_0844/README.md) | IC5 |
 | [example_0115](example_0115/README.md) | [I2 C Breakout Block · 239f55](example_0115/README.md) | U1 |
 | [example_0503](example_0503/README.md) | [I2C SPI LCD STEMMA Backpack · 9ffbca](example_0503/README.md) | IC3 |
 | [example_0625](example_0625/README.md) | [Ice Tube Clock · c3db2e](example_0625/README.md) | IC3 |
@@ -542,6 +550,7 @@ Open an example to see why the board appears here. 830 boards, one example per b
 | [example_0186](example_0186/README.md) | [Metro THM+LDO · 3a104c](example_0186/README.md) | U1, U2 |
 | [example_0229](example_0229/README.md) | [Metro THM+LDO CP2104 · 472399](example_0229/README.md) | U1, U4 |
 | [example_0777](example_0777/README.md) | [MG2639 Cellular Shield · f40de6](example_0777/README.md) | U1 |
+| [example_0838](example_0838/README.md) | [MI0283QT_v10 · 61900a](example_0838/README.md) | U1 |
 | [example_0792](example_0792/README.md) | [Micro Mod Asset Tracker · f72512](example_0792/README.md) | U14, U3, U5 |
 | [example_0575](example_0575/README.md) | [Micro Mod ATP Carrier Board · b48389](example_0575/README.md) | U5 |
 | [example_0413](example_0413/README.md) | [Micro Mod ATP Constellation · 847aee](example_0413/README.md) | U5 |
@@ -603,6 +612,7 @@ Open an example to see why the board appears here. 830 boards, one example per b
 | [example_0036](example_0036/README.md) | [Pioneer Kit Shield · 0cf8dd](example_0036/README.md) | U5 |
 | [example_0326](example_0326/README.md) | [PIR Movement Sensor · 69b36d](example_0326/README.md) | U2 |
 | [example_0147](example_0147/README.md) | [PMS7003 Adapter · 2e25e9](example_0147/README.md) | U1 |
+| [example_0832](example_0832/README.md) | [PoE to USB-C PD adapter · 2579e6](example_0832/README.md) | U2, U7 |
 | [example_0420](example_0420/README.md) | [Pro Mini Candy · 8682bf](example_0420/README.md) | U2 |
 | [example_0101](example_0101/README.md) | [Purpletooth Jamboree · 1ea811](example_0101/README.md) | U2 |
 | [example_0438](example_0438/README.md) | [Qduino Mini · 8cdc26](example_0438/README.md) | U4 |
@@ -620,6 +630,7 @@ Open an example to see why the board appears here. 830 boards, one example per b
 | [example_0197](example_0197/README.md) | [Qwiic Shield for Raspberry Pi · 3e212d](example_0197/README.md) | U2 |
 | [example_0113](example_0113/README.md) | [Raspberry Pi Pico 2040 · 231741](example_0113/README.md) | U1 |
 | [example_0028](example_0028/README.md) | [Raspi Robot Board · 089c8d](example_0028/README.md) | IC2 |
+| [example_0831](example_0831/README.md) | [reCamera S101 OV5647 v1.1 · 0151a1](example_0831/README.md) | U1, U2 |
 | [example_0131](example_0131/README.md) | [Red Board · 28b546](example_0131/README.md) | IC3, U2 |
 | [example_0759](example_0759/README.md) | [Red Board · ef4e7d](example_0759/README.md) | IC3, U2 |
 | [example_0362](example_0362/README.md) | [Red Board Artemis · 738ab1](example_0362/README.md) | IC3, U3 |
@@ -633,10 +644,12 @@ Open an example to see why the board appears here. 830 boards, one example per b
 | [example_0265](example_0265/README.md) | [Red Bot Accelerometer · 517830](example_0265/README.md) | U2 |
 | [example_0796](example_0796/README.md) | [Red Five · f86e88](example_0796/README.md) | IC3, U2, U3 |
 | [example_0531](example_0531/README.md) | [Red VThing Plus · a80b4f](example_0531/README.md) | U2, U3 |
+| [example_0843](example_0843/README.md) | [RedFly-Shield_v11 · db3c16](example_0843/README.md) | U1 |
 | [example_0574](example_0574/README.md) | [Reference Station · b441a6](example_0574/README.md) | U3, U6 |
 | [example_0742](example_0742/README.md) | [RN41 Rootooth · e63b88](example_0742/README.md) | U1, U3 |
 | [example_0520](example_0520/README.md) | [RP2040 Mikro BUS · a476ca](example_0520/README.md) | U7 |
 | [example_0129](example_0129/README.md) | [RP2040 Thing Plus · 27c9b5](example_0129/README.md) | U7 |
+| [example_0835](example_0835/README.md) | [RPi-Display_Bplus_v10 · 1c2138](example_0835/README.md) | U1 |
 | [example_0471](example_0471/README.md) | [SAMD21 Pro RF · 94df72](example_0471/README.md) | U6 |
 | [example_0530](example_0530/README.md) | [SAMD51 Thing Plus · a8012a](example_0530/README.md) | U3 |
 | [example_0260](example_0260/README.md) | [Sat Uplink · 501c71](example_0260/README.md) | U1, U2, U6, U7 |
@@ -826,6 +839,7 @@ Open an example to see why the board appears here. 830 boards, one example per b
 | [example_0013](example_0013/README.md) | [Ultrasonic Sensor easyC · 03080f](example_0013/README.md) | U2 |
 | [example_0827](example_0827/README.md) | [Ultrasonic Sensor qwiic · ff2e08](example_0827/README.md) | U2 |
 | [example_0563](example_0563/README.md) | [USB C Host Shield · b037fb](example_0563/README.md) | U2, U6 |
+| [example_0834](example_0834/README.md) | [USB-C Power Delivery Adapter · 34464a](example_0834/README.md) | U2, U3, U4 |
 | [example_0644](example_0644/README.md) | [Variable Load · c92542](example_0644/README.md) | U2 |
 | [example_0473](example_0473/README.md) | [VCNL4000 · 95a41b](example_0473/README.md) | U2 |
 | [example_0103](example_0103/README.md) | [VCNL4010 · 1edd22](example_0103/README.md) | U2 |

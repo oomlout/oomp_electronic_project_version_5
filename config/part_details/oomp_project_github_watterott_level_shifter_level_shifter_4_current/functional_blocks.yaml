@@ -1,0 +1,75 @@
+title: Level-Shifter-4_v11
+family: interface_level_translation
+pattern:
+- board_pattern
+- interface
+- level_translation
+note: Two dual BSS138PS packages translate four signal channels between two voltage domains.
+check: Each three-pin bank carries two signals and a rail. Check the common ground connection externally.
+nodes:
+- - level_translation/mosfet
+  - Channels 1 and 2
+  - - T1
+    - R1
+    - R2
+    - R3
+    - R4
+  - T1 connects the first two LV and HV channels.
+- - level_translation/mosfet
+  - Channels 3 and 4
+  - - T2
+    - R5
+    - R6
+    - R7
+    - R8
+  - T2 connects the second two LV and HV channels.
+- - connector/header/power_data
+  - Low-voltage headers
+  - - J1
+    - J3
+  - Expose LV1 through LV4 and the lower rail.
+- - connector/header/power_data
+  - High-voltage headers
+  - - J2
+    - J4
+  - Expose HV1 through HV4 and the upper rail.
+edges:
+- - 0
+  - 2
+  - Low
+  - LV1
+  - LV2
+- - 0
+  - 3
+  - High
+  - HV1
+  - HV2
+- - 1
+  - 2
+  - Low
+  - LV3
+  - LV4
+- - 1
+  - 3
+  - High
+  - HV3
+  - HV4
+nested:
+  B1:
+  - module: pullups
+    label: Signal pull-ups
+    refs:
+    - R1
+    - R2
+    - R3
+    - R4
+    note: Each signal is biased to its own rail through 4.7 kΩ.
+  B2:
+  - module: pullups
+    label: Signal pull-ups
+    refs:
+    - R5
+    - R6
+    - R7
+    - R8
+    note: Each signal is biased to its own rail through 4.7 kΩ.

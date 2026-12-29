@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Potentiometer examples
 
-[Parent function](../README.md) · 11 distinct designs · 11 occurrences
+[Parent function](../README.md) · 12 distinct designs · 12 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -16,4 +16,5 @@
 | [example_0009](example_0009/README.md) | Graphic LCD Backpack · 9e331d | sparkfun | 1 | 1 |
 | [example_0010](example_0010/README.md) | Mr Roboto · bda88a | sparkfun | 1 | 1 |
 | [example_0011](example_0011/README.md) | Gram Piano · c5c9af | sparkfun | 1 | 1 |
+| [example_0012](example_0012/README.md) | RP2040-Joystick · 4f45ce | dan_tappan | 1 | 1 |
 <!-- block-examples:end -->

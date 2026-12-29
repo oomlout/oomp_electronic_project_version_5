@@ -1,0 +1,163 @@
+title: mini-motor-controller
+family: drive_stepper
+pattern:
+- board_pattern
+- drive
+- stepper
+note: An I2C-controlled STM32 drives the STSPIN220, with two alternative connectors for the same motor phases.
+check: Verify the sense resistance, current setting, mode straps and connector orientation against the selected
+  motor. No motor tests were run.
+nodes:
+- - controller/microcontroller/stm32
+  - STM32F030 control
+  - - U2
+    - R7
+    - R8
+    - C3
+    - C5
+  - The STM32 connects I2C, the driver control lines and two ADC channels.
+- - drive/stepper
+  - STSPIN220 power stage
+  - - U3
+    - R9
+    - R10
+    - R11
+    - R12
+    - R13
+    - R14
+    - R15
+    - C8
+    - C9
+    - C10
+    - C11
+    - C12
+  - The driver connects two motor phases to the switched outputs. It shares direction, mode and fault signals with
+    U2.
+- - connector/i2c/header
+  - Power and I2C input
+  - - J1
+    - R1
+    - R2
+  - J1 carries VBUS and the I2C bus. R1 and R2 bias the bus to +3V3.
+- - power_supply/regulator
+  - AP2204 regulator
+  - - U1
+    - C1
+    - C4
+    - FB1
+    - C6
+    - C13
+  - U1 supplies +3V3 from VBUS.
+- - connector/header/power_data
+  - Motor connections
+  - - J3
+    - J4
+  - The FPC and MOT connectors share both phase pairs and a return.
+- - analog/input
+  - ADC and supply measurement
+  - - J2
+    - R3
+    - R4
+    - C2
+    - C7
+  - J2 carries the external ADC signal. C7 filters it.
+- - programming/debugger
+  - SWD access
+  - - P1
+  - P1 exposes SWDIO and SWCLK with the digital rail and ground.
+- - indicator/status
+  - Red and green indicators
+  - - D1
+    - R5
+    - D2
+    - R6
+  - Each MCU-driven indicator returns through a 5.1 kΩ resistor.
+edges:
+- - 0
+  - 1
+  - Drive
+  - DIR
+  - PWM1
+  - MODE1
+  - MODE2
+  - FLT
+  - EN
+  - PWM_ref
+- - 0
+  - 2
+  - I2C
+  - SCL
+  - SDA
+- - 2
+  - 3
+  - Power
+  - VBUS
+- - 0
+  - 3
+  - Logic supply
+  - +3V3
+- - 1
+  - 4
+  - Phases
+  - Net-(J3-Pad1)
+  - Net-(J3-Pad2)
+  - Net-(U3-Pad8)
+  - Net-(U3-Pad10)
+- - 0
+  - 5
+  - Measurement
+  - ADC
+  - ADC_VBUS
+- - 0
+  - 6
+  - Debug
+  - SWDIO
+  - SWCLK
+- - 0
+  - 7
+  - LED outputs
+  - Net-(D1-Pad2)
+  - Net-(D2-Pad2)
+nested:
+  B1:
+  - module: bias
+    label: Configuration strap
+    refs:
+    - R7
+    - R8
+    note: R8 biases the strap low. R7 is marked DNP.
+  B2:
+  - module: sense
+    label: Phase current sensing
+    refs:
+    - R14
+    - R15
+    note: Two R250 resistors connect separate driver terminals to ground.
+  - module: filter
+    label: PWM reference
+    refs:
+    - R10
+    - C9
+    note: R10 and C9 filter PWM_ref.
+  - module: bypass
+    label: Motor supply
+    refs:
+    - C11
+    - C12
+    note: The capacitors bypass VBUS.
+  B4:
+  - module: filter
+    label: Analogue rail
+    refs:
+    - FB1
+    - C6
+    - C13
+    note: FB1 separates the analogue rail from +3V3.
+  B6:
+  - module: divider
+    label: VBUS sensing
+    refs:
+    - R3
+    - R4
+    - C2
+    note: The 22.1 kΩ and 5.1 kΩ divider and C2 provide ADC_VBUS.

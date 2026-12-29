@@ -20,4 +20,5 @@
 | [example_0013](example_0013/README.md) | Qwiic Shield for Teensy · c6327b | sparkfun | complete |
 | [example_0014](example_0014/README.md) | SparkFun HSTX PTH Breakout · e22c11 | sparkfun | complete |
 | [example_0015](example_0015/README.md) | Qwiic Shield for Arduino Nano · fb812e | sparkfun | complete |
+| [example_0016](example_0016/README.md) | Bus Pirate multi-bus adapter 1 REV1 · 44a93f | dangerous | proposed |
 <!-- pattern-examples:end -->

@@ -4,7 +4,7 @@
 
 Choose a board name for its component table or a block number for the interactive square.
 
-[Activity](#activity) · [Addressable led](#addressable-led) · [Bicolor led](#bicolor-led) · [Bidirectional](#bidirectional) · [Charlieplex](#charlieplex) · [Led matrix](#led-matrix) · [Parallel](#parallel) · [Port status](#port-status) · [Rgb](#rgb) · [Rgb led](#rgb-led) · [Status](#status)
+[Activity](#activity) · [Addressable led](#addressable-led) · [Bicolor led](#bicolor-led) · [Bidirectional](#bidirectional) · [Charlieplex](#charlieplex) · [Led](#led) · [Led matrix](#led-matrix) · [Parallel](#parallel) · [Port status](#port-status) · [Rgb](#rgb) · [Rgb led](#rgb-led) · [Status](#status)
 
 ## Activity
 
@@ -37,6 +37,12 @@ Choose a board name for its component table or a block number for the interactiv
 
 - [Charlieplex](charlieplex-1.md) · 1 boards
 
+## Led
+
+[functional_block](../../../navigation/functional_block/README.md) / [indicator](../../../navigation/functional_block/indicator/README.md) / [led](../../../navigation/functional_block/indicator/led/README.md)
+
+- [Led](led-1.md) · 3 boards
+
 ## Led matrix
 
 [functional_block](../../../navigation/functional_block/README.md) / [indicator](../../../navigation/functional_block/indicator/README.md) / [led_matrix](../../../navigation/functional_block/indicator/led_matrix/README.md)
@@ -47,7 +53,7 @@ Choose a board name for its component table or a block number for the interactiv
 
 [functional_block](../../../navigation/functional_block/README.md) / [indicator](../../../navigation/functional_block/indicator/README.md) / [parallel](../../../navigation/functional_block/indicator/parallel/README.md)
 
-- [Parallel](parallel-1.md) · 1 boards
+- [Parallel](parallel-1.md) · 3 boards
 
 ## Port status
 
@@ -71,5 +77,5 @@ Choose a board name for its component table or a block number for the interactiv
 
 [functional_block](../../../navigation/functional_block/README.md) / [indicator](../../../navigation/functional_block/indicator/README.md) / [status](../../../navigation/functional_block/indicator/status/README.md)
 
-- [Status · 1 of 2](status-1.md) · 460 boards
-- [Status · 2 of 2](status-2.md) · 314 boards
+- [Status · 1 of 2](status-1.md) · 461 boards
+- [Status · 2 of 2](status-2.md) · 335 boards

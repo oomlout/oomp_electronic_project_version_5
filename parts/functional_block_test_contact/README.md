@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [test](../functional_block_test/README.md) / [contact](../functional_block_test_contact/README.md)
 
-**1,242 designs** · 1,794 uses · [Browse numbered examples](example/README.md)
+**1,247 designs** · 1,799 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -13,7 +13,7 @@
 - [example_0004](example/example_0004/README.md) · Adafruit DVI Sock for Pico · B10
 - [example_0005](example/example_0005/README.md) · Adafruit DVI Sock for Pico · B12
 
-[All 1,242 examples](example/README.md)
+[All 1,247 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

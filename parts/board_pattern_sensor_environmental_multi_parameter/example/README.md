@@ -19,4 +19,6 @@
 | [example_0012](example_0012/README.md) | Spark Fun BME280 Breakout · c26c82 | sparkfun | complete |
 | [example_0013](example_0013/README.md) | Adafruit BME680 · d42e21 | adafruit | complete |
 | [example_0014](example_0014/README.md) | Adafruit BMP280 · abac98 | adafruit | complete |
+| [example_0018](example_0018/README.md) | BME280-Breakout_v10 · 543deb | watterott | proposed |
+| [example_0019](example_0019/README.md) | BME680-Breakout_v10 · 8cf6b9 | watterott | proposed |
 <!-- pattern-examples:end -->

@@ -26,6 +26,8 @@ PAPER=rgb('#f6f6ef')
 def printable(value):
     value=str(value).translate(str.maketrans({ord(c):'-' for c in '\u2212\u2010\u2011\u2012\u2013\u2014'}))
     value=value.replace('\u2192','->').replace('\u2190','<-').replace('\u2264','<=').replace('\u2265','>=')
+    # Helvetica in the printable PDF has no Unicode subscripts (e.g. CO2).
+    value=value.translate({0x2080+i:str(i) for i in range(10)})
     return value.replace('\u03a9','Ohm').replace('\u2126','Ohm').replace('\u03bc','\xb5').encode('cp1252','replace').decode('cp1252')
 
 
@@ -46,15 +48,33 @@ def text(page,x,y,value,size=10,color=INK,maxw=500,bold=False):
         page.insert_text((x,y),value,fontname=font,fontsize=size,color=color)
 
 
-def trail(page,x,y,path,width):
-    size=min(8.5,width/((len('_'.join(path))+.1)*.6))
+def trail(page,x,y,path,width,*,public=False):
+    if public:
+        from ...categories.working import PROJECT_URL
+        from ...examples.working import canonical,lookup
+        address=lookup()['_'.join(path)]
+        family,example,number=address.split('/')
+        branch=canonical(path)
+        check('_'.join(branch)==family,'example family drift')
+        url=PROJECT_URL.rstrip('/')+'/tree/main/parts/'+family+'/example'
+        items=[*levels(branch),(example,url),(number.removeprefix('example_'),url+'/'+number)]
+        # Navigation uses canonical levels. The historical usb/hub spelling
+        # maps to one usb_hub link while retaining its public example ID.
+        check(len(items)==len(branch)+2 and
+              '_'.join(name for name,_ in items)==family+'_'+number and
+              items[-1][1].endswith('/parts/'+address) and
+              len(set(uri for _,uri in items))==len(items),'example links')
+    else:
+        items=list(levels(path))
+    size=min(8.5,width/((len('_'.join(name for name,url in items))+.1)*.6))
     check(size>=4,'long ID in diagram')
-    for i,(name,url) in enumerate(levels(path)):
+    for i,(name,url) in enumerate(items):
         value=('_' if i else '')+name
         w=len(value)*size*.6
         page.insert_text((x,y),value,fontname='cour',fontsize=size,color=INK)
         page.insert_link(dict(kind=fitz.LINK_URI,uri=url,**{'from':fitz.Rect(x,y-size,x+w,y+2)}))
         x+=w
+    return [uri for _,uri in items]
 
 
 def plot(page,d,bounds,active=None):
@@ -90,7 +110,9 @@ def plot(page,d,bounds,active=None):
 
 
 def render(d):
+    from collections import Counter
     pdf=fitz.open()
+    destinations=[]
     blocks=d['blocks']
     count=max(1,ceil(len(blocks)/6))
     for i in range(count):
@@ -100,7 +122,8 @@ def render(d):
         text(page,765,30,f'{i+1} / {count}',10,MUTE)
         title_width=page.fonts['hebo'].text_length(printable(d['title']),1)
         text(page,25,62,d['title'],min(23,max(14,789.8/max(1,title_width))),INK,790,True)
-        trail(page,25,82,d['pattern_path'],780)
+        destinations.append(trail(page,25,82,d['pattern_path'],780))
+        check(len(destinations[-1])==len(d['pattern_path']),'pattern levels')
         plot(page,d,(20,101,274,302))
         text(page,25,417,'Front view  /  pad centres',11,MUTE)
         size=d['size_mm']
@@ -139,7 +162,7 @@ def render(d):
             pts=min(12,max(9,215.8/max(1,extent)))
             text(page,317,y+17,heading,pts,color,216,True)
             text(page,542,y+17,'  '.join([b['primary'],*b['supporting']]),10,INK,264)
-            trail(page,317,y+32,b['design_path'],488)
+            destinations[-1].extend(trail(page,317,y+32,b['design_path'],488,public=d.get('preserve_roles',False)))
             description=printable(b['description'])
             extent=page.fonts['helv'].text_length(description,1)
             pts=min(9.5,max(7.5,479.8/max(1,extent)))
@@ -177,7 +200,7 @@ def render(d):
     pdf.close()
     with fitz.open(stream=data,filetype='pdf') as checkpdf:
         for i,page in enumerate(checkpdf):
-            check(len(page.get_links())==len(d['pattern_path'])+sum(len(b['design_path']) for b in blocks[i*6:i*6+6]),'diagram links')
+            check(Counter(link.get('uri') for link in page.get_links())==Counter(destinations[i]),'diagram links')
             for word in page.get_text('words'):
                 check(page.rect.contains(fitz.Rect(word[:4])),'text outside page')
         return data,checkpdf[0].get_pixmap(matrix=fitz.Matrix(1.5,1.5)).tobytes('png')

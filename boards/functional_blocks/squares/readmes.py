@@ -216,7 +216,14 @@ def update_board(row, samples, circuits=None):
     page = folder / "README.md"
     old = page.read_bytes().decode("utf8")
     pic = folder / "oomp_normalized/presentation/module_square.svg"
-    updated = marked(old, content)
+    if row.get("wave") == "Next":
+        # Keep pinned sources and model reports alongside the shared circuit tree.
+        from boards.ingestion.expansion.checks import board_readme
+        analysis = folder / "oomp_normalized/analysis"
+        updated = board_readme(folder, json.loads((analysis / "functional_blocks.yaml").read_bytes()),
+                               json.loads((analysis / "classifications.json").read_bytes()), section=content)
+    else:
+        updated = marked(old, content)
     if "<!-- oomp:blocks:start -->" in updated:
         address = (circuits or published())[d["short"]]["pattern_example"]
         start, _, text = updated.partition("<!-- oomp:blocks:start -->")

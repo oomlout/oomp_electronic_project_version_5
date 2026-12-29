@@ -5,7 +5,7 @@
 
 [Part record](../../../../../parts/functional_block_connector_header_gpio/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-## [Examples · 11](../../../../../parts/functional_block_connector_header_gpio/example/README.md)
+## [Examples · 16](../../../../../parts/functional_block_connector_header_gpio/example/README.md)
 
 - [example_0001](../../../../../parts/functional_block_connector_header_gpio/example/example_0001/README.md) · Spark Fun SX1509 Breakout · B16
 - [example_0002](../../../../../parts/functional_block_connector_header_gpio/example/example_0002/README.md) · Spark Fun SX1509 Breakout · B17

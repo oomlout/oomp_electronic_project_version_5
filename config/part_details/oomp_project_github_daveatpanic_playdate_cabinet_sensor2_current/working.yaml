@@ -1,0 +1,297 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: daveatpanic
+taxonomy_5: playdate_cabinet
+project_github_user: daveatpanic
+project_github_repository: PlaydateCabinet
+project_github_url: https://github.com/daveatpanic/PlaydateCabinet
+project_git_url: https://github.com/daveatpanic/PlaydateCabinet.git
+project_git_ref: 653f1d3e9d3846b46802daa41eea5c668207c6b5
+project_sparse_checkout: true
+project_version: current
+project_file_folder: crank/sensor2
+project_file_basename: sensor2
+project_file_path: crank/sensor2/sensor2
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sensor2
+taxonomy_7: current
+project_board: sensor2
+project_board_name: sensor2
+project_board_url: https://github.com/daveatpanic/PlaydateCabinet/blob/653f1d3e9d3846b46802daa41eea5c668207c6b5/crank/sensor2/sensor2.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 0f378ecee4f1
+  linked_cad: true
+  batch: 7
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f368ae98dee8008b96af6bbb7bf125936e072e467a6a135d9ad06149b37a282b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a4f20603fceca7aead2ca8eea4ad9f39e9458113760ef54e78717f1a2b97b0a2
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: TLV493D
+    footprint: Package_TO_SOT_SMD:SOT-23-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J3
+    value: Conn_01x04_Socket
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 50.8
+  - 38.1
+  outline:
+  - - - 25.4
+      - 12.7
+    - - 25.3566
+      - 13.7488
+    - - 25.2268
+      - 14.7904
+    - - 25.0114
+      - 15.8177
+    - - 24.7119
+      - 16.8237
+    - - 24.3303
+      - 17.8015
+    - - 23.8693
+      - 18.7445
+    - - 23.332
+      - 19.6462
+    - - 22.7221
+      - 20.5005
+    - - 22.0437
+      - 21.3015
+    - - 21.3015
+      - 22.0437
+    - - 20.5005
+      - 22.7221
+    - - 19.6462
+      - 23.332
+    - - 18.7445
+      - 23.8693
+    - - 17.8015
+      - 24.3303
+    - - 16.8237
+      - 24.7119
+    - - 15.8177
+      - 25.0114
+    - - 14.7904
+      - 25.2268
+    - - 13.7488
+      - 25.3566
+    - - 12.7
+      - 25.4
+    - - 12.7
+      - 25.4
+    - - 11.6512
+      - 25.3566
+    - - 10.6096
+      - 25.2268
+    - - 9.5823
+      - 25.0114
+    - - 8.5763
+      - 24.7119
+    - - 7.5985
+      - 24.3303
+    - - 6.6555
+      - 23.8693
+    - - 5.7538
+      - 23.332
+    - - 4.8995
+      - 22.7221
+    - - 4.0985
+      - 22.0437
+    - - 3.3563
+      - 21.3015
+    - - 2.6779
+      - 20.5005
+    - - 2.068
+      - 19.6462
+    - - 1.5307
+      - 18.7445
+    - - 1.0697
+      - 17.8015
+    - - 0.6881
+      - 16.8237
+    - - 0.3886
+      - 15.8177
+    - - 0.1732
+      - 14.7904
+    - - 0.0434
+      - 13.7488
+    - - 0.0
+      - 12.7
+    - - 0.0
+      - 12.7
+    - - 0.0434
+      - 11.6512
+    - - 0.1732
+      - 10.6096
+    - - 0.3886
+      - 9.5823
+    - - 0.6881
+      - 8.5763
+    - - 1.0697
+      - 7.5985
+    - - 1.5307
+      - 6.6555
+    - - 2.068
+      - 5.7538
+    - - 2.6779
+      - 4.8995
+    - - 3.3563
+      - 4.0985
+    - - 4.0985
+      - 3.3563
+    - - 4.8995
+      - 2.6779
+    - - 5.7538
+      - 2.068
+    - - 6.6555
+      - 1.5307
+    - - 7.5985
+      - 1.0697
+    - - 8.5763
+      - 0.6881
+    - - 9.5823
+      - 0.3886
+    - - 10.6096
+      - 0.1732
+    - - 11.6512
+      - 0.0434
+    - - 12.7
+      - 0.0
+    - - 12.7
+      - 0.0
+    - - 13.7488
+      - 0.0434
+    - - 14.7904
+      - 0.1732
+    - - 15.8177
+      - 0.3886
+    - - 16.8237
+      - 0.6881
+    - - 17.8015
+      - 1.0697
+    - - 18.7445
+      - 1.5307
+    - - 19.6462
+      - 2.068
+    - - 20.5005
+      - 2.6779
+    - - 21.3015
+      - 3.3563
+    - - 22.0437
+      - 4.0985
+    - - 22.7221
+      - 4.8995
+    - - 23.332
+      - 5.7538
+    - - 23.8693
+      - 6.6555
+    - - 24.3303
+      - 7.5985
+    - - 24.7119
+      - 8.5763
+    - - 25.0114
+      - 9.5823
+    - - 25.2268
+      - 10.6096
+    - - 25.3566
+      - 11.6512
+    - - 25.4
+      - 12.7
+  holes:
+  - reference: H1
+    role: mounting
+    x: 12.7
+    y: 2.54
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 12.7
+    y: 22.86
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 3.835
+    y: 8.9
+  - reference: J3
+    pin: '2'
+    name: Net-(J3-Pin_2)
+    net: Net-(J3-Pin_2)
+    description: PCB net, function unverified
+    side: back
+    x: 3.835
+    y: 11.44
+  - reference: J3
+    pin: '3'
+    name: Net-(J3-Pin_3)
+    net: Net-(J3-Pin_3)
+    description: PCB net, function unverified
+    side: back
+    x: 3.835
+    y: 13.98
+  - reference: J3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.835
+    y: 16.52
+# END generated CAD

@@ -1,0 +1,52 @@
+title: ESP32-D1-SPIx4
+family: adapter_carrier
+pattern:
+- board_pattern
+- adapter
+- carrier
+note: Four six-pin headers share three signal lines on an ESP32 D1 Mini module. Each has a separate pulled-up select.
+check: The upstream project identifies SPI. Check the firmware for signal assignments and confirm resistor values,
+  which are labelled R.
+nodes:
+- - controller/microcontroller/esp32
+  - ESP32 D1 Mini carrier
+  - - U1
+  - The D1 Mini module supplies a shared bus and four independent selection lines.
+- - connector/spi
+  - SPI port 1
+  - - J1
+    - R1
+  - The header shares pins 4 through 6 with the other ports. Its own resistor biases pin 3 to 3.3 V.
+- - connector/spi
+  - SPI port 2
+  - - J2
+    - R2
+  - The header shares pins 4 through 6 with the other ports. Its own resistor biases pin 3 to 3.3 V.
+- - connector/spi
+  - SPI port 3
+  - - J3
+    - R3
+  - The header shares pins 4 through 6 with the other ports. Its own resistor biases pin 3 to 3.3 V.
+- - connector/spi
+  - SPI port 4
+  - - J4
+    - R4
+  - The header shares pins 4 through 6 with the other ports. Its own resistor biases pin 3 to 3.3 V.
+edges:
+- - 0
+  - 1
+  - Supply
+  - +3.3V
+- - 0
+  - 2
+  - Supply
+  - +3.3V
+- - 0
+  - 3
+  - Supply
+  - +3.3V
+- - 0
+  - 4
+  - Supply
+  - +3.3V
+nested: {}

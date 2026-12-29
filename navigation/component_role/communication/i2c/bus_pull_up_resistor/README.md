@@ -5,13 +5,13 @@
 
 Returns an open-drain bus line to its high state.
 
-**479 distinct boards** · component_role_communication_i2c_bus_pull_up_resistor · [Data](../../../../../parts/component_role_communication_i2c_bus_pull_up_resistor/working.yaml) · [AI notes](../../../../../parts/component_role_communication_i2c_bus_pull_up_resistor/README_AI.md)
+**485 distinct boards** · component_role_communication_i2c_bus_pull_up_resistor · [Data](../../../../../parts/component_role_communication_i2c_bus_pull_up_resistor/working.yaml) · [AI notes](../../../../../parts/component_role_communication_i2c_bus_pull_up_resistor/README_AI.md)
 
 [![I²C bus pull-up resistor](../../../../../parts/component_role_communication_i2c_bus_pull_up_resistor/summary.svg)](../../../../../parts/component_role_communication_i2c_bus_pull_up_resistor/summary.svg)
 
 Verify SDA or SCL and trace any enable jumper to the correct rail. Exclude address straps and unrelated pull-ups.
 
-## [Browse all 479 examples](../../../../../parts/component_role_communication_i2c_bus_pull_up_resistor/example/README.md)
+## [Browse all 485 examples](../../../../../parts/component_role_communication_i2c_bus_pull_up_resistor/example/README.md)
 
 | Example | Board | References |
 |---|---|---|

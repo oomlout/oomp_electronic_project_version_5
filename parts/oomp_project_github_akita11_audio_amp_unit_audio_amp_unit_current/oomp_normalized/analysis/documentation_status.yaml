@@ -1,0 +1,99 @@
+id: oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current
+title: AudioAmpUNIT
+manufacturer: akita11
+revision: current
+function:
+- audio
+function_source: inferred
+complexity: moderate
+interface: []
+form_factor: []
+block_part_id:
+- functional_block_audio_amplifier
+- functional_block_connector_audio
+- functional_block_connector_header_power_data
+- functional_block_indicator_status_power
+functional_blocks: available
+width: 20.6
+height: 28.0
+components: 13
+pins: 11
+layers: 2
+tracks: 121
+vias: 16
+sheet_count: 1
+net_count: 17
+plots:
+- F.Cu
+- B.Cu
+- B.Paste
+- F.Paste
+- B.Silkscreen
+- F.Silkscreen
+- B.Mask
+- F.Mask
+- Edge.Cuts
+- B.CrtYd
+- F.CrtYd
+- B.Fab
+- F.Fab
+schematic_scope: project
+source_hashes_match: true
+source_files: 5
+pcb_hashes_agree: true
+interface_nets: {}
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/working.yaml
+    - config/part_details/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/original/source_manifest.yaml
+    - parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/working.yaml
+    - parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
+  explanation:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
+  illustrations:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/oomp_normalized/presentation/previews/board.webp
+    - parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_akita11_audio_amp_unit_audio_amp_unit_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Assess pad and net evidence for an identification guide after the pilot.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  sheet_annotations: pending
+  outline_overlay: pending
+orientation:
+- Portrait
+connector_standard: []
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_audio_amplifier

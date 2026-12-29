@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [power_supply](../functional_block_power_supply/README.md) / [input_switch](../functional_block_power_supply_input_switch/README.md)
 
-**40 designs** · 46 uses · [Browse numbered examples](example/README.md)
+**41 designs** · 47 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -13,7 +13,7 @@
 - [example_0004](example/example_0004/README.md) · Metro THM+LDO · B50
 - [example_0005](example/example_0005/README.md) · Adafruit Metro M7 with micro SD · B78
 
-[All 40 examples](example/README.md)
+[All 41 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

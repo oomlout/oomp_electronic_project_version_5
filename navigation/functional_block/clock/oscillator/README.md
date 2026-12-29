@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_clock_oscillator/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 9](../../../../parts/functional_block_clock_oscillator/example/README.md)
+## [Examples · 12](../../../../parts/functional_block_clock_oscillator/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_clock_oscillator/example/example_0001/README.md) · Adafruit OV5640 Breakout · B1
 - [example_0002](../../../../parts/functional_block_clock_oscillator/example/example_0002/README.md) · Adafruit Brain Craft HAT · B38

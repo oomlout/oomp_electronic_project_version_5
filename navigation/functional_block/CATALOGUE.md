@@ -19,6 +19,7 @@
 - [Data conversion](data_conversion/README.md)
 - [Display](display/README.md)
 - [Drive](drive/README.md)
+- [Driver](driver/README.md)
 - [Illumination](illumination/README.md)
 - [Indicator](indicator/README.md)
 - [Input](input/README.md)

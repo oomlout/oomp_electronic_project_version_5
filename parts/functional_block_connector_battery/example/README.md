@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Battery examples
 
-[Parent function](../README.md) · 81 distinct designs · 162 occurrences
+[Parent function](../README.md) · 82 distinct designs · 163 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -86,4 +86,5 @@
 | [example_0079](example_0079/README.md) | Spark Fun Thing Plus NORA W306 · fc9a1c | sparkfun | 3 | 3 |
 | [example_0080](example_0080/README.md) | ADXL362 Wake On Shake · fd0a22 | sparkfun | 1 | 1 |
 | [example_0081](example_0081/README.md) | SparkFun Portability Shield · fe42b9 | sparkfun | 1 | 1 |
+| [example_0083](example_0083/README.md) | CAM-M8Q-Breakout_v10 · 266fb4 | watterott | 1 | 1 |
 <!-- block-examples:end -->

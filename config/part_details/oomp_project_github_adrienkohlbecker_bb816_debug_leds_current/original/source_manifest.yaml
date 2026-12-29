@@ -1,0 +1,32 @@
+format: kicad
+upstream_repository: https://github.com/adrienkohlbecker/BB816.git
+upstream_commit: 7cd52d3e5fd7cdf47ea94bcc063ab2456148a424
+upstream_ref: 7cd52d3e5fd7cdf47ea94bcc063ab2456148a424
+upstream_design: hardware/debug_leds/debug_leds
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/debug_leds/debug_leds.kicad_pcb
+  sha256: e57c1e9792e53d21fa8902f43437f9d4a83b433db42a793ab6435e3e12fe4ece
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/debug_leds/debug_leds.kicad_sch
+  sha256: 8646eb9210aec0a81b1782b5a0c832121d6a7b2a644eb9bac50c6fe2bcedc520
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/debug_leds/debug_leds.kicad_pro
+  sha256: 363d20bea9eb642091cbc747f329489bc1cbe3108d42f53d2ab0939a1b831a41
+- path: debugs_led.kicad_sym
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/debug_leds/debugs_led.kicad_sym
+  sha256: da8f73c628a731e79d638158d31cdf39c053106c5d7d067344b7a68df3b10797
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/debug_leds/sym-lib-table
+  sha256: 2b22e5350014092424cc91db9c21bd72dea33aea452b6c6267c10071611a666d
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/README.md
+  sha256: 967780bd32675d628b5f0bbdd01108b926839359f7ac4a633dd46cb6f2ad4017
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/LICENSE.txt
+  sha256: 9682f98d4fe43f33e618a14da9b324f7b4c170fdc811ea261041898e4e0744ce
+- path: upstream/3-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/debug_leds/LICENSE.txt
+  sha256: 9682f98d4fe43f33e618a14da9b324f7b4c170fdc811ea261041898e4e0744ce
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

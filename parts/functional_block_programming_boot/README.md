@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [programming](../functional_block_programming/README.md) / [boot](../functional_block_programming_boot/README.md)
 
-**28 designs** · 32 uses · [Browse numbered examples](example/README.md)
+**31 designs** · 35 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -13,7 +13,7 @@
 - [example_0004](example/example_0004/README.md) · Adafruit Itsy Bitsy ESP32 · B3
 - [example_0005](example/example_0005/README.md) · ch55x Reboot Tool · B1
 
-[All 28 examples](example/README.md)
+[All 31 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

@@ -5,13 +5,13 @@
 
 Biases a configuration channel for connection detection.
 
-**86 distinct boards** · component_role_connector_usb_cc_termination_resistor · [Data](working.yaml) · [AI notes](README_AI.md)
+**87 distinct boards** · component_role_connector_usb_cc_termination_resistor · [Data](working.yaml) · [AI notes](README_AI.md)
 
 [![USB-C CC termination resistor](summary.svg)](summary.svg)
 
 Trace the individual CC pin and resistor to the appropriate rail. Exclude a resistor identified only by its resistance.
 
-## [Browse all 86 examples](example/README.md)
+## [Browse all 87 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|

@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Input switch examples
 
-[Parent function](../README.md) · 40 distinct designs · 46 occurrences
+[Parent function](../README.md) · 41 distinct designs · 47 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -45,4 +45,5 @@
 | [example_0038](example_0038/README.md) | ADXL345 Eval Board v11 · ca26dd | sparkfun | 1 | 1 |
 | [example_0039](example_0039/README.md) | Lily Pad Li Power · eefb8e | sparkfun | 1 | 1 |
 | [example_0040](example_0040/README.md) | Spark Fun Roshamglo · f3be7c | sparkfun | 1 | 1 |
+| [example_0042](example_0042/README.md) | BreadBoard-Power-Supply_v10 · 761900 | watterott | 1 | 1 |
 <!-- block-examples:end -->

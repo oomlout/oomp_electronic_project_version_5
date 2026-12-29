@@ -1,0 +1,270 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: islandcontroller
+taxonomy_5: fiberaudio_pm
+project_github_user: islandcontroller
+project_github_repository: fiberaudio-pm
+project_github_url: https://github.com/islandcontroller/fiberaudio-pm
+project_git_url: https://github.com/islandcontroller/fiberaudio-pm.git
+project_git_ref: 7be519af1b6305db7ed45f4ee86b7e9a9f13ae82
+project_sparse_checkout: true
+project_version: current
+project_file_folder: pcb
+project_file_basename: fiberaudio-pm
+project_file_path: pcb/fiberaudio-pm
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: fiberaudio_pm
+taxonomy_7: current
+project_board: fiberaudio_pm
+project_board_name: fiberaudio-pm
+project_board_url: https://github.com/islandcontroller/fiberaudio-pm/blob/7be519af1b6305db7ed45f4ee86b7e9a9f13ae82/pcb/fiberaudio-pm.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - custom.kicad_sym
+  - custom.pretty/Everlight_T10W.kicad_mod
+  - custom.pretty/PinHeader_1x06_P2.54mm_Horizontal_Mirrored.kicad_mod
+  - fp-lib-table
+  - sym-lib-table
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 24e7f80a1e0a
+  linked_cad: true
+  batch: 10
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 18f92fa037abda9e34fc30c62b86d85f14c240a308594d79d5893e07757b73ce
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b958ebf64167fec28a806835fa98a482bec8193c6a8c2e57cfed830775d44b14
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C32
+    value: 33p
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_33_pico_farad
+    candidate: null
+  - reference: C31
+    value: 100n
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C21
+    value: 100n
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: Conn_01x06
+    footprint: custom:PinHeader_1x06_P2.54mm_Horizontal_Mirrored
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: J3
+    value: PLR237/T10BK
+    footprint: custom:Everlight_T10W
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: PLT237/T10WH
+    footprint: custom:Everlight_T10W
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L31
+    value: 47u
+    footprint: Inductor_SMD:L_0805_2012Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 22.86
+  thickness: 1.6
+  origin:
+  - 90.17
+  - 49.53
+  outline:
+  - - - 10.16
+      - 1.27
+    - - 0.0
+      - 1.27
+    - - 0.0
+      - 21.59
+    - - 10.16
+      - 21.59
+    - - 12.7
+      - 22.86
+    - - 25.4
+      - 22.86
+    - - 25.4
+      - 0.0
+    - - 12.7
+      - 0.0
+    - - 10.16
+      - 1.27
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: unconnected-(J1-Pin_1-Pad1)
+    net: unconnected-(J1-Pin_1-Pad1)
+    description: No named connection in PCB
+    side: front
+    x: 3.81
+    y: 5.08
+  - reference: J1
+    pin: '2'
+    name: /TX
+    net: /TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 3.81
+    y: 7.62
+  - reference: J1
+    pin: '3'
+    name: /RX
+    net: /RX
+    description: Serial receive (inferred)
+    side: front
+    x: 3.81
+    y: 10.16
+  - reference: J1
+    pin: '4'
+    name: unconnected-(J1-Pin_4-Pad4)
+    net: unconnected-(J1-Pin_4-Pad4)
+    description: No named connection in PCB
+    side: front
+    x: 3.81
+    y: 12.7
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 15.24
+  - reference: J1
+    pin: '6'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.81
+    y: 17.78
+  - reference: J3
+    pin: '1'
+    name: Net-(J3-GND)
+    net: Net-(J3-GND)
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 20.32
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.51
+    y: 17.78
+  - reference: J3
+    pin: '3'
+    name: /RX
+    net: /RX
+    description: Serial receive (inferred)
+    side: front
+    x: 16.51
+    y: 15.24
+  - reference: J3
+    pin: '4'
+    name: unconnected-(J3-NC-Pad4)
+    net: unconnected-(J3-NC-Pad4)
+    description: No named connection in PCB
+    side: front
+    x: 19.13
+    y: 20.32
+  - reference: J3
+    pin: '5'
+    name: unconnected-(J3-NC-Pad5)
+    net: unconnected-(J3-NC-Pad5)
+    description: No named connection in PCB
+    side: front
+    x: 19.13
+    y: 15.24
+  - reference: J2
+    pin: '1'
+    name: /TX
+    net: /TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 16.51
+    y: 7.62
+  - reference: J2
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.51
+    y: 5.08
+  - reference: J2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.51
+    y: 2.54
+  - reference: J2
+    pin: '4'
+    name: unconnected-(J2-NC-Pad4)
+    net: unconnected-(J2-NC-Pad4)
+    description: No named connection in PCB
+    side: front
+    x: 19.13
+    y: 7.62
+  - reference: J2
+    pin: '5'
+    name: unconnected-(J2-NC-Pad5)
+    net: unconnected-(J2-NC-Pad5)
+    description: No named connection in PCB
+    side: front
+    x: 19.13
+    y: 2.54
+# END generated CAD

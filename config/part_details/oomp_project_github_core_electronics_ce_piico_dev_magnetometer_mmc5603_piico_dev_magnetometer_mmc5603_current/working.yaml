@@ -1,0 +1,477 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: core_electronics
+taxonomy_5: ce_piico_dev_magnetometer_mmc5603
+project_github_user: core_electronics
+project_github_repository: CE-PiicoDev-Magnetometer-MMC5603
+project_github_url: https://github.com/CoreElectronics/CE-PiicoDev-Magnetometer-MMC5603
+project_git_url: https://github.com/CoreElectronics/CE-PiicoDev-Magnetometer-MMC5603.git
+project_git_ref: 7d3429f506cd83f5a7232c8378fb631ea0f9fe93
+project_sparse_checkout: true
+project_version: current
+project_file_folder: PCB
+project_file_basename: PiicoDev-Magnetometer-MMC5603
+project_file_path: PCB/PiicoDev-Magnetometer-MMC5603
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: piico_dev_magnetometer_mmc5603
+taxonomy_7: current
+project_board: piico_dev_magnetometer_mmc5603
+project_board_name: PiicoDev MMC5603
+project_board_url: https://github.com/CoreElectronics/CE-PiicoDev-Magnetometer-MMC5603/blob/7d3429f506cd83f5a7232c8378fb631ea0f9fe93/PCB/PiicoDev-Magnetometer-MMC5603.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - Magnetometer_MMC5603_Foot.pretty/MMC5603.kicad_mod
+  - Magnetometer_MMC5603_Sym.kicad_sym
+  - fp-lib-table
+  - sym-lib-table
+  - upstream/1-LICENSE.md
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 445dc1215fc1
+  linked_cad: true
+  batch: 2
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d1eb589a4da8b068302f66bf48fde21cac37bb3215ee57f122b791e0354b51cc
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 78f2d87dc1d9b32b1ebacca292453174622fe32469fde4c63eea48324a7a9330
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: ' '
+    footprint: Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: J1
+    value: ' '
+    footprint: Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 2.2u
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_2_2_micro_farad
+    candidate: null
+  - reference: R4
+    value: 120R
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_120_ohm
+    candidate: null
+  - reference: U2
+    value: MMC5603
+    footprint: Magnetometer_MMC5603_Foot:MMC5603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_PiicoDev_header_01x04_Male
+    footprint: CoreElectronics_Components:PiicoDev_header_4pin
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 84.582
+  - 88.646
+  outline:
+  - - - 25.4
+      - 24.13
+    - - 25.4
+      - 24.13
+    - - 25.3957
+      - 24.2349
+    - - 25.3827
+      - 24.339
+    - - 25.3611
+      - 24.4418
+    - - 25.3312
+      - 24.5424
+    - - 25.293
+      - 24.6402
+    - - 25.2469
+      - 24.7345
+    - - 25.1932
+      - 24.8246
+    - - 25.1322
+      - 24.9101
+    - - 25.0644
+      - 24.9901
+    - - 24.9901
+      - 25.0644
+    - - 24.9101
+      - 25.1322
+    - - 24.8246
+      - 25.1932
+    - - 24.7345
+      - 25.2469
+    - - 24.6402
+      - 25.293
+    - - 24.5424
+      - 25.3312
+    - - 24.4418
+      - 25.3611
+    - - 24.339
+      - 25.3827
+    - - 24.2349
+      - 25.3957
+    - - 24.13
+      - 25.4
+    - - 24.13
+      - 25.4
+  - - - 1.27
+      - 25.4
+    - - 1.27
+      - 25.4
+    - - 1.1651
+      - 25.3957
+    - - 1.061
+      - 25.3827
+    - - 0.9582
+      - 25.3611
+    - - 0.8576
+      - 25.3312
+    - - 0.7598
+      - 25.293
+    - - 0.6655
+      - 25.2469
+    - - 0.5754
+      - 25.1932
+    - - 0.4899
+      - 25.1322
+    - - 0.4099
+      - 25.0644
+    - - 0.3356
+      - 24.9901
+    - - 0.2678
+      - 24.9101
+    - - 0.2068
+      - 24.8246
+    - - 0.1531
+      - 24.7345
+    - - 0.107
+      - 24.6402
+    - - 0.0688
+      - 24.5424
+    - - 0.0389
+      - 24.4418
+    - - 0.0173
+      - 24.339
+    - - 0.0043
+      - 24.2349
+    - - 0.0
+      - 24.13
+    - - 0.0
+      - 24.13
+  - - - 24.13
+      - 25.4
+    - - 1.27
+      - 25.4
+  - - - 0.0
+      - 24.13
+    - - 0.0
+      - 3.0
+  - - - 22.4
+      - 0.0
+    - - 22.6477
+      - 0.0102
+    - - 22.8938
+      - 0.0409
+    - - 23.1365
+      - 0.0918
+    - - 23.3741
+      - 0.1625
+    - - 23.6051
+      - 0.2527
+    - - 23.8278
+      - 0.3616
+    - - 24.0408
+      - 0.4885
+    - - 24.2426
+      - 0.6326
+    - - 24.4318
+      - 0.7928
+    - - 24.6072
+      - 0.9682
+    - - 24.7674
+      - 1.1574
+    - - 24.9115
+      - 1.3592
+    - - 25.0384
+      - 1.5722
+    - - 25.1473
+      - 1.7949
+    - - 25.2375
+      - 2.0259
+    - - 25.3082
+      - 2.2635
+    - - 25.3591
+      - 2.5062
+    - - 25.3898
+      - 2.7523
+    - - 25.4
+      - 3.0
+  - - - 3.0
+      - 0.0
+    - - 22.4
+      - 0.0
+  - - - 25.4
+      - 3.0
+    - - 25.4
+      - 24.13
+  - - - 0.0
+      - 3.0
+    - - 0.0102
+      - 2.7523
+    - - 0.0409
+      - 2.5062
+    - - 0.0918
+      - 2.2635
+    - - 0.1625
+      - 2.0259
+    - - 0.2527
+      - 1.7949
+    - - 0.3616
+      - 1.5722
+    - - 0.4885
+      - 1.3592
+    - - 0.6326
+      - 1.1574
+    - - 0.7928
+      - 0.9682
+    - - 0.9682
+      - 0.7928
+    - - 1.1574
+      - 0.6326
+    - - 1.3592
+      - 0.4885
+    - - 1.5722
+      - 0.3616
+    - - 1.7949
+      - 0.2527
+    - - 2.0259
+      - 0.1625
+    - - 2.2635
+      - 0.0918
+    - - 2.5062
+      - 0.0409
+    - - 2.7523
+      - 0.0102
+    - - 3.0
+      - 0.0
+  holes:
+  - reference: H1
+    role: mounting
+    x: 3.0
+    y: 3.0
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 22.4
+    y: 3.0
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.1234
+    y: 14.2
+  - reference: J2
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 20.1234
+    y: 13.2
+  - reference: J2
+    pin: '3'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 20.1234
+    y: 12.2
+  - reference: J2
+    pin: '4'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 20.1234
+    y: 11.2
+  - reference: J2
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.9984
+    y: 15.5
+  - reference: J2
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.9984
+    y: 9.9
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.2766
+    y: 11.2
+  - reference: J1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.2766
+    y: 12.2
+  - reference: J1
+    pin: '3'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.2766
+    y: 13.2
+  - reference: J1
+    pin: '4'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.2766
+    y: 14.2
+  - reference: J1
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.4016
+    y: 9.9
+  - reference: J1
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.4016
+    y: 15.5
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 8.89
+    y: 24.13
+  - reference: J3
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 11.43
+    y: 24.13
+  - reference: J3
+    pin: '3'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: back
+    x: 13.97
+    y: 24.13
+  - reference: J3
+    pin: '4'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 16.51
+    y: 24.13
+# END generated CAD

@@ -5,7 +5,11 @@
 
 [Browse connectors by use, pitch and rows](../../navigation/functional_block/connector/README.md)
 
-**42 designs** · 45 uses · [Browse numbered examples](example/README.md)
+**43 designs** · 46 uses · [Browse numbered examples](example/README.md)
+
+## More specific functions
+
+- [Header](../functional_block_connector_uart_header/README.md)
 
 ## Examples
 
@@ -15,7 +19,7 @@
 - [example_0004](example/example_0004/README.md) · Menta · B15
 - [example_0005](example/example_0005/README.md) · Adafruit USB Serial Char LCD · B10
 
-[All 42 examples](example/README.md)
+[All 43 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

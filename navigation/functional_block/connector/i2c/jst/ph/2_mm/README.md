@@ -5,7 +5,7 @@
 
 ## Matching connectors
 
-12 connector references on 12 boards. [Classification guide](../../../../../../../boards/functional_blocks/connectors/README.md)
+14 connector references on 13 boards. [Classification guide](../../../../../../../boards/functional_blocks/connectors/README.md)
 
 ### Examples at this level
 
@@ -22,5 +22,7 @@
 | 4 | 2 mm | [I²C](README.md) | [Adafruit Py Portal Pynt · 9c8c5a · B32 · I2C0](../../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_pynt_current/README.md#inside-the-board) | JSTPH4 | [example_0007](../../../../../../../parts/functional_block_connector_i2c/example/example_0007/README.md) |
 | 4 | 2 mm | [I²C](README.md) | [Adafruit Py Portal Titano · 48d350 · B39 · I2C0](../../../../../../../parts/oomp_project_github_adafruit_adafruit_py_portal_pcb_adafruit_py_portal_titano_current/README.md#inside-the-board) | JSTPH4 | [example_0002](../../../../../../../parts/functional_block_connector_i2c/example/example_0002/README.md) |
 | 4 | 2 mm | [I²C](README.md) | [Adafruit STEMMA Soil Sensor · e56f1b · B8 · X1](../../../../../../../parts/oomp_project_github_adafruit_adafruit_stemma_soil_sensor_pcb_adafruit_stemma_soil_sensor_current/README.md#inside-the-board) | JSTPH4 | [example_0011](../../../../../../../parts/functional_block_connector_i2c/example/example_0011/README.md) |
+| 4 | 2 mm | [I²C](README.md) | [Bus Pirate multi-bus adapter 1 REV1 · 44a93f · B3 · J6](../../../../../../../parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_stemma_qwiic_grove_gravity_bog_plank_1_rev1_current/README.md#inside-the-board) | JST_PH_S4B-PH-SM4-TB_1X04-1MP_P2.00MM_HORIZONTAL | [example_0001](../../../../../../../parts/functional_block_connector_i2c_stemma/example/example_0001/README.md) |
+| 4 | 2 mm | [I²C](README.md) | [Bus Pirate multi-bus adapter 1 REV1 · 44a93f · B5 · J8](../../../../../../../parts/oomp_project_github_dangerous_prototypes_bus_pirate5_hardware_stemma_qwiic_grove_gravity_bog_plank_1_rev1_current/README.md#inside-the-board) | JST_PH_S4B-PH-SM4-TB_1X04-1MP_P2.00MM_HORIZONTAL | [example_0001](../../../../../../../parts/functional_block_connector_i2c_gravity/example/example_0001/README.md) |
 | 4 | 2 mm | [I²C](README.md) | [TSL2561 STEMMA · a02a5f · B7 · X1](../../../../../../../parts/oomp_project_github_adafruit_tsl2561_breakout_board_pcb_tsl2561_stemma_current/README.md#inside-the-board) | JSTPH4 | [example_0008](../../../../../../../parts/functional_block_connector_i2c/example/example_0008/README.md) |
 <!-- block-examples:end -->

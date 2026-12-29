@@ -5,7 +5,7 @@
 
 A clock and one or two data lines move serial data. Check chip select and read or write direction.
 
-Open an example to see why the board appears here. 447 boards, one example per board.
+Open an example to see why the board appears here. 453 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -278,6 +278,7 @@ Open an example to see why the board appears here. 447 boards, one example per b
 | [example_0093](example_0093/README.md) | [CC3000 Wi Fi Breakout · 38c507](example_0093/README.md) | JP2, U3, U5 |
 | [example_0378](example_0378/README.md) | [CC3000 Wi Fi Shield · d93c28](example_0378/README.md) | JP3, JP4, U2, U3, U4, U5 |
 | [example_0389](example_0389/README.md) | [Circuit Playground Tri color E Ink Gizmo · e11881](example_0389/README.md) | EINK2 |
+| [example_0452](example_0452/README.md) | [CO2-Ampel-Pro_v12 · b15559](example_0452/README.md) | IC1, IC5, IC6 |
 | [example_0063](example_0063/README.md) | [Conway Game of Life 1.3 · 27263e](example_0063/README.md) | IC1, ICSP0 |
 | [example_0170](example_0170/README.md) | [cryptocape · 5ced6c](example_0170/README.md) | J1, U2 |
 | [example_0258](example_0258/README.md) | [Datalogger Shield · 92bf95](example_0258/README.md) | IC3, ICSP0, JP1, JP2, U$1 |
@@ -295,6 +296,7 @@ Open an example to see why the board appears here. 447 boards, one example per b
 | [example_0327](example_0327/README.md) | [GPS Shield · b7e900](example_0327/README.md) | J1, J2, U3 |
 | [example_0354](example_0354/README.md) | [Gram Piano · c5c9af](example_0354/README.md) | J1, U3 |
 | [example_0275](example_0275/README.md) | [Graphic LCD Backpack · 9e331d](example_0275/README.md) | U$2, U2 |
+| [example_0453](example_0453/README.md) | [HDMI-Display_v11 · dce910](example_0453/README.md) | IC4, ISP0 |
 | [example_0350](example_0350/README.md) | [Ice Tube Clock · c3db2e](example_0350/README.md) | IC1, IC2, ISP0 |
 | [example_0021](example_0021/README.md) | [INA219 Feather Wing · 10983b](example_0021/README.md) | JP3, MS1 |
 | [example_0191](example_0191/README.md) | [Interactive Spark Fun Badge · 6b1106](example_0191/README.md) | J1, U1 |
@@ -303,6 +305,7 @@ Open an example to see why the board appears here. 447 boards, one example per b
 | [example_0398](example_0398/README.md) | [Itsy Bitsy 32u4 3 V · e43d58](example_0398/README.md) | IC1, JP4 |
 | [example_0016](example_0016/README.md) | [Itsy Bitsy 32u4 5 V · 0bd6e5](example_0016/README.md) | IC1, JP4 |
 | [example_0205](example_0205/README.md) | [Itsy Bitsy Keybow 04 · 71320b](example_0205/README.md) | JP7, RPI1 |
+| [example_0449](example_0449/README.md) | [KitTen · 18e808](example_0449/README.md) | H4, H5, IC1 |
 | [example_0230](example_0230/README.md) | [LCD TFT Breakout 1in8 128x160 · 82a1da](example_0230/README.md) | J1, J2, U1, U2 |
 | [example_0218](example_0218/README.md) | [Lily Pad MP3a · 7b2a26](example_0218/README.md) | JP4, U1, U4, U7 |
 | [example_0079](example_0079/README.md) | [Lily Pad Proto Snap Plus · 30d43c](example_0079/README.md) | U5 |
@@ -310,6 +313,7 @@ Open an example to see why the board appears here. 447 boards, one example per b
 | [example_0028](example_0028/README.md) | [Lily Tiny · 1330e4](example_0028/README.md) | J1, U1 |
 | [example_0104](example_0104/README.md) | [Lilypad Arduino USB · 3b730e](example_0104/README.md) | U3 |
 | [example_0150](example_0150/README.md) | [Logomatic · 510205](example_0150/README.md) | J1, JP4, U4 |
+| [example_0451](example_0451/README.md) | [LoRa-Bee_v10 · 44a427](example_0451/README.md) | IC1, XBEE0 |
 | [example_0039](example_0039/README.md) | [Lumi Drive · 16af89](example_0039/README.md) | U2, U4 |
 | [example_0357](example_0357/README.md) | [Machine Learning MM Carrier · c7b93c](example_0357/README.md) | J11, J4, J5 |
 | [example_0294](example_0294/README.md) | [Menta · a8a860](example_0294/README.md) | IC1, JP3, JP4, U$2 |
@@ -347,6 +351,7 @@ Open an example to see why the board appears here. 447 boards, one example per b
 | [example_0131](example_0131/README.md) | [Pi Wedge · 4b88e4](example_0131/README.md) | JP2, JP8 |
 | [example_0008](example_0008/README.md) | [Pico Board · 05fc76](example_0008/README.md) | J1, U2 |
 | [example_0018](example_0018/README.md) | [Pioneer Kit Shield · 0cf8dd](example_0018/README.md) | JP5, U2, U3 |
+| [example_0448](example_0448/README.md) | [PoE to USB-C PD adapter · 2579e6](example_0448/README.md) | J5, U8 |
 | [example_0241](example_0241/README.md) | [Pro Mini Candy · 8682bf](example_0241/README.md) | JP6, U1 |
 | [example_0251](example_0251/README.md) | [Qduino Mini · 8cdc26](example_0251/README.md) | JP4, U1 |
 | [example_0442](example_0442/README.md) | [Qduino Mini · fa74d4](example_0442/README.md) | JP4, U1 |
@@ -381,6 +386,7 @@ Open an example to see why the board appears here. 447 boards, one example per b
 | [example_0293](example_0293/README.md) | [RGB Matrix · a89e9f](example_0293/README.md) | IC3, JP3, JP4, U2 |
 | [example_0284](example_0284/README.md) | [RP2040 Mikro BUS · a476ca](example_0284/README.md) | J6, J7, J9, U5 |
 | [example_0065](example_0065/README.md) | [RP2040 Thing Plus · 27c9b5](example_0065/README.md) | J6, J7, U5 |
+| [example_0450](example_0450/README.md) | [RPi-Display_Bplus_v10 · 1c2138](example_0450/README.md) | IC1, LCD0, RPI0 |
 | [example_0260](example_0260/README.md) | [SAMD21 Pro RF · 94df72](example_0260/README.md) | J11, U3, U4 |
 | [example_0290](example_0290/README.md) | [SAMD51 Thing Plus · a8012a](example_0290/README.md) | J2, U2, U4 |
 | [example_0316](example_0316/README.md) | [Serial 7 Segment Display · b2ff23](example_0316/README.md) | ATMEGA328P-AU0, JP12 |

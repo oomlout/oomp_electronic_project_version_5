@@ -22,12 +22,63 @@ class MissingSheetError(FileNotFoundError):
     """A saved hierarchical schematic references a sheet that is unavailable."""
 
 
+def project_roots(root_file):
+    """Resolve KiCad project sheet roots, including parallel (not child) sheets."""
+    root_file=Path(root_file).resolve()
+    project=root_file.with_suffix('.kicad_pro')
+    if not project.is_file():
+        return None,[root_file]
+    raw=project.read_bytes()
+    if b'top_level_sheets' not in raw:
+        return None,[root_file]
+    data=json.loads(raw)
+    entries=data.get('schematic',{}).get('top_level_sheets') or []
+    if not entries:
+        return None,[root_file]
+    # Native CAD is retained byte-for-byte in the source tree. Only rename
+    # an upstream primary name proven by its source manifest, in the working copy.
+    paths=[]
+    mapped=False
+    for item in entries:
+        filename=item.get('filename') or ''
+        if not filename or Path(filename).is_absolute() or Path(filename).drive or '..' in Path(filename).parts:
+            raise ValueError('Invalid top-level schematic '+filename)
+        target=(root_file.parent/filename).resolve()
+        if target.suffix!='.kicad_sch' or not target.is_relative_to(root_file.parent):
+            raise ValueError('Invalid project root '+filename)
+        paths.append(target)
+    if root_file not in paths:
+        folder=root_file.parent
+        manifest=folder.parent/'original/source_manifest.yaml'
+        if folder.name!='original_converted':
+            manifest=folder/'source_manifest.yaml'
+        if not manifest.is_file():
+            raise ValueError('Missing primary sheet in project '+str(project))
+        import yaml
+        design=yaml.safe_load(manifest.read_bytes())['upstream_design']
+        expected=Path(design).name+'.kicad_sch'
+        if (root_file.name!='working.kicad_sch' or entries[0]['filename']!=expected
+                or paths[0].is_file()):
+            raise ValueError('Unverified primary schematic rename '+expected)
+        entries[0]['filename']=root_file.name
+        paths[0]=root_file
+        mapped=True
+    if len(paths)!=len(set(paths)):
+        raise ValueError('Duplicate project roots')
+    return (data if mapped else None),[root_file,*[p for p in paths if p!=root_file]]
+
+
 def referenced_sheets(root_file, *, supply=None):
     """Follow actual hierarchical references, retaining their relative folders."""
     from kicad_agents import kicad_sexpr as sx
     root_file = Path(root_file).resolve()
     base = root_file.parent
-    pending = [root_file]
+    _, pending = project_roots(root_file)
+    for sheet in pending[1:]:
+        if not sheet.is_file() and supply is not None:
+            supply(sheet)
+        if not sheet.is_file():
+            raise MissingSheetError(f'Missing top-level schematic: {sheet}')
     found = []
     while pending:
         source = pending.pop(0)

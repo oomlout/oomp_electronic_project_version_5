@@ -1,0 +1,131 @@
+title: FabScan-Shield_v10
+family: drive_stepper
+pattern:
+- board_pattern
+- drive
+- stepper
+note: Three socket pairs route UNO control signals and VMOT to plug-in drivers. Motor windings terminate at M1 through
+  M3.
+check: Driver sockets alone do not establish which driver is fitted. Check the VIN jumper, motor supply and optical
+  outputs.
+nodes:
+- - connector/arduino_shield
+  - UNO control
+  - - A1
+    - RESET0
+  - A1 distributes step, direction, enable and MS signals. RESET pulls RST to ground.
+- - power_supply/distribution
+  - Motor input
+  - - VMOT0
+    - J_VMOT0
+    - C1
+    - C2
+    - C3
+  - Three 2 µF capacitors bypass VMOT. J_VMOT links it to VIN.
+- - drive/stepper
+  - Channel A
+  - - D1A0
+    - D1B0
+    - M1
+    - S1
+    - D1
+    - R1
+  - D1A takes control and D1B routes the four winding pins to M1. S1 carries A_STEP.
+- - drive/stepper
+  - Channel B
+  - - D2A0
+    - D2B0
+    - M2
+    - S2
+    - D2
+    - R2
+  - D2A takes control and D2B routes winding pins to M2. S2 carries B_STEP.
+- - drive/stepper
+  - Channel C
+  - - D3A0
+    - D3B0
+    - M3
+    - S3
+    - D3
+    - R3
+  - D3A takes control and D3B routes winding pins to M3. S3 carries C_STEP.
+- - driver/led
+  - Light output
+  - - T1
+    - T2
+    - R4
+    - R5
+    - R6
+    - LED0
+  - Two transistor positions share the drive and switched output nodes.
+- - connector/header/power_data
+  - Laser output
+  - - D4
+    - D5
+    - LASER0
+  - The LASER control line connects through diode positions to a two-pin output.
+edges:
+- - 0
+  - 1
+  - Supply
+  - VIN
+- - 0
+  - 2
+  - Control
+  - A_STEP
+  - A_DIR
+  - A_EN
+- - 0
+  - 3
+  - Control
+  - B_STEP
+  - B_DIR
+  - B_EN
+- - 0
+  - 4
+  - Control
+  - C_STEP
+  - C_DIR
+  - C_EN
+- - 1
+  - 2
+  - Motor
+  - VMOT
+- - 1
+  - 3
+  - Motor
+  - VMOT
+- - 1
+  - 4
+  - Motor
+  - VMOT
+- - 0
+  - 5
+  - Light
+  - LED
+- - 0
+  - 6
+  - Laser
+  - LASER
+nested:
+  B3:
+  - module: indicator
+    label: Enable signal
+    refs:
+    - D1
+    - R1
+    note: An LED monitors A_EN.
+  B4:
+  - module: indicator
+    label: Enable signal
+    refs:
+    - D2
+    - R2
+    note: An LED monitors B_EN.
+  B5:
+  - module: indicator
+    label: Enable signal
+    refs:
+    - D3
+    - R3
+    note: An LED monitors C_EN.

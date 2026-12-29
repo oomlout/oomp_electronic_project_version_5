@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Header examples
 
-[Parent function](../README.md) · 3,055 distinct designs · 4,201 occurrences
+[Parent function](../README.md) · 3,057 distinct designs · 4,204 occurrences
 
 - [example_0001 to example_0200](page_001.md)
 - [example_0201 to example_0400](page_002.md)
@@ -18,5 +18,5 @@
 - [example_2401 to example_2600](page_013.md)
 - [example_2601 to example_2800](page_014.md)
 - [example_2801 to example_3000](page_015.md)
-- [example_3001 to example_3055](page_016.md)
+- [example_3001 to example_3058](page_016.md)
 <!-- block-examples:end -->

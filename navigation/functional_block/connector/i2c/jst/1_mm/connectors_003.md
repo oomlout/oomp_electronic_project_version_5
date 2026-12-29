@@ -5,6 +5,7 @@
 
 | Contacts | Pitch | Use | Board and reference | Footprint | Design |
 |---|---|---|---|---|---|
+| 4 | 1 mm | [I²C](README.md) | [Spark Fun d To F TMF8821 · 5aad05 · B2 · J5](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_d_to_f_imager_tmf882_x_spark_fun_d_to_f_tmf8821_current/README.md#inside-the-board) | JST04_1MM_RA | [example_0150](../../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0150/README.md) |
 | 4 | 1 mm | [I²C](README.md) | [Spark Fun d To F TMF8821 Mini · 892714 · B2 · J4](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_d_to_f_imager_tmf882_x_spark_fun_d_to_f_tmf8821_mini_current/README.md#inside-the-board) | JST04_1MM_RA | [example_0150](../../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0150/README.md) |
 | 4 | 1 mm | [I²C](README.md) | [Spark Fun d To F TMF8821 Mini · 892714 · B2 · J5](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_qwiic_d_to_f_imager_tmf882_x_spark_fun_d_to_f_tmf8821_mini_current/README.md#inside-the-board) | JST04_1MM_RA | [example_0150](../../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0150/README.md) |
 | 4 | 1 mm | [I²C](README.md) | [Spark Fun u blox GNSS MAX M10 S · 87ed09 · B3 · J2](../../../../../../parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/README.md#inside-the-board) | JST04_1MM_RA | [example_0168](../../../../../../parts/functional_block_connector_i2c_qwiic/example/example_0168/README.md) |

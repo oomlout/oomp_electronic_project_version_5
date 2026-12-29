@@ -1,0 +1,490 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: kenyahiro
+taxonomy_5: mini48_keyboard
+project_github_user: kenyahiro
+project_github_repository: mini48-keyboard
+project_github_url: https://github.com/kenyahiro/mini48-keyboard
+project_git_url: https://github.com/kenyahiro/mini48-keyboard.git
+project_git_ref: ebbe7d2e68e2b18c20bec9cfa96b5d8e7a5e675a
+project_sparse_checkout: true
+project_version: current
+project_file_folder: sch/ae-rp2040_to_pico_a
+project_file_basename: ae-rp2040_to_pico_a
+project_file_path: sch/ae-rp2040_to_pico_a/ae-rp2040_to_pico_a
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: ae_rp2040_to_pico_a
+taxonomy_7: current
+project_board: ae_rp2040_to_pico_a
+project_board_name: ae-rp2040_to_pico_a
+project_board_url: https://github.com/kenyahiro/mini48-keyboard/blob/ebbe7d2e68e2b18c20bec9cfa96b5d8e7a5e675a/sch/ae-rp2040_to_pico_a/ae-rp2040_to_pico_a.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - fp-lib-table
+  - sym-lib-table
+  - shared/sch/lib/ae-rp2040/ae-rp2040.pretty/AE-RP2040.kicad_mod
+  - shared/sch/lib/ae-rp2040/ae-rp2040.pretty/AE-RP2040_p0.85.kicad_mod
+  - shared/sch/lib/my_pico/my_pico_smd.pretty/oled_PinSocket_2x08_P2.54mm_Vertical.kicad_mod
+  - shared/sch/lib/my_pico/my_pico_smd.pretty/pico_no_dbg_smd.kicad_mod
+  - shared/sch/lib/my_pico/my_pico_smd.pretty/pico_no_dbg_smd_th.kicad_mod
+  - shared/sch/lib/my_pico/my_pico_smd.pretty/pico_no_dbg_smd_th_p0.85.kicad_mod
+  - shared/sch/lib/my_pico/my_pico_smd.pretty/pico_no_dbg_th.kicad_mod
+  - shared/sch/lib/my_pico/my_pico_smd.pretty/pico_no_dbg_th_p0.85.kicad_mod
+  - shared/sch/lib/my_pico/my_pico_smd.pretty/pimoroni_lcd_p0.85.kicad_mod
+  - shared/sch/lib/5077CR-16SMC2-BK-TR/5077CR-16SMC2-BK-TR.pretty/NELTRON_5077CR-16SMC2-BK-TR.kicad_mod
+  - shared/sch/lib/ae-rp2040/ae-rp2040.kicad_sym
+  - shared/sch/lib/my_pico/my_pico.kicad_sym
+  - shared/sch/lib/5077CR-16SMC2-BK-TR/5077CR-16SMC2-BK-TR.kicad_sym
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: db0e92bc7399
+  linked_cad: true
+  batch: 12
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 282d795bf33aa72e8f049c56a66d7b9184b0f6423db9cc2ba04b8ddb2eceaaf0
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2bf248ac4645598318551a54cf53075cdd59c488a450a87d403e630f23877ba8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: CUHS20S30
+    footprint: Diode_SMD:D_SOD-323_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_323
+  - reference: R1
+    value: 5.1k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_5100_ohm
+    candidate: null
+  - reference: R2
+    value: 5.1k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_5100_ohm
+    candidate: null
+  - reference: U2
+    value: Pico
+    footprint: my_pico:pico_no_dbg_smd_th_p0.85
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: 5077CR-16SMC2-BK-TR
+    footprint: usb-c:NELTRON_5077CR-16SMC2-BK-TR
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: U1
+    value: '~'
+    footprint: ae-rp2040:AE-RP2040
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  off_board_holes:
+  - reference: H4
+    role: mounting
+    x: 158.79
+    y: -16.76
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  status: ready
+  width: 64.0
+  height: 54.5
+  thickness: 1.6
+  origin:
+  - 100.79
+  - 66.15
+  outline:
+  - - - 1.0
+      - 0.0
+    - - 63.0
+      - 0.0
+  - - - 63.0
+      - 54.5
+    - - 1.0
+      - 54.5
+  - - - 64.0
+      - 53.5
+    - - 64.0
+      - 53.5
+    - - 63.9966
+      - 53.5826
+    - - 63.9864
+      - 53.6646
+    - - 63.9694
+      - 53.7455
+    - - 63.9458
+      - 53.8247
+    - - 63.9158
+      - 53.9017
+    - - 63.8795
+      - 53.9759
+    - - 63.8372
+      - 54.0469
+    - - 63.7891
+      - 54.1142
+    - - 63.7357
+      - 54.1773
+    - - 63.6773
+      - 54.2357
+    - - 63.6142
+      - 54.2891
+    - - 63.5469
+      - 54.3372
+    - - 63.4759
+      - 54.3795
+    - - 63.4017
+      - 54.4158
+    - - 63.3247
+      - 54.4458
+    - - 63.2455
+      - 54.4694
+    - - 63.1646
+      - 54.4864
+    - - 63.0826
+      - 54.4966
+    - - 63.0
+      - 54.5
+    - - 63.0
+      - 54.5
+  - - - 0.0
+      - 53.5
+    - - 0.0
+      - 1.0
+  - - - 63.0
+      - 0.0
+    - - 63.0
+      - 0.0
+    - - 63.0826
+      - 0.0034
+    - - 63.1646
+      - 0.0136
+    - - 63.2455
+      - 0.0306
+    - - 63.3247
+      - 0.0542
+    - - 63.4017
+      - 0.0842
+    - - 63.4759
+      - 0.1205
+    - - 63.5469
+      - 0.1628
+    - - 63.6142
+      - 0.2109
+    - - 63.6773
+      - 0.2643
+    - - 63.7357
+      - 0.3227
+    - - 63.7891
+      - 0.3858
+    - - 63.8372
+      - 0.4531
+    - - 63.8795
+      - 0.5241
+    - - 63.9158
+      - 0.5983
+    - - 63.9458
+      - 0.6753
+    - - 63.9694
+      - 0.7545
+    - - 63.9864
+      - 0.8354
+    - - 63.9966
+      - 0.9174
+    - - 64.0
+      - 1.0
+    - - 64.0
+      - 1.0
+  - - - 1.0
+      - 54.5
+    - - 1.0
+      - 54.5
+    - - 0.9174
+      - 54.4966
+    - - 0.8354
+      - 54.4864
+    - - 0.7545
+      - 54.4694
+    - - 0.6753
+      - 54.4458
+    - - 0.5983
+      - 54.4158
+    - - 0.5241
+      - 54.3795
+    - - 0.4531
+      - 54.3372
+    - - 0.3858
+      - 54.2891
+    - - 0.3227
+      - 54.2357
+    - - 0.2643
+      - 54.1773
+    - - 0.2109
+      - 54.1142
+    - - 0.1628
+      - 54.0469
+    - - 0.1205
+      - 53.9759
+    - - 0.0842
+      - 53.9017
+    - - 0.0542
+      - 53.8247
+    - - 0.0306
+      - 53.7455
+    - - 0.0136
+      - 53.6646
+    - - 0.0034
+      - 53.5826
+    - - 0.0
+      - 53.5
+    - - 0.0
+      - 53.5
+  - - - 64.0
+      - 1.0
+    - - 64.0
+      - 53.5
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 1.0
+    - - 0.0034
+      - 0.9174
+    - - 0.0136
+      - 0.8354
+    - - 0.0306
+      - 0.7545
+    - - 0.0542
+      - 0.6753
+    - - 0.0842
+      - 0.5983
+    - - 0.1205
+      - 0.5241
+    - - 0.1628
+      - 0.4531
+    - - 0.2109
+      - 0.3858
+    - - 0.2643
+      - 0.3227
+    - - 0.3227
+      - 0.2643
+    - - 0.3858
+      - 0.2109
+    - - 0.4531
+      - 0.1628
+    - - 0.5241
+      - 0.1205
+    - - 0.5983
+      - 0.0842
+    - - 0.6753
+      - 0.0542
+    - - 0.7545
+      - 0.0306
+    - - 0.8354
+      - 0.0136
+    - - 0.9174
+      - 0.0034
+    - - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  holes:
+  - reference: H1
+    role: mounting
+    x: 4.5
+    y: 50.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 4.5
+    y: 31.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 57.5
+    y: 43.39
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 57.5
+    y: 37.61
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: H3
+    role: mounting
+    x: 4.5
+    y: 12.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: A1_B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 56.435
+    y: 43.7
+  - reference: J1
+    pin: A4_B9
+    name: Net-(D1-A)
+    net: Net-(D1-A)
+    description: PCB net, function unverified
+    side: front
+    x: 56.435
+    y: 42.9
+  - reference: J1
+    pin: A5
+    name: /CC1
+    net: /CC1
+    description: PCB net, function unverified
+    side: front
+    x: 56.435
+    y: 41.75
+  - reference: J1
+    pin: A6
+    name: /USBC_DP
+    net: /USBC_DP
+    description: PCB net, function unverified
+    side: front
+    x: 56.435
+    y: 40.75
+  - reference: J1
+    pin: A7
+    name: /USBC_DN
+    net: /USBC_DN
+    description: PCB net, function unverified
+    side: front
+    x: 56.435
+    y: 40.25
+  - reference: J1
+    pin: A8
+    name: unconnected-(J1-SBU1-PadA8)
+    net: unconnected-(J1-SBU1-PadA8)
+    description: No named connection in PCB
+    side: front
+    x: 56.435
+    y: 39.25
+  - reference: J1
+    pin: B1_A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 56.435
+    y: 37.3
+  - reference: J1
+    pin: B4_A9
+    name: Net-(D1-A)
+    net: Net-(D1-A)
+    description: PCB net, function unverified
+    side: front
+    x: 56.435
+    y: 38.1
+  - reference: J1
+    pin: B5
+    name: /CC2
+    net: /CC2
+    description: PCB net, function unverified
+    side: front
+    x: 56.435
+    y: 38.75
+  - reference: J1
+    pin: B6
+    name: /USBC_DP
+    net: /USBC_DP
+    description: PCB net, function unverified
+    side: front
+    x: 56.435
+    y: 39.75
+  - reference: J1
+    pin: B7
+    name: /USBC_DN
+    net: /USBC_DN
+    description: PCB net, function unverified
+    side: front
+    x: 56.435
+    y: 41.25
+  - reference: J1
+    pin: B8
+    name: unconnected-(J1-SBU2-PadB8)
+    net: unconnected-(J1-SBU2-PadB8)
+    description: No named connection in PCB
+    side: front
+    x: 56.435
+    y: 42.25
+  - reference: J1
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 61.18
+    y: 44.82
+  - reference: J1
+    pin: S2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 61.18
+    y: 36.18
+  - reference: J1
+    pin: S3
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 57.0
+    y: 44.82
+  - reference: J1
+    pin: S4
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 57.0
+    y: 36.18
+# END generated CAD

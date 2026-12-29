@@ -6,7 +6,7 @@
 Compare boards that combine several ambient measurements such as pressure, humidity, temperature and gas response.
 
 <!-- square:start -->
-[14 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/sensor/environmental/multi_parameter/README.md) · [AI notes](README_AI.md)
+[16 boards in this branch](README.md) · [Navigation](../../navigation/board_pattern/sensor/environmental/multi_parameter/README.md) · [AI notes](README_AI.md)
 
 [<img src="pattern.svg" width="390" alt="Multi-parameter environment observed module frequencies">](pattern.svg) [<img src="../oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/oomp_normalized/presentation/module_square.svg" width="390" alt="d42e21 board example">](example/example_0013/README.md)
 
@@ -14,18 +14,18 @@ Compare boards that combine several ambient measurements such as pressure, humid
 
 ## What the boards share
 
-Most frequent functions across 14 examples at this level. Each board counts once per function. These counts describe the saved designs.
+Most frequent functions across 16 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
 | Function | Boards | Share |
 |---|---:|---:|
-| [Connector](../../navigation/functional_block/connector/README.md) | 14 | 100% |
-| [Sensor](../../navigation/functional_block/sensor/README.md) | 14 | 100% |
-| [Communication](../../navigation/functional_block/communication/README.md) | 12 | 86% |
-| [Configuration](../../navigation/functional_block/configuration/README.md) | 8 | 57% |
-| [Indicator](../../navigation/functional_block/indicator/README.md) | 8 | 57% |
-| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 7 | 50% |
+| [Connector](../../navigation/functional_block/connector/README.md) | 16 | 100% |
+| [Sensor](../../navigation/functional_block/sensor/README.md) | 16 | 100% |
+| [Communication](../../navigation/functional_block/communication/README.md) | 12 | 75% |
+| [Power circuits](../../navigation/functional_block/power_supply/README.md) | 9 | 56% |
+| [Configuration](../../navigation/functional_block/configuration/README.md) | 8 | 50% |
+| [Indicator](../../navigation/functional_block/indicator/README.md) | 8 | 50% |
 
-## [Examples · 14](example/README.md)
+## [Examples · 16](example/README.md)
 
 - [example_0001](example/example_0001/README.md) · sparkfun esp32 environment sensor shield · 0322ac
 - [example_0002](example/example_0002/README.md) · Adafruit BME680 Original · 11c933

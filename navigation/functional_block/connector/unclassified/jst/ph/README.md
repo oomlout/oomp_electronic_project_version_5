@@ -5,9 +5,9 @@
 
 ## Matching connectors
 
-6 connector references on 6 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
+7 connector references on 7 boards. [Classification guide](../../../../../../boards/functional_blocks/connectors/README.md)
 
 | Group | Boards | Connectors |
 |---|---:|---:|
-| [2 mm](2_mm/README.md) | 6 | 6 |
+| [2 mm](2_mm/README.md) | 7 | 7 |
 <!-- block-examples:end -->

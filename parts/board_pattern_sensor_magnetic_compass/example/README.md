@@ -11,4 +11,5 @@
 | [example_0004](example_0004/README.md) | LSM303 breakout board · 94bd53 | sparkfun | complete |
 | [example_0005](example_0005/README.md) | Adafruit LSM303 DLHC · a36d49 | adafruit | complete |
 | [example_0006](example_0006/README.md) | Adafruit LSM303 AGR · f567c0 | adafruit | complete |
+| [example_0007](example_0007/README.md) | PiicoDev MMC5603 · 60647e | core | proposed |
 <!-- pattern-examples:end -->

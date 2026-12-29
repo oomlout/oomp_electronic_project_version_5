@@ -1,0 +1,177 @@
+title: reCamera S101 OV5647 v1.1
+family: camera_interface
+pattern:
+- board_pattern
+- interface
+- camera
+note: J2 connects a separate camera module. Two regulators and a switched 1.8 V rail supply it. J1 also brings out microphone
+  input and audio output.
+check: OV5647 identifies the intended use. The CAD shows the camera connector. Check the fitted module and lens separately.
+nodes:
+- - connector/board_to_board
+  - Host interface
+  - J1
+  - Carries camera lanes and I2C with power and audio
+- - connector/camera
+  - Camera interface
+  - J2 R6 R11 R7 R8 C7 C8 C9 C15 C16 C17
+  - Two differential data pairs and a clock pair with control pull-ups
+- - power_supply/linear_regulator/2_8_volt/sgm2036
+  - Camera 2.8 V
+  - U1 C5 C6 C11 R5 C27
+  - U1 feeds CAM_2V8 from 3V3
+- - power_supply/linear_regulator/1_5_volt/sgm2036
+  - Camera 1.5 V
+  - U2 C12 C13 C14 R10 C28
+  - U2 feeds CAM_1V5 from 3V3
+- - power_supply/load_switch
+  - Camera 1.8 V
+  - Q3 Q2 R22 R23 R25 C26
+  - Q2 drives Q3 from CAM_EN
+- - clock/oscillator
+  - Camera clock
+  - X1 R9 R18 C10
+  - X1 drives the J2 clock input via R18
+- - audio/microphone
+  - Microphone
+  - MIC1 R1 R2 R3 R4 C1 C2 C3 C4
+  - Bias from CAM_2V8 and AC coupling through C4
+- - audio/amplifier
+  - Speaker output
+  - U3 C18 C19 C20 C21 C22 C23 C24 C25 R12 R13 R14 R15 R16 R17 J3
+  - NS4150B provides differential speaker drive
+- - lighting/led/white
+  - White illumination
+  - Q1 R19 R21 D1 D2 D3 D4 R20 R24 R27 R30
+  - Four white branches switched by WH_PWM
+- - indicator/status
+  - Status lights
+  - D5 R34 D6 R29 Q4 R26 R28 D7 R33 Q5 R31 R32
+  - Green VIN monitor and two switched LED channels
+- - test/contact
+  - Test points
+  - TP1 TP2 TP3 TP4 TP5 TP6 TP7 TP8
+  - Supply and speaker measurements
+- - connector/contact
+  - Isolated contacts
+  - M1 M2
+  - Plated contacts with no assigned signal
+edges:
+- - 0
+  - 1
+  - Camera
+  - CAM_RX0_0N
+  - CAM_RX0_0P
+  - CAM_RX0_1N
+  - CAM_RX0_1P
+  - CAM_RX0_CLKN
+  - CAM_RX0_CLKP
+  - CAM_I2C2_SCL
+  - CAM_I2C2_SDA
+- - 0
+  - 2
+  - Input
+  - 3V3
+  - CAM_EN
+- - 0
+  - 3
+  - Input
+  - 3V3
+  - CAM_EN
+- - 0
+  - 4
+  - Switch
+  - 1V8
+  - CAM_EN
+- - 2
+  - 1
+  - Supply
+  - CAM_2V8
+- - 3
+  - 1
+  - Supply
+  - CAM_1V5
+- - 4
+  - 1
+  - Supply
+  - CAM_1V8
+- - 5
+  - 1
+  - Clock
+  - /24MHz
+- - 0
+  - 6
+  - Audio
+  - AUD_MIC
+- - 0
+  - 7
+  - Audio
+  - AUD_AOUTR
+- - 0
+  - 8
+  - PWM
+  - WH_PWM
+- - 0
+  - 9
+  - LED
+  - IR_PWM
+  - GPIO15/IR_CUT
+- - 1
+  - 10
+  - Probe
+  - CAM_2V8
+  - CAM_1V5
+  - CAM_1V8
+nested:
+  B2:
+  - module: i2c_pullups
+    label: Bus pull-ups
+    refs:
+    - R6
+    - R11
+    note: 4.7 kΩ to CAM_1V8.
+  - module: bypass
+    label: Local bypass
+    refs:
+    - C7
+    - C8
+    - C9
+    - C15
+    - C16
+    - C17
+    note: Three camera rails at J2.
+  B8:
+  - module: speaker_output
+    label: Differential output
+    refs:
+    - R16
+    - R17
+    - C24
+    - C25
+    - J3
+    note: Zero-ohm links and 1 nF shunts.
+  B10:
+  - module: indicator_led_series
+    label: Green
+    refs:
+    - D5
+    - R34
+    note: VIN supply indicator.
+  - module: switched_indicator
+    label: Red
+    refs:
+    - D6
+    - R29
+    - Q4
+    - R26
+    - R28
+    note: GPIO15 switch.
+  - module: switched_indicator
+    label: Blue
+    refs:
+    - D7
+    - R33
+    - Q5
+    - R31
+    - R32
+    note: IR_PWM switch.

@@ -5,7 +5,7 @@
 
 [Part record](../../../../../parts/functional_block_memory_flash_spi/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-## [Examples · 7](../../../../../parts/functional_block_memory_flash_spi/example/README.md)
+## [Examples · 8](../../../../../parts/functional_block_memory_flash_spi/example/README.md)
 
 - [example_0001](../../../../../parts/functional_block_memory_flash_spi/example/example_0001/README.md) · Adafruit Feather STM32 F405 Express · B32
 - [example_0002](../../../../../parts/functional_block_memory_flash_spi/example/example_0002/README.md) · Adafruit EZ SFX with Amp · B27

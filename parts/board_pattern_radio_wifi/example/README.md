@@ -13,4 +13,5 @@
 | [example_0006](example_0006/README.md) | Adafruit CC3000 Breakout · 7179e5 | adafruit | complete |
 | [example_0007](example_0007/README.md) | Adafruit Air Lift Shield · c14ced | adafruit | complete |
 | [example_0008](example_0008/README.md) | CC3000 Wi Fi Shield · d93c28 | sparkfun | complete |
+| [example_0011](example_0011/README.md) | RedFly-Shield_v11 · db3c16 | watterott | proposed |
 <!-- pattern-examples:end -->

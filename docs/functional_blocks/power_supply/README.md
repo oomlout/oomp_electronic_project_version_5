@@ -4,7 +4,7 @@
 
 Choose a board name for its component table or a block number for the interactive square.
 
-[Boost](#boost) · [Buck](#buck) · [Bulk](#bulk) · [Bulk capacitor](#bulk-capacitor) · [Bypass](#bypass) · [Charge pump](#charge-pump) · [Current monitor](#current-monitor) · [Dc dc](#dc-dc) · [Diode](#diode) · [Diode or](#diode-or) · [Discharge](#discharge) · [Display bias](#display-bias) · [Enable](#enable) · [Energy harvester](#energy-harvester) · [Feedback](#feedback) · [Ferrite](#ferrite) · [Filter](#filter) · [Flying capacitor](#flying-capacitor) · [Hot swap](#hot-swap) · [Ideal diode](#ideal-diode) · [Inductor](#inductor) · [Input](#input) · [Input switch](#input-switch) · [Isolated converter](#isolated-converter) · [Linear regulator](#linear-regulator) · [Load switch](#load-switch) · [Mosfet](#mosfet) · [Net tie](#net-tie) · [Poe](#poe) · [Polarity](#polarity) · [Rail isolation](#rail-isolation) · [Rail selector](#rail-selector) · [Rc filter](#rc-filter) · [Reverse polarity](#reverse-polarity) · [Series resistor](#series-resistor) · [Shutdown](#shutdown) · [Slew control](#slew-control) · [Source selection](#source-selection) · [Supervisor](#supervisor) · [Switch](#switch) · [Switch latch](#switch-latch) · [Switching converter](#switching-converter) · [Undervoltage](#undervoltage) · [Voltage divider](#voltage-divider) · [Voltage sense](#voltage-sense)
+[Boost](#boost) · [Buck](#buck) · [Bulk](#bulk) · [Bulk capacitor](#bulk-capacitor) · [Bypass](#bypass) · [Charge pump](#charge-pump) · [Converter](#converter) · [Current monitor](#current-monitor) · [Dc dc](#dc-dc) · [Diode](#diode) · [Diode or](#diode-or) · [Discharge](#discharge) · [Display bias](#display-bias) · [Distribution](#distribution) · [Enable](#enable) · [Energy harvester](#energy-harvester) · [Feedback](#feedback) · [Ferrite](#ferrite) · [Filter](#filter) · [Flying capacitor](#flying-capacitor) · [Hot swap](#hot-swap) · [Ideal diode](#ideal-diode) · [Inductor](#inductor) · [Input](#input) · [Input switch](#input-switch) · [Isolated converter](#isolated-converter) · [Linear regulator](#linear-regulator) · [Load switch](#load-switch) · [Mosfet](#mosfet) · [Net tie](#net-tie) · [Poe](#poe) · [Polarity](#polarity) · [Protection](#protection) · [Rail isolation](#rail-isolation) · [Rail selector](#rail-selector) · [Rc filter](#rc-filter) · [Regulator](#regulator) · [Reverse polarity](#reverse-polarity) · [Selection](#selection) · [Series resistor](#series-resistor) · [Shutdown](#shutdown) · [Slew control](#slew-control) · [Source selection](#source-selection) · [Supervisor](#supervisor) · [Switch](#switch) · [Switch latch](#switch-latch) · [Switching converter](#switching-converter) · [Undervoltage](#undervoltage) · [Usb pd](#usb-pd) · [Voltage divider](#voltage-divider) · [Voltage sense](#voltage-sense)
 
 ## Boost
 
@@ -37,13 +37,19 @@ Choose a board name for its component table or a block number for the interactiv
 - [Bypass · 1 of 4](bypass-1.md) · 289 boards
 - [Bypass · 2 of 4](bypass-2.md) · 271 boards
 - [Bypass · 3 of 4](bypass-3.md) · 307 boards
-- [Bypass · 4 of 4](bypass-4.md) · 88 boards
+- [Bypass · 4 of 4](bypass-4.md) · 89 boards
 
 ## Charge pump
 
 [functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../../navigation/functional_block/power_supply/charge_pump/README.md)
 
 - [Charge pump](charge_pump-1.md) · 25 boards
+
+## Converter
+
+[functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [converter](../../../navigation/functional_block/power_supply/converter/README.md)
+
+- [Converter](converter-1.md) · 2 boards
 
 ## Current monitor
 
@@ -80,6 +86,12 @@ Choose a board name for its component table or a block number for the interactiv
 [functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [display_bias](../../../navigation/functional_block/power_supply/display_bias/README.md)
 
 - [Display bias](display_bias-1.md) · 14 boards
+
+## Distribution
+
+[functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [distribution](../../../navigation/functional_block/power_supply/distribution/README.md)
+
+- [Distribution](distribution-1.md) · 1 boards
 
 ## Enable
 
@@ -145,7 +157,7 @@ Choose a board name for its component table or a block number for the interactiv
 
 [functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [input_switch](../../../navigation/functional_block/power_supply/input_switch/README.md)
 
-- [Input switch](input_switch-1.md) · 35 boards
+- [Input switch](input_switch-1.md) · 36 boards
 
 ## Isolated converter
 
@@ -157,14 +169,14 @@ Choose a board name for its component table or a block number for the interactiv
 
 [functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../../navigation/functional_block/power_supply/linear_regulator/README.md)
 
-- [Linear regulator · 1 of 2](linear_regulator-1.md) · 588 boards
-- [Linear regulator · 2 of 2](linear_regulator-2.md) · 135 boards
+- [Linear regulator · 1 of 2](linear_regulator-1.md) · 589 boards
+- [Linear regulator · 2 of 2](linear_regulator-2.md) · 147 boards
 
 ## Load switch
 
 [functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [load_switch](../../../navigation/functional_block/power_supply/load_switch/README.md)
 
-- [Load switch](load_switch-1.md) · 28 boards
+- [Load switch](load_switch-1.md) · 32 boards
 
 ## Mosfet
 
@@ -182,13 +194,19 @@ Choose a board name for its component table or a block number for the interactiv
 
 [functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [poe](../../../navigation/functional_block/power_supply/poe/README.md)
 
-- [Poe](poe-1.md) · 4 boards
+- [Poe](poe-1.md) · 5 boards
 
 ## Polarity
 
 [functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [polarity](../../../navigation/functional_block/power_supply/polarity/README.md)
 
 - [Polarity](polarity-1.md) · 4 boards
+
+## Protection
+
+[functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [protection](../../../navigation/functional_block/power_supply/protection/README.md)
+
+- [Protection](protection-1.md) · 1 boards
 
 ## Rail isolation
 
@@ -208,11 +226,23 @@ Choose a board name for its component table or a block number for the interactiv
 
 - [Rc filter](rc_filter-1.md) · 7 boards
 
+## Regulator
+
+[functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [regulator](../../../navigation/functional_block/power_supply/regulator/README.md)
+
+- [Regulator](regulator-1.md) · 6 boards
+
 ## Reverse polarity
 
 [functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [reverse_polarity](../../../navigation/functional_block/power_supply/reverse_polarity/README.md)
 
 - [Reverse polarity](reverse_polarity-1.md) · 4 boards
+
+## Selection
+
+[functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [selection](../../../navigation/functional_block/power_supply/selection/README.md)
+
+- [Selection](selection-1.md) · 1 boards
 
 ## Series resistor
 
@@ -260,13 +290,19 @@ Choose a board name for its component table or a block number for the interactiv
 
 [functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../../navigation/functional_block/power_supply/switching_converter/README.md)
 
-- [Switching converter](switching_converter-1.md) · 119 boards
+- [Switching converter](switching_converter-1.md) · 121 boards
 
 ## Undervoltage
 
 [functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [undervoltage](../../../navigation/functional_block/power_supply/undervoltage/README.md)
 
 - [Undervoltage](undervoltage-1.md) · 1 boards
+
+## Usb pd
+
+[functional_block](../../../navigation/functional_block/README.md) / [power_supply](../../../navigation/functional_block/power_supply/README.md) / [usb_pd](../../../navigation/functional_block/power_supply/usb_pd/README.md)
+
+- [Usb pd](usb_pd-1.md) · 1 boards
 
 ## Voltage divider
 

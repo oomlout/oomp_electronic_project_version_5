@@ -1,0 +1,213 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: google
+taxonomy_5: mozc_devices
+project_github_user: google
+project_github_repository: mozc-devices
+project_github_url: https://github.com/google/mozc-devices
+project_git_url: https://github.com/google/mozc-devices.git
+project_git_ref: 1e93c1bc9940063c4c4f65b5f211232dd4895f1b
+project_sparse_checkout: true
+project_version: current
+project_file_folder: mozc-dial/board/sensors
+project_file_basename: sensors
+project_file_path: mozc-dial/board/sensors/sensors
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sensors
+taxonomy_7: current
+project_board: sensors
+project_board_name: sensors
+project_board_url: https://github.com/google/mozc-devices/blob/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-dial/board/sensors/sensors.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - fp-lib-table
+  - sym-lib-table
+  - shared/mozc-dial/board/Library.pretty/Registor.kicad_mod
+  - shared/mozc-dial/board/Library.pretty/SW_SMD_PUSH.kicad_mod
+  - shared/mozc-dial/board/Library.pretty/USBC_24P.kicad_mod
+  - shared/mozc-dial/board/Library.pretty/rpr220.kicad_mod
+  - shared/mozc-dial/board/Library.kicad_sym
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  - upstream/3-README.md
+  - upstream/4-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: e4c0ca77cfe0
+  linked_cad: true
+  batch: 9
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e340a0cbe63fb27e3bf0a5aa416af4cb1a546d48a11112918a706b41c7c820d0
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e8fcbb35d7eb9ab0ffbed44d24bc2562ff21529c3fe901b54a0ae389f5bb115e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U2
+    value: '~'
+    footprint: Gboard:RPR220
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: '~'
+    footprint: Gboard:RPR220
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: '~'
+    footprint: Gboard:RPR220
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: R
+    footprint: Gboard:Registor
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: R
+    footprint: Gboard:Registor
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: R
+    footprint: Gboard:Registor
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: R
+    footprint: Gboard:Registor
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: R
+    footprint: Gboard:Registor
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: R
+    footprint: Gboard:Registor
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x05_Pin
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  status: ready
+  width: 40.0
+  height: 15.0
+  thickness: 1.6
+  origin:
+  - 40.0
+  - 27.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 40.0
+      - 0.0
+    - - 40.0
+      - 15.0
+    - - 0.0
+      - 15.0
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: REF1
+    role: mounting
+    x: 36.0
+    y: 4.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REF2
+    role: mounting
+    x: 4.0
+    y: 4.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 15.118
+    y: 2.21
+  - reference: J1
+    pin: '2'
+    name: /S1
+    net: /S1
+    description: PCB net, function unverified
+    side: back
+    x: 15.118
+    y: 4.75
+  - reference: J1
+    pin: '3'
+    name: /S2
+    net: /S2
+    description: PCB net, function unverified
+    side: back
+    x: 15.118
+    y: 7.29
+  - reference: J1
+    pin: '4'
+    name: /S3
+    net: /S3
+    description: PCB net, function unverified
+    side: back
+    x: 15.118
+    y: 9.83
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 15.118
+    y: 12.37
+# END generated CAD

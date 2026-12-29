@@ -1,0 +1,215 @@
+title: IR Toy 3 REV3
+family: interface_infrared
+pattern:
+- board_pattern
+- interface
+- infrared
+note: Four infrared receivers return separate signals. IO4 drives the transmitter through U5 and Q3.
+check: Check connector orientation, voltage levels and fitted options before reuse.
+nodes:
+- - connector/header/gpio
+  - Host interface
+  - - J1
+    - J2
+  - Ten positions carry supply, return and signal connections. Read the individual net labels for pin functions.
+- - indicator/status/power
+  - VOUT indicator
+  - - D1
+    - R10
+  - R10 limits current through D1.
+- - sensor/optical/infrared
+  - OS1200MW-A1
+  - - U1
+    - R8
+    - C4
+    - R9
+  - Receiver output on IO1 with local supply filtering and output bias.
+- - sensor/optical/infrared
+  - IRM-3638J7
+  - - U2
+    - R1
+    - C1
+    - R2
+  - Receiver output on IO3 with local supply filtering and output bias.
+- - sensor/optical/infrared
+  - IRM-3638T
+  - - U3
+    - R4
+    - C2
+    - R5
+  - Receiver output on IO5 with local supply filtering and output bias.
+- - sensor/optical/infrared
+  - CHQ0038L-56kHz
+  - - U4
+    - R7
+    - C5
+    - R12
+  - Receiver output on IO7 with local supply filtering and output bias.
+- - communication/infrared/transmitter
+  - IR transmitter
+  - - Q3
+    - D3
+    - D4
+    - U5
+    - R3
+    - D9
+    - D10
+    - J3
+    - R6
+    - R11
+    - R13
+    - C3
+    - C6
+    - C7
+    - C8
+  - Q3 drives D3 and D4 in series. The links on J3 select the emitter return resistance.
+nested:
+  B3:
+  - module: filter
+    label: Receiver supply filter
+    refs:
+    - R8
+    - C4
+    note: Receiver supply filter. Confirm fitted options against the board.
+  B4:
+  - module: filter
+    label: Receiver supply filter
+    refs:
+    - R1
+    - C1
+    note: Receiver supply filter. Confirm fitted options against the board.
+  B5:
+  - module: filter
+    label: Receiver supply filter
+    refs:
+    - R4
+    - C2
+    note: Receiver supply filter. Confirm fitted options against the board.
+  B6:
+  - module: filter
+    label: Receiver supply filter
+    refs:
+    - R7
+    - C5
+    note: Receiver supply filter. Confirm fitted options against the board.
+  B7:
+  - module: selection
+    label: Emitter resistance options
+    refs:
+    - J3
+    - R6
+    - R11
+    - R13
+    note: Emitter resistance options. Confirm fitted options against the board.
+  - module: buffer
+    label: Drive and bias
+    refs:
+    - U5
+    - R3
+    - D9
+    - D10
+    note: Drive and bias. Confirm fitted options against the board.
+  - module: emitter
+    label: Series IR LEDs
+    refs:
+    - D3
+    - D4
+    note: Series IR LEDs. Confirm fitted options against the board.
+  - module: supply
+    label: Shared VOUT bypass
+    refs:
+    - C3
+    - C6
+    - C7
+    - C8
+    note: Shared VOUT bypass. Confirm fitted options against the board.
+edges:
+- - 0
+  - 1
+  - VOUT
+  - VOUT
+- - 0
+  - 2
+  - Shared nets
+  - IO1
+  - VOUT
+- - 1
+  - 2
+  - VOUT
+  - VOUT
+- - 0
+  - 3
+  - Shared nets
+  - IO3
+  - VOUT
+- - 1
+  - 3
+  - VOUT
+  - VOUT
+- - 2
+  - 3
+  - VOUT
+  - VOUT
+- - 0
+  - 4
+  - Shared nets
+  - IO5
+  - VOUT
+- - 1
+  - 4
+  - VOUT
+  - VOUT
+- - 2
+  - 4
+  - VOUT
+  - VOUT
+- - 3
+  - 4
+  - VOUT
+  - VOUT
+- - 0
+  - 5
+  - Shared nets
+  - IO7
+  - VOUT
+- - 1
+  - 5
+  - VOUT
+  - VOUT
+- - 2
+  - 5
+  - VOUT
+  - VOUT
+- - 3
+  - 5
+  - VOUT
+  - VOUT
+- - 4
+  - 5
+  - VOUT
+  - VOUT
+- - 0
+  - 6
+  - Shared nets
+  - IO4
+  - VOUT
+- - 1
+  - 6
+  - VOUT
+  - VOUT
+- - 2
+  - 6
+  - VOUT
+  - VOUT
+- - 3
+  - 6
+  - VOUT
+  - VOUT
+- - 4
+  - 6
+  - VOUT
+  - VOUT
+- - 5
+  - 6
+  - VOUT
+  - VOUT

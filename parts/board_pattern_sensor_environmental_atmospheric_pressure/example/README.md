@@ -36,4 +36,5 @@
 | [example_0029](example_0029/README.md) | Adafruit SPA06 003 Temperature + Pressure Sensor · fa909c | adafruit | partial |
 | [example_0030](example_0030/README.md) | SparkFun Micro BMP384 · fc6419 | sparkfun | complete |
 | [example_0031](example_0031/README.md) | Adafruit LPS28 Pressure Sensor · fe1d7b | adafruit | complete |
+| [example_0033](example_0033/README.md) | BMP280-Breakout_v10 · 8d51b3 | watterott | proposed |
 <!-- pattern-examples:end -->

@@ -5,7 +5,7 @@
 
 Stores charge near an IC supply pin. Proximity suggests an association but cannot prove design intent.
 
-Open an example to see why the board appears here. 926 boards, one example per board.
+Open an example to see why the board appears here. 951 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -17,6 +17,7 @@ Open an example to see why the board appears here. 926 boards, one example per b
 | [example_0528](example_0528/README.md) | [9dof block · 929288](example_0528/README.md) | C3, C4 |
 | [example_0066](example_0066/README.md) | [ACS712 30A · 12c54e](example_0066/README.md) | C2 |
 | [example_0836](example_0836/README.md) | [ACS723 Low Current Sensor · e9043f](example_0836/README.md) | C3, C4 |
+| [example_0940](example_0940/README.md) | [ACS72X-Breakout_v10 · 4d8c83](example_0940/README.md) | C1 |
 | [example_0216](example_0216/README.md) | [Adafrruit Bluefruit LE USB Friend CP2102 N · 3b9910](example_0216/README.md) | C1 |
 | [example_0562](example_0562/README.md) | [Adafrruit PCF8523 QT · 9af218](example_0562/README.md) | C1, C4, C5 |
 | [example_0648](example_0648/README.md) | [Adafruit 0.54 Alphanumeric · b0362f](example_0648/README.md) | C1 |
@@ -401,6 +402,7 @@ Open an example to see why the board appears here. 926 boards, one example per b
 | [example_0334](example_0334/README.md) | [ATmega32u4 Breakout · 5aeb51](example_0334/README.md) | C6, C7 |
 | [example_0208](example_0208/README.md) | [Audio Player Breakout MY1690X-16S · 382cdb](example_0208/README.md) | C6, C9 |
 | [example_0873](example_0873/README.md) | [Audio Sound Breakout · f4a3ff](example_0873/README.md) | C1 |
+| [example_0931](example_0931/README.md) | [AudioAmpUNIT · 4a17f9](example_0931/README.md) | C1, C2 |
 | [example_0370](example_0370/README.md) | [AVR Pocket Programmer · 65e460](example_0370/README.md) | C1 |
 | [example_0426](example_0426/README.md) | [Bare Bones Arduino · 753580](example_0426/README.md) | C1 |
 | [example_0923](example_0923/README.md) | [Base Block · ff5855](example_0923/README.md) | C1 |
@@ -410,10 +412,14 @@ Open an example to see why the board appears here. 926 boards, one example per b
 | [example_0806](example_0806/README.md) | [Black Board · e175ef](example_0806/README.md) | C2, C18 |
 | [example_0575](example_0575/README.md) | [Black Board Artemis · 9ea8de](example_0575/README.md) | C18 |
 | [example_0273](example_0273/README.md) | [Black Board Artemis ATP · 4be990](example_0273/README.md) | C18 |
+| [example_0941](example_0941/README.md) | [BME280-Breakout_v10 · 543deb](example_0941/README.md) | C1, C2 |
+| [example_0946](example_0946/README.md) | [BME680-Breakout_v10 · 8cf6b9](example_0946/README.md) | C1, C2 |
 | [example_0463](example_0463/README.md) | [BMP085 Breakout · 7e9199](example_0463/README.md) | C1, C2 |
+| [example_0947](example_0947/README.md) | [BMP280-Breakout_v10 · 8d51b3](example_0947/README.md) | C3, C4 |
 | [example_0197](example_0197/README.md) | [Bus Piratea · 347e59](example_0197/README.md) | C1, C2, C6 |
 | [example_0594](example_0594/README.md) | [buspirate5_hardware · a452a8](example_0594/README.md) | C107, C117, C103, C104, C121, C301, C302 … |
 | [example_0627](example_0627/README.md) | [buspirate5_hardware · ac0d97](example_0627/README.md) | C107, C117, C103, C104, C121, C301, C302 … |
+| [example_0945](example_0945/README.md) | [CANdiy-FD-Shield_v11 · 809c12](example_0945/README.md) | C3, C4, C1, C2 |
 | [example_0139](example_0139/README.md) | [CAP1203 · 25b6d0](example_0139/README.md) | C1, C2 |
 | [example_0283](example_0283/README.md) | [Capacitive Soil Moisture Sensor CY8CMBR3102 · 4dc7a7](example_0283/README.md) | C1 |
 | [example_0851](example_0851/README.md) | [Capacitive Soil Sensor · ef5a9d](example_0851/README.md) | C3, C8 |
@@ -421,7 +427,9 @@ Open an example to see why the board appears here. 926 boards, one example per b
 | [example_0147](example_0147/README.md) | [CCS811 Breakout · 27af3f](example_0147/README.md) | C1 |
 | [example_0095](example_0095/README.md) | [ch552 3key keyboard · 1846ab](example_0095/README.md) | C1 |
 | [example_0224](example_0224/README.md) | [ch55x Reboot Tool · 3cfcf5](example_0224/README.md) | C1 |
+| [example_0948](example_0948/README.md) | [CO2-Ampel-Pro_v12 · b15559](example_0948/README.md) | C2, C3, C4, C18, C23, C24, C25 … |
 | [example_0474](example_0474/README.md) | [Console Block · 82a277](example_0474/README.md) | C1, C2 |
+| [example_0950](example_0950/README.md) | [CP2102N-Breakout_v10 · dc450d](example_0950/README.md) | C4, C5 |
 | [example_0344](example_0344/README.md) | [cryptocape · 5ced6c](example_0344/README.md) | C10, C14, C13, C2, C5, C1 |
 | [example_0448](example_0448/README.md) | [cryptoshield · 7a87b0](example_0448/README.md) | C1, C10, C11, C4, C5, C9, C2 … |
 | [example_0080](example_0080/README.md) | [CSS811 CO2 TVOC Breakout · 14f250](example_0080/README.md) | C2 |
@@ -432,11 +440,13 @@ Open an example to see why the board appears here. 926 boards, one example per b
 | [example_0020](example_0020/README.md) | [DS1841 · 073f53](example_0020/README.md) | C1, C2 |
 | [example_0086](example_0086/README.md) | [Dual H Bridge Block · 168772](example_0086/README.md) | C2 |
 | [example_0906](example_0906/README.md) | [Dual Port Logging Shield · fb2b56](example_0906/README.md) | C13, C22, C11, C8, C20, C9 |
+| [example_0930](example_0930/README.md) | [Dual RS-232 adapter 1 REV0 · 280b17](example_0930/README.md) | C1, C7 |
 | [example_0284](example_0284/README.md) | [DVI · 4e1154](example_0284/README.md) | C1 |
 | [example_0345](example_0345/README.md) | [EL Sequencer · 5cf2a6](example_0345/README.md) | C4, C6 |
 | [example_0244](example_0244/README.md) | [electric imp breakout · 424502](example_0244/README.md) | C4 |
 | [example_0650](example_0650/README.md) | [Electric Imp imp002 Breakout · b0afee](example_0650/README.md) | C3 |
 | [example_0684](example_0684/README.md) | [electric imp shield · ba2ca5](example_0684/README.md) | C4 |
+| [example_0942](example_0942/README.md) | [ESP-WROOM02-Breakout_v10 · 550245](example_0942/README.md) | C4, C5 |
 | [example_0160](example_0160/README.md) | [ESP32 BLDC Motor Driver · 2ae693](example_0160/README.md) | C23, C1 |
 | [example_0411](example_0411/README.md) | [ESP32 GPS Motion Shield · 713a8d](example_0411/README.md) | C4, C5, C8 |
 | [example_0089](example_0089/README.md) | [ESP32 S2 Thing Plus · 16a614](example_0089/README.md) | C3 |
@@ -459,6 +469,7 @@ Open an example to see why the board appears here. 926 boards, one example per b
 | [example_0721](example_0721/README.md) | [gator UV · c5865a](example_0721/README.md) | C4 |
 | [example_0294](example_0294/README.md) | [Geiger Counter · 510018](example_0294/README.md) | C10 |
 | [example_0248](example_0248/README.md) | [GNSS Flex Breakout · 440156](example_0248/README.md) | C13, C14 |
+| [example_0928](example_0928/README.md) | [goatgdo · 1e3066](example_0928/README.md) | C4 |
 | [example_0676](example_0676/README.md) | [GPS Shield · b7e900](example_0676/README.md) | C4 |
 | [example_0573](example_0573/README.md) | [Graphic LCD Backpack · 9e331d](example_0573/README.md) | C2 |
 | [example_0565](example_0565/README.md) | [H2 Oh No · 9c2947](example_0565/README.md) | C6 |
@@ -469,6 +480,7 @@ Open an example to see why the board appears here. 926 boards, one example per b
 | [example_0331](example_0331/README.md) | [Hall Effect Digital Output easyC · 5a36e3](example_0331/README.md) | C1, C2 |
 | [example_0124](example_0124/README.md) | [Hall Effect Digital Output qwiic · 206ba1](example_0124/README.md) | C1, C2 |
 | [example_0602](example_0602/README.md) | [Haptic Motor Driver DRV2605 L · a6bc7e](example_0602/README.md) | C1 |
+| [example_0951](example_0951/README.md) | [HDMI-Display_v11 · dce910](example_0951/README.md) | C1, C2, C3, C4, C5, C6, C11 … |
 | [example_0171](example_0171/README.md) | [HIH6130 Breakout · 2db3b8](example_0171/README.md) | C2 |
 | [example_0387](example_0387/README.md) | [HX711 Load Cell · 6af9ea](example_0387/README.md) | C5, C6 |
 | [example_0033](example_0033/README.md) | [HX711 Load Cell easyC · 0b3ba5](example_0033/README.md) | C7, C6 |
@@ -479,6 +491,7 @@ Open an example to see why the board appears here. 926 boards, one example per b
 | [example_0652](example_0652/README.md) | [ISD1932 Breakout · b15875](example_0652/README.md) | C1, C2, C3 |
 | [example_0820](example_0820/README.md) | [Itsy Bitsy 32u4 3 V · e43d58](example_0820/README.md) | C7 |
 | [example_0037](example_0037/README.md) | [Itsy Bitsy 32u4 5 V · 0bd6e5](example_0037/README.md) | C7 |
+| [example_0937](example_0937/README.md) | [KitTen · 18e808](example_0937/README.md) | C10 |
 | [example_0888](example_0888/README.md) | [L86-M33 GNSS · f7d9d3](example_0888/README.md) | C1 |
 | [example_0590](example_0590/README.md) | [L86-M33 GNSS easyC · a40f06](example_0590/README.md) | C3, C5, C2 |
 | [example_0282](example_0282/README.md) | [Li Po Charger Booster5 V1 A · 4dc58d](example_0282/README.md) | C10 |
@@ -501,6 +514,7 @@ Open an example to see why the board appears here. 926 boards, one example per b
 | [example_0571](example_0571/README.md) | [logic Blocks AND · 9d4c8a](example_0571/README.md) | C1 |
 | [example_0561](example_0561/README.md) | [logic Blocks NOT · 9aeeef](example_0561/README.md) | C1 |
 | [example_0831](example_0831/README.md) | [logic Blocks OR · e7b816](example_0831/README.md) | C1 |
+| [example_0939](example_0939/README.md) | [LoRa-Bee_v10 · 44a427](example_0939/README.md) | C1, C2 |
 | [example_0236](example_0236/README.md) | [LP55231 breakout · 40c0ec](example_0236/README.md) | C1 |
 | [example_0535](example_0535/README.md) | [LSM303 breakout board · 94bd53](example_0535/README.md) | C1 |
 | [example_0390](example_0390/README.md) | [LSM6 DS3 Breakout · 6b6528](example_0390/README.md) | C3, C4 |
@@ -515,6 +529,8 @@ Open an example to see why the board appears here. 926 boards, one example per b
 | [example_0708](example_0708/README.md) | [Metro M4 Express Air Lift · c2218f](example_0708/README.md) | C16 |
 | [example_0616](example_0616/README.md) | [Metro Mini · ab207e](example_0616/README.md) | C10 |
 | [example_0703](example_0703/README.md) | [Metro Mini 328 STEMMA QT · c07e74](example_0703/README.md) | C10, C6 |
+| [example_0943](example_0943/README.md) | [MI0283QT_v10 · 61900a](example_0943/README.md) | C5, C6, C7 |
+| [example_0944](example_0944/README.md) | [Mic-Breakout_v10 · 6abecb](example_0944/README.md) | C5 |
 | [example_0262](example_0262/README.md) | [Micro Mod Artemis Processor Board · 484015](example_0262/README.md) | C17, C18 |
 | [example_0885](example_0885/README.md) | [Micro Mod Asset Tracker · f72512](example_0885/README.md) | C52, C14, C15, C16, C24 |
 | [example_0529](example_0529/README.md) | [Micro Mod Environmental · 92a57e](example_0529/README.md) | C4, C2 |
@@ -530,6 +546,7 @@ Open an example to see why the board appears here. 926 boards, one example per b
 | [example_0323](example_0323/README.md) | [Micro Mod Weather Carrier · 58bfda](example_0323/README.md) | C6, C3, C4 |
 | [example_0743](example_0743/README.md) | [Micro SD Block · cc993e](example_0743/README.md) | C1 |
 | [example_0486](example_0486/README.md) | [micro SD Shield · 85d77b](example_0486/README.md) | C1 |
+| [example_0936](example_0936/README.md) | [mini-motor-controller · 8e0110](example_0936/README.md) | C5 |
 | [example_0060](example_0060/README.md) | [Minimal P4 · 12377b](example_0060/README.md) | C30, C31 |
 | [example_0198](example_0198/README.md) | [ML8511 Breakout · 34ad5f](example_0198/README.md) | C2 |
 | [example_0193](example_0193/README.md) | [MM Qwiic Carrier Double · 336e10](example_0193/README.md) | C3 |
@@ -594,11 +611,13 @@ Open an example to see why the board appears here. 926 boards, one example per b
 | [example_0014](example_0014/README.md) | [Photon IMU Shield · 04c8a8](example_0014/README.md) | C1, C2, C4 |
 | [example_0359](example_0359/README.md) | [Pi Block · 63581b](example_0359/README.md) | C7 |
 | [example_0739](example_0739/README.md) | [picodvi · caf987](example_0739/README.md) | C3, C5, C8 |
+| [example_0934](example_0934/README.md) | [PiicoDev MMC5603 · 60647e](example_0934/README.md) | C1, C2 |
 | [example_0041](example_0041/README.md) | [Pioneer Kit Shield · 0cf8dd](example_0041/README.md) | C2 |
 | [example_0381](example_0381/README.md) | [PIR Movement Sensor · 69b36d](example_0381/README.md) | C3 |
 | [example_0713](example_0713/README.md) | [PIR Movement Sensor easyC · c34e50](example_0713/README.md) | C3 |
 | [example_0092](example_0092/README.md) | [PIR Movement Sensor qwiic · 177d20](example_0092/README.md) | C3 |
 | [example_0459](example_0459/README.md) | [Pixie · 7d7007](example_0459/README.md) | C1 |
+| [example_0929](example_0929/README.md) | [PoE to USB-C PD adapter · 2579e6](example_0929/README.md) | C32, C45 |
 | [example_0487](example_0487/README.md) | [Pro Mini Candy · 8682bf](example_0487/README.md) | C10, C3 |
 | [example_0903](example_0903/README.md) | [pt1 · fad230](example_0903/README.md) | C10, C6 |
 | [example_0117](example_0117/README.md) | [Purpletooth Jamboree · 1ea811](example_0117/README.md) | C17 |
@@ -634,6 +653,8 @@ Open an example to see why the board appears here. 926 boards, one example per b
 | [example_0438](example_0438/README.md) | [Qwiic Twist · 787475](example_0438/README.md) | C2 |
 | [example_0324](example_0324/README.md) | [Qwiic UV Sensor VEML6075 · 58e346](example_0324/README.md) | C4 |
 | [example_0131](example_0131/README.md) | [Raspberry Pi Pico 2040 · 231741](example_0131/README.md) | C1, C2, C3, C15 |
+| [example_0927](example_0927/README.md) | [reCamera S101 OV5647 v1.1 · 0151a1](example_0927/README.md) | C20, C21, C22 |
+| [example_0933](example_0933/README.md) | [reCamera S401 GC2053 · 5abe94](example_0933/README.md) | C20, C21, C22 |
 | [example_0151](example_0151/README.md) | [Red Board · 28b546](example_0151/README.md) | C2 |
 | [example_0850](example_0850/README.md) | [Red Board · ef4e7d](example_0850/README.md) | C2, C12 |
 | [example_0422](example_0422/README.md) | [Red Board Artemis · 738ab1](example_0422/README.md) | C18 |
@@ -646,16 +667,19 @@ Open an example to see why the board appears here. 926 boards, one example per b
 | [example_0298](example_0298/README.md) | [Red Bot Accelerometer · 517830](example_0298/README.md) | C1 |
 | [example_0890](example_0890/README.md) | [Red Five · f86e88](example_0890/README.md) | C27, C29 |
 | [example_0608](example_0608/README.md) | [Red VThing Plus · a80b4f](example_0608/README.md) | C30, C7 |
+| [example_0949](example_0949/README.md) | [RedFly-Shield_v11 · db3c16](example_0949/README.md) | C5 |
 | [example_0661](example_0661/README.md) | [Reference Station · b441a6](example_0661/README.md) | C21, C32, C24, C26, C3 |
 | [example_0250](example_0250/README.md) | [RFID USB Reader · 449334](example_0250/README.md) | C6 |
 | [example_0858](example_0858/README.md) | [RG Medium Matrix · f1478a](example_0858/README.md) | C6 |
 | [example_0072](example_0072/README.md) | [Rotary Encoder easyC · 13f1cb](example_0072/README.md) | C4 |
 | [example_0596](example_0596/README.md) | [RP2040 Mikro BUS · a476ca](example_0596/README.md) | C17, C18, C20, C21, C22, C23, C27 … |
 | [example_0149](example_0149/README.md) | [RP2040 Thing Plus · 27c9b5](example_0149/README.md) | C17, C18, C20, C22, C23, C27, C3 … |
+| [example_0938](example_0938/README.md) | [RPi-Display_Bplus_v10 · 1c2138](example_0938/README.md) | C8 |
 | [example_0309](example_0309/README.md) | [RS485 Breakout · 542366](example_0309/README.md) | C3 |
 | [example_0012](example_0012/README.md) | [RTC Module · 041ec4](example_0012/README.md) | C4 |
 | [example_0537](example_0537/README.md) | [SAMD21 Pro RF · 94df72](example_0537/README.md) | C10 |
 | [example_0834](example_0834/README.md) | [Satellite Transceiver Breakout Swarm M138 · e8a91b](example_0834/README.md) | C1 |
+| [example_0932](example_0932/README.md) | [sensor2 · 4bedd3](example_0932/README.md) | C1 |
 | [example_0785](example_0785/README.md) | [Serial Basic CH340G · dac161](example_0785/README.md) | C3 |
 | [example_0085](example_0085/README.md) | [Serial LCD Backpack · 16803c](example_0085/README.md) | C1 |
 | [example_0091](example_0091/README.md) | [Servo Bonnet · 171381](example_0091/README.md) | C1 |
@@ -897,6 +921,7 @@ Open an example to see why the board appears here. 926 boards, one example per b
 | [example_0150](example_0150/README.md) | [SPI FRAM 2 and 4 Mbit · 287d72](example_0150/README.md) | C1 |
 | [example_0578](example_0578/README.md) | [SPW2430 Silicon Mic · 9f7f76](example_0578/README.md) | C2 |
 | [example_0116](example_0116/README.md) | [Stereo Audio Codec Breakout WM8960 · 1e04fb](example_0116/README.md) | C10 |
+| [example_0935](example_0935/README.md) | [stm32_board · 7ba59d](example_0935/README.md) | C10, C3, C4, C5, C6, C7, C8 … |
 | [example_0757](example_0757/README.md) | [STM32F103 Bluepill · d245e1](example_0757/README.md) | C1, C2, C3, C4 |
 | [example_0861](example_0861/README.md) | [Tapestry · f1cf7e](example_0861/README.md) | C14, C18, C19, C43, C44, C45 |
 | [example_0886](example_0886/README.md) | [THAT 1206 Breakout · f73558](example_0886/README.md) | C5 |

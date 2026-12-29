@@ -12,6 +12,7 @@
 ## More specific functions
 
 - [Max232](max232/README.md)
+- [Max3232](max3232/README.md)
 - [Max3243](max3243/README.md)
 - [Transceiver](transceiver/README.md)
 - [Transistor pair](transistor_pair/README.md)

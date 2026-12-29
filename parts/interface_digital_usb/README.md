@@ -5,9 +5,9 @@
 
 Look for a differential data pair. A USB-shaped power input alone does not establish a data connection.
 
-**365 distinct boards** · interface_digital_usb · [Data](working.yaml) · [AI notes](README_AI.md)
+**376 distinct boards** · interface_digital_usb · [Data](working.yaml) · [AI notes](README_AI.md)
 
-## [Browse all 365 examples](example/README.md)
+## [Browse all 376 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|

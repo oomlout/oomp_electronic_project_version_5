@@ -5,13 +5,13 @@
 
 Shows power, activity or state.
 
-**933 distinct boards** · component_role_indicator_led · [Data](working.yaml) · [AI notes](README_AI.md)
+**956 distinct boards** · component_role_indicator_led · [Data](working.yaml) · [AI notes](README_AI.md)
 
 [![Indicator LED](summary.svg)](summary.svg)
 
 Trace the current path to the circuit whose state it displays. Exclude primary illumination loads.
 
-## [Browse all 933 examples](example/README.md)
+## [Browse all 956 examples](example/README.md)
 
 | Example | Board | References |
 |---|---|---|

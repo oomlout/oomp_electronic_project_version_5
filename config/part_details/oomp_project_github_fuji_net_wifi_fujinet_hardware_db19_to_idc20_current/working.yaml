@@ -1,0 +1,436 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: fuji_net_wifi
+taxonomy_5: fujinet_hardware
+project_github_user: fuji_net_wifi
+project_github_repository: fujinet-hardware
+project_github_url: https://github.com/FujiNetWIFI/fujinet-hardware
+project_git_url: https://github.com/FujiNetWIFI/fujinet-hardware.git
+project_git_ref: 95c7f020ad2233258f1ecb03b7601654fa2f53b7
+project_sparse_checkout: true
+project_version: current
+project_file_folder: AppleII/DB-19M-Adapter-Male-Rev1
+project_file_basename: db19-to-idc20
+project_file_path: AppleII/DB-19M-Adapter-Male-Rev1/db19-to-idc20
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: db19_to_idc20
+taxonomy_7: current
+project_board: db19_to_idc20
+project_board_name: db19-to-idc20
+project_board_url: https://github.com/FujiNetWIFI/fujinet-hardware/blob/95c7f020ad2233258f1ecb03b7601654fa2f53b7/AppleII/DB-19M-Adapter-Male-Rev1/db19-to-idc20.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - upstream/1-README.md
+  - upstream/2-README.md
+  - upstream/3-LICENSE
+  - upstream/4-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 13fef96affae
+  linked_cad: true
+  batch: 9
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 27a7761ee253ac1206b966b35563f4ed2cb2b6131fc8be7f97756b1b1ba95c3b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 041e6de286a9384ec71b5de9518591b1a7e27c3cb41d8b661e44324dc7bfd44c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: IDC-20
+    footprint: Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: DB19_Plug
+    footprint: Tersteeg:DSUB-19_Male_Vertical_P2.77x2.84mm_Narrow_MountingHoles_Full_Pins
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 40.9797
+  height: 20.5704
+  thickness: 1.6
+  origin:
+  - 134.2834
+  - 111.76
+  outline:
+  - - - 1.9078
+      - 20.5704
+    - - 1.7504
+      - 20.5639
+    - - 1.5942
+      - 20.5444
+    - - 1.4401
+      - 20.5121
+    - - 1.2892
+      - 20.4672
+    - - 1.1425
+      - 20.4099
+    - - 1.0011
+      - 20.3408
+    - - 0.8658
+      - 20.2602
+    - - 0.7377
+      - 20.1687
+    - - 0.6175
+      - 20.0669
+    - - 0.5062
+      - 19.9556
+    - - 0.4044
+      - 19.8355
+    - - 0.313
+      - 19.7073
+    - - 0.2324
+      - 19.5721
+    - - 0.1632
+      - 19.4306
+    - - 0.106
+      - 19.2839
+    - - 0.061
+      - 19.133
+    - - 0.0287
+      - 18.9789
+    - - 0.0093
+      - 18.8227
+    - - 0.0028
+      - 18.6654
+  - - - 39.0716
+      - 0.0
+    - - 1.905
+      - 0.0
+  - - - 0.0
+      - 1.905
+    - - 0.0028
+      - 18.6654
+  - - - 40.9797
+      - 18.6654
+    - - 40.9732
+      - 18.8227
+    - - 40.9537
+      - 18.9789
+    - - 40.9214
+      - 19.133
+    - - 40.8765
+      - 19.2839
+    - - 40.8193
+      - 19.4306
+    - - 40.7501
+      - 19.5721
+    - - 40.6695
+      - 19.7073
+    - - 40.578
+      - 19.8355
+    - - 40.4763
+      - 19.9556
+    - - 40.3649
+      - 20.0669
+    - - 40.2448
+      - 20.1687
+    - - 40.1166
+      - 20.2602
+    - - 39.9814
+      - 20.3408
+    - - 39.8399
+      - 20.4099
+    - - 39.6933
+      - 20.4672
+    - - 39.5424
+      - 20.5121
+    - - 39.3883
+      - 20.5444
+    - - 39.232
+      - 20.5639
+    - - 39.0747
+      - 20.5704
+  - - - 0.0
+      - 1.905
+    - - 0.0065
+      - 1.7477
+    - - 0.026
+      - 1.5914
+    - - 0.0583
+      - 1.4374
+    - - 0.1032
+      - 1.2864
+    - - 0.1605
+      - 1.1398
+    - - 0.2296
+      - 0.9983
+    - - 0.3102
+      - 0.8631
+    - - 0.4017
+      - 0.7349
+    - - 0.5034
+      - 0.6148
+    - - 0.6148
+      - 0.5034
+    - - 0.7349
+      - 0.4017
+    - - 0.8631
+      - 0.3102
+    - - 0.9983
+      - 0.2296
+    - - 1.1398
+      - 0.1605
+    - - 1.2864
+      - 0.1032
+    - - 1.4374
+      - 0.0583
+    - - 1.5914
+      - 0.026
+    - - 1.7477
+      - 0.0065
+    - - 1.905
+      - 0.0
+  - - - 40.9797
+      - 18.6654
+    - - 40.9766
+      - 1.905
+  - - - 1.9078
+      - 20.5704
+    - - 39.0747
+      - 20.5704
+  - - - 39.0716
+      - 0.0
+    - - 39.2289
+      - 0.0065
+    - - 39.3852
+      - 0.026
+    - - 39.5393
+      - 0.0583
+    - - 39.6902
+      - 0.1032
+    - - 39.8368
+      - 0.1605
+    - - 39.9783
+      - 0.2296
+    - - 40.1135
+      - 0.3102
+    - - 40.2417
+      - 0.4017
+    - - 40.3618
+      - 0.5034
+    - - 40.4732
+      - 0.6148
+    - - 40.5749
+      - 0.7349
+    - - 40.6664
+      - 0.8631
+    - - 40.747
+      - 0.9983
+    - - 40.8162
+      - 1.1398
+    - - 40.8734
+      - 1.2864
+    - - 40.9183
+      - 1.4374
+    - - 40.9506
+      - 1.5914
+    - - 40.9701
+      - 1.7477
+    - - 40.9766
+      - 1.905
+  holes:
+  - reference: J1
+    role: locating
+    x: 39.0846
+    y: 16.51
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 1.8946
+    y: 16.51
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: /GND1
+    net: /GND1
+    description: PCB net, function unverified
+    side: front
+    x: 31.9196
+    y: 4.191
+  - reference: J2
+    pin: '2'
+    name: /A2_PH0
+    net: /A2_PH0
+    description: PCB net, function unverified
+    side: front
+    x: 31.9196
+    y: 6.731
+  - reference: J2
+    pin: '3'
+    name: /GND2
+    net: /GND2
+    description: PCB net, function unverified
+    side: front
+    x: 29.3796
+    y: 4.191
+  - reference: J2
+    pin: '4'
+    name: /A2_PH1
+    net: /A2_PH1
+    description: PCB net, function unverified
+    side: front
+    x: 29.3796
+    y: 6.731
+  - reference: J2
+    pin: '5'
+    name: /GND3
+    net: /GND3
+    description: PCB net, function unverified
+    side: front
+    x: 26.8396
+    y: 4.191
+  - reference: J2
+    pin: '6'
+    name: /A2_PH2
+    net: /A2_PH2
+    description: PCB net, function unverified
+    side: front
+    x: 26.8396
+    y: 6.731
+  - reference: J2
+    pin: '7'
+    name: /A2_EN3.5
+    net: /A2_EN3.5
+    description: PCB net, function unverified
+    side: front
+    x: 24.2996
+    y: 4.191
+  - reference: J2
+    pin: '8'
+    name: /A2_PH3
+    net: /A2_PH3
+    description: PCB net, function unverified
+    side: front
+    x: 24.2996
+    y: 6.731
+  - reference: J2
+    pin: '9'
+    name: Net-(J2-Pin_9)
+    net: Net-(J2-Pin_9)
+    description: PCB net, function unverified
+    side: front
+    x: 21.7596
+    y: 4.191
+  - reference: J2
+    pin: '10'
+    name: /A2_WREQ
+    net: /A2_WREQ
+    description: PCB net, function unverified
+    side: front
+    x: 21.7596
+    y: 6.731
+  - reference: J2
+    pin: '11'
+    name: /A2_5V
+    net: /A2_5V
+    description: PCB net, function unverified
+    side: front
+    x: 19.2196
+    y: 4.191
+  - reference: J2
+    pin: '12'
+    name: /A2_HDSEL
+    net: /A2_HDSEL
+    description: PCB net, function unverified
+    side: front
+    x: 19.2196
+    y: 6.731
+  - reference: J2
+    pin: '13'
+    name: /IDC20_12V
+    net: /IDC20_12V
+    description: PCB net, function unverified
+    side: front
+    x: 16.6796
+    y: 4.191
+  - reference: J2
+    pin: '14'
+    name: /A2_DRIVE1
+    net: /A2_DRIVE1
+    description: PCB net, function unverified
+    side: front
+    x: 16.6796
+    y: 6.731
+  - reference: J2
+    pin: '15'
+    name: /IDC20_12V
+    net: /IDC20_12V
+    description: PCB net, function unverified
+    side: front
+    x: 14.1396
+    y: 4.191
+  - reference: J2
+    pin: '16'
+    name: /A2_RD_DATA
+    net: /A2_RD_DATA
+    description: PCB net, function unverified
+    side: front
+    x: 14.1396
+    y: 6.731
+  - reference: J2
+    pin: '17'
+    name: /IDC_PIN17
+    net: /IDC_PIN17
+    description: PCB net, function unverified
+    side: front
+    x: 11.5996
+    y: 4.191
+  - reference: J2
+    pin: '18'
+    name: /A2_WR_DATA
+    net: /A2_WR_DATA
+    description: PCB net, function unverified
+    side: front
+    x: 11.5996
+    y: 6.731
+  - reference: J2
+    pin: '19'
+    name: /IDC20_12V
+    net: /IDC20_12V
+    description: PCB net, function unverified
+    side: front
+    x: 9.0596
+    y: 4.191
+  - reference: J2
+    pin: '20'
+    name: /A2_WPROT
+    net: /A2_WPROT
+    description: PCB net, function unverified
+    side: front
+    x: 9.0596
+    y: 6.731
+# END generated CAD

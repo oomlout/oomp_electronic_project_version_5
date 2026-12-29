@@ -1,0 +1,707 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: dangerous_prototypes
+taxonomy_5: bus_pirate5_hardware
+project_github_user: dangerous_prototypes
+project_github_repository: BusPirate5-hardware
+project_github_url: https://github.com/DangerousPrototypes/BusPirate5-hardware
+project_git_url: https://github.com/DangerousPrototypes/BusPirate5-hardware.git
+project_git_ref: acb9cd667ce608e7eb560a663938787343b424c4
+project_sparse_checkout: true
+project_version: current
+project_file_folder: adapter-ir-toy-3REV3
+project_file_basename: bp5-ir-toy-v3-rev3
+project_file_path: adapter-ir-toy-3REV3/bp5-ir-toy-v3-rev3
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+- .kicad_sch
+- .kicad_pro
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: bp5_ir_toy_rev3
+taxonomy_7: current
+project_board: bp5_ir_toy_rev3
+project_board_name: IR Toy 3 REV3
+project_board_url: https://github.com/DangerousPrototypes/BusPirate5-hardware/blob/acb9cd667ce608e7eb560a663938787343b424c4/adapter-ir-toy-3REV3/bp5-ir-toy-v3-rev3.kicad_pcb
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - upstream/1-LICENSE.TXT
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: b4fb17528aba
+  linked_cad: true
+  batch: 2
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 71c7df81874256946c01c90cd54db61d8709c6ed84f35ce776f2f925b2320f47
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4ff7cdc75f397620fbcde015f970c1e56c1b4146bd8ee20771443719656e6336
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C4
+    value: 4.7uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_4_7_micro_farad
+    candidate: null
+  - reference: J3
+    value: Conn_02x03_1.27mm
+    footprint: Connector_PinHeader_1.27mm:PinHeader_2x03_P1.27mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U5
+    value: AiP74LVC1T45GC363.TR
+    footprint: Package_TO_SOT_SMD:SOT-363_SC-70-6
+    side: front
+    status: matched
+    oomp_id: electronic_ic_logic_single_bit_dual_supply_transceiver_sot_363_6_wuxi_i_core_elec_aip74lvc1t45gc363_tr
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: R11
+    value: 3R0
+    footprint: Resistor_SMD:R_1206_3216Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1206_3_ohm
+  - reference: C2
+    value: 4.7uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_4_7_micro_farad
+    candidate: null
+  - reference: C1
+    value: 4.7uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_4_7_micro_farad
+    candidate: null
+  - reference: U2
+    value: IRM-3638J7
+    footprint: Library:TSOP18XX
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D4
+    value: TSAL6200
+    footprint: LED_THT:LED_D5.0mm_Horizontal_O1.27mm_Z3.0mm_IRGrey
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 1R2
+    footprint: Resistor_SMD:R_1206_3216Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1206_1_2_ohm
+  - reference: C5
+    value: 4.7uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_4_7_micro_farad
+    candidate: null
+  - reference: D10
+    value: 1N4148WS
+    footprint: Diode_SMD:D_SOD-323F
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x10
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q3
+    value: MMBT4401LT1G
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D9
+    value: 1N4148WS
+    footprint: Diode_SMD:D_SOD-323F
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: IRM-3638T
+    footprint: Library:TSOP18XX
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 100uF
+    footprint: Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B_Pad1.50x2.35mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: TSAL6100
+    footprint: LED_THT:LED_D5.0mm_Horizontal_O1.27mm_Z3.0mm_IRGrey
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 100R
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C8
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R5
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R13
+    value: 6R8
+    footprint: Resistor_SMD:R_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_6_8_ohm
+    candidate: null
+  - reference: U1
+    value: OS1200MW-A1
+    footprint: Library:TSOP18XX
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: CHQ0038L-56kHz
+    footprint: Library:TSOP18XX
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R9
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C3
+    value: 4.7uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_4_7_micro_farad
+    candidate: null
+  - reference: C7
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: 100R
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100_ohm
+    candidate: null
+  - reference: R3
+    value: 330R
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_330_ohm
+    candidate: null
+  - reference: R10
+    value: 2K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2000_ohm
+    candidate: null
+  - reference: R12
+    value: 20K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_20000_ohm
+    candidate: null
+  - reference: R8
+    value: 100R
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100_ohm
+    candidate: null
+  - reference: R1
+    value: 100R
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100_ohm
+    candidate: null
+  status: ready
+  width: 23.75
+  height: 38.5
+  thickness: 1.6
+  origin:
+  - 137.0
+  - 68.25
+  outline:
+  - - - 1.0
+      - 0.0
+    - - 22.75
+      - 0.0
+  - - - 1.0
+      - 38.5
+    - - 22.75
+      - 38.5
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 37.5
+  - - - 23.75
+      - 37.5
+    - - 23.75
+      - 37.5
+    - - 23.7466
+      - 37.5826
+    - - 23.7364
+      - 37.6646
+    - - 23.7194
+      - 37.7455
+    - - 23.6958
+      - 37.8247
+    - - 23.6658
+      - 37.9017
+    - - 23.6295
+      - 37.9759
+    - - 23.5872
+      - 38.0469
+    - - 23.5391
+      - 38.1142
+    - - 23.4857
+      - 38.1773
+    - - 23.4273
+      - 38.2357
+    - - 23.3642
+      - 38.2891
+    - - 23.2969
+      - 38.3372
+    - - 23.2259
+      - 38.3795
+    - - 23.1517
+      - 38.4158
+    - - 23.0747
+      - 38.4458
+    - - 22.9955
+      - 38.4694
+    - - 22.9146
+      - 38.4864
+    - - 22.8326
+      - 38.4966
+    - - 22.75
+      - 38.5
+    - - 22.75
+      - 38.5
+  - - - 22.75
+      - 0.0
+    - - 22.75
+      - 0.0
+    - - 22.8326
+      - 0.0034
+    - - 22.9146
+      - 0.0136
+    - - 22.9955
+      - 0.0306
+    - - 23.0747
+      - 0.0542
+    - - 23.1517
+      - 0.0842
+    - - 23.2259
+      - 0.1205
+    - - 23.2969
+      - 0.1628
+    - - 23.3642
+      - 0.2109
+    - - 23.4273
+      - 0.2643
+    - - 23.4857
+      - 0.3227
+    - - 23.5391
+      - 0.3858
+    - - 23.5872
+      - 0.4531
+    - - 23.6295
+      - 0.5241
+    - - 23.6658
+      - 0.5983
+    - - 23.6958
+      - 0.6753
+    - - 23.7194
+      - 0.7545
+    - - 23.7364
+      - 0.8354
+    - - 23.7466
+      - 0.9174
+    - - 23.75
+      - 1.0
+    - - 23.75
+      - 1.0
+  - - - 1.0
+      - 38.5
+    - - 1.0
+      - 38.5
+    - - 0.9174
+      - 38.4966
+    - - 0.8354
+      - 38.4864
+    - - 0.7545
+      - 38.4694
+    - - 0.6753
+      - 38.4458
+    - - 0.5983
+      - 38.4158
+    - - 0.5241
+      - 38.3795
+    - - 0.4531
+      - 38.3372
+    - - 0.3858
+      - 38.2891
+    - - 0.3227
+      - 38.2357
+    - - 0.2643
+      - 38.1773
+    - - 0.2109
+      - 38.1142
+    - - 0.1628
+      - 38.0469
+    - - 0.1205
+      - 37.9759
+    - - 0.0842
+      - 37.9017
+    - - 0.0542
+      - 37.8247
+    - - 0.0306
+      - 37.7455
+    - - 0.0136
+      - 37.6646
+    - - 0.0034
+      - 37.5826
+    - - 0.0
+      - 37.5
+    - - 0.0
+      - 37.5
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 1.0
+    - - 0.0034
+      - 0.9174
+    - - 0.0136
+      - 0.8354
+    - - 0.0306
+      - 0.7545
+    - - 0.0542
+      - 0.6753
+    - - 0.0842
+      - 0.5983
+    - - 0.1205
+      - 0.5241
+    - - 0.1628
+      - 0.4531
+    - - 0.2109
+      - 0.3858
+    - - 0.2643
+      - 0.3227
+    - - 0.3227
+      - 0.2643
+    - - 0.3858
+      - 0.2109
+    - - 0.4531
+      - 0.1628
+    - - 0.5241
+      - 0.1205
+    - - 0.5983
+      - 0.0842
+    - - 0.6753
+      - 0.0542
+    - - 0.7545
+      - 0.0306
+    - - 0.8354
+      - 0.0136
+    - - 0.9174
+      - 0.0034
+    - - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  - - - 23.75
+      - 37.5
+    - - 23.75
+      - 1.0
+  holes: []
+  pins:
+  - reference: J3
+    pin: '1'
+    name: Net-(J3-Pin_1)
+    net: Net-(J3-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 8.375
+    y: 17.975
+  - reference: J3
+    pin: '2'
+    name: Net-(J3-Pin_2)
+    net: Net-(J3-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 9.645
+    y: 17.975
+  - reference: J3
+    pin: '3'
+    name: Net-(J3-Pin_3)
+    net: Net-(J3-Pin_3)
+    description: PCB net, function unverified
+    side: front
+    x: 8.375
+    y: 19.245
+  - reference: J3
+    pin: '4'
+    name: Net-(J3-Pin_2)
+    net: Net-(J3-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 9.645
+    y: 19.245
+  - reference: J3
+    pin: '5'
+    name: Net-(J3-Pin_5)
+    net: Net-(J3-Pin_5)
+    description: PCB net, function unverified
+    side: front
+    x: 8.375
+    y: 20.515
+  - reference: J3
+    pin: '6'
+    name: Net-(J3-Pin_2)
+    net: Net-(J3-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 9.645
+    y: 20.515
+  - reference: J1
+    pin: '1'
+    name: VOUT
+    net: VOUT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.4374
+    y: 7.7806
+  - reference: J1
+    pin: '2'
+    name: IO0
+    net: IO0
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 10.3206
+  - reference: J1
+    pin: '3'
+    name: IO1
+    net: IO1
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 12.8606
+  - reference: J1
+    pin: '4'
+    name: IO2
+    net: IO2
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 15.4006
+  - reference: J1
+    pin: '5'
+    name: IO3
+    net: IO3
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 17.9406
+  - reference: J1
+    pin: '6'
+    name: IO4
+    net: IO4
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 20.4806
+  - reference: J1
+    pin: '7'
+    name: IO5
+    net: IO5
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 23.0206
+  - reference: J1
+    pin: '8'
+    name: IO6
+    net: IO6
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 25.5606
+  - reference: J1
+    pin: '9'
+    name: IO7
+    net: IO7
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 28.1006
+  - reference: J1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.4374
+    y: 30.6406
+  - reference: J2
+    pin: '1'
+    name: VOUT
+    net: VOUT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.25
+    y: 7.818
+  - reference: J2
+    pin: '2'
+    name: IO0
+    net: IO0
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 10.358
+  - reference: J2
+    pin: '3'
+    name: IO1
+    net: IO1
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 12.898
+  - reference: J2
+    pin: '4'
+    name: IO2
+    net: IO2
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 15.438
+  - reference: J2
+    pin: '5'
+    name: IO3
+    net: IO3
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 17.978
+  - reference: J2
+    pin: '6'
+    name: IO4
+    net: IO4
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 20.518
+  - reference: J2
+    pin: '7'
+    name: IO5
+    net: IO5
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 23.058
+  - reference: J2
+    pin: '8'
+    name: IO6
+    net: IO6
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 25.598
+  - reference: J2
+    pin: '9'
+    name: IO7
+    net: IO7
+    description: PCB net, function unverified
+    side: front
+    x: 5.25
+    y: 28.138
+  - reference: J2
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.25
+    y: 30.678
+# END generated CAD

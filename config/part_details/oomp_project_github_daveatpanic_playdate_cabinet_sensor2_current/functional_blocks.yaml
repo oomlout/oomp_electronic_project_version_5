@@ -1,0 +1,25 @@
+title: sensor2
+family: sensor_magnetic_field
+pattern:
+- board_pattern
+- sensor
+- magnetic
+- field
+note: A TLV493D sensor shares a 3.3 V supply and two signal connections with the socket.
+check: Confirm which of the unnamed signal nets is clock before attaching a cable. No separate pull-ups are shown.
+nodes:
+- - sensor/magnetic
+  - TLV493D field sensor
+  - - U1
+    - C1
+  - C1 bypasses the 3.3 V rail at the six-pin magnetic sensor.
+- - connector/i2c/header
+  - Four-contact socket
+  - - J3
+  - The two centre contacts connect directly to U1. The outer contacts provide supply and return.
+edges:
+- - 0
+  - 1
+  - Power
+  - +3.3V
+nested: {}

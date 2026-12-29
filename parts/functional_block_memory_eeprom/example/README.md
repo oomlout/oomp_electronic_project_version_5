@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Eeprom examples
 
-[Parent function](../README.md) · 26 distinct designs · 28 occurrences
+[Parent function](../README.md) · 28 distinct designs · 30 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -31,4 +31,6 @@
 | [example_0024](example_0024/README.md) | Spark Fun GNSS NEO M9 N · f8875f | sparkfun | 1 | 1 |
 | [example_0025](example_0025/README.md) | UDB5 · f9d0af | sparkfun | 1 | 1 |
 | [example_0026](example_0026/README.md) | Dual Port Logging Shield · fb2b56 | sparkfun | 1 | 1 |
+| [example_0031](example_0031/README.md) | HDMI-Display_v11 · dce910 | watterott | 1 | 1 |
+| [example_0033](example_0033/README.md) | RPi-Display_Bplus_v10 · 1c2138 | watterott | 1 | 1 |
 <!-- block-examples:end -->

@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Sim examples
 
-[Parent function](../README.md) · 12 distinct designs · 13 occurrences
+[Parent function](../README.md) · 13 distinct designs · 14 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -17,4 +17,5 @@
 | [example_0010](example_0010/README.md) | n RF9160 Thing Plus · c3fda1 | sparkfun | 1 | 1 |
 | [example_0011](example_0011/README.md) | lte cat m1 shield sara r4 · e20525 | sparkfun | 1 | 2 |
 | [example_0012](example_0012/README.md) | MG2639 Cellular Shield · f40de6 | sparkfun | 1 | 1 |
+| [example_0013](example_0013/README.md) | SIM and IC card adapter 1 REV3C · 92749c | dangerous_prototypes | 1 | 1 |
 <!-- block-examples:end -->

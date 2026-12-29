@@ -664,6 +664,10 @@ class SchematicPage:
         symbol pins are unioned (including ends landing mid-segment); global
         labels and power symbol values name the run, local labels fall back.
         """
+        # A page is an immutable parse. Symbol cards on that page all use the
+        # same wire unions. Return private maps to avoid cross-preview writes.
+        if hasattr(self, "_wire_maps"):
+            return tuple(part.copy() for part in self._wire_maps)
         parent = {}
 
         def find(item):
@@ -748,6 +752,7 @@ class SchematicPage:
             # (and resolve through their pins) every wire drawn on them.
             root = find(point_key)
             runs[point_key] = f"{self.path.name}:{root[0]:.4f},{root[1]:.4f}"
+        self._wire_maps = names.copy(), runs.copy()
         return names, runs
 
 

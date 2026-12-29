@@ -61,6 +61,28 @@ def partition(boards):
     return pending, others
 
 
+def expansion_only(root, pending):
+    """Restrict future rendering to registered linked projects in this expansion."""
+    from boards.definitions.working import read, identifier
+    selected = []
+    for board in pending:
+        folder = root / "config/part_details" / board.name
+        if not (folder / "functional_blocks.yaml").is_file():
+            continue
+        meta = read(folder / "working.yaml")
+        registration = meta.get("catalogue_expansion", {})
+        if not registration.get("linked_cad") or not registration.get("key"):
+            continue
+        validation = board / "oomp_normalized/oomp/validation.json"
+        analysis = board / "oomp_normalized/analysis/functional_blocks.yaml"
+        if (identifier(meta) != board.name or load_json(validation, {}).get("status") != "passed"
+                or load_json(analysis, {}).get("project_id") != board.name):
+            progress("Skipping pending or incomplete linked project " + board.name)
+            continue
+        selected.append(board)
+    return selected
+
+
 def main():
     import argparse
     from action_run_normalized_eagle import logged_queue
@@ -68,9 +90,12 @@ def main():
 
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--list", action="store_true", help="Show queued boards without rendering")
+    parser.add_argument("--expansion-only", action="store_true", help="Use only queued boards from the new linked catalogue")
     args = parser.parse_args()
     boards = sorted(b for b in (ROOT / "parts").glob("oomp_project_*") if b.is_dir())
     pending, _ = partition(boards)
+    if args.expansion_only:
+        pending = expansion_only(ROOT, pending)
     progress(f"{len(pending)} board{'s' if len(pending) != 1 else ''} queued for rendering")
     if args.list:
         for board in pending:

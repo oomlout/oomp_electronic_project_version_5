@@ -4,7 +4,7 @@
 
 Choose a board name for its component table or a block number for the interactive square.
 
-[Backlight](#backlight) · [Backlight bias](#backlight-bias) · [Contrast](#contrast) · [Controller](#controller) · [Driver](#driver) · [E paper](#e-paper) · [Lcd](#lcd) · [Led bar](#led-bar) · [Led driver](#led-driver) · [Led matrix](#led-matrix) · [Oled](#oled) · [Panel](#panel) · [Receiver](#receiver) · [Segment](#segment) · [Seven segment](#seven-segment) · [Vfd](#vfd) · [Video overlay](#video-overlay)
+[Backlight](#backlight) · [Backlight bias](#backlight-bias) · [Bargraph](#bargraph) · [Contrast](#contrast) · [Controller](#controller) · [Driver](#driver) · [E paper](#e-paper) · [Hdmi](#hdmi) · [Lcd](#lcd) · [Led bar](#led-bar) · [Led driver](#led-driver) · [Led matrix](#led-matrix) · [Oled](#oled) · [Panel](#panel) · [Receiver](#receiver) · [Segment](#segment) · [Seven segment](#seven-segment) · [Tft](#tft) · [Vfd](#vfd) · [Video overlay](#video-overlay)
 
 ## Backlight
 
@@ -35,6 +35,14 @@ Choose a board name for its component table or a block number for the interactiv
 | Board | Blocks |
 |---|---|
 | [Adafruit Newxie Nine Controller Board - No Displays Included · cef1e7](../../../parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/README.md#inside-the-board) | [B6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B6) · [B7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B7) · [B8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B8) · [B9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B9) · [B10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B10) · [B11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B11) · [B12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B12) · [B13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B13) · [B14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B14) |
+
+## Bargraph
+
+[functional_block](../../../navigation/functional_block/README.md) / [display](../../../navigation/functional_block/display/README.md) / [bargraph](../../../navigation/functional_block/display/bargraph/README.md)
+
+| Board | Blocks |
+|---|---|
+| [debug_leds · 86e2a1](../../../parts/oomp_project_github_adrienkohlbecker_bb816_debug_leds_current/README.md#inside-the-board) | [B3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=86e2a1&block=B3) · [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=86e2a1&block=B4) |
 
 ## Contrast
 
@@ -81,6 +89,14 @@ Choose a board name for its component table or a block number for the interactiv
 | [Adafruit e Ink Feather Friend · 7ed2bc](../../../parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_feather_friend_current/README.md#inside-the-board) | [B5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ed2bc&block=B5) |
 | [Adafruit Mag Tag 2.9in · f32d71](../../../parts/oomp_project_github_adafruit_adafruit_mag_tag_pcbs_adafruit_mag_tag_2_9in_current/README.md#inside-the-board) | [B10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f32d71&block=B10) |
 | [Circuit Playground Tri color E Ink Gizmo · e11881](../../../parts/oomp_project_github_adafruit_adafruit_circuit_playground_tri_color_e_ink_gizmo_pcb_circuit_playground_tri_color_e_ink_gizmo_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e11881&block=B2) |
+
+## Hdmi
+
+[functional_block](../../../navigation/functional_block/README.md) / [display](../../../navigation/functional_block/display/README.md) / [hdmi](../../../navigation/functional_block/display/hdmi/README.md)
+
+| Board | Blocks |
+|---|---|
+| [HDMI-Display_v11 · dce910](../../../parts/oomp_project_github_watterott_hdmi_adapter_hdmi_display_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dce910&block=B2) |
 
 ## Lcd
 
@@ -304,6 +320,16 @@ Choose a board name for its component table or a block number for the interactiv
 | [Adafruit 7seg backpack · 79aef9](../../../parts/oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_7seg_backpack_current/README.md#inside-the-board) | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=79aef9&block=B4) |
 | [Danger Shield · 9831a2](../../../parts/oomp_project_github_sparkfun_danger_shield_danger_shield_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9831a2&block=B1) |
 | [Open Segment · e4f940](../../../parts/oomp_project_github_sparkfun_open_segment_open_segment_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e4f940&block=B2) |
+
+## Tft
+
+[functional_block](../../../navigation/functional_block/README.md) / [display](../../../navigation/functional_block/display/README.md) / [tft](../../../navigation/functional_block/display/tft/README.md)
+
+| Board | Blocks |
+|---|---|
+| [HDMI-Display_v11 · dce910](../../../parts/oomp_project_github_watterott_hdmi_adapter_hdmi_display_current/README.md#inside-the-board) | [B4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dce910&block=B4) |
+| [MI0283QT_v10 · 61900a](../../../parts/oomp_project_github_watterott_mi0283_qt_adapter_mi0283_qt_current/README.md#inside-the-board) | [B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=61900a&block=B1) |
+| [RPi-Display_Bplus_v10 · 1c2138](../../../parts/oomp_project_github_watterott_rpi_display_rpi_display_bplus_current/README.md#inside-the-board) | [B2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1c2138&block=B2) |
 
 ## Vfd
 

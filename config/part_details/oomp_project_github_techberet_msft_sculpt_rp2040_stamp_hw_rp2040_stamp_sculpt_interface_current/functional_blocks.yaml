@@ -1,0 +1,35 @@
+title: rp2040_stamp_sculpt_interface
+family: adapter_usb
+pattern:
+- board_pattern
+- adapter
+- usb
+note: The USB-C interface carries USB and a boot selection switch to a separate module.
+check: The RP2040 is external. Check the mating cable pin order.
+nodes:
+- - connector/usb/type_c
+  - USB-C receptacle
+  - - J1
+    - R1
+    - R2
+  - Two 5.1 kΩ pull-downs serve the CC pins.
+- - connector/jst
+  - Five-pin module lead
+  - - J2
+  - The PH connector groups the USB lines, VBUS, BOOTSEL and ground.
+- - input/button
+  - Boot button
+  - - S1
+  - Pressing the button connects BOOTSEL to ground.
+edges:
+- - 0
+  - 1
+  - USB
+  - USB_D+
+  - USB_D-
+  - VBUS
+- - 1
+  - 2
+  - Boot
+  - BOOTSEL
+nested: {}

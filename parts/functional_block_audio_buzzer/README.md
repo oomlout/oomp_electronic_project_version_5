@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [buzzer](../functional_block_audio_buzzer/README.md)
 
-**24 designs** · 24 uses · [Browse numbered examples](example/README.md)
+**25 designs** · 25 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -13,7 +13,7 @@
 - [example_0004](example/example_0004/README.md) · OSHCamp 2023 Badge · B24
 - [example_0005](example/example_0005/README.md) · Tiny Reflow Controller · B25
 
-[All 24 examples](example/README.md)
+[All 25 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

@@ -153,4 +153,5 @@
 | [example_0346](example_0346/README.md) | SparkFun Portability Shield · fe42b9 | sparkfun | 1 | 1 |
 | [example_0347](example_0347/README.md) | Spark Fun HMC5883 L Breakout · ffc22d | sparkfun | 1 | 1 |
 | [example_0348](example_0348/README.md) | SparkFun Qwiic 24 Bit ADC - 4 Channel (ADS1219) · 6b40b5 | sparkfun_x | 1 | 1 |
+| [example_0349](example_0349/README.md) | PiicoDev MMC5603 · 60647e | core_electronics | 1 | 1 |
 <!-- block-examples:end -->

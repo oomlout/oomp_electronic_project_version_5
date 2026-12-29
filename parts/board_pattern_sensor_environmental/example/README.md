@@ -1,5 +1,5 @@
 <!-- pattern-examples:start -->
-# Environmental sensor · 102 boards
+# Environmental sensor · 106 boards
 
 [Pattern](../README.md)
 
@@ -39,6 +39,7 @@
 | Atmospheric pressure | [Adafruit MPL115 A2 Breakout · 60a096](../../board_pattern_sensor_environmental_atmospheric_pressure/example/example_0012/README.md) | adafruit | complete |
 | Atmospheric pressure | [Adafruit SPA06 003 Temperature + Pressure Sensor · fa909c](../../board_pattern_sensor_environmental_atmospheric_pressure/example/example_0029/README.md) | adafruit | partial |
 | Atmospheric pressure | [BMP085 Breakout · 7e9199](../../board_pattern_sensor_environmental_atmospheric_pressure/example/example_0017/README.md) | sparkfun | complete |
+| Atmospheric pressure | [BMP280-Breakout_v10 · 8d51b3](../../board_pattern_sensor_environmental_atmospheric_pressure/example/example_0033/README.md) | watterott | proposed |
 | Atmospheric pressure | [BMP388 Breakout · 4b1a72](../../board_pattern_sensor_environmental_atmospheric_pressure/example/example_0008/README.md) | soldered_electronics | complete |
 | Atmospheric pressure | [MPL3115 A2 · 6d2494](../../board_pattern_sensor_environmental_atmospheric_pressure/example/example_0014/README.md) | adafruit | complete |
 | Atmospheric pressure | [MPL3115 A2 breakout · 27abe3](../../board_pattern_sensor_environmental_atmospheric_pressure/example/example_0005/README.md) | sparkfun | complete |
@@ -55,6 +56,7 @@
 | Carbon dioxide | [Adafruit SCD30 · 6972ad](../../board_pattern_sensor_environmental_carbon_dioxide/example/example_0004/README.md) | adafruit | complete |
 | Carbon dioxide | [Adafruit SCD43 · 30c6a1](../../board_pattern_sensor_environmental_carbon_dioxide/example/example_0002/README.md) | adafruit | complete |
 | Carbon dioxide | [Adafruit STCC4 and SHT41 CO2 Temperature and Humidity Sensor · 758303](../../board_pattern_sensor_environmental_carbon_dioxide/example/example_0005/README.md) | adafruit | complete |
+| Carbon dioxide | [CO2-Ampel-Pro_v12 · b15559](../../board_pattern_sensor_environmental_carbon_dioxide/example/example_0010/README.md) | watterott | proposed |
 | Carbon dioxide | [Spark Fun Qwiic CO2 Sensor SCD40 · 31610c](../../board_pattern_sensor_environmental_carbon_dioxide/example/example_0003/README.md) | sparkfun | partial |
 | Carbon dioxide | [Spark Fun Qwiic CO2 Sensor SCD41 · a4c0ba](../../board_pattern_sensor_environmental_carbon_dioxide/example/example_0007/README.md) | sparkfun | partial |
 | Carbon dioxide | [Spark Fun Qwiic CO2 Sensor XENSIV PAS · c686ca](../../board_pattern_sensor_environmental_carbon_dioxide/example/example_0009/README.md) | sparkfun | partial |
@@ -91,6 +93,8 @@
 | Multi-parameter environment | [Adafruit BME680 Original · 11c933](../../board_pattern_sensor_environmental_multi_parameter/example/example_0002/README.md) | adafruit | partial |
 | Multi-parameter environment | [Adafruit BMP280 · abac98](../../board_pattern_sensor_environmental_multi_parameter/example/example_0014/README.md) | adafruit | complete |
 | Multi-parameter environment | [Adafruit MS8607 · 603e7e](../../board_pattern_sensor_environmental_multi_parameter/example/example_0003/README.md) | adafruit | complete |
+| Multi-parameter environment | [BME280-Breakout_v10 · 543deb](../../board_pattern_sensor_environmental_multi_parameter/example/example_0018/README.md) | watterott | proposed |
+| Multi-parameter environment | [BME680-Breakout_v10 · 8cf6b9](../../board_pattern_sensor_environmental_multi_parameter/example/example_0019/README.md) | watterott | proposed |
 | Multi-parameter environment | [Gator Environment · b0e3c4](../../board_pattern_sensor_environmental_multi_parameter/example/example_0011/README.md) | sparkfun | complete |
 | Multi-parameter environment | [Micro Mod Environmental · 92a57e](../../board_pattern_sensor_environmental_multi_parameter/example/example_0006/README.md) | sparkfun | complete |
 | Multi-parameter environment | [Qwiic BME688 · acbc76](../../board_pattern_sensor_environmental_multi_parameter/example/example_0010/README.md) | sparkfun | complete |

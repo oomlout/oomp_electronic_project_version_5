@@ -224,28 +224,31 @@ def add_local_libraries(table, table_kind):
     return table
 
 
-def convert_project(details):
+def convert_project(details, *, verified_analysis=None):
     directory = Path(details['directory']).resolve()
     data_directory = directory / 'data'
     parts_directory = component_parts(details.get('parts_directory'))
     masters = Masters(details.get('kicad_root'))
     files, originals = preserve_originals(data_directory)
-    # Re-extract current inputs, not a previously generated OOMP design.
-    from kicad_agents.kicad_processing_agent import process_project
-    output_data = data_directory / 'generated_data'
-    output_data.mkdir(parents=True, exist_ok=True)
-    if isinstance(details.get('project_match_overrides'), dict):
-        write_changed(output_data / 'match_overrides.yaml', yaml.safe_dump({'matches': details['project_match_overrides']}))
-    project, _ = process_project(directory, parts_directory, output_directory=output_data)
+    if verified_analysis is not None:
+        project = verified_analysis
+    else:
+        # Re-extract current inputs, not a previously generated OOMP design.
+        from kicad_agents.kicad_processing_agent import process_project
+        output_data = data_directory / 'generated_data'
+        output_data.mkdir(parents=True, exist_ok=True)
+        if isinstance(details.get('project_match_overrides'), dict):
+            write_changed(output_data / 'match_overrides.yaml', yaml.safe_dump({'matches': details['project_match_overrides']}))
+        project, _ = process_project(directory, parts_directory, output_directory=output_data)
     if project is None:
         print(f"Skipped OOMP conversion for {directory}; no modern KiCad source files were found.")
         return None
     parts_by_reference = {}
     for component in project['components']:
         match = component.get('oomp', {})
-        if match.get('status') == 'matched':
+        if match.get('status') == 'matched' and match.get('accepted') is True:
             parts_by_reference[component['reference']] = match['oomp_id']
-    candidates = project_candidates(PROJECT_PARTS)
+    candidates = project_candidates(PROJECT_PARTS) if verified_analysis is None else project_candidates(directory.parent)
     # Library generation writes manifests and derived assets. Work on local
     # per-project copies so the electronics checkout stays read-only.
     library_work = data_directory / 'component_library_work'
@@ -361,12 +364,17 @@ def convert_project(details):
     schematic_source = files.get('kicad_file.kicad_sch')
     if schematic_source is not None:
         project_uuid = sx.value(sx.parse(schematic_source.read_text(encoding='utf-8')), 'uuid')
+    from boards.build.linked.fields import annotate
+    if verified_analysis is not None:
+        annotate(sx.children(board,'footprint'),rows,True)
     outputs = {f'{basename}.kicad_pcb': sx.document(board)}
     schematic_rows = []
     for relative, source in files.items():
         if source.suffix == '.kicad_sch':
             root = sx.parse(source.read_text(encoding='utf-8'))
             changes = convert_schematic(root, parts_by_reference, manifests, parts_directory, masters, converted_footprints, project_uuid)
+            if verified_analysis is not None:
+                annotate(sx.children(root,'symbol'),changes,False)
             for row in changes:
                 row['file'] = relative
             schematic_rows.extend(changes)

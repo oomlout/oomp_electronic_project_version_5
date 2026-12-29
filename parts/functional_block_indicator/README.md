@@ -10,6 +10,7 @@
 - [Bicolor led](../functional_block_indicator_bicolor_led/README.md)
 - [Bidirectional](../functional_block_indicator_bidirectional/README.md)
 - [Charlieplex](../functional_block_indicator_charlieplex/README.md)
+- [Led](../functional_block_indicator_led/README.md)
 - [LED matrix](../functional_block_indicator_led_matrix/README.md)
 - [Parallel](../functional_block_indicator_parallel/README.md)
 - [Port status](../functional_block_indicator_port_status/README.md)

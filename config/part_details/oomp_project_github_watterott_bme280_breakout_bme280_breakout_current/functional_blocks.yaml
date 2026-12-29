@@ -1,0 +1,73 @@
+title: BME280-Breakout_v10
+family: sensor_environmental_multi_parameter
+pattern:
+- board_pattern
+- sensor
+- environmental
+- multi_parameter
+note: The BME280 module uses a local 3.3 V supply and translates four bus signals between the host and sensor rails.
+check: Confirm the state of J1 and selected bus mode before connecting the board.
+nodes:
+- - sensor/environmental
+  - BME280 sensing
+  - - IC1
+    - C1
+    - C2
+    - J1
+  - The sensor uses VCC and local bus signals. J1 can ground the sensor-side SDO line.
+- - power_supply/linear_regulator
+  - TS9011 supply
+  - - IC2
+    - C3
+    - C4
+  - The regulator connects VCCIO and VCC with separate 2.2 µF capacitors.
+- - level_translation/mosfet
+  - BSS138PS translators
+  - - T1
+    - T2
+    - R1
+    - R2
+    - R3
+    - R4
+    - R5
+    - R6
+    - R7
+    - R8
+  - Each signal has a pull-up on each side of the translation circuit.
+- - connector/header/power_data
+  - Host connection
+  - - B1
+  - The external interface carries VCCIO and ground alongside SDI, SCK, CS, SDO.
+edges:
+- - 0
+  - 1
+  - Supply
+  - VCC
+- - 0
+  - 2
+  - Local signals
+  - LV_SDI
+  - LV_SCK
+  - LV_CS
+  - LV_SDO
+- - 2
+  - 3
+  - Host signals
+  - SDI
+  - SCK
+  - CS
+  - SDO
+- - 1
+  - 3
+  - Input
+  - VCCIO
+nested:
+  B3:
+  - module: pullups
+    label: Clock and data bias
+    refs:
+    - R5
+    - R6
+    - R7
+    - R8
+    note: These resistors connect the two clock levels and the two data levels to their respective rails.

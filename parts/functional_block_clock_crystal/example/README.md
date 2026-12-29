@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Crystal examples
 
-[Parent function](../README.md) · 199 distinct designs · 220 occurrences
+[Parent function](../README.md) · 200 distinct designs · 221 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -204,4 +204,5 @@
 | [example_0197](example_0197/README.md) | Dual Port Logging Shield · fb2b56 | sparkfun | 1 | 1 |
 | [example_0198](example_0198/README.md) | Spark Fun CAN Bus Shield · fbb75d | sparkfun | 1 | 1 |
 | [example_0199](example_0199/README.md) | Spark Fun MP3 Breakout VS1033 D · ffd8c6 | sparkfun | 1 | 1 |
+| [example_0204](example_0204/README.md) | stm32_board · 7ba59d | devnithw | 1 | 1 |
 <!-- block-examples:end -->

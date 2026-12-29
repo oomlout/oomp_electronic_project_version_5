@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_connector_battery/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 81](../../../../parts/functional_block_connector_battery/example/README.md)
+## [Examples · 82](../../../../parts/functional_block_connector_battery/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_connector_battery/example/example_0001/README.md) · Adafruit MAX17048 STEMMA · B6
 - [example_0002](../../../../parts/functional_block_connector_battery/example/example_0002/README.md) · Adafruit MAX17048 STEMMA · B7

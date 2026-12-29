@@ -5,7 +5,7 @@
 
 [Part record](../../../../parts/functional_block_power_supply_bypass/README.md) · [Browse by function](../../../../docs/functional_blocks/README.md)
 
-## [Examples · 1,469](../../../../parts/functional_block_power_supply_bypass/example/README.md)
+## [Examples · 1,470](../../../../parts/functional_block_power_supply_bypass/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_power_supply_bypass/example/example_0001/README.md) · Adafruit Metro RP2350 · B60
 - [example_0002](../../../../parts/functional_block_power_supply_bypass/example/example_0002/README.md) · Adafruit Metro RP2350 · B68

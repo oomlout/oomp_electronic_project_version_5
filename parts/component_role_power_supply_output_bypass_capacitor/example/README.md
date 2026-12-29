@@ -5,7 +5,7 @@
 
 Supplies short load transients on the output side.
 
-Open an example to see why the board appears here. 639 boards, one example per board.
+Open an example to see why the board appears here. 643 boards, one example per board.
 
 | Example | Board | References |
 |---|---|---|
@@ -376,16 +376,19 @@ Open an example to see why the board appears here. 639 boards, one example per b
 | [example_0193](example_0193/README.md) | [Blue SMi RF Chip Ant · 4cdfb9](example_0193/README.md) | C3 |
 | [example_0167](example_0167/README.md) | [Bluetooth Mate · 426b34](example_0167/README.md) | C3 |
 | [example_0186](example_0186/README.md) | [BMP388 Breakout · 4b1a72](example_0186/README.md) | C4 |
+| [example_0642](example_0642/README.md) | [BreadBoard-Power-Supply_v10 · 761900](example_0642/README.md) | C6, C7, C5, C8 |
 | [example_0392](example_0392/README.md) | [buspirate5_hardware · a452a8](example_0392/README.md) | C402 |
 | [example_0422](example_0422/README.md) | [buspirate5_hardware · ac0d97](example_0422/README.md) | C402 |
 | [example_0110](example_0110/README.md) | [CCS811 · 2b98c6](example_0110/README.md) | C3 |
 | [example_0099](example_0099/README.md) | [CCS811 Breakout · 27af3f](example_0099/README.md) | C3 |
+| [example_0643](example_0643/README.md) | [CO2-Ampel-Pro_v12 · b15559](example_0643/README.md) | C11, C12 |
 | [example_0097](example_0097/README.md) | [Conway Game of Life 1.3 · 27263e](example_0097/README.md) | C3 |
 | [example_0506](example_0506/README.md) | [DA16200 Thing Plus · d1a3bf](example_0506/README.md) | C1, C9 |
 | [example_0352](example_0352/README.md) | [Datalogger Shield · 92bf95](example_0352/README.md) | C3 |
 | [example_0624](example_0624/README.md) | [Dual Port Logging Shield · fb2b56](example_0624/README.md) | C1, C7 |
 | [example_0231](example_0231/README.md) | [EL Sequencer · 5cf2a6](example_0231/README.md) | C3 |
 | [example_0456](example_0456/README.md) | [electric imp shield · ba2ca5](example_0456/README.md) | C5 |
+| [example_0641](example_0641/README.md) | [ESP-WROOM02-Breakout_v10 · 550245](example_0641/README.md) | C6, C8, C9 |
 | [example_0106](example_0106/README.md) | [ESP32 BLDC Motor Driver · 2ae693](example_0106/README.md) | C9 |
 | [example_0183](example_0183/README.md) | [ESP32 Function · 49ad4d](example_0183/README.md) | C4 |
 | [example_0303](example_0303/README.md) | [ESP32 Lo Ra 1 Channel Gateway · 7c83a9](example_0303/README.md) | C4 |
@@ -494,6 +497,7 @@ Open an example to see why the board appears here. 639 boards, one example per b
 | [example_0207](example_0207/README.md) | [Qwiic Pi SHIM · 50ee58](example_0207/README.md) | C3 |
 | [example_0151](example_0151/README.md) | [Qwiic Shield for Raspberry Pi · 3e212d](example_0151/README.md) | C3 |
 | [example_0022](example_0022/README.md) | [Raspi Robot Board · 089c8d](example_0022/README.md) | C1, C3 |
+| [example_0640](example_0640/README.md) | [reCamera S101 OV5647 v1.1 · 0151a1](example_0640/README.md) | C11, C6, C13, C14 |
 | [example_0103](example_0103/README.md) | [Red Board · 28b546](example_0103/README.md) | C6, C7 |
 | [example_0582](example_0582/README.md) | [Red Board · ef4e7d](example_0582/README.md) | C6, C7 |
 | [example_0280](example_0280/README.md) | [Red Board Artemis · 738ab1](example_0280/README.md) | C16, C6 |

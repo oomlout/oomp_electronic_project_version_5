@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [input](../functional_block_input/README.md) / [potentiometer](../functional_block_input_potentiometer/README.md)
 
-**11 designs** · 11 uses · [Browse numbered examples](example/README.md)
+**12 designs** · 12 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -13,7 +13,7 @@
 - [example_0004](example/example_0004/README.md) · Slider Potentiometer easyC · B1
 - [example_0005](example/example_0005/README.md) · Digital Sandbox · B49
 
-[All 11 examples](example/README.md)
+[All 12 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

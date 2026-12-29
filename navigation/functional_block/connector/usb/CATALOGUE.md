@@ -13,7 +13,7 @@
 |---|---:|---:|
 | [Header](header/README.md) | 39 | 49 |
 
-## [Examples · 395](../../../../parts/functional_block_connector_usb/example/README.md)
+## [Examples · 396](../../../../parts/functional_block_connector_usb/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_connector_usb/example/example_0001/README.md) · Adafruit Metro RP2350 · B41
 - [example_0002](../../../../parts/functional_block_connector_usb/example/example_0002/README.md) · feather five · B22
@@ -24,6 +24,7 @@
 
 ## More specific functions
 
+- [Header](header/README.md)
 - [Micro b](micro_b/README.md)
 - [Mini b](mini_b/README.md)
 - [Solder pads](solder_pads/README.md)

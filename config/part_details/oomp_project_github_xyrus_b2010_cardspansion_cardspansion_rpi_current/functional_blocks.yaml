@@ -1,0 +1,49 @@
+title: cardspansion-rpi
+family: mcu_rp2350
+pattern:
+- board_pattern
+- mcu
+- rp2350
+note: An RP2350-Tiny module exposes several buses through an M.2 edge connector.
+check: Verify the intended host pinout. The connector shape alone does not establish interface compatibility.
+nodes:
+- - controller/rp2350
+  - RP2350-Tiny module
+  - - U1
+  - The module exposes USB, SPI, digital audio, I²C, UART and SWD.
+- - connector/card_edge
+  - M.2 E-key contact bank
+  - - J1
+  - The card edge carries the module signals, logic rail and return.
+- - indicator/led
+  - Power indicator
+  - - D1
+    - R1
+  - The LED connects to +3.3V with a 510 Ω series resistor.
+edges:
+- - 0
+  - 1
+  - Host buses
+  - /I2C-SCL
+  - /I2C-SDA
+  - /I2S-CK
+  - /I2S-SDIN
+  - /I2S-SDOUT
+  - /I2S-WS
+  - /LED1
+  - /LED2
+  - /SPI-CLK
+  - /SPI-CS
+  - /SPI-MISO
+  - /SPI-MOSI
+  - /SWCLK
+  - /SWDIO
+  - /UART-RX
+  - /UART-TX
+  - /USB-D+
+  - /USB-D-
+- - 1
+  - 2
+  - Rail
+  - +3.3V
+nested: {}

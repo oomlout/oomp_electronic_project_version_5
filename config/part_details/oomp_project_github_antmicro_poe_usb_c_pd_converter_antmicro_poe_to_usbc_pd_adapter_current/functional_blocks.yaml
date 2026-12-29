@@ -1,0 +1,628 @@
+title: PoE to USB-C PD adapter
+family: poe_usb_pd
+pattern:
+- board_pattern
+- power
+- converter
+- usb_pd
+note: The board separates PoE input and Ethernet pass-through from the main converter, USB-C output, and FTDI service
+  interface. The two LV14540 stages have distinct feedback networks.
+check: Confirm assembly options on the address straps, flash selection and fan supply links. The converter labels
+  describe schematic connectivity only.
+nodes:
+- - connector/ethernet
+  - RJ45 power and data input
+  - - J1
+    - C35
+    - C37
+    - R46
+    - Q3
+    - Q4
+    - R30
+    - R65
+    - R66
+    - R67
+    - R79
+  - Exposes four MDI pairs and the four VC power taps.
+- - power_supply/poe
+  - TPS2372 power entry
+  - - U1
+    - D1
+    - D2
+    - FB4
+    - FB5
+    - D3
+    - C1
+    - R1
+    - R2
+    - R4
+    - R5
+    - R6
+    - R8
+    - R10
+    - R49
+    - R64
+    - D7
+    - D8
+    - D9
+    - R27
+    - R68
+    - R71
+    - Q1
+    - Q2
+    - U13
+    - R77
+  - PoE input bridges feed the powered-device controller and power-good logic.
+- - power_supply/converter
+  - 28 V converter
+  - - U4
+    - R76
+    - R11
+    - R12
+    - C2
+    - C50
+    - C53
+    - C54
+    - D14
+    - R90
+  - The converter supplies the main power stage through its sense and trim circuit.
+- - power_supply/switching_converter/buck
+  - Adjustable VBUS buck
+  - - U2
+    - C3
+    - C4
+    - C5
+    - C6
+    - C7
+    - C8
+    - C9
+    - C10
+    - C56
+    - C57
+    - D4
+    - L1
+    - R9
+    - R13
+    - R14
+    - R15
+    - R16
+    - R18
+    - R78
+    - R92
+    - D17
+    - U12
+    - C40
+  - A feedback ladder changes the output of the LV14540 stage feeding VBUS.
+- - power_supply/switching_converter/buck
+  - 5 V buck
+  - - U7
+    - C17
+    - C18
+    - C19
+    - C20
+    - C21
+    - C22
+    - C23
+    - C24
+    - C55
+    - D5
+    - L3
+    - R24
+    - R25
+    - R26
+    - R80
+    - D16
+    - R91
+  - A separate LV14540 converter feeds +5V through R80.
+- - power_supply/regulator
+  - 3.3 V regulator
+  - - U11
+    - D19
+    - R81
+    - R94
+    - C51
+    - C52
+  - AP7366 supplies the logic rail through R81.
+- - communication/usb/power_delivery
+  - TPS65987 USB PD controller
+  - - U6
+    - R7
+    - R31
+    - R70
+    - R82
+    - C25
+    - C26
+    - C27
+    - C28
+    - R28
+    - R32
+    - R44
+    - R50
+    - R55
+    - R56
+    - R59
+    - R63
+    - SW1
+    - D10
+    - D11
+    - D12
+    - D13
+    - R29
+    - R58
+    - R83
+    - R84
+    - R3
+    - R45
+    - C15
+    - C33
+    - C34
+  - Monitors the CC lines and controls power switching and feedback.
+- - memory/flash/spi
+  - Shared configuration flash
+  - - U9
+    - U8
+    - R42
+    - R43
+    - R57
+    - R62
+    - R60
+    - R61
+    - D6
+    - C32
+    - J5
+    - R88
+  - The 74CBTLV3257 routes the SPI bus between the controller and FTDI paths.
+- - communication/usb_bridge
+  - FT4232H bridge
+  - - U5
+    - Y1
+    - C12
+    - C31
+    - C11
+    - C13
+    - C14
+    - C29
+    - C30
+    - C41
+    - C42
+    - C43
+    - C44
+    - FB2
+    - FB3
+    - R17
+    - R19
+    - R20
+    - R21
+    - R22
+    - R23
+    - R53
+    - R54
+    - R85
+    - R86
+    - R87
+  - Routes the USB data pair to the configuration and I2C interfaces.
+- - sensor/current
+  - INA230 output monitor
+  - - U3
+    - R33
+    - R34
+    - R35
+    - R36
+    - R37
+    - R38
+    - R39
+    - R40
+    - R41
+    - R51
+    - R52
+    - R69
+    - R73
+    - R89
+    - C16
+    - C46
+    - C47
+    - D18
+    - R93
+  - Measures the drop across the output shunt with a differential input filter.
+- - connector/usb/type_c
+  - USB-C output
+  - - J3
+    - U10
+    - FB1
+    - D15
+    - C39
+    - C58
+    - C62
+    - C63
+    - C64
+    - C65
+  - Carries current-monitored power, USB data and CC lines.
+- - connector/ethernet
+  - RJ45 data output
+  - - J2
+    - R47
+    - R48
+    - C36
+    - C38
+  - Passes the four MDI differential pairs to the second jack.
+- - drive/fan
+  - Fan controller
+  - - U14
+    - RT1
+    - R95
+    - R96
+    - R98
+    - R103
+    - R104
+    - R105
+    - R106
+    - R107
+    - R108
+    - C45
+    - C48
+    - C60
+    - C61
+    - J4
+    - R97
+    - Q5
+    - Q6
+    - C49
+    - C59
+    - R99
+    - R100
+    - R101
+    - R102
+    - R109
+    - R110
+  - The MAX31740 drives the fan output from its temperature input.
+- - mechanical/mounting
+  - Mounting and grounding
+  - - MP1
+    - MP2
+    - MP3
+    - MP4
+    - H1
+    - R72
+    - R74
+    - R75
+  - Three mounting pads have separate zero-ohm links to ground.
+- - test/point
+  - Measurement points
+  - - TP2
+    - TP3
+    - TP4
+    - TP5
+    - TP6
+    - TP7
+    - TP8
+    - TP9
+    - TP10
+    - TP11
+    - TP12
+    - TP13
+    - TP14
+    - TP15
+    - TP16
+    - TP17
+    - TP24
+    - TP25
+    - TP26
+    - TP29
+    - TP30
+    - TP31
+    - TP1
+    - TP19
+    - TP20
+    - TP21
+    - TP22
+    - TP32
+    - TP33
+    - TP34
+    - TP35
+    - TP36
+    - TP27
+    - TP28
+  - Probe points on the converter, FTDI and output sheets.
+edges:
+- - 0
+  - 1
+  - Power taps
+  - /PoE Supply and Ethernet/GRN_led
+  - /PoE Supply and Ethernet/VC1
+  - /PoE Supply and Ethernet/VC2
+  - /PoE Supply and Ethernet/VC3
+  - /PoE Supply and Ethernet/VC4
+- - 0
+  - 11
+  - MDI
+  - /PoE Supply and Ethernet/MDI0_N
+  - /PoE Supply and Ethernet/MDI0_P
+  - /PoE Supply and Ethernet/MDI1_N
+  - /PoE Supply and Ethernet/MDI1_P
+  - /PoE Supply and Ethernet/MDI2_N
+  - /PoE Supply and Ethernet/MDI2_P
+  - /PoE Supply and Ethernet/MDI3_N
+  - /PoE Supply and Ethernet/MDI3_P
+- - 1
+  - 2
+  - PoE
+  - /PoE Supply and Ethernet/VDD
+  - Net-(Q1-D)
+- - 2
+  - 3
+  - 28 V
+  - +28V
+- - 2
+  - 4
+  - 28 V
+  - +28V
+- - 3
+  - 6
+  - Feedback
+  - /Main Power Stage/TPS_FB1
+  - /Main Power Stage/TPS_FB2
+  - /Main Power Stage/TPS_FB3
+  - VBUS
+- - 4
+  - 5
+  - 5 V
+  - +5V
+- - 5
+  - 6
+  - Logic
+  - +3V3
+  - +5V
+- - 6
+  - 7
+  - SPI
+  - /Main Power Stage/PDC_LDO_3V3
+  - /Main Power Stage/TPS_CS
+  - /Main Power Stage/TPS_SCK
+  - /Main Power Stage/TPS_SDI
+  - /Main Power Stage/TPS_SDO
+- - 7
+  - 8
+  - SPI
+  - /FTDI USB-I2C converter/FTDI_MUX_SW
+  - /Main Power Stage/FTDI_CS
+  - /Main Power Stage/FTDI_SCK
+  - /Main Power Stage/FTDI_SDI
+  - /Main Power Stage/FTDI_SDO
+- - 8
+  - 10
+  - USB
+  - /FTDI USB-I2C converter/D+
+  - /FTDI USB-I2C converter/D-
+- - 6
+  - 10
+  - CC
+  - /USB Power Delivery and Ethernet output/C1_CC1
+  - /USB Power Delivery and Ethernet output/C1_CC2
+- - 6
+  - 9
+  - I2C
+  - /FTDI USB-I2C converter/SCL
+  - /FTDI USB-I2C converter/SDA
+  - /USB Power Delivery and Ethernet output/IN+
+- - 9
+  - 10
+  - Shunt
+  - /USB Power Delivery and Ethernet output/IN-
+- - 4
+  - 12
+  - Supply
+  - +5V
+nested:
+  B1:
+  - module: indicator
+    label: Jack LED control
+    refs:
+    - Q3
+    - Q4
+    - R30
+    - R65
+    - R66
+    - R67
+    - R79
+    note: Switches the yellow and green contacts on the jack.
+  B2:
+  - module: rectifier
+    label: Input bridges
+    refs:
+    - D1
+    - D2
+    - FB4
+    - FB5
+    - D3
+    - C1
+    note: Four taps feed the VDD and VSS rails.
+  - module: classification
+    label: Classification resistors
+    refs:
+    - R49
+    - R64
+    note: CLSA and CLSB each return to VSS.
+  - module: isolation
+    label: Power-good signalling
+    refs:
+    - Q1
+    - Q2
+    - U13
+    - R77
+    note: The PG network controls both MOSFET gates and the optocoupler input.
+  B3:
+  - module: indicator
+    label: 28 V indicator
+    refs:
+    - D14
+    - R90
+    note: D14 is fed from +28V.
+  B4:
+  - module: feedback
+    label: Programmable feedback
+    refs:
+    - U12
+    - R13
+    - R14
+    - R15
+    - R16
+    - R18
+    - C56
+    note: Three open-drain logic signals select taps on the feedback network.
+  - module: indicator
+    label: Output indicator
+    refs:
+    - R92
+    - D17
+    note: D17 monitors the filtered output.
+  - module: filter
+    label: Switching output
+    refs:
+    - L1
+    - C9
+    - C10
+    - C57
+    - D4
+    note: The inductor and capacitors smooth the switching node.
+  B5:
+  - module: feedback
+    label: Fixed feedback
+    refs:
+    - R25
+    - R26
+    - C55
+    note: Divides the output voltage for FB.
+  - module: indicator
+    label: 5 V indicator
+    refs:
+    - R91
+    - D16
+    note: D16 is tied to the +5V supply.
+  B7:
+  - module: indicator
+    label: GPIO indicators
+    refs:
+    - D10
+    - D11
+    - D12
+    - D13
+    - R29
+    - R58
+    - R83
+    - R84
+    note: Four series resistors link indicators to GPIO0 through GPIO3.
+  - module: configuration
+    label: Boot options
+    refs:
+    - R7
+    - R31
+    - R70
+    - R82
+    - SW1
+    - R59
+    note: The ADC divider pairs and the SPI strap select options.
+  - module: bypass
+    label: Local filtering
+    refs:
+    - C25
+    - C26
+    - C27
+    - C28
+    note: Bypasses supply and LDO rails.
+  B8:
+  - module: mux
+    label: SPI multiplexer
+    refs:
+    - U8
+    - R42
+    - R43
+    - R57
+    - R62
+    note: The FTDI_MUX_SW input controls bus selection.
+  - module: programming
+    label: Programmer contacts
+    refs:
+    - J5
+    - R88
+    note: Tag-Connect header carries flash signals.
+  B9:
+  - module: clock
+    label: 12 MHz clock
+    refs:
+    - Y1
+    - C12
+    - C31
+    note: The resonator spans OSCI and OSCO.
+  - module: filter
+    label: PHY and PLL supply
+    refs:
+    - C11
+    - C13
+    - C14
+    - C30
+    - FB2
+    - FB3
+    note: Two ferrite beads isolate the supply branches.
+  - module: pullups
+    label: I2C path
+    refs:
+    - R21
+    - R22
+    - R23
+    - R53
+    - R54
+    note: The ADBUS signals feed SCL and SDA through resistors.
+  B10:
+  - module: sense
+    label: Current shunt
+    refs:
+    - R73
+    - R52
+    - R89
+    - C46
+    note: R73 is between IN+ and IN-. R52 and R89 feed the monitor.
+  - module: address
+    label: I2C options
+    refs:
+    - R33
+    - R34
+    - R35
+    - R36
+    - R37
+    - R38
+    - R39
+    - R40
+    note: Check which A0 and A1 straps are fitted.
+  B11:
+  - module: protection
+    label: Line protection
+    refs:
+    - U10
+    - D15
+    note: Protects signal lines and the output rail.
+  B13:
+  - module: sense
+    label: Temperature input
+    refs:
+    - RT1
+    - R98
+    - R106
+    - C60
+    - C61
+    note: RT1 biases the SENSE node.
+  - module: drive
+    label: Fan switching
+    refs:
+    - Q5
+    - Q6
+    - C49
+    - C59
+    - R99
+    - R100
+    - R101
+    - R102
+    - R109
+    - R110
+    - J4
+    - R97
+    note: The PWM output feeds both the switching stage and J4.

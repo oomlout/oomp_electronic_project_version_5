@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [audio](../functional_block_audio/README.md) / [speaker](../functional_block_audio_speaker/README.md)
 
-**12 designs** · 13 uses · [Browse numbered examples](example/README.md)
+**13 designs** · 14 uses · [Browse numbered examples](example/README.md)
 
 ## Examples
 
@@ -13,7 +13,7 @@
 - [example_0004](example/example_0004/README.md) · Adafruit MEMENTO Camera Board · B60
 - [example_0005](example/example_0005/README.md) · Adafruit Py Badge · B38
 
-[All 12 examples](example/README.md)
+[All 13 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

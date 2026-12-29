@@ -6,7 +6,7 @@
 Compare barometers and altimeters. Check the pressure range and whether the board exposes a pressure port.
 
 <!-- square:start -->
-[31 boards in this branch](../../../../../parts/board_pattern_sensor_environmental_atmospheric_pressure/README.md) · [Navigation](README.md) · [AI notes](../../../../../parts/board_pattern_sensor_environmental_atmospheric_pressure/README_AI.md)
+[32 boards in this branch](../../../../../parts/board_pattern_sensor_environmental_atmospheric_pressure/README.md) · [Navigation](README.md) · [AI notes](../../../../../parts/board_pattern_sensor_environmental_atmospheric_pressure/README_AI.md)
 
 [<img src="../../../../../parts/board_pattern_sensor_environmental_atmospheric_pressure/pattern.svg" width="390" alt="Atmospheric pressure observed module frequencies">](../../../../../parts/board_pattern_sensor_environmental_atmospheric_pressure/pattern.svg) [<img src="../../../../../parts/oomp_project_github_adafruit_adafruit_lps2_x_pcb_adafruit_lps22_current/oomp_normalized/presentation/module_square.svg" width="390" alt="00896c board example">](../../../../../parts/board_pattern_sensor_environmental_atmospheric_pressure/example/example_0001/README.md)
 
@@ -14,18 +14,18 @@ Compare barometers and altimeters. Check the pressure range and whether the boar
 
 ## What the boards share
 
-Most frequent functions across 31 examples at this level. Each board counts once per function. These counts describe the saved designs.
+Most frequent functions across 32 examples at this level. Each board counts once per function. These counts describe the saved designs.
 
 | Function | Boards | Share |
 |---|---:|---:|
-| [Connector](../../../../functional_block/connector/README.md) | 31 | 100% |
-| [Sensor](../../../../functional_block/sensor/README.md) | 30 | 97% |
-| [Configuration](../../../../functional_block/configuration/README.md) | 19 | 61% |
-| [Level translation](../../../../functional_block/level_translation/README.md) | 19 | 61% |
-| [Power circuits](../../../../functional_block/power_supply/README.md) | 19 | 61% |
-| [Indicator](../../../../functional_block/indicator/README.md) | 18 | 58% |
+| [Connector](../../../../functional_block/connector/README.md) | 32 | 100% |
+| [Sensor](../../../../functional_block/sensor/README.md) | 31 | 97% |
+| [Level translation](../../../../functional_block/level_translation/README.md) | 20 | 62% |
+| [Power circuits](../../../../functional_block/power_supply/README.md) | 20 | 62% |
+| [Configuration](../../../../functional_block/configuration/README.md) | 19 | 59% |
+| [Indicator](../../../../functional_block/indicator/README.md) | 18 | 56% |
 
-## [Examples · 31](../../../../../parts/board_pattern_sensor_environmental_atmospheric_pressure/example/README.md)
+## [Examples · 32](../../../../../parts/board_pattern_sensor_environmental_atmospheric_pressure/example/README.md)
 
 - [example_0001](../../../../../parts/board_pattern_sensor_environmental_atmospheric_pressure/example/example_0001/README.md) · Adafruit LPS22 · 00896c
 - [example_0002](../../../../../parts/board_pattern_sensor_environmental_atmospheric_pressure/example/example_0002/README.md) · SparkFun BMP384 · 0c4fe4

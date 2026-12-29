@@ -1,0 +1,46 @@
+title: ACS72X-Breakout_v10
+family: sensor_current
+pattern:
+- board_pattern
+- sensor
+- current
+note: The ACS724 exposes its analogue current signal at a separate three-pin connector.
+check: Confirm the installed range and filter population. C2B is marked nb. The Eagle schematic omits the Nets layer
+  declaration. A temporary import restores that declaration and checks all six exported net groups against the original
+  PCB.
+nodes:
+- - sensor/current
+  - ACS724 sensor
+  - - IC1
+    - C1
+    - C2A0
+    - C2B0
+  - The current terminals and VIOUT connect to separate pin groups. FLT has two capacitor positions.
+- - connector/terminal
+  - Current path
+  - - P+0
+    - P-0
+  - Each terminal connects directly to a separate current input net.
+- - connector/header/power_data
+  - Measurement output
+  - - J1
+  - The header combines VCC, return and VIOUT.
+edges:
+- - 0
+  - 1
+  - Current
+  - IP+
+  - IP-
+- - 0
+  - 2
+  - Output
+  - VCC
+  - VIOUT
+nested:
+  B1:
+  - module: filter
+    label: Filter options
+    refs:
+    - C2A0
+    - C2B0
+    note: Both positions span the filter pin and ground.

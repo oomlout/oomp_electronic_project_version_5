@@ -9,14 +9,15 @@
 
 ## Connector groups
 
-5,248 connector references on 1,639 boards. [Classification guide](../../../../boards/functional_blocks/connectors/README.md)
+5,324 connector references on 1,685 boards. [Classification guide](../../../../boards/functional_blocks/connectors/README.md)
 
 | Group | Boards | Connectors |
 |---|---:|---:|
 | [0.4 mm](0_4_mm/README.md) | 14 | 14 |
-| [1.27 mm](1_27_mm/README.md) | 73 | 76 |
-| [2.54 mm](2_54_mm/README.md) | 1,532 | 4,316 |
-| [2 mm](2_mm/README.md) | 4 | 6 |
+| [1.27 mm](1_27_mm/README.md) | 74 | 78 |
+| [1 mm](1_mm/README.md) | 1 | 1 |
+| [2.54 mm](2_54_mm/README.md) | 1,570 | 4,381 |
+| [2 mm](2_mm/README.md) | 5 | 7 |
 | [3.5 mm](3_5_mm/README.md) | 2 | 2 |
 | [5.08 mm](5_08_mm/README.md) | 1 | 1 |
 | [Multi bank](multi_bank/README.md) | 3 | 3 |
@@ -28,9 +29,9 @@
 - [Page 3 · 1 contacts](connectors_003.md) · 150 references
 - [Page 4 · 1 contacts](connectors_004.md) · 150 references
 - [Page 5 · 1–30 contacts](connectors_005.md) · 150 references
-- [Page 6 · 30–160 contacts](connectors_006.md) · 80 references
+- [Page 6 · 30–160 contacts](connectors_006.md) · 87 references
 
-## [Examples · 3,055](../../../../parts/functional_block_connector_header/example/README.md)
+## [Examples · 3,057](../../../../parts/functional_block_connector_header/example/README.md)
 
 - [example_0001](../../../../parts/functional_block_connector_header/example/example_0001/README.md) · Adafruit Metro RP2350 · B40
 - [example_0002](../../../../parts/functional_block_connector_header/example/example_0002/README.md) · Adafruit LM3671 Buck · B2
@@ -47,6 +48,7 @@
 - [Beaglebone](beaglebone/README.md)
 - [Breakout](breakout/README.md)
 - [Control](control/README.md)
+- [Data](data/README.md)
 - [Dual six pin](dual_six_pin/README.md)
 - [Edison](edison/README.md)
 - [Encoder](encoder/README.md)
@@ -72,6 +74,7 @@
 - [Picowbell](picowbell/README.md)
 - [Pixel](pixel/README.md)
 - [Power](power/README.md)
+- [Power data](power_data/README.md)
 - [Power enable](power_enable/README.md)
 - [Qt py](qt_py/README.md)
 - [Raspberry pi](raspberry_pi/README.md)

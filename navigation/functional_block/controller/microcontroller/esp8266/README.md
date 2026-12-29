@@ -5,7 +5,7 @@
 
 [Part record](../../../../../parts/functional_block_controller_microcontroller_esp8266/README.md) · [Browse by function](../../../../../docs/functional_blocks/README.md)
 
-## [Examples · 6](../../../../../parts/functional_block_controller_microcontroller_esp8266/example/README.md)
+## [Examples · 8](../../../../../parts/functional_block_controller_microcontroller_esp8266/example/README.md)
 
 - [example_0001](../../../../../parts/functional_block_controller_microcontroller_esp8266/example/example_0001/README.md) · Adafruit ESP8266 Feather · B6
 - [example_0002](../../../../../parts/functional_block_controller_microcontroller_esp8266/example/example_0002/README.md) · Adafruit HUZZAH ESP8266 Basic Breakout · B4

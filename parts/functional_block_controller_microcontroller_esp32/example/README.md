@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Esp32 examples
 
-[Parent function](../README.md) · 57 distinct designs · 58 occurrences
+[Parent function](../README.md) · 58 distinct designs · 59 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -62,4 +62,5 @@
 | [example_0055](example_0055/README.md) | Spark Fun RTK Express · e8310f | sparkfun | 1 | 1 |
 | [example_0056](example_0056/README.md) | Spark Fun RTK Express Plus · fd6c1b | sparkfun | 1 | 1 |
 | [example_0057](example_0057/README.md) | Spark Fun Thing Plus ESP32 WROOM C · feec75 | sparkfun | 1 | 1 |
+| [example_0060](example_0060/README.md) | ESP32-D1-SPIx4 · d4df8b | aptimex | 1 | 1 |
 <!-- block-examples:end -->

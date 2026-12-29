@@ -13,4 +13,5 @@
 | [example_0006](example_0006/README.md) | Adafruit PC Joystick seesaw Breakout · c39d42 | adafruit | complete |
 | [example_0007](example_0007/README.md) | 2-Axis Joystick Breakout · ca582c | adafruit | complete |
 | [example_0008](example_0008/README.md) | Joypad Feather Wing · d4d705 | adafruit | complete |
+| [example_0009](example_0009/README.md) | RP2040-Joystick · 4f45ce | dan | proposed |
 <!-- pattern-examples:end -->

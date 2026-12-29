@@ -1,0 +1,108 @@
+title: BreadBoard-Power-Supply_v10
+family: power_converter_linear
+pattern:
+- board_pattern
+- power
+- converter
+- linear
+note: A switched input feeds two TS1117 regulators and two independently selected breadboard outputs.
+check: Check selector positions and actual jumper population before powering the breadboard.
+nodes:
+- - power_supply/input_switch
+  - Jack and USB selection
+  - - J1
+    - J2
+    - F1
+    - D1
+    - D2
+    - T1
+    - R1
+    - R2
+    - R5
+    - POWER0
+  - The switch routes the jack and fused VBUS to the input and MOSFET paths.
+- - power_supply/linear_regulator
+  - 5 V regulator
+  - - IC1
+    - C1
+    - C3
+    - C6
+    - C7
+  - TS1117 supplies the 5 V net from VIN.
+- - power_supply/linear_regulator
+  - 3.3 V regulator
+  - - IC2
+    - C2
+    - C4
+    - C5
+    - C8
+  - TS1117 supplies the 3.3 V net from VIN. The two input capacitor pairs share the VIN rail.
+- - indicator/status/power
+  - Rail indication
+  - - D3
+    - R3
+    - D4
+    - R4
+  - Each output rail feeds a diode through a 1 kΩ resistor.
+- - connector/header/power
+  - Breadboard rails
+  - - JP1
+    - JP2
+    - J3
+    - J4
+    - J5
+    - J6
+  - Each three-pin selector connects one rail to a pair of two-pin outputs.
+edges:
+- - 0
+  - 1
+  - Input
+  - VIN
+- - 0
+  - 2
+  - Input
+  - VIN
+- - 1
+  - 3
+  - Indication
+  - +5V
+- - 2
+  - 3
+  - Indication
+  - +3V3
+- - 1
+  - 4
+  - Output
+  - +5V
+- - 2
+  - 4
+  - Output
+  - +3V3
+nested:
+  B1:
+  - module: protection
+    label: USB input fuse
+    refs:
+    - F1
+    note: F1 sits between VBUS and the switch.
+  B2:
+  - module: bypass
+    label: 5 V filtering
+    refs:
+    - C6
+    - C7
+    note: Both capacitors connect the output to ground.
+  B3:
+  - module: bypass
+    label: 3.3 V filtering
+    refs:
+    - C5
+    - C8
+    note: Both capacitors span the 3.3 V rail.
+  B5:
+  - module: selection
+    label: Rail selection
+    refs:
+    - JP1
+    - JP2
+    note: Each selector has both supply voltages available.

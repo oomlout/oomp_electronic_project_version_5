@@ -3,7 +3,7 @@
 
 [functional_block](../functional_block/README.md) / [analog](../functional_block_analog/README.md) / [comparator](../functional_block_analog_comparator/README.md)
 
-**6 designs** · 6 uses · [Browse numbered examples](example/README.md)
+**7 designs** · 7 uses · [Browse numbered examples](example/README.md)
 
 ## More specific functions
 
@@ -17,7 +17,7 @@
 - [example_0004](example/example_0004/README.md) · buspirate5_hardware · B61
 - [example_0005](example/example_0005/README.md) · OBD II UART · B15
 
-[All 6 examples](example/README.md)
+[All 7 examples](example/README.md)
 
 [Record](working.yaml) · [AI notes](README_AI.md)
 <!-- block-examples:end -->

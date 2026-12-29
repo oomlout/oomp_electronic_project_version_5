@@ -1,5 +1,5 @@
 <!-- pattern-examples:start -->
-# Magnetic · 27 boards
+# Magnetic · 29 boards
 
 [Pattern](../README.md)
 
@@ -9,6 +9,7 @@
 | Compass | [Adafruit LSM303 AGR · f567c0](../../board_pattern_sensor_magnetic_compass/example/example_0006/README.md) | adafruit | complete |
 | Compass | [Adafruit LSM303 DLHC · a36d49](../../board_pattern_sensor_magnetic_compass/example/example_0005/README.md) | adafruit | complete |
 | Compass | [LSM303 breakout board · 94bd53](../../board_pattern_sensor_magnetic_compass/example/example_0004/README.md) | sparkfun | complete |
+| Compass | [PiicoDev MMC5603 · 60647e](../../board_pattern_sensor_magnetic_compass/example/example_0007/README.md) | core | proposed |
 | Compass | [Spark Fun HMC6343 Breakout · 7342c3](../../board_pattern_sensor_magnetic_compass/example/example_0003/README.md) | sparkfun | complete |
 | Compass | [Spark Fun LSM303 C 6 DOF IMU Breakout · 3f2db9](../../board_pattern_sensor_magnetic_compass/example/example_0002/README.md) | sparkfun | partial |
 | Magnetic field | [Adafruit HMC5883 L Compass · b879c5](../../board_pattern_sensor_magnetic_field/example/example_0007/README.md) | adafruit | complete |
@@ -23,6 +24,7 @@
 | Magnetic field | [MAG3110 Breakout · 904c9d](../../board_pattern_sensor_magnetic_field/example/example_0006/README.md) | sparkfun | complete |
 | Magnetic field | [MMC56x3 · 752be4](../../board_pattern_sensor_magnetic_field/example/example_0004/README.md) | adafruit | complete |
 | Magnetic field | [Qwiic MLX90393 Magnetometer · 408fd1](../../board_pattern_sensor_magnetic_field/example/example_0001/README.md) | sparkfun | complete |
+| Magnetic field | [sensor2 · 4bedd3](../../board_pattern_sensor_magnetic_field/example/example_0015/README.md) | daveatpanic | proposed |
 | Magnetic field | [Spark Fun HMC5883 L Breakout · ffc22d](../../board_pattern_sensor_magnetic_field/example/example_0014/README.md) | sparkfun | complete |
 | Magnetic field | [Spark Fun Magnetometer MMC5983 MA Qwiic Micro · 4ccd4a](../../board_pattern_sensor_magnetic_field/example/example_0002/README.md) | sparkfun | complete |
 | Hall switch | [Hall Effect Digital Output · ac9e2d](../../board_pattern_sensor_magnetic_hall_switch/example/example_0003/README.md) | soldered_electronics | complete |
