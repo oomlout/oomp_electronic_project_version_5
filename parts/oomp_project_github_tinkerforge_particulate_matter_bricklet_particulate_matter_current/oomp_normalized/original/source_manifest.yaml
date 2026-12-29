@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/particulate-matter-bricklet.git
+upstream_commit: ad6d4eba62ee4ad665b4c7b7df2b1a944586465b
+upstream_ref: ad6d4eba62ee4ad665b4c7b7df2b1a944586465b
+upstream_design: hardware/particulate-matter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/particulate-matter-bricklet/ad6d4eba62ee4ad665b4c7b7df2b1a944586465b/hardware/particulate-matter.kicad_pcb
+  sha256: aae8e1e41d8a5edbab2bb6626b46bb0b889c1aee0b64c68b8e39b632e1172b99
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/particulate-matter-bricklet/ad6d4eba62ee4ad665b4c7b7df2b1a944586465b/hardware/particulate-matter.sch
+  sha256: 9deec73076438619718e417573eb8536eebe317fbf27fc8efdcd027df7232f49
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/particulate-matter-bricklet/ad6d4eba62ee4ad665b4c7b7df2b1a944586465b/hardware/particulate-matter.pro
+  sha256: eb6f3dc91faf073b2f4f829af632ba2c3f17e1b15048c2859b8f64589d0efc21
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/particulate-matter-bricklet/ad6d4eba62ee4ad665b4c7b7df2b1a944586465b/README.rst
+  sha256: eed363819a2d7eff55a23c2baec6d4a08ab6fbb453e9fb8640aadf661be93484
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/particulate-matter-bricklet/ad6d4eba62ee4ad665b4c7b7df2b1a944586465b/hardware/LICENSE.txt
+  sha256: c4ba737de1100b841f241ed53e1d7fcb08ef0260ee283bc561d826f1c416d393
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: ba91650b1ed2
+  cache_sha256: 1fed27ddb35c334986032194980d3493f9468743c84dc3c55b255179ad3392ed
+  evidence_sha256: b25333264aa8043d3cc2b691ddcc0834cfd642d1c777572bbccfff47ffa347b3
+  nets: 23
+  connectivity: 13101257246a25ea878bed6eb811df21bfe5f6c32600471018855a3e95ccb66e
+  unconnected_fiducials: 4
+legacy_sheet: Eeschema 2

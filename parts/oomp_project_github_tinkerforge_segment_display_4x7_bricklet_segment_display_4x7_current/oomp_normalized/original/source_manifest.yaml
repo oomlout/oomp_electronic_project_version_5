@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/segment-display-4x7-bricklet.git
+upstream_commit: 027559222159299a8c0bfbef38b7c8ec8942bef9
+upstream_ref: 027559222159299a8c0bfbef38b7c8ec8942bef9
+upstream_design: hardware/segment-display-4x7
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/segment-display-4x7-bricklet/027559222159299a8c0bfbef38b7c8ec8942bef9/hardware/segment-display-4x7.kicad_pcb
+  sha256: a5c0f6c6946994313df0ce6eb27ece5d42329380178bd8e11029c47c5cfc4f3e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/segment-display-4x7-bricklet/027559222159299a8c0bfbef38b7c8ec8942bef9/hardware/segment-display-4x7.sch
+  sha256: 1758bfbd24422150b898090083baecab86d3658d0ad9b72c8433db6934288bb4
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/segment-display-4x7-bricklet/027559222159299a8c0bfbef38b7c8ec8942bef9/hardware/segment-display-4x7.pro
+  sha256: 197d82c8f921f08c211feeb7784a71425d93da0931aae2504166ff3eba21f8da
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/segment-display-4x7-bricklet/027559222159299a8c0bfbef38b7c8ec8942bef9/README.rst
+  sha256: 5c728afd98afb337f223e3c33be1ac4d6d1a3a76bbb49e3753477b86c7ae0a5e
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/segment-display-4x7-bricklet/027559222159299a8c0bfbef38b7c8ec8942bef9/hardware/LICENSE.txt
+  sha256: 5c210fca6690ad95221b071dd15d6432648a691dc98f7e3b7485d48951517e43
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 5da4047b2b43
+  cache_sha256: be239eede5bf7503d2f6bf285963ab7d971195dfde43b22c8b06fe8b8c5fb0db
+  evidence_sha256: 4042aedb9f85080fdfc7d3ac9a03b9eeeb182a88b9f91ee7c7032d172fc12886
+  nets: 20
+  connectivity: 3cfcef9f75e9922f1b533231fd766f2a7a14b229489dc617cfbcb098e91fdede
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 2

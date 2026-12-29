@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/TomNisbet/TommyPROM.git
+upstream_commit: 37189532d106be99a2145f64575014f8c2c064bb
+upstream_ref: 37189532d106be99a2145f64575014f8c2c064bb
+upstream_design: schematics/TommyPROM/TommyPROM-schematics
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/schematics/TommyPROM/TommyPROM-schematics.kicad_pcb
+  sha256: 43f29c5ea91273bf91bfe062fc2b1832d0bd84ad5f5f89cd61e3b280294c586c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/schematics/TommyPROM/TommyPROM-schematics.sch
+  sha256: 21c83f6fe8a7f3cf8bfd3c2faa7b669795a6a57011cf34733280f18e5c6a9d3b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/schematics/TommyPROM/TommyPROM-schematics.pro
+  sha256: a3c26308db70cf1162ef3132553758d8afd797768d443d0e632ea5e7ef256539
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/README.md
+  sha256: b56589fa1e0ff59d42643b02ccaecf0a6920c5fa1342f8235047be325d90cdc0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 262a404ae926
+  cache_sha256: d5ad652bec5d53df94c67c2762122676e3de52b45ff73f6f5191ad13a29039c2
+  evidence_sha256: 8e37c2ecacfe33607c02d019539f9d306b9e94cbe72e6d859186aba855b85dcf
+  nets: 33
+  connectivity: ca9a59eff336db897158a8c18e5723d712cfa753c54b865939db3291ed5b0181
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

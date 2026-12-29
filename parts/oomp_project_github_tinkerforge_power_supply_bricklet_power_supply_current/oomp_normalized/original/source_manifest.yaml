@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/power-supply-bricklet.git
+upstream_commit: 93c10b262cad3bd3cba2eadad2b274140ae6ec42
+upstream_ref: 93c10b262cad3bd3cba2eadad2b274140ae6ec42
+upstream_design: hardware/power-supply
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/power-supply-bricklet/93c10b262cad3bd3cba2eadad2b274140ae6ec42/hardware/power-supply.kicad_pcb
+  sha256: 50758a79a5b57772da7b61e0f3d543ab7d1b68d640ab15810811a33f66f807e3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/power-supply-bricklet/93c10b262cad3bd3cba2eadad2b274140ae6ec42/hardware/power-supply.sch
+  sha256: 958655ffe770252941aac75e28ac58c0f8aed5d97c06bc27bb18bcad7d2c4708
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/power-supply-bricklet/93c10b262cad3bd3cba2eadad2b274140ae6ec42/hardware/power-supply.pro
+  sha256: 83154f6fff6177d14ba72a7009336cf557fee4c6e39b853dfeef018d1f07b553
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/power-supply-bricklet/93c10b262cad3bd3cba2eadad2b274140ae6ec42/README.rst
+  sha256: 868eea45068ffc89385a542bf859865658d7352cc036d8f6e814c8f0193bb325
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/power-supply-bricklet/93c10b262cad3bd3cba2eadad2b274140ae6ec42/hardware/LICENSE.txt
+  sha256: 2e134ea4e7ea0f1f5e735b3341e9f25a2b1bf0ec827837887cb2fecb1f4a14e3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: ebbe7d8a1a39
+  cache_sha256: 8f6b1b71f0827fe57525ab2bb55ffe14c5375274a544e803f1fd7ae58b904d44
+  evidence_sha256: 202088302e5df92b126ecb4553487d38e33da94c4cf4368e91910d466cf9c704
+  nets: 31
+  connectivity: 8866577434818ca2bc7d7e0ee66ed49795ac38c688864aaf3d2848edc2c4feab
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 4

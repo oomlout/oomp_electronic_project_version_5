@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/ptc-bricklet.git
+upstream_commit: a929937e4cb77c7e31c23e4d9fd00742130f6219
+upstream_ref: a929937e4cb77c7e31c23e4d9fd00742130f6219
+upstream_design: hardware/ptc
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/ptc-bricklet/a929937e4cb77c7e31c23e4d9fd00742130f6219/hardware/ptc.kicad_pcb
+  sha256: e6d31430ec5960db5fd49f7389c741f9cc99da7a7e687127c805ac704412eeeb
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/ptc-bricklet/a929937e4cb77c7e31c23e4d9fd00742130f6219/hardware/ptc.sch
+  sha256: 00d38d129fae173fd2d1c6b3c22530b5105b57f4763b4a5a3b17f2308fc74cf8
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/ptc-bricklet/a929937e4cb77c7e31c23e4d9fd00742130f6219/hardware/ptc.pro
+  sha256: 7338608d7e503c7122104ac9a8d02550342889782974da7bc76dc8728340c9c8
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/ptc-bricklet/a929937e4cb77c7e31c23e4d9fd00742130f6219/README.rst
+  sha256: 3c68cd195696a6172b9545bfa639c0e9af6cac759ff0c3d7cacc494f22f3fcc5
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/ptc-bricklet/a929937e4cb77c7e31c23e4d9fd00742130f6219/hardware/LICENSE.txt
+  sha256: 5c210fca6690ad95221b071dd15d6432648a691dc98f7e3b7485d48951517e43
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 6e37e312fc00
+  cache_sha256: 71ef1968d2e67644b41da8e409724342bed9397bf965ffcc47e22593867cc988
+  evidence_sha256: 5a3b69be9d7165a89a2e5c9f0c02cb12516989dee8ce5d93cd9134d425110836
+  nets: 26
+  connectivity: ce78a21a95ebc9c1cfaacd516d1f67f452f68307a73e1e1d339693770163aa52
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 2

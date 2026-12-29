@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/temperature-v2-bricklet.git
+upstream_commit: 63e2d32ea01b36d8b13647bafee21a5f64d93125
+upstream_ref: 63e2d32ea01b36d8b13647bafee21a5f64d93125
+upstream_design: hardware/temperature-v2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/temperature-v2-bricklet/63e2d32ea01b36d8b13647bafee21a5f64d93125/hardware/temperature-v2.kicad_pcb
+  sha256: 26b2579615d409c8c91cd87176448c2aa3efdaece5e1337a16012fd27e19a58f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/temperature-v2-bricklet/63e2d32ea01b36d8b13647bafee21a5f64d93125/hardware/temperature-v2.sch
+  sha256: e342a762872dc3cc8b24679336fa22e00030c1647a4e0e78f7402fd881169a00
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/temperature-v2-bricklet/63e2d32ea01b36d8b13647bafee21a5f64d93125/hardware/temperature-v2.pro
+  sha256: 7b29ec4a107cff71a9cb420e74ba6c92a6d841abc75e7038031d90d1e8696778
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/temperature-v2-bricklet/63e2d32ea01b36d8b13647bafee21a5f64d93125/README.rst
+  sha256: c7bc51a27007ff1ead308414ce9a2a7a19ed3795336d42ba3521e0ccf8b22f29
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/temperature-v2-bricklet/63e2d32ea01b36d8b13647bafee21a5f64d93125/hardware/LICENSE.txt
+  sha256: f72a09a22240f54684d98e15b7daf6c848b764405f7281ea9d0b327c4c4807cc
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 860228a99c0a
+  cache_sha256: 311b2eec6ccb63e056f8507de34f7c906b6d8942ac84785f31e7efe0da5c16c4
+  evidence_sha256: 62eeefbef62efcb8fe72e44f6161ea69570341a6665bf83437d9b2f83174ac78
+  nets: 17
+  connectivity: 58edfd207106017f6186f3764fd954512ddbe9e666c6021e96d2caff65093a79
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 4

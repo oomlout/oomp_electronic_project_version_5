@@ -1,5 +1,9 @@
 # OOMP electronic projects for agents
 
+**Adding boards?** Follow [source intake](boards/ingestion/source_check/README.md). Check the source package, install the definition and record a handoff for the later build. Keep intake and production ledgers separate. The matching, generation and review commands below belong to later phases.
+
+For the audited bulk handoff, preview with `action_process_only.bat --dry-run`. The [two-pass processor](boards/ingestion/processing/README.md) automatically commits and pushes every 100 successful boards per pass unless given `--no-sync`.
+
 Start with [the human overview](README.md), [the board schema](config/part_details/README.md) and [asset coverage](report/board_assets.md). This is an AI-assisted reference collection. Keep original evidence, generated facts, inferred descriptions and human review decisions distinguishable.
 
 ## Refresh all board matches

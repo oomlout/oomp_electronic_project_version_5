@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/uv-light-bricklet.git
+upstream_commit: b435b478f7a423c41eb90f8475e9b95b2c37ea4d
+upstream_ref: b435b478f7a423c41eb90f8475e9b95b2c37ea4d
+upstream_design: hardware/uv-light
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/uv-light-bricklet/b435b478f7a423c41eb90f8475e9b95b2c37ea4d/hardware/uv-light.kicad_pcb
+  sha256: a05b9d3af4782957860954fb6004fdf5c8502feb5c402d572fcf26a2d4f53f08
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/uv-light-bricklet/b435b478f7a423c41eb90f8475e9b95b2c37ea4d/hardware/uv-light.sch
+  sha256: 847381c6e829e84ecb17f63f1c4108434f6996eb8b205c1c925f7ffdc10fba45
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/uv-light-bricklet/b435b478f7a423c41eb90f8475e9b95b2c37ea4d/hardware/uv-light.pro
+  sha256: 6abdca25f2505388f1eae39ddddc4dd321ee0e148e76675f1bff9e94dea05601
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/uv-light-bricklet/b435b478f7a423c41eb90f8475e9b95b2c37ea4d/README.rst
+  sha256: b0fb8cd0e1a2a3cf0fc7fd0fa94f2cf6b4509d5ce41d00227aee40b7dc81caae
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/uv-light-bricklet/b435b478f7a423c41eb90f8475e9b95b2c37ea4d/hardware/LICENSE.txt
+  sha256: 22fcf89652793762303c77039dc3afe376b1bb98b30bcb6ed9acb4dee0853bd3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 13a8ee717e5e
+  cache_sha256: 402278653ee483fdfbfaa10d8cb0c7cdba7cc98115422401e77e579f3eff2e12
+  evidence_sha256: 88cbe9c64f7730d4dfd1e7d196f8bbeaa962ee476b27224aac0a903310823ce9
+  nets: 10
+  connectivity: 61f7f3b5f9f653f384f0917bb7f72623d70a03b3cadaa59c0fc5c7a877d7722d
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2

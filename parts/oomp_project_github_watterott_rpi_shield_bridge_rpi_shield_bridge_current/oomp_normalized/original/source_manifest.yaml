@@ -1,0 +1,17 @@
+format: eagle
+upstream_repository: https://github.com/watterott/RPi-ShieldBridge.git
+upstream_commit: af9d7bcbd05a8ca040a0f837c0760651f2f8d45e
+upstream_ref: af9d7bcbd05a8ca040a0f837c0760651f2f8d45e
+upstream_design: hardware/RPi-ShieldBridge_v10
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/watterott/RPi-ShieldBridge/af9d7bcbd05a8ca040a0f837c0760651f2f8d45e/hardware/RPi-ShieldBridge_v10.brd
+  sha256: deedaeea1bb43b7a8882523ad09029f4d88c95073c9157f55c1a3b478a776b34
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/watterott/RPi-ShieldBridge/af9d7bcbd05a8ca040a0f837c0760651f2f8d45e/hardware/RPi-ShieldBridge_v10.sch
+  sha256: f74b9b43bf16101d9b877b9da189a41ba49150ef35ef59d75e4ee3d7751be093
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/watterott/RPi-ShieldBridge/af9d7bcbd05a8ca040a0f837c0760651f2f8d45e/README.md
+  sha256: 44aa5e1ec4232eb25dff52caae847bb8e7fdc217e74ab17eb74ef6bb556f7ee7
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/motorized-linear-poti-bricklet.git
+upstream_commit: 9ff7e6c04e7a1fed46e0d047a78e08dba8a9bdc7
+upstream_ref: 9ff7e6c04e7a1fed46e0d047a78e08dba8a9bdc7
+upstream_design: hardware/motorized-linear-poti
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/motorized-linear-poti-bricklet/9ff7e6c04e7a1fed46e0d047a78e08dba8a9bdc7/hardware/motorized-linear-poti.kicad_pcb
+  sha256: 6145822662867a462ff40b599500c19da89e3450aad1a71c2992333379638ece
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/motorized-linear-poti-bricklet/9ff7e6c04e7a1fed46e0d047a78e08dba8a9bdc7/hardware/motorized-linear-poti.sch
+  sha256: 48f0ae1ab8061af8d32c897845d4231e0f4f2afb7776aba20fe8b05f0e503c61
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/motorized-linear-poti-bricklet/9ff7e6c04e7a1fed46e0d047a78e08dba8a9bdc7/hardware/motorized-linear-poti.pro
+  sha256: 4132b9ae83e43d976e9e85a20d4c14f30534a3aa85479942e112d6de9b3c3545
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/motorized-linear-poti-bricklet/9ff7e6c04e7a1fed46e0d047a78e08dba8a9bdc7/README.rst
+  sha256: c28d2b9cace6a137efcc94c25b2194ed7139a8b108a69ef8b8d0cb156e5e839c
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/motorized-linear-poti-bricklet/9ff7e6c04e7a1fed46e0d047a78e08dba8a9bdc7/hardware/LICENSE.txt
+  sha256: 22fcf89652793762303c77039dc3afe376b1bb98b30bcb6ed9acb4dee0853bd3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 541c5235f321
+  cache_sha256: 50db85d09e515651daa6565b12da17af63fb2dff8d7a9d519a25ea122b5b18e3
+  evidence_sha256: db65a5cb35288598b3e762b1e20e02710cda2c10ac5aeca04bf8435c51f35a3f
+  nets: 24
+  connectivity: 36d18852ec2be739048ba0caefcaf86f040e961054bf3bc7f798b044f66ef7ed
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 2

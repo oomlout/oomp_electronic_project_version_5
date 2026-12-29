@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/sd-card-bricklet.git
+upstream_commit: 5f4e47bcfa451a2f454dfe0fe7fb168b0afb6997
+upstream_ref: 5f4e47bcfa451a2f454dfe0fe7fb168b0afb6997
+upstream_design: hardware/sd-card
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/sd-card-bricklet/5f4e47bcfa451a2f454dfe0fe7fb168b0afb6997/hardware/sd-card.kicad_pcb
+  sha256: 878aeebbca045d16ed668e86d217257f4e439ca5583b8c4840386e153dd23b58
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/sd-card-bricklet/5f4e47bcfa451a2f454dfe0fe7fb168b0afb6997/hardware/sd-card.sch
+  sha256: e32786ff3cd4b18ce5f5dc6e884c221ed2096c0ad615cc3ee8142fe52eaeede8
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/sd-card-bricklet/5f4e47bcfa451a2f454dfe0fe7fb168b0afb6997/hardware/sd-card.pro
+  sha256: d6f6db8e52b0a20ad1d7d95d8f8879656e007de586802494d50b7ed216c8adc9
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/sd-card-bricklet/5f4e47bcfa451a2f454dfe0fe7fb168b0afb6997/README.rst
+  sha256: c666d38d3b4eeb5e605551a1ce29c2e00ac35b8b17f7e603cf7426e9c06a1b62
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/sd-card-bricklet/5f4e47bcfa451a2f454dfe0fe7fb168b0afb6997/hardware/LICENSE.txt
+  sha256: 70f40d43cea7878aa8df5ce46e980e6850be752c12206282b18b97912e296d65
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: e65d10e7c74c
+  cache_sha256: c9484f874f913a360c3ba77aabd982ac44e58f9bd4433906c1aa6ca0caadfca2
+  evidence_sha256: eaa9a7066d425d7e8cf3d0ca4839af54a8a124bdb295945235e68e9721cc6e3d
+  nets: 31
+  connectivity: 624c72800e89572b28205701258cfa69a3d522fb300d3437c7ea3d2027438657
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 4

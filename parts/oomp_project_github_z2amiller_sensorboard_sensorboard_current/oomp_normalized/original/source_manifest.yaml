@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/z2amiller/sensorboard.git
+upstream_commit: 1cc4190ea89385d12b81b523408ae3b3c466286c
+upstream_ref: 1cc4190ea89385d12b81b523408ae3b3c466286c
+upstream_design: hardware/sensorboard/sensorboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/z2amiller/sensorboard/1cc4190ea89385d12b81b523408ae3b3c466286c/hardware/sensorboard/sensorboard.kicad_pcb
+  sha256: 1ed10f03a606241ce0c1c32309d52b927bbd2ae2b0d24c655973aaf3148cdc66
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/z2amiller/sensorboard/1cc4190ea89385d12b81b523408ae3b3c466286c/hardware/sensorboard/sensorboard.sch
+  sha256: 91ce1bba60e18e516d2ec6effd70ea36f4e70b15c2237178a4577d61f0738584
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/z2amiller/sensorboard/1cc4190ea89385d12b81b523408ae3b3c466286c/hardware/sensorboard/sensorboard.pro
+  sha256: 7b90d7ed2d1c1e7545a158a2bf300d8c4fd1438263718e717d8796ae228cc47e
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/z2amiller/sensorboard/1cc4190ea89385d12b81b523408ae3b3c466286c/hardware/sensorboard/sensorboard-cache.lib
+  sha256: bd83586035e138381eb5024188f68d416874d521cb6350d3f30c77afd09e53d8
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/z2amiller/sensorboard/1cc4190ea89385d12b81b523408ae3b3c466286c/LICENSE.md
+  sha256: 69ff0ec17841acd8fba8d052f7b84f4771f37dd37b7d629e0f0f74725b73b5fe
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/z2amiller/sensorboard/1cc4190ea89385d12b81b523408ae3b3c466286c/README.md
+  sha256: 119ea1bbd607d82b3ba654263c40a8d3bdac8ae24c6b8b67cdbf077d0ab8529e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/oled-64x48-bricklet.git
+upstream_commit: 8c0e01368ee11ddff520f6785383d2a5ab5d2a78
+upstream_ref: 8c0e01368ee11ddff520f6785383d2a5ab5d2a78
+upstream_design: hardware/oled-64x48
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/oled-64x48-bricklet/8c0e01368ee11ddff520f6785383d2a5ab5d2a78/hardware/oled-64x48.kicad_pcb
+  sha256: 700720caded791d0b4e6d68ca9a521f32e06fcdf164d69d8f81def9732e4060c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/oled-64x48-bricklet/8c0e01368ee11ddff520f6785383d2a5ab5d2a78/hardware/oled-64x48.sch
+  sha256: 79612cc7fc5ad7587c5a21c2296685b6d5468649c9f9a7cfd6a92ea81867118b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/oled-64x48-bricklet/8c0e01368ee11ddff520f6785383d2a5ab5d2a78/hardware/oled-64x48.pro
+  sha256: f796d5930e8ff493fb20a369daba921af22d0ae2b621fd45f3052869a2f6e8c5
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/oled-64x48-bricklet/8c0e01368ee11ddff520f6785383d2a5ab5d2a78/README.rst
+  sha256: f2e08b215afd89c6e134acda475d854d81da12a9f530597ada66d5856b414f87
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/oled-64x48-bricklet/8c0e01368ee11ddff520f6785383d2a5ab5d2a78/hardware/LICENSE.txt
+  sha256: 22fcf89652793762303c77039dc3afe376b1bb98b30bcb6ed9acb4dee0853bd3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 078cc49606f5
+  cache_sha256: 40882c4dfcb876f1f1ce1de76bf9ac0403126260ea5c7395cf6a3a2a878844ee
+  evidence_sha256: 6f623d3580fde9823b5616f58484cbe503a20dabca3541710642dba7cc0b6e34
+  nets: 21
+  connectivity: 85b99d6677e46b2e104cb95744e3958fc8eddbfe1cc9cdaeebcdde3ff6b53ad7
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 2

@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "6dc533e780e7b1414426cb71df4672c251e4c99b77c966627a1be62e1d4352f1",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-5aaypng2\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "4a9625d375cab2c76fbcfa57ea52b1719e019dc8e507b27e04e2c1e625c28775",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-5aaypng2\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "69430d65401f950f263700cfc5e4e17054f30c75a9bd7e0d0736dd52dbe4d04b",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-5aaypng2\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "f9b4ce754078dc557f468503209ba51d97cfe8243ae285aeff776f7f356e4e8d",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-5aaypng2\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "23f37b93110b4ffbb7b217e2a8bc3ec096de2c21c554ba13d77b0c6aa1a204aa",
+    "working.kicad_sch": "2d50297f24d7ae7e5a7c2e15a5903c1c2533f19dffb5cf7004cf8bb88fde8aca",
+    "working.kicad_pro": "69430d65401f950f263700cfc5e4e17054f30c75a9bd7e0d0736dd52dbe4d04b",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 4,
+    "symbols_converted": 0,
+    "symbols_skipped": 4
+  },
+  "footprints": [
+    {
+      "reference": "G***",
+      "source": "kicad-libraries:Logo_TF_10x12",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "VAL",
+      "source": "kicad-libraries:WEEE_7mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "P1",
+      "source": "tinkerforge:CON-SENSOR2",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U1",
+      "source": "kicad-libraries:DC-Protect",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "cache:tinkerforge_DC-Protect",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0101"
+      ],
+      "source": "cache:tinkerforge_GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "P1"
+      ],
+      "source": "cache:tinkerforge_CON-SENSOR2-BLANK",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0102"
+      ],
+      "source": "cache:tinkerforge_GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 2,
+    "netlist_nets": 8,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/rgb-led-button-bricklet.git
+upstream_commit: 0d9d00e7650d69419904038de62ec7c5259d69ea
+upstream_ref: 0d9d00e7650d69419904038de62ec7c5259d69ea
+upstream_design: hardware/rgb-led-button
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-button-bricklet/0d9d00e7650d69419904038de62ec7c5259d69ea/hardware/rgb-led-button.kicad_pcb
+  sha256: 88a183587358099236f8bacdd2a3d80961c7a2edf746b5c592b60c3ce213d3c9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-button-bricklet/0d9d00e7650d69419904038de62ec7c5259d69ea/hardware/rgb-led-button.sch
+  sha256: 9b9abebd440a74e558444d380ec392c3d7ae93f30413d7bbe7e2d4292acfe27d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-button-bricklet/0d9d00e7650d69419904038de62ec7c5259d69ea/hardware/rgb-led-button.pro
+  sha256: ceb463fb68e03c283679c3485a36005d722f7ec8fc7f4f0d04a01dbe1d9401b1
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-button-bricklet/0d9d00e7650d69419904038de62ec7c5259d69ea/README.rst
+  sha256: a83845c44e28c8dc9f969bf7b5145843a90752a8413b9e72e51413ecb03a9c1d
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/rgb-led-button-bricklet/0d9d00e7650d69419904038de62ec7c5259d69ea/hardware/LICENSE.txt
+  sha256: c4ba737de1100b841f241ed53e1d7fcb08ef0260ee283bc561d826f1c416d393
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 8f9b91daec1e
+  cache_sha256: 6bca84a5efde29cd530734f073f6d338d9737a70b00e4230842c386d3aba035c
+  evidence_sha256: 27f77ad4b7487513e9d81192a4f07018097d8fd2d7aa3b75395331790f60cac2
+  nets: 20
+  connectivity: 1cae311f5db525e0250a824f243710581f73c01fe1c5bc24b310c5a7cd0c408f
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 2

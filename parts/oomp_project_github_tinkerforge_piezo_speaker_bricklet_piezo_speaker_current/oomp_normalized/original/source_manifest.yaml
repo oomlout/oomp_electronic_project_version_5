@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/piezo-speaker-bricklet.git
+upstream_commit: c45a1a5e7b022e86190d542541d06434795b2b35
+upstream_ref: c45a1a5e7b022e86190d542541d06434795b2b35
+upstream_design: hardware/piezo-speaker
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/piezo-speaker-bricklet/c45a1a5e7b022e86190d542541d06434795b2b35/hardware/piezo-speaker.kicad_pcb
+  sha256: 637d76f41963446f9a340bc4e4327a95e2fb59826d295d9f351f05cd5f44eb45
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/piezo-speaker-bricklet/c45a1a5e7b022e86190d542541d06434795b2b35/hardware/piezo-speaker.sch
+  sha256: ff53274bfef74b816b28cda89447b1b68d851895037adfd21acdae3aab0fffb4
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/piezo-speaker-bricklet/c45a1a5e7b022e86190d542541d06434795b2b35/hardware/piezo-speaker.pro
+  sha256: 704a10836b100cd918e3cfbde930a69addaea76748d2d81484abebe287c2b568
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/piezo-speaker-bricklet/c45a1a5e7b022e86190d542541d06434795b2b35/README.rst
+  sha256: 5f11578a18f9a899e919642e162be3c3324dbae5d724f7ec6fec436a873daf33
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/piezo-speaker-bricklet/c45a1a5e7b022e86190d542541d06434795b2b35/hardware/LICENSE.txt
+  sha256: 5c210fca6690ad95221b071dd15d6432648a691dc98f7e3b7485d48951517e43
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 095dd6e63307
+  cache_sha256: 046e3cd913ae60d9a8dc3b6bd4f03acc53dd7f4047a925f698ac956b8d59cab9
+  evidence_sha256: 5a31fece88f14545ab405178ba22619b6158c63b2c2b31016a4dd89e2e49aebe
+  nets: 14
+  connectivity: 44d48fdb8d486e087b14263267b8b8c678cfc9ea5a0f0d1af9b24fa068970a65
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2
