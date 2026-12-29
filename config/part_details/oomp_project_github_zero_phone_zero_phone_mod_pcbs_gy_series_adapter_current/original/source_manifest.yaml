@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ZeroPhone/ZeroPhone-Mod-PCBs.git
+upstream_commit: 2193c87adc67cb692baa85bcb31ae0a71d77813a
+upstream_ref: 2193c87adc67cb692baa85bcb31ae0a71d77813a
+upstream_design: gy_sensor_adapter/gy_series_adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/gy_sensor_adapter/gy_series_adapter.kicad_pcb
+  sha256: 9a77cdeecbdecae4a93f4e98ecdce30e254704fd63a43d601b7c044e93828264
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/gy_sensor_adapter/gy_series_adapter.sch
+  sha256: c7b67bd8a0a0180a93688a98756e75ff134a685622a896563e18cae35995dd1e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/gy_sensor_adapter/gy_series_adapter.pro
+  sha256: a2e58457913da31a5b5678af814d2a9820a07025014a27f844a9333cfb8a6ad4
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/gy_sensor_adapter/gy_series_adapter-cache.lib
+  sha256: 56b760d683484201e0ebd33d6fdc8c0697b5d866367c76b57a68755ba9383de2
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/README.md
+  sha256: 06e001708f554a1670fadec828ea50bb07630b41c0205bed681e69a06f32b3d8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

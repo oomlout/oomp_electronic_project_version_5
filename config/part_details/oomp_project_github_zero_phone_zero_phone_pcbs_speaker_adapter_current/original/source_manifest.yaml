@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ZeroPhone/ZeroPhone-PCBs.git
+upstream_commit: e6696c636204e45b03c0736a434b7f4f8f222a6c
+upstream_ref: e6696c636204e45b03c0736a434b7f4f8f222a6c
+upstream_design: speaker_adapter/speaker_adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/speaker_adapter/speaker_adapter.kicad_pcb
+  sha256: 86881e8820683744aec806c9e6129ec2f5fddee8f6801e487bf45f6bff03816c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/speaker_adapter/speaker_adapter.sch
+  sha256: 8e39bfa1a18f12d776ddb769e1177624e23a3bb289057c0e9b495cb5e053317d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/speaker_adapter/speaker_adapter.pro
+  sha256: 3a817659e9e09bcc64340bfda88a7ade2e4707f20d208fa84f9beaa8de994f1e
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/speaker_adapter/speaker_adapter-cache.lib
+  sha256: d63431b34ad6215e5b8cb31c41600fa4913b8ff6beff17a1ea76f3b42f1794ea
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/LICENSE.md
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/README.md
+  sha256: 9747149a894ae55e0cf6c0934a6c7d9cb009e2f05d556fb6ed67031089e516a8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

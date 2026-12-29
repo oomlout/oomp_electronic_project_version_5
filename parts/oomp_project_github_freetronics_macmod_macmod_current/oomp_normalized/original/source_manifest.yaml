@@ -1,0 +1,26 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/MACMOD.git
+upstream_commit: 75ac63cd6f13d8923cec6c222efaf534322a7a70
+upstream_ref: 75ac63cd6f13d8923cec6c222efaf534322a7a70
+upstream_design: MACMOD
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/MACMOD/75ac63cd6f13d8923cec6c222efaf534322a7a70/MACMOD.brd
+  sha256: 2e79dcba16341a0e771b03a0244033ba75232a66d3fe204a5fbaedfcc50fd623
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/MACMOD/75ac63cd6f13d8923cec6c222efaf534322a7a70/MACMOD.sch
+  sha256: b2a62e1545e7fc975ff5fb7ec7535dd4e5ccfcdaacdb4684a3b328ef273a7164
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/MACMOD/75ac63cd6f13d8923cec6c222efaf534322a7a70/README.md
+  sha256: 312a31b4048ff74295d714aad3ec85bfdc267d1f9e0804d76e5175aac7856cef
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/MACMOD/75ac63cd6f13d8923cec6c222efaf534322a7a70/license/Changes.txt
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/3-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/MACMOD/75ac63cd6f13d8923cec6c222efaf534322a7a70/license/Contrib.txt
+  sha256: ece9deee4d81f5f3cf03a68641501490b7c0a157766e8f83dc4cd86a050d79b0
+- path: upstream/4-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/MACMOD/75ac63cd6f13d8923cec6c222efaf534322a7a70/license/License_TAPR.txt
+  sha256: fb4f4bbe0c9027d8a04f889f1de9af79915d4ccb31423e2bf4414d97e03ce539
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

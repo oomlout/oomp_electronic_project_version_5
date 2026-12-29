@@ -1,0 +1,26 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/LSGTB.git
+upstream_commit: 6558d299c41c9dc73eab84e791abd9d78e19fc14
+upstream_ref: 6558d299c41c9dc73eab84e791abd9d78e19fc14
+upstream_design: LSGTB
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/LSGTB/6558d299c41c9dc73eab84e791abd9d78e19fc14/LSGTB.brd
+  sha256: 3d660225aa13afcab5f908cc76d1aeb765c2a2aba31941af7c6f055e1175554f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/LSGTB/6558d299c41c9dc73eab84e791abd9d78e19fc14/LSGTB.sch
+  sha256: 04b894b0f4a22b967927fe2dcf85178adb9d7db88936b3e250d8fcc1344afaeb
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/LSGTB/6558d299c41c9dc73eab84e791abd9d78e19fc14/README.md
+  sha256: 2a3bdd445ed53f175414f0c04c3dddb223f94971c5d030053a2eb5fe4ab8ab58
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/LSGTB/6558d299c41c9dc73eab84e791abd9d78e19fc14/license/Changes.txt
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/3-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/LSGTB/6558d299c41c9dc73eab84e791abd9d78e19fc14/license/Contrib.txt
+  sha256: fc74ab38e8d5cac53fc071fdd1c78ac083be54249a894b0f670a0c5df5aa2067
+- path: upstream/4-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/LSGTB/6558d299c41c9dc73eab84e791abd9d78e19fc14/license/License_TAPR.txt
+  sha256: fb4f4bbe0c9027d8a04f889f1de9af79915d4ccb31423e2bf4414d97e03ce539
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

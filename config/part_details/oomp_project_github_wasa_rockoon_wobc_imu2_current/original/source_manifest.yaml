@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/wasa-rockoon/WOBC.git
+upstream_commit: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_ref: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_design: hardware/components/IMU2/IMU2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/IMU2/IMU2.kicad_pcb
+  sha256: 9bb3fe12e403fe66426157be96cb1525d63e086d25c351cc9e7a2024d46097c1
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/IMU2/IMU2.kicad_sch
+  sha256: a2c09148459a86aacd2a771384a33bf833e1efa2339ed80a25054b6e1ae9c2ac
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/IMU2/IMU2.kicad_pro
+  sha256: 37b87ef6d4c9e3b83b80d31465a903592cc1ab76b3efce51156d9fcab6ed6b43
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/IMU2/fp-lib-table
+  sha256: a53dede46cc7830cc0125ae7213de9168b5e2b3746db4d2f867bef89c4164eed
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/IMU2/sym-lib-table
+  sha256: 6531b6e7d3fe3feb762b092dc47f941e18fc0530d2582273656b62afd923a4f7
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/LICENSE
+  sha256: ae9cc88a0a73856c6c03de28000c92870b3230f2b9691605be6e97dd0828b5bc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/README.md
+  sha256: c403dcb066a23cf6d7cfb4f0b953a3c5f7d6f093df330eb27784312a6daa20db
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/components/IMU2/fp-lib-table
+  - hardware/components/IMU2/sym-lib-table
+  footprints: 10
+  symbols: 17
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

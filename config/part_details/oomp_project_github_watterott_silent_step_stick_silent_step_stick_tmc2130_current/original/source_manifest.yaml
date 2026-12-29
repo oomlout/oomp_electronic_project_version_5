@@ -1,0 +1,17 @@
+format: eagle
+upstream_repository: https://github.com/watterott/SilentStepStick.git
+upstream_commit: 098b7518b0de31e6a12fda78c68ae2666b81fbb6
+upstream_ref: 098b7518b0de31e6a12fda78c68ae2666b81fbb6
+upstream_design: hardware/SilentStepStick-TMC2130_v10
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/watterott/SilentStepStick/098b7518b0de31e6a12fda78c68ae2666b81fbb6/hardware/SilentStepStick-TMC2130_v10.brd
+  sha256: 91eca5eea1de798f8d13bbb7dd0736282d75e6231392dafff9051bb95f00927d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/watterott/SilentStepStick/098b7518b0de31e6a12fda78c68ae2666b81fbb6/hardware/SilentStepStick-TMC2130_v10.sch
+  sha256: 9d2003b2a940335a38f188cb9d3a44f0ae6ef5d7d76bfc25469480ff43657913
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/watterott/SilentStepStick/098b7518b0de31e6a12fda78c68ae2666b81fbb6/README.md
+  sha256: deaa46a6b668637ed462ae9bd488db35bcaace26209e91b0661f60052ac0858c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

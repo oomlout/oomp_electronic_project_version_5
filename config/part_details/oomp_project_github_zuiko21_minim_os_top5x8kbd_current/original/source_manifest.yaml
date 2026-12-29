@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/zuiko21/minimOS.git
+upstream_commit: f4229ba67af2e947f4a2e09b5605c2b5ef8452a0
+upstream_ref: f4229ba67af2e947f4a2e09b5605c2b5ef8452a0
+upstream_design: hard/kicad/top5x8kbd/top5x8kbd
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/top5x8kbd/top5x8kbd.kicad_pcb
+  sha256: cb94654ab9e3616af77af96a812a1b0ce6978317dfd02ec12e21136c761aecca
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/top5x8kbd/top5x8kbd.sch
+  sha256: b275368cd6cef0859fe2f1a947fd2704ac19faa04d1e8646b6943023e79e3d4d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/top5x8kbd/top5x8kbd.pro
+  sha256: c536b3266f5867e80410c02dd7970f77ed7a4a1d0b5e2c503f21c65c3ff4d334
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/top5x8kbd/top5x8kbd-cache.lib
+  sha256: a7705d05dabdbb676f65ee3f02044a097439dd25b06e3d0e1c8803815c801c1c
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/LICENSE
+  sha256: ad77e23c98559d29e3a61c8fc48d4960a91f150ed705805525aed46a19d5ebc1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/README.md
+  sha256: a669e43d61a8dfc5ca569fd8f8a46aceca932767fe817135ece7a6b014704ccb
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/README.md
+  sha256: e1d3bb7e465d8ef7fb065f111bc85bbddbf3687d8e7136d28b5e50d4a258d41a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

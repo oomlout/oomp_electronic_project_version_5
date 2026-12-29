@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/wasa-rockoon/WOBC.git
+upstream_commit: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_ref: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_design: hardware/components/GPS/GPSPassive/GPSPassive
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/GPS/GPSPassive/GPSPassive.kicad_pcb
+  sha256: 887b34e02e4bb292ad4588a5800821a0390335aabf36679594f49ec673e52c0a
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/GPS/GPSPassive/GPSPassive.kicad_sch
+  sha256: 1ef4fe6cbfd4aa017dd1ee125790febe8d78ce307ac600dff208a5a832b6cabc
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/GPS/GPSPassive/GPSPassive.kicad_pro
+  sha256: 399b4f51c66d429e141f279550eaa704ef0fab5035b612e0c36f9362c6899b16
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/GPS/GPSPassive/fp-lib-table
+  sha256: 136493053109366b7a2f02598f9d37f6a01c86d2da8021c0ce2d7217096d642d
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/GPS/GPSPassive/sym-lib-table
+  sha256: 00432c4dbe18d5086146b544790d7db63eb5665b76802746055afbd889604a41
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/LICENSE
+  sha256: ae9cc88a0a73856c6c03de28000c92870b3230f2b9691605be6e97dd0828b5bc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/README.md
+  sha256: c403dcb066a23cf6d7cfb4f0b953a3c5f7d6f093df330eb27784312a6daa20db
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/components/GPS/GPSPassive/fp-lib-table
+  - hardware/components/GPS/GPSPassive/sym-lib-table
+  footprints: 15
+  symbols: 20
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

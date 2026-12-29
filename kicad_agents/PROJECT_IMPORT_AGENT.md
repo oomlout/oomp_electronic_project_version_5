@@ -1,6 +1,6 @@
 # Project import agent
 
-For the pinned catalogue expansion, follow the [sequential expansion and recovery guide](../boards/ingestion/expansion/README.md). The staged queue has its own supervisor, evidence checks and restart command.
+For new board intake follow [the source checklist](../boards/ingestion/source_check/README.md). Collect the original files and authored definition, verify them, install new IDs and record the handoff. Stop there. Defer technical investigation. The old TODO queue and full build procedures below apply only when requested separately. Never restart the expansion supervisor to collect sources.
 
 For a sustained queue run use `py -3 -u -m boards.ingestion.intake.working` from the repository root after checking for a live supervisor. It invokes the helper once per repository and stops for review or a failed check. If TODO rows remain at exhaustion, follow [the existing-repository checks](../boards/ingestion/README.md#repositories-already-in-config) for additional boards sharing a GitHub repository.
 

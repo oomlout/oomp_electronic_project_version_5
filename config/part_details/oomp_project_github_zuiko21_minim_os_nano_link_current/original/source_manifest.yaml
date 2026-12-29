@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/zuiko21/minimOS.git
+upstream_commit: f4229ba67af2e947f4a2e09b5605c2b5ef8452a0
+upstream_ref: f4229ba67af2e947f4a2e09b5605c2b5ef8452a0
+upstream_design: hard/kicad/nanoLink/nanoLink
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/nanoLink/nanoLink.kicad_pcb
+  sha256: a726634ef855c9442576738840d462b18f33d1280d9ba45c0217d5a9227f22b6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/nanoLink/nanoLink.sch
+  sha256: d1d17fcab27013d1e2f5771c227fa2a9a123f76eb954d9a7f92928730e693150
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/nanoLink/nanoLink.pro
+  sha256: 876911a539d4a7f2cc15ff99c6523c0195c187a517ea7119cd0e5564906ce988
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/nanoLink/nanoLink-cache.lib
+  sha256: db2a1fdcb89ca4f67015452e53be5802e07ded24a681be71900721609d06abc9
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/LICENSE
+  sha256: ad77e23c98559d29e3a61c8fc48d4960a91f150ed705805525aed46a19d5ebc1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/README.md
+  sha256: a669e43d61a8dfc5ca569fd8f8a46aceca932767fe817135ece7a6b014704ccb
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/README.md
+  sha256: e1d3bb7e465d8ef7fb065f111bc85bbddbf3687d8e7136d28b5e50d4a258d41a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

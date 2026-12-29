@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/bitfixer/bf-romulator.git
+upstream_commit: b5ea8eb955608c9de0cd2d66a81902444da6fcf7
+upstream_ref: b5ea8eb955608c9de0cd2d66a81902444da6fcf7
+upstream_design: pcb/romulator-programmer/romulator-programmer-interface/romulator-programmer-interface
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/bitfixer/bf-romulator/b5ea8eb955608c9de0cd2d66a81902444da6fcf7/pcb/romulator-programmer/romulator-programmer-interface/romulator-programmer-interface.kicad_pcb
+  sha256: 4da0227e7da82f77f5d0b253eef62a5e96d9ba044f6e95151489c9dc521256cf
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/bitfixer/bf-romulator/b5ea8eb955608c9de0cd2d66a81902444da6fcf7/pcb/romulator-programmer/romulator-programmer-interface/romulator-programmer-interface.sch
+  sha256: afb66ca9516e8902fd212dbdba7d3a00861c7e71de92d4d458531ec51799f495
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/bitfixer/bf-romulator/b5ea8eb955608c9de0cd2d66a81902444da6fcf7/pcb/romulator-programmer/romulator-programmer-interface/romulator-programmer-interface.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/bitfixer/bf-romulator/b5ea8eb955608c9de0cd2d66a81902444da6fcf7/README.md
+  sha256: fc631583427061351b503b867bbf685ada14f7a1b85e7fe3bfd8a0dd63b1cd26
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 0ee681b4d07b
+  cache_sha256: 72f8b5b11abee5a66be8aea0f3fcb756ba9c1f5ced59463e867beefd77539400
+  evidence_sha256: 695b3e15a912ee92ace3c1a118732a3d7dbfdd9a752ca1ec6aebbc7f22c3c946
+  nets: 13
+  connectivity: 83af785a840d800308f776d553b0a0551c42fd3f9f311ce92b0d521eeaf4c502
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

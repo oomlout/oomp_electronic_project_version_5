@@ -1,0 +1,17 @@
+format: eagle
+upstream_repository: https://github.com/watterott/senseBox-Sensors.git
+upstream_commit: a06803023f3161d9c4393ab1a4c0a15fc4b645aa
+upstream_ref: a06803023f3161d9c4393ab1a4c0a15fc4b645aa
+upstream_design: hardware/senseBox-SCD30_V20
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/watterott/senseBox-Sensors/a06803023f3161d9c4393ab1a4c0a15fc4b645aa/hardware/senseBox-SCD30_V20.brd
+  sha256: 2e6ca7fc9c89fb8a117f53ce32a70fc4a71f35ce84e9874ea578acef68c6e919
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/watterott/senseBox-Sensors/a06803023f3161d9c4393ab1a4c0a15fc4b645aa/hardware/senseBox-SCD30_V20.sch
+  sha256: eb30a7aeef7b790c0f95dace285452465a591ee209e0d2036fc54860ffd7cd29
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/watterott/senseBox-Sensors/a06803023f3161d9c4393ab1a4c0a15fc4b645aa/README.md
+  sha256: 68fb3a7f50265aebffd00de6ff231f05171ca3cc95fe2b9e4f1aab145515c53b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

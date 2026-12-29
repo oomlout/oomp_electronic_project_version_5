@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ZeroPhone/ZeroPhone-PCBs.git
+upstream_commit: e6696c636204e45b03c0736a434b7f4f8f222a6c
+upstream_ref: e6696c636204e45b03c0736a434b7f4f8f222a6c
+upstream_design: front_pcb/front_prototype
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/front_pcb/front_prototype.kicad_pcb
+  sha256: 74a8517e1c2e3a876d269259dff3723974e86be0e0013c3359980acc6e67f524
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/front_pcb/front_prototype.sch
+  sha256: 00896babb5a91e8a0247d41ad23e556859823e21d45c44dee3ef247372c5d056
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/front_pcb/front_prototype.pro
+  sha256: 0bc887f24f2c82c1f6ee95246f3620e9d9e44300ccf5050c71d7b3afb3115875
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/front_pcb/front_prototype-cache.lib
+  sha256: 347bd186cd7f4edda01bdc9ba3866f0bce9ba862fe9a8c58d94795fbebb04b3c
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/LICENSE.md
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/README.md
+  sha256: 9747149a894ae55e0cf6c0934a6c7d9cb009e2f05d556fb6ed67031089e516a8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ZeroPhone/ZeroPhone-Mod-PCBs.git
+upstream_commit: 2193c87adc67cb692baa85bcb31ae0a71d77813a
+upstream_ref: 2193c87adc67cb692baa85bcb31ae0a71d77813a
+upstream_design: atmega_isp_programming/atmega_isp_programming
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/atmega_isp_programming/atmega_isp_programming.kicad_pcb
+  sha256: 8a2483d4f7ebc1f24eea9413aede771818ae7448ec1d419246d7b22999eaa2c3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/atmega_isp_programming/atmega_isp_programming.sch
+  sha256: ddc0613bb3dc5b21bcca453c2e47c56eef24f1cb9d6530253d740950bddd433e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/atmega_isp_programming/atmega_isp_programming.pro
+  sha256: c291ed52081bb2611b6295a173f07fa49bac3b798f46d9b5bd0affa14efc6f08
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/atmega_isp_programming/atmega_isp_programming-cache.lib
+  sha256: 7cbb5fa1e722280beff87c57a9694bbf22fcf6212f03763a92cbac0d5ea0dba6
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/README.md
+  sha256: 06e001708f554a1670fadec828ea50bb07630b41c0205bed681e69a06f32b3d8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

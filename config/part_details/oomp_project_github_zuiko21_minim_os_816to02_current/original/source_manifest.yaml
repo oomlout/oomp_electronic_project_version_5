@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/zuiko21/minimOS.git
+upstream_commit: f4229ba67af2e947f4a2e09b5605c2b5ef8452a0
+upstream_ref: f4229ba67af2e947f4a2e09b5605c2b5ef8452a0
+upstream_design: hard/kicad/816to02/816to02
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/816to02/816to02.kicad_pcb
+  sha256: 69c5359b7d55090ca44afe4ba817700f8703b8ded9e8c20957ab08f2e7244d4d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/816to02/816to02.sch
+  sha256: 0973597a21c67b48ba76bb933ce351c0f1d987daae462b5c6f0d5d85041f6d1b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/816to02/816to02.pro
+  sha256: 2df502c4f98b3392516b5e2072b80c9b89f820487249dc2f374834ebbc55651a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/816to02/816to02-cache.lib
+  sha256: 80a851b882475463fdc63f6a4adcc57d2aac910605fdb15fd10b7007f59dde3a
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/LICENSE
+  sha256: ad77e23c98559d29e3a61c8fc48d4960a91f150ed705805525aed46a19d5ebc1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/README.md
+  sha256: a669e43d61a8dfc5ca569fd8f8a46aceca932767fe817135ece7a6b014704ccb
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/README.md
+  sha256: e1d3bb7e465d8ef7fb065f111bc85bbddbf3687d8e7136d28b5e50d4a258d41a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

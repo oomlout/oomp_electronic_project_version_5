@@ -1,0 +1,1092 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: watterott
+taxonomy_5: rpi_dpi_hat
+project_github_user: watterott
+project_github_repository: RPi-DPI-HAT
+project_github_url: https://github.com/watterott/RPi-DPI-HAT
+project_git_url: https://github.com/watterott/RPi-DPI-HAT.git
+project_git_ref: 04708e0d29a323959c5974bfad1ba647a91ea13e
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: RPi-DPI-HAT_v10
+project_file_path: hardware/RPi-DPI-HAT_v10
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: rpi_dpi_hat
+taxonomy_7: current
+project_board: rpi_dpi_hat
+project_board_name: RPi-DPI-HAT_v10
+project_board_url: https://github.com/watterott/RPi-DPI-HAT/blob/04708e0d29a323959c5974bfad1ba647a91ea13e/hardware/RPi-DPI-HAT_v10.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 2a06a4389550
+  linked_cad: true
+  batch: 25
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 445ae566c0ae53e9e78cbaa3182eba4a8736397e884a2b3cc5291420e2abf6c2
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8569f97e807808029c7d0fe6acc2742d78edafca4491a0d52009946fa911f6d5
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: RPI0
+    value: RPI_B+-HATCUT
+    footprint: working-import-fps:RPI-B+HAT_CUTOUT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y-0
+    value: PAD-0.80X1.60_NC
+    footprint: working-import-fps:PAD-0.80X1.60_NC
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: 10u @ 500mA
+    footprint: working-import-fps:L_1212
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: LDO-TS9011-3V3
+    footprint: working-import-fps:SOT23
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IO23
+    value: PAD-0.80X1.60_NC
+    footprint: working-import-fps:PAD-0.80X1.60_NC
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R12
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: R19
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: R23
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: C10
+    value: 1u @ 40V
+    footprint: working-import-fps:C0805
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: D1
+    value: DIODE-SOD106
+    footprint: working-import-fps:SOD106
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R22
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: R2
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: RS2
+    value: '15'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_15_ohm
+    candidate: null
+  - reference: UNK5V0
+    value: PAD-0.80X1.60_NC
+    footprint: working-import-fps:PAD-0.80X1.60_NC
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: GND0
+    value: PAD-0.80X1.60_NC
+    footprint: working-import-fps:PAD-0.80X1.60_NC
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R20
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: C4
+    value: 2u
+    footprint: working-import-fps:C0402
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_2_micro_farad
+  - reference: RE1
+    value: 47k
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_47000_ohm
+    candidate: null
+  - reference: R3
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: I2
+    value: IS31BL3506A-TTLS2
+    footprint: working-import-fps:SOT23-6
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R21
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: R15
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: R8
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: Y+0
+    value: PAD-0.80X1.60_NC
+    footprint: working-import-fps:PAD-0.80X1.60_NC
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: C7
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R18
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: X-0
+    value: PAD-0.80X1.60_NC
+    footprint: working-import-fps:PAD-0.80X1.60_NC
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LCD0
+    value: ER-TFT070-4
+    footprint: working-import-fps:FPC40
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IO27
+    value: PAD-0.80X1.60_NC
+    footprint: working-import-fps:PAD-0.80X1.60_NC
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IO26
+    value: PAD-0.80X1.60_NC
+    footprint: working-import-fps:PAD-0.80X1.60_NC
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X+0
+    value: PAD-0.80X1.60_NC
+    footprint: working-import-fps:PAD-0.80X1.60_NC
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RS5
+    value: '15'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_15_ohm
+    candidate: null
+  - reference: C8
+    value: 2u
+    footprint: working-import-fps:C0402
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_2_micro_farad
+  - reference: R13
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: RS4
+    value: '15'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_15_ohm
+    candidate: null
+  - reference: RS1
+    value: '15'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_15_ohm
+    candidate: null
+  - reference: IO24
+    value: PAD-0.80X1.60_NC
+    footprint: working-import-fps:PAD-0.80X1.60_NC
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IO25
+    value: PAD-0.80X1.60_NC
+    footprint: working-import-fps:PAD-0.80X1.60_NC
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IO22
+    value: PAD-0.80X1.60_NC
+    footprint: working-import-fps:PAD-0.80X1.60_NC
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: RS3
+    value: '15'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_15_ohm
+    candidate: null
+  - reference: RS6
+    value: '15'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_15_ohm
+    candidate: null
+  - reference: R17
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: R1
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: R11
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: R16
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: C3
+    value: 2u
+    footprint: working-import-fps:C0402
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_2_micro_farad
+  - reference: R9
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: C5
+    value: 2u
+    footprint: working-import-fps:C0402
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_2_micro_farad
+  - reference: R14
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: BL0
+    value: PAD-0.80X1.60_NC
+    footprint: working-import-fps:PAD-0.80X1.60_NC
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C9
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: RE2
+    value: NM
+    footprint: working-import-fps:C0402
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: R4
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: R5
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  - reference: C6
+    value: 2u
+    footprint: working-import-fps:C0402
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0402_2_micro_farad
+  - reference: R10
+    value: '27'
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_27_ohm
+    candidate: null
+  status: ready
+  width: 65.0
+  height: 56.0
+  thickness: 1.6
+  origin:
+  - 177.4945
+  - 120.5011
+  outline:
+  - - - 0.0
+      - 3.0
+    - - 0.0
+      - 53.0
+  - - - 3.0
+      - 56.0
+    - - 62.0
+      - 56.0
+  - - - 19.0
+      - 4.0
+    - - 19.0
+      - 19.0
+  - - - 21.0
+      - 19.0
+    - - 21.0
+      - 4.0
+  - - - 62.0
+      - 0.0
+    - - 3.0
+      - 0.0
+  - - - 62.0
+      - 35.5
+    - - 62.0
+      - 20.5
+  - - - 63.0
+      - 19.5
+    - - 64.0
+      - 19.5
+  - - - 64.0
+      - 36.5
+    - - 63.0
+      - 36.5
+  - - - 65.0
+      - 18.5
+    - - 65.0
+      - 3.0
+  - - - 65.0
+      - 53.0
+    - - 65.0
+      - 37.5
+  - - - 0.0
+      - 3.0
+    - - 0.0102
+      - 2.7523
+    - - 0.0409
+      - 2.5062
+    - - 0.0918
+      - 2.2635
+    - - 0.1625
+      - 2.0259
+    - - 0.2527
+      - 1.7949
+    - - 0.3616
+      - 1.5722
+    - - 0.4885
+      - 1.3592
+    - - 0.6326
+      - 1.1574
+    - - 0.7928
+      - 0.9682
+    - - 0.9682
+      - 0.7928
+    - - 1.1574
+      - 0.6326
+    - - 1.3592
+      - 0.4885
+    - - 1.5722
+      - 0.3616
+    - - 1.7949
+      - 0.2527
+    - - 2.0259
+      - 0.1625
+    - - 2.2635
+      - 0.0918
+    - - 2.5062
+      - 0.0409
+    - - 2.7523
+      - 0.0102
+    - - 3.0
+      - 0.0
+  - - - 3.0
+      - 56.0
+    - - 2.7523
+      - 55.9898
+    - - 2.5062
+      - 55.9591
+    - - 2.2635
+      - 55.9082
+    - - 2.0259
+      - 55.8375
+    - - 1.7949
+      - 55.7473
+    - - 1.5722
+      - 55.6384
+    - - 1.3592
+      - 55.5115
+    - - 1.1574
+      - 55.3674
+    - - 0.9682
+      - 55.2072
+    - - 0.7928
+      - 55.0318
+    - - 0.6326
+      - 54.8426
+    - - 0.4885
+      - 54.6408
+    - - 0.3616
+      - 54.4278
+    - - 0.2527
+      - 54.2051
+    - - 0.1625
+      - 53.9741
+    - - 0.0918
+      - 53.7365
+    - - 0.0409
+      - 53.4938
+    - - 0.0102
+      - 53.2477
+    - - 0.0
+      - 53.0
+  - - - 19.0
+      - 4.0
+    - - 19.0
+      - 4.0
+    - - 19.0034
+      - 3.9174
+    - - 19.0136
+      - 3.8354
+    - - 19.0306
+      - 3.7545
+    - - 19.0542
+      - 3.6753
+    - - 19.0842
+      - 3.5983
+    - - 19.1205
+      - 3.5241
+    - - 19.1628
+      - 3.4531
+    - - 19.2109
+      - 3.3858
+    - - 19.2643
+      - 3.3227
+    - - 19.3227
+      - 3.2643
+    - - 19.3858
+      - 3.2109
+    - - 19.4531
+      - 3.1628
+    - - 19.5241
+      - 3.1205
+    - - 19.5983
+      - 3.0842
+    - - 19.6753
+      - 3.0542
+    - - 19.7545
+      - 3.0306
+    - - 19.8354
+      - 3.0136
+    - - 19.9174
+      - 3.0034
+    - - 20.0
+      - 3.0
+    - - 20.0
+      - 3.0
+  - - - 20.0
+      - 3.0
+    - - 20.0
+      - 3.0
+    - - 20.0826
+      - 3.0034
+    - - 20.1646
+      - 3.0136
+    - - 20.2455
+      - 3.0306
+    - - 20.3247
+      - 3.0542
+    - - 20.4017
+      - 3.0842
+    - - 20.4759
+      - 3.1205
+    - - 20.5469
+      - 3.1628
+    - - 20.6142
+      - 3.2109
+    - - 20.6773
+      - 3.2643
+    - - 20.7357
+      - 3.3227
+    - - 20.7891
+      - 3.3858
+    - - 20.8372
+      - 3.4531
+    - - 20.8795
+      - 3.5241
+    - - 20.9158
+      - 3.5983
+    - - 20.9458
+      - 3.6753
+    - - 20.9694
+      - 3.7545
+    - - 20.9864
+      - 3.8354
+    - - 20.9966
+      - 3.9174
+    - - 21.0
+      - 4.0
+    - - 21.0
+      - 4.0
+  - - - 20.0
+      - 20.0
+    - - 20.0
+      - 20.0
+    - - 19.9174
+      - 19.9966
+    - - 19.8354
+      - 19.9864
+    - - 19.7545
+      - 19.9694
+    - - 19.6753
+      - 19.9458
+    - - 19.5983
+      - 19.9158
+    - - 19.5241
+      - 19.8795
+    - - 19.4531
+      - 19.8372
+    - - 19.3858
+      - 19.7891
+    - - 19.3227
+      - 19.7357
+    - - 19.2643
+      - 19.6773
+    - - 19.2109
+      - 19.6142
+    - - 19.1628
+      - 19.5469
+    - - 19.1205
+      - 19.4759
+    - - 19.0842
+      - 19.4017
+    - - 19.0542
+      - 19.3247
+    - - 19.0306
+      - 19.2455
+    - - 19.0136
+      - 19.1646
+    - - 19.0034
+      - 19.0826
+    - - 19.0
+      - 19.0
+    - - 19.0
+      - 19.0
+  - - - 21.0
+      - 19.0
+    - - 21.0
+      - 19.0
+    - - 20.9966
+      - 19.0826
+    - - 20.9864
+      - 19.1646
+    - - 20.9694
+      - 19.2455
+    - - 20.9458
+      - 19.3247
+    - - 20.9158
+      - 19.4017
+    - - 20.8795
+      - 19.4759
+    - - 20.8372
+      - 19.5469
+    - - 20.7891
+      - 19.6142
+    - - 20.7357
+      - 19.6773
+    - - 20.6773
+      - 19.7357
+    - - 20.6142
+      - 19.7891
+    - - 20.5469
+      - 19.8372
+    - - 20.4759
+      - 19.8795
+    - - 20.4017
+      - 19.9158
+    - - 20.3247
+      - 19.9458
+    - - 20.2455
+      - 19.9694
+    - - 20.1646
+      - 19.9864
+    - - 20.0826
+      - 19.9966
+    - - 20.0
+      - 20.0
+    - - 20.0
+      - 20.0
+  - - - 62.0
+      - 0.0
+    - - 62.2477
+      - 0.0102
+    - - 62.4938
+      - 0.0409
+    - - 62.7365
+      - 0.0918
+    - - 62.9741
+      - 0.1625
+    - - 63.2051
+      - 0.2527
+    - - 63.4278
+      - 0.3616
+    - - 63.6408
+      - 0.4885
+    - - 63.8426
+      - 0.6326
+    - - 64.0318
+      - 0.7928
+    - - 64.2072
+      - 0.9682
+    - - 64.3674
+      - 1.1574
+    - - 64.5115
+      - 1.3592
+    - - 64.6384
+      - 1.5722
+    - - 64.7473
+      - 1.7949
+    - - 64.8375
+      - 2.0259
+    - - 64.9082
+      - 2.2635
+    - - 64.9591
+      - 2.5062
+    - - 64.9898
+      - 2.7523
+    - - 65.0
+      - 3.0
+  - - - 62.0
+      - 20.5
+    - - 62.0
+      - 20.5
+    - - 62.0034
+      - 20.4174
+    - - 62.0136
+      - 20.3354
+    - - 62.0306
+      - 20.2545
+    - - 62.0542
+      - 20.1753
+    - - 62.0842
+      - 20.0983
+    - - 62.1205
+      - 20.0241
+    - - 62.1628
+      - 19.9531
+    - - 62.2109
+      - 19.8858
+    - - 62.2643
+      - 19.8227
+    - - 62.3227
+      - 19.7643
+    - - 62.3858
+      - 19.7109
+    - - 62.4531
+      - 19.6628
+    - - 62.5241
+      - 19.6205
+    - - 62.5983
+      - 19.5842
+    - - 62.6753
+      - 19.5542
+    - - 62.7545
+      - 19.5306
+    - - 62.8354
+      - 19.5136
+    - - 62.9174
+      - 19.5034
+    - - 63.0
+      - 19.5
+    - - 63.0
+      - 19.5
+  - - - 63.0
+      - 36.5
+    - - 63.0
+      - 36.5
+    - - 62.9174
+      - 36.4966
+    - - 62.8354
+      - 36.4864
+    - - 62.7545
+      - 36.4694
+    - - 62.6753
+      - 36.4458
+    - - 62.5983
+      - 36.4158
+    - - 62.5241
+      - 36.3795
+    - - 62.4531
+      - 36.3372
+    - - 62.3858
+      - 36.2891
+    - - 62.3227
+      - 36.2357
+    - - 62.2643
+      - 36.1773
+    - - 62.2109
+      - 36.1142
+    - - 62.1628
+      - 36.0469
+    - - 62.1205
+      - 35.9759
+    - - 62.0842
+      - 35.9017
+    - - 62.0542
+      - 35.8247
+    - - 62.0306
+      - 35.7455
+    - - 62.0136
+      - 35.6646
+    - - 62.0034
+      - 35.5826
+    - - 62.0
+      - 35.5
+    - - 62.0
+      - 35.5
+  - - - 64.0
+      - 36.5
+    - - 64.0
+      - 36.5
+    - - 64.0826
+      - 36.5034
+    - - 64.1646
+      - 36.5136
+    - - 64.2455
+      - 36.5306
+    - - 64.3247
+      - 36.5542
+    - - 64.4017
+      - 36.5842
+    - - 64.4759
+      - 36.6205
+    - - 64.5469
+      - 36.6628
+    - - 64.6142
+      - 36.7109
+    - - 64.6773
+      - 36.7643
+    - - 64.7357
+      - 36.8227
+    - - 64.7891
+      - 36.8858
+    - - 64.8372
+      - 36.9531
+    - - 64.8795
+      - 37.0241
+    - - 64.9158
+      - 37.0983
+    - - 64.9458
+      - 37.1753
+    - - 64.9694
+      - 37.2545
+    - - 64.9864
+      - 37.3354
+    - - 64.9966
+      - 37.4174
+    - - 65.0
+      - 37.5
+    - - 65.0
+      - 37.5
+  - - - 65.0
+      - 18.5
+    - - 65.0
+      - 18.5
+    - - 64.9966
+      - 18.5826
+    - - 64.9864
+      - 18.6646
+    - - 64.9694
+      - 18.7455
+    - - 64.9458
+      - 18.8247
+    - - 64.9158
+      - 18.9017
+    - - 64.8795
+      - 18.9759
+    - - 64.8372
+      - 19.0469
+    - - 64.7891
+      - 19.1142
+    - - 64.7357
+      - 19.1773
+    - - 64.6773
+      - 19.2357
+    - - 64.6142
+      - 19.2891
+    - - 64.5469
+      - 19.3372
+    - - 64.4759
+      - 19.3795
+    - - 64.4017
+      - 19.4158
+    - - 64.3247
+      - 19.4458
+    - - 64.2455
+      - 19.4694
+    - - 64.1646
+      - 19.4864
+    - - 64.0826
+      - 19.4966
+    - - 64.0
+      - 19.5
+    - - 64.0
+      - 19.5
+  - - - 65.0
+      - 53.0
+    - - 64.9898
+      - 53.2477
+    - - 64.9591
+      - 53.4938
+    - - 64.9082
+      - 53.7365
+    - - 64.8375
+      - 53.9741
+    - - 64.7473
+      - 54.2051
+    - - 64.6384
+      - 54.4278
+    - - 64.5115
+      - 54.6408
+    - - 64.3674
+      - 54.8426
+    - - 64.2072
+      - 55.0318
+    - - 64.0318
+      - 55.2072
+    - - 63.8426
+      - 55.3674
+    - - 63.6408
+      - 55.5115
+    - - 63.4278
+      - 55.6384
+    - - 63.2051
+      - 55.7473
+    - - 62.9741
+      - 55.8375
+    - - 62.7365
+      - 55.9082
+    - - 62.4938
+      - 55.9591
+    - - 62.2477
+      - 55.9898
+    - - 62.0
+      - 56.0
+  holes:
+  - reference: RPI0
+    role: locating
+    x: 3.5
+    y: 3.5
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: RPI0
+    role: locating
+    x: 3.5
+    y: 52.5
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: RPI0
+    role: locating
+    x: 61.5
+    y: 3.5
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  - reference: RPI0
+    role: locating
+    x: 61.5
+    y: 52.5
+    drill_x: 2.8
+    drill_y: 2.8
+    plating: unplated
+  pins:
+  - reference: X1
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 6.0325
+    y: 54.095
+  - reference: X2
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 6.0325
+    y: 2.025
+  - reference: X3
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 58.7375
+    y: 2.025
+# END generated CAD

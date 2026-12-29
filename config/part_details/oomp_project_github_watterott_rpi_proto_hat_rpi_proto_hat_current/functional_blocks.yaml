@@ -1,0 +1,94 @@
+title: RPi-Proto-HAT_v10
+family: prototyping
+pattern:
+- board_pattern
+- prototyping
+note: A Raspberry Pi prototyping HAT brings GPIO2 through GPIO27 to individual pads. A separate bus identifies the
+  board.
+check: Check the EEPROM write protection and pad numbering.
+nodes:
+- - connector/raspberry_pi
+  - Pi expansion
+  - - RPI0
+  - The host header supplies GPIO and a separate identification bus.
+- - connector/header/gpio
+  - GPIO breakout
+  - - UNK2
+    - UNK3
+    - UNK4
+    - UNK5
+    - UNK6
+    - UNK7
+    - UNK8
+    - UNK9
+    - UNK10
+    - UNK11
+    - UNK12
+    - UNK13
+    - UNK14
+    - UNK15
+    - UNK16
+    - UNK17
+    - UNK18
+    - UNK19
+    - UNK20
+    - UNK21
+    - UNK22
+    - UNK23
+    - UNK24
+    - UNK25
+    - UNK26
+    - UNK27
+  - Each numbered pad connects to the corresponding GPIO signal.
+- - memory/eeprom
+  - HAT identification
+  - - IC0
+    - C1
+    - R1
+    - R2
+    - R3
+    - WP0
+  - The 24LC memory uses the two pulled-up identification lines.
+edges:
+- - 0
+  - 1
+  - GPIO
+  - IO2
+  - IO3
+  - IO4
+  - IO5
+  - IO6
+  - IO7
+  - IO8
+  - IO9
+  - IO10
+  - IO11
+  - IO12
+  - IO13
+  - IO14
+  - IO15
+  - IO16
+  - IO17
+  - IO18
+  - IO19
+  - IO20
+  - IO21
+  - IO22
+  - IO23
+  - IO24
+  - IO25
+  - IO26
+  - IO27
+- - 0
+  - 2
+  - Identification
+  - ID_SC
+  - ID_SD
+nested:
+  B3:
+  - module: selection
+    label: Write protection
+    refs:
+    - WP0
+    - R3
+    note: The jumper can pull WP low against the 3.9 kΩ bias.

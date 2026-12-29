@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Yona-W/OpeNITHM.git
+upstream_commit: 89e9a43f7484e8949cd31bbff79c32f21ea3ec1d
+upstream_ref: 89e9a43f7484e8949cd31bbff79c32f21ea3ec1d
+upstream_design: PCB Files/Circuit-Teensy32/OpeNITHM
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Yona-W/OpeNITHM/89e9a43f7484e8949cd31bbff79c32f21ea3ec1d/PCB%20Files/Circuit-Teensy32/OpeNITHM.kicad_pcb
+  sha256: 2f8d557799912e3027eb78616d9e9d6567e33bb27864d4d78f71bf940eb1369b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Yona-W/OpeNITHM/89e9a43f7484e8949cd31bbff79c32f21ea3ec1d/PCB%20Files/Circuit-Teensy32/OpeNITHM.sch
+  sha256: e99c6d424ec291c898c22ecf40d73bad276ea9137d9b39729e8a6eb746a078c4
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Yona-W/OpeNITHM/89e9a43f7484e8949cd31bbff79c32f21ea3ec1d/PCB%20Files/Circuit-Teensy32/OpeNITHM.pro
+  sha256: 096c6c49b04e55cf85badfea859ea4a4d1e70f924f0a7ca6cc468a25e1f2fb1a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Yona-W/OpeNITHM/89e9a43f7484e8949cd31bbff79c32f21ea3ec1d/PCB%20Files/Circuit-Teensy32/OpeNITHM-cache.lib
+  sha256: 46d525eb6b79b70ce9b3e1abfbf677121bb082cf9cca5d7b45c616bf4c7d63f5
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/Yona-W/OpeNITHM/89e9a43f7484e8949cd31bbff79c32f21ea3ec1d/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/Yona-W/OpeNITHM/89e9a43f7484e8949cd31bbff79c32f21ea3ec1d/readme.md
+  sha256: f979abf84204e9ec34eecd460788a2dc8114d5bbe3f6ce31a1d641c1a2af5e8d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

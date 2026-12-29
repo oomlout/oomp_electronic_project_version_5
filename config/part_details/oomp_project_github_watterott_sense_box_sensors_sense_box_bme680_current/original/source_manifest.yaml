@@ -1,0 +1,17 @@
+format: eagle
+upstream_repository: https://github.com/watterott/senseBox-Sensors.git
+upstream_commit: a06803023f3161d9c4393ab1a4c0a15fc4b645aa
+upstream_ref: a06803023f3161d9c4393ab1a4c0a15fc4b645aa
+upstream_design: hardware/senseBox-BME680_v20
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/watterott/senseBox-Sensors/a06803023f3161d9c4393ab1a4c0a15fc4b645aa/hardware/senseBox-BME680_v20.brd
+  sha256: a5e54f3669bf0963e674c12d351aa2282da6d79895239f8293f67b39a710c5ec
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/watterott/senseBox-Sensors/a06803023f3161d9c4393ab1a4c0a15fc4b645aa/hardware/senseBox-BME680_v20.sch
+  sha256: e21d519edc759cb1e5e39e5ef8cc37eb48b38931f572fb096b204f5c1fa2aa3c
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/watterott/senseBox-Sensors/a06803023f3161d9c4393ab1a4c0a15fc4b645aa/README.md
+  sha256: 68fb3a7f50265aebffd00de6ff231f05171ca3cc95fe2b9e4f1aab145515c53b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

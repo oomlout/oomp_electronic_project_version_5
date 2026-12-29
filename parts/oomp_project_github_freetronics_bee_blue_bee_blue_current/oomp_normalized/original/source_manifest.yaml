@@ -1,0 +1,26 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/BeeBlue.git
+upstream_commit: f3c8ac0eb3630c0f6126e239bd33c78dd3312d73
+upstream_ref: f3c8ac0eb3630c0f6126e239bd33c78dd3312d73
+upstream_design: BeeBlue
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/BeeBlue/f3c8ac0eb3630c0f6126e239bd33c78dd3312d73/BeeBlue.brd
+  sha256: 51f059538f8c58bb99c87365381f7ecd1b742d4bade05f87af333b444f8e66ec
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/BeeBlue/f3c8ac0eb3630c0f6126e239bd33c78dd3312d73/BeeBlue.sch
+  sha256: 1126a17d7cf87f86c7ba9b423533e325e1e10812d0aa1aacc17c80f86e7921ee
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/BeeBlue/f3c8ac0eb3630c0f6126e239bd33c78dd3312d73/README.md
+  sha256: c50ad53b0d4ebebbefa15a54eb4d4f171b47c704f983ef8c9d242e23499fad1d
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/BeeBlue/f3c8ac0eb3630c0f6126e239bd33c78dd3312d73/license/Changes.txt
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/3-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/BeeBlue/f3c8ac0eb3630c0f6126e239bd33c78dd3312d73/license/Contrib.txt
+  sha256: fc74ab38e8d5cac53fc071fdd1c78ac083be54249a894b0f670a0c5df5aa2067
+- path: upstream/4-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/BeeBlue/f3c8ac0eb3630c0f6126e239bd33c78dd3312d73/license/License_TAPR.txt
+  sha256: fb4f4bbe0c9027d8a04f889f1de9af79915d4ccb31423e2bf4414d97e03ce539
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

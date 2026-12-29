@@ -1,0 +1,119 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "HC49US"
+		(layer "F.Cu")
+		(descr "CRYSTAL")
+		(property "Reference" "REF**"
+			(at -5.08 -2.667 0)
+			(layer "F.SilkS")
+			(uuid "1e1e3fe8-e4a7-4d9f-aef8-6d3b49307d75")
+			(effects
+				(font
+					(size 1.143 1.143)
+					(thickness 0.127)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "HC49US"
+			(at -5.08 3.937 0)
+			(layer "F.Fab")
+			(uuid "0343968d-9614-4540-81a5-5e65c57669cb")
+			(effects
+				(font
+					(size 1.143 1.143)
+					(thickness 0.127)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7ae2580-5859-4a16-a681-0c7949f85d9f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb21b326-f43d-4e33-a6d4-e57cf40e7ee2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -3.429 2.286)
+			(end 3.429 2.286)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8130da64-a523-4899-9e16-2c979431ae27")
+		)
+		(fp_line
+			(start 3.429 -2.286)
+			(end -3.429 -2.286)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9e528092-e7e2-4350-bdd1-16ab147049d9")
+		)
+		(fp_arc
+			(start -3.429 2.286)
+			(mid -5.715 0)
+			(end -3.429 -2.286)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e9a4a53d-6fc1-4d96-b5db-156ab6ca93eb")
+		)
+		(fp_arc
+			(start 3.429 -2.286)
+			(mid 5.715 0)
+			(end 3.429 2.286)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "77335057-ebcb-43c0-8c89-148817b52db2")
+		)
+		(pad "1" thru_hole circle
+			(at -2.54 0 90)
+			(size 1.3208 1.3208)
+			(drill 0.8128)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "41b29d63-38cb-4487-969b-88885b494fae")
+		)
+		(pad "2" thru_hole circle
+			(at 2.54 0 90)
+			(size 1.3208 1.3208)
+			(drill 0.8128)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "96282507-2761-4058-a22f-bf7e57279898")
+		)
+		(embedded_fonts no)
+	)
+)

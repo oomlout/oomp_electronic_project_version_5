@@ -1,0 +1,116 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: e11734ab8351b8bc7a544d8964fdc52d236d49fd823510df15b19d77c4ea0ca9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-tdgenw30\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 120309cd9b4a0e47d08f1a3d518d21a77ff13091e08bd2dfffb4200da966e422
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-tdgenw30\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 4d7c11ba855c7c8a779f4de85c8608d7113d818b2a84e0e3e394dd45b16f51b3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-tdgenw30\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 63a5b22fdbf704d5ab020ae61c2c837202de6e96337bd90affc8e4b5c9571426
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-tdgenw30\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 141dc7708b9b10f2455c83b853778ff14dd2f833468400fac2b12fdd92fbb03a
+  working.kicad_sch: 82bcca5ec18b778c98481936df15cc1dd21c42be47c75c8fc4481b52981cbb0a
+  working.kicad_pro: 4d7c11ba855c7c8a779f4de85c8608d7113d818b2a84e0e3e394dd45b16f51b3
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 7
+  symbols_converted: 0
+  symbols_skipped: 9
+footprints:
+- reference: P1
+  source: Pin_Headers:Pin_Header_Angled_2x05
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P2
+  source: Pin_Headers:Pin_Header_Angled_2x05
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P3
+  source: Pin_Headers:Pin_Header_Straight_1x11
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P4
+  source: drillhole:hole
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P5
+  source: drillhole:hole
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW1
+  source: Buttons_Switches_THT:SW_DIP_x4_W7.62mm_Piano
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW2
+  source: Buttons_Switches_THT:SW_DIP_x4_W7.62mm_Piano
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - P2
+  source: cache:CONN_02X05
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P1
+  source: cache:CONN_02X05
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P3
+  source: cache:CONN_01X11
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG02'
+  source: cache:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P4
+  source: cache:CONN_01X01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P5
+  source: cache:CONN_01X01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW1
+  source: cache:SW_DIP_x04
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW2
+  source: cache:SW_DIP_x04
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 7
+  netlist_nets: 16
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

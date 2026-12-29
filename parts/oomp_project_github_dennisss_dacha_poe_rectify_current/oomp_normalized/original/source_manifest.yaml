@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/dennisss/dacha.git
+upstream_commit: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_ref: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_design: doc/poe_rectify/board/board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/poe_rectify/board/board.kicad_pcb
+  sha256: 89e7c435f468282ce7b72d05dfba507c26762674e477ace09f7659456875fd3c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/poe_rectify/board/board.sch
+  sha256: 92d20ce4b15771e00190ac0fe94136fb07095ee602511a936fd255ec2bbb1475
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/poe_rectify/board/board.pro
+  sha256: 877c2858b760b9d1691ebf3a26d2a6e15e43efc96b27c21dab6e1580a60ddf3f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/LICENSE
+  sha256: 94a2255a530799344edcd0bf45b1fea24c9ab8a2f1b77d127a024f5d37cd32f3
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/README.md
+  sha256: ffa97fe5f7c49e4cd2044d6b1c048f47f2ccb9ef192bce822066e408e71976be
+- path: upstream/3-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/poe_rectify/LICENSE
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 660d76686712
+  cache_sha256: ab9bc52963edc9685c9e0b7b8d1edc1e4a45a59ddec5eb2443a9d89b99bd1cf6
+  evidence_sha256: 0cb50aee528404fbd3e6417cdb60ce2d993095184d3dc19d1f2ed2b03c831fda
+  nets: 6
+  connectivity: ea5c2270e2cab6f01636ca6bd848c01a06beaff8a8b610620c271605ac5d3ca5
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

@@ -1,0 +1,95 @@
+title: sensorboard
+family: sensor_environmental_multi_parameter
+pattern:
+- board_pattern
+- sensor
+- environmental
+- multi_parameter
+note: An ESP-07 and BME280 share a buck-regulated supply and a two-wire sensor bus.
+check: Preserve the literal SDL label. Check the module version and ADC input limit independently.
+nodes:
+- - controller/esp8266
+  - ESP-07 module
+  - - U1
+    - R1
+    - R2
+    - R3
+    - R4
+    - C3
+    - C4
+    - R5
+    - R6
+  - The module connects to the programming header and the sensor bus.
+- - sensor/environmental
+  - BME280 sensor
+  - - U3
+    - C5
+    - R10
+    - R11
+  - The sensor uses SDA and the clock net labelled SDL.
+- - power_supply/switching_converter/buck
+  - LMR16006Y supply
+  - - P1
+    - U2
+    - C1
+    - C2
+    - C6
+    - C7
+    - D1
+    - L1
+    - R7
+    - R8
+    - R9
+  - The switching converter feeds +3V3 from the +6V port.
+- - programming/adapter
+  - Programming header
+  - - P2
+  - P2 exposes TXD, RXD, GPIO0, GPIO16, power and return.
+edges:
+- - 0
+  - 1
+  - Sensor
+  - SDA
+  - SDL
+- - 0
+  - 2
+  - Power
+  - +6V
+  - +3V3
+- - 0
+  - 3
+  - Programming
+  - TXD
+  - RXD
+  - GPIO0
+  - GPIO16
+nested:
+  B1:
+  - module: configuration
+    label: Boot bias
+    refs:
+    - R1
+    - R2
+    - R3
+    - R4
+    note: CH_PD, GPIO0 and GPIO16 have pull-ups. GPIO15 has a pull-down.
+  - module: sense
+    label: Input monitor
+    refs:
+    - R5
+    - R6
+    note: The 470 kΩ and 47 kΩ divider scales the supply onto ADC_IN.
+  B2:
+  - module: bias
+    label: Sensor pull-ups
+    refs:
+    - R10
+    - R11
+    note: Both bus lines are pulled up to +3V3.
+  B3:
+  - module: feedback
+    label: Feedback divider
+    refs:
+    - R7
+    - R8
+    note: The feedback divider connects the 3.3 V rail to ground.

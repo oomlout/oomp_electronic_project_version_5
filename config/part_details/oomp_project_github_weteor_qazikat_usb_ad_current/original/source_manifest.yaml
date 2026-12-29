@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/weteor/Qazikat.git
+upstream_commit: 57434baa326d4fd58ccd860fee30cecd7d27d67d
+upstream_ref: 57434baa326d4fd58ccd860fee30cecd7d27d67d
+upstream_design: pcb/usb/usb_ad
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/weteor/Qazikat/57434baa326d4fd58ccd860fee30cecd7d27d67d/pcb/usb/usb_ad.kicad_pcb
+  sha256: 02940098a215b63e565bad2a74c64ded675e47d3c9cb192837f905739cff5b44
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/weteor/Qazikat/57434baa326d4fd58ccd860fee30cecd7d27d67d/pcb/usb/usb_ad.kicad_sch
+  sha256: caf423878546e48d681f9fa48bf508533ebebc2d38d30fd096db65e0b7a920e9
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/weteor/Qazikat/57434baa326d4fd58ccd860fee30cecd7d27d67d/pcb/usb/usb_ad.kicad_pro
+  sha256: b8dbd0f822ba4bf00cea927c038a2031f47fe40a0840821f7bcbc8fb117736ae
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/weteor/Qazikat/57434baa326d4fd58ccd860fee30cecd7d27d67d/pcb/usb/fp-lib-table
+  sha256: fe1d453dc7a5856b65fabe6c8163411998a4e631c3a2381128ff6101647ee1b4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/weteor/Qazikat/57434baa326d4fd58ccd860fee30cecd7d27d67d/LICENSE
+  sha256: 139cf6f38f4d9c2de4e4019efe888455d4d1f9fb3b0599e94c93493d4f4d89e5
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/weteor/Qazikat/57434baa326d4fd58ccd860fee30cecd7d27d67d/README.md
+  sha256: b9992fd94328cc5ebdbc2d3e264ced31eeb91e66d93f2c27959046ae1b49c5c7
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - pcb/usb/fp-lib-table
+  footprints: 9
+  symbols: 25
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

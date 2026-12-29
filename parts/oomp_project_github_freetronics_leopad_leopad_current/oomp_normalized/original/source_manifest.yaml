@@ -1,0 +1,26 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/LEOPAD.git
+upstream_commit: 4dff10a1d83e2444b12b324e840e8e39c3df0da5
+upstream_ref: 4dff10a1d83e2444b12b324e840e8e39c3df0da5
+upstream_design: LEOPAD
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/LEOPAD/4dff10a1d83e2444b12b324e840e8e39c3df0da5/LEOPAD.brd
+  sha256: 840781a2e64c28ad7f8e311e54a96ee46498b108ec955045653c564c765b4a6b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/LEOPAD/4dff10a1d83e2444b12b324e840e8e39c3df0da5/LEOPAD.sch
+  sha256: 7898d033a0d0960acd8cf9bd3b47d025f2df3ce70164f1c418d7964ed0f94558
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/LEOPAD/4dff10a1d83e2444b12b324e840e8e39c3df0da5/README.md
+  sha256: 48424c38e7b8b46b663c8f98ef42e98ea635e511df9ebf6d4d23262dafc6d04e
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/LEOPAD/4dff10a1d83e2444b12b324e840e8e39c3df0da5/license/Changes.txt
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/3-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/LEOPAD/4dff10a1d83e2444b12b324e840e8e39c3df0da5/license/Contrib.txt
+  sha256: fc74ab38e8d5cac53fc071fdd1c78ac083be54249a894b0f670a0c5df5aa2067
+- path: upstream/4-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/LEOPAD/4dff10a1d83e2444b12b324e840e8e39c3df0da5/license/License_TAPR.txt
+  sha256: fb4f4bbe0c9027d8a04f889f1de9af79915d4ccb31423e2bf4414d97e03ce539
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

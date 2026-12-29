@@ -1,0 +1,73 @@
+title: LevelTranslatorXiaoRp2040
+family: interface_level_translation
+pattern:
+- board_pattern
+- interface
+- level_translation
+note: The XIAO interface translates a two-wire bus to a separate VIO rail and adds a controlled SDA branch.
+check: Check the actual XIAO variant and external supply. The module value alone does not identify its processor.
+nodes:
+- - controller/module
+  - XIAO module
+  - - U1
+    - R6
+    - R7
+  - The XIAO exposes the 3.3 V side of the bus and a measurement node.
+- - interface/level_translation
+  - LSF0102 translator
+  - - U2
+    - R1
+    - R2
+    - R3
+    - R4
+    - R5
+    - C1
+  - U2 connects the XIAO bus to external SDA and SCL.
+- - interface/i2c
+  - NCA9700 SDA branch
+  - - U3
+    - R10
+  - U3 shares both SDA nodes and connects to EN_ACC through R10.
+- - connector/i2c/header
+  - External I²C ports
+  - - J1
+    - J2
+    - C2
+    - C3
+  - Both ports expose the same VIO, SCL, SDA and ground nets.
+edges:
+- - 0
+  - 1
+  - Host
+  - Net-(U1-PA8_A4_D4_SDA)
+  - Net-(U1-PA9_A5_D5_SCL)
+- - 0
+  - 2
+  - Enable
+  - EN_ACC
+- - 1
+  - 3
+  - Bus
+  - SDA
+  - SCL
+- - 2
+  - 3
+  - SDA
+  - SDA
+nested:
+  B1:
+  - module: sense
+    label: VIO divider
+    refs:
+    - R6
+    - R7
+    note: Two equal resistors divide VIO at the A0 connection.
+  B2:
+  - module: bias
+    label: Bus pull-ups
+    refs:
+    - R1
+    - R2
+    - R3
+    - R4
+    note: Two 2.2 kΩ resistors reference +3V3 and two 4.7 kΩ resistors reference VIO.

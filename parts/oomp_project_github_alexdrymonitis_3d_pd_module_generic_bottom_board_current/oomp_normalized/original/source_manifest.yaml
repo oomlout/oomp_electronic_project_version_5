@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/alexdrymonitis/3dPd.git
+upstream_commit: acfd77d94836d7ea53f7aefd77385ce99df3b09e
+upstream_ref: acfd77d94836d7ea53f7aefd77385ce99df3b09e
+upstream_design: circuits/module_generic_bottom_board/module_generic_bottom_board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/circuits/module_generic_bottom_board/module_generic_bottom_board.kicad_pcb
+  sha256: cc5dd52a852de420301a6c9577895baaf4de91fe08f8d433785c610435161b22
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/circuits/module_generic_bottom_board/module_generic_bottom_board.sch
+  sha256: 63a5b22fdbf704d5ab020ae61c2c837202de6e96337bd90affc8e4b5c9571426
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/circuits/module_generic_bottom_board/module_generic_bottom_board.pro
+  sha256: 1f53639ace2772d9817a2a9c5d04fff017e2a7d2791ec8cb65f250c71ad6f887
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/README.md
+  sha256: 5d421c5c1e94feae99cb366ca03ab2181e14295669551df7c3105277dc38b67c
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/circuits/README.md
+  sha256: 5a3296e496341552e47bfed6c4396ce9eaa2b5142034f1de1a5a6286f87e2a56
+- path: upstream/4-README.txt
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/circuits/module_generic_bottom_board/README.txt
+  sha256: 223ed7636aa7401c1ebd5885be1df9790dcc8bb93858f241cc4f8eac7b8f9295
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: cf0089bdffa2
+  cache_sha256: 64bf05be8c482484ef55f577d13b3aee8d994c8bb6d0b5ae2c9dc2b09bfe7065
+  evidence_sha256: 13d6345df30e24000e980ee847013636e4e1dfeb2cc759a917ede596676741cd
+  nets: 16
+  connectivity: 4798374a90a29d7c70554d2f43fb94fe837eb0a2c0055f27c6a2513b73ef4dd2
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 2

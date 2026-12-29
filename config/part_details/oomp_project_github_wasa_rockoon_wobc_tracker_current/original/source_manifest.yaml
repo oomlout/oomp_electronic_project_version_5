@@ -1,0 +1,55 @@
+format: kicad
+upstream_repository: https://github.com/wasa-rockoon/WOBC.git
+upstream_commit: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_ref: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_design: hardware/modules/MissionOrderFile/MissionOrderFile/Tracker/Tracker
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionOrderFile/MissionOrderFile/Tracker/Tracker.kicad_pcb
+  sha256: 4ec7f2e284711674f9a03878db96d8171ed62262df566d87cf08e7103aca7b9b
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionOrderFile/MissionOrderFile/Tracker/Tracker.kicad_sch
+  sha256: f187c3d52b1ce5eba290f2bd402ee0b303f28f654e827a473f76741a5711672b
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionOrderFile/MissionOrderFile/Tracker/Tracker.kicad_pro
+  sha256: f413566d638119e93c3603efc3cca6e01249c3a9efe68c40751170c1e53d43b2
+- path: GPSActive.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionOrderFile/MissionOrderFile/Tracker/GPSActive.kicad_sch
+  sha256: cfd6727442e526673684cbff464b626db25addc764e43a920de5393e10771254
+- path: ESP32Core.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionOrderFile/MissionOrderFile/Tracker/ESP32Core.kicad_sch
+  sha256: 1cfd03b832b80f5b49669e090e255be2a802669ce33ec03f90eed2532c9e4d68
+- path: Logger.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionOrderFile/MissionOrderFile/Tracker/Logger.kicad_sch
+  sha256: 06a011637e805f1d0ac37a565e40f9033a40877dbf31cf9a8fd302d5a708dbc5
+- path: LiPoPower.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionOrderFile/MissionOrderFile/Tracker/LiPoPower.kicad_sch
+  sha256: 9de23db8e4d0eb4b799f42eba2c2a12f27314169883e8636602d2414768f0618
+- path: LoRa.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionOrderFile/MissionOrderFile/Tracker/LoRa.kicad_sch
+  sha256: 8fc141fdb741c33a2e5e8cc19c3146234ce49f4a5356112293cb3012fef50c31
+- path: Pressure.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionOrderFile/MissionOrderFile/Tracker/Pressure.kicad_sch
+  sha256: 10c6a55a0c9edebcb82c239dcd00ffc543bde71d67a8f31f5f91cf323133ebc8
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionOrderFile/MissionOrderFile/Tracker/fp-lib-table
+  sha256: 136493053109366b7a2f02598f9d37f6a01c86d2da8021c0ce2d7217096d642d
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionOrderFile/MissionOrderFile/Tracker/sym-lib-table
+  sha256: 0b9270eb36792c25a038ebf417d0624784ac9e69add96eba72d7020f6536a2ab
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/LICENSE
+  sha256: ae9cc88a0a73856c6c03de28000c92870b3230f2b9691605be6e97dd0828b5bc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/README.md
+  sha256: c403dcb066a23cf6d7cfb4f0b953a3c5f7d6f093df330eb27784312a6daa20db
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/modules/MissionOrderFile/MissionOrderFile/Tracker/fp-lib-table
+  - hardware/modules/MissionOrderFile/MissionOrderFile/Tracker/sym-lib-table
+  footprints: 115
+  symbols: 196
+  sheets: 7
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

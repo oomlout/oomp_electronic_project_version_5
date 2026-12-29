@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/alexdrymonitis/3dPd.git
+upstream_commit: acfd77d94836d7ea53f7aefd77385ce99df3b09e
+upstream_ref: acfd77d94836d7ea53f7aefd77385ce99df3b09e
+upstream_design: circuits/power_distributor/power_distributor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/circuits/power_distributor/power_distributor.kicad_pcb
+  sha256: 899d770bc4b2b3984317d1a5511b69b9ade80477cbf60b205b5aa3b21cd031ad
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/circuits/power_distributor/power_distributor.sch
+  sha256: 2b68399c07822f295bdce658f7685de40bedc64f2ba8aedd89eeba0f27ea4fbc
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/circuits/power_distributor/power_distributor.pro
+  sha256: da4cc9780b5e4f4425dd537916ae17443a102e01c39ba7c2c7d8bece67877dd1
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/README.md
+  sha256: 5d421c5c1e94feae99cb366ca03ab2181e14295669551df7c3105277dc38b67c
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/circuits/README.md
+  sha256: 5a3296e496341552e47bfed6c4396ce9eaa2b5142034f1de1a5a6286f87e2a56
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 9d3d1f501b0b
+  cache_sha256: 3c03bca34894aa6874c09e1f6cfeec9fa7d06e246c7fea98a548d9ea9d7b9b57
+  evidence_sha256: 241ba8432b71cffe772ae5d5c940f644e48f371277c41249d64fbf8da8cdf4d7
+  nets: 3
+  connectivity: 12d6382659f6971da0f4f673a116b98a1319957922bb46dc482583bbb5006096
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 2

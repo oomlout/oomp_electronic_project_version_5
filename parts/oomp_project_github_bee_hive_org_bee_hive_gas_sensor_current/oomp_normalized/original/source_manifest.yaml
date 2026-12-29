@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/BeeHive-org/BeeHive.git
+upstream_commit: a7bbd36c15c2fb293a4699d9088aaf81921192e2
+upstream_ref: a7bbd36c15c2fb293a4699d9088aaf81921192e2
+upstream_design: hardware/PCBs/gas_sensor/gas_sensor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/gas_sensor/gas_sensor.kicad_pcb
+  sha256: e87fe478c4a4cde901fa7d2fd8953525df3597b955e0f83c55f8532b803cec91
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/gas_sensor/gas_sensor.sch
+  sha256: e9cbb2833ed84ebb8710a4d80635381456728c159495ef1ecda871a234feade8
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/gas_sensor/gas_sensor.pro
+  sha256: 0a0eaed34b0a374b6fc30c60bcbffa38bf21468b223a4583043385c1d54cfbf7
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/gas_sensor/gas_sensor-cache.lib
+  sha256: 9b1e04b1145d9faec03d5965b00df7c3f1f4afdf20063a0fcf9e8660d4c0c721
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/LICENSE
+  sha256: e67e0944f2f6be695e370e82782f01fdee46675e771b7a686e7ab88a3af801e0
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/README.md
+  sha256: 7fb6528f631c175e468681a6615a13006f725399eed0d804e1f164eedbea6898
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/README.md
+  sha256: 590274e34703b55821275cc540248ae668e6cce7f3dcbb91c6b574d7dd7218eb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

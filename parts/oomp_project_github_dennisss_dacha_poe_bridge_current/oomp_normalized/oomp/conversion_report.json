@@ -1,0 +1,76 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "8521fcdf89607e6c213b6b83302a58c06728f0276f220866559ca7e6d5db82e9",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-am8tzvad\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "7217519e7c05a23a535ab4271b8c6e428e7a6c902dca62c79e5417e5666a415c",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-am8tzvad\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "5324053be752dcdc9b53803c51376939794ab92aaf123deb87675426a99c50f8",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-am8tzvad\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "40b258a7475cd63da342b89051d44f9d955a06be0f4a3a929db8d4688a2b632e",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-am8tzvad\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "afa1cca4982638b7b5b1e724cfd847992bd53bae298edfebb964a9b8b2893252",
+    "working.kicad_sch": "cb965091bd6050d20a601681e9df3568c801239a18ae4a6a0fae8969a19eb168",
+    "working.kicad_pro": "5324053be752dcdc9b53803c51376939794ab92aaf123deb87675426a99c50f8",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 2,
+    "symbols_converted": 0,
+    "symbols_skipped": 2
+  },
+  "footprints": [
+    {
+      "reference": "J2",
+      "source": "Connector_Harwin:Harwin_M20-89004xx_1x04_P2.54mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J1",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "cache:Connector_Generic_Conn_01x04",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "cache:Connector_Generic_Conn_02x02_Odd_Even",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 2,
+    "netlist_nets": 4,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ytsurui/RP2040CommandStation.git
+upstream_commit: f9354345fbd2a479c4f02ef544dc144d2cd542f2
+upstream_ref: f9354345fbd2a479c4f02ef544dc144d2cd542f2
+upstream_design: Keypad/KiCad/RP2040CommandStationKeypad
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ytsurui/RP2040CommandStation/f9354345fbd2a479c4f02ef544dc144d2cd542f2/Keypad/KiCad/RP2040CommandStationKeypad.kicad_pcb
+  sha256: 0f3669e73ab8b02d569f5f6525e106daa7d9d04b942567ff6a0b80028cb555a8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ytsurui/RP2040CommandStation/f9354345fbd2a479c4f02ef544dc144d2cd542f2/Keypad/KiCad/RP2040CommandStationKeypad.sch
+  sha256: 09c23d7980ba05576d7e557ed90e8f4c7fadb74c2604f437f9059b2dad733b71
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ytsurui/RP2040CommandStation/f9354345fbd2a479c4f02ef544dc144d2cd542f2/Keypad/KiCad/RP2040CommandStationKeypad.pro
+  sha256: 47d52039e37787a3dbcd6171a7f3d142105db20cac86fd2ad46e4af3da969e9a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ytsurui/RP2040CommandStation/f9354345fbd2a479c4f02ef544dc144d2cd542f2/Keypad/KiCad/RP2040CommandStationKeypad-cache.lib
+  sha256: 08f38a5ea01bfced6d840430efc0c3a0c7868dfc02c63068977133d715dda7e5
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ytsurui/RP2040CommandStation/f9354345fbd2a479c4f02ef544dc144d2cd542f2/LICENSE
+  sha256: 8c284fa9eaf6136260d161a7ac453a3f992e22eaa5b121408cc812a88b609560
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ytsurui/RP2040CommandStation/f9354345fbd2a479c4f02ef544dc144d2cd542f2/README.md
+  sha256: 065ac30a2bc2185e7a3fdd12b99e160ec6a31b33dae641096799188ff588e275
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

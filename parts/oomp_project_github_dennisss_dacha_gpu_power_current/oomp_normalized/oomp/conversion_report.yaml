@@ -1,0 +1,78 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: f1bc0823649a533eb635362df48a0a959c11c7459bed43578c8e86ede3afc9ac
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7irz9ohx\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 19e275e1f4f7a96323367d8acd923aa082edc640eafce8ab993131651497744b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7irz9ohx\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7irz9ohx\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: a28f958d87b63e277b33f474fa85a439c6915dba90ce813ebe98c44c00b252f7
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7irz9ohx\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: fa2bf8ad0712ed6f40900e1f367c91eca11167f6d728f6ffe4a059e5126d63ce
+  working.kicad_sch: cfc16e7dfeb41706d4c555c8880bc58b79eb868641b9e2d0a720386432e082ad
+  working.kicad_pro: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 2
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: J2
+  source: Connector_Molex:Molex_Mini-Fit_Jr_5566-08A_2x04_P4.20mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_Molex:Molex_Mini-Fit_Jr_5569-08A2_2x04_P4.20mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_02x04_Top_Bottom
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: cache:power_+12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_02x04_Top_Bottom
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: cache:power_+12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 2
+  netlist_nets: 2
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

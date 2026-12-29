@@ -1,0 +1,160 @@
+title: RPi-UNO-HAT_v10
+family: interface_bus_adapter
+pattern:
+- board_pattern
+- interface
+- bus_adapter
+note: A Raspberry Pi HAT links a local ATmega328 and UNO shield pins through translated serial and I²C signals.
+check: Check the serial and reset links, HAT identification data and external DC converter installation.
+nodes:
+- - connector/raspberry_pi
+  - Pi host
+  - - RPI0
+    - TX0
+    - RX0
+    - RES0
+    - SCL0
+    - SDA0
+  - Five links connect the host to serial, I²C and reset lines.
+- - memory/eeprom
+  - HAT identification
+  - - IC1
+    - WP0
+    - R1
+    - R2
+    - R3
+    - C2
+  - A 24LC device uses the ID bus. WP can ground its write protection input.
+- - controller/microcontroller
+  - ATmega328
+  - - IC2
+    - Q1
+    - C5
+    - C6
+    - C7
+    - R4
+    - L1
+    - RST0
+  - A 16 MHz crystal clocks the controller. L1 feeds AVCC.
+- - connector/arduino_shield
+  - UNO shield and I²C
+  - - ARD1
+    - A6-SDA0
+    - A7-SCL0
+    - I2C-EXT.0
+    - C3
+    - C4
+  - UNO pins carry digital and analogue I/O. A JST PH connector brings out the bus.
+- - interface/level_translation
+  - I²C and UART translation
+  - - T1
+    - T2
+    - R5
+    - R6
+    - R7
+    - R8
+    - R9
+    - R10
+    - R11
+    - R12
+  - Two dual MOSFETs connect four host lines to their +5V counterparts.
+- - programming/debug_port
+  - FTDI and reset
+  - - FTDI0
+    - VCC0
+    - C10
+    - C11
+    - T3
+    - R13
+    - R14
+    - R15
+    - D13
+    - R17
+  - DTR and the IO4 path couple to reset. The other section of T3 drives the D13 indicator.
+- - power_supply/linear_regulator/3_3_volt
+  - TS9011 regulator
+  - - IC3
+    - C8
+    - C9
+    - C1
+  - The regulator derives the low voltage rail from +5V.
+- - connector/power
+  - Power connections
+  - - J1
+    - J2
+    - D1
+    - DC/DC0
+    - POWER0
+    - R16
+  - Two jack positions share a diode path to VIN. The three-pin connector carries VIN and +5V.
+edges:
+- - 0
+  - 1
+  - ID
+  - ID_SD
+  - ID_SC
+- - 0
+  - 4
+  - Host
+  - RX
+  - TX
+  - SDA
+  - SCL
+- - 2
+  - 4
+  - Data
+  - A4_SDA
+  - A5_SCL
+  - D0_RX
+  - D1_TX
+- - 2
+  - 3
+  - Shield
+  - A0
+  - D2
+  - D13
+  - A6
+  - A7
+- - 0
+  - 5
+  - Reset
+  - IO4
+- - 2
+  - 5
+  - Serial
+  - RST
+  - D0_RX
+  - D1_TX
+  - D13
+- - 4
+  - 6
+  - Logic
+  - +3V3
+- - 3
+  - 7
+  - Power
+  - VIN
+  - +5V
+nested:
+  B4:
+  - module: selection
+    label: Analogue routing
+    refs:
+    - A6-SDA0
+    - A7-SCL0
+    note: Two links connect A6 and A7 to the bus.
+  B6:
+  - module: indicator
+    label: D13 status
+    refs:
+    - R15
+    - D13
+    - R17
+    note: R15 takes the D13 signal to T3. R17 feeds the blue LED.
+  B8:
+  - module: indicator
+    label: Supply LED
+    refs:
+    - POWER0
+    - R16
+    note: A green LED with 1 kΩ series resistance monitors +5V.

@@ -1,0 +1,32 @@
+format: kicad
+upstream_repository: https://github.com/zuiko21/minimOS.git
+upstream_commit: f4229ba67af2e947f4a2e09b5605c2b5ef8452a0
+upstream_ref: f4229ba67af2e947f4a2e09b5605c2b5ef8452a0
+upstream_design: hard/kicad/durango/cartridges/tri-psg/tri-psg
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/durango/cartridges/tri-psg/tri-psg.kicad_pcb
+  sha256: fee46689aa5f75c17aff1123987fe90a3c3b29a510eab040adbec5153eca0380
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/durango/cartridges/tri-psg/tri-psg.kicad_sch
+  sha256: aec530095e2fa2f2cc36f92514a6eda64fe11ee929b521f230edc0fba5f4ad9d
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/durango/cartridges/tri-psg/tri-psg.kicad_pro
+  sha256: 118e59babc1b5b69c88e0b153523ce093bc5906b6008f5b6ca9f243465e830b9
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/durango/cartridges/tri-psg/sym-lib-table
+  sha256: 9252122f84fe629d9b13e7a86f3544a7560b11619738c964802a10760fd7a5b3
+- path: tri-psg-rescue.kicad_sym
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/durango/cartridges/tri-psg/tri-psg-rescue.kicad_sym
+  sha256: 1d236fd2d44540baa9f2969ca1bd076a454062724de1640a77a40e697f53a0c0
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/LICENSE
+  sha256: ad77e23c98559d29e3a61c8fc48d4960a91f150ed705805525aed46a19d5ebc1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/README.md
+  sha256: a669e43d61a8dfc5ca569fd8f8a46aceca932767fe817135ece7a6b014704ccb
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/README.md
+  sha256: e1d3bb7e465d8ef7fb065f111bc85bbddbf3687d8e7136d28b5e50d4a258d41a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

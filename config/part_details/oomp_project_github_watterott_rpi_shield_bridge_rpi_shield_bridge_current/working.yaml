@@ -1,0 +1,1188 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: watterott
+taxonomy_5: rpi_shield_bridge
+project_github_user: watterott
+project_github_repository: RPi-ShieldBridge
+project_github_url: https://github.com/watterott/RPi-ShieldBridge
+project_git_url: https://github.com/watterott/RPi-ShieldBridge.git
+project_git_ref: af9d7bcbd05a8ca040a0f837c0760651f2f8d45e
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware
+project_file_basename: RPi-ShieldBridge_v10
+project_file_path: hardware/RPi-ShieldBridge_v10
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: rpi_shield_bridge
+taxonomy_7: current
+project_board: rpi_shield_bridge
+project_board_name: RPi-ShieldBridge_v10
+project_board_url: https://github.com/watterott/RPi-ShieldBridge/blob/af9d7bcbd05a8ca040a0f837c0760651f2f8d45e/hardware/RPi-ShieldBridge_v10.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 3ccbc6ab1352
+  linked_cad: true
+  batch: 25
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 57864418a0b54b88509cc31b7cc32ae5394af6bf5605b321f43e1abfa8551e43
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4d250e16f69673771a034fff8d6cd32387df2772422fcf1dea2f3ea9513fc1f6
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: AVR0
+    value: ATmega328
+    footprint: working-import-fps:TQFP32-08
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: UNK6
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED0
+    value: ''
+    footprint: working-import-fps:CHIPLED_0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: C3
+    value: 100nF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: SDA0
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: GND0
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RPI0
+    value: ''
+    footprint: working-import-fps:RPI
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: T1
+    value: BSS138
+    footprint: working-import-fps:MICRO3
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+    candidate: null
+  - reference: GND.0
+    value: '2'
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 4k7
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:DC-JACK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: UNK8
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 100nF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R3
+    value: 4k7
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: U1
+    value: TS5204-3V3
+    footprint: working-import-fps:SOT23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: AGND0
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: A3
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: ARD0
+    value: UNO_ISPPINS
+    footprint: working-import-fps:UNO_ISP3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 4k7
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: UNK4
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: A6
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: T2
+    value: BSS138
+    footprint: working-import-fps:MICRO3
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+    candidate: null
+  - reference: A7
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RST0
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: UNK9
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: UNK7
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: UNK5V0
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 100nF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: UNK11
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R2
+    value: 4k7
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R7
+    value: 4k7
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: UNK12
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: UNK13
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: FTDI0
+    value: FTDI
+    footprint: working-import-fps:FTDI
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: A0
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: 16MHz
+    footprint: working-import-fps:SMD_OSC_35X15
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: 4k7
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: T3
+    value: BSS138
+    footprint: working-import-fps:MICRO3
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+    candidate: null
+  - reference: UNK10
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: A2
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: A1
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: T4
+    value: BSS138
+    footprint: working-import-fps:MICRO3
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138
+    candidate: null
+  - reference: OUT0
+    value: '1'
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: UNK2
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: working-import-fps:C0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: IOREF0
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LCD0
+    value: ''
+    footprint: working-import-fps:MA08-2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 4k7
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R4
+    value: 4k7
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R9
+    value: 10k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: IN0
+    value: '3'
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SCL0
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R10
+    value: 1k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: UNK3V3
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: UNK0
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: UNK1
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: UNK3
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: AREF0
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RESET0
+    value: SW_SMDS
+    footprint: working-import-fps:SW_SMD4@1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: UNK5
+    value: ''
+    footprint: working-import-fps:1,6_0,9
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 85.0
+  height: 58.0
+  thickness: 1.6
+  origin:
+  - 167.4945
+  - 119.5011
+  outline:
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 25.0
+  - - - 0.0
+      - 25.0
+    - - 1.0
+      - 26.0
+  - - - 0.0
+      - 42.0
+    - - 0.0
+      - 57.0
+  - - - 0.0
+      - 57.0
+    - - 1.0
+      - 58.0
+  - - - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+  - - - 1.0
+      - 26.0
+    - - 12.0
+      - 26.0
+  - - - 1.0
+      - 41.0
+    - - 0.0
+      - 42.0
+  - - - 1.0
+      - 58.0
+    - - 84.0
+      - 58.0
+  - - - 12.0
+      - 26.0
+    - - 12.0
+      - 41.0
+  - - - 12.0
+      - 41.0
+    - - 1.0
+      - 41.0
+  - - - 84.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  - - - 84.0
+      - 58.0
+    - - 85.0
+      - 57.0
+  - - - 85.0
+      - 1.0
+    - - 84.0
+      - 0.0
+  - - - 85.0
+      - 57.0
+    - - 85.0
+      - 1.0
+  - - - 15.07
+      - 52.61
+    - - 12.87
+      - 52.61
+  - - - 12.87
+      - 51.61
+    - - 15.07
+      - 51.61
+  - - - 18.27
+      - 50.21
+    - - 18.27
+      - 48.01
+  - - - 19.27
+      - 48.01
+    - - 19.27
+      - 50.21
+  - - - 15.22
+      - 46.61
+    - - 12.72
+      - 46.61
+  - - - 12.72
+      - 45.61
+    - - 15.22
+      - 45.61
+  - - - 12.87
+      - 52.61
+    - - 12.8287
+      - 52.6083
+    - - 12.7877
+      - 52.6032
+    - - 12.7473
+      - 52.5947
+    - - 12.7077
+      - 52.5829
+    - - 12.6692
+      - 52.5679
+    - - 12.632
+      - 52.5497
+    - - 12.5965
+      - 52.5286
+    - - 12.5629
+      - 52.5046
+    - - 12.5314
+      - 52.4779
+    - - 12.5021
+      - 52.4486
+    - - 12.4754
+      - 52.4171
+    - - 12.4514
+      - 52.3835
+    - - 12.4303
+      - 52.348
+    - - 12.4121
+      - 52.3108
+    - - 12.3971
+      - 52.2723
+    - - 12.3853
+      - 52.2327
+    - - 12.3768
+      - 52.1923
+    - - 12.3717
+      - 52.1513
+    - - 12.37
+      - 52.11
+  - - - 12.37
+      - 52.11
+    - - 12.3717
+      - 52.0687
+    - - 12.3768
+      - 52.0277
+    - - 12.3853
+      - 51.9873
+    - - 12.3971
+      - 51.9477
+    - - 12.4121
+      - 51.9092
+    - - 12.4303
+      - 51.872
+    - - 12.4514
+      - 51.8365
+    - - 12.4754
+      - 51.8029
+    - - 12.5021
+      - 51.7714
+    - - 12.5314
+      - 51.7421
+    - - 12.5629
+      - 51.7154
+    - - 12.5965
+      - 51.6914
+    - - 12.632
+      - 51.6703
+    - - 12.6692
+      - 51.6521
+    - - 12.7077
+      - 51.6371
+    - - 12.7473
+      - 51.6253
+    - - 12.7877
+      - 51.6168
+    - - 12.8287
+      - 51.6117
+    - - 12.87
+      - 51.61
+  - - - 15.57
+      - 52.11
+    - - 15.5683
+      - 52.1513
+    - - 15.5632
+      - 52.1923
+    - - 15.5547
+      - 52.2327
+    - - 15.5429
+      - 52.2723
+    - - 15.5279
+      - 52.3108
+    - - 15.5097
+      - 52.348
+    - - 15.4886
+      - 52.3835
+    - - 15.4646
+      - 52.4171
+    - - 15.4379
+      - 52.4486
+    - - 15.4086
+      - 52.4779
+    - - 15.3771
+      - 52.5046
+    - - 15.3435
+      - 52.5286
+    - - 15.308
+      - 52.5497
+    - - 15.2708
+      - 52.5679
+    - - 15.2323
+      - 52.5829
+    - - 15.1927
+      - 52.5947
+    - - 15.1523
+      - 52.6032
+    - - 15.1113
+      - 52.6083
+    - - 15.07
+      - 52.61
+  - - - 15.07
+      - 51.61
+    - - 15.1113
+      - 51.6117
+    - - 15.1523
+      - 51.6168
+    - - 15.1927
+      - 51.6253
+    - - 15.2323
+      - 51.6371
+    - - 15.2708
+      - 51.6521
+    - - 15.308
+      - 51.6703
+    - - 15.3435
+      - 51.6914
+    - - 15.3771
+      - 51.7154
+    - - 15.4086
+      - 51.7421
+    - - 15.4379
+      - 51.7714
+    - - 15.4646
+      - 51.8029
+    - - 15.4886
+      - 51.8365
+    - - 15.5097
+      - 51.872
+    - - 15.5279
+      - 51.9092
+    - - 15.5429
+      - 51.9477
+    - - 15.5547
+      - 51.9873
+    - - 15.5632
+      - 52.0277
+    - - 15.5683
+      - 52.0687
+    - - 15.57
+      - 52.11
+  - - - 18.77
+      - 50.71
+    - - 18.7287
+      - 50.7083
+    - - 18.6877
+      - 50.7032
+    - - 18.6473
+      - 50.6947
+    - - 18.6077
+      - 50.6829
+    - - 18.5692
+      - 50.6679
+    - - 18.532
+      - 50.6497
+    - - 18.4965
+      - 50.6286
+    - - 18.4629
+      - 50.6046
+    - - 18.4314
+      - 50.5779
+    - - 18.4021
+      - 50.5486
+    - - 18.3754
+      - 50.5171
+    - - 18.3514
+      - 50.4835
+    - - 18.3303
+      - 50.448
+    - - 18.3121
+      - 50.4108
+    - - 18.2971
+      - 50.3723
+    - - 18.2853
+      - 50.3327
+    - - 18.2768
+      - 50.2923
+    - - 18.2717
+      - 50.2513
+    - - 18.27
+      - 50.21
+  - - - 19.27
+      - 50.21
+    - - 19.2683
+      - 50.2513
+    - - 19.2632
+      - 50.2923
+    - - 19.2547
+      - 50.3327
+    - - 19.2429
+      - 50.3723
+    - - 19.2279
+      - 50.4108
+    - - 19.2097
+      - 50.448
+    - - 19.1886
+      - 50.4835
+    - - 19.1646
+      - 50.5171
+    - - 19.1379
+      - 50.5486
+    - - 19.1086
+      - 50.5779
+    - - 19.0771
+      - 50.6046
+    - - 19.0435
+      - 50.6286
+    - - 19.008
+      - 50.6497
+    - - 18.9708
+      - 50.6679
+    - - 18.9323
+      - 50.6829
+    - - 18.8927
+      - 50.6947
+    - - 18.8523
+      - 50.7032
+    - - 18.8113
+      - 50.7083
+    - - 18.77
+      - 50.71
+  - - - 18.27
+      - 48.01
+    - - 18.2717
+      - 47.9687
+    - - 18.2768
+      - 47.9277
+    - - 18.2853
+      - 47.8873
+    - - 18.2971
+      - 47.8477
+    - - 18.3121
+      - 47.8092
+    - - 18.3303
+      - 47.772
+    - - 18.3514
+      - 47.7365
+    - - 18.3754
+      - 47.7029
+    - - 18.4021
+      - 47.6714
+    - - 18.4314
+      - 47.6421
+    - - 18.4629
+      - 47.6154
+    - - 18.4965
+      - 47.5914
+    - - 18.532
+      - 47.5703
+    - - 18.5692
+      - 47.5521
+    - - 18.6077
+      - 47.5371
+    - - 18.6473
+      - 47.5253
+    - - 18.6877
+      - 47.5168
+    - - 18.7287
+      - 47.5117
+    - - 18.77
+      - 47.51
+  - - - 18.77
+      - 47.51
+    - - 18.8113
+      - 47.5117
+    - - 18.8523
+      - 47.5168
+    - - 18.8927
+      - 47.5253
+    - - 18.9323
+      - 47.5371
+    - - 18.9708
+      - 47.5521
+    - - 19.008
+      - 47.5703
+    - - 19.0435
+      - 47.5914
+    - - 19.0771
+      - 47.6154
+    - - 19.1086
+      - 47.6421
+    - - 19.1379
+      - 47.6714
+    - - 19.1646
+      - 47.7029
+    - - 19.1886
+      - 47.7365
+    - - 19.2097
+      - 47.772
+    - - 19.2279
+      - 47.8092
+    - - 19.2429
+      - 47.8477
+    - - 19.2547
+      - 47.8873
+    - - 19.2632
+      - 47.9277
+    - - 19.2683
+      - 47.9687
+    - - 19.27
+      - 48.01
+  - - - 12.72
+      - 46.61
+    - - 12.6787
+      - 46.6083
+    - - 12.6377
+      - 46.6032
+    - - 12.5973
+      - 46.5947
+    - - 12.5577
+      - 46.5829
+    - - 12.5192
+      - 46.5679
+    - - 12.482
+      - 46.5497
+    - - 12.4465
+      - 46.5286
+    - - 12.4129
+      - 46.5046
+    - - 12.3814
+      - 46.4779
+    - - 12.3521
+      - 46.4486
+    - - 12.3254
+      - 46.4171
+    - - 12.3014
+      - 46.3835
+    - - 12.2803
+      - 46.348
+    - - 12.2621
+      - 46.3108
+    - - 12.2471
+      - 46.2723
+    - - 12.2353
+      - 46.2327
+    - - 12.2268
+      - 46.1923
+    - - 12.2217
+      - 46.1513
+    - - 12.22
+      - 46.11
+  - - - 12.22
+      - 46.11
+    - - 12.2217
+      - 46.0687
+    - - 12.2268
+      - 46.0277
+    - - 12.2353
+      - 45.9873
+    - - 12.2471
+      - 45.9477
+    - - 12.2621
+      - 45.9092
+    - - 12.2803
+      - 45.872
+    - - 12.3014
+      - 45.8365
+    - - 12.3254
+      - 45.8029
+    - - 12.3521
+      - 45.7714
+    - - 12.3814
+      - 45.7421
+    - - 12.4129
+      - 45.7154
+    - - 12.4465
+      - 45.6914
+    - - 12.482
+      - 45.6703
+    - - 12.5192
+      - 45.6521
+    - - 12.5577
+      - 45.6371
+    - - 12.5973
+      - 45.6253
+    - - 12.6377
+      - 45.6168
+    - - 12.6787
+      - 45.6117
+    - - 12.72
+      - 45.61
+  - - - 15.72
+      - 46.11
+    - - 15.7183
+      - 46.1513
+    - - 15.7132
+      - 46.1923
+    - - 15.7047
+      - 46.2327
+    - - 15.6929
+      - 46.2723
+    - - 15.6779
+      - 46.3108
+    - - 15.6597
+      - 46.348
+    - - 15.6386
+      - 46.3835
+    - - 15.6146
+      - 46.4171
+    - - 15.5879
+      - 46.4486
+    - - 15.5586
+      - 46.4779
+    - - 15.5271
+      - 46.5046
+    - - 15.4935
+      - 46.5286
+    - - 15.458
+      - 46.5497
+    - - 15.4208
+      - 46.5679
+    - - 15.3823
+      - 46.5829
+    - - 15.3427
+      - 46.5947
+    - - 15.3023
+      - 46.6032
+    - - 15.2613
+      - 46.6083
+    - - 15.22
+      - 46.61
+  - - - 15.22
+      - 45.61
+    - - 15.2613
+      - 45.6117
+    - - 15.3023
+      - 45.6168
+    - - 15.3427
+      - 45.6253
+    - - 15.3823
+      - 45.6371
+    - - 15.4208
+      - 45.6521
+    - - 15.458
+      - 45.6703
+    - - 15.4935
+      - 45.6914
+    - - 15.5271
+      - 45.7154
+    - - 15.5586
+      - 45.7421
+    - - 15.5879
+      - 45.7714
+    - - 15.6146
+      - 45.8029
+    - - 15.6386
+      - 45.8365
+    - - 15.6597
+      - 45.872
+    - - 15.6779
+      - 45.9092
+    - - 15.6929
+      - 45.9477
+    - - 15.7047
+      - 45.9873
+    - - 15.7132
+      - 46.0277
+    - - 15.7183
+      - 46.0687
+    - - 15.72
+      - 46.11
+  holes:
+  - reference: UNK_HOLE_4
+    role: mounting
+    x: 3.09
+    y: 49.885
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 5.0
+    y: 45.5
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: ARD0
+    role: locating
+    x: 22.86
+    y: 50.38
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: ARD0
+    role: locating
+    x: 24.13
+    y: 2.12
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: ARD0
+    role: locating
+    x: 74.93
+    y: 17.36
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: ARD0
+    role: locating
+    x: 74.93
+    y: 45.3
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 82.09
+    y: 49.885
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 82.09
+    y: 3.885
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 59.5
+    y: 20.0
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: UNK_HOLE_5
+    role: mounting
+    x: 3.09
+    y: 3.885
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 52.11
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.77
+    y: 49.11
+  - reference: J1
+    pin: '3'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.97
+    y: 46.11
+  - reference: X1
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 36.83
+    y: 47.84
+  - reference: X4
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 74.93
+    y: 47.84
+  - reference: X3
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 76.2
+    y: 4.66
+  - reference: X2
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 26.67
+    y: 4.66
+# END generated CAD

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/zynthian/zynthian-hw.git
+upstream_commit: abb16c46f5a5c519314c7e7731b5fdb82c2a1b97
+upstream_ref: abb16c46f5a5c519314c7e7731b5fdb82c2a1b97
+upstream_design: zynthian_controller_single2/zynthian_controller_single2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/zynthian_controller_single2/zynthian_controller_single2.kicad_pcb
+  sha256: ba05f8d95361e296565e0d2e7aedda9e59745c9cc760761d291a2a7ed51a4651
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/zynthian_controller_single2/zynthian_controller_single2.sch
+  sha256: d813d0b098e5b27a67d605996cc21df344fcddaa05e3f2e2fa84b7002c9d3207
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/zynthian_controller_single2/zynthian_controller_single2.pro
+  sha256: d9afcaae34e30f54eb72aea20ae98a0b1640f8c6182e6c2403b7eb523649d6ba
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/zynthian_controller_single2/zynthian_controller_single2-cache.lib
+  sha256: 9a71974dbb29f7839ae0f50a577a0a129fea85a40dfdab7d5b7fe34529a7eb65
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/README.md
+  sha256: a0cf54aa10d2ad5eb127e17ec39d074441362a432f487a67078920c980a7f929
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

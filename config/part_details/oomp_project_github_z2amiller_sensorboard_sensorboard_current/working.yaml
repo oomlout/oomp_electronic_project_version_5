@@ -1,0 +1,336 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: z2amiller
+taxonomy_5: sensorboard
+project_github_user: z2amiller
+project_github_repository: sensorboard
+project_github_url: https://github.com/z2amiller/sensorboard
+project_git_url: https://github.com/z2amiller/sensorboard.git
+project_git_ref: 1cc4190ea89385d12b81b523408ae3b3c466286c
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware/sensorboard
+project_file_basename: sensorboard
+project_file_path: hardware/sensorboard/sensorboard
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sensorboard
+taxonomy_7: current
+project_board: sensorboard
+project_board_name: sensorboard
+project_board_url: https://github.com/z2amiller/sensorboard/blob/1cc4190ea89385d12b81b523408ae3b3c466286c/hardware/sensorboard/sensorboard.kicad_pcb
+project_legacy_kicad_sources:
+- hardware/sensorboard/sensorboard.pro
+- hardware/sensorboard/sensorboard.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - working-cache.lib
+  - upstream/1-LICENSE.md
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: c4d800088f96
+  linked_cad: true
+  batch: 21
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 691442a5dc9994f0157a3a596d058ea4227879d37b7c8c6bc7e276f7085b5662
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 63bfd209071bbbd43c112530e81d5ce3818802bfcefe67d8b75b827d9a681abd
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 10uf
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C2
+    value: 10uf
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C3
+    value: 100nf
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 100nf
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: 100nf
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U1
+    value: ESP-07v2
+    footprint: ESP8266:ESP-12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 470K
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_470000_ohm
+    candidate: null
+  - reference: R6
+    value: 47K
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_47000_ohm
+    candidate: null
+  - reference: C6
+    value: 1uf
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: D1
+    value: 60V 1A
+    footprint: Diodes_SMD:SOD-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: L1
+    value: 10uh
+    footprint: Inductors:NR4018_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: PWR
+    footprint: Pin_Headers:Pin_Header_Straight_1x02
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 33k
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_33000_ohm
+    candidate: null
+  - reference: R8
+    value: 10k
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R9
+    value: 100k
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: U2
+    value: LMR16006Y
+    footprint: TO_SOT_Packages_SMD:SOT-23-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R10
+    value: 10k
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R11
+    value: 10k
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U3
+    value: BME280
+    footprint: TO_SOT_Packages_SMD:FGA8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C7
+    value: 100uf
+    footprint: Capacitors_Tantalum_SMD:TantalC_SizeD_EIA-7343_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: PROG
+    footprint: Pin_Headers:Pin_Header_Straight_2x03
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 48.9
+  height: 19.31
+  thickness: 1.6
+  origin:
+  - 126.3
+  - 72.39
+  outline:
+  - - - 0.0
+      - 0.01
+    - - 0.0
+      - 19.11
+  - - - 0.0
+      - 0.01
+    - - 48.9
+      - 0.01
+  - - - 0.0
+      - 19.21
+    - - 0.0
+      - 19.31
+  - - - 48.8
+      - 19.21
+    - - 0.0
+      - 19.21
+  - - - 48.833
+      - 0.0
+    - - 48.833
+      - 0.127
+  - - - 48.833
+      - 0.127
+    - - 48.833
+      - 19.05
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: +6V
+    net: +6V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.7
+    y: 17.01
+  - reference: P1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.24
+    y: 17.01
+  - reference: P2
+    pin: '1'
+    name: TXD
+    net: TXD
+    description: PCB net, function unverified
+    side: back
+    x: 41.34
+    y: 2.54
+  - reference: P2
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 41.34
+    y: 5.08
+  - reference: P2
+    pin: '3'
+    name: RXD
+    net: RXD
+    description: PCB net, function unverified
+    side: back
+    x: 43.88
+    y: 2.54
+  - reference: P2
+    pin: '4'
+    name: GPIO0
+    net: GPIO0
+    description: PCB net, function unverified
+    side: back
+    x: 43.88
+    y: 5.08
+  - reference: P2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 46.42
+    y: 2.54
+  - reference: P2
+    pin: '6'
+    name: GPIO16
+    net: GPIO16
+    description: PCB net, function unverified
+    side: back
+    x: 46.42
+    y: 5.08
+# END generated CAD

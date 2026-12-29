@@ -1,0 +1,26 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/GAME.git
+upstream_commit: b727304d0f98fd40dc80128690dd8c54c5b77a6a
+upstream_ref: b727304d0f98fd40dc80128690dd8c54c5b77a6a
+upstream_design: GAME
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/GAME/b727304d0f98fd40dc80128690dd8c54c5b77a6a/GAME.brd
+  sha256: 06dea9d1ee615486f4a891371054edd87043d7e56bbcd96d1982ad01d24b6e51
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/GAME/b727304d0f98fd40dc80128690dd8c54c5b77a6a/GAME.sch
+  sha256: 209b27a4a8a81d113230f61079b7a121db0dd0709b20406cc400e559c14ab6cf
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/GAME/b727304d0f98fd40dc80128690dd8c54c5b77a6a/README.md
+  sha256: 066b9c319f0446afb668e9da6a3217102de2a4de20dd3a1e8e98a4ac5a54ead3
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/GAME/b727304d0f98fd40dc80128690dd8c54c5b77a6a/license/Changes.txt
+  sha256: 7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6
+- path: upstream/3-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/GAME/b727304d0f98fd40dc80128690dd8c54c5b77a6a/license/Contrib.txt
+  sha256: 5f2e612f348ce29e2eaa62fbaae8bf3b36bac0483d94534eb3b3e5cb0cf75b6c
+- path: upstream/4-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/GAME/b727304d0f98fd40dc80128690dd8c54c5b77a6a/license/License_TAPR.txt
+  sha256: 05d1ff60e3ec8106c6463230779a8bc8013d0611c308f130d9aac461bdf3fafa
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

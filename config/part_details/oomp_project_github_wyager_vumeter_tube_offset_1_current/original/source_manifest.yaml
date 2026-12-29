@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/wyager/vumeter.git
+upstream_commit: fcbbafc2714906b12ecc5068602036dd7fb49d45
+upstream_ref: fcbbafc2714906b12ecc5068602036dd7fb49d45
+upstream_design: schematics/tube-offset-1/tube-offset-1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/schematics/tube-offset-1/tube-offset-1.kicad_pcb
+  sha256: f8ba6a9b5e28e2d2cddd7808cf0d777c1b927c62ca1238d3bae40659bf2664e4
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/schematics/tube-offset-1/tube-offset-1.sch
+  sha256: 44b53883e8bff1fce7519e05f34f4dff24e95d56afa1039052a16560cf6d75b1
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/schematics/tube-offset-1/tube-offset-1.pro
+  sha256: c198baa344c19ebb0f41cffdb1da17f274ed8e54af78dd0272b5aaa4648d5e3d
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/schematics/tube-offset-1/tube-offset-1-cache.lib
+  sha256: 817e4af0deb2c187f7a34f775686d4a41201fe20bb3869bcfb7da164fedc62c5
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/LICENSE.txt
+  sha256: 7e36d879e33913954d7a5db904f599fe078b04f21ef3e768a881f3d0f6ce54ea
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/README.md
+  sha256: 42406cf4de20fd4f650758a572a60d24a30136cbc2a94b73122c8c76038541ab
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

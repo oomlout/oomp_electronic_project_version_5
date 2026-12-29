@@ -68,9 +68,20 @@ def project_roots(root_file):
     return (data if mapped else None),[root_file,*[p for p in paths if p!=root_file]]
 
 
+from functools import lru_cache
+
+
+@lru_cache(maxsize=6)
+def _child_names(text):
+    """Reuse parsed references across byte-identical transfers, never path results."""
+    from kicad_agents import kicad_sexpr as sx
+    root = sx.parse(text)
+    return tuple(sx.property_value(sheet, 'Sheetfile') or sx.property_value(sheet, 'Sheet file')
+                 for sheet in sx.children(root, 'sheet'))
+
+
 def referenced_sheets(root_file, *, supply=None):
     """Follow actual hierarchical references, retaining their relative folders."""
-    from kicad_agents import kicad_sexpr as sx
     root_file = Path(root_file).resolve()
     base = root_file.parent
     _, pending = project_roots(root_file)
@@ -85,9 +96,7 @@ def referenced_sheets(root_file, *, supply=None):
         if source in found:
             continue
         found.append(source)
-        root = sx.parse(source.read_text(encoding='utf-8'))
-        for sheet in sx.children(root, 'sheet'):
-            filename = sx.property_value(sheet, 'Sheetfile') or sx.property_value(sheet, 'Sheet file')
+        for filename in _child_names(source.read_text(encoding='utf-8')):
             target = (source.parent / filename).resolve()
             if not filename or not target.is_relative_to(base):
                 raise ValueError(f'External or invalid hierarchical sheet reference: {filename}')
