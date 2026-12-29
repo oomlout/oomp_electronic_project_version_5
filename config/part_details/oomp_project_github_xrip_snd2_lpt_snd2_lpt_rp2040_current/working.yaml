@@ -70,3 +70,410 @@ hardware_intake:
   notices: 4
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 3144fa38d2c145074eb195af1b9ff97e86b1166fb5f026103b4eabe73156ef77
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 067abbc77fb6692e1384b094bcec29ca107caa2308a25f8e8002a02140d1eb0f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: DB25_LPT
+    footprint: SND2LPT:DB25_Male_EdgeStraddle
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: SND2LPT:CP_Hybrid_THT_SMD_1206_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: SND2LPT:R_Hybrid_THT_SMD_1206_0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: J2
+    value: LINE_OUT
+    footprint: SND2LPT:Jack_3.5mm_SJ1-3523N_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10nF
+    footprint: SND2LPT:C_Hybrid_THT_SMD_1206_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_nano_farad
+    candidate: null
+  - reference: C1
+    value: 10nF
+    footprint: SND2LPT:C_Hybrid_THT_SMD_1206_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_nano_farad
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: SND2LPT:CP_Hybrid_THT_SMD_1206_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: U1
+    value: YD-RP2040
+    footprint: SND2LPT:YD-RP2040_THT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1k
+    footprint: SND2LPT:R_Hybrid_THT_SMD_1206_0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: U2
+    value: GY-PCM5102
+    footprint: SND2LPT:GY-PCM5102_Header
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 65.0
+  height: 42.0
+  thickness: 1.6
+  origin:
+  - 0.0
+  - 0.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 65.0
+      - 0.0
+    - - 65.0
+      - 42.0
+    - - 0.0
+      - 42.0
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: J2
+    role: locating
+    x: 61.4
+    y: 39.0
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 63.9
+    y: 39.0
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 56.4
+    y: 34.0
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 61.4
+    y: 29.0
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 63.9
+    y: 29.0
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /STROBE
+    net: /STROBE
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 3.3884
+  - reference: J1
+    pin: '2'
+    name: /D0
+    net: /D0
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 6.157
+  - reference: J1
+    pin: '3'
+    name: /D1
+    net: /D1
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 8.9256
+  - reference: J1
+    pin: '4'
+    name: /D2
+    net: /D2
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 11.6942
+  - reference: J1
+    pin: '5'
+    name: /D3
+    net: /D3
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 14.4628
+  - reference: J1
+    pin: '6'
+    name: /D4
+    net: /D4
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 17.2314
+  - reference: J1
+    pin: '7'
+    name: /D5
+    net: /D5
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 20.0
+  - reference: J1
+    pin: '8'
+    name: /D6
+    net: /D6
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 22.7686
+  - reference: J1
+    pin: '9'
+    name: /D7
+    net: /D7
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 25.5372
+  - reference: J1
+    pin: '10'
+    name: /ACK
+    net: /ACK
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 28.3058
+  - reference: J1
+    pin: '11'
+    name: /BUSY
+    net: /BUSY
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 31.0744
+  - reference: J1
+    pin: '12'
+    name: /PE
+    net: /PE
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 33.843
+  - reference: J1
+    pin: '13'
+    name: /SELECT
+    net: /SELECT
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 36.6116
+  - reference: J1
+    pin: '14'
+    name: /AUTOFEED
+    net: /AUTOFEED
+    description: PCB net, function unverified
+    side: back
+    x: 3.15
+    y: 4.7727
+  - reference: J1
+    pin: '15'
+    name: /ERROR
+    net: /ERROR
+    description: PCB net, function unverified
+    side: back
+    x: 3.15
+    y: 7.5413
+  - reference: J1
+    pin: '16'
+    name: /INIT
+    net: /INIT
+    description: PCB net, function unverified
+    side: back
+    x: 3.15
+    y: 10.3099
+  - reference: J1
+    pin: '17'
+    name: /SELIN
+    net: /SELIN
+    description: PCB net, function unverified
+    side: back
+    x: 3.15
+    y: 13.0785
+  - reference: J1
+    pin: '18'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 3.15
+    y: 15.8471
+  - reference: J1
+    pin: '19'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 3.15
+    y: 18.6157
+  - reference: J1
+    pin: '20'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 3.15
+    y: 21.3843
+  - reference: J1
+    pin: '21'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 3.15
+    y: 24.1529
+  - reference: J1
+    pin: '22'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 3.15
+    y: 26.9215
+  - reference: J1
+    pin: '23'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 3.15
+    y: 29.6901
+  - reference: J1
+    pin: '24'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 3.15
+    y: 32.4587
+  - reference: J1
+    pin: '25'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 3.15
+    y: 35.2273
+  - reference: J2
+    pin: R
+    name: /OUT_R
+    net: /OUT_R
+    description: PCB net, function unverified
+    side: front
+    x: 56.4
+    y: 39.0
+  - reference: J2
+    pin: S
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 61.4
+    y: 34.0
+  - reference: J2
+    pin: T
+    name: /OUT_L
+    net: /OUT_L
+    description: PCB net, function unverified
+    side: front
+    x: 56.4
+    y: 29.0
+  - reference: U2
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 31.5
+    y: 26.7
+  - reference: U2
+    pin: '2'
+    name: /I2S_BCLK
+    net: /I2S_BCLK
+    description: PCB net, function unverified
+    side: front
+    x: 31.5
+    y: 29.24
+  - reference: U2
+    pin: '3'
+    name: /I2S_DATA
+    net: /I2S_DATA
+    description: PCB net, function unverified
+    side: front
+    x: 31.5
+    y: 31.78
+  - reference: U2
+    pin: '4'
+    name: /I2S_LRCLK
+    net: /I2S_LRCLK
+    description: PCB net, function unverified
+    side: front
+    x: 31.5
+    y: 34.32
+  - reference: U2
+    pin: '5'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 31.5
+    y: 36.86
+  - reference: U2
+    pin: '6'
+    name: /VOUT
+    net: /VOUT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 31.5
+    y: 39.4
+# END generated CAD

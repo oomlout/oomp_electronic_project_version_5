@@ -1,0 +1,32 @@
+format: kicad
+upstream_repository: https://github.com/XboxDev/ogx-usb-adapter.git
+upstream_commit: 01ee4a62161c4f842cd1718ccd5c6fd3d82ec398
+upstream_ref: 01ee4a62161c4f842cd1718ccd5c6fd3d82ec398
+upstream_design: src/ogx-usb-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/XboxDev/ogx-usb-adapter/01ee4a62161c4f842cd1718ccd5c6fd3d82ec398/src/ogx-usb-adapter.kicad_pcb
+  sha256: 0826b4cd2cd09c9649e3c44ef7d436d472d2bd1c815d80729538d47e91de331e
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/XboxDev/ogx-usb-adapter/01ee4a62161c4f842cd1718ccd5c6fd3d82ec398/src/ogx-usb-adapter.kicad_sch
+  sha256: dda0eb1fb8ce4a63a65365ea48608c492661607e53998bbe2bda12547d57db8c
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/XboxDev/ogx-usb-adapter/01ee4a62161c4f842cd1718ccd5c6fd3d82ec398/src/ogx-usb-adapter.kicad_pro
+  sha256: 1d0acac9547a594fec63424e466e0a091f97655b08421bbda11dd8be4c61598b
+- path: OGXLibrary.pretty/ogx_front_panel_usb_male.kicad_mod
+  source_url: https://raw.githubusercontent.com/XboxDev/ogx-usb-adapter/01ee4a62161c4f842cd1718ccd5c6fd3d82ec398/src/OGXLibrary.pretty/ogx_front_panel_usb_male.kicad_mod
+  sha256: 1db0eaa8a3f8cb6296f3034521462fd91c8b1bc9010c07730aa522ecd8c1d536
+- path: OGXLibrary.pretty/xbawxdev.kicad_mod
+  source_url: https://raw.githubusercontent.com/XboxDev/ogx-usb-adapter/01ee4a62161c4f842cd1718ccd5c6fd3d82ec398/src/OGXLibrary.pretty/xbawxdev.kicad_mod
+  sha256: 2069a784850d2dd144520cf1a5d534d99f9213bdc8ce17188904c719afc7f66e
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/XboxDev/ogx-usb-adapter/01ee4a62161c4f842cd1718ccd5c6fd3d82ec398/src/fp-lib-table
+  sha256: 85f7bed92c0a64f0e65df0b9c1909d1540db7f4a0dd8bdd045150ea26712859a
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/XboxDev/ogx-usb-adapter/01ee4a62161c4f842cd1718ccd5c6fd3d82ec398/LICENSE.txt
+  sha256: a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/XboxDev/ogx-usb-adapter/01ee4a62161c4f842cd1718ccd5c6fd3d82ec398/README.md
+  sha256: b760c84433dce382cfae9cca105e96054ee1cf8afd4d575a437052c25796cded
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

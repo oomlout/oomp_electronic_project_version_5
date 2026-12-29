@@ -65,3 +65,401 @@ hardware_evidence:
   url: https://raw.githubusercontent.com/freetronics/IMU9/d53249963d7163559dbef62d990080e6c9163000/IMU9.sch
   commit: d53249963d7163559dbef62d990080e6c9163000
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9f1eb47945d3c75bd14ca707d9f4cde14984fdf3e9b070afb4cd1b75b865c14a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 85d2a339d597959db26d9d3cd3851943fcaef8b2805b6d8fea79710e3d79b997
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: H4
+    value: VCC
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R5
+    value: 22K 0402
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_22000_ohm
+    candidate: null
+  - reference: R1
+    value: 4K7 0402
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: H1
+    value: GND
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: C5
+    value: 2.2nF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_nano_farad
+    candidate: null
+  - reference: Q1
+    value: RJU003N03 N-MOSFET
+    footprint: working-import-fps:SOT32-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: IC2
+    value: MPU-9150
+    footprint: working-import-fps:QFN-24MPU
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10K 0402
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: H2
+    value: SDA
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C6
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: 4K7 0402
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: C4
+    value: 10nF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: R4
+    value: 10K 0402
+    footprint: working-import-fps:0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: IC1
+    value: MCP1700T-3302E/TT
+    footprint: working-import-fps:SOT23-3
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_3_microchip_mcp1700t_3302e_tt
+    candidate: null
+  - reference: H3
+    value: SCL
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: Q2
+    value: RJU003N03 N-MOSFET
+    footprint: working-import-fps:SOT32-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: H5
+    value: INT
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  status: ready
+  width: 20.3284
+  height: 12.7084
+  thickness: 1.6
+  origin:
+  - 199.8303
+  - 142.1469
+  outline:
+  - - - 0.0042
+      - 1.7822
+    - - 0.0042
+      - 10.6722
+  - - - 0.0042
+      - 1.7822
+    - - 0.0212
+      - 1.6253
+    - - 0.0511
+      - 1.4704
+    - - 0.0937
+      - 1.3185
+    - - 0.1487
+      - 1.1706
+    - - 0.2157
+      - 1.0277
+    - - 0.2943
+      - 0.8909
+    - - 0.3839
+      - 0.761
+    - - 0.4839
+      - 0.639
+    - - 0.5937
+      - 0.5256
+    - - 0.7125
+      - 0.4217
+    - - 0.8394
+      - 0.3279
+    - - 0.9736
+      - 0.245
+    - - 1.1143
+      - 0.1734
+    - - 1.2603
+      - 0.1137
+    - - 1.4108
+      - 0.0662
+    - - 1.5647
+      - 0.0314
+    - - 1.7209
+      - 0.0093
+    - - 1.8785
+      - 0.0002
+    - - 1.9093
+      - 0.0
+    - - 2.0362
+      - 0.0042
+  - - - 1.7822
+      - 12.7042
+    - - 1.6253
+      - 12.6872
+    - - 1.4704
+      - 12.6573
+    - - 1.3185
+      - 12.6147
+    - - 1.1706
+      - 12.5597
+    - - 1.0277
+      - 12.4927
+    - - 0.8909
+      - 12.4141
+    - - 0.761
+      - 12.3245
+    - - 0.639
+      - 12.2245
+    - - 0.5256
+      - 12.1147
+    - - 0.4217
+      - 11.996
+    - - 0.3279
+      - 11.8691
+    - - 0.245
+      - 11.7348
+    - - 0.1734
+      - 11.5942
+    - - 0.1137
+      - 11.4481
+    - - 0.0662
+      - 11.2976
+    - - 0.0314
+      - 11.1438
+    - - 0.0093
+      - 10.9875
+    - - 0.0002
+      - 10.83
+    - - 0.0
+      - 10.7991
+    - - 0.0042
+      - 10.6722
+  - - - 1.7822
+      - 12.7042
+    - - 18.2922
+      - 12.7042
+  - - - 2.0362
+      - 0.0042
+    - - 18.5462
+      - 0.0042
+  - - - 18.5462
+      - 0.0042
+    - - 18.7031
+      - 0.0212
+    - - 18.858
+      - 0.0511
+    - - 19.01
+      - 0.0937
+    - - 19.1579
+      - 0.1487
+    - - 19.3007
+      - 0.2157
+    - - 19.4376
+      - 0.2943
+    - - 19.5675
+      - 0.3839
+    - - 19.6895
+      - 0.4839
+    - - 19.8029
+      - 0.5937
+    - - 19.9068
+      - 0.7125
+    - - 20.0005
+      - 0.8394
+    - - 20.0835
+      - 0.9736
+    - - 20.155
+      - 1.1143
+    - - 20.2148
+      - 1.2603
+    - - 20.2622
+      - 1.4108
+    - - 20.2971
+      - 1.5647
+    - - 20.3191
+      - 1.7209
+    - - 20.3282
+      - 1.8785
+    - - 20.3284
+      - 1.9093
+    - - 20.3242
+      - 2.0362
+  - - - 20.3242
+      - 10.9262
+    - - 20.3072
+      - 11.0831
+    - - 20.2773
+      - 11.238
+    - - 20.2347
+      - 11.39
+    - - 20.1797
+      - 11.5379
+    - - 20.1127
+      - 11.6807
+    - - 20.0341
+      - 11.8176
+    - - 19.9445
+      - 11.9475
+    - - 19.8445
+      - 12.0695
+    - - 19.7347
+      - 12.1829
+    - - 19.616
+      - 12.2868
+    - - 19.4891
+      - 12.3805
+    - - 19.3548
+      - 12.4635
+    - - 19.2142
+      - 12.535
+    - - 19.0681
+      - 12.5948
+    - - 18.9176
+      - 12.6422
+    - - 18.7638
+      - 12.6771
+    - - 18.6075
+      - 12.6991
+    - - 18.45
+      - 12.7082
+    - - 18.4191
+      - 12.7084
+    - - 18.2922
+      - 12.7042
+  - - - 20.3242
+      - 10.9262
+    - - 20.3242
+      - 2.0362
+  holes:
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 2.5442
+    y: 2.4172
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 17.7842
+    y: 2.4172
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  pins:
+  - reference: H4
+    pin: '1'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 13.9742
+    y: 10.9262
+  - reference: H1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.3542
+    y: 10.9262
+  - reference: H2
+    pin: '1'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 8.8942
+    y: 10.9262
+  - reference: H3
+    pin: '1'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 11.4342
+    y: 10.9262
+  - reference: H5
+    pin: '1'
+    name: N$14
+    net: N$14
+    description: PCB net, function unverified
+    side: front
+    x: 7.1162
+    y: 1.5282
+# END generated CAD

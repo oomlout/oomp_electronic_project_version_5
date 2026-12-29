@@ -62,3 +62,263 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 76ce3f722fcb3454a3acb0d243ff4959d567a7d94788050bc6350f1c5245b3ad
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 41650fec99273be7ae73c69a325c0657d859e0419437201694b5d93f569a2d8e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 10uF
+    footprint: Capacitors_SMD:C_1206_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: Capacitors_SMD:C_1206_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_1_micro_farad
+    candidate: null
+  - reference: P4
+    value: PWR
+    footprint: Connectors_JST:JST_XH_B02B-XH-A_02x2.50mm_Straight
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistors_SMD:R_1206_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_10000_ohm
+    candidate: null
+  - reference: R2
+    value: '100'
+    footprint: Resistors_SMD:R_1206_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_100_ohm
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistors_SMD:R_1206_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_10000_ohm
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: Resistors_SMD:R_1206_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_10000_ohm
+    candidate: null
+  - reference: R5
+    value: 10k
+    footprint: Resistors_SMD:R_1206_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_10000_ohm
+    candidate: null
+  - reference: RV1
+    value: POT-BOURNS-3364W
+    footprint: manuf:BOURNS-3364-W
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: RESET
+    footprint: switches:SKQGAFE010_Switch
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: FLASH
+    footprint: switches:SKQGAFE010_Switch
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: 74LS14
+    footprint: Housings_SOIC:SOIC-14_3.9x8.7mm_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: ESP-12F
+    footprint: ESP8266:ESP-12E
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: MCP1700T
+    footprint: TO_SOT_Packages_SMD:SOT-23_Handsoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW3
+    value: Switch_SPDT_x2
+    footprint: switches:SW_SPDT_PCM12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P3
+    value: SERIAL
+    footprint: Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CS1
+    value: CS
+    footprint: cap-sensor:cap_sensor_probe
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P5
+    value: INSPECTION
+    footprint: Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 164.846
+  height: 29.21
+  thickness: 1.6
+  origin:
+  - 44.323
+  - 80.01
+  outline:
+  - - - 0.0
+      - 14.478
+    - - 8.382
+      - 22.86
+  - - - 8.128
+      - 6.35
+    - - 0.0
+      - 14.478
+  - - - 8.128
+      - 6.35
+    - - 112.522
+      - 6.35
+  - - - 8.382
+      - 22.86
+    - - 112.522
+      - 22.86
+  - - - 112.522
+      - 0.0
+    - - 112.522
+      - 6.35
+  - - - 112.522
+      - 22.86
+    - - 112.522
+      - 29.21
+  - - - 164.846
+      - 0.0
+    - - 112.522
+      - 0.0
+  - - - 164.846
+      - 0.0
+    - - 164.846
+      - 29.21
+  - - - 164.846
+      - 29.21
+    - - 112.522
+      - 29.21
+  holes:
+  - reference: SW3
+    role: locating
+    x: 161.615
+    y: 23.598
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW3
+    role: locating
+    x: 161.615
+    y: 20.598
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  pins:
+  - reference: P4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 161.544
+    y: 9.906
+  - reference: P4
+    pin: '2'
+    name: Net-(C2-Pad1)
+    net: Net-(C2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 161.544
+    y: 12.406
+  - reference: P3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 162.814
+    y: 3.556
+  - reference: P3
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 160.274
+    y: 3.556
+  - reference: P3
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 157.734
+    y: 3.556
+  - reference: P3
+    pin: '4'
+    name: /RXD
+    net: /RXD
+    description: PCB net, function unverified
+    side: front
+    x: 155.194
+    y: 3.556
+  - reference: P3
+    pin: '5'
+    name: /TXD
+    net: /TXD
+    description: PCB net, function unverified
+    side: front
+    x: 152.654
+    y: 3.556
+  - reference: P5
+    pin: '1'
+    name: /SENS
+    net: /SENS
+    description: PCB net, function unverified
+    side: front
+    x: 123.952
+    y: 26.162
+# END generated CAD

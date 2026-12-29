@@ -1,0 +1,23 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/SIDEPACKMEGA.git
+upstream_commit: 76f347b6746f662709a67037c47bd0f2b8330716
+upstream_ref: 76f347b6746f662709a67037c47bd0f2b8330716
+upstream_design: SIDEPACKMEGA
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/SIDEPACKMEGA/76f347b6746f662709a67037c47bd0f2b8330716/SIDEPACKMEGA.brd
+  sha256: 72231a5caa77dbfe6b920c5e7b70a11d34659f41a3fecaa6b4f036861a6588d8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/SIDEPACKMEGA/76f347b6746f662709a67037c47bd0f2b8330716/SIDEPACKMEGA.sch
+  sha256: 98a972d52af708a83699f0471967438b5dbc4c76e6ac374e098d1cdd1ab9f053
+- path: upstream/1-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/SIDEPACKMEGA/76f347b6746f662709a67037c47bd0f2b8330716/license/Changes.txt
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/2-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/SIDEPACKMEGA/76f347b6746f662709a67037c47bd0f2b8330716/license/Contrib.txt
+  sha256: d62a9c2933d0709da549b295d844447608a6fed2b4b964aff0c5b89564f7503d
+- path: upstream/3-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/SIDEPACKMEGA/76f347b6746f662709a67037c47bd0f2b8330716/license/License_TAPR.txt
+  sha256: fb4f4bbe0c9027d8a04f889f1de9af79915d4ccb31423e2bf4414d97e03ce539
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

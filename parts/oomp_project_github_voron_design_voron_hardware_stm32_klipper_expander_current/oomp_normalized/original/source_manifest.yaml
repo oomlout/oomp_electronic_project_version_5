@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/VoronDesign/Voron-Hardware.git
+upstream_commit: 5e5fca5761380576a8bb77f7301cdee90afa0e6e
+upstream_ref: 5e5fca5761380576a8bb77f7301cdee90afa0e6e
+upstream_design: Klipper_Expander/KiCad/STM32_Klipper_Expander
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/Klipper_Expander/KiCad/STM32_Klipper_Expander.kicad_pcb
+  sha256: 6e9106cdd3a26c7770747c1c07ccf4add8f6a7193b3e58706a844b734a455718
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/Klipper_Expander/KiCad/STM32_Klipper_Expander.sch
+  sha256: 2dabeb522f1e75e047623cfcc5e33203f96109522641c91a439df1a2e4ec7332
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/Klipper_Expander/KiCad/STM32_Klipper_Expander.pro
+  sha256: f8230d8aec02359d22f72980291139ab2784be9b15f00c7b837e34db1ee92b49
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/Klipper_Expander/KiCad/STM32_Klipper_Expander-cache.lib
+  sha256: cbf6515a7776c3b73dad01668587489bd10c765b3bf5896a681c6b91c5061f7b
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/Klipper_Expander/README.md
+  sha256: 30d841d65917ba06250abfbeb3f7ee53c3d789b42ef47e6b20a66564aa5d3020
+- path: upstream/2-LICENSE.md
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/LICENSE.md
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/README.md
+  sha256: 813f7fca9a887773619c6074647b4bbe77ffee3ad903f8f0ae077af79e101376
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

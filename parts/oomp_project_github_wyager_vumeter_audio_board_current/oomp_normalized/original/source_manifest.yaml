@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/wyager/vumeter.git
+upstream_commit: fcbbafc2714906b12ecc5068602036dd7fb49d45
+upstream_ref: fcbbafc2714906b12ecc5068602036dd7fb49d45
+upstream_design: schematics/audio-board/audio-board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/schematics/audio-board/audio-board.kicad_pcb
+  sha256: 7600f50bc9ca63db78cf884253d765f12968c23a8b1330ff6d7908f9e20fd980
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/schematics/audio-board/audio-board.kicad_sch
+  sha256: dda210e5cd8393f57f94c9db743f70c620201b337b05cfbff997d6cb8c00b2dd
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/schematics/audio-board/audio-board.kicad_pro
+  sha256: 9745a6696758c0e7dea1d9c23545ab80b4ac3413c492baa2e2834dd090d4b0c3
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/schematics/audio-board/sym-lib-table
+  sha256: fd587004bf94811770219d1d9a41eb11c4084893b59355a9333a0a5c917415be
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/LICENSE.txt
+  sha256: 7e36d879e33913954d7a5db904f599fe078b04f21ef3e768a881f3d0f6ce54ea
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/README.md
+  sha256: 42406cf4de20fd4f650758a572a60d24a30136cbc2a94b73122c8c76038541ab
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

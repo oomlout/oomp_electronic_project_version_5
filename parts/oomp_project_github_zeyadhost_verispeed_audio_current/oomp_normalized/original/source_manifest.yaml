@@ -1,0 +1,43 @@
+format: kicad
+upstream_repository: https://github.com/zeyadhost/verispeed.git
+upstream_commit: a866c24c71ac85d4409257bf206579a2c577abd8
+upstream_ref: a866c24c71ac85d4409257bf206579a2c577abd8
+upstream_design: pcb/audio
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/zeyadhost/verispeed/a866c24c71ac85d4409257bf206579a2c577abd8/pcb/audio.kicad_pcb
+  sha256: 85673b579f2cfb721bcca3ce0bfe2574b742340b4b5e9137982ee2efb2b5f246
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/zeyadhost/verispeed/a866c24c71ac85d4409257bf206579a2c577abd8/pcb/audio.kicad_sch
+  sha256: 85bc0b8b56a0f22af441600bbf351e567a103bf7484c43a4a529d90b7721c4e7
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/zeyadhost/verispeed/a866c24c71ac85d4409257bf206579a2c577abd8/pcb/audio.kicad_pro
+  sha256: d2e79fd9791245d3b61ccadbf84dc6abeb2725c9ca5471700223cb9d238fce04
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/zeyadhost/verispeed/a866c24c71ac85d4409257bf206579a2c577abd8/pcb/fp-lib-table
+  sha256: 43a2ede494c8afc3ad31491fe9f59571e4382b0761bd2a6e2f0efaab921c0623
+- path: shared/libraries/footprints.pretty/SK6812MINI-E_fixed.kicad_mod
+  source_url: https://raw.githubusercontent.com/zeyadhost/verispeed/a866c24c71ac85d4409257bf206579a2c577abd8/libraries/footprints.pretty/SK6812MINI-E_fixed.kicad_mod
+  sha256: 9009fbdf1e1e36746e8351204651fb101387a07bb15e084d082113e751fb5300
+- path: shared/libraries/footprints.pretty/XIAO-Generic-Hybrid-14P-2.54-21X17.8MM.kicad_mod
+  source_url: https://raw.githubusercontent.com/zeyadhost/verispeed/a866c24c71ac85d4409257bf206579a2c577abd8/libraries/footprints.pretty/XIAO-Generic-Hybrid-14P-2.54-21X17.8MM.kicad_mod
+  sha256: e91747cab9e66e54eee7d62097bf23d3e46fc052080b952a2250ede953ed12fb
+- path: shared/libraries/footprints.pretty/hackclub-logo.kicad_mod
+  source_url: https://raw.githubusercontent.com/zeyadhost/verispeed/a866c24c71ac85d4409257bf206579a2c577abd8/libraries/footprints.pretty/hackclub-logo.kicad_mod
+  sha256: 792d11d440a8e780bc92d8dff2686a778921e98c8beebc1009e8de5bce680605
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/zeyadhost/verispeed/a866c24c71ac85d4409257bf206579a2c577abd8/LICENSE
+  sha256: 16058772e910d7b36e28789264f92f5882e27f955eb8ec978bb11416e4d6a960
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/zeyadhost/verispeed/a866c24c71ac85d4409257bf206579a2c577abd8/README.md
+  sha256: 24fd464163e66058fb9470a12e1f78075a90e74a2baaf2acfe509e8da5da453c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+local_libraries:
+  fp-lib-table:
+    paths:
+      libraries/footprints.pretty/SK6812MINI-E_fixed.kicad_mod: shared/libraries/footprints.pretty/SK6812MINI-E_fixed.kicad_mod
+      libraries/footprints.pretty/XIAO-Generic-Hybrid-14P-2.54-21X17.8MM.kicad_mod: shared/libraries/footprints.pretty/XIAO-Generic-Hybrid-14P-2.54-21X17.8MM.kicad_mod
+      libraries/footprints.pretty/hackclub-logo.kicad_mod: shared/libraries/footprints.pretty/hackclub-logo.kicad_mod
+    remap:
+      ${KIPRJMOD}/../libraries/footprints.pretty: ${KIPRJMOD}/footprints.pretty

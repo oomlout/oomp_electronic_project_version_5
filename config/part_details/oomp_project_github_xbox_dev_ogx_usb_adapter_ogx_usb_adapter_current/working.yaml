@@ -51,3 +51,127 @@ catalogue_expansion:
   linked_cad: true
   batch: 20
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 1aed5fcc007f82cdf986b5e267ca961ce9debd14eafdca0ec04aae0bb59d777b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0826b4cd2cd09c9649e3c44ef7d436d472d2bd1c815d80729538d47e91de331e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Adapter USB
+    footprint: Connector_USB:USB_A_Stewart_SS-52100-001_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Xbox Front Panel USB
+    footprint: OGXLibrary:ogx_front_panel_usb_male
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 16.8
+  height: 28.0
+  thickness: 1.6
+  origin:
+  - 222.5
+  - 122.9
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 16.8
+      - 0.0
+    - - 16.8
+      - 28.0
+    - - 0.0
+      - 28.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-VBUS)
+    net: Net-(J1-VBUS)
+    description: PCB net, function unverified
+    side: front
+    x: 4.9
+    y: 14.91
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-D-)
+    net: Net-(J1-D-)
+    description: PCB net, function unverified
+    side: front
+    x: 7.4
+    y: 14.91
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-D+)
+    net: Net-(J1-D+)
+    description: PCB net, function unverified
+    side: front
+    x: 9.4
+    y: 14.91
+  - reference: J1
+    pin: '4'
+    name: Net-(J1-GND)
+    net: Net-(J1-GND)
+    description: PCB net, function unverified
+    side: front
+    x: 11.9
+    y: 14.91
+  - reference: J1
+    pin: '5'
+    name: unconnected-(J1-Shield-Pad5)
+    net: unconnected-(J1-Shield-Pad5)
+    description: No named connection in PCB
+    side: front
+    x: 1.83
+    y: 17.62
+  - reference: J1
+    pin: '5'
+    name: unconnected-(J1-Shield-Pad5)
+    net: unconnected-(J1-Shield-Pad5)
+    description: No named connection in PCB
+    side: front
+    x: 14.97
+    y: 17.62
+  - reference: J2
+    pin: '1'
+    name: Net-(J1-VBUS)
+    net: Net-(J1-VBUS)
+    description: PCB net, function unverified
+    side: front
+    x: 3.9
+    y: 4.8
+  - reference: J2
+    pin: '2'
+    name: Net-(J1-D-)
+    net: Net-(J1-D-)
+    description: PCB net, function unverified
+    side: front
+    x: 6.4
+    y: 5.3
+  - reference: J2
+    pin: '3'
+    name: Net-(J1-D+)
+    net: Net-(J1-D+)
+    description: PCB net, function unverified
+    side: front
+    x: 8.4
+    y: 5.3
+  - reference: J2
+    pin: '4'
+    name: Net-(J1-GND)
+    net: Net-(J1-GND)
+    description: PCB net, function unverified
+    side: front
+    x: 12.9
+    y: 4.8
+# END generated CAD

@@ -1,0 +1,9 @@
+(version 1)
+
+
+(rule "spi_inner"
+	(layer inner)
+	(condition "(A.NetClass == '50Ohm-se')")
+	(constraint track_width (opt 0.18mm))
+)
+

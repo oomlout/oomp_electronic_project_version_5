@@ -60,3 +60,158 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7f39eb7eaa05ab44eaf89ddc79e59f44626e87a05e8d6b969e3103e64f48587e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: d7edf7ebcfc34fe352383d2e59bc173b9c81bf747abd2182d65d140e90d40077
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U2
+    value: NC7WZ16
+    footprint: TO_SOT_Packages_SMD:SOT-363_SC-70-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: W1
+    value: MIC
+    footprint: Measurement_Points:Measurement_Point_Round-SMD-Pad_Small
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: W2
+    value: GND
+    footprint: Measurement_Points:Measurement_Point_Round-SMD-Pad_Small
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: INPUT_CONN
+    footprint: Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: OUTPUT_CONN
+    footprint: Pin_Headers:Pin_Header_Straight_1x04_Pitch2.54mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 470pF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_470_pico_farad
+    candidate: null
+  - reference: C3
+    value: 2.2uF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_micro_farad
+    candidate: null
+  - reference: U1
+    value: MIC5219-3.3BM5
+    footprint: TO_SOT_Packages_SMD:SOT-23-5
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 13.208
+  height: 10.668
+  thickness: 1.6
+  origin:
+  - 125.476
+  - 92.456
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 13.208
+      - 0.0
+  - - - 0.0
+      - 10.668
+    - - 0.0
+      - 0.0
+  - - - 13.208
+      - 0.0
+    - - 13.208
+      - 10.668
+  - - - 13.208
+      - 10.668
+    - - 0.0
+      - 10.668
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: Net-(P1-Pad1)
+    net: Net-(P1-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 11.684
+    y: 9.144
+  - reference: P1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 11.684
+    y: 6.604
+  - reference: P1
+    pin: '3'
+    name: Net-(P1-Pad3)
+    net: Net-(P1-Pad3)
+    description: PCB net, function unverified
+    side: back
+    x: 11.684
+    y: 4.064
+  - reference: P2
+    pin: '1'
+    name: Net-(P2-Pad1)
+    net: Net-(P2-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 1.4986
+    y: 9.144
+  - reference: P2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.4986
+    y: 6.604
+  - reference: P2
+    pin: '3'
+    name: Net-(P2-Pad3)
+    net: Net-(P2-Pad3)
+    description: PCB net, function unverified
+    side: back
+    x: 1.4986
+    y: 4.064
+  - reference: P2
+    pin: '4'
+    name: Net-(P2-Pad4)
+    net: Net-(P2-Pad4)
+    description: PCB net, function unverified
+    side: back
+    x: 1.4986
+    y: 1.524
+# END generated CAD

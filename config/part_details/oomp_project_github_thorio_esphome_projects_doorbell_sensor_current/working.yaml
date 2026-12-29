@@ -58,3 +58,350 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 5a01ace055330d6fc675e9d1b4852292e13c7083b557498b8156f94bd97be757
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f3653e2b05b2e9a0f2763746dccb6030839a81b82796bc6eb350c6302b80d45b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C3
+    value: 10μF
+    footprint: Capacitor_THT:CP_Radial_D4.0mm_P1.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: PC817
+    footprint: Package_DIP:DIP-4_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: BUZZER
+    footprint: '!Custom:TerminalBlock_KF301-2P-5mm'
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 0.1μF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: ?Ω
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: ESP-01S
+    footprint: '!Custom:ESP-01'
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U3
+    value: AMS1117-3.3
+    footprint: Package_TO_SOT_SMD:SOT-223-3_TabPin2
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_advanced_monolithic_systems_ams1117_3_3
+    candidate: null
+  - reference: RV1
+    value: 2K
+    footprint: Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: ?Ω
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: PWR
+    footprint: '!Custom:TerminalBlock_KF301-2P-5mm'
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1μF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 470μF
+    footprint: Capacitor_THT:CP_Radial_D10.0mm_P2.50mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 10μF
+    footprint: Capacitor_THT:CP_Radial_D4.0mm_P1.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 41.91
+  height: 38.1
+  thickness: 1.6
+  origin:
+  - 154.94
+  - 38.1
+  outline:
+  - - - 41.91
+      - 35.56
+    - - 41.91
+      - 2.54
+  - - - 2.54
+      - 38.1
+    - - 39.37
+      - 38.1
+  - - - 39.37
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 41.91
+      - 35.56
+    - - 41.9013
+      - 35.7698
+    - - 41.8754
+      - 35.9781
+    - - 41.8323
+      - 36.1835
+    - - 41.7724
+      - 36.3847
+    - - 41.6961
+      - 36.5803
+    - - 41.6039
+      - 36.7689
+    - - 41.4964
+      - 36.9492
+    - - 41.3744
+      - 37.1201
+    - - 41.2387
+      - 37.2803
+    - - 41.0903
+      - 37.4287
+    - - 40.9301
+      - 37.5644
+    - - 40.7592
+      - 37.6864
+    - - 40.5789
+      - 37.7939
+    - - 40.3903
+      - 37.8861
+    - - 40.1947
+      - 37.9624
+    - - 39.9935
+      - 38.0223
+    - - 39.7881
+      - 38.0654
+    - - 39.5798
+      - 38.0913
+    - - 39.37
+      - 38.1
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 39.37
+      - 0.0
+    - - 39.5798
+      - 0.0087
+    - - 39.7881
+      - 0.0346
+    - - 39.9935
+      - 0.0777
+    - - 40.1947
+      - 0.1376
+    - - 40.3903
+      - 0.2139
+    - - 40.5789
+      - 0.3061
+    - - 40.7592
+      - 0.4136
+    - - 40.9301
+      - 0.5356
+    - - 41.0903
+      - 0.6713
+    - - 41.2387
+      - 0.8197
+    - - 41.3744
+      - 0.9799
+    - - 41.4964
+      - 1.1508
+    - - 41.6039
+      - 1.3311
+    - - 41.6961
+      - 1.5197
+    - - 41.7724
+      - 1.7153
+    - - 41.8323
+      - 1.9165
+    - - 41.8754
+      - 2.1219
+    - - 41.9013
+      - 2.3302
+    - - 41.91
+      - 2.54
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 35.56
+  - - - 2.54
+      - 38.1
+    - - 2.3302
+      - 38.0913
+    - - 2.1219
+      - 38.0654
+    - - 1.9165
+      - 38.0223
+    - - 1.7153
+      - 37.9624
+    - - 1.5197
+      - 37.8861
+    - - 1.3311
+      - 37.7939
+    - - 1.1508
+      - 37.6864
+    - - 0.9799
+      - 37.5644
+    - - 0.8197
+      - 37.4287
+    - - 0.6713
+      - 37.2803
+    - - 0.5356
+      - 37.1201
+    - - 0.4136
+      - 36.9492
+    - - 0.3061
+      - 36.7689
+    - - 0.2139
+      - 36.5803
+    - - 0.1376
+      - 36.3847
+    - - 0.0777
+      - 36.1835
+    - - 0.0346
+      - 35.9781
+    - - 0.0087
+      - 35.7698
+    - - 0.0
+      - 35.56
+  holes:
+  - reference: H3
+    role: mounting
+    x: 15.24
+    y: 3.048
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 37.084
+    y: 20.32
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 10.795
+    y: 24.765
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 8.81
+    y: 5.334
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pad2)
+    net: Net-(J2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 5.334
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.85
+    y: 32.704
+  - reference: J1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.85
+    y: 32.704
+# END generated CAD

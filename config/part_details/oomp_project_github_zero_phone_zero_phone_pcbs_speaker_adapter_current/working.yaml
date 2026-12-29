@@ -60,3 +60,113 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f6aa745902d83acab51e66420d59c4033e492f0c86ce3deaa53b3ce9ab839f1b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: eccbb0857f0fed1c57543f8405add0e7ea456ba0807078c9b330c89ef9b7f717
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: SPK_P
+    footprint: Measurement_Points:Measurement_Point_Round-SMD-Pad_Small
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: SPK_N
+    footprint: Measurement_Points:Measurement_Point_Round-SMD-Pad_Small
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: SPK_P
+    footprint: Measurement_Points:Measurement_Point_Square-SMD-Pad_Small
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: SPK_N
+    footprint: Measurement_Points:Measurement_Point_Square-SMD-Pad_Small
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 16.0
+  height: 8.0
+  thickness: 0.8
+  origin:
+  - 134.5
+  - 84.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 8.0
+  - - - 0.0
+      - 8.0
+    - - 16.0
+      - 8.0
+  - - - 16.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 16.0
+      - 8.0
+    - - 16.0
+      - 0.0
+  holes:
+  - reference: TP1
+    role: locating
+    x: 0.0
+    y: 4.0
+    drill_x: 1.8
+    drill_y: 1.8
+    plating: unplated
+  - reference: TP2
+    role: locating
+    x: 16.0
+    y: 4.0
+    drill_x: 1.8
+    drill_y: 1.8
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 1.5
+    y: 3.0
+  - reference: J4
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 14.5
+    y: 6.0
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 3.5
+    y: 6.0
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 1.5
+    y: 2.0
+# END generated CAD

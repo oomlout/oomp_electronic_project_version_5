@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/environment-sensor-myra-baseboard.git
+upstream_commit: ae5eb327e492ed51cb477de92af8843f3366765f
+upstream_ref: ae5eb327e492ed51cb477de92af8843f3366765f
+upstream_design: environment-sensor-sip-baseboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/environment-sensor-myra-baseboard/ae5eb327e492ed51cb477de92af8843f3366765f/environment-sensor-sip-baseboard.kicad_pcb
+  sha256: aa8a2ac072939b90a54e49d28212043160f57e12f5f063e2290181ebe2ea9b72
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/environment-sensor-myra-baseboard/ae5eb327e492ed51cb477de92af8843f3366765f/environment-sensor-sip-baseboard.kicad_sch
+  sha256: c30ff7e28b483674affbf9e5ee8e5913a5414cdb74e4ec62a988215d3d4ba31e
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/environment-sensor-myra-baseboard/ae5eb327e492ed51cb477de92af8843f3366765f/environment-sensor-sip-baseboard.kicad_pro
+  sha256: 05e853d39e997d2d12c79797b4b57864bcab666139a551b2e145c7031768c99f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/environment-sensor-myra-baseboard/ae5eb327e492ed51cb477de92af8843f3366765f/LICENSE
+  sha256: 143d552f75f2f7534e00f0662f1c60ea9429d5aa3739f0937c5ce700159494b3
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/environment-sensor-myra-baseboard/ae5eb327e492ed51cb477de92af8843f3366765f/README.md
+  sha256: bae4ec6d4ab1bcd557538a11bedab9b3aff7ea7a90b1ed43686a85e174204c51
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

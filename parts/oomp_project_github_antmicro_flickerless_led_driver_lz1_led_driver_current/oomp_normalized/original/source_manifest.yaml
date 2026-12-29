@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/flickerless-led-driver.git
+upstream_commit: 9c6c76db2cb172410f9d1948c787443243fbc0d7
+upstream_ref: 9c6c76db2cb172410f9d1948c787443243fbc0d7
+upstream_design: lz1-led-driver
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/flickerless-led-driver/9c6c76db2cb172410f9d1948c787443243fbc0d7/lz1-led-driver.kicad_pcb
+  sha256: 17597d3dd19123aa867f56e9882d0cae803ae94397591576992057e0baf70e06
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/flickerless-led-driver/9c6c76db2cb172410f9d1948c787443243fbc0d7/lz1-led-driver.kicad_sch
+  sha256: 595a9b9cf1bebcc4fa59c6bb00ab0cc3893e27196ce26ebb25bb662c5c110785
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/flickerless-led-driver/9c6c76db2cb172410f9d1948c787443243fbc0d7/lz1-led-driver.kicad_pro
+  sha256: ac6bbadb8f39c9dc2fd46487675544fbbb0873df7359c4b722fbef18b7fe1731
+- path: led_connector.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/flickerless-led-driver/9c6c76db2cb172410f9d1948c787443243fbc0d7/led_connector.kicad_sch
+  sha256: 7641b02cffd49c1fa721a2f3a6f9cc6b9bfc54d38a38f3f3430d9f4a573e9625
+- path: led_driver.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/flickerless-led-driver/9c6c76db2cb172410f9d1948c787443243fbc0d7/led_driver.kicad_sch
+  sha256: 9085a8c54be6139df08a9dad1b700ccb511913ea199310017a2949e9ca40760a
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/flickerless-led-driver/9c6c76db2cb172410f9d1948c787443243fbc0d7/LICENSE
+  sha256: c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/flickerless-led-driver/9c6c76db2cb172410f9d1948c787443243fbc0d7/README.md
+  sha256: 6648c599097ca8b202bf8ae8a45ac032973c5577cba561fb575da81e857c4afd
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/tmk/USB2USB_Converter.git
+upstream_commit: 1d7f11c50d05e929c2c6cffab6c37142d701a6aa
+upstream_ref: 1d7f11c50d05e929c2c6cffab6c37142d701a6aa
+upstream_design: usb2usb
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tmk/USB2USB_Converter/1d7f11c50d05e929c2c6cffab6c37142d701a6aa/usb2usb.kicad_pcb
+  sha256: f59704ef88bcb372b8d83266d34eec5f7d132ae546bca6dfa244ff35bec211c5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tmk/USB2USB_Converter/1d7f11c50d05e929c2c6cffab6c37142d701a6aa/usb2usb.sch
+  sha256: 38f2eb960e5bb259ff66388764d812f6560fd589d1e3fd22e330fe60a6283621
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tmk/USB2USB_Converter/1d7f11c50d05e929c2c6cffab6c37142d701a6aa/usb2usb.pro
+  sha256: 83128f600162b5adfa6600f7ad60fed6779685bed89c902e66a8927506718325
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tmk/USB2USB_Converter/1d7f11c50d05e929c2c6cffab6c37142d701a6aa/usb2usb-cache.lib
+  sha256: f61ba8a0452a86ffcc0937931c5fd8dc5901f0b2c9859c326f0e90bfcec4e631
+- path: upstream/1-README
+  source_url: https://raw.githubusercontent.com/tmk/USB2USB_Converter/1d7f11c50d05e929c2c6cffab6c37142d701a6aa/README
+  sha256: 40112851f3556705eb6f23d6c82c993c84e275a69950e0fb9a2917c82f47db39
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

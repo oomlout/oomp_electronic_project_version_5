@@ -1,0 +1,26 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/FREEPIXEL.git
+upstream_commit: f1c853d0a6dc2effb10424c3546eec15dc6de99f
+upstream_ref: f1c853d0a6dc2effb10424c3546eec15dc6de99f
+upstream_design: FREEPIXEL
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/FREEPIXEL/f1c853d0a6dc2effb10424c3546eec15dc6de99f/FREEPIXEL.brd
+  sha256: a403dc66dc798aa905ca854b0204294ff40a95e5f890d8462ea89d8b7dc26f64
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/FREEPIXEL/f1c853d0a6dc2effb10424c3546eec15dc6de99f/FREEPIXEL.sch
+  sha256: 0d3ddf385ca91c7ab5301fc6aaa9bb5999e8d90d6dedf9a988dceb94972dd067
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/FREEPIXEL/f1c853d0a6dc2effb10424c3546eec15dc6de99f/README.md
+  sha256: 0e4c785d2b0a58031f97ea560c0b1dcc529548ea80edc8c2ec87b34c086f7fe5
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/FREEPIXEL/f1c853d0a6dc2effb10424c3546eec15dc6de99f/license/Changes.txt
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/3-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/FREEPIXEL/f1c853d0a6dc2effb10424c3546eec15dc6de99f/license/Contrib.txt
+  sha256: e06346a75ecc2119abdb205fa4f702c950c5f3a8298374c8c1f2ecf42db583b3
+- path: upstream/4-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/FREEPIXEL/f1c853d0a6dc2effb10424c3546eec15dc6de99f/license/License_TAPR.txt
+  sha256: fb4f4bbe0c9027d8a04f889f1de9af79915d4ccb31423e2bf4414d97e03ce539
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

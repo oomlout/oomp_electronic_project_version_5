@@ -1,0 +1,41 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/machx05-espi-debugger.git
+upstream_commit: 9f2169e18d5ff8ab27b8be687c15bf348625a739
+upstream_ref: 9f2169e18d5ff8ab27b8be687c15bf348625a739
+upstream_design: machxo5-espi-debugger
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/machx05-espi-debugger/9f2169e18d5ff8ab27b8be687c15bf348625a739/machxo5-espi-debugger.kicad_pcb
+  sha256: cbd51388f9aab67639be88099ebb6078c5b44f3bf30273cdb0840b57a14e9d4e
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/machx05-espi-debugger/9f2169e18d5ff8ab27b8be687c15bf348625a739/machxo5-espi-debugger.kicad_sch
+  sha256: 20f6c6f411f4feedcd3a21c633aa98843c00066646b48e14872faa2562fd2984
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/machx05-espi-debugger/9f2169e18d5ff8ab27b8be687c15bf348625a739/machxo5-espi-debugger.kicad_pro
+  sha256: 42dc7f7063b711f77fbb23f5acc49dcf74344d9ec2390d962814c4d21ff3190b
+- path: power.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/machx05-espi-debugger/9f2169e18d5ff8ab27b8be687c15bf348625a739/power.kicad_sch
+  sha256: d3f817448953fe2f4469fdb3f76b664613369df43628794e7ddcbd6c3a34bac8
+- path: usb_debug.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/machx05-espi-debugger/9f2169e18d5ff8ab27b8be687c15bf348625a739/usb_debug.kicad_sch
+  sha256: 906d7dc62e5f011ed59c0f9513dc0bf9ad1bf4a8a10699b5be8342c1bc808869
+- path: port80-leds.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/machx05-espi-debugger/9f2169e18d5ff8ab27b8be687c15bf348625a739/port80-leds.kicad_sch
+  sha256: d7a979a7be3db98cc011a4aeeb54d8c2dd52bb3feec5dc742ef90a6c3b1f641e
+- path: machxo5.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/machx05-espi-debugger/9f2169e18d5ff8ab27b8be687c15bf348625a739/machxo5.kicad_sch
+  sha256: d959a773e6e459e7dcdce51fcaea73557c83ab3fa9a2352e8c1750bc9f98d125
+- path: dc-scm-interposer-connector.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/machx05-espi-debugger/9f2169e18d5ff8ab27b8be687c15bf348625a739/dc-scm-interposer-connector.kicad_sch
+  sha256: 2ef6e157cb3aa0e6dd0da59f187351286c417eb9f1975a73c58e67354e17b4ba
+- path: machxo5-espi-debugger.kicad_dru
+  source_url: https://raw.githubusercontent.com/antmicro/machx05-espi-debugger/9f2169e18d5ff8ab27b8be687c15bf348625a739/machxo5-espi-debugger.kicad_dru
+  sha256: af922e47ead6bcbea3003d79302701c229e6660e511dc3438b2ae9d593e27abe
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/machx05-espi-debugger/9f2169e18d5ff8ab27b8be687c15bf348625a739/LICENSE
+  sha256: c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/machx05-espi-debugger/9f2169e18d5ff8ab27b8be687c15bf348625a739/README.md
+  sha256: 1c4aa936e40ac7fc0caf837ce87751db547f8899930b0e5cf1a42fda2e54c269
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/optiga-tpm.git
+upstream_commit: e708e7fb2e808baee222dfdc8625663d305d759e
+upstream_ref: e708e7fb2e808baee222dfdc8625663d305d759e
+upstream_design: optiga-tpm
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/optiga-tpm/e708e7fb2e808baee222dfdc8625663d305d759e/optiga-tpm.kicad_pcb
+  sha256: 8076d46188e95aaabdfc27ee8afc47aafe172908516694534634e1740e610632
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/optiga-tpm/e708e7fb2e808baee222dfdc8625663d305d759e/optiga-tpm.kicad_sch
+  sha256: 6a503a05dceecb6dfb9feffaaa180e5863e16cf05750aa4a82c93c9ad02787a9
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/optiga-tpm/e708e7fb2e808baee222dfdc8625663d305d759e/optiga-tpm.kicad_pro
+  sha256: 3a6f256fb3d2809dd30b5157cf111dbab4c6a4eb19083b39313e828aecd015ab
+- path: optiga-tpm.kicad_dru
+  source_url: https://raw.githubusercontent.com/antmicro/optiga-tpm/e708e7fb2e808baee222dfdc8625663d305d759e/optiga-tpm.kicad_dru
+  sha256: e07d7fadf22aa8764e8930239fe2ba6721832054e2d3fe586c678e072d97412f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/optiga-tpm/e708e7fb2e808baee222dfdc8625663d305d759e/LICENSE
+  sha256: c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/optiga-tpm/e708e7fb2e808baee222dfdc8625663d305d759e/README.md
+  sha256: ab1f93d8379091495a342f888f5908316d4432e2f9f32f2403ec4113b2fcd756
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

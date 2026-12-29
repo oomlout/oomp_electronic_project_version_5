@@ -58,3 +58,221 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 285b8797ae2328862242eb0f8013c8ce11489ad6e17f2c43c0825911c954797d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7600f50bc9ca63db78cf884253d765f12968c23a8b1330ff6d7908f9e20fd980
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: Teensy4.0
+    footprint: vumeter:Teensy40
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.42x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_1000_ohm
+    candidate: null
+  - reference: C_pwr2
+    value: 10u
+    footprint: Capacitor_SMD:C_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: U6
+    value: VN7140
+    footprint: Package_SO:SO-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: LM1117-5
+    footprint: Package_TO_SOT_SMD:SOT-223-3_TabPin2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C_pwr1
+    value: 10u
+    footprint: Capacitor_SMD:C_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: J3
+    value: Conn_01x04
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: D1
+    value: BZX384-xxx
+    footprint: Diode_SMD:D_SOD-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_323
+  - reference: D2
+    value: BZX384-xxx
+    footprint: Diode_SMD:D_SOD-323
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_323
+  - reference: U2
+    value: spdif_recv
+    footprint: vumeter:Cliff_ORJ-8
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U5
+    value: S-2151
+    footprint: vumeter:S-2151
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: Conn_Coaxial_Power
+    footprint: Connector_BarrelJack:BarrelJack_CUI_PJ-102AH_Horizontal
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 59.5
+  height: 19.0
+  thickness: 1.6
+  origin:
+  - 112.675
+  - 89.505
+  outline:
+  - - - 0.0
+      - 19.0
+    - - 0.0
+      - 0.0
+  - - - 59.5
+      - 0.0
+    - - 59.5
+      - 19.0
+  - - - 0.0
+      - 0.0
+    - - 59.5
+      - 0.0
+  - - - 59.5
+      - 19.0
+    - - 0.0
+      - 19.0
+  holes:
+  - reference: H2
+    role: mounting
+    x: 16.0
+    y: 13.5
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: plated
+  - reference: H3
+    role: mounting
+    x: 40.0
+    y: 5.5
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: plated
+  - reference: H4
+    role: mounting
+    x: 40.0
+    y: 13.5
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: plated
+  - reference: H1
+    role: mounting
+    x: 16.0
+    y: 5.5
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: plated
+  - reference: U2
+    role: locating
+    x: 4.79
+    y: 6.7
+    drill_x: 1.8
+    drill_y: 1.8
+    plating: unplated
+  - reference: U2
+    role: locating
+    x: 4.83
+    y: 12.3
+    drill_x: 1.8
+    drill_y: 1.8
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: V_mid_out
+    net: V_mid_out
+    description: PCB net, function unverified
+    side: front
+    x: 56.0
+    y: 2.0
+  - reference: J3
+    pin: '2'
+    name: rx2
+    net: rx2
+    description: PCB net, function unverified
+    side: front
+    x: 53.46
+    y: 2.0
+  - reference: J3
+    pin: '3'
+    name: tx2
+    net: tx2
+    description: PCB net, function unverified
+    side: front
+    x: 50.92
+    y: 2.0
+  - reference: J3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 48.38
+    y: 2.0
+  - reference: J4
+    pin: '1'
+    name: V_mid
+    net: V_mid
+    description: PCB net, function unverified
+    side: back
+    x: 45.0
+    y: 9.5
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 51.0
+    y: 9.5
+  - reference: J4
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 48.0
+    y: 14.2
+# END generated CAD

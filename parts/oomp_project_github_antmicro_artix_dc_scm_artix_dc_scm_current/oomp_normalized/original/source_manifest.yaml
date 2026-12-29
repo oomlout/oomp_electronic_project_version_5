@@ -1,0 +1,53 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/artix-dc-scm.git
+upstream_commit: b9856f78179fce0739a4955dd4ed5f912619efe6
+upstream_ref: b9856f78179fce0739a4955dd4ed5f912619efe6
+upstream_design: artix-dc-scm
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/artix-dc-scm/b9856f78179fce0739a4955dd4ed5f912619efe6/artix-dc-scm.kicad_pcb
+  sha256: 9c7ad947959a9b51814baeadee1b6113ca8c6211550489c26422b2dd4649f965
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/artix-dc-scm/b9856f78179fce0739a4955dd4ed5f912619efe6/artix-dc-scm.kicad_sch
+  sha256: ee52774eec7e2664d0b227227f8cba73f3c3888f747187b4ec46774ebd741d07
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/artix-dc-scm/b9856f78179fce0739a4955dd4ed5f912619efe6/artix-dc-scm.kicad_pro
+  sha256: 04c444ba93908dc5a53f2db0c2da4fc5c9659d24335a93e4a61cb083bbb5b47f
+- path: pcie-conn.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/artix-dc-scm/b9856f78179fce0739a4955dd4ed5f912619efe6/pcie-conn.kicad_sch
+  sha256: fb8109cdce57f90f44d992e47ce88fcc108231848fae5c7c37689864fdeed2d9
+- path: power-supply.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/artix-dc-scm/b9856f78179fce0739a4955dd4ed5f912619efe6/power-supply.kicad_sch
+  sha256: 617de3c33f1dc80466af0e97e5686dc0c29a74339a41b692f19439429172e53a
+- path: fpga-power-supply.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/artix-dc-scm/b9856f78179fce0739a4955dd4ed5f912619efe6/fpga-power-supply.kicad_sch
+  sha256: 7afe48e0a3d1354abfa6c43aa4a5a227588f355313d2b62dabdc7ad6defea16c
+- path: fpga-banks-13-16.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/artix-dc-scm/b9856f78179fce0739a4955dd4ed5f912619efe6/fpga-banks-13-16.kicad_sch
+  sha256: d66e0477e5c2d0f97631759b9b688cc072992f300eb5efe0ff9ba48a7596d799
+- path: ddr3.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/artix-dc-scm/b9856f78179fce0739a4955dd4ed5f912619efe6/ddr3.kicad_sch
+  sha256: 9a83800faa60f157a380f06ddc17087a3d2d067d2c893d6cb18a72aed8e1d5fa
+- path: ethernet.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/artix-dc-scm/b9856f78179fce0739a4955dd4ed5f912619efe6/ethernet.kicad_sch
+  sha256: 287fa2d030b8d11b71dd1424cc4392b59262c077224b3fda6b9517bf7f39a532
+- path: interfaces.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/artix-dc-scm/b9856f78179fce0739a4955dd4ed5f912619efe6/interfaces.kicad_sch
+  sha256: fda1b90f6de7197a2b0f1e53708f0bcada480d81ddfe8506dd4f23ab1cd2b0b3
+- path: rot.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/artix-dc-scm/b9856f78179fce0739a4955dd4ed5f912619efe6/rot.kicad_sch
+  sha256: 9caa8db864c116cabbe3b6cd93916398480c33d8979d2cf295ab8fc1dd661390
+- path: edge-connector.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/artix-dc-scm/b9856f78179fce0739a4955dd4ed5f912619efe6/edge-connector.kicad_sch
+  sha256: 76ac76bd11f443f4cb201f199f4e91dfb5aef2847eb0821045955289a637e831
+- path: fpga-banks-34-25-cfg.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/artix-dc-scm/b9856f78179fce0739a4955dd4ed5f912619efe6/fpga-banks-34-25-cfg.kicad_sch
+  sha256: e70803789f76904381833a42c30271cd4f90c708ce11d85f5a1cbc0c70f19c81
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/artix-dc-scm/b9856f78179fce0739a4955dd4ed5f912619efe6/LICENSE
+  sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/artix-dc-scm/b9856f78179fce0739a4955dd4ed5f912619efe6/README.md
+  sha256: ca920c63a9bf6fc640d52c6b6648f83b379027bbeb4ad9177bb3af7f44071e4e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
