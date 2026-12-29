@@ -1,0 +1,358 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: jana_marie
+taxonomy_5: usb_led_otter
+project_github_user: jana_marie
+project_github_repository: USB-LED-Otter
+project_github_url: https://github.com/Jana-Marie/USB-LED-Otter
+project_git_url: https://github.com/Jana-Marie/USB-LED-Otter.git
+project_git_ref: 69a556e363dded3b96d79bd564bedf71d41ad129
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: USB-LED-Otter
+project_file_path: USB-LED-Otter
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: usb_led_otter
+taxonomy_7: current
+project_board: usb_led_otter
+project_board_name: USB-LED-Otter
+project_board_url: https://github.com/Jana-Marie/USB-LED-Otter/blob/69a556e363dded3b96d79bd564bedf71d41ad129/USB-LED-Otter.kicad_pcb
+project_legacy_kicad_sources:
+- USB-LED-Otter.pro
+- USB-LED-Otter.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-LICENSE.md
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 3e7e35611e7b
+  batch: 10
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 69a556e363dded3b96d79bd564bedf71d41ad129
+  files:
+    working.kicad_pcb: 4b1cb16ff578f71f8d314545c50d22509e3a4680224c29992add4f24e2ad129e
+    working.sch: e1bb06c4590fe46f5b57c24a7b6aaa4a7ad5bbbb537685493d503092e109b488
+  restriction_flags:
+  - upstream/1-LICENSE.md
+  notices: 2
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6d83d99c147f0d1995a645fa5b5e70957681d477890a31a7b91325c1224982e5
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7ac9efc13500dd002e8fe004e07b84f426c85043829b4a9e091bdbd1fb028f84
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: LED
+    footprint: otter:LED-Strip
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: USB
+    footprint: otter:USBPCB
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: MCP1700-3302E_SOT23
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: SW1
+    value: DFU
+    footprint: Button_Switch_SMD:SW_SPST_EVQP7A
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: C3
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: U2
+    value: STM32F072CBUx
+    footprint: otter:QFN-48-1EP_7x7mm_P0.5mm_EP2.6x2.6mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: PAD
+    footprint: otter:Pad_0.80.8
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: PAD
+    footprint: otter:Pad_0.80.8
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: PAD
+    footprint: otter:Pad_0.80.8
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 12.0
+  height: 15.0
+  thickness: 1.6
+  origin:
+  - 50.0
+  - 50.0
+  outline:
+  - - - 0.0
+      - 0.6
+    - - 0.0
+      - 15.0
+  - - - 0.0
+      - 0.6
+    - - 0.002
+      - 0.5505
+    - - 0.0082
+      - 0.5012
+    - - 0.0184
+      - 0.4527
+    - - 0.0325
+      - 0.4052
+    - - 0.0505
+      - 0.359
+    - - 0.0723
+      - 0.3144
+    - - 0.0977
+      - 0.2718
+    - - 0.1265
+      - 0.2315
+    - - 0.1586
+      - 0.1936
+    - - 0.1936
+      - 0.1586
+    - - 0.2315
+      - 0.1265
+    - - 0.2718
+      - 0.0977
+    - - 0.3144
+      - 0.0723
+    - - 0.359
+      - 0.0505
+    - - 0.4052
+      - 0.0325
+    - - 0.4527
+      - 0.0184
+    - - 0.5012
+      - 0.0082
+    - - 0.5505
+      - 0.002
+    - - 0.6
+      - 0.0
+  - - - 0.0
+      - 15.0
+    - - 12.0
+      - 15.0
+  - - - 11.4
+      - 0.0
+    - - 0.6
+      - 0.0
+  - - - 11.4
+      - 0.0
+    - - 11.4495
+      - 0.002
+    - - 11.4988
+      - 0.0082
+    - - 11.5473
+      - 0.0184
+    - - 11.5948
+      - 0.0325
+    - - 11.641
+      - 0.0505
+    - - 11.6856
+      - 0.0723
+    - - 11.7282
+      - 0.0977
+    - - 11.7685
+      - 0.1265
+    - - 11.8064
+      - 0.1586
+    - - 11.8414
+      - 0.1936
+    - - 11.8735
+      - 0.2315
+    - - 11.9023
+      - 0.2718
+    - - 11.9277
+      - 0.3144
+    - - 11.9495
+      - 0.359
+    - - 11.9675
+      - 0.4052
+    - - 11.9816
+      - 0.4527
+    - - 11.9918
+      - 0.5012
+    - - 11.998
+      - 0.5505
+    - - 12.0
+      - 0.6
+  - - - 12.0
+      - 15.0
+    - - 12.0
+      - 0.6
+  holes: []
+  pins:
+  - reference: J3
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.9
+    y: 12.8
+  - reference: J3
+    pin: '2'
+    name: LED
+    net: LED
+    description: PCB net, function unverified
+    side: front
+    x: 6.0
+    y: 12.8
+  - reference: J3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.1
+    y: 12.8
+  - reference: J1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.29
+    y: 4.95
+  - reference: J1
+    pin: '2'
+    name: USB_N
+    net: USB_N
+    description: PCB net, function unverified
+    side: front
+    x: 5.033
+    y: 5.3
+  - reference: J1
+    pin: '3'
+    name: USB_P
+    net: USB_P
+    description: PCB net, function unverified
+    side: front
+    x: 7.167
+    y: 5.3
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.95
+    y: 4.95
+  - reference: J2
+    pin: '1'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 10.8
+    y: 13.9
+  - reference: J4
+    pin: '1'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: back
+    x: 9.2
+    y: 13.9
+  - reference: J5
+    pin: '1'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: back
+    x: 10.9
+    y: 12.24
+# END generated CAD

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/homebrew8088/8088-PC-Compatible.git
+upstream_commit: fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2
+upstream_ref: fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2
+upstream_design: Kicad/V40 64K 640K ISA/V40 64K 640K ISA
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/V40%2064K%20640K%20ISA/V40%2064K%20640K%20ISA.kicad_pcb
+  sha256: 2380ab4d3b32ce552b3b83515666bf05417b4a1125e80178051a077fd013d912
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/V40%2064K%20640K%20ISA/V40%2064K%20640K%20ISA.sch
+  sha256: bb4530dc9a1a4322ac0ce1988ef4ffae91d210d8d7a29a3059f65223aad34963
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/V40%2064K%20640K%20ISA/V40%2064K%20640K%20ISA.pro
+  sha256: 34e69f7dff10f4e9e135b47c4415768708d5bcf21cea387e2c6cf9a090806e47
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/V40%2064K%20640K%20ISA/V40%2064K%20640K%20ISA-cache.lib
+  sha256: 97284be3ecda4de6b17dc857c9edf2ea5c360b931a8e730888d3291981d7cd0d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/LICENSE
+  sha256: 605e9047a563c5c8396ffb18232aa4304ec56586aee537c45064c6fb425e44ad
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/README.md
+  sha256: e7053188e3dadbcad9df4262f61b5f0c50a7e6318c2da97d8aedbe3b94565add
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

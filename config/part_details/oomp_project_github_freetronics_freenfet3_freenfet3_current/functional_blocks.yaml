@@ -1,0 +1,100 @@
+title: FREENFET3
+family: drive_mosfet
+pattern:
+- board_pattern
+- drive
+- mosfet
+note: Three WS2811 outputs control separate MOSFET switches with a common return.
+check: The D1, D2 and D3 labels denote drain contacts. Verify pinout and external load protection.
+nodes:
+- - lighting/controller
+  - WS2811 serial controller
+  - - IC1
+    - C1
+    - SJ1
+  - The controller drives three independent output circuits.
+- - drive/mosfet
+  - MOSFET channel 1
+  - - Q1
+    - D1
+    - Q4
+    - R1
+    - R2
+    - R5
+  - The drain contact exposes the switched path to the load.
+- - drive/mosfet
+  - MOSFET channel 2
+  - - Q2
+    - D2
+    - Q5
+    - R3
+    - R4
+    - R6
+  - The drain contact exposes the switched path to the load.
+- - drive/mosfet
+  - MOSFET channel 3
+  - - Q3
+    - D3
+    - Q6
+    - R7
+    - R8
+    - R9
+  - The drain contact exposes the switched path to the load.
+- - connector/header/power_data
+  - Chain and return
+  - - J1
+    - J2
+    - SOURCE0
+  - The chain headers carry supply, return and data. SOURCE is tied to ground.
+edges:
+- - 0
+  - 1
+  - Control
+  - OUT1
+- - 0
+  - 2
+  - Control
+  - OUT2
+- - 0
+  - 3
+  - Control
+  - OUT3
+- - 0
+  - 4
+  - Chain
+  - DIN
+  - DOUT
+nested:
+  B1:
+  - module: configuration
+    label: Speed link
+    refs:
+    - SJ1
+    note: The LOW-SPEED link connects one control pin to VCC.
+  B2:
+  - module: driver
+    label: Gate drive
+    refs:
+    - Q4
+    - R1
+    - R2
+    - R5
+    note: A small MOSFET and bias resistors drive the power MOSFET gate.
+  B3:
+  - module: driver
+    label: Gate drive
+    refs:
+    - Q5
+    - R3
+    - R4
+    - R6
+    note: A small MOSFET and bias resistors drive the power MOSFET gate.
+  B4:
+  - module: driver
+    label: Gate drive
+    refs:
+    - Q6
+    - R7
+    - R8
+    - R9
+    note: A small MOSFET and bias resistors drive the power MOSFET gate.

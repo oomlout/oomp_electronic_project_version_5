@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/sw_edge_fr408_oshpark/lpf_20ghz/siw
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/sw_edge_fr408_oshpark/lpf_20ghz/siw.kicad_pcb
+  sha256: 611df49f3bdf647722f0ec20b390218d4ce59dca41a9891209bf8a46d9d4f725
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/sw_edge_fr408_oshpark/lpf_20ghz/siw.sch
+  sha256: ced7b0a0a757f46fc137beb581937afda9c0d838253df9593ef8370b7c37d9e8
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/sw_edge_fr408_oshpark/lpf_20ghz/siw.pro
+  sha256: aa57e75cc3dde53d2cca3efff11fb734a2351a4a458dc4d921d57645f2536598
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/sw_edge_fr408_oshpark/lpf_20ghz/siw-cache.lib
+  sha256: 0df079a7cbb788928d564c375faa6ee7869c4120b0ca0d7cb0a1b58c1fa2fd1b
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

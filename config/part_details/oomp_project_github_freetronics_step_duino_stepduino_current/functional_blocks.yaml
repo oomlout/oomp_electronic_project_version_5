@@ -1,0 +1,1141 @@
+title: STEPDUINO
+family: drive_stepper
+pattern:
+- board_pattern
+- drive
+- stepper
+note: Proposed from the project description and CAD evidence including DRV88. Preliminary roles from component identifiers,
+  pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - indicator/status/power
+  - Indicator
+  - - LED3
+    - R3
+  - Series branch, assembly unknown
+- - indicator/status/power
+  - Indicator
+  - - LED4
+    - R7
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED1
+    - R1
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED2
+    - R2
+  - Series branch, assembly unknown
+- - communication/i2c/pullups
+  - Bus pull-ups
+  - - R19
+    - R49
+  - Check rail and enable links
+- - controller/microcontroller/atmega16
+  - ATMEGA16U2-MU
+  - - IC7
+  - controller
+- - controller/microcontroller/atmega328
+  - ATMEGA328P TQFP32
+  - - IC1
+  - controller
+- - drive/motor/drv8811
+  - DRV8811
+  - - IC5
+  - drive
+- - drive/motor/drv8811
+  - DRV8811
+  - - IC6
+  - drive
+- - analog/amplifier
+  - Amplifier
+  - - IC8
+  - LM358D
+- - analog/capacitor
+  - Capacitor
+  - - C19
+  - 100nF
+- - analog/capacitor
+  - Capacitor
+  - - C20
+  - 100nF
+- - analog/capacitor
+  - Capacitor
+  - - C22
+  - 100nF
+- - analog/capacitor
+  - Capacitor
+  - - C23
+  - 100nF
+- - analog/capacitor
+  - Capacitors · +5V
+  - - C24
+    - C35
+    - C4
+    - C5
+  - 4 positions share +5V and GND. Both the sheet and copper agree on the grouping.
+- - analog/capacitor
+  - Capacitors · +12V
+  - - C26
+    - C15
+  - 2 positions share +12V and GND. Both the sheet and copper agree on the grouping.
+- - analog/capacitor
+  - Capacitor
+  - - C30
+  - 100nF
+- - analog/capacitor
+  - Capacitor
+  - - C31
+  - 100nF
+- - analog/capacitor
+  - Capacitor
+  - - C33
+  - 100nF
+- - analog/capacitor
+  - Capacitor
+  - - C34
+  - 100nF
+- - analog/capacitor
+  - Capacitors · 5V
+  - - C12
+    - C39
+    - C41
+  - 3 positions share 5V and GND. Both the sheet and copper agree on the grouping.
+- - analog/capacitor
+  - Capacitor
+  - - C36
+  - 100nF 0603
+- - analog/capacitor
+  - Capacitor
+  - - C42
+  - 100nF 0603
+- - analog/capacitor
+  - Capacitor
+  - - C9
+  - 100nF 0603
+- - analog/capacitor
+  - Capacitor
+  - - C3
+  - 100pF 0603
+- - analog/capacitor
+  - Capacitor
+  - - C17
+  - 1nF
+- - analog/capacitor
+  - Capacitor
+  - - C18
+  - 1nF
+- - analog/capacitor
+  - Capacitor
+  - - C28
+  - 1nF
+- - analog/capacitor
+  - Capacitor
+  - - C29
+  - 1nF
+- - analog/capacitor
+  - Capacitor
+  - - C40
+  - 1uF 0603
+- - analog/capacitor
+  - Capacitor
+  - - C21
+  - 220nF
+- - analog/capacitor
+  - Capacitor
+  - - C25
+  - 220nF
+- - analog/capacitor
+  - Capacitor
+  - - C27
+  - 220nF
+- - analog/capacitor
+  - Capacitor
+  - - C32
+  - 220nF
+- - analog/capacitor
+  - Capacitor
+  - - C14
+  - 220nF 0603
+- - analog/capacitor
+  - Capacitor
+  - - C16
+  - 220nF 0603
+- - analog/capacitor
+  - Capacitor
+  - - C10
+  - 22pF 0603
+- - analog/capacitor
+  - Capacitor
+  - - C11
+  - 22pF 0603
+- - analog/capacitor
+  - Capacitor
+  - - C37
+  - 22pF 0603
+- - analog/capacitor
+  - Capacitor
+  - - C38
+  - 22pF 0603
+- - analog/capacitor
+  - Capacitor
+  - - C2
+  - 47uF 10V 1210
+- - analog/diode
+  - Diode
+  - - D1
+  - CDBA120
+- - analog/diode
+  - Diode
+  - - D2
+  - CDBA120
+- - analog/rail_bias
+  - Rail bias
+  - - R8
+  - 0.2R 0.5W 1210
+- - analog/rail_bias
+  - Rail bias
+  - - R32
+  - 0.2R 1W
+- - analog/rail_bias
+  - Rail bias
+  - - R33
+  - 0.2R 1W
+- - analog/rail_bias
+  - Rail bias
+  - - R46
+  - 0.2R 1W
+- - analog/rail_bias
+  - Rail bias
+  - - R47
+  - 0.2R 1W
+- - analog/rail_bias
+  - Rail bias
+  - - R28
+  - 0R
+- - analog/rail_bias
+  - Rail bias
+  - - R42
+  - 0R
+- - analog/rail_bias
+  - Rail bias
+  - - R20
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R21
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R22
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R25
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R30
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R31
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R11
+  - 10K 0603
+- - analog/rail_bias
+  - Rail bias
+  - - R6
+  - 10K 0603
+- - analog/rail_bias
+  - Rail bias
+  - - R34
+  - 10k
+- - analog/rail_bias
+  - Rail bias
+  - - R35
+  - 10k
+- - analog/rail_bias
+  - Rail bias
+  - - R36
+  - 10k
+- - analog/rail_bias
+  - Rail bias
+  - - R39
+  - 10k
+- - analog/rail_bias
+  - Rail bias
+  - - R44
+  - 10k
+- - analog/rail_bias
+  - Rail bias
+  - - R45
+  - 10k
+- - analog/rail_bias
+  - Rail bias
+  - - R9
+  - 1k 0603
+- - analog/rail_bias
+  - Rail bias
+  - - R12
+  - 22R
+- - analog/rail_bias
+  - Rail bias
+  - - R24
+  - 3K3
+- - analog/rail_bias
+  - Rail bias
+  - - R38
+  - 3k3
+- - analog/rail_bias
+  - Rail bias
+  - - R26
+  - 47K
+- - analog/rail_bias
+  - Rail bias
+  - - R27
+  - 47K
+- - analog/rail_bias
+  - Rail bias
+  - - R40
+  - 47K
+- - analog/rail_bias
+  - Rail bias
+  - - R41
+  - 47K
+- - analog/rail_bias
+  - Rail bias
+  - - R29
+  - 4K7
+- - analog/rail_bias
+  - Rail bias
+  - - R43
+  - 4K7
+- - analog/resistor
+  - Resistor
+  - - R17
+  - 10K 0603
+- - analog/resistor
+  - Resistor
+  - - R18
+  - 10K 0603
+- - analog/resistor
+  - Resistor
+  - - R13
+  - 1M 0603
+- - analog/resistor
+  - Resistor
+  - - R16
+  - 1M 0603
+- - analog/resistor
+  - Resistor
+  - - R14
+  - 22R 0603
+- - analog/resistor
+  - Resistor
+  - - R15
+  - 22R 0603
+- - analog/resistor
+  - Resistor
+  - - R48
+  - 27R 0603
+- - analog/resistor
+  - Resistor
+  - - R10
+  - 3k0 0603
+- - analog/transistor
+  - Transistor
+  - - Q1
+  - FDN340P
+- - clock/crystal
+  - Crystal
+  - - XTL1
+  - 16MHz
+- - clock/crystal
+  - Crystal
+  - - XTL2
+  - 16MHz
+- - configuration/strap
+  - Strap
+  - - SJ1
+  - GROUND
+- - configuration/strap
+  - Strap
+  - - SJ5
+  - MS0
+- - configuration/strap
+  - Strap
+  - - SJ7
+  - MS0
+- - configuration/strap
+  - Strap
+  - - SJ4
+  - MS1
+- - configuration/strap
+  - Strap
+  - - SJ6
+  - MS1
+- - configuration/strap
+  - Strap
+  - - SJ3
+  - RESET-EN
+- - configuration/strap
+  - Strap
+  - - SJ2
+  - UBOOT
+- - connector/contact
+  - Contact
+  - - J1
+  - 12V Supply
+- - connector/contact
+  - Contact
+  - - JP1
+  - M04SCREW
+- - connector/contact
+  - Contact
+  - - JP2
+  - M04SCREW
+- - connector/header
+  - Header
+  - - JP6
+  - I2C
+- - connector/header
+  - Header
+  - - P2
+  - ICSP:MAIN
+- - connector/header
+  - Header
+  - - P3
+  - ICSP:USB
+- - connector/header
+  - Header
+  - - JP7
+  - M02PTH
+- - connector/header
+  - Header
+  - - JP3
+  - SERIAL
+- - connector/header
+  - Header
+  - - JP4
+  - Servo1
+- - connector/header
+  - Header
+  - - JP5
+  - Servo2
+- - connector/header
+  - Header
+  - - J2
+  - Touchscreen
+- - connector/usb
+  - Usb
+  - - P4
+  - USB-6PSMT
+- - memory/removable
+  - Removable
+  - - P1
+  - microSD
+- - power_supply/bypass
+  - Bypass · +12V
+  - - C7
+    - C1
+    - C8
+  - 3 positions share +12V and GND. Both the sheet and copper agree on the grouping.
+- - power_supply/bypass
+  - Bypass
+  - - C6
+  - 10uF 10V 0805
+- - power_supply/inductor
+  - Inductor
+  - - L2
+  - 0805 INDUCTOR
+- - power_supply/inductor
+  - Inductor
+  - - L1
+  - 33 uH
+- - programming/reset
+  - Reset
+  - - SW1
+  - RESET
+- - programming/reset_bias
+  - Reset bias
+  - - R23
+  - 10K
+- - programming/reset_bias
+  - Reset bias
+  - - R4
+  - 10K 0603
+- - programming/reset_bias
+  - Reset bias
+  - - R5
+  - 10K 0603
+- - programming/reset_bias
+  - Reset bias
+  - - R37
+  - 10k
+- - protection/fuse
+  - Fuse
+  - - F1
+  - 500mA PTC 1812
+- - unresolved/device
+  - Device
+  - - VR1
+  - 10K
+- - unresolved/device
+  - Device
+  - - VR2
+  - 10K
+- - unresolved/device
+  - Device
+  - - VR3
+  - 10K
+- - unresolved/device
+  - Device
+  - - RN2
+  - 1K
+- - unresolved/device
+  - Device
+  - - RN1
+  - 2K2
+- - unresolved/device
+  - Device
+  - - IC4
+  - 74HC4094
+- - unresolved/device
+  - Device
+  - - LCD1
+  - HD44780 20x4
+- - unresolved/device
+  - Device
+  - - IC3
+  - LD111733 SOT-223
+- - unresolved/device
+  - Device
+  - - CD1
+  - M01PTH
+- - unresolved/device
+  - Device
+  - - IC2
+  - MC34063
+- - unresolved/device
+  - Device
+  - - Z1
+  - PGB1010603
+- - unresolved/device
+  - Device
+  - - Z2
+  - PGB1010603
+edges:
+- - 6
+  - 102
+  - 4 nets
+  - A0
+  - A1
+  - A2
+  - A3
+- - 4
+  - 6
+  - 2 nets
+  - A4_SDA
+  - A5_SCL
+- - 4
+  - 95
+  - 2 nets
+  - A4_SDA
+  - A5_SCL
+- - 6
+  - 98
+  - 2 nets
+  - A6
+  - A7
+- - 6
+  - 23
+  - AREF
+  - AREF
+- - 6
+  - 75
+  - D0_RX
+  - D0_RX
+- - 6
+  - 99
+  - 2 nets
+  - D0_RX
+  - D1_TX
+- - 6
+  - 100
+  - D10_SS
+  - D10_SS
+- - 6
+  - 96
+  - 4 nets
+  - D11_MOSI
+  - D12_MISO
+  - D13_SCK
+  - RESET
+- - 6
+  - 101
+  - D11_MOSI
+  - D11_MOSI
+- - 6
+  - 118
+  - 3 nets
+  - D11_MOSI
+  - D13_SCK
+  - D9
+- - 6
+  - 104
+  - D12_MISO
+  - D12_MISO
+- - 6
+  - 74
+  - D1_TX
+  - D1_TX
+- - 6
+  - 7
+  - 2 nets
+  - D2
+  - D5
+- - 6
+  - 8
+  - 2 nets
+  - D3
+  - D6
+- - 6
+  - 120
+  - 3 nets
+  - D4
+  - D7
+  - D8
+- - 5
+  - 90
+  - DTR
+  - DTR
+- - 5
+  - 91
+  - DTR
+  - DTR
+- - 5
+  - 97
+  - 4 nets
+  - MISO2
+  - MOSI2
+  - RESET2
+  - SCK2
+- - 21
+  - 90
+  - Net-(C36-Pad1)
+  - Net-(C36-Pad1)
+- - 39
+  - 77
+  - Net-(C38-Pad2)
+  - Net-(C38-Pad2)
+- - 39
+  - 80
+  - Net-(C38-Pad2)
+  - Net-(C38-Pad2)
+- - 39
+  - 83
+  - Net-(C38-Pad2)
+  - Net-(C38-Pad2)
+- - 104
+  - 123
+  - Net-(CD1-Pad1)
+  - Net-(CD1-Pad1)
+- - 103
+  - 114
+  - Net-(F1-Pad1)
+  - Net-(F1-Pad1)
+- - 6
+  - 36
+  - Net-(IC1-PB6(XTAL1/TOSC1))
+  - Net-(IC1-PB6(XTAL1/TOSC1))
+- - 6
+  - 76
+  - 2 nets
+  - Net-(IC1-PB6(XTAL1/TOSC1))
+  - Net-(IC1-PB7(XTAL2/TOSC2))
+- - 6
+  - 84
+  - 2 nets
+  - Net-(IC1-PB6(XTAL1/TOSC1))
+  - Net-(IC1-PB7(XTAL2/TOSC2))
+- - 6
+  - 37
+  - Net-(IC1-PB7(XTAL2/TOSC2))
+  - Net-(IC1-PB7(XTAL2/TOSC2))
+- - 64
+  - 81
+  - Net-(IC2-COMP)
+  - Net-(IC2-COMP)
+- - 64
+  - 124
+  - Net-(IC2-COMP)
+  - Net-(IC2-COMP)
+- - 43
+  - 124
+  - Net-(IC2-DVR)
+  - Net-(IC2-DVR)
+- - 42
+  - 108
+  - Net-(IC2-SWE)
+  - Net-(IC2-SWE)
+- - 42
+  - 124
+  - Net-(IC2-SWE)
+  - Net-(IC2-SWE)
+- - 24
+  - 124
+  - Net-(IC2-TC)
+  - Net-(IC2-TC)
+- - 120
+  - 121
+  - 7 nets
+  - Net-(IC4A-Q2)
+  - Net-(IC4A-Q3)
+  - Net-(IC4A-Q4)
+  - Net-(IC4A-Q5)
+  - Net-(IC4A-Q6)
+  - Net-(IC4A-Q7)
+  - Net-(IC4A-Q8)
+- - 7
+  - 93
+  - 4 nets
+  - Net-(IC5-AOUT1)
+  - Net-(IC5-AOUT2)
+  - Net-(IC5-BOUT1)
+  - Net-(IC5-BOUT2)
+- - 7
+  - 35
+  - 2 nets
+  - Net-(IC5-CP1)
+  - Net-(IC5-CP2)
+- - 7
+  - 11
+  - Net-(IC5-DECAY)
+  - Net-(IC5-DECAY)
+- - 7
+  - 53
+  - Net-(IC5-DECAY)
+  - Net-(IC5-DECAY)
+- - 7
+  - 72
+  - Net-(IC5-DECAY)
+  - Net-(IC5-DECAY)
+- - 7
+  - 54
+  - Net-(IC5-ENABLE)
+  - Net-(IC5-ENABLE)
+- - 7
+  - 13
+  - Net-(IC5-ISENA)
+  - Net-(IC5-ISENA)
+- - 7
+  - 45
+  - Net-(IC5-ISENA)
+  - Net-(IC5-ISENA)
+- - 7
+  - 12
+  - Net-(IC5-ISENB)
+  - Net-(IC5-ISENB)
+- - 7
+  - 44
+  - Net-(IC5-ISENB)
+  - Net-(IC5-ISENB)
+- - 7
+  - 25
+  - Net-(IC5-RCA)
+  - Net-(IC5-RCA)
+- - 7
+  - 68
+  - Net-(IC5-RCA)
+  - Net-(IC5-RCA)
+- - 7
+  - 26
+  - Net-(IC5-RCB)
+  - Net-(IC5-RCB)
+- - 7
+  - 69
+  - Net-(IC5-RCB)
+  - Net-(IC5-RCB)
+- - 7
+  - 110
+  - Net-(IC5-RESET)
+  - Net-(IC5-RESET)
+- - 7
+  - 50
+  - Net-(IC5-SLEEP)
+  - Net-(IC5-SLEEP)
+- - 7
+  - 55
+  - Net-(IC5-SR)
+  - Net-(IC5-SR)
+- - 7
+  - 52
+  - Net-(IC5-USM0)
+  - Net-(IC5-USM0)
+- - 7
+  - 86
+  - Net-(IC5-USM0)
+  - Net-(IC5-USM0)
+- - 7
+  - 51
+  - Net-(IC5-USM1)
+  - Net-(IC5-USM1)
+- - 7
+  - 88
+  - Net-(IC5-USM1)
+  - Net-(IC5-USM1)
+- - 7
+  - 34
+  - Net-(IC5-VCP)
+  - Net-(IC5-VCP)
+- - 7
+  - 30
+  - Net-(IC5-VGD)
+  - Net-(IC5-VGD)
+- - 7
+  - 10
+  - Net-(IC5-VREF)
+  - Net-(IC5-VREF)
+- - 7
+  - 116
+  - Net-(IC5-VREF)
+  - Net-(IC5-VREF)
+- - 8
+  - 94
+  - 4 nets
+  - Net-(IC6-AOUT1)
+  - Net-(IC6-AOUT2)
+  - Net-(IC6-BOUT1)
+  - Net-(IC6-BOUT2)
+- - 8
+  - 32
+  - 2 nets
+  - Net-(IC6-CP1)
+  - Net-(IC6-CP2)
+- - 8
+  - 17
+  - Net-(IC6-DECAY)
+  - Net-(IC6-DECAY)
+- - 8
+  - 61
+  - Net-(IC6-DECAY)
+  - Net-(IC6-DECAY)
+- - 8
+  - 73
+  - Net-(IC6-DECAY)
+  - Net-(IC6-DECAY)
+- - 8
+  - 62
+  - Net-(IC6-ENABLE)
+  - Net-(IC6-ENABLE)
+- - 8
+  - 19
+  - Net-(IC6-ISENA)
+  - Net-(IC6-ISENA)
+- - 8
+  - 47
+  - Net-(IC6-ISENA)
+  - Net-(IC6-ISENA)
+- - 8
+  - 18
+  - Net-(IC6-ISENB)
+  - Net-(IC6-ISENB)
+- - 8
+  - 46
+  - Net-(IC6-ISENB)
+  - Net-(IC6-ISENB)
+- - 8
+  - 27
+  - Net-(IC6-RCA)
+  - Net-(IC6-RCA)
+- - 8
+  - 70
+  - Net-(IC6-RCA)
+  - Net-(IC6-RCA)
+- - 8
+  - 28
+  - Net-(IC6-RCB)
+  - Net-(IC6-RCB)
+- - 8
+  - 71
+  - Net-(IC6-RCB)
+  - Net-(IC6-RCB)
+- - 8
+  - 113
+  - Net-(IC6-RESET)
+  - Net-(IC6-RESET)
+- - 8
+  - 58
+  - Net-(IC6-SLEEP)
+  - Net-(IC6-SLEEP)
+- - 8
+  - 63
+  - Net-(IC6-SR)
+  - Net-(IC6-SR)
+- - 8
+  - 60
+  - Net-(IC6-USM0)
+  - Net-(IC6-USM0)
+- - 8
+  - 87
+  - Net-(IC6-USM0)
+  - Net-(IC6-USM0)
+- - 8
+  - 59
+  - Net-(IC6-USM1)
+  - Net-(IC6-USM1)
+- - 8
+  - 89
+  - Net-(IC6-USM1)
+  - Net-(IC6-USM1)
+- - 8
+  - 31
+  - Net-(IC6-VCP)
+  - Net-(IC6-VCP)
+- - 8
+  - 33
+  - Net-(IC6-VGD)
+  - Net-(IC6-VGD)
+- - 8
+  - 16
+  - Net-(IC6-VREF)
+  - Net-(IC6-VREF)
+- - 8
+  - 117
+  - Net-(IC6-VREF)
+  - Net-(IC6-VREF)
+- - 5
+  - 29
+  - Net-(IC7-UCAP)
+  - Net-(IC7-UCAP)
+- - 5
+  - 80
+  - Net-(IC7-XTAL1)
+  - Net-(IC7-XTAL1)
+- - 5
+  - 38
+  - Net-(IC7-XTAL2)
+  - Net-(IC7-XTAL2)
+- - 5
+  - 77
+  - Net-(IC7-XTAL2)
+  - Net-(IC7-XTAL2)
+- - 5
+  - 83
+  - Net-(IC7-XTAL2)
+  - Net-(IC7-XTAL2)
+- - 9
+  - 56
+  - Net-(IC8A-+IN)
+  - Net-(IC8A-+IN)
+- - 9
+  - 57
+  - Net-(IC8A-+IN)
+  - Net-(IC8A-+IN)
+- - 9
+  - 82
+  - Net-(IC8B--IN)
+  - Net-(IC8B--IN)
+- - 103
+  - 107
+  - Net-(L2-Pad1)
+  - Net-(L2-Pad1)
+- - 103
+  - 125
+  - Net-(L2-Pad1)
+  - Net-(L2-Pad1)
+- - 103
+  - 126
+  - Net-(L2-Pad1)
+  - Net-(L2-Pad1)
+- - 65
+  - 121
+  - Net-(LCD1-BA)
+  - Net-(LCD1-BA)
+- - 115
+  - 121
+  - Net-(LCD1-VO)
+  - Net-(LCD1-VO)
+- - 104
+  - 118
+  - 3 nets
+  - Net-(P1-CS)
+  - Net-(P1-DI)
+  - Net-(P1-SCK)
+- - 104
+  - 119
+  - 3 nets
+  - Net-(P1-CS)
+  - Net-(P1-DI)
+  - Net-(P1-SCK)
+- - 79
+  - 103
+  - Net-(P4-PadD+)
+  - Net-(P4-PadD+)
+- - 79
+  - 125
+  - Net-(P4-PadD+)
+  - Net-(P4-PadD+)
+- - 78
+  - 103
+  - Net-(P4-PadD-)
+  - Net-(P4-PadD-)
+- - 78
+  - 126
+  - Net-(P4-PadD-)
+  - Net-(P4-PadD-)
+- - 66
+  - 116
+  - Net-(R24-Pad1)
+  - Net-(R24-Pad1)
+- - 48
+  - 116
+  - Net-(R28-Pad2)
+  - Net-(R28-Pad2)
+- - 67
+  - 117
+  - Net-(R38-Pad1)
+  - Net-(R38-Pad1)
+- - 49
+  - 117
+  - Net-(R42-Pad2)
+  - Net-(R42-Pad2)
+- - 5
+  - 79
+  - RD+
+  - RD+
+- - 5
+  - 78
+  - RD-
+  - RD-
+- - 40
+  - 41
+  - REG_5V
+  - REG_5V
+- - 40
+  - 81
+  - REG_5V
+  - REG_5V
+- - 40
+  - 108
+  - REG_5V
+  - REG_5V
+- - 6
+  - 21
+  - RESET
+  - RESET
+- - 6
+  - 109
+  - RESET
+  - RESET
+- - 6
+  - 112
+  - RESET
+  - RESET
+- - 5
+  - 111
+  - RESET2
+  - RESET2
+- - 3
+  - 5
+  - RXLED
+  - RXLED
+- - 2
+  - 5
+  - TXLED
+  - TXLED
+- - 5
+  - 85
+  - USBGND
+  - USBGND
+- - 5
+  - 103
+  - USBGND
+  - USBGND
+- - 5
+  - 107
+  - USBGND
+  - USBGND
+- - 5
+  - 75
+  - USBRXD
+  - USBRXD
+- - 5
+  - 74
+  - USBTXD
+  - USBTXD
+- - 5
+  - 82
+  - USBVCC
+  - USBVCC
+- - 5
+  - 114
+  - USBVCC
+  - USBVCC
+nested:
+  B1:
+  - module: indicator_status
+    label: LED3
+    refs:
+    - LED3
+    note: GND · Net-(LED3-PadA)
+  - module: analog_rail_bias
+    label: R3
+    refs:
+    - R3
+    note: +5V · Net-(LED3-PadA)
+  B2:
+  - module: indicator_status
+    label: LED4
+    refs:
+    - LED4
+    note: GND · Net-(LED4-PadA)
+  - module: analog_rail_bias
+    label: R7
+    refs:
+    - R7
+    note: +12V · Net-(LED4-PadA)
+  B3:
+  - module: indicator_status
+    label: LED1
+    refs:
+    - LED1
+    note: Net-(LED1-PadA) · TXLED
+  - module: analog_rail_bias
+    label: R1
+    refs:
+    - R1
+    note: +5V · Net-(LED1-PadA)
+  B4:
+  - module: indicator_status
+    label: LED2
+    refs:
+    - LED2
+    note: Net-(LED2-PadA) · RXLED
+  - module: analog_rail_bias
+    label: R2
+    refs:
+    - R2
+    note: +5V · Net-(LED2-PadA)
+  B5:
+  - module: communication_i2c_pullup
+    label: R19
+    refs:
+    - R19
+    note: 5V · A4_SDA
+  - module: communication_i2c_pullup
+    label: R49
+    refs:
+    - R49
+    note: 5V · A5_SCL
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 1ba59f471704
+  pattern_signal: DRV88
+  parallel_groups: 4

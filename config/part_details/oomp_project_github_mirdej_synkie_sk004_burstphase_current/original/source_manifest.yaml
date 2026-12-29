@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/sk004-burstphase/sk004-burstphase
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk004-burstphase/sk004-burstphase.kicad_pcb
+  sha256: bb4588bc2da9c8ce9a7c65017b8fb08b09b003d80a1718b9ef32bd2a457adaea
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk004-burstphase/sk004-burstphase.sch
+  sha256: 882a86c86f62a5b3a05ab2d08f4b23a93104d2602b20dea92e56b77375117b7f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk004-burstphase/sk004-burstphase.pro
+  sha256: 43042e11fc677d287bbb9585612dc3cb6f70c09136a5bb77b41819fe76311e9a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk004-burstphase/sk004-burstphase-cache.lib
+  sha256: cce33d482af591a5d38b598b07a1e7ea3360b5686dcbb10cd49bcf265b3ada48
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

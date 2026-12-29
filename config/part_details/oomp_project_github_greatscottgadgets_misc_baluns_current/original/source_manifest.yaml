@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/greatscottgadgets/misc.git
+upstream_commit: 219830f3ff276ea2280d2f955ffb787c41baa436
+upstream_ref: 219830f3ff276ea2280d2f955ffb787c41baa436
+upstream_design: evaluation-boards/baluns/baluns
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/baluns/baluns.kicad_pcb
+  sha256: 601ad5e40b16ae818a1880c8faba0d992216ec342105ec434d463261c666a7be
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/baluns/baluns.kicad_sch
+  sha256: 4cb2576dde48b49a0e948a119003f1d393eb3b4f638d2f32d7705cebf98faa08
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/baluns/baluns.kicad_pro
+  sha256: a90b8e8936194484223de91ad2a2aa9399696e90e98a5e055f8a83a76707fe70
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/baluns/fp-lib-table
+  sha256: c8d89366a411d9acdf4842219c64bfdf35be15ba509bbf71d53cba08ad22b36c
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/baluns/sym-lib-table
+  sha256: 2a157857b6989c4cf50ddb4916a42676b13ef7452f8742d46efb68dfb8a6759c
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/LICENSE
+  sha256: 39db8f9acf036595a2566ea3fe560bc7bd65d8749f088e0f4a4ef2f8a6cb4b34
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/README.md
+  sha256: c2ebbfe3280fe0b4d1fb6b5cdb3b2d5918a83a17ce08661eb3f16eb92ac7f967
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - evaluation-boards/baluns/fp-lib-table
+  - evaluation-boards/baluns/sym-lib-table
+  footprints: 92
+  symbols: 132
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

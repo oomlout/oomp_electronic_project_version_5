@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/SK115-4fachmodul_c/SK115-4fachmodul_c
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/SK115-4fachmodul_c/SK115-4fachmodul_c.kicad_pcb
+  sha256: b6b68f80c07dc53ad1ac3346885058d88e4e76670079ddeb7c9d4818a2d4b526
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/SK115-4fachmodul_c/SK115-4fachmodul_c.sch
+  sha256: 0f1ad73b075a40f9d6a8fb135b8e75cbfe572799ad110ac4b8b5c768343f0461
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/SK115-4fachmodul_c/SK115-4fachmodul_c.pro
+  sha256: 74a8539352c8ba90e2b9c64b5dc8737687bc92f060e5f70a5217c1506b685f59
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 3ce39e5fe4a6
+  cache_sha256: b6b2286c84ceed38c729f5ee467293b9f68c57e49b100d9c0e6f81f8e3abb450
+  evidence_sha256: 80e55f3db1758ff4a6486ba7d3e5c0152e664ba4699f35e12d72f87b34916a7f
+  nets: 25
+  connectivity: c9d2fc76ba06a387bd5f64495eeff4d044bdea142847f3e4f280e5d9a9661866
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

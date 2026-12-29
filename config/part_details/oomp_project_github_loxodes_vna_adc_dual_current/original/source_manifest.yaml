@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/adc_dual/adc_dual
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/adc_dual/adc_dual.kicad_pcb
+  sha256: 790481f6afa2e4b6d1f6fdb57c0644cff53a4011064b2fe7cad247bf242c81cf
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/adc_dual/adc_dual.sch
+  sha256: 1e63b20692cd1af9b43309d8815a3fade00984ab033e757e0add6980ad60e4ca
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/adc_dual/adc_dual.pro
+  sha256: 3eaca49aac372b05e4994a74f71855c938e610e6508c7cb135589e1792ecc4c8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/adc_dual/adc_dual-cache.lib
+  sha256: 335475a063d437b94f47b73e5da017f3529e511a7eb2f9abc23fc3d30d480074
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

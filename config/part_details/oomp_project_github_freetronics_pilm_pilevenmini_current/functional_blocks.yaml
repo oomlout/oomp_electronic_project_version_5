@@ -1,0 +1,115 @@
+title: PILEVENMINI
+family: mcu_avr
+pattern:
+- board_pattern
+- mcu
+- avr
+note: The AVR board connects a Pi header to serial and reset signals through three level translators and selectable
+  links.
+check: Check serial direction and jumper settings before attaching both hosts.
+nodes:
+- - controller/avr
+  - ATmega328P
+  - - IC1
+    - X1
+    - C1
+    - C2
+    - C6
+    - C8
+    - C9
+    - C10
+    - S1
+    - R5
+  - The controller uses a 16 MHz crystal. AVR_RST couples into RESET through C6.
+- - connector/header/power_data
+  - Pi interface
+  - - H1
+    - H2
+  - Two connector rows carry Pi GPIO, supplies and the three serial control lines.
+- - level_translation/mosfet
+  - Serial translation
+  - - Q1
+    - Q2
+    - Q3
+    - R3
+    - R6
+    - R7
+    - R9
+    - R11
+    - R12
+    - R13
+    - R14
+    - SJ3
+    - SJ4
+    - SJ5
+  - Q1 and Q2 translate the serial lines. Q3 carries PI_RTS to the reset link.
+- - programming/avr
+  - Programming connections
+  - - H3
+    - H4
+    - SJ1
+    - SJ2
+  - USB-TTL and ICSP provide separate serial and SPI connections.
+- - connector/arduino/shield
+  - Shield interface
+  - - JP1
+    - JP2
+    - JP3
+    - JP4
+  - Analogue, digital and supply pins appear at four headers.
+- - indicator/led
+  - Power and D13
+  - - LED3
+    - R17
+    - Q4
+    - LED1
+    - R1
+  - The blue branch monitors the supply. Q4 drives the D13 indicator.
+edges:
+- - 0
+  - 2
+  - UART
+  - D1_TX
+  - D0_RX
+  - AVR_RST
+- - 1
+  - 2
+  - Serial
+  - PI_TX
+  - PI_RX
+  - PI_RTS
+- - 0
+  - 3
+  - Programming
+  - RESET
+  - D13_SCK
+  - D12_MISO
+  - D11_MOSI
+- - 0
+  - 4
+  - I/O
+  - A0
+  - A4_SDA
+  - A5_SCL
+- - 0
+  - 5
+  - Activity
+  - D13_SCK
+nested:
+  B1:
+  - module: clock
+    label: Crystal circuit
+    refs:
+    - X1
+    - C8
+    - C9
+    note: The clock network uses two 22 pF capacitors.
+  B3:
+  - module: reset
+    label: RTS selection
+    refs:
+    - Q3
+    - R13
+    - R14
+    - SJ5
+    note: SJ5 joins the translated control node to AVR_RST.

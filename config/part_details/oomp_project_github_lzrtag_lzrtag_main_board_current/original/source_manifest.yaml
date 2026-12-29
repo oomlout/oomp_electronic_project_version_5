@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/lzrtag/LZRTag.git
+upstream_commit: 43c086048387eb9d1f80b30d19206cf4cfff6031
+upstream_ref: 43c086048387eb9d1f80b30d19206cf4cfff6031
+upstream_design: Electronics/MainBoard/MainBoard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/lzrtag/LZRTag/43c086048387eb9d1f80b30d19206cf4cfff6031/Electronics/MainBoard/MainBoard.kicad_pcb
+  sha256: ae57925f97ebade9db96796942340b8f78f887d7c465515b13a56507a559b6a1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/lzrtag/LZRTag/43c086048387eb9d1f80b30d19206cf4cfff6031/Electronics/MainBoard/MainBoard.sch
+  sha256: d5580a5a9d369a4a88e2175ed0dd996868bb6577f3fc4aee2e2ac345d5f36610
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/lzrtag/LZRTag/43c086048387eb9d1f80b30d19206cf4cfff6031/Electronics/MainBoard/MainBoard.pro
+  sha256: 2fd136d0df463631b10374120e0a465a90d9702f15f20560989df9177861f06e
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/lzrtag/LZRTag/43c086048387eb9d1f80b30d19206cf4cfff6031/Electronics/MainBoard/MainBoard-cache.lib
+  sha256: cdba3068d8fdb14e687944ae3064a5857bab09f31a077193b16c07c4c3d9ba1f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/lzrtag/LZRTag/43c086048387eb9d1f80b30d19206cf4cfff6031/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/lzrtag/LZRTag/43c086048387eb9d1f80b30d19206cf4cfff6031/README.md
+  sha256: cc74b580376c28324e7e6275d4ff154f60f0db6c26711d2b86b6d583173e0b87
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

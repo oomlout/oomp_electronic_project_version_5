@@ -1,0 +1,682 @@
+title: Cynthion
+family: interface_bus_analyzer
+pattern:
+- board_pattern
+- interface
+- bus_analyzer
+note: The USB analyser uses separate AUX, TARGET and CONTROL transceivers. Repeated child sheets are mapped through
+  their parent UUIDs. Each FPGA bank belongs to the same package.
+check: Confirm fitted voltage links and USB power routing. The port names follow the source hierarchy and imply
+  no test of USB behaviour.
+nodes:
+- - controller/fpga
+  - ECP5 logic fabric
+  - - IC1
+  - All symbol units of the same BGA share a single physical FPGA. The bank sheets expose the external interfaces.
+- - connector/usb
+  - AUX connectors
+  - - J1
+    - D15
+    - D25
+    - FL1
+    - R44
+  - Connector and filtering on the AUX sheet. The TARGET sheet has two connectors.
+- - communication/usb/phy
+  - AUX USB3343 PHY
+  - - U11
+    - C46
+    - C48
+    - C50
+    - C66
+    - R20
+    - R21
+    - R24
+    - RN10
+    - RN8
+    - RN9
+  - The USB3343 transceiver links the AUX data lines to the FPGA interface.
+- - connector/usb
+  - TARGET connectors
+  - - J4
+    - D18
+    - D24
+    - D26
+    - FL2
+    - FL4
+    - J3
+    - R45
+    - R57
+    - R58
+  - Connector and filtering on the TARGET sheet. The TARGET sheet has two connectors.
+- - communication/usb/phy
+  - TARGET USB3343 PHY
+  - - U9
+    - C42
+    - C43
+    - C44
+    - C67
+    - R18
+    - R19
+    - R23
+    - RN11
+    - RN12
+    - RN13
+  - The USB3343 transceiver links the TARGET data lines to the FPGA interface.
+- - connector/usb
+  - CONTROL connectors
+  - - J2
+    - C25
+    - C47
+    - C61
+    - C62
+    - D22
+    - D23
+    - FL3
+    - R15
+    - R34
+    - R35
+    - R46
+    - R55
+    - R56
+    - U16
+  - Connector and filtering on the CONTROL sheet. The TARGET sheet has two connectors.
+- - communication/usb/phy
+  - CONTROL USB3343 PHY
+  - - U8
+    - C36
+    - C37
+    - C38
+    - C39
+    - R16
+    - R17
+    - R22
+    - RN5
+    - RN6
+    - RN7
+  - The USB3343 transceiver links the CONTROL data lines to the FPGA interface.
+- - communication/usb/type_c
+  - AUX Type-C control
+  - - U12
+    - C49
+    - C51
+    - C52
+    - C53
+    - C58
+    - C63
+    - R32
+    - R33
+    - R38
+    - R39
+    - R99
+    - U14
+  - A FUSB302B and switching network handle the AUX port CC lines.
+- - communication/usb/type_c
+  - TARGET Type-C control
+  - - U2
+    - C41
+    - C45
+    - C54
+    - C55
+    - C56
+    - C57
+    - R100
+    - R36
+    - R37
+    - R97
+    - R98
+    - U13
+  - A FUSB302B and switching network handle the TARGET port CC lines.
+- - programming/debugger
+  - SAMD11 debugger
+  - - U6
+    - C34
+    - C73
+    - C77
+    - D9
+    - J10
+    - J6
+    - R105
+    - R111
+    - R118
+    - R25
+    - R52
+    - R53
+  - The debugger connects to the programming headers and reset controls.
+- - memory/ram
+  - HyperRAM
+  - - U10
+    - C19
+    - C21
+    - C31
+    - C32
+    - C5
+    - C64
+    - C65
+    - R119
+  - External memory shares an interface with the FPGA.
+- - memory/flash/spi
+  - Configuration flash
+  - - U7
+    - C35
+    - R102
+    - R109
+    - R110
+    - R12
+    - R13
+    - R14
+    - R5
+    - R6
+  - W25Q32 serial flash stores configuration for the FPGA.
+- - connector/header/gpio
+  - Expansion buses
+  - - J5
+    - C74
+    - J7
+    - J8
+    - RN1
+    - RN2
+    - RN3
+    - RN4
+  - The mezzanine and two PMOD connectors expose FPGA signals.
+- - clock/oscillator
+  - 60 MHz clock
+  - - Y1
+    - R108
+    - C10
+  - The oscillator drives the clock path through R108.
+- - indicator/status
+  - Front panel
+  - - SW1
+    - C76
+    - C78
+    - D10
+    - D11
+    - D12
+    - D13
+    - D14
+    - D2
+    - D3
+    - D4
+    - D5
+    - D6
+    - D7
+    - R10
+    - R101
+    - R104
+    - R106
+    - R107
+    - R11
+    - R26
+    - R27
+    - R28
+    - R29
+    - R30
+    - R31
+    - R7
+    - R8
+    - R9
+    - SW2
+    - SW3
+  - LED channels and three push buttons expose status and controls.
+- - sensor/current
+  - PAC1954 port monitor
+  - - U1
+    - R1
+    - R2
+    - R42
+    - R59
+    - R83
+    - R84
+    - R85
+    - R86
+    - R87
+  - The monitor measures the four USB supply paths.
+- - power_supply/load_switch
+  - VBUS switching
+  - - Q1
+    - C40
+    - D1
+    - D16
+    - D17
+    - D19
+    - D20
+    - D21
+    - D27
+    - D28
+    - D29
+    - D8
+    - Q10
+    - Q11
+    - Q12
+    - Q13
+    - Q14
+    - Q15
+    - Q2
+    - Q3
+    - Q4
+    - Q5
+    - Q6
+    - Q7
+    - Q8
+    - Q9
+    - R103
+    - R112
+    - R113
+    - R114
+    - R115
+    - R116
+    - R120
+    - R3
+    - R40
+    - R41
+    - R47
+    - R48
+    - R49
+    - R60
+    - R61
+    - R62
+    - R63
+    - R64
+    - R65
+    - R66
+    - R67
+    - R68
+    - R69
+    - R70
+    - R71
+    - R72
+    - R73
+    - R74
+    - R75
+    - R76
+    - R77
+    - R78
+    - R79
+    - R80
+    - R88
+    - R89
+    - R90
+    - R91
+    - R92
+    - R93
+    - R94
+    - R95
+    - R96
+  - MOSFET and protection paths on the distribution sheet control the port supplies.
+- - power_supply/regulator
+  - 3.3 V rail
+  - - U3
+    - R81
+    - R82
+    - C28
+    - C20
+    - C27
+    - C59
+    - C16
+    - C8
+    - C12
+    - C33
+    - C4
+    - C18
+    - C14
+    - C2
+    - C79
+    - C23
+    - C81
+    - C80
+    - C6
+  - U3 generates the logic supply from +5V.
+- - power_supply/regulator
+  - FPGA core supply
+  - - U4
+    - C29
+    - C9
+    - C1
+    - C7
+    - C11
+    - C17
+    - C3
+    - C15
+    - C13
+  - U4 generates +1V1 from +3V3.
+- - power_supply/regulator
+  - 2.5 V supply
+  - - U5
+    - C30
+    - C22
+    - C26
+    - C24
+  - U5 supplies +2V5.
+- - power_supply/regulator
+  - Memory supply
+  - - U15
+    - R54
+    - C60
+    - C82
+    - C83
+  - U15 and the R54 link connect to VCCRAM. Check the fitted memory voltage option.
+- - power_supply/supervisor
+  - Power-good signal
+  - - Q16
+    - D30
+    - R4
+    - R43
+    - R50
+    - R51
+    - R117
+  - The POWER_GOOD circuit monitors +3V3.
+- - mechanical/mounting
+  - Mounting contacts
+  - - H1
+    - H2
+    - H3
+    - H4
+  - Plated mounting contacts are kept separate from signal connectors.
+- - test/contact
+  - Spring contacts and probes
+  - - J11
+    - J12
+    - J13
+    - J14
+    - J15
+    - J16
+    - TP55
+    - TP31
+    - TP38
+    - TP52
+    - TP41
+    - TP39
+    - TP47
+    - TP32
+    - TP54
+    - TP15
+    - TP43
+    - TP53
+    - TP37
+    - TP27
+    - TP9
+    - TP18
+    - TP20
+    - TP19
+    - TP3
+    - TP5
+    - TP4
+    - TP30
+    - TP28
+    - TP8
+    - TP6
+    - TP35
+    - TP2
+    - TP36
+    - TP49
+    - TP17
+    - TP26
+    - TP1
+    - TP14
+    - TP11
+    - TP12
+    - TP10
+    - TP21
+    - TP23
+    - TP22
+    - TP24
+    - TP40
+    - TP7
+    - TP34
+    - TP16
+  - The spring contacts and labelled test points expose access to connections across sheets.
+edges:
+- - 0
+  - 2
+  - AUX
+  - /AUX Port/AUX_PHY.CLK
+  - /AUX Port/AUX_PHY.DATA0
+  - /AUX Port/AUX_PHY.DATA1
+  - /AUX Port/AUX_PHY.DATA2
+  - /AUX Port/AUX_PHY.DATA3
+  - /AUX Port/AUX_PHY.DATA4
+  - /AUX Port/AUX_PHY.DATA5
+  - /AUX Port/AUX_PHY.DATA6
+  - /AUX Port/AUX_PHY.DATA7
+  - /AUX Port/AUX_PHY.DIR
+  - /AUX Port/AUX_PHY.NXT
+  - /AUX Port/AUX_PHY.STP
+  - /AUX Port/AUX_PHY.~{RESET}
+- - 0
+  - 4
+  - Target
+  - /FPGA Banks 6 and 7/TARGET_PHY.CLK
+  - /FPGA Banks 6 and 7/TARGET_PHY.DATA0
+  - /FPGA Banks 6 and 7/TARGET_PHY.DATA1
+  - /FPGA Banks 6 and 7/TARGET_PHY.DATA2
+  - /FPGA Banks 6 and 7/TARGET_PHY.DATA3
+  - /FPGA Banks 6 and 7/TARGET_PHY.DATA4
+  - /FPGA Banks 6 and 7/TARGET_PHY.DATA5
+  - /FPGA Banks 6 and 7/TARGET_PHY.DATA6
+  - /FPGA Banks 6 and 7/TARGET_PHY.DATA7
+  - /FPGA Banks 6 and 7/TARGET_PHY.DIR
+  - /FPGA Banks 6 and 7/TARGET_PHY.NXT
+  - /FPGA Banks 6 and 7/TARGET_PHY.STP
+  - /FPGA Banks 6 and 7/TARGET_PHY.~{RESET}
+- - 0
+  - 6
+  - Control
+  - /CONTROL Port/CONTROL_PHY.CLK
+  - /CONTROL Port/CONTROL_PHY.DATA0
+  - /CONTROL Port/CONTROL_PHY.DATA1
+  - /CONTROL Port/CONTROL_PHY.DATA2
+  - /CONTROL Port/CONTROL_PHY.DATA3
+  - /CONTROL Port/CONTROL_PHY.DATA4
+  - /CONTROL Port/CONTROL_PHY.DATA5
+  - /CONTROL Port/CONTROL_PHY.DATA6
+  - /CONTROL Port/CONTROL_PHY.DATA7
+  - /CONTROL Port/CONTROL_PHY.DIR
+  - /CONTROL Port/CONTROL_PHY.NXT
+  - /CONTROL Port/CONTROL_PHY.STP
+  - /CONTROL Port/CONTROL_PHY.~{RESET}
+- - 0
+  - 7
+  - CC control
+  - /AUX Port/AUX_TYPE_C.SBU1S
+  - /AUX Port/AUX_TYPE_C.SBU2S
+  - /AUX Port/AUX_TYPE_C.SCL
+  - /AUX Port/AUX_TYPE_C.SDA
+  - /AUX Port/AUX_TYPE_C.~{FAULT}
+  - /AUX Port/AUX_TYPE_C.~{INT}
+- - 0
+  - 8
+  - CC control
+  - /FPGA Banks 0 and 1/TARGET_C.SBU1S
+  - /FPGA Banks 0 and 1/TARGET_C.SBU2S
+  - /FPGA Banks 0 and 1/TARGET_C.SCL
+  - /FPGA Banks 0 and 1/TARGET_C.SDA
+  - /FPGA Banks 0 and 1/TARGET_C.~{FAULT}
+  - /FPGA Banks 0 and 1/TARGET_C.~{INT}
+- - 0
+  - 9
+  - Debug
+  - /Debugger/FPGA_ADV
+  - /Debugger/FPGA_CONFIG.DONE
+  - /Debugger/FPGA_CONFIG.~{INIT}
+  - /Debugger/FPGA_CONFIG.~{PROGRAM}
+  - /Debugger/FPGA_JTAG.TCK
+  - /Debugger/FPGA_JTAG.TDI
+  - /Debugger/FPGA_JTAG.TDO
+  - /Debugger/FPGA_JTAG.TMS
+- - 0
+  - 10
+  - RAM
+  - /FPGA Banks 6 and 7/RAM.CK
+  - /FPGA Banks 6 and 7/RAM.DQ0
+  - /FPGA Banks 6 and 7/RAM.DQ1
+  - /FPGA Banks 6 and 7/RAM.DQ2
+  - /FPGA Banks 6 and 7/RAM.DQ3
+  - /FPGA Banks 6 and 7/RAM.DQ4
+  - /FPGA Banks 6 and 7/RAM.DQ5
+  - /FPGA Banks 6 and 7/RAM.DQ6
+  - /FPGA Banks 6 and 7/RAM.DQ7
+  - /FPGA Banks 6 and 7/RAM.RWDS
+  - /FPGA Banks 6 and 7/RAM.~{CK}
+  - /FPGA Banks 6 and 7/RAM.~{CS}
+  - /FPGA Banks 6 and 7/RAM.~{RESET}
+  - VCCRAM
+- - 0
+  - 11
+  - Flash
+  - /Debugger/FPGA_CONFIG.~{INIT}
+  - /Debugger/FPGA_CONFIG.~{PROGRAM}
+  - /FPGA Bank 8 and Configuration Flash/FPGA_CFG0
+  - /FPGA Bank 8 and Configuration Flash/FPGA_CFG1
+  - /FPGA Bank 8 and Configuration Flash/FPGA_CFG2
+  - /FPGA Bank 8 and Configuration Flash/FPGA_FLASH_CLK
+  - /FPGA Bank 8 and Configuration Flash/IO0
+  - /FPGA Bank 8 and Configuration Flash/IO1
+  - /FPGA Bank 8 and Configuration Flash/IO2
+  - /FPGA Bank 8 and Configuration Flash/IO3
+  - /FPGA Bank 8 and Configuration Flash/~{CS}
+  - /FPGA Bank 8 and Configuration Flash/~{FPGA_SELF_PROGRAM}
+- - 0
+  - 12
+  - I/O
+  - /Expansion Interfaces/MEZZANINE10
+  - /Expansion Interfaces/MEZZANINE11
+  - /Expansion Interfaces/MEZZANINE12
+  - /Expansion Interfaces/MEZZANINE13
+  - /Expansion Interfaces/MEZZANINE18
+  - /Expansion Interfaces/MEZZANINE19
+  - /Expansion Interfaces/MEZZANINE20
+  - /Expansion Interfaces/MEZZANINE21
+  - /Expansion Interfaces/MEZZANINE22
+  - /Expansion Interfaces/MEZZANINE23
+  - /Expansion Interfaces/MEZZANINE24
+  - /Expansion Interfaces/MEZZANINE25
+  - /Expansion Interfaces/MEZZANINE26
+  - /Expansion Interfaces/MEZZANINE27
+  - /Expansion Interfaces/MEZZANINE28
+  - /Expansion Interfaces/MEZZANINE3
+  - /Expansion Interfaces/MEZZANINE4
+  - /Expansion Interfaces/MEZZANINE5
+  - /Expansion Interfaces/MEZZANINE6
+  - /Expansion Interfaces/MEZZANINE7
+  - /Expansion Interfaces/MEZZANINE8
+  - /Expansion Interfaces/MEZZANINE9
+  - /Expansion Interfaces/PMOD_A1
+  - /Expansion Interfaces/PMOD_A10
+  - /Expansion Interfaces/PMOD_A2
+  - /Expansion Interfaces/PMOD_A3
+  - /Expansion Interfaces/PMOD_A4
+  - /Expansion Interfaces/PMOD_A7
+  - /Expansion Interfaces/PMOD_A8
+  - /Expansion Interfaces/PMOD_A9
+  - /Expansion Interfaces/PMOD_B1
+  - /Expansion Interfaces/PMOD_B10
+  - /Expansion Interfaces/PMOD_B2
+  - /Expansion Interfaces/PMOD_B3
+  - /Expansion Interfaces/PMOD_B4
+  - /Expansion Interfaces/PMOD_B7
+  - /Expansion Interfaces/PMOD_B8
+  - /Expansion Interfaces/PMOD_B9
+- - 0
+  - 13
+  - Clock
+  - /Clock and Miscellaneous/CLOCK_60MHZ
+- - 0
+  - 14
+  - Panel
+  - /FPGA Banks 0 and 1/LED0
+  - /FPGA Banks 0 and 1/LED1
+  - /FPGA Banks 0 and 1/LED2
+  - /FPGA Banks 0 and 1/LED3
+  - /FPGA Banks 0 and 1/LED4
+  - /FPGA Banks 0 and 1/LED5
+  - /FPGA Banks 2 and 3/~{BTN_USER}
+- - 0
+  - 15
+  - Monitor
+  - /FPGA Banks 0 and 1/MON.GPIO
+  - /FPGA Banks 0 and 1/MON.SCL
+  - /FPGA Banks 0 and 1/MON.SDA
+  - /FPGA Banks 0 and 1/MON.SLOW
+  - /FPGA Banks 0 and 1/MON.~{PWRDN}
+- - 1
+  - 2
+  - Data
+  - /AUX Port/AUX PHY/PHY_D+
+  - /AUX Port/AUX PHY/PHY_D-
+  - /AUX Port/AUX PHY/VBUS_CLAMPED
+- - 1
+  - 7
+  - CC
+  - /AUX Port/AUX PHY/VBUS_CLAMPED
+  - /AUX Port/AUX Type C Controller/CC1
+  - /AUX Port/AUX Type C Controller/CC2
+  - /AUX Port/AUX_SBU1
+  - /AUX Port/AUX_SBU2
+- - 3
+  - 4
+  - Data
+  - /TARGET Port/TARGET PHY/PHY_D+
+  - /TARGET Port/TARGET PHY/PHY_D-
+  - /TARGET Port/TARGET PHY/VBUS_CLAMPED
+- - 3
+  - 8
+  - CC
+  - /TARGET Port/TARGET PHY/VBUS_CLAMPED
+  - /TARGET Port/TARGET Type C Controller/CC1
+  - /TARGET Port/TARGET Type C Controller/CC2
+  - /TARGET Port/TARGET Type C Controller/SBU1
+  - /TARGET Port/TARGET Type C Controller/SBU2
+- - 5
+  - 6
+  - Data
+  - /CONTROL Port/CONTROL PHY/PHY_D+
+  - /CONTROL Port/CONTROL PHY/PHY_D-
+  - /CONTROL Port/CONTROL PHY/VBUS_CLAMPED
+- - 15
+  - 16
+  - VBUS
+  - AUX_VBUS_IN
+  - CONTROL_VBUS_IN
+  - TARGET_A_VBUS_IN
+  - TARGET_C_VBUS_IN
+- - 10
+  - 20
+  - RAM supply
+  - VCCRAM
+- - 0
+  - 17
+  - Power
+  - +3V3
+- - 0
+  - 18
+  - Power
+  - +1V1
+- - 0
+  - 19
+  - Power
+  - +2V5
+nested:
+  B10:
+  - module: header
+    label: SWD connections
+    refs:
+    - J6
+    - J10
+    note: Separate debug and Tag-Connect interfaces.
+  B15:
+  - module: buttons
+    label: Local switches
+    refs:
+    - SW1
+    - SW2
+    - SW3
+    note: Program, reset and user input.
+  B16:
+  - module: sense
+    label: Four Kelvin shunts
+    refs:
+    - R1
+    - R2
+    - R42
+    - R59
+    note: Separate CONTROL, TARGET A, AUX and TARGET C sense pairs.

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/maqifrnswa/scimpy.git
+upstream_commit: 200198675d4d213341d7ce266e7d25848214e47e
+upstream_ref: 200198675d4d213341d7ce266e7d25848214e47e
+upstream_design: boards/powersupply/powersupply
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/maqifrnswa/scimpy/200198675d4d213341d7ce266e7d25848214e47e/boards/powersupply/powersupply.kicad_pcb
+  sha256: 10979f140728859adca9bc42e32e68ea11341207e712a402ace3fa93669cedca
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/maqifrnswa/scimpy/200198675d4d213341d7ce266e7d25848214e47e/boards/powersupply/powersupply.sch
+  sha256: 5a6982a25933b38d5735ef654328ba39de7043b8fdbcbb991dbf4646ee5f7673
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/maqifrnswa/scimpy/200198675d4d213341d7ce266e7d25848214e47e/boards/powersupply/powersupply.pro
+  sha256: a828d03c666c3af5fb6c1e1ef1a5b250fdca8c77b19ce7b33677e5c3f69f6f2a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/maqifrnswa/scimpy/200198675d4d213341d7ce266e7d25848214e47e/boards/powersupply/powersupply-cache.lib
+  sha256: 546f83be18ad2c526dd81cc4e7f1c186b24262c8d19bea77b3ff936d1458aab8
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/maqifrnswa/scimpy/200198675d4d213341d7ce266e7d25848214e47e/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.rst
+  source_url: https://raw.githubusercontent.com/maqifrnswa/scimpy/200198675d4d213341d7ce266e7d25848214e47e/README.rst
+  sha256: 05e15fa4f5762ff8742c87a14b45f92575777fdc4d69c12ef3ce9a519cfc0866
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

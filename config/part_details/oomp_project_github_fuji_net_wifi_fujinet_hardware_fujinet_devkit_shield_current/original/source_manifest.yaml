@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/FujiNetWIFI/fujinet-hardware.git
+upstream_commit: 95c7f020ad2233258f1ecb03b7601654fa2f53b7
+upstream_ref: 95c7f020ad2233258f1ecb03b7601654fa2f53b7
+upstream_design: ATARI/fujinet-devkit-shield/fujinet-devkit-shield
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/FujiNetWIFI/fujinet-hardware/95c7f020ad2233258f1ecb03b7601654fa2f53b7/ATARI/fujinet-devkit-shield/fujinet-devkit-shield.kicad_pcb
+  sha256: 133fdb3def193ae215407869def40e5928b3c5bebb413a5d0d4be69f30f52829
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/FujiNetWIFI/fujinet-hardware/95c7f020ad2233258f1ecb03b7601654fa2f53b7/ATARI/fujinet-devkit-shield/fujinet-devkit-shield.sch
+  sha256: f7f7e8010cc559f52d673e28d3d7b26f4f294c38886eb96eeb02ad8d2ea0c987
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/FujiNetWIFI/fujinet-hardware/95c7f020ad2233258f1ecb03b7601654fa2f53b7/ATARI/fujinet-devkit-shield/fujinet-devkit-shield.pro
+  sha256: c6235ca64b07174cf1a67563dae4bfd695bf3f97cff7af40102d37207bc30068
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/FujiNetWIFI/fujinet-hardware/95c7f020ad2233258f1ecb03b7601654fa2f53b7/ATARI/fujinet-devkit-shield/fujinet-devkit-shield-cache.lib
+  sha256: d176a3d0d21bb14aae28201c00f3512b6b8050d1d6dc1d27787efe7bd1e95407
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/FujiNetWIFI/fujinet-hardware/95c7f020ad2233258f1ecb03b7601654fa2f53b7/ATARI/fujinet-devkit-shield/LICENSE
+  sha256: d6475a84171f0cf7ff52667dea714df268fc65cea42f0bf328b0b70d4cd0ebab
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/FujiNetWIFI/fujinet-hardware/95c7f020ad2233258f1ecb03b7601654fa2f53b7/ATARI/fujinet-devkit-shield/README.md
+  sha256: 32d97601be3b9ceb31a7214ae40d61af903c1a2782f75e903cc925d8e38adfe5
+- path: upstream/3-LICENSE
+  source_url: https://raw.githubusercontent.com/FujiNetWIFI/fujinet-hardware/95c7f020ad2233258f1ecb03b7601654fa2f53b7/LICENSE
+  sha256: d6475a84171f0cf7ff52667dea714df268fc65cea42f0bf328b0b70d4cd0ebab
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/FujiNetWIFI/fujinet-hardware/95c7f020ad2233258f1ecb03b7601654fa2f53b7/README.md
+  sha256: 8a9d920c30b7b4919dd0bf28accfcb9fb8d6e7d8ae6c4eec2130d4e97cacc550
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

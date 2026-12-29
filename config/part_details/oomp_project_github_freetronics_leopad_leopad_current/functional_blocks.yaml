@@ -1,0 +1,135 @@
+title: LEOPAD
+family: input_keypad
+pattern:
+- board_pattern
+- input
+- keypad
+note: The USB keypad combines an AVR, a five by four key matrix and an I2C display header.
+check: Only one 5.1 kΩ resistor appears at the USB connector. Check the connector pin mapping and firmware key assignments.
+nodes:
+- - controller/avr
+  - ATmega32U4 controller
+  - - IC1
+    - XTL1
+    - C1
+    - C2
+    - C3
+    - C4
+    - C5
+    - C6
+    - R2
+    - S21
+    - S22
+    - SJ1
+  - The AVR connects to five switch rows, four columns, USB, programming and display interfaces.
+- - input/keypad
+  - 20-key matrix
+  - - S1
+    - S2
+    - S3
+    - S4
+    - S5
+    - S6
+    - S7
+    - S8
+    - S9
+    - S10
+    - S11
+    - S12
+    - S13
+    - S14
+    - S15
+    - S16
+    - S17
+    - S18
+    - S19
+    - S20
+  - Each key joins one row and one column.
+- - connector/usb/type_c
+  - USB input
+  - - U$15
+    - F1
+    - R18
+    - Z1
+    - Z2
+    - R1
+    - R6
+  - A resettable fuse supplies the 5 V network. Each data line has a series resistor and protection to ground.
+- - programming/avr
+  - AVR programming
+  - - ICSP0
+  - The ICSP connector exposes SPI and reset alongside 5 V and ground.
+- - connector/i2c
+  - OLED connection
+  - - JP2
+  - The display header exposes D2_SDA and D3_SCL with power and return.
+- - indicator/led
+  - Power and activity
+  - - LED1
+    - LED2
+    - LED3
+    - R3
+    - R4
+    - R5
+  - The blue indicator uses the 5 V rail. Red and green branches connect to TX_LED and RXLED_SS.
+edges:
+- - 0
+  - 1
+  - Matrix
+  - ROW0
+  - ROW1
+  - ROW2
+  - ROW3
+  - ROW4
+  - COL0
+  - COL1
+  - COL2
+  - COL3
+- - 0
+  - 2
+  - USB
+  - RD+
+  - RD-
+  - 5V
+- - 0
+  - 3
+  - Programming
+  - MISO
+  - MOSI
+  - SCK
+  - RESET
+- - 0
+  - 4
+  - I2C
+  - D2_SDA
+  - D3_SCL
+- - 0
+  - 5
+  - Activity
+  - TX_LED
+  - RXLED_SS
+nested:
+  B1:
+  - module: clock
+    label: 16 MHz clock
+    refs:
+    - XTL1
+    - C5
+    - C6
+    note: Two 15 pF capacitors load the crystal.
+  - module: boot
+    label: Reset and boot
+    refs:
+    - S21
+    - S22
+    - R2
+    - SJ1
+    note: S21 grounds reset. S22 and SJ1 can ground HWB.
+  B3:
+  - module: protection
+    label: USB protection
+    refs:
+    - F1
+    - Z1
+    - Z2
+    note: The supply fuse and data line suppressors are on the connector side.

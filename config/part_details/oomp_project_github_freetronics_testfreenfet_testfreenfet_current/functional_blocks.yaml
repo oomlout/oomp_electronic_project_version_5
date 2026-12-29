@@ -1,0 +1,217 @@
+title: TESTFREENFET
+family: test_fixture
+pattern:
+- board_pattern
+- test
+- fixture
+note: Proposed from the project description and CAD evidence including GREEN PASS. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - indicator/activity
+  - Indicator
+  - - LED4
+    - R5
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED1
+    - R1
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED3
+    - R3
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED2
+    - R2
+  - Series branch, assembly unknown
+- - analog/capacitor
+  - Capacitor
+  - - C1
+  - 1uF 0603
+- - analog/rail_bias
+  - Rail bias
+  - - R4
+  - 1K
+- - analog/resistor
+  - Resistor
+  - - R6
+  - 1K
+- - connector/header
+  - Header
+  - - J2
+  - Analog
+- - connector/header
+  - Header
+  - - JP3
+  - DRAIN
+- - connector/header
+  - Header
+  - - J1
+  - Digital_0_7
+- - connector/header
+  - Header
+  - - J3
+  - Digital_8_13
+- - connector/header
+  - Header
+  - - JP5
+  - IN
+- - connector/header
+  - Header
+  - - JP6
+  - OUT
+- - connector/header
+  - Header
+  - - POWER0
+  - Power
+- - connector/header
+  - Header
+  - - JP4
+  - SOURCE
+- - indicator/status
+  - Status
+  - - IC1
+  - WS2811-SOP8
+- - input/switch
+  - Switch
+  - - S2
+  - START
+- - programming/reset
+  - Reset
+  - - S1
+  - RESET
+- - unresolved/device
+  - Device
+  - - PIEZO0
+  - BUZZERSMD12X12
+- - unresolved/device
+  - Device
+  - - PIEZO2
+  - PIEZOPOLARISED
+edges:
+- - 1
+  - 9
+  - D2
+  - D2
+- - 3
+  - 9
+  - D3
+  - D3
+- - 2
+  - 9
+  - D4
+  - D4
+- - 9
+  - 11
+  - D5
+  - D5
+- - 6
+  - 9
+  - D6
+  - D6
+- - 9
+  - 15
+  - D7
+  - D7
+- - 10
+  - 16
+  - D8
+  - D8
+- - 10
+  - 18
+  - D9
+  - D9
+- - 10
+  - 19
+  - D9
+  - D9
+- - 12
+  - 15
+  - DIN
+  - DIN
+- - 0
+  - 4
+  - IOREF
+  - IOREF
+- - 0
+  - 11
+  - IOREF
+  - IOREF
+- - 0
+  - 12
+  - IOREF
+  - IOREF
+- - 0
+  - 13
+  - IOREF
+  - IOREF
+- - 0
+  - 15
+  - IOREF
+  - IOREF
+- - 6
+  - 8
+  - Net-(JP3-Pad1)
+  - Net-(JP3-Pad1)
+- - 5
+  - 16
+  - Net-(R4-Pad2)
+  - Net-(R4-Pad2)
+- - 13
+  - 17
+  - RESET
+  - RESET
+nested:
+  B1:
+  - module: indicator_status
+    label: LED4
+    refs:
+    - LED4
+    note: IOREF · Net-(LED4-PadC)
+  - module: analog_rail_bias
+    label: R5
+    refs:
+    - R5
+    note: GND · Net-(LED4-PadC)
+  B2:
+  - module: indicator_status
+    label: LED1
+    refs:
+    - LED1
+    note: D2 · Net-(LED1-PadC)
+  - module: analog_rail_bias
+    label: R1
+    refs:
+    - R1
+    note: GND · Net-(LED1-PadC)
+  B3:
+  - module: indicator_status
+    label: LED3
+    refs:
+    - LED3
+    note: D4 · Net-(LED3-PadC)
+  - module: analog_rail_bias
+    label: R3
+    refs:
+    - R3
+    note: GND · Net-(LED3-PadC)
+  B4:
+  - module: indicator_status
+    label: LED2
+    refs:
+    - LED2
+    note: D3 · Net-(LED2-PadC)
+  - module: analog_rail_bias
+    label: R2
+    refs:
+    - R2
+    note: GND · Net-(LED2-PadC)
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: cfc00206f629
+  pattern_signal: GREEN PASS

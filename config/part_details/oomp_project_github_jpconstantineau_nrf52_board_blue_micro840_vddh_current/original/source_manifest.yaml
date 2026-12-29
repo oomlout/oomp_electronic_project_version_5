@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/jpconstantineau/NRF52-Board.git
+upstream_commit: 9920f663311e9f3d2c9d60dabb2dcbbb2d85e006
+upstream_ref: 9920f663311e9f3d2c9d60dabb2dcbbb2d85e006
+upstream_design: BlueMicro840_vddh/BlueMicro840_vddh
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/BlueMicro840_vddh/BlueMicro840_vddh.kicad_pcb
+  sha256: 588abd20c879aa2f656140642612c251a2e31c2f8ce427db2a8c721ef3576841
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/BlueMicro840_vddh/BlueMicro840_vddh.sch
+  sha256: 32281586fe2d925039eed3c116bb218bb1e0e6742747154e2f7a1c91ebcbde43
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/BlueMicro840_vddh/BlueMicro840_vddh.pro
+  sha256: f72f822277f83e49c0d0eca27260249f41c5349a58a0d02a6d3c43bd3b164eef
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/BlueMicro840_vddh/BlueMicro840_vddh-cache.lib
+  sha256: f8db60f10972b9fe7ccab4f6317195e6b0a0576d4b5c310463101dbc3044bbb9
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/LICENSE
+  sha256: 49f4fe5f5c49277f16cc364a941e98af33917166dfc4ded832dc817e78c578fc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/README.md
+  sha256: b1da47b794841e27823e5e135e3dd0b478021a2c76b089dc000e9d12d60f90fe
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

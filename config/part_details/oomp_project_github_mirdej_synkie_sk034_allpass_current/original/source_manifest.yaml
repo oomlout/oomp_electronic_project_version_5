@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/experiments/sk034-allpass/sk034-allpass
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/experiments/sk034-allpass/sk034-allpass.kicad_pcb
+  sha256: cf39ed67e2c20411e027488ea693c6cfa68e7f7bd552d42f62778969c0a3c312
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/experiments/sk034-allpass/sk034-allpass.sch
+  sha256: 46103d75dc895f41101fd9c5aca8f5a4571f4140fa0a2b6a7ca8791eeb04cfeb
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/experiments/sk034-allpass/sk034-allpass.pro
+  sha256: 06ed2e4e698f1df28e348face56807e10c557b255806b56fefaeae22dce8fd1c
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/experiments/sk034-allpass/sk034-allpass-cache.lib
+  sha256: e6fd74ebe5193bf702d984b35d7e5cdb580153dda5a97846990199e1e51c7078
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

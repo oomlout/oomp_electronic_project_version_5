@@ -1,0 +1,45 @@
+title: ProtoShieldShort
+family: prototyping
+pattern:
+- board_pattern
+- prototyping
+note: Stackable shield headers expose GPIO, supply rails and a reset button.
+check: Verify mechanical fit and spare pad usage before assembly.
+nodes:
+- - connector/arduino/shield
+  - Shield interface
+  - - POWER0
+    - SLP0
+    - J1
+    - J2
+    - J3
+    - SL1
+    - SL2
+    - SL3
+  - Analogue and digital signals are repeated at breakout rows next to the shield headers.
+- - connector/power
+  - Supply rails
+  - - PADS_5V0
+    - PADS_GND0
+  - The two pad rows expose 5 V and ground.
+- - input/button
+  - Host reset
+  - - S1
+  - S1 connects RESET to ground.
+edges:
+- - 0
+  - 1
+  - Supply
+  - 5V
+- - 0
+  - 2
+  - Reset
+  - RESET
+nested:
+  B1:
+  - module: expansion
+    label: Analogue rows
+    refs:
+    - J2
+    - SL2
+    note: Both rows share A0 through A5.

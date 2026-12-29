@@ -1,0 +1,198 @@
+title: MicrophoneSoundModule
+family: audio_microphone
+pattern:
+- board_pattern
+- audio
+- microphone
+note: Proposed from the project description and CAD evidence including MIC9.7MM. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - indicator/activity
+  - Indicator
+  - - LED1
+    - R1
+  - Series branch, assembly unknown
+- - analog/capacitor
+  - Capacitor
+  - - C5
+  - 100nF
+- - analog/capacitor
+  - Capacitor
+  - - C2
+  - 12pF
+- - analog/capacitor
+  - Capacitor
+  - - C3
+  - 2.2uF 10V
+- - analog/capacitor
+  - Capacitor
+  - - C6
+  - 2.2uF 10V X5R
+- - analog/capacitor
+  - Capacitor
+  - - C1
+  - 4.7uF 0603
+- - analog/capacitor
+  - Capacitor
+  - - C4
+  - 4.7uF 10V
+- - analog/rail_bias
+  - Rail bias
+  - - R8
+  - 100K
+- - analog/rail_bias
+  - Rail bias
+  - - R5
+  - 10K 1%
+- - analog/rail_bias
+  - Rail bias
+  - - R6
+  - 10K 1%
+- - analog/rail_bias
+  - Rail bias
+  - - R2
+  - 2K2
+- - analog/rail_bias
+  - Rail bias
+  - - R7
+  - 47K
+- - analog/rail_bias
+  - Rail bias
+  - - R9
+  - 680R
+- - analog/resistor
+  - Resistor
+  - - R3
+  - 10K
+- - analog/resistor
+  - Resistor
+  - - R10
+  - 1K2
+- - analog/resistor
+  - Resistor
+  - - R4
+  - 1M
+- - connector/header
+  - Header
+  - - GND1
+  - M01PTH
+- - connector/header
+  - Header
+  - - MIC0
+  - M01PTH
+- - connector/header
+  - Header
+  - - SPL0
+  - M01PTH
+- - connector/header
+  - Header
+  - - VCC1
+  - M01PTH
+- - unresolved/device
+  - Device
+  - - MIC1
+  - MIC9.7MM
+- - unresolved/device
+  - Device
+  - - IC1
+  - TLC272 TSSOP8
+edges:
+- - 5
+  - 13
+  - Net-(C1-Pad2)
+  - Net-(C1-Pad2)
+- - 6
+  - 10
+  - Net-(C4-Pad1)
+  - Net-(C4-Pad1)
+- - 6
+  - 20
+  - Net-(C4-Pad1)
+  - Net-(C4-Pad1)
+- - 4
+  - 14
+  - Net-(C6-Pad2)
+  - Net-(C6-Pad2)
+- - 4
+  - 18
+  - Net-(C6-Pad2)
+  - Net-(C6-Pad2)
+- - 6
+  - 8
+  - Net-(IC1A-+IN)
+  - Net-(IC1A-+IN)
+- - 6
+  - 9
+  - Net-(IC1A-+IN)
+  - Net-(IC1A-+IN)
+- - 6
+  - 21
+  - Net-(IC1A-+IN)
+  - Net-(IC1A-+IN)
+- - 2
+  - 13
+  - Net-(IC1A--IN)
+  - Net-(IC1A--IN)
+- - 2
+  - 15
+  - Net-(IC1A--IN)
+  - Net-(IC1A--IN)
+- - 2
+  - 21
+  - Net-(IC1A--IN)
+  - Net-(IC1A--IN)
+- - 1
+  - 2
+  - Net-(IC1A-OUT)
+  - Net-(IC1A-OUT)
+- - 1
+  - 15
+  - Net-(IC1A-OUT)
+  - Net-(IC1A-OUT)
+- - 1
+  - 17
+  - Net-(IC1A-OUT)
+  - Net-(IC1A-OUT)
+- - 1
+  - 21
+  - 2 nets
+  - Net-(IC1A-OUT)
+  - Net-(IC1B-+IN)
+- - 1
+  - 7
+  - Net-(IC1B-+IN)
+  - Net-(IC1B-+IN)
+- - 11
+  - 12
+  - Net-(IC1B--IN)
+  - Net-(IC1B--IN)
+- - 11
+  - 21
+  - Net-(IC1B--IN)
+  - Net-(IC1B--IN)
+- - 0
+  - 14
+  - Net-(IC1B-OUT)
+  - Net-(IC1B-OUT)
+- - 0
+  - 21
+  - Net-(IC1B-OUT)
+  - Net-(IC1B-OUT)
+nested:
+  B1:
+  - module: indicator_status
+    label: LED1
+    refs:
+    - LED1
+    note: GND · Net-(LED1-PadA)
+  - module: analog_resistor
+    label: R1
+    refs:
+    - R1
+    note: Net-(IC1B-OUT) · Net-(LED1-PadA)
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 5f9250521ce6
+  pattern_signal: MIC9.7MM

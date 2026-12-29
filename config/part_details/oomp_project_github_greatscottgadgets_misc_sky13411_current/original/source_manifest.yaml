@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/greatscottgadgets/misc.git
+upstream_commit: 219830f3ff276ea2280d2f955ffb787c41baa436
+upstream_ref: 219830f3ff276ea2280d2f955ffb787c41baa436
+upstream_design: evaluation-boards/sky13411/sky13411
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/sky13411/sky13411.kicad_pcb
+  sha256: abd90e299736c71bc79cc9bc48e94a9b0ce04c5d25d8146ab1c4d03566963d69
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/sky13411/sky13411.sch
+  sha256: 5f4cbb3e6223d3f2661617fb3b4a84109f894e2a46f1c11623f7b6253db6a095
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/sky13411/sky13411.pro
+  sha256: 40ca02255b7891aa04eff0974eddd23f33bd30358c35ad79aabdd0762837aa49
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/LICENSE
+  sha256: 39db8f9acf036595a2566ea3fe560bc7bd65d8749f088e0f4a4ef2f8a6cb4b34
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/README.md
+  sha256: c2ebbfe3280fe0b4d1fb6b5cdb3b2d5918a83a17ce08661eb3f16eb92ac7f967
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: f94ffd8354be
+  cache_sha256: b7909a85ba38a061de26c9517229bb29be329e21a24e53f9712db6afeb9ff94e
+  evidence_sha256: 8ff541ced278a3a0b1eb3d9e050da7f83f5975f41759bfa24346038366a7396a
+  nets: 18
+  connectivity: ae9d4e0fd3f5fe67dc28635b925bf141a2cdc10830e0e7fa6fd8f7a6910d91cc
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 2

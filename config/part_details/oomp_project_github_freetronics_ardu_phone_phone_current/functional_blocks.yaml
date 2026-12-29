@@ -1,0 +1,224 @@
+title: PHONE
+family: radio_cellular
+pattern:
+- board_pattern
+- radio
+- cellular
+note: A keypad and display interface share an ATmega1284P with a cellular module connector. A USB serial bridge
+  and charger support the controller.
+check: The cellular module is external. Confirm the audio links, battery settings and selected reset path.
+nodes:
+- - controller/avr
+  - ATmega1284P
+  - - IC1
+    - X1
+    - R6
+    - C2
+    - C3
+    - C4
+    - R1
+    - S1
+    - C8
+    - SJ1
+    - C9
+  - The AVR scans the keypad and connects to two serial channels and a display.
+- - input/keypad
+  - Phone keypad
+  - - SW0
+    - SW1
+    - SW2
+    - SW3
+    - SW4
+    - SW5
+    - SW6
+    - SW7
+    - SW8
+    - SW9
+    - SW10
+    - SW11
+    - SW12
+    - SW13
+    - SW14
+    - SW15
+    - JP2
+    - JP3
+    - JP4
+    - JP5
+    - JP6
+    - JP7
+    - JP8
+    - JP9
+    - JP10
+    - J5
+  - The buttons use six row labels and three column labels with separate test points.
+- - radio/cellular
+  - Modem interface
+  - - S5
+    - R8
+    - R9
+    - R18
+    - Q3
+    - TP1
+    - TP2
+    - TP3
+    - TP4
+    - TP5
+  - The Hirose connector combines control, serial, power and audio signals.
+- - connector/audio
+  - Audio interfaces
+  - - S4
+    - JP11
+    - JP12
+    - JP13
+    - JP14
+    - SJ2
+    - SJ3
+    - SJ6
+  - The microphone and speaker connections share the modem connector. JP14 reaches the AVR D9 line.
+- - communication/usb_uart
+  - FT230X serial
+  - - IC2
+    - C11
+    - R2
+    - R3
+    - R4
+    - R5
+    - LED1
+    - LED2
+    - P1
+    - R11
+    - R12
+    - C12
+    - C13
+    - L1
+    - F1
+  - The FT230X connects USB to D0 and D1 through series resistors.
+- - power_supply/battery_charger
+  - Battery charger
+  - - IC3
+    - R13
+    - R14
+    - R15
+    - R16
+    - R17
+    - LED5
+    - LED6
+    - Q1
+    - SJ4
+    - SJ5
+    - C1
+    - S2
+    - S3
+    - C5
+    - C6
+    - C10
+  - The LTC4054 connects the 5 V supply to the battery network.
+- - power_supply/linear_regulator
+  - 3.3 V supply
+  - - IC4
+    - C7
+  - The LP2985 supplies the AVR from VCC.
+- - connector/arduino/shield
+  - Expansion and display
+  - - J1
+    - J2
+    - J3
+    - J4
+    - JP1
+    - P2
+  - Shield headers, ICSP and a display header expose controller signals.
+- - indicator/led
+  - Rail and D13 indicators
+  - - LED3
+    - LED4
+    - LED7
+    - R7
+    - R10
+    - R19
+    - Q2
+  - Two indicators monitor voltage rails. Q2 switches the D13 branch.
+edges:
+- - 0
+  - 1
+  - Keys
+  - A6_ROW1
+  - A7_COL2
+  - COL3
+- - 0
+  - 2
+  - Modem
+  - D2_RX1
+  - D3_TX1
+  - GSM_READY
+  - NET_OK
+  - ON_KEY
+- - 2
+  - 3
+  - Audio
+  - N$19
+  - N$20
+  - AUDIO_GND
+- - 0
+  - 4
+  - Serial
+  - D0_RX
+  - D1_TX
+  - DTR
+- - 4
+  - 5
+  - Input
+  - 5V
+- - 5
+  - 6
+  - Battery
+  - VCC
+- - 0
+  - 6
+  - Supply
+  - 3.3V
+- - 0
+  - 7
+  - Display
+  - D7_OLED_DNC
+  - D13_SCK
+  - D11_MOSI
+- - 0
+  - 8
+  - Status
+  - D13_SCK
+nested:
+  B1:
+  - module: clock
+    label: 8 MHz clock
+    refs:
+    - X1
+    - R6
+    - C2
+    - C3
+    note: Two 22 pF capacitors and a 1 MΩ resistor accompany the crystal.
+  B3:
+  - module: sense
+    label: Voltage sense
+    refs:
+    - R18
+    - Q3
+    note: The transistor connects a module-side node to SENSE_1V8.
+  B5:
+  - module: indicator
+    label: UART indicators
+    refs:
+    - R2
+    - R3
+    - LED1
+    - LED2
+    note: The FT230X provides RXLED and TXLED signals.
+  B6:
+  - module: configuration
+    label: Charge settings
+    refs:
+    - R15
+    - R16
+    - R17
+    - SJ4
+    - SJ5
+    note: Two solder jumpers add resistance branches at the programming node.

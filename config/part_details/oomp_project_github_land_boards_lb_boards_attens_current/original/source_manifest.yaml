@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: HamRadio/ATTENS/ATTENS/ATTENS
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/ATTENS/ATTENS/ATTENS.kicad_pcb
+  sha256: d2a4c63572ed59236c5b27f11a52aae6d8d06a4366124bcc2969d0e400d0f41f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/ATTENS/ATTENS/ATTENS.sch
+  sha256: f4beee5db372c5b6a2fa5af608e2c063dc8e4e93b99f0de342bea14eabe466bc
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/ATTENS/ATTENS/ATTENS.pro
+  sha256: bfb7bcc8083e8ea10031b58d751ab251346448a8f0a5ea78a8477c2842d82219
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: ad17f1fb96ce
+  cache_sha256: 621bf6bf95b9c53c1015c70025863569cf98b47d38e7415527889b9fcac2d232
+  evidence_sha256: 4dd34761791dc81765e45731f8208bd733597085206a00787a64ace6680fa88b
+  nets: 15
+  connectivity: e252033770cdd9f55d441ac28207a584f72ec1bb0ce5e972219cd0989a904679
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

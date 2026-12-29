@@ -1,0 +1,23 @@
+format: eagle
+upstream_repository: https://github.com/lkesteloot/alice.git
+upstream_commit: 0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13
+upstream_ref: 0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13
+upstream_design: alice3/eagle/Alice3
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/lkesteloot/alice/0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13/alice3/eagle/Alice3.brd
+  sha256: b6d9e71764720862b44dc04eff4d016dfc536983511ed3e72beed22122370dc2
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/lkesteloot/alice/0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13/alice3/eagle/Alice3.sch
+  sha256: 6800e9798792d24f786cd4b1da62127da2ca58570a3ab3beadfc879107e87167
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/lkesteloot/alice/0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13/LICENSE
+  sha256: c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/lkesteloot/alice/0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13/README.md
+  sha256: c592674a491a3ba6b8be424a8c16f7428b8f9bff315da2b77b13509d7cdab9e1
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/lkesteloot/alice/0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13/alice3/README.md
+  sha256: 2b8ed350f8bf2f759af9e51cbed83626120db3c0c77d3a4140485e8abebbe36e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

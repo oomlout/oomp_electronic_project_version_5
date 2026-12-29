@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/adrf5020_breakout/adrf5020_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/adrf5020_breakout/adrf5020_breakout.kicad_pcb
+  sha256: 61fa311a56a54f614b82febd9c814bfdb0bf642b9ca068aeebead180b0ffbc6f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/adrf5020_breakout/adrf5020_breakout.sch
+  sha256: ace6e714f45e4ca58efb50d0517804d1522af96fcc9f80a0c90cced778b6d122
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/adrf5020_breakout/adrf5020_breakout.pro
+  sha256: b6ae36bc6344a29337346580795d0e23d982b6420435f317785f78714be8197e
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/adrf5020_breakout/adrf5020_breakout-cache.lib
+  sha256: e756951bcce64699582c44979bac12ca054eceafdc6e480eec33de6b74c6a456
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

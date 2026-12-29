@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/sk244-gyreq/sk244-gyreq
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk244-gyreq/sk244-gyreq.kicad_pcb
+  sha256: 3d1133e6c1362ede4719157446760befd6469396c77603483cbec795e2fa1859
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk244-gyreq/sk244-gyreq.sch
+  sha256: bfc6ee1e3947584b2ad15f57fad9448b36d3c55e3f25a8698ae99606438430b1
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk244-gyreq/sk244-gyreq.pro
+  sha256: 406ab09f1b61ff1d5ccee134bb11e16836960148df79f793f989e0213071a349
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk244-gyreq/sk244-gyreq-cache.lib
+  sha256: fd92fa329fde64343966099f37b64882d6345118ed97ebada621a1cc23e5a638
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

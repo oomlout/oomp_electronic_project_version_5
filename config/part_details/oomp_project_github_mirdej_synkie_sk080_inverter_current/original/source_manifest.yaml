@@ -1,0 +1,20 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/sk080-inverter/sk080-inverter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk080-inverter/sk080-inverter.kicad_pcb
+  sha256: 57b6cc0960c40322b786b0467f2e02e93e1fd4e08d6039780978f921d56d52ae
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk080-inverter/sk080-inverter.kicad_sch
+  sha256: 1929cd739d001bca4a8457b11671dce3adae10b840df7196f8365ab4c32328b7
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk080-inverter/sk080-inverter.kicad_pro
+  sha256: d3ca2c28e8d0a72bdde0b46c11626ab04c7552a1ec07d44d90288ffca2fb144f
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

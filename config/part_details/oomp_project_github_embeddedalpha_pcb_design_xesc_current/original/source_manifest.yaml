@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/embeddedalpha/PCB-Design.git
+upstream_commit: a6170a87b2f39b09be0f116fe120563eab830cb1
+upstream_ref: a6170a87b2f39b09be0f116fe120563eab830cb1
+upstream_design: XESC v1/XESC
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/embeddedalpha/PCB-Design/a6170a87b2f39b09be0f116fe120563eab830cb1/XESC%20v1/XESC.kicad_pcb
+  sha256: 21ac84b632398708ccedebd8bd340b00843920a468fd7b04cf6f7811678c78d9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/embeddedalpha/PCB-Design/a6170a87b2f39b09be0f116fe120563eab830cb1/XESC%20v1/XESC.sch
+  sha256: c6b842bbae62ef5af7c3d8a1b300c0330cde69e2601e2bd8bf518f74cb308e6b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/embeddedalpha/PCB-Design/a6170a87b2f39b09be0f116fe120563eab830cb1/XESC%20v1/XESC.pro
+  sha256: 8378f8b44893934090d97f7af73d9454f41531a4c02ae426ed83e709a451a3d3
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/embeddedalpha/PCB-Design/a6170a87b2f39b09be0f116fe120563eab830cb1/XESC%20v1/XESC-cache.lib
+  sha256: a5c507cbeb467936e443b48251dbc2c70892a5b1deb443c379894c965dcd075f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/embeddedalpha/PCB-Design/a6170a87b2f39b09be0f116fe120563eab830cb1/LICENSE
+  sha256: f8fb9da126c8f43de782fe76923a662e6ccc8970ce45dc89640dabbac63e3514
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/embeddedalpha/PCB-Design/a6170a87b2f39b09be0f116fe120563eab830cb1/README.md
+  sha256: 024d981a2699485081f50c8fb7665c383984b8d10535acffa65e35cf13323033
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/embeddedalpha/PCB-Design/a6170a87b2f39b09be0f116fe120563eab830cb1/XESC%20v1/README.md
+  sha256: b640b8de0e71912c528c0b4306f980b306fe8a92b297f13eb11c822afe55c1b0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

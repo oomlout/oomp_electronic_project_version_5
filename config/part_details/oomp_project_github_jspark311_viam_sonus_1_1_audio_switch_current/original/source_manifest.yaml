@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/jspark311/ViamSonus-1.1.git
+upstream_commit: 3a10547bb1128c4612421b664291ffc5cb3532b8
+upstream_ref: 3a10547bb1128c4612421b664291ffc5cb3532b8
+upstream_design: KiCAD/AudioSwitch
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jspark311/ViamSonus-1.1/3a10547bb1128c4612421b664291ffc5cb3532b8/KiCAD/AudioSwitch.kicad_pcb
+  sha256: 7a56d68b8835819ee3ab1ae1c97b6de6fb6355af2eabf9dbe9bbf694e4b9d503
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jspark311/ViamSonus-1.1/3a10547bb1128c4612421b664291ffc5cb3532b8/KiCAD/AudioSwitch.sch
+  sha256: 632c6b352d9f8eceed3da6959fa84ba08bb2c2bb812d2480779702c2d18f85f7
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jspark311/ViamSonus-1.1/3a10547bb1128c4612421b664291ffc5cb3532b8/KiCAD/AudioSwitch.pro
+  sha256: 17b0a4b5ad7668f7db1b32280c8c32d188d11fdac44a4cccda455238de52f4e6
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jspark311/ViamSonus-1.1/3a10547bb1128c4612421b664291ffc5cb3532b8/KiCAD/AudioSwitch-cache.lib
+  sha256: 1bb2003bdf68a36d740aaa0ee9c620df2604f3c0a061694d5aa0d5f07b5f7dae
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/jspark311/ViamSonus-1.1/3a10547bb1128c4612421b664291ffc5cb3532b8/LICENSE
+  sha256: a45d0bb572ed792ed34627a72621834b3ba92aab6e2cc4e04301dee7a728d753
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jspark311/ViamSonus-1.1/3a10547bb1128c4612421b664291ffc5cb3532b8/README.md
+  sha256: 16e308832aca57d5da5c6401a91d0bdd789cb1c3e7ff1afe07452ac22bf0ef2a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,60 @@
+title: FW2-01-FlashingLED
+family: lighting
+pattern:
+- board_pattern
+- lighting
+note: Two cross-coupled BC548 branches drive a pair of LEDs.
+check: C1 and C2 have different values. No flash period or duty cycle has been measured.
+nodes:
+- - connector/power
+  - Power contacts
+  - - JP1
+    - JP2
+  - The two contacts carry the positive and negative supply nodes.
+- - indicator/led
+  - First flasher branch
+  - - Q1
+    - R1
+    - LED1
+    - R3
+    - C1
+  - Q1 switches the first LED. C1 couples the collector to the second branch.
+- - indicator/led
+  - Second flasher branch
+  - - Q2
+    - R4
+    - LED2
+    - R2
+    - C2
+  - Q2 switches the second LED. C2 couples the collector to the first branch.
+edges:
+- - 0
+  - 1
+  - Power
+  - N$2
+  - N$9
+- - 0
+  - 2
+  - Power
+  - N$2
+  - N$9
+- - 1
+  - 2
+  - Feedback
+  - N$7
+  - N$8
+nested:
+  B2:
+  - module: indicator
+    label: First LED
+    refs:
+    - R1
+    - LED1
+    note: The LED has a 330 Ω series resistor.
+  B3:
+  - module: indicator
+    label: Second LED
+    refs:
+    - R4
+    - LED2
+    note: The LED has a 330 Ω series resistor.

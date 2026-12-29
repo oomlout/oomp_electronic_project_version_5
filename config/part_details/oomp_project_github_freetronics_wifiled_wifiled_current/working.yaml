@@ -1,0 +1,452 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: freetronics
+taxonomy_5: wifiled
+project_github_user: freetronics
+project_github_repository: WIFILED
+project_github_url: https://github.com/freetronics/WIFILED
+project_git_url: https://github.com/freetronics/WIFILED.git
+project_git_ref: 668e3a61e9579c4d2faae2474c0b85cb6158d3b2
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: WIFILED
+project_file_path: WIFILED
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: wifiled
+taxonomy_7: current
+project_board: wifiled
+project_board_name: WIFILED
+project_board_url: https://github.com/freetronics/WIFILED/blob/668e3a61e9579c4d2faae2474c0b85cb6158d3b2/WIFILED.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-README.md
+  - upstream/2-Changes.txt
+  - upstream/3-Contrib.txt
+  - upstream/4-License_TAPR.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 62e1dbd288b9
+  linked_cad: true
+  batch: 24
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c6f8952a4e7c9d5a74a9e259dc8c45570bde21a9b54d7fb2370d30c256e3c266
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f32e5fb2d8b5773f8111d36bd8acb7c8b48f15d58e8731f010aa065f0f182ae9
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R5
+    value: 1K
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: SW1
+    value: RESET
+    footprint: working-import-fps:TACTILE_SWITCH_SMD_2PIN_TINY
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 22K
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22000_ohm
+    candidate: null
+  - reference: SW2
+    value: REFLASH
+    footprint: working-import-fps:TACTILE_SWITCH_SMD_2PIN_TINY
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1K
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: LED1
+    value: BLUE
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_blue
+    candidate: null
+  - reference: J2
+    value: FTDI
+    footprint: working-import-fps:1X06
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: J9
+    value: ESP01
+    footprint: working-import-fps:ESP01
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: 2N7002 SOT-323
+    footprint: working-import-fps:SOT32-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 22K
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22000_ohm
+    candidate: null
+  status: ready
+  width: 39.0
+  height: 27.0
+  thickness: 1.6
+  origin:
+  - 190.4945
+  - 135.0011
+  outline:
+  - - - 0.0
+      - 3.0
+    - - 0.0
+      - 24.0
+  - - - 0.0
+      - 3.0
+    - - 0.0102
+      - 2.7523
+    - - 0.0409
+      - 2.5062
+    - - 0.0918
+      - 2.2635
+    - - 0.1625
+      - 2.0259
+    - - 0.2527
+      - 1.7949
+    - - 0.3616
+      - 1.5722
+    - - 0.4885
+      - 1.3592
+    - - 0.6326
+      - 1.1574
+    - - 0.7928
+      - 0.9682
+    - - 0.9682
+      - 0.7928
+    - - 1.1574
+      - 0.6326
+    - - 1.3592
+      - 0.4885
+    - - 1.5722
+      - 0.3616
+    - - 1.7949
+      - 0.2527
+    - - 2.0259
+      - 0.1625
+    - - 2.2635
+      - 0.0918
+    - - 2.5062
+      - 0.0409
+    - - 2.7523
+      - 0.0102
+    - - 3.0
+      - 0.0
+  - - - 3.0
+      - 27.0
+    - - 2.7523
+      - 26.9898
+    - - 2.5062
+      - 26.9591
+    - - 2.2635
+      - 26.9082
+    - - 2.0259
+      - 26.8375
+    - - 1.7949
+      - 26.7473
+    - - 1.5722
+      - 26.6384
+    - - 1.3592
+      - 26.5115
+    - - 1.1574
+      - 26.3674
+    - - 0.9682
+      - 26.2072
+    - - 0.7928
+      - 26.0318
+    - - 0.6326
+      - 25.8426
+    - - 0.4885
+      - 25.6408
+    - - 0.3616
+      - 25.4278
+    - - 0.2527
+      - 25.2051
+    - - 0.1625
+      - 24.9741
+    - - 0.0918
+      - 24.7365
+    - - 0.0409
+      - 24.4938
+    - - 0.0102
+      - 24.2477
+    - - 0.0
+      - 24.0
+  - - - 3.0
+      - 27.0
+    - - 36.0
+      - 27.0
+  - - - 36.0
+      - 0.0
+    - - 3.0
+      - 0.0
+  - - - 36.0
+      - 0.0
+    - - 36.2477
+      - 0.0102
+    - - 36.4938
+      - 0.0409
+    - - 36.7365
+      - 0.0918
+    - - 36.9741
+      - 0.1625
+    - - 37.2051
+      - 0.2527
+    - - 37.4278
+      - 0.3616
+    - - 37.6408
+      - 0.4885
+    - - 37.8426
+      - 0.6326
+    - - 38.0318
+      - 0.7928
+    - - 38.2072
+      - 0.9682
+    - - 38.3674
+      - 1.1574
+    - - 38.5115
+      - 1.3592
+    - - 38.6384
+      - 1.5722
+    - - 38.7473
+      - 1.7949
+    - - 38.8375
+      - 2.0259
+    - - 38.9082
+      - 2.2635
+    - - 38.9591
+      - 2.5062
+    - - 38.9898
+      - 2.7523
+    - - 39.0
+      - 3.0
+  - - - 39.0
+      - 24.0
+    - - 38.9898
+      - 24.2477
+    - - 38.9591
+      - 24.4938
+    - - 38.9082
+      - 24.7365
+    - - 38.8375
+      - 24.9741
+    - - 38.7473
+      - 25.2051
+    - - 38.6384
+      - 25.4278
+    - - 38.5115
+      - 25.6408
+    - - 38.3674
+      - 25.8426
+    - - 38.2072
+      - 26.0318
+    - - 38.0318
+      - 26.2072
+    - - 37.8426
+      - 26.3674
+    - - 37.6408
+      - 26.5115
+    - - 37.4278
+      - 26.6384
+    - - 37.2051
+      - 26.7473
+    - - 36.9741
+      - 26.8375
+    - - 36.7365
+      - 26.9082
+    - - 36.4938
+      - 26.9591
+    - - 36.2477
+      - 26.9898
+    - - 36.0
+      - 27.0
+  - - - 39.0
+      - 24.0
+    - - 39.0
+      - 3.0
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 24.46
+  - reference: JP1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 24.46
+  - reference: J2
+    pin: '1'
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: front
+    x: 20.56
+    y: 24.46
+  - reference: J2
+    pin: '2'
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 23.1
+    y: 24.46
+  - reference: J2
+    pin: '3'
+    name: A2
+    net: A2
+    description: PCB net, function unverified
+    side: front
+    x: 25.64
+    y: 24.46
+  - reference: J2
+    pin: '4'
+    name: A3
+    net: A3
+    description: PCB net, function unverified
+    side: front
+    x: 28.18
+    y: 24.46
+  - reference: J2
+    pin: '5'
+    name: A4
+    net: A4
+    description: PCB net, function unverified
+    side: front
+    x: 30.72
+    y: 24.46
+  - reference: J2
+    pin: '6'
+    name: A5
+    net: A5
+    description: PCB net, function unverified
+    side: front
+    x: 33.26
+    y: 24.46
+  - reference: J9
+    pin: '1'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 22.68
+    y: 19.98
+  - reference: J9
+    pin: '2'
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 25.22
+    y: 19.98
+  - reference: J9
+    pin: '3'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 27.76
+    y: 19.98
+  - reference: J9
+    pin: '4'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 30.3
+    y: 19.98
+  - reference: J9
+    pin: '5'
+    name: N$45
+    net: N$45
+    description: PCB net, function unverified
+    side: front
+    x: 30.3
+    y: 17.44
+  - reference: J9
+    pin: '6'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 27.76
+    y: 17.44
+  - reference: J9
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.22
+    y: 17.44
+  - reference: J9
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.68
+    y: 17.44
+# END generated CAD

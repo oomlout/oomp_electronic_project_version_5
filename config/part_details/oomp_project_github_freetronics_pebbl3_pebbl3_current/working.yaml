@@ -1,0 +1,791 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: freetronics
+taxonomy_5: pebbl3
+project_github_user: freetronics
+project_github_repository: PEBBL3
+project_github_url: https://github.com/freetronics/PEBBL3
+project_git_url: https://github.com/freetronics/PEBBL3.git
+project_git_ref: 4b1b677861d32fc5099f2099243c0482623458f0
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: PEBBL3
+project_file_path: PEBBL3
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: pebbl3
+taxonomy_7: current
+project_board: pebbl3
+project_board_name: PEBBL3
+project_board_url: https://github.com/freetronics/PEBBL3/blob/4b1b677861d32fc5099f2099243c0482623458f0/PEBBL3.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-README.md
+  - upstream/2-Changes.txt
+  - upstream/3-Contrib.txt
+  - upstream/4-License_TAPR.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 5d58cba8e658
+  linked_cad: true
+  batch: 23
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ddeb3766ec90d52236aec26184fe4c23639707a75158cb1636046c07a3fc3d0d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c8b1accad563298f249c201b857a6631e1a0523a1ffa50bd0368bcf8884f8b16
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R9
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C3
+    value: 10uF 6.3V A TANT
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: ORANGE
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: R4
+    value: 10K 0603
+    footprint: working-import-fps:0603_1
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: S5
+    value: MOMENTARY-SWITCH-SPST-SMD-5.2MM
+    footprint: working-import-fps:TACTILE_SWITCH_SMD_5.2MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: MPU-9250
+    footprint: working-import-fps:QFN24_PAD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: S4
+    value: MOMENTARY-SWITCH-SPST-SMD-5.2MM
+    footprint: working-import-fps:TACTILE_SWITCH_SMD_5.2MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$2
+    value: AP2112KSOT25
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC2
+    value: LTC4054
+    footprint: working-import-fps:SOT23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED10
+    value: BLUE
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_blue
+    candidate: null
+  - reference: S3
+    value: MOMENTARY-SWITCH-SPST-SMD-5.2MM
+    footprint: working-import-fps:TACTILE_SWITCH_SMD_5.2MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 1K 0603
+    footprint: working-import-fps:0603_1
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R1
+    value: 22K
+    footprint: working-import-fps:0603_1
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22000_ohm
+    candidate: null
+  - reference: R8
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U$3
+    value: CP2104
+    footprint: working-import-fps:QFN-24
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 4K7
+    footprint: working-import-fps:0603_1
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: C1
+    value: 10uF 6.3V A TANT
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1uF 0603
+    footprint: working-import-fps:0603_1
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R5
+    value: 4K7
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: S6
+    value: MOMENTARY-SWITCH-SPST-SMD-5.2MM
+    footprint: working-import-fps:TACTILE_SWITCH_SMD_5.2MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 22K
+    footprint: working-import-fps:0603_1
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_22000_ohm
+    candidate: null
+  - reference: S1
+    value: RESET
+    footprint: working-import-fps:TACT-VERT-1TAB
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: ESPWROOM32
+    footprint: working-import-fps:ESPWROOM32
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$6
+    value: M06X2RA
+    footprint: working-import-fps:2X6-SHROUDED-RA
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$1
+    value: USB-C
+    footprint: working-import-fps:USB-C-U52A
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: S7
+    value: 2P-JST-PTH
+    footprint: working-import-fps:JST-2MM-TH-RA
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 44.0
+  height: 44.0
+  thickness: 1.6
+  origin:
+  - 187.9945
+  - 126.5011
+  outline:
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 43.0
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 1.0
+    - - 0.0034
+      - 0.9174
+    - - 0.0136
+      - 0.8354
+    - - 0.0306
+      - 0.7545
+    - - 0.0542
+      - 0.6753
+    - - 0.0842
+      - 0.5983
+    - - 0.1205
+      - 0.5241
+    - - 0.1628
+      - 0.4531
+    - - 0.2109
+      - 0.3858
+    - - 0.2643
+      - 0.3227
+    - - 0.3227
+      - 0.2643
+    - - 0.3858
+      - 0.2109
+    - - 0.4531
+      - 0.1628
+    - - 0.5241
+      - 0.1205
+    - - 0.5983
+      - 0.0842
+    - - 0.6753
+      - 0.0542
+    - - 0.7545
+      - 0.0306
+    - - 0.8354
+      - 0.0136
+    - - 0.9174
+      - 0.0034
+    - - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  - - - 1.0
+      - 44.0
+    - - 1.0
+      - 44.0
+    - - 0.9174
+      - 43.9966
+    - - 0.8354
+      - 43.9864
+    - - 0.7545
+      - 43.9694
+    - - 0.6753
+      - 43.9458
+    - - 0.5983
+      - 43.9158
+    - - 0.5241
+      - 43.8795
+    - - 0.4531
+      - 43.8372
+    - - 0.3858
+      - 43.7891
+    - - 0.3227
+      - 43.7357
+    - - 0.2643
+      - 43.6773
+    - - 0.2109
+      - 43.6142
+    - - 0.1628
+      - 43.5469
+    - - 0.1205
+      - 43.4759
+    - - 0.0842
+      - 43.4017
+    - - 0.0542
+      - 43.3247
+    - - 0.0306
+      - 43.2455
+    - - 0.0136
+      - 43.1646
+    - - 0.0034
+      - 43.0826
+    - - 0.0
+      - 43.0
+    - - 0.0
+      - 43.0
+  - - - 1.0
+      - 44.0
+    - - 43.0
+      - 44.0
+  - - - 43.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  - - - 43.0
+      - 0.0
+    - - 43.0
+      - 0.0
+    - - 43.0826
+      - 0.0034
+    - - 43.1646
+      - 0.0136
+    - - 43.2455
+      - 0.0306
+    - - 43.3247
+      - 0.0542
+    - - 43.4017
+      - 0.0842
+    - - 43.4759
+      - 0.1205
+    - - 43.5469
+      - 0.1628
+    - - 43.6142
+      - 0.2109
+    - - 43.6773
+      - 0.2643
+    - - 43.7357
+      - 0.3227
+    - - 43.7891
+      - 0.3858
+    - - 43.8372
+      - 0.4531
+    - - 43.8795
+      - 0.5241
+    - - 43.9158
+      - 0.5983
+    - - 43.9458
+      - 0.6753
+    - - 43.9694
+      - 0.7545
+    - - 43.9864
+      - 0.8354
+    - - 43.9966
+      - 0.9174
+    - - 44.0
+      - 1.0
+    - - 44.0
+      - 1.0
+  - - - 44.0
+      - 43.0
+    - - 44.0
+      - 43.0
+    - - 43.9966
+      - 43.0826
+    - - 43.9864
+      - 43.1646
+    - - 43.9694
+      - 43.2455
+    - - 43.9458
+      - 43.3247
+    - - 43.9158
+      - 43.4017
+    - - 43.8795
+      - 43.4759
+    - - 43.8372
+      - 43.5469
+    - - 43.7891
+      - 43.6142
+    - - 43.7357
+      - 43.6773
+    - - 43.6773
+      - 43.7357
+    - - 43.6142
+      - 43.7891
+    - - 43.5469
+      - 43.8372
+    - - 43.4759
+      - 43.8795
+    - - 43.4017
+      - 43.9158
+    - - 43.3247
+      - 43.9458
+    - - 43.2455
+      - 43.9694
+    - - 43.1646
+      - 43.9864
+    - - 43.0826
+      - 43.9966
+    - - 43.0
+      - 44.0
+    - - 43.0
+      - 44.0
+  - - - 44.0
+      - 43.0
+    - - 44.0
+      - 1.0
+  holes:
+  - reference: U$1
+    role: locating
+    x: 18.4
+    y: 7.5
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: U$1
+    role: locating
+    x: 25.75
+    y: 7.5
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: GPIO21_SDA
+    net: GPIO21_SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.0
+    y: 16.0
+  - reference: JP2
+    pin: '2'
+    name: GPIO22_SCL
+    net: GPIO22_SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.0
+    y: 13.46
+  - reference: JP2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.0
+    y: 10.92
+  - reference: JP2
+    pin: '4'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.0
+    y: 8.38
+  - reference: U$1
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 19.25
+    y: 8.06
+  - reference: U$1
+    pin: A2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 19.75
+    y: 8.06
+  - reference: U$1
+    pin: A3
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 20.25
+    y: 8.06
+  - reference: U$1
+    pin: A4
+    name: V+
+    net: V+
+    description: PCB net, function unverified
+    side: back
+    x: 20.75
+    y: 8.06
+  - reference: U$1
+    pin: A5
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 21.25
+    y: 8.06
+  - reference: U$1
+    pin: A6
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 21.75
+    y: 8.06
+  - reference: U$1
+    pin: A7
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 22.25
+    y: 8.06
+  - reference: U$1
+    pin: A8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 22.75
+    y: 8.06
+  - reference: U$1
+    pin: A9
+    name: V+
+    net: V+
+    description: PCB net, function unverified
+    side: back
+    x: 23.25
+    y: 8.06
+  - reference: U$1
+    pin: A10
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 23.75
+    y: 8.06
+  - reference: U$1
+    pin: A11
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 24.25
+    y: 8.06
+  - reference: U$1
+    pin: A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 24.75
+    y: 8.06
+  - reference: U$1
+    pin: B1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 24.8
+    y: 6.85
+  - reference: U$1
+    pin: B2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 24.4
+    y: 6.15
+  - reference: U$1
+    pin: B3
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 23.6
+    y: 6.15
+  - reference: U$1
+    pin: B4
+    name: V+
+    net: V+
+    description: PCB net, function unverified
+    side: back
+    x: 23.2
+    y: 6.85
+  - reference: U$1
+    pin: B5
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 22.8
+    y: 6.15
+  - reference: U$1
+    pin: B6
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 22.4
+    y: 6.85
+  - reference: U$1
+    pin: B7
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 21.6
+    y: 6.85
+  - reference: U$1
+    pin: B8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 21.2
+    y: 6.15
+  - reference: U$1
+    pin: B9
+    name: V+
+    net: V+
+    description: PCB net, function unverified
+    side: back
+    x: 20.8
+    y: 6.85
+  - reference: U$1
+    pin: B10
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 20.4
+    y: 6.15
+  - reference: U$1
+    pin: B11
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 19.6
+    y: 6.15
+  - reference: U$1
+    pin: B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 19.2
+    y: 6.85
+  - reference: U$1
+    pin: CASE1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 18.63
+    y: 9.05
+  - reference: U$1
+    pin: CASE2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 20.75
+    y: 9.05
+  - reference: U$1
+    pin: CASE3
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 23.25
+    y: 9.05
+  - reference: U$1
+    pin: CASE4
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 25.38
+    y: 9.05
+  - reference: U$1
+    pin: FIX1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.51
+    y: 1.86
+  - reference: U$1
+    pin: FIX2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.87
+    y: 6.15
+  - reference: U$1
+    pin: FIX3
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 26.13
+    y: 6.15
+  - reference: U$1
+    pin: FIX4
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 26.49
+    y: 1.86
+  - reference: S7
+    pin: NEG
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 5.5
+    y: 39.81
+  - reference: S7
+    pin: POS
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: back
+    x: 3.5
+    y: 39.81
+# END generated CAD

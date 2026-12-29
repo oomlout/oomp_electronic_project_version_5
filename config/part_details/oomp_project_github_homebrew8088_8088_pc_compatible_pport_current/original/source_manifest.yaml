@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/homebrew8088/8088-PC-Compatible.git
+upstream_commit: fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2
+upstream_ref: fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2
+upstream_design: Kicad/Other PCBs/PPort/PPort
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/Other%20PCBs/PPort/PPort.kicad_pcb
+  sha256: 7879246ea3654a6630a328c0cc456c598effcb0cdc4899c9be867a42c79046cb
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/Other%20PCBs/PPort/PPort.sch
+  sha256: 55aa455655c950873a46ae0f73ac819efd85bf94197f10889aa7f0f240be9b15
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/Other%20PCBs/PPort/PPort.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/Other%20PCBs/PPort/PPort-cache.lib
+  sha256: 9a527736537897c6e4f8dcbbf84a5c9ae8bf7cdf1ad0e52e42761f7fe1d1dcc0
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/LICENSE
+  sha256: 605e9047a563c5c8396ffb18232aa4304ec56586aee537c45064c6fb425e44ad
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/README.md
+  sha256: e7053188e3dadbcad9df4262f61b5f0c50a7e6318c2da97d8aedbe3b94565add
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

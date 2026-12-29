@@ -1,0 +1,66 @@
+format: kicad
+upstream_repository: https://github.com/google/mozc-devices.git
+upstream_commit: 1e93c1bc9940063c4c4f65b5f211232dd4895f1b
+upstream_ref: 1e93c1bc9940063c4c4f65b5f211232dd4895f1b
+upstream_design: mozc-doublesided/board/sub/sub
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-doublesided/board/sub/sub.kicad_pcb
+  sha256: f9ea54e4ad913a72196c94e557202f5f6ae8976895c96d64dd3e6661c8fcb680
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-doublesided/board/sub/sub.kicad_sch
+  sha256: 333e6e6a5283779961e1be7f4cf5ec3511dba0e492a08663a0f3e56665a1d04d
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-doublesided/board/sub/sub.kicad_pro
+  sha256: f67905cfe8e07f4ba8e0b468b363de1f27392128e5045a087d1657bc22024a66
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-doublesided/board/sub/fp-lib-table
+  sha256: 6479f75ef7e49dfdd35efafdc2c277d958c5fafb48a066ad0332c1ddad82937f
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-doublesided/board/sub/sym-lib-table
+  sha256: 64801b532acc682f61af2d78cc83ca4616d5faf872cffeb956d5d4d9b3e22a03
+- path: shared/mozc-doublesided/board/Library.pretty/CUT.kicad_mod
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-doublesided/board/Library.pretty/CUT.kicad_mod
+  sha256: 6844178ef99db5c25a2712716a6aa1f35061c97551b59b55b1fa27360efbc2f9
+- path: shared/mozc-doublesided/board/Library.pretty/JST_S7B_ZR.kicad_mod
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-doublesided/board/Library.pretty/JST_S7B_ZR.kicad_mod
+  sha256: a495e0840a681853a277e0178652c23a9aedae87eeb7334ab6f467ddbf838f48
+- path: shared/mozc-doublesided/board/Library.pretty/JST_S8B_ZR.kicad_mod
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-doublesided/board/Library.pretty/JST_S8B_ZR.kicad_mod
+  sha256: 6b474aad490021260500f61cb24b1c2dd25f5542a530878d0e2dcc1977f83dda
+- path: shared/mozc-doublesided/board/Library.pretty/Keyswitch.kicad_mod
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-doublesided/board/Library.pretty/Keyswitch.kicad_mod
+  sha256: 5bc7c3968c3df49f7f47e099622dac4b885f6849675ba3b11b0506adc20e445e
+- path: shared/mozc-doublesided/board/Library.pretty/SK6812MINIe (Reverse).kicad_mod
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-doublesided/board/Library.pretty/SK6812MINIe%20%28Reverse%29.kicad_mod
+  sha256: 5bfc3abb16c92773d696c0f1856681e11080eef60b3f3df920d94544b31e11a5
+- path: shared/mozc-doublesided/board/Library.kicad_sym
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-doublesided/board/Library.kicad_sym
+  sha256: fe58f8b519327ce035cfc43d38edf44a5773274abb9d91f8ee58ce6acfffa289
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/LICENSE
+  sha256: 58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/README.md
+  sha256: e39fff435c8e5ccc8435d49c2b0b6e948f185db958483a1670dadd26e9b74a16
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-doublesided/README.md
+  sha256: 24da830c27f03ebae4e93fdba4f5ffaf6959ce5569ae2abb3d2ec9bf2d1fc6d5
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+local_libraries:
+  fp-lib-table:
+    paths:
+      mozc-doublesided/board/Library.pretty/CUT.kicad_mod: shared/mozc-doublesided/board/Library.pretty/CUT.kicad_mod
+      mozc-doublesided/board/Library.pretty/JST_S7B_ZR.kicad_mod: shared/mozc-doublesided/board/Library.pretty/JST_S7B_ZR.kicad_mod
+      mozc-doublesided/board/Library.pretty/JST_S8B_ZR.kicad_mod: shared/mozc-doublesided/board/Library.pretty/JST_S8B_ZR.kicad_mod
+      mozc-doublesided/board/Library.pretty/Keyswitch.kicad_mod: shared/mozc-doublesided/board/Library.pretty/Keyswitch.kicad_mod
+      mozc-doublesided/board/Library.pretty/SK6812MINIe (Reverse).kicad_mod: shared/mozc-doublesided/board/Library.pretty/SK6812MINIe
+        (Reverse).kicad_mod
+    remap:
+      ${KIPRJMOD}/../Library.pretty: ${KIPRJMOD}/Library.pretty
+  sym-lib-table:
+    paths:
+      mozc-doublesided/board/Library.kicad_sym: shared/mozc-doublesided/board/Library.kicad_sym
+    remap:
+      ${KIPRJMOD}/../Library.kicad_sym: ${KIPRJMOD}/Library.kicad_sym

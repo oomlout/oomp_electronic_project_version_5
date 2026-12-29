@@ -1,0 +1,89 @@
+title: PEBBL3
+family: mcu_esp32
+pattern:
+- board_pattern
+- mcu
+- esp32
+note: An ESP32 and expansion header sit alongside separately labelled battery, serial and motion circuits.
+check: Multiple signal groups appear isolated, including the CP2104 data interface and four switches. Verify the
+  design revision before interpreting this as a working circuit.
+nodes:
+- - controller/esp32
+  - ESP-WROOM-32
+  - - IC1
+    - R1
+    - R2
+    - S1
+  - The controller shares five DATA nets and EN with the expansion header.
+- - connector/header/power_data
+  - Expansion and I2C
+  - - U$6
+    - JP2
+  - The expansion connector exposes DATA nets. JP2 brings out GPIO21 and GPIO22.
+- - power_supply/linear_regulator
+  - 3.3 V regulator
+  - - U$2
+    - C1
+    - C3
+    - LED10
+    - R5
+  - The AP2112 connects VCC to 3.3 V and a blue indicator.
+- - power_supply/battery_charger
+  - Battery connection
+  - - IC2
+    - C2
+    - R3
+    - R4
+    - R6
+    - S7
+    - LED1
+  - The LTC4054 battery terminal goes to S7. Its supply has a distinct label from the USB input.
+- - communication/usb_uart
+  - Serial positions
+  - - U$3
+    - U$1
+  - The USB-C and CP2104 positions have no shared USB data nets in this design.
+- - sensor/motion
+  - Motion circuit
+  - - U1
+    - R7
+    - R8
+    - R9
+    - C4
+    - C5
+  - The MPU-9250 has local pull-ups. Its SCL and SDA names do not match the GPIO bus.
+- - input/button
+  - Switch positions
+  - - S3
+    - S4
+    - S5
+    - S6
+  - These four switch positions have no connected signals in the board file.
+edges:
+- - 0
+  - 1
+  - Expansion
+  - DATA1
+  - DATA5
+  - DATA6
+  - DATA7
+  - DATA8
+  - EN
+  - GPIO21_SDA
+  - GPIO22_SCL
+- - 0
+  - 2
+  - Supply
+  - 3.3V
+- - 1
+  - 2
+  - Input
+  - VCC
+nested:
+  B1:
+  - module: reset
+    label: Enable control
+    refs:
+    - S1
+    - R1
+    note: The reset switch pulls EN low.

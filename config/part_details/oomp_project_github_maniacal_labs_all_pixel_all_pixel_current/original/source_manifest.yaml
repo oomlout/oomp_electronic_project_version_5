@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ManiacalLabs/AllPixel.git
+upstream_commit: 20bef16a42ae6cde7445153fe22a3c419e95f3a8
+upstream_ref: 20bef16a42ae6cde7445153fe22a3c419e95f3a8
+upstream_design: PCB/AllPixel/AllPixel
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixel/AllPixel.kicad_pcb
+  sha256: 0988197c36a7d7978e4e0fb564b29311b067b26e8bc7840a20b4cd937b51ddfb
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixel/AllPixel.sch
+  sha256: 20aeb85a15356287d8fe22b5d1d47fc9b81c71fe7c8a50f8c2884ac016b2bd61
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixel/AllPixel.pro
+  sha256: bfcbfcef2436ee6ff82ecfea0974977e0ac1a630d1463ebccaeb4297d0a0c5bf
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixel/AllPixel-cache.lib
+  sha256: 7f1943bbbf157f42b9419716dbfb1a4becc682cb43ba1dbc4c672f27fe8a0848
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/LICENSE
+  sha256: 7ec622437835cd63c069ad6cc5e8cb595848011a2ecb86b33b0150bd20fd5f85
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/README.md
+  sha256: 126aa2513f7e9631e4d53960a290a2ea284a56b33aa5a005c7a509b217f4b0ec
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

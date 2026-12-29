@@ -1,0 +1,84 @@
+title: POEREG
+family: power_converter
+pattern:
+- board_pattern
+- power
+- converter
+note: Proposed from the project description and CAD evidence including AG9912LP. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - indicator/activity
+  - Indicator
+  - - LED1
+    - R1
+  - Series branch, assembly unknown
+- - analog/capacitor
+  - Capacitors · +VDC
+  - - C1
+    - C2
+  - 2 positions share +VDC and GND. Both the sheet and copper agree on the grouping.
+- - configuration/strap
+  - Strap
+  - - SJ1
+  - SJC-NORMAL
+- - connector/header
+  - Header
+  - - J2
+  - M01-PLAIN
+- - connector/header
+  - Header
+  - - J3
+  - M01-PLAIN
+- - connector/header
+  - Header
+  - - J1
+  - PoE Header
+- - unresolved/device
+  - Device
+  - - REG1
+  - AG9912LP
+edges:
+- - 0
+  - 1
+  - +VDC
+  - +VDC
+- - 0
+  - 2
+  - +VDC
+  - +VDC
+- - 0
+  - 5
+  - +VDC
+  - +VDC
+- - 0
+  - 6
+  - +VDC
+  - +VDC
+- - 2
+  - 6
+  - Net-(REG1-ADJ)
+  - Net-(REG1-ADJ)
+- - 5
+  - 6
+  - 2 nets
+  - VIN+
+  - VIN-
+nested:
+  B1:
+  - module: indicator_status
+    label: LED1
+    refs:
+    - LED1
+    note: GND · Net-(LED1-PadA)
+  - module: analog_resistor
+    label: R1
+    refs:
+    - R1
+    note: +VDC · Net-(LED1-PadA)
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 2139f60f1a33
+  pattern_signal: AG9912LP
+  parallel_groups: 1

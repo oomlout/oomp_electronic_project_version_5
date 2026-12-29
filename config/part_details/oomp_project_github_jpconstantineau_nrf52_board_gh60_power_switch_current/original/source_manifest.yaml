@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/jpconstantineau/NRF52-Board.git
+upstream_commit: 9920f663311e9f3d2c9d60dabb2dcbbb2d85e006
+upstream_ref: 9920f663311e9f3d2c9d60dabb2dcbbb2d85e006
+upstream_design: Misc PCBs/MiniSwitch/GH60_Power_Switch
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/Misc%20PCBs/MiniSwitch/GH60_Power_Switch.kicad_pcb
+  sha256: 6f58411709444a94ac90c0468d635433d4ead4c3f4ec526ad9ad6271ea9609c9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/Misc%20PCBs/MiniSwitch/GH60_Power_Switch.sch
+  sha256: 1fc7787c377610931efc4cfd0da049eb51aece9dc9437c1ca79785e01af40f93
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/Misc%20PCBs/MiniSwitch/GH60_Power_Switch.pro
+  sha256: ea51084a3dd721868fa20e11b6578b07aa0cfe991c370570a4dc0d201747637f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/Misc%20PCBs/MiniSwitch/GH60_Power_Switch-cache.lib
+  sha256: 251e9ce4d608ed1030157b140bfd8e609c208ef7e42f95129a047b96d87b9c3d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/LICENSE
+  sha256: 49f4fe5f5c49277f16cc364a941e98af33917166dfc4ded832dc817e78c578fc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/README.md
+  sha256: b1da47b794841e27823e5e135e3dd0b478021a2c76b089dc000e9d12d60f90fe
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

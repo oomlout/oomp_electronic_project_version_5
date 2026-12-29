@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/homebrew8088/8088-PC-Compatible.git
+upstream_commit: fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2
+upstream_ref: fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2
+upstream_design: Kicad/8088 ISA/8088
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/8088%20ISA/8088.kicad_pcb
+  sha256: cec78b9ca50aa9191ee9e53104454cb2dc9f7035dc4e9bb9c0f9ade2be0dfa93
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/8088%20ISA/8088.sch
+  sha256: 93fc476a1a1885c508fba2ea749e700c1fb223ce0a6fff4393222b757da83bfc
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/8088%20ISA/8088.pro
+  sha256: 194f58260a517cb0796b5530b69c3284617f3a6565534c719f961476b2b36d45
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/8088%20ISA/8088-cache.lib
+  sha256: d8fab9e4728400ece77cecf8ddb4e0d3037358b8438c909e7a32c6cde49db4b8
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/8088%20ISA/8088.kicad_pro
+  sha256: 6950399e4e7a3d33e536a7c50d5d07085a9b603a6a8c922dbc65d1d84864dbb4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/LICENSE
+  sha256: 605e9047a563c5c8396ffb18232aa4304ec56586aee537c45064c6fb425e44ad
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/README.md
+  sha256: e7053188e3dadbcad9df4262f61b5f0c50a7e6318c2da97d8aedbe3b94565add
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

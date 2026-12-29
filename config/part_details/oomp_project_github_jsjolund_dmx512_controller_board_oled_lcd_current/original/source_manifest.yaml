@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/jsjolund/dmx512-controller-board.git
+upstream_commit: 8a61f2899efa630af11c8681215176b09c8596c0
+upstream_ref: 8a61f2899efa630af11c8681215176b09c8596c0
+upstream_design: PCB_Designs/OLED_LCD/OLED_LCD
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/OLED_LCD/OLED_LCD.kicad_pcb
+  sha256: 08619eea58e3e6543be9c1b2851fc9ae2061a547279b6a4f821c0782ca0d4be6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/OLED_LCD/OLED_LCD.sch
+  sha256: 17d89e75dbf8c49b569e4a1abf8f64de08cc6d04d77b8b93ac04f23229f63299
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/OLED_LCD/OLED_LCD.pro
+  sha256: 93500cb62acb186597ace99b61f44e583ab31c1aa5f2a3d23c28ff29c248d2d4
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/OLED_LCD/OLED_LCD-cache.lib
+  sha256: 3746218f34232429cc6d6fcd39eebbb55a5d5691ef492601eceb93a59712d7e8
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/README.md
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/README.md
+  sha256: 5b150ae591437dcdbd0b4b5aaaf71ddec8a6564f2308102cc25fbdd80a06b45f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

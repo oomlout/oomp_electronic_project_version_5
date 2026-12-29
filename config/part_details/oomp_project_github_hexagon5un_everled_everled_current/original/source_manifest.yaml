@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/hexagon5un/everled.git
+upstream_commit: 57be3210a89f469c980ae2aedd64f13efe7df5ba
+upstream_ref: 57be3210a89f469c980ae2aedd64f13efe7df5ba
+upstream_design: hardware/everled
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/hexagon5un/everled/57be3210a89f469c980ae2aedd64f13efe7df5ba/hardware/everled.kicad_pcb
+  sha256: bf94616fa303bca0c105707cb56638fe325da8edbe91189e4775c140fff920db
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/hexagon5un/everled/57be3210a89f469c980ae2aedd64f13efe7df5ba/hardware/everled.sch
+  sha256: 95a58c1d62fb3eb9466c14f9513a0fb2ba90a5d30c4282d874057623e14d8e2b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/hexagon5un/everled/57be3210a89f469c980ae2aedd64f13efe7df5ba/hardware/everled.pro
+  sha256: c68b074ab88d50968aecc6509a6765a7b44ef9f11c1e7169040496de98b3f705
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/hexagon5un/everled/57be3210a89f469c980ae2aedd64f13efe7df5ba/hardware/everled-cache.lib
+  sha256: 77617bf44281713a13aebad9920be3efa5ffbd81efd23336277a35801999df68
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/hexagon5un/everled/57be3210a89f469c980ae2aedd64f13efe7df5ba/README.md
+  sha256: 233c147f7bc16a10d7c924dd2532708f64cf37f12caf35125b8a411d96f485fd
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

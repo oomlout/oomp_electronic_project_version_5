@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: ESP32/ESP-12E-01/ESP-12E-01
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP-12E-01/ESP-12E-01.kicad_pcb
+  sha256: dd52b4e7eead8afb16938703292eedaabeff10e89394bca82c2f4dd46e5c99c0
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP-12E-01/ESP-12E-01.sch
+  sha256: 985af43dc4ac8d3d7c9f96554765a8ff6bf04806959bb6ab96343df40fcbed5a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP-12E-01/ESP-12E-01.pro
+  sha256: a43810c34986de9be3cd68783ed5980d4c19fc27b19438b793bc2687765716df
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP-12E-01/ESP-12E-01-cache.lib
+  sha256: cbde238f057c6b1d3efc7ea656df8444ba003596080bfc40e77f4d970759a061
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

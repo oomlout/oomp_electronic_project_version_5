@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Maniak003/Anemometer.git
+upstream_commit: 8c6dc34025e3f2bb922e1c81627d1ef7acd59908
+upstream_ref: 8c6dc34025e3f2bb922e1c81627d1ef7acd59908
+upstream_design: kicad/LightSensor/LightSensor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Maniak003/Anemometer/8c6dc34025e3f2bb922e1c81627d1ef7acd59908/kicad/LightSensor/LightSensor.kicad_pcb
+  sha256: b72c650512d5c7eadf13c7420c185b16fd827a0b74955271c4bd8c9c3eabf214
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Maniak003/Anemometer/8c6dc34025e3f2bb922e1c81627d1ef7acd59908/kicad/LightSensor/LightSensor.sch
+  sha256: 533d821ab878ab46d3083f381580be50c5abfbca4f778a2e15087021485b1fec
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Maniak003/Anemometer/8c6dc34025e3f2bb922e1c81627d1ef7acd59908/kicad/LightSensor/LightSensor.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Maniak003/Anemometer/8c6dc34025e3f2bb922e1c81627d1ef7acd59908/kicad/LightSensor/LightSensor-cache.lib
+  sha256: 3428f8e35768276d4b20da2416865d0ee13320ba11f4312ef0aed8da56397a2f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/Maniak003/Anemometer/8c6dc34025e3f2bb922e1c81627d1ef7acd59908/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Maniak003/Anemometer/8c6dc34025e3f2bb922e1c81627d1ef7acd59908/README.md
+  sha256: 27442d9f4f81be691e963b54a1d81519dadec35e09267cc8aaeb7c1fb22fc352
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

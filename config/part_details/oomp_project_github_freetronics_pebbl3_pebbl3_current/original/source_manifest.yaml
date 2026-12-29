@@ -1,0 +1,26 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/PEBBL3.git
+upstream_commit: 4b1b677861d32fc5099f2099243c0482623458f0
+upstream_ref: 4b1b677861d32fc5099f2099243c0482623458f0
+upstream_design: PEBBL3
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/PEBBL3/4b1b677861d32fc5099f2099243c0482623458f0/PEBBL3.brd
+  sha256: a9be40ce753916cee9c362e0883e9bfa4d2ffbfb1bb503d4287ec70e2af6a2dd
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/PEBBL3/4b1b677861d32fc5099f2099243c0482623458f0/PEBBL3.sch
+  sha256: fba4300627ff6a5d555364b1da347c0e53f533534086ec062a32cc042f632992
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/PEBBL3/4b1b677861d32fc5099f2099243c0482623458f0/README.md
+  sha256: a057a13d8d943a5aaa3a7eb85412d1bc407b538c42d7995b55d59de9881f650b
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/PEBBL3/4b1b677861d32fc5099f2099243c0482623458f0/license/Changes.txt
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/3-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/PEBBL3/4b1b677861d32fc5099f2099243c0482623458f0/license/Contrib.txt
+  sha256: d62a9c2933d0709da549b295d844447608a6fed2b4b964aff0c5b89564f7503d
+- path: upstream/4-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/PEBBL3/4b1b677861d32fc5099f2099243c0482623458f0/license/License_TAPR.txt
+  sha256: fb4f4bbe0c9027d8a04f889f1de9af79915d4ccb31423e2bf4414d97e03ce539
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

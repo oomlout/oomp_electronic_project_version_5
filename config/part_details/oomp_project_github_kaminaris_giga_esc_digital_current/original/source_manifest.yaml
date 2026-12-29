@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/kaminaris/GigaESC.git
+upstream_commit: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_ref: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_design: PowerBoard/DIGITAL/DIGITAL
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerBoard/DIGITAL/DIGITAL.kicad_pcb
+  sha256: b595b4c7d9391a573b422339d7485d0dcdc71c28db20f9cfbc8aa4299afd3537
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerBoard/DIGITAL/DIGITAL.kicad_sch
+  sha256: 8f447225d772ddc6b628bbf92840e62e4337b06d4e46e2f2f41645c10867c349
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerBoard/DIGITAL/DIGITAL.kicad_pro
+  sha256: f8acc741772f4d8c8695afae0ef65c65c3a6cbac1923e8cd267b4872039b8649
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerBoard/DIGITAL/fp-lib-table
+  sha256: 6dcf1a0d2547322cfcd1d57e413925de8d93d916eb6fc7074c64d1305d6f3a58
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerBoard/DIGITAL/sym-lib-table
+  sha256: b798360fb6e9390c0d97b75c2f5dba62e9aefe32fee8afb57dd2c46b5952a050
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LICENSE.txt
+  sha256: 1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerBoard/DIGITAL/README.md
+  sha256: 42a0a303653adfae265452432c02c06b10d827b03be235c769e8edc88da8c490
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/README.md
+  sha256: 6e6f3305022640a2003b3cad1378af89cb28a831b20954e8bbec4f44e8226983
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PowerBoard/DIGITAL/fp-lib-table
+  - PowerBoard/DIGITAL/sym-lib-table
+  footprints: 55
+  symbols: 95
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

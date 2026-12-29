@@ -1,0 +1,129 @@
+title: BEESP12
+family: radio_wifi
+pattern:
+- board_pattern
+- radio
+- wifi
+note: Proposed from the project description and CAD evidence including ESP12. Preliminary roles from component identifiers,
+  pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - analog/capacitor
+  - Capacitor
+  - - C1
+  - 100nF
+- - analog/rail_bias
+  - Rail bias
+  - - R1
+  - 22K
+- - analog/rail_bias
+  - Rail bias
+  - - R3
+  - 22K
+- - analog/rail_bias
+  - Rail bias
+  - - R4
+  - 22K
+- - analog/rail_bias
+  - Rail bias
+  - - R5
+  - 22K
+- - analog/rail_bias
+  - Rail bias
+  - - R2
+  - 22k
+- - communication/radio
+  - Radio
+  - - XB1
+  - XBEE-PRO
+- - configuration/strap
+  - Strap
+  - - SJ2
+  - RESET LINK
+- - input/switch
+  - Switch
+  - - S2
+  - PROGRAM
+- - programming/reset
+  - Reset
+  - - S1
+  - RESET
+- - unresolved/device
+  - Device
+  - - IC1
+  - ESP12
+edges:
+- - 6
+  - 10
+  - 9 nets
+  - ADC
+  - GPIO12
+  - GPIO13
+  - GPIO14
+  - GPIO16
+  - GPIO4
+  - GPIO5
+  - RXD
+  - TXD
+- - 3
+  - 6
+  - CH_PD
+  - CH_PD
+- - 3
+  - 10
+  - CH_PD
+  - CH_PD
+- - 5
+  - 6
+  - GPIO0
+  - GPIO0
+- - 5
+  - 8
+  - GPIO0
+  - GPIO0
+- - 5
+  - 10
+  - GPIO0
+  - GPIO0
+- - 2
+  - 6
+  - GPIO15
+  - GPIO15
+- - 2
+  - 10
+  - GPIO15
+  - GPIO15
+- - 4
+  - 6
+  - GPIO2
+  - GPIO2
+- - 4
+  - 10
+  - GPIO2
+  - GPIO2
+- - 0
+  - 1
+  - Net-(IC1-~{RST})
+  - Net-(IC1-~{RST})
+- - 0
+  - 7
+  - Net-(IC1-~{RST})
+  - Net-(IC1-~{RST})
+- - 0
+  - 9
+  - Net-(IC1-~{RST})
+  - Net-(IC1-~{RST})
+- - 0
+  - 10
+  - Net-(IC1-~{RST})
+  - Net-(IC1-~{RST})
+- - 6
+  - 7
+  - RESET
+  - RESET
+nested: {}
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 5ae7ee41df60
+  pattern_signal: ESP12

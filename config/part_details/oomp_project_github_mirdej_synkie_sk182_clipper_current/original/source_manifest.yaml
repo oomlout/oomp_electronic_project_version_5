@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/sk182-clipper/sk182-clipper
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk182-clipper/sk182-clipper.kicad_pcb
+  sha256: 0d8e0fc68fac4b05293d5fe11e5920e26b6f0daf72ceaef8f87b3c8eb6b1f917
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk182-clipper/sk182-clipper.sch
+  sha256: 83ec01d2399f8550c7d8628a86073393e6c4dc422e483fcebe4a7f428e96f98d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk182-clipper/sk182-clipper.pro
+  sha256: 5c554e8797d73cb6932cf0d96f2255ffebf6d8c3046ed6743e7a710bfb58a327
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk182-clipper/sk182-clipper-cache.lib
+  sha256: 20fdd82093f058a9fc2760d9ce7e4acd46ba9659fc3013b62022d4d40ee71ee7
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/llegoff/MySensorsPiGw.git
+upstream_commit: d9b4ca7665d6f26fa2afadd7f69cefda914f85eb
+upstream_ref: d9b4ca7665d6f26fa2afadd7f69cefda914f85eb
+upstream_design: KICAD/MySensorsPiGw
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/llegoff/MySensorsPiGw/d9b4ca7665d6f26fa2afadd7f69cefda914f85eb/KICAD/MySensorsPiGw.kicad_pcb
+  sha256: e89b14a746d1fa2a466b7ce4a88c1eb3d0bcb701aab022f23fa7a2478f8a2202
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/llegoff/MySensorsPiGw/d9b4ca7665d6f26fa2afadd7f69cefda914f85eb/KICAD/MySensorsPiGw.sch
+  sha256: 8b409bbef1f6914a5ea40d51614ba7447b266de56b731b086e3d9e6e7cfbca87
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/llegoff/MySensorsPiGw/d9b4ca7665d6f26fa2afadd7f69cefda914f85eb/KICAD/MySensorsPiGw.pro
+  sha256: 7e60ef56cb4a07cf729d90fa1f5ac4676c823c84abbf79ab893029e872fb666b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/llegoff/MySensorsPiGw/d9b4ca7665d6f26fa2afadd7f69cefda914f85eb/KICAD/MySensorsPiGw-cache.lib
+  sha256: 947b11a8121a0c11d1e8ec839ccfdec10a59cc7f1da1eb0e9441dc4eb02f7a3b
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/llegoff/MySensorsPiGw/d9b4ca7665d6f26fa2afadd7f69cefda914f85eb/LICENSE.txt
+  sha256: 20a86d809d09380060823a9a77d2fb40fd0061cc205fa2949abcfb50ae23c4fd
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/llegoff/MySensorsPiGw/d9b4ca7665d6f26fa2afadd7f69cefda914f85eb/README.md
+  sha256: e1ec5864cfe55bee33bc98b53dfcad6dc2fa8f422951499b75ec25affb0f0a0e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

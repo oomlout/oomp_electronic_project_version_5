@@ -1,0 +1,26 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/ESP12SH.git
+upstream_commit: 1fce5c373616957d8fa19c5674017dc3e2a9ba2c
+upstream_ref: 1fce5c373616957d8fa19c5674017dc3e2a9ba2c
+upstream_design: ESP12SH
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/ESP12SH/1fce5c373616957d8fa19c5674017dc3e2a9ba2c/ESP12SH.brd
+  sha256: b0eb0feb49c8c8f0f67d397a9d9168339750cde8f02f0f4c27ef89b168f50104
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/ESP12SH/1fce5c373616957d8fa19c5674017dc3e2a9ba2c/ESP12SH.sch
+  sha256: 1e4da89f2bcfa75926407c66895d89b61e88eba7ba3ece3b5a2ab1830602068b
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/ESP12SH/1fce5c373616957d8fa19c5674017dc3e2a9ba2c/README.md
+  sha256: e1d2831d9c91de904d15270f27a80873f6e7112ed8c4a1fbe5c6d5616fd6f32d
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/ESP12SH/1fce5c373616957d8fa19c5674017dc3e2a9ba2c/license/Changes.txt
+  sha256: 7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6
+- path: upstream/3-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/ESP12SH/1fce5c373616957d8fa19c5674017dc3e2a9ba2c/license/Contrib.txt
+  sha256: 5f2e612f348ce29e2eaa62fbaae8bf3b36bac0483d94534eb3b3e5cb0cf75b6c
+- path: upstream/4-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/ESP12SH/1fce5c373616957d8fa19c5674017dc3e2a9ba2c/license/License_TAPR.txt
+  sha256: 05d1ff60e3ec8106c6463230779a8bc8013d0611c308f130d9aac461bdf3fafa
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

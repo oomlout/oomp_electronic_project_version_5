@@ -1,0 +1,436 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: freetronics
+taxonomy_5: pbase420
+project_github_user: freetronics
+project_github_repository: PBASE420
+project_github_url: https://github.com/freetronics/PBASE420
+project_git_url: https://github.com/freetronics/PBASE420.git
+project_git_ref: 98845f44657e918048a39a743b756cc97b3a6187
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: PBASE420
+project_file_path: PBASE420
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: pbase420
+taxonomy_7: current
+project_board: pbase420
+project_board_name: PBASE420
+project_board_url: https://github.com/freetronics/PBASE420/blob/98845f44657e918048a39a743b756cc97b3a6187/PBASE420.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-README.md
+  - upstream/2-Changes.txt
+  - upstream/3-Contrib.txt
+  - upstream/4-License_TAPR.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 1ff1d5bfaf77
+  linked_cad: true
+  batch: 23
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c5df6cf9bbe6231f88ecb55cbf59822bc429f68b19ccd202588708b33733af1c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ed1f7f15cf87ba3d8e46259b4729c9387a7f3f1a7300007c0c30df413b9ac24e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R2
+    value: 357R
+    footprint: working-import-fps:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_357_ohm
+  - reference: R1
+    value: 2K2
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: C1
+    value: 1uF 0603
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: LED1
+    value: BLUE
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_blue
+    candidate: null
+  - reference: C2
+    value: 10uF 10V A TANT
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 120R
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_120_ohm
+    candidate: null
+  - reference: J4
+    value: POWER_JACKPTH_SLOTS
+    footprint: working-import-fps:POWER_JACK_PTH_SLOTS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: 1N4004 SMB
+    footprint: working-import-fps:SMB-DIODE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J3
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: REG1
+    value: LD1117S50
+    footprint: working-import-fps:SOT223
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 432R
+    footprint: working-import-fps:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_432_ohm
+  - reference: SW1
+    value: MK-12C02-PB
+    footprint: working-import-fps:MK-12C02
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 100.0
+  height: 50.0
+  thickness: 1.6
+  origin:
+  - 159.9945
+  - 123.5011
+  outline:
+  - - - 0.0
+      - 3.0
+    - - 0.0
+      - 47.0
+  - - - 0.0
+      - 3.0
+    - - 0.0102
+      - 2.7523
+    - - 0.0409
+      - 2.5062
+    - - 0.0918
+      - 2.2635
+    - - 0.1625
+      - 2.0259
+    - - 0.2527
+      - 1.7949
+    - - 0.3616
+      - 1.5722
+    - - 0.4885
+      - 1.3592
+    - - 0.6326
+      - 1.1574
+    - - 0.7928
+      - 0.9682
+    - - 0.9682
+      - 0.7928
+    - - 1.1574
+      - 0.6326
+    - - 1.3592
+      - 0.4885
+    - - 1.5722
+      - 0.3616
+    - - 1.7949
+      - 0.2527
+    - - 2.0259
+      - 0.1625
+    - - 2.2635
+      - 0.0918
+    - - 2.5062
+      - 0.0409
+    - - 2.7523
+      - 0.0102
+    - - 3.0
+      - 0.0
+  - - - 3.0
+      - 50.0
+    - - 2.7523
+      - 49.9898
+    - - 2.5062
+      - 49.9591
+    - - 2.2635
+      - 49.9082
+    - - 2.0259
+      - 49.8375
+    - - 1.7949
+      - 49.7473
+    - - 1.5722
+      - 49.6384
+    - - 1.3592
+      - 49.5115
+    - - 1.1574
+      - 49.3674
+    - - 0.9682
+      - 49.2072
+    - - 0.7928
+      - 49.0318
+    - - 0.6326
+      - 48.8426
+    - - 0.4885
+      - 48.6408
+    - - 0.3616
+      - 48.4278
+    - - 0.2527
+      - 48.2051
+    - - 0.1625
+      - 47.9741
+    - - 0.0918
+      - 47.7365
+    - - 0.0409
+      - 47.4938
+    - - 0.0102
+      - 47.2477
+    - - 0.0
+      - 47.0
+  - - - 3.0
+      - 50.0
+    - - 97.0
+      - 50.0
+  - - - 97.0
+      - 0.0
+    - - 3.0
+      - 0.0
+  - - - 97.0
+      - 0.0
+    - - 97.2477
+      - 0.0102
+    - - 97.4938
+      - 0.0409
+    - - 97.7365
+      - 0.0918
+    - - 97.9741
+      - 0.1625
+    - - 98.2051
+      - 0.2527
+    - - 98.4278
+      - 0.3616
+    - - 98.6408
+      - 0.4885
+    - - 98.8426
+      - 0.6326
+    - - 99.0318
+      - 0.7928
+    - - 99.2072
+      - 0.9682
+    - - 99.3674
+      - 1.1574
+    - - 99.5115
+      - 1.3592
+    - - 99.6384
+      - 1.5722
+    - - 99.7473
+      - 1.7949
+    - - 99.8375
+      - 2.0259
+    - - 99.9082
+      - 2.2635
+    - - 99.9591
+      - 2.5062
+    - - 99.9898
+      - 2.7523
+    - - 100.0
+      - 3.0
+  - - - 100.0
+      - 47.0
+    - - 99.9898
+      - 47.2477
+    - - 99.9591
+      - 47.4938
+    - - 99.9082
+      - 47.7365
+    - - 99.8375
+      - 47.9741
+    - - 99.7473
+      - 48.2051
+    - - 99.6384
+      - 48.4278
+    - - 99.5115
+      - 48.6408
+    - - 99.3674
+      - 48.8426
+    - - 99.2072
+      - 49.0318
+    - - 99.0318
+      - 49.2072
+    - - 98.8426
+      - 49.3674
+    - - 98.6408
+      - 49.5115
+    - - 98.4278
+      - 49.6384
+    - - 98.2051
+      - 49.7473
+    - - 97.9741
+      - 49.8375
+    - - 97.7365
+      - 49.9082
+    - - 97.4938
+      - 49.9591
+    - - 97.2477
+      - 49.9898
+    - - 97.0
+      - 50.0
+  - - - 100.0
+      - 47.0
+    - - 100.0
+      - 3.0
+  holes:
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 97.0
+    y: 3.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 5.08
+    y: 9.892
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 5.08
+    y: 12.892
+    drill_x: 0.8
+    drill_y: 0.8
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 97.0
+    y: 47.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 3.0
+    y: 3.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 3.0
+    y: 47.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J4
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.525
+    y: 39.5
+  - reference: J4
+    pin: GNDBREAK
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.525
+    y: 44.2
+  - reference: J4
+    pin: PWR
+    name: N$8
+    net: N$8
+    description: PCB net, function unverified
+    side: front
+    x: 10.525
+    y: 39.5
+  - reference: J2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.97
+    y: 5.885
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.97
+    y: 3.345
+  - reference: J3
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.97
+    y: 46.525
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.97
+    y: 43.985
+# END generated CAD

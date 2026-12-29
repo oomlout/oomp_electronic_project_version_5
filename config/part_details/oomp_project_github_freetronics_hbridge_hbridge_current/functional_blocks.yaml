@@ -1,0 +1,355 @@
+title: HBridge
+family: drive_motor
+pattern:
+- board_pattern
+- drive
+- motor
+note: Proposed from the project description and CAD evidence including A4954. Preliminary roles from component identifiers,
+  pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - indicator/status/power
+  - Indicator
+  - - LED1
+    - R11
+  - Series branch, assembly unknown
+- - analog/capacitor
+  - Capacitor
+  - - C1
+  - 100nF 0603
+- - analog/capacitor
+  - Capacitor
+  - - C4
+  - 100nF 0603
+- - analog/capacitor
+  - Capacitors · VBB
+  - - C2
+    - C3
+  - 2 positions share GND and VBB. Both the sheet and copper agree on the grouping.
+- - analog/rail_bias
+  - Rail bias
+  - - R10
+  - 0.25R 1W 2010
+- - analog/rail_bias
+  - Rail bias
+  - - R9
+  - 0.25R 1W 2010
+- - analog/rail_bias
+  - Rail bias
+  - - R3
+  - 2K2 0603
+- - analog/rail_bias
+  - Rail bias
+  - - R6
+  - 2K2 0603
+- - analog/rail_bias
+  - Rail bias
+  - - R4
+  - 3K3 1% 0603
+- - analog/rail_bias
+  - Rail bias
+  - - R7
+  - 3K3 1% 0603
+- - analog/rail_bias
+  - Rail bias
+  - - R5
+  - 953R 1% 0603
+- - analog/rail_bias
+  - Rail bias
+  - - R8
+  - 953R 1% 0603
+- - analog/resistor
+  - Resistor
+  - - R1
+  - 10K 0603
+- - analog/resistor
+  - Resistor
+  - - R2
+  - 10K 0603
+- - configuration/strap
+  - Strap
+  - - SJ1
+  - SJ
+- - connector/header
+  - Header
+  - - SL5
+  - +5V
+- - connector/header
+  - Header
+  - - H4
+  - Analog
+- - connector/header
+  - Header
+  - - SL4
+  - Analog
+- - connector/header
+  - Header
+  - - H2
+  - Digital_0_7
+- - connector/header
+  - Header
+  - - SL2
+  - Digital_0_7
+- - connector/header
+  - Header
+  - - H1
+  - Digital_8_13
+- - connector/header
+  - Header
+  - - SL1
+  - Digital_8_13
+- - connector/header
+  - Header
+  - - SL6
+  - Gnd
+- - connector/header
+  - Header
+  - - JP3
+  - M02PTH
+- - connector/header
+  - Header
+  - - JP1
+  - PINHD-2X3
+- - connector/header
+  - Header
+  - - JP2
+  - PINHD-2X3
+- - connector/header
+  - Header
+  - - H3
+  - Power
+- - connector/header
+  - Header
+  - - SL3
+  - Power
+- - input/switch
+  - Switch
+  - - S1
+  - SWITCH-DP3T MS-23C01
+- - input/switch
+  - Switch
+  - - S2
+  - SWITCH-DP3T MS-23C01
+- - programming/debug_port
+  - Debug port
+  - - H5
+  - ICSP
+- - programming/reset
+  - Reset
+  - - S3
+  - RESET
+- - unresolved/device
+  - Device
+  - - IC1
+  - 74HC08D SOIC-14
+- - unresolved/device
+  - Device
+  - - IC2
+  - A4954 TSSOP-16
+- - unresolved/device
+  - Device
+  - - H7
+  - Output A
+- - unresolved/device
+  - Device
+  - - H8
+  - Output B
+- - unresolved/device
+  - Device
+  - - H6
+  - Power
+edges:
+- - 16
+  - 17
+  - 6 nets
+  - A0
+  - A1
+  - A2
+  - A3
+  - A4
+  - A5
+- - 20
+  - 21
+  - 9 nets
+  - AREF
+  - D10
+  - D11
+  - D12
+  - D13
+  - D8
+  - D9
+  - SCL
+  - SDA
+- - 18
+  - 19
+  - 8 nets
+  - D0_RX
+  - D1_TX
+  - D2
+  - D3
+  - D4
+  - D5
+  - D6
+  - D7
+- - 18
+  - 25
+  - 3 nets
+  - D2
+  - D3
+  - D5
+- - 18
+  - 24
+  - 3 nets
+  - D4
+  - D6
+  - D7
+- - 12
+  - 24
+  - EN-A
+  - EN-A
+- - 12
+  - 32
+  - EN-A
+  - EN-A
+- - 13
+  - 25
+  - EN-B
+  - EN-B
+- - 13
+  - 32
+  - EN-B
+  - EN-B
+- - 24
+  - 32
+  - 2 nets
+  - IN1
+  - IN2
+- - 25
+  - 32
+  - 2 nets
+  - IN3
+  - IN4
+- - 1
+  - 12
+  - IOREF
+  - IOREF
+- - 1
+  - 13
+  - IOREF
+  - IOREF
+- - 1
+  - 14
+  - IOREF
+  - IOREF
+- - 1
+  - 26
+  - IOREF
+  - IOREF
+- - 1
+  - 27
+  - IOREF
+  - IOREF
+- - 1
+  - 32
+  - IOREF
+  - IOREF
+- - 33
+  - 34
+  - 2 nets
+  - Net-(H7A-KL)
+  - Net-(H7B-KL)
+- - 33
+  - 35
+  - 2 nets
+  - Net-(H8A-KL)
+  - Net-(H8B-KL)
+- - 32
+  - 33
+  - 4 nets
+  - Net-(IC1A-O)
+  - Net-(IC1B-O)
+  - Net-(IC1C-O)
+  - Net-(IC1D-O)
+- - 4
+  - 33
+  - Net-(IC2-LSS12)
+  - Net-(IC2-LSS12)
+- - 5
+  - 33
+  - Net-(IC2-LSS34)
+  - Net-(IC2-LSS34)
+- - 8
+  - 28
+  - Net-(R4-Pad1)
+  - Net-(R4-Pad1)
+- - 10
+  - 28
+  - Net-(R5-Pad1)
+  - Net-(R5-Pad1)
+- - 9
+  - 29
+  - Net-(R7-Pad1)
+  - Net-(R7-Pad1)
+- - 11
+  - 29
+  - Net-(R8-Pad1)
+  - Net-(R8-Pad1)
+- - 26
+  - 27
+  - 2 nets
+  - RESET
+  - UNUSED
+- - 26
+  - 30
+  - RESET
+  - RESET
+- - 26
+  - 31
+  - RESET
+  - RESET
+- - 3
+  - 23
+  - VBB
+  - VBB
+- - 3
+  - 33
+  - VBB
+  - VBB
+- - 3
+  - 36
+  - VBB
+  - VBB
+- - 6
+  - 28
+  - VREF12
+  - VREF12
+- - 6
+  - 33
+  - VREF12
+  - VREF12
+- - 7
+  - 29
+  - VREF34
+  - VREF34
+- - 7
+  - 33
+  - VREF34
+  - VREF34
+nested:
+  B1:
+  - module: indicator_status
+    label: LED1
+    refs:
+    - LED1
+    note: GND · Net-(LED1-PadA)
+  - module: analog_rail_bias
+    label: R11
+    refs:
+    - R11
+    note: 5V · Net-(LED1-PadA)
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 48ca08dcddcb
+  pattern_signal: A4954
+  parallel_groups: 1

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/hobbymachinist/els.git
+upstream_commit: 03cfc7efa513142ef48f77a85858262047a75a55
+upstream_ref: 03cfc7efa513142ef48f77a85858262047a75a55
+upstream_design: hw/power-clamp/power-clamp
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/hw/power-clamp/power-clamp.kicad_pcb
+  sha256: 2b5adc57cb723dc58fffe4fe92545ba200e3bc32e55d0000014d95ba99ba8ef5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/hw/power-clamp/power-clamp.sch
+  sha256: a1710d64bc438e73e6821f642a93ea82912ae4572a4e76f4cd86b4aebcafc674
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/hw/power-clamp/power-clamp.pro
+  sha256: 8f9301cd6964c66b6ec95c9143590a221f388fd891e26ee04adf3cc1799a47ac
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/hw/power-clamp/power-clamp-cache.lib
+  sha256: 1b39ee1d2c3b0c9b2ef30b2ffc27e6026a85906356a9d6b8b210e70dd51a6263
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/README.md
+  sha256: 5ca10407d7c3316c227d35bbd077553037bb68277bcedc39e3aca593711356eb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/sk008-subcarrier/sk008-subcarrier
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk008-subcarrier/sk008-subcarrier.kicad_pcb
+  sha256: 1e6fc79941f3ad9b1e81a352581fe9c5684f061018880bb312280173f78ee723
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk008-subcarrier/sk008-subcarrier.sch
+  sha256: 8960221fd03eb3304bb92abb72931eb37577a3adee92ba276d221ecd519ede8d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk008-subcarrier/sk008-subcarrier.pro
+  sha256: 47607abcebe1547445683a5bc13a4937f0784d7422854cd98b97b372ef6a1d24
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk008-subcarrier/sk008-subcarrier-cache.lib
+  sha256: 024eae93852d0644bcc133c08c01d4cf8e187e20616d6de8cd81837fbfdf24b6
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

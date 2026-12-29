@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/Icenowy/Icenowy-PCBs.git
+upstream_commit: 2ff1d0da752810fb13a307c2c135e4c2c407f8a9
+upstream_ref: 2ff1d0da752810fb13a307c2c135e4c2c407f8a9
+upstream_design: usb-data-blackhole/usb-data-blackhole
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Icenowy/Icenowy-PCBs/2ff1d0da752810fb13a307c2c135e4c2c407f8a9/usb-data-blackhole/usb-data-blackhole.kicad_pcb
+  sha256: 3ab8d9f64ddd34f2d21782074feeb48ca1656cea4b0f6050a61e97519a683036
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Icenowy/Icenowy-PCBs/2ff1d0da752810fb13a307c2c135e4c2c407f8a9/usb-data-blackhole/usb-data-blackhole.sch
+  sha256: c4e1a89766afa8065835f4eeb5128ae081e8b622060da55e5fd3d26c5cc81863
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Icenowy/Icenowy-PCBs/2ff1d0da752810fb13a307c2c135e4c2c407f8a9/usb-data-blackhole/usb-data-blackhole.pro
+  sha256: 76e47575e812d4cce4181c80f8582c93ac0927de7b910940d5f8029d0cb56260
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Icenowy/Icenowy-PCBs/2ff1d0da752810fb13a307c2c135e4c2c407f8a9/README.md
+  sha256: 7a79a5d8a075824a2e03bf4396e828c549c6d52b43e7a8a23ef38416e83df75f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 0f341a5d2638
+  cache_sha256: 498ccb9ee84e97369e49adb6fa64a0a94d977fa6c46d26dfe99eb5adeb3a057e
+  evidence_sha256: e373003af4d1491d6211b2b61e5d3c928520e2bbf5ec3e3df83615ef1485973c
+  nets: 3
+  connectivity: ade59a904f69e62c0f878839e6812d0f3f79488accde057207e4d7ae2ab82aa6
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

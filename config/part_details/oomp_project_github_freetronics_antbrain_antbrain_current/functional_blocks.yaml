@@ -1,0 +1,127 @@
+title: ANTBRAIN
+family: controller_robotics
+pattern:
+- board_pattern
+- controller
+- robotics
+note: An AVR drives two motor channels and a servo port, with a battery monitor and analogue expansion.
+check: The left motor shares two SPI signals. Check motor isolation during programming and which regulator footprint
+  is populated.
+nodes:
+- - controller/avr
+  - ATmega328P control
+  - - IC1
+    - S1
+    - R5
+    - C6
+    - XTL1
+    - C5
+    - C4
+    - C3
+  - The controller drives two L9110 chips and a servo connection.
+- - drive/motor
+  - Left motor
+  - - IC2
+    - JP2
+    - C1
+  - The left L9110 connects both motor lines to JP2. C1 is across the two outputs.
+- - drive/motor
+  - Right motor
+  - - IC3
+    - JP5
+    - C7
+  - The right L9110 connects both motor lines to JP5. C7 is across the two outputs.
+- - connector/header/power_data
+  - Servo and analogue inputs
+  - - JP6
+    - JP3
+  - JP6 carries the D3 servo signal and JP3 exposes A0–A3.
+- - programming/avr
+  - Serial and ICSP
+  - - H3
+    - H4
+  - The two programming interfaces share the logic supply and ground.
+- - power_supply/regulator
+  - Battery and 5 V supply
+  - - REG1
+    - REG2
+    - SW1
+    - JP1
+    - JP4
+    - JP7
+    - JP8
+    - C2
+    - C8
+    - C9
+    - R2
+    - R3
+  - Both regulator positions connect VBAT to the 5 V rail.
+- - indicator/led
+  - Power and D13 indicators
+  - - LED1
+    - R1
+    - LED2
+    - R4
+    - JP9
+    - JP10
+    - R6
+    - R7
+  - The LEDs and optional external connectors monitor 5 V and D13.
+edges:
+- - 0
+  - 1
+  - Left
+  - D12_MISO
+  - D11_MOSI
+- - 0
+  - 2
+  - Right
+  - D9
+  - D10
+- - 0
+  - 3
+  - I/O
+  - D3
+  - A0
+  - A1
+  - A2
+  - A3
+- - 0
+  - 4
+  - Programming
+  - D0_RX
+  - D1_TX
+  - D13_SCK
+  - RESET
+- - 0
+  - 5
+  - Battery sense
+  - A6
+  - 5V
+- - 0
+  - 6
+  - Status
+  - D13_SCK
+nested:
+  B1:
+  - module: clock
+    label: 16 MHz oscillator
+    refs:
+    - XTL1
+    - C5
+    - C4
+    note: Two 15 pF capacitors load the crystal.
+  - module: reset
+    label: Reset network
+    refs:
+    - S1
+    - R5
+    - C6
+    note: RTS couples into RESET alongside the push button and pull-up.
+  B6:
+  - module: sense
+    label: Battery divider
+    refs:
+    - R2
+    - R3
+    note: Two 10 kΩ resistors divide the battery voltage at A6.

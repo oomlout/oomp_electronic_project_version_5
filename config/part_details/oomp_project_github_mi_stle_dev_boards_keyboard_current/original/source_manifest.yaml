@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/MiSTle-Dev/Boards.git
+upstream_commit: 79257efd435c42b8662ae933e4c0d4aff91009ae
+upstream_ref: 79257efd435c42b8662ae933e4c0d4aff91009ae
+upstream_design: atarist_keyboard/pcb/keyboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/MiSTle-Dev/Boards/79257efd435c42b8662ae933e4c0d4aff91009ae/atarist_keyboard/pcb/keyboard.kicad_pcb
+  sha256: 4f4a6beecc23bbcffcdfa257c383d8a17cbf417d4f713c3acda3d6d03c531439
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/MiSTle-Dev/Boards/79257efd435c42b8662ae933e4c0d4aff91009ae/atarist_keyboard/pcb/keyboard.kicad_sch
+  sha256: efa5b1c9bd34e843c23b3ecc0182474a7cd5cfd98bb9a46584a9c9b61a3e928f
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/MiSTle-Dev/Boards/79257efd435c42b8662ae933e4c0d4aff91009ae/atarist_keyboard/pcb/keyboard.kicad_pro
+  sha256: 7c85f98cb06ab1d183d26266bb26e3d54c3442955056e33c3dfc06257bca30aa
+- path: sw_dpdt_6pin.pretty/sw_7x7_dpdt_6pin.kicad_mod
+  source_url: https://raw.githubusercontent.com/MiSTle-Dev/Boards/79257efd435c42b8662ae933e4c0d4aff91009ae/atarist_keyboard/pcb/sw_dpdt_6pin.pretty/sw_7x7_dpdt_6pin.kicad_mod
+  sha256: cc82a4c76218ad340bad4de8a742ce5a441723de09704457d6f6b11acd06be94
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/MiSTle-Dev/Boards/79257efd435c42b8662ae933e4c0d4aff91009ae/README.md
+  sha256: 37911ffbe855d276269849e36351179f535d8b34b141cf8ad33096a5dc7378a1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/MiSTle-Dev/Boards/79257efd435c42b8662ae933e4c0d4aff91009ae/atarist_keyboard/README.md
+  sha256: 85fa5991bc82935a61250709f844582ba959a66f75c82c976b7452d437f91b85
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

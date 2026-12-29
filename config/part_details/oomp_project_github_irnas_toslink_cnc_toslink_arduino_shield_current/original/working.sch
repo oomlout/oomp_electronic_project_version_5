@@ -1,0 +1,893 @@
+EESchema Schematic File Version 2
+LIBS:power
+LIBS:device
+LIBS:transistors
+LIBS:conn
+LIBS:linear
+LIBS:regul
+LIBS:74xx
+LIBS:cmos4000
+LIBS:adc-dac
+LIBS:memory
+LIBS:xilinx
+LIBS:microcontrollers
+LIBS:dsp
+LIBS:microchip
+LIBS:analog_switches
+LIBS:motorola
+LIBS:texas
+LIBS:intel
+LIBS:audio
+LIBS:interface
+LIBS:digital-audio
+LIBS:philips
+LIBS:display
+LIBS:cypress
+LIBS:siliconi
+LIBS:opto
+LIBS:atmel
+LIBS:contrib
+LIBS:valves
+LIBS:arduino_uno
+LIBS:rpi_header
+LIBS:solder_bridge
+LIBS:xc9572xl
+LIBS:sn74lv21apwr__and_gate
+LIBS:toslink_arduino_shield-cache
+EELAYER 25 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title "Toslink CNC Arduino Shield"
+Date "2016-04-14"
+Rev "1.0"
+Comp "Institute IRNAS Rače"
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L ARDUINO_UNO P1
+U 1 1 570E3CA5
+P 2975 4100
+F 0 "P1" H 2375 5250 60  0000 C CNN
+F 1 "Arduino UNO" H 2975 3150 60  0000 C CNN
+F 2 "arduino_footprint:ARDUINO_SHIELD" H 2975 3900 50  0001 C CNN
+F 3 "" H 2975 4100 60  0000 C CNN
+	1    2975 4100
+	1    0    0    -1  
+$EndComp
+$Comp
+L RPI_header P2
+U 1 1 570E3F81
+P 6950 4175
+F 0 "P2" H 6550 4875 60  0000 C CNN
+F 1 "Toslink CNC Transciever" H 6950 3450 60  0000 C CNN
+F 2 "toslink_pcb:toslink_pcb" H 6950 4175 60  0001 C CNN
+F 3 "" H 6950 4175 60  0000 C CNN
+	1    6950 4175
+	1    0    0    -1  
+$EndComp
+$Comp
+L solder_bridge J9
+U 1 1 570E3FAA
+P 10150 4650
+F 0 "J9" H 10150 4900 60  0000 C CNN
+F 1 "solder_bridge" H 10150 4800 60  0000 C CNN
+F 2 "solder_bridge:solder_bridge" H 10150 4650 60  0001 C CNN
+F 3 "" H 10150 4650 60  0000 C CNN
+	1    10150 4650
+	1    0    0    -1  
+$EndComp
+Text GLabel 3925 4700 2    60   Input ~ 0
+STEP_X
+Text GLabel 3925 4600 2    60   Input ~ 0
+STEP_Y
+Text GLabel 3925 4500 2    60   Input ~ 0
+STEP_Z
+Text GLabel 3925 4400 2    60   Input ~ 0
+DIR_X
+Text GLabel 3925 4300 2    60   Input ~ 0
+DIR_Y
+Text GLabel 3925 4200 2    60   Input ~ 0
+DIR_Z
+Text GLabel 3925 4900 2    60   Input ~ 0
+UART_TX
+Text GLabel 3925 4800 2    60   Input ~ 0
+UART_RX
+Text GLabel 3925 4000 2    60   Input ~ 0
+ENABLE
+Text GLabel 3925 3900 2    60   Input ~ 0
+LIMIT_X
+Text GLabel 3925 3800 2    60   Input ~ 0
+LIMIT_Y
+Text GLabel 3925 3700 2    60   Input ~ 0
+LIMIT_Z
+Text GLabel 3925 3600 2    60   Input ~ 0
+TRIGGER1
+NoConn ~ 2025 3500
+NoConn ~ 2025 3600
+NoConn ~ 2025 3700
+NoConn ~ 2025 3800
+NoConn ~ 2025 4200
+NoConn ~ 3925 3300
+Text GLabel 2025 4800 0    60   Input ~ 0
+I2C_SDA
+Text GLabel 2025 4900 0    60   Input ~ 0
+I2C_SCL
+Text GLabel 2025 3900 0    60   Input ~ 0
+POWER
+$Comp
+L GND #PWR01
+U 1 1 570E477E
+P 1925 4100
+F 0 "#PWR01" H 1925 3850 50  0001 C CNN
+F 1 "GND" H 1925 3950 50  0000 C CNN
+F 2 "" H 1925 4100 60  0000 C CNN
+F 3 "" H 1925 4100 60  0000 C CNN
+	1    1925 4100
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	1925 4100 2025 4100
+Wire Wire Line
+	2025 4000 1975 4000
+Wire Wire Line
+	1975 4000 1975 4100
+Connection ~ 1975 4100
+$Comp
+L GND #PWR02
+U 1 1 570E483B
+P 3925 3400
+F 0 "#PWR02" H 3925 3150 50  0001 C CNN
+F 1 "GND" H 3925 3250 50  0000 C CNN
+F 2 "" H 3925 3400 60  0000 C CNN
+F 3 "" H 3925 3400 60  0000 C CNN
+	1    3925 3400
+	0    -1   -1   0   
+$EndComp
+NoConn ~ 3925 3100
+NoConn ~ 3925 3200
+Text GLabel 4100 3500 2    60   Input ~ 0
+TRIGGER2
+Wire Wire Line
+	3925 3500 4100 3500
+Text GLabel 2025 4700 0    60   Input ~ 0
+TRIGGER3
+NoConn ~ 2025 4600
+NoConn ~ 2025 4500
+NoConn ~ 2025 4400
+$Comp
+L GND #PWR03
+U 1 1 570E4C64
+P 6300 4775
+F 0 "#PWR03" H 6300 4525 50  0001 C CNN
+F 1 "GND" H 6300 4625 50  0000 C CNN
+F 2 "" H 6300 4775 60  0000 C CNN
+F 3 "" H 6300 4775 60  0000 C CNN
+	1    6300 4775
+	0    1    1    0   
+$EndComp
+$Comp
+L GND #PWR04
+U 1 1 570E4CA9
+P 5925 3975
+F 0 "#PWR04" H 5925 3725 50  0001 C CNN
+F 1 "GND" H 5925 3825 50  0000 C CNN
+F 2 "" H 5925 3975 60  0000 C CNN
+F 3 "" H 5925 3975 60  0000 C CNN
+	1    5925 3975
+	0    1    1    0   
+$EndComp
+$Comp
+L GND #PWR05
+U 1 1 570E4CBD
+P 7800 3725
+F 0 "#PWR05" H 7800 3475 50  0001 C CNN
+F 1 "GND" H 7800 3575 50  0000 C CNN
+F 2 "" H 7800 3725 60  0000 C CNN
+F 3 "" H 7800 3725 60  0000 C CNN
+	1    7800 3725
+	0    -1   -1   0   
+$EndComp
+$Comp
+L GND #PWR06
+U 1 1 570E4CD1
+P 8025 4175
+F 0 "#PWR06" H 8025 3925 50  0001 C CNN
+F 1 "GND" H 8025 4025 50  0000 C CNN
+F 2 "" H 8025 4175 60  0000 C CNN
+F 3 "" H 8025 4175 60  0000 C CNN
+	1    8025 4175
+	0    -1   -1   0   
+$EndComp
+$Comp
+L GND #PWR07
+U 1 1 570E4CE5
+P 7850 4475
+F 0 "#PWR07" H 7850 4225 50  0001 C CNN
+F 1 "GND" H 7850 4325 50  0000 C CNN
+F 2 "" H 7850 4475 60  0000 C CNN
+F 3 "" H 7850 4475 60  0000 C CNN
+	1    7850 4475
+	0    -1   -1   0   
+$EndComp
+Text GLabel 9800 4650 0    60   Input ~ 0
+POWER
+$Comp
+L +5V #PWR08
+U 1 1 570E4F45
+P 10450 4650
+F 0 "#PWR08" H 10450 4500 50  0001 C CNN
+F 1 "+5V" H 10450 4790 50  0000 C CNN
+F 2 "" H 10450 4650 60  0000 C CNN
+F 3 "" H 10450 4650 60  0000 C CNN
+	1    10450 4650
+	0    1    1    0   
+$EndComp
+Text GLabel 7550 4775 2    60   Input ~ 0
+LIMIT_Z
+Text GLabel 6300 3775 0    60   Input ~ 0
+LIMIT_Y/I2C_SCL
+Text GLabel 6300 3675 0    60   Input ~ 0
+LIMIT_X/I2C_SDA
+Text GLabel 7550 3875 2    60   Input ~ 0
+TRIGGER3/UART_RX
+Text GLabel 7550 4075 2    60   Input ~ 0
+TRIGGER1
+Text GLabel 7550 3975 2    60   Input ~ 0
+TRIGGER2/UART_TX
+Text GLabel 7550 4275 2    60   Input ~ 0
+DIR_Z
+Text GLabel 7550 4375 2    60   Input ~ 0
+DIR_Y
+Text GLabel 7550 4575 2    60   Input ~ 0
+DIR_X
+Text GLabel 6300 4275 0    60   Input ~ 0
+STEP_Z
+Text GLabel 6300 4175 0    60   Input ~ 0
+STEP_Y
+Text GLabel 6300 4075 0    60   Input ~ 0
+STEP_X
+Text GLabel 6300 3875 0    60   Input ~ 0
+ENABLE
+NoConn ~ 6300 4375
+$Comp
+L +5V #PWR09
+U 1 1 570E8904
+P 7650 3575
+F 0 "#PWR09" H 7650 3425 50  0001 C CNN
+F 1 "+5V" H 7650 3715 50  0000 C CNN
+F 2 "" H 7650 3575 60  0000 C CNN
+F 3 "" H 7650 3575 60  0000 C CNN
+	1    7650 3575
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	7550 3575 7650 3575
+Wire Wire Line
+	7600 3575 7600 3675
+Wire Wire Line
+	7600 3675 7550 3675
+Connection ~ 7600 3575
+NoConn ~ 6300 3575
+Wire Wire Line
+	7550 4475 7850 4475
+Wire Wire Line
+	7550 4175 8025 4175
+Wire Wire Line
+	5925 3975 6300 3975
+NoConn ~ 6300 4475
+NoConn ~ 6300 4575
+NoConn ~ 6300 4675
+NoConn ~ 7550 4675
+Wire Wire Line
+	7550 3775 7700 3775
+Wire Wire Line
+	7700 3775 7700 3725
+Wire Wire Line
+	7700 3725 7800 3725
+Text GLabel 9650 5150 0    60   Input ~ 0
+LIMIT_X/I2C_SDA
+Text GLabel 9675 5925 0    60   Input ~ 0
+LIMIT_Y/I2C_SCL
+Text GLabel 4800 6200 0    60   Input ~ 0
+TRIGGER3/UART_RX
+Text GLabel 4875 7025 0    60   Input ~ 0
+TRIGGER2/UART_TX
+Text GLabel 5550 6125 2    60   Input ~ 0
+TRIGGER3
+Text GLabel 10425 5250 2    60   Input ~ 0
+I2C_SDA
+Text GLabel 10425 6025 2    60   Input ~ 0
+I2C_SCL
+Text GLabel 5625 6950 2    60   Input ~ 0
+TRIGGER2
+Text GLabel 5550 6275 2    60   Input ~ 0
+UART_RX
+Text GLabel 5625 7100 2    60   Input ~ 0
+UART_TX
+Text GLabel 10425 5850 2    60   Input ~ 0
+LIMIT_Y
+Text GLabel 10425 5075 2    60   Input ~ 0
+LIMIT_X
+$Comp
+L solder_bridge J5
+U 1 1 570F3DCD
+P 10125 5075
+F 0 "J5" H 10125 5325 60  0000 C CNN
+F 1 "solder_bridge" H 10125 5225 60  0000 C CNN
+F 2 "solder_bridge:solder_bridge" H 10125 5075 60  0001 C CNN
+F 3 "" H 10125 5075 60  0000 C CNN
+	1    10125 5075
+	1    0    0    -1  
+$EndComp
+$Comp
+L solder_bridge J6
+U 1 1 570F3E93
+P 10125 5250
+F 0 "J6" H 10100 5150 60  0000 C CNN
+F 1 "solder_bridge" H 10100 5075 60  0000 C CNN
+F 2 "solder_bridge:solder_bridge" H 10125 5250 60  0001 C CNN
+F 3 "" H 10125 5250 60  0000 C CNN
+	1    10125 5250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9650 5150 9725 5150
+Wire Wire Line
+	9725 5075 9725 5250
+Wire Wire Line
+	9725 5075 9775 5075
+Wire Wire Line
+	9725 5250 9775 5250
+Connection ~ 9725 5150
+$Comp
+L solder_bridge J7
+U 1 1 570F3FF7
+P 10125 5850
+F 0 "J7" H 10125 6100 60  0000 C CNN
+F 1 "solder_bridge" H 10125 6000 60  0000 C CNN
+F 2 "solder_bridge:solder_bridge" H 10125 5850 60  0001 C CNN
+F 3 "" H 10125 5850 60  0000 C CNN
+	1    10125 5850
+	1    0    0    -1  
+$EndComp
+$Comp
+L solder_bridge J8
+U 1 1 570F402B
+P 10125 6025
+F 0 "J8" H 10100 5925 60  0000 C CNN
+F 1 "solder_bridge" H 10100 5850 60  0000 C CNN
+F 2 "solder_bridge:solder_bridge" H 10125 6025 60  0001 C CNN
+F 3 "" H 10125 6025 60  0000 C CNN
+	1    10125 6025
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9675 5925 9725 5925
+Wire Wire Line
+	9725 5850 9725 6025
+Wire Wire Line
+	9725 5850 9775 5850
+Wire Wire Line
+	9725 6025 9775 6025
+Connection ~ 9725 5925
+$Comp
+L solder_bridge J1
+U 1 1 570F43B6
+P 5250 6125
+F 0 "J1" H 5250 6375 60  0000 C CNN
+F 1 "solder_bridge" H 5250 6275 60  0000 C CNN
+F 2 "solder_bridge:solder_bridge" H 5250 6125 60  0001 C CNN
+F 3 "" H 5250 6125 60  0000 C CNN
+	1    5250 6125
+	1    0    0    -1  
+$EndComp
+$Comp
+L solder_bridge J2
+U 1 1 570F4400
+P 5250 6275
+F 0 "J2" H 5225 6175 60  0000 C CNN
+F 1 "solder_bridge" H 5225 6100 60  0000 C CNN
+F 2 "solder_bridge:solder_bridge" H 5250 6275 60  0001 C CNN
+F 3 "" H 5250 6275 60  0000 C CNN
+	1    5250 6275
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4800 6200 4850 6200
+Wire Wire Line
+	4850 6125 4850 6275
+Wire Wire Line
+	4850 6125 4900 6125
+Wire Wire Line
+	4850 6275 4900 6275
+Connection ~ 4850 6200
+$Comp
+L solder_bridge J4
+U 1 1 570F4716
+P 5325 7100
+F 0 "J4" H 5300 7000 60  0000 C CNN
+F 1 "solder_bridge" H 5300 6925 60  0000 C CNN
+F 2 "solder_bridge:solder_bridge" H 5325 7100 60  0001 C CNN
+F 3 "" H 5325 7100 60  0000 C CNN
+	1    5325 7100
+	1    0    0    -1  
+$EndComp
+$Comp
+L solder_bridge J3
+U 1 1 570F4748
+P 5325 6950
+F 0 "J3" H 5325 7200 60  0000 C CNN
+F 1 "solder_bridge" H 5325 7100 60  0000 C CNN
+F 2 "solder_bridge:solder_bridge" H 5325 6950 60  0001 C CNN
+F 3 "" H 5325 6950 60  0000 C CNN
+	1    5325 6950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4875 7025 4925 7025
+Wire Wire Line
+	4925 6950 4925 7100
+Wire Wire Line
+	4925 6950 4975 6950
+Wire Wire Line
+	4925 7100 4975 7100
+Connection ~ 4925 7025
+$Comp
+L +5V #PWR010
+U 1 1 570F5794
+P 1500 6150
+F 0 "#PWR010" H 1500 6000 50  0001 C CNN
+F 1 "+5V" H 1500 6290 50  0000 C CNN
+F 2 "" H 1500 6150 60  0000 C CNN
+F 3 "" H 1500 6150 60  0000 C CNN
+	1    1500 6150
+	0    -1   -1   0   
+$EndComp
+$Comp
+L PWR_FLAG #FLG011
+U 1 1 570F587D
+P 1500 6150
+F 0 "#FLG011" H 1500 6245 50  0001 C CNN
+F 1 "PWR_FLAG" H 1500 6330 50  0000 C CNN
+F 2 "" H 1500 6150 60  0000 C CNN
+F 3 "" H 1500 6150 60  0000 C CNN
+	1    1500 6150
+	0    1    1    0   
+$EndComp
+Text GLabel 2000 6600 0    60   Input ~ 0
+TRIGGER3/UART_RX
+$Comp
+L GND #PWR012
+U 1 1 570F5A74
+P 2000 6150
+F 0 "#PWR012" H 2000 5900 50  0001 C CNN
+F 1 "GND" H 2000 6000 50  0000 C CNN
+F 2 "" H 2000 6150 60  0000 C CNN
+F 3 "" H 2000 6150 60  0000 C CNN
+	1    2000 6150
+	0    1    1    0   
+$EndComp
+$Comp
+L PWR_FLAG #FLG013
+U 1 1 570F5AA0
+P 2000 6150
+F 0 "#FLG013" H 2000 6245 50  0001 C CNN
+F 1 "PWR_FLAG" H 2000 6330 50  0000 C CNN
+F 2 "" H 2000 6150 60  0000 C CNN
+F 3 "" H 2000 6150 60  0000 C CNN
+	1    2000 6150
+	0    1    1    0   
+$EndComp
+$Comp
+L PWR_FLAG #FLG014
+U 1 1 570F5ACC
+P 2000 6600
+F 0 "#FLG014" H 2000 6695 50  0001 C CNN
+F 1 "PWR_FLAG" H 2000 6780 50  0000 C CNN
+F 2 "" H 2000 6600 60  0000 C CNN
+F 3 "" H 2000 6600 60  0000 C CNN
+	1    2000 6600
+	0    1    1    0   
+$EndComp
+Text GLabel 3400 6500 0    60   Input ~ 0
+TRIGGER2/UART_TX
+Text GLabel 3400 6925 0    60   Input ~ 0
+LIMIT_X/I2C_SDA
+Text GLabel 2000 7025 0    60   Input ~ 0
+LIMIT_Y/I2C_SCL
+$Comp
+L PWR_FLAG #FLG015
+U 1 1 570F5BB9
+P 3400 6500
+F 0 "#FLG015" H 3400 6595 50  0001 C CNN
+F 1 "PWR_FLAG" H 3400 6680 50  0000 C CNN
+F 2 "" H 3400 6500 60  0000 C CNN
+F 3 "" H 3400 6500 60  0000 C CNN
+	1    3400 6500
+	0    1    1    0   
+$EndComp
+$Comp
+L PWR_FLAG #FLG016
+U 1 1 570F5BE5
+P 3400 6925
+F 0 "#FLG016" H 3400 7020 50  0001 C CNN
+F 1 "PWR_FLAG" H 3400 7105 50  0000 C CNN
+F 2 "" H 3400 6925 60  0000 C CNN
+F 3 "" H 3400 6925 60  0000 C CNN
+	1    3400 6925
+	0    1    1    0   
+$EndComp
+$Comp
+L PWR_FLAG #FLG017
+U 1 1 570F5C11
+P 2000 7025
+F 0 "#FLG017" H 2000 7120 50  0001 C CNN
+F 1 "PWR_FLAG" H 2000 7205 50  0000 C CNN
+F 2 "" H 2000 7025 60  0000 C CNN
+F 3 "" H 2000 7025 60  0000 C CNN
+	1    2000 7025
+	0    1    1    0   
+$EndComp
+$Comp
+L PoStep25-32_connector P3
+U 1 1 57189859
+P 2325 1675
+F 0 "P3" H 2125 2025 50  0000 C CNN
+F 1 "PoStep25-32_connector" H 2025 1275 50  0001 L BNN
+F 2 "postep_connector:VASCH5x2" H 2250 1375 50  0001 C CNN
+F 3 "" H 2325 1675 60  0000 C CNN
+	1    2325 1675
+	1    0    0    -1  
+$EndComp
+Text GLabel 2000 1675 0    60   Input ~ 0
+STEP_X
+Text GLabel 2000 1575 0    60   Input ~ 0
+DIR_X
+Text GLabel 2000 1475 0    60   Input ~ 0
+ENABLE
+Text GLabel 6825 1800 0    60   Input ~ 0
+LIMIT_X
+Text GLabel 6825 1700 0    60   Input ~ 0
+LIMIT_Y
+Text GLabel 6825 1600 0    60   Input ~ 0
+LIMIT_Z
+Text GLabel 5775 1800 0    60   Input ~ 0
+TRIGGER1
+Text GLabel 5775 1700 0    60   Input ~ 0
+TRIGGER2
+Text GLabel 5775 1600 0    60   Input ~ 0
+TRIGGER3
+NoConn ~ 2125 1775
+Wire Wire Line
+	2000 1475 2125 1475
+Wire Wire Line
+	2000 1575 2125 1575
+Wire Wire Line
+	2000 1675 2125 1675
+$Comp
+L GND #PWR018
+U 1 1 5718A74C
+P 2600 1925
+F 0 "#PWR018" H 2600 1675 50  0001 C CNN
+F 1 "GND" H 2600 1775 50  0000 C CNN
+F 2 "" H 2600 1925 60  0000 C CNN
+F 3 "" H 2600 1925 60  0000 C CNN
+	1    2600 1925
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2375 1475 2600 1475
+Wire Wire Line
+	2600 1475 2600 1925
+Wire Wire Line
+	2375 1575 2600 1575
+Connection ~ 2600 1575
+Wire Wire Line
+	2375 1675 2600 1675
+Connection ~ 2600 1675
+Wire Wire Line
+	2375 1775 2600 1775
+Connection ~ 2600 1775
+Wire Wire Line
+	2375 1875 2600 1875
+Connection ~ 2600 1875
+$Comp
+L CONN_01X04 P7
+U 1 1 5718AC88
+P 7025 1750
+F 0 "P7" H 7025 2000 50  0000 C CNN
+F 1 "CONN_01X04" V 7125 1750 50  0000 C CNN
+F 2 "terminal_block_2_5mm_4pole:terminal_block_2_5mm_4pole" H 7025 1750 60  0001 C CNN
+F 3 "" H 7025 1750 60  0000 C CNN
+	1    7025 1750
+	1    0    0    -1  
+$EndComp
+$Comp
+L GND #PWR019
+U 1 1 5718AD86
+P 6825 1900
+F 0 "#PWR019" H 6825 1650 50  0001 C CNN
+F 1 "GND" H 6825 1750 50  0000 C CNN
+F 2 "" H 6825 1900 60  0000 C CNN
+F 3 "" H 6825 1900 60  0000 C CNN
+	1    6825 1900
+	1    0    0    -1  
+$EndComp
+$Comp
+L CONN_01X04 P6
+U 1 1 5718ADB8
+P 5975 1750
+F 0 "P6" H 5975 2000 50  0000 C CNN
+F 1 "CONN_01X04" V 6075 1750 50  0000 C CNN
+F 2 "terminal_block_2_5mm_4pole:terminal_block_2_5mm_4pole" H 5975 1750 60  0001 C CNN
+F 3 "" H 5975 1750 60  0000 C CNN
+	1    5975 1750
+	1    0    0    -1  
+$EndComp
+$Comp
+L GND #PWR020
+U 1 1 5718AED8
+P 5775 1900
+F 0 "#PWR020" H 5775 1650 50  0001 C CNN
+F 1 "GND" H 5775 1750 50  0000 C CNN
+F 2 "" H 5775 1900 60  0000 C CNN
+F 3 "" H 5775 1900 60  0000 C CNN
+	1    5775 1900
+	1    0    0    -1  
+$EndComp
+$Comp
+L PoStep25-32_connector P4
+U 1 1 5718C08F
+P 3475 1675
+F 0 "P4" H 3275 2025 50  0000 C CNN
+F 1 "PoStep25-32_connector" H 3175 1275 50  0001 L BNN
+F 2 "postep_connector:VASCH5x2" H 3400 1375 50  0001 C CNN
+F 3 "" H 3475 1675 60  0000 C CNN
+	1    3475 1675
+	1    0    0    -1  
+$EndComp
+Text GLabel 3150 1675 0    60   Input ~ 0
+STEP_Y
+Text GLabel 3150 1575 0    60   Input ~ 0
+DIR_Y
+Text GLabel 3150 1475 0    60   Input ~ 0
+ENABLE
+NoConn ~ 3275 1775
+Wire Wire Line
+	3150 1475 3275 1475
+Wire Wire Line
+	3150 1575 3275 1575
+Wire Wire Line
+	3150 1675 3275 1675
+$Comp
+L GND #PWR021
+U 1 1 5718C09D
+P 3750 1925
+F 0 "#PWR021" H 3750 1675 50  0001 C CNN
+F 1 "GND" H 3750 1775 50  0000 C CNN
+F 2 "" H 3750 1925 60  0000 C CNN
+F 3 "" H 3750 1925 60  0000 C CNN
+	1    3750 1925
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3525 1475 3750 1475
+Wire Wire Line
+	3750 1475 3750 1925
+Wire Wire Line
+	3525 1575 3750 1575
+Connection ~ 3750 1575
+Wire Wire Line
+	3525 1675 3750 1675
+Connection ~ 3750 1675
+Wire Wire Line
+	3525 1775 3750 1775
+Connection ~ 3750 1775
+Wire Wire Line
+	3525 1875 3750 1875
+Connection ~ 3750 1875
+$Comp
+L PoStep25-32_connector P5
+U 1 1 5718C15B
+P 4625 1675
+F 0 "P5" H 4425 2025 50  0000 C CNN
+F 1 "PoStep25-32_connector" H 4325 1275 50  0001 L BNN
+F 2 "postep_connector:VASCH5x2" H 4550 1375 50  0001 C CNN
+F 3 "" H 4625 1675 60  0000 C CNN
+	1    4625 1675
+	1    0    0    -1  
+$EndComp
+Text GLabel 4300 1675 0    60   Input ~ 0
+STEP_Z
+Text GLabel 4300 1575 0    60   Input ~ 0
+DIR_Z
+Text GLabel 4300 1475 0    60   Input ~ 0
+ENABLE
+NoConn ~ 4425 1775
+Wire Wire Line
+	4300 1475 4425 1475
+Wire Wire Line
+	4300 1575 4425 1575
+Wire Wire Line
+	4300 1675 4425 1675
+$Comp
+L GND #PWR022
+U 1 1 5718C169
+P 4900 1925
+F 0 "#PWR022" H 4900 1675 50  0001 C CNN
+F 1 "GND" H 4900 1775 50  0000 C CNN
+F 2 "" H 4900 1925 60  0000 C CNN
+F 3 "" H 4900 1925 60  0000 C CNN
+	1    4900 1925
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4675 1475 4900 1475
+Wire Wire Line
+	4900 1475 4900 1925
+Wire Wire Line
+	4675 1575 4900 1575
+Connection ~ 4900 1575
+Wire Wire Line
+	4675 1675 4900 1675
+Connection ~ 4900 1675
+Wire Wire Line
+	4675 1775 4900 1775
+Connection ~ 4900 1775
+Wire Wire Line
+	4675 1875 4900 1875
+Connection ~ 4900 1875
+$Comp
+L R R1
+U 1 1 5718D2C9
+P 8950 1425
+F 0 "R1" V 8875 1425 50  0000 C CNN
+F 1 "10K" V 8950 1425 50  0000 C CNN
+F 2 "Resistors_SMD:R_0603_HandSoldering" V 8880 1425 30  0001 C CNN
+F 3 "" H 8950 1425 30  0000 C CNN
+	1    8950 1425
+	0    1    1    0   
+$EndComp
+$Comp
+L R R2
+U 1 1 5718D6A4
+P 8950 1625
+F 0 "R2" V 8875 1625 50  0000 C CNN
+F 1 "10K" V 8950 1625 50  0000 C CNN
+F 2 "Resistors_SMD:R_0603_HandSoldering" V 8880 1625 30  0001 C CNN
+F 3 "" H 8950 1625 30  0000 C CNN
+	1    8950 1625
+	0    1    1    0   
+$EndComp
+$Comp
+L R R3
+U 1 1 5718D6FC
+P 8950 1825
+F 0 "R3" V 8875 1825 50  0000 C CNN
+F 1 "10K" V 8950 1825 50  0000 C CNN
+F 2 "Resistors_SMD:R_0603_HandSoldering" V 8880 1825 30  0001 C CNN
+F 3 "" H 8950 1825 30  0000 C CNN
+	1    8950 1825
+	0    1    1    0   
+$EndComp
+$Comp
+L R R4
+U 1 1 5718D74F
+P 8950 2025
+F 0 "R4" V 8875 2025 50  0000 C CNN
+F 1 "10K" V 8950 2025 50  0000 C CNN
+F 2 "Resistors_SMD:R_0603_HandSoldering" V 8880 2025 30  0001 C CNN
+F 3 "" H 8950 2025 30  0000 C CNN
+	1    8950 2025
+	0    1    1    0   
+$EndComp
+$Comp
+L +5V #PWR023
+U 1 1 5718E0B3
+P 9100 1425
+F 0 "#PWR023" H 9100 1275 50  0001 C CNN
+F 1 "+5V" H 9100 1565 50  0000 C CNN
+F 2 "" H 9100 1425 60  0000 C CNN
+F 3 "" H 9100 1425 60  0000 C CNN
+	1    9100 1425
+	0    1    1    0   
+$EndComp
+$Comp
+L +5V #PWR024
+U 1 1 5718E927
+P 2000 1875
+F 0 "#PWR024" H 2000 1725 50  0001 C CNN
+F 1 "+5V" H 2000 2015 50  0000 C CNN
+F 2 "" H 2000 1875 60  0000 C CNN
+F 3 "" H 2000 1875 60  0000 C CNN
+	1    2000 1875
+	0    -1   -1   0   
+$EndComp
+$Comp
+L +5V #PWR025
+U 1 1 5718F4B4
+P 3150 1875
+F 0 "#PWR025" H 3150 1725 50  0001 C CNN
+F 1 "+5V" H 3150 2015 50  0000 C CNN
+F 2 "" H 3150 1875 60  0000 C CNN
+F 3 "" H 3150 1875 60  0000 C CNN
+	1    3150 1875
+	0    -1   -1   0   
+$EndComp
+$Comp
+L +5V #PWR026
+U 1 1 5718F4FB
+P 4275 1875
+F 0 "#PWR026" H 4275 1725 50  0001 C CNN
+F 1 "+5V" H 4275 2015 50  0000 C CNN
+F 2 "" H 4275 1875 60  0000 C CNN
+F 3 "" H 4275 1875 60  0000 C CNN
+	1    4275 1875
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	4275 1875 4425 1875
+Wire Wire Line
+	3150 1875 3275 1875
+Wire Wire Line
+	2000 1875 2125 1875
+Text GLabel 2975 6175 0    60   Input ~ 0
+ENABLE
+$Comp
+L PWR_FLAG #FLG027
+U 1 1 57193684
+P 2975 6175
+F 0 "#FLG027" H 2975 6270 50  0001 C CNN
+F 1 "PWR_FLAG" H 2975 6355 50  0000 C CNN
+F 2 "" H 2975 6175 60  0000 C CNN
+F 3 "" H 2975 6175 60  0000 C CNN
+	1    2975 6175
+	0    1    1    0   
+$EndComp
+Text GLabel 8800 1425 0    60   Input ~ 0
+ENABLE
+Text GLabel 8800 2025 0    60   Input ~ 0
+TRIGGER1
+Text GLabel 8800 1825 0    60   Input ~ 0
+TRIGGER2
+Text GLabel 8800 1625 0    60   Input ~ 0
+TRIGGER3
+$Comp
+L GND #PWR028
+U 1 1 574DC256
+P 9100 1625
+F 0 "#PWR028" H 9100 1375 50  0001 C CNN
+F 1 "GND" H 9100 1475 50  0000 C CNN
+F 2 "" H 9100 1625 60  0000 C CNN
+F 3 "" H 9100 1625 60  0000 C CNN
+	1    9100 1625
+	0    -1   -1   0   
+$EndComp
+$Comp
+L GND #PWR029
+U 1 1 574DC33D
+P 9100 1825
+F 0 "#PWR029" H 9100 1575 50  0001 C CNN
+F 1 "GND" H 9100 1675 50  0000 C CNN
+F 2 "" H 9100 1825 60  0000 C CNN
+F 3 "" H 9100 1825 60  0000 C CNN
+	1    9100 1825
+	0    -1   -1   0   
+$EndComp
+$Comp
+L GND #PWR030
+U 1 1 574DC384
+P 9100 2025
+F 0 "#PWR030" H 9100 1775 50  0001 C CNN
+F 1 "GND" H 9100 1875 50  0000 C CNN
+F 2 "" H 9100 2025 60  0000 C CNN
+F 3 "" H 9100 2025 60  0000 C CNN
+	1    9100 2025
+	0    -1   -1   0   
+$EndComp
+$EndSCHEMATC

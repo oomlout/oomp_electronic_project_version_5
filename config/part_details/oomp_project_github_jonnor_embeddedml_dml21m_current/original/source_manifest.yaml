@@ -1,0 +1,38 @@
+format: kicad
+upstream_repository: https://github.com/jonnor/embeddedml.git
+upstream_commit: 4026147ee8c394f393d6fd5f1b46f26dbcdb35a2
+upstream_ref: 4026147ee8c394f393d6fd5f1b46f26dbcdb35a2
+upstream_design: projects/dollar_tinyml/hardware/dml21m/dml21m
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/projects/dollar_tinyml/hardware/dml21m/dml21m.kicad_pcb
+  sha256: 55595325ba861f64e10977e7656ffcbc0c2b4a4d4db6f14621b6ae0a908a5dd6
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/projects/dollar_tinyml/hardware/dml21m/dml21m.kicad_sch
+  sha256: 835a60dc3c5bc5d071eb1a0fa511919c1198c10c46d0822a78b01eb0c8d77426
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/projects/dollar_tinyml/hardware/dml21m/dml21m.kicad_pro
+  sha256: 502790f10390fa39b61f38ef81ee05dd7bc1c311bfba7d45edb6d589b2d3f4ec
+- path: dml20m.kicad_sym
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/projects/dollar_tinyml/hardware/dml21m/dml20m.kicad_sym
+  sha256: 69108393af8c9c31bcc868b42a6c52670215ae0f19c9fbd55dcb2112bc93cb5c
+- path: dml20m2.kicad_sym
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/projects/dollar_tinyml/hardware/dml21m/dml20m2.kicad_sym
+  sha256: 1b262ec128068310a0f0bcf821f2ca6af8edbd0cc466402a0e89a645fd841991
+- path: dml21m.pretty/Battery_CR1220-Horizontal.kicad_mod
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/projects/dollar_tinyml/hardware/dml21m/dml21m.pretty/Battery_CR1220-Horizontal.kicad_mod
+  sha256: e8c7cc929f606b6a0dcc0e5d3a72e003c05ac4ae801e511252b595b9a926c3a7
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/projects/dollar_tinyml/hardware/dml21m/fp-lib-table
+  sha256: aa10986a8d0b90e84a20cb5960308850684857a5d8422ecbf489f917dc8f529b
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/projects/dollar_tinyml/hardware/dml21m/sym-lib-table
+  sha256: 4ae439ebbd73b10ceb8ca9f78ae21dd14a89bdc6aa20b9bc19593544e159151d
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/README.md
+  sha256: 1201c024e268835a8312a70cb1eaf4a7bdda3ef7db30150406be1dd14a4447dc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/projects/dollar_tinyml/README.md
+  sha256: ef704f7a8d30d0b55252cc788951ba0446b6966f50518b6eb09ad06b00c6e1a7
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

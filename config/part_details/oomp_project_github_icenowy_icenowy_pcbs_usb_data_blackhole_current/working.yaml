@@ -1,0 +1,222 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: icenowy
+taxonomy_5: icenowy_pcbs
+project_github_user: icenowy
+project_github_repository: Icenowy-PCBs
+project_github_url: https://github.com/Icenowy/Icenowy-PCBs
+project_git_url: https://github.com/Icenowy/Icenowy-PCBs.git
+project_git_ref: 2ff1d0da752810fb13a307c2c135e4c2c407f8a9
+project_sparse_checkout: true
+project_version: current
+project_file_folder: usb-data-blackhole
+project_file_basename: usb-data-blackhole
+project_file_path: usb-data-blackhole/usb-data-blackhole
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: usb_data_blackhole
+taxonomy_7: current
+project_board: usb_data_blackhole
+project_board_name: usb-data-blackhole
+project_board_url: https://github.com/Icenowy/Icenowy-PCBs/blob/2ff1d0da752810fb13a307c2c135e4c2c407f8a9/usb-data-blackhole/usb-data-blackhole.kicad_pcb
+project_legacy_kicad_sources:
+- usb-data-blackhole/usb-data-blackhole.pro
+- usb-data-blackhole/usb-data-blackhole.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 0f341a5d2638
+  batch: 162
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 2ff1d0da752810fb13a307c2c135e4c2c407f8a9
+  files:
+    working.kicad_pcb: 3ab8d9f64ddd34f2d21782074feeb48ca1656cea4b0f6050a61e97519a683036
+    working.sch: c4e1a89766afa8065835f4eeb5128ae081e8b622060da55e5fd3d26c5cc81863
+  restriction_flags: []
+  notices: 1
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 752bcccf34804f02582fc6e52292eded9d53da1cbec129ca8fc8572c663cf332
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e5fee3bf3b5d482a42b1f7e63dee184a461ae8fc8626ee67406d2db314c42718
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: USB_A
+    footprint: Connectors:USB_A
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: USB_A
+    footprint: Icenowy_Connectors:USB_A_Plug
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 17.78
+  height: 17.145
+  thickness: 1.6
+  origin:
+  - 143.51
+  - 97.155
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 17.145
+  - - - 0.0
+      - 17.145
+    - - 17.78
+      - 17.145
+  - - - 17.78
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 17.78
+      - 17.145
+    - - 17.78
+      - 0.0
+  holes:
+  - reference: J2
+    role: locating
+    x: 11.41
+    y: 1.905
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 6.91
+    y: 1.905
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.59
+    y: 7.62
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 8.13
+    y: 7.62
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 7.62
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.7
+    y: 7.62
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.03
+    y: 10.29
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.75
+    y: 10.29
+  - reference: J2
+    pin: '1'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.66
+    y: 3.905
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pad2)
+    net: Net-(J2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 8.16
+    y: 3.905
+  - reference: J2
+    pin: '3'
+    name: Net-(J2-Pad3)
+    net: Net-(J2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 3.905
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.66
+    y: 3.905
+  - reference: J2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.16
+    y: 1.905
+  - reference: J2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.16
+    y: 1.905
+# END generated CAD

@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/greatscottgadgets/misc.git
+upstream_commit: 219830f3ff276ea2280d2f955ffb787c41baa436
+upstream_ref: 219830f3ff276ea2280d2f955ffb787c41baa436
+upstream_design: evaluation-boards/rf-switch-sp4t/rf-switch-sp4t
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/rf-switch-sp4t/rf-switch-sp4t.kicad_pcb
+  sha256: 29691656382ed4167f2ab8f7c52b37d98160065b32f63c4c2f739e7d5a3b3b04
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/rf-switch-sp4t/rf-switch-sp4t.kicad_sch
+  sha256: a549c71b835589354acb0e2f304553c5339cfe40c184660fe67695f018813a01
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/rf-switch-sp4t/rf-switch-sp4t.kicad_pro
+  sha256: c9c1806a70a39e5bf135e1d5f279fca4d0f5e7c1000e7c53ef6589185939291b
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/rf-switch-sp4t/fp-lib-table
+  sha256: 719f1de6468041e1bdee7fc4e968b167d4549f9bf370fa0b17f2470cc4642f9f
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/rf-switch-sp4t/sym-lib-table
+  sha256: ae6a3ea35ae71104c2b491ada82ccebdcae9a413a8d6df0d6953f8dde817f649
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/LICENSE
+  sha256: 39db8f9acf036595a2566ea3fe560bc7bd65d8749f088e0f4a4ef2f8a6cb4b34
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/README.md
+  sha256: c2ebbfe3280fe0b4d1fb6b5cdb3b2d5918a83a17ce08661eb3f16eb92ac7f967
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - evaluation-boards/rf-switch-sp4t/fp-lib-table
+  - evaluation-boards/rf-switch-sp4t/sym-lib-table
+  footprints: 73
+  symbols: 146
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

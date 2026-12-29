@@ -1,0 +1,450 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: freetronics
+taxonomy_5: poereg
+project_github_user: freetronics
+project_github_repository: POEREG
+project_github_url: https://github.com/freetronics/POEREG
+project_git_url: https://github.com/freetronics/POEREG.git
+project_git_ref: 5120999bed9b5e3e5d29492cad3888533dd744aa
+project_sparse_checkout: true
+project_version: current
+project_file_folder: Hardware
+project_file_basename: POEREG
+project_file_path: Hardware/POEREG
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: poereg
+taxonomy_7: current
+project_board: poereg
+project_board_name: POEREG
+project_board_url: https://github.com/freetronics/POEREG/blob/5120999bed9b5e3e5d29492cad3888533dd744aa/Hardware/POEREG.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-README.md
+  - upstream/2-Contrib.txt
+  - upstream/3-License_TAPR.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 2139f60f1a33
+  linked_cad: true
+  batch: 23
+hardware_evidence:
+  licence: TAPR-OHL-1.0
+  scope: Hardware only. Separate code terms. Check notification and modification conditions.
+  source: upstream/1-README.md
+  line: 47
+  evidence: The hardware portion of this project is licensed under the TAPR Open Hardware License
+  sha256: 69a6d4a91cfd7ebdde76c5ad2f6b460660074ec3a32f1d0c3fafab4ac1d8434e
+  url: https://raw.githubusercontent.com/freetronics/POEREG/5120999bed9b5e3e5d29492cad3888533dd744aa/README.md
+  commit: 5120999bed9b5e3e5d29492cad3888533dd744aa
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 47985b62a441345d0f8940d0f732ad1d126183fe1ca8bd64881a63c29092ca6a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a586c62457b8f0664fc08224d4a6cd6d8a33f0409dc2076203aeb4943fe5eacb
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: M01-PLAIN
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: LED1
+    value: BLUE
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_blue
+    candidate: null
+  - reference: R1
+    value: 4K7
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: C1
+    value: 100uF 25V
+    footprint: working-import-fps:PANASONIC_D
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: REG1
+    value: AG9912LP
+    footprint: working-import-fps:AG9900LP
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: PoE Header
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: C2
+    value: 10uF 1206
+    footprint: working-import-fps:EIA3216
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: M01-PLAIN
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: SJ1
+    value: SJC-NORMAL
+    footprint: working-import-fps:SJC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 22.94
+  height: 33.02
+  thickness: 1.6
+  origin:
+  - 198.5245
+  - 131.9911
+  outline:
+  - - - 0.0
+      - 16.478
+    - - 0.0
+      - 31.75
+  - - - 0.0
+      - 16.478
+    - - 0.0
+      - 16.478
+    - - 0.0043
+      - 16.3731
+    - - 0.0173
+      - 16.269
+    - - 0.0389
+      - 16.1662
+    - - 0.0688
+      - 16.0656
+    - - 0.107
+      - 15.9678
+    - - 0.1531
+      - 15.8735
+    - - 0.2068
+      - 15.7834
+    - - 0.2678
+      - 15.6979
+    - - 0.3356
+      - 15.6179
+    - - 0.4099
+      - 15.5436
+    - - 0.4899
+      - 15.4758
+    - - 0.5754
+      - 15.4148
+    - - 0.6655
+      - 15.3611
+    - - 0.7598
+      - 15.315
+    - - 0.8576
+      - 15.2768
+    - - 0.9582
+      - 15.2469
+    - - 1.061
+      - 15.2253
+    - - 1.1651
+      - 15.2123
+    - - 1.27
+      - 15.208
+    - - 1.27
+      - 15.208
+  - - - 1.27
+      - 33.02
+    - - 1.1516
+      - 32.9982
+    - - 1.0354
+      - 32.967
+    - - 0.922
+      - 32.9265
+    - - 0.8123
+      - 32.877
+    - - 0.7069
+      - 32.8189
+    - - 0.6065
+      - 32.7525
+    - - 0.5118
+      - 32.6783
+    - - 0.4233
+      - 32.5967
+    - - 0.3417
+      - 32.5082
+    - - 0.2675
+      - 32.4135
+    - - 0.2011
+      - 32.3131
+    - - 0.143
+      - 32.2077
+    - - 0.0935
+      - 32.0979
+    - - 0.053
+      - 31.9846
+    - - 0.0218
+      - 31.8684
+    - - 0.0
+      - 31.75
+  - - - 1.27
+      - 33.02
+    - - 21.67
+      - 33.02
+  - - - 5.08
+      - 15.208
+    - - 1.27
+      - 15.208
+  - - - 7.62
+      - 1.27
+    - - 7.62
+      - 12.668
+  - - - 7.62
+      - 1.27
+    - - 7.6418
+      - 1.1516
+    - - 7.673
+      - 1.0354
+    - - 7.7135
+      - 0.922
+    - - 7.763
+      - 0.8123
+    - - 7.8211
+      - 0.7069
+    - - 7.8875
+      - 0.6065
+    - - 7.9617
+      - 0.5118
+    - - 8.0433
+      - 0.4233
+    - - 8.1318
+      - 0.3417
+    - - 8.2265
+      - 0.2675
+    - - 8.3269
+      - 0.2011
+    - - 8.4323
+      - 0.143
+    - - 8.542
+      - 0.0935
+    - - 8.6554
+      - 0.053
+    - - 8.7716
+      - 0.0218
+    - - 8.89
+      - 0.0
+  - - - 7.62
+      - 12.668
+    - - 7.6113
+      - 12.8778
+    - - 7.5854
+      - 13.0861
+    - - 7.5423
+      - 13.2915
+    - - 7.4824
+      - 13.4927
+    - - 7.4061
+      - 13.6883
+    - - 7.3139
+      - 13.8769
+    - - 7.2064
+      - 14.0572
+    - - 7.0844
+      - 14.2281
+    - - 6.9487
+      - 14.3883
+    - - 6.8003
+      - 14.5367
+    - - 6.6401
+      - 14.6724
+    - - 6.4692
+      - 14.7944
+    - - 6.2889
+      - 14.9019
+    - - 6.1003
+      - 14.9941
+    - - 5.9047
+      - 15.0704
+    - - 5.7035
+      - 15.1303
+    - - 5.4981
+      - 15.1734
+    - - 5.2898
+      - 15.1993
+    - - 5.08
+      - 15.208
+  - - - 21.67
+      - 0.0
+    - - 8.89
+      - 0.0
+  - - - 21.67
+      - 0.0
+    - - 21.7749
+      - 0.0043
+    - - 21.879
+      - 0.0173
+    - - 21.9818
+      - 0.0389
+    - - 22.0824
+      - 0.0688
+    - - 22.1801
+      - 0.107
+    - - 22.2744
+      - 0.1531
+    - - 22.3646
+      - 0.2068
+    - - 22.45
+      - 0.2678
+    - - 22.5301
+      - 0.3357
+    - - 22.6043
+      - 0.4099
+    - - 22.6722
+      - 0.49
+    - - 22.7332
+      - 0.5754
+    - - 22.7869
+      - 0.6656
+    - - 22.833
+      - 0.7599
+    - - 22.8712
+      - 0.8576
+    - - 22.9011
+      - 0.9582
+    - - 22.9227
+      - 1.061
+    - - 22.9357
+      - 1.1651
+    - - 22.94
+      - 1.27
+  - - - 22.94
+      - 31.75
+    - - 22.94
+      - 31.75
+    - - 22.9357
+      - 31.8549
+    - - 22.9227
+      - 31.959
+    - - 22.9011
+      - 32.0618
+    - - 22.8712
+      - 32.1624
+    - - 22.833
+      - 32.2602
+    - - 22.7869
+      - 32.3545
+    - - 22.7332
+      - 32.4446
+    - - 22.6722
+      - 32.5301
+    - - 22.6044
+      - 32.6101
+    - - 22.5301
+      - 32.6844
+    - - 22.4501
+      - 32.7522
+    - - 22.3646
+      - 32.8132
+    - - 22.2745
+      - 32.8669
+    - - 22.1802
+      - 32.913
+    - - 22.0824
+      - 32.9512
+    - - 21.9818
+      - 32.9811
+    - - 21.879
+      - 33.0027
+    - - 21.7749
+      - 33.0157
+    - - 21.67
+      - 33.02
+    - - 21.67
+      - 33.02
+  - - - 22.94
+      - 31.75
+    - - 22.94
+      - 1.27
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 19.05
+    y: 1.27
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 31.75
+  - reference: J1
+    pin: '2'
+    name: VIN-
+    net: VIN-
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 29.21
+  - reference: J1
+    pin: '3'
+    name: VIN+
+    net: VIN+
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 26.67
+  - reference: J1
+    pin: '4'
+    name: +VDC
+    net: +VDC
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 24.13
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 31.75
+# END generated CAD

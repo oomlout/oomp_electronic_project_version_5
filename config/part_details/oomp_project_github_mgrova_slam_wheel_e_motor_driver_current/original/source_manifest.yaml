@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/mgrova/SLAM_Wheel-E.git
+upstream_commit: c4879c20e14fab0ad2cd6c86704c5cfb6e2a71e6
+upstream_ref: c4879c20e14fab0ad2cd6c86704c5cfb6e2a71e6
+upstream_design: Hardware/motor_driver_mk1/motor_driver
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mgrova/SLAM_Wheel-E/c4879c20e14fab0ad2cd6c86704c5cfb6e2a71e6/Hardware/motor_driver_mk1/motor_driver.kicad_pcb
+  sha256: 260a316bf9f698786c8e9cad6cc588ba2eb99f2ee3df804d27ad9e4326aa6f8b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mgrova/SLAM_Wheel-E/c4879c20e14fab0ad2cd6c86704c5cfb6e2a71e6/Hardware/motor_driver_mk1/motor_driver.sch
+  sha256: 44ca7b97830ae91e5dabc6ca224c8c795ed360866dfea5124ac359e11ed889d8
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mgrova/SLAM_Wheel-E/c4879c20e14fab0ad2cd6c86704c5cfb6e2a71e6/Hardware/motor_driver_mk1/motor_driver.pro
+  sha256: 05de35ab0ebffd0a41ff86eac28167cdb4ca2a47a65d3e38210b11679746b1c5
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mgrova/SLAM_Wheel-E/c4879c20e14fab0ad2cd6c86704c5cfb6e2a71e6/Hardware/motor_driver_mk1/motor_driver-cache.lib
+  sha256: 2ed6f7fefc13842938d25b596157aa2a8961953d923114e5a3a07f430455af20
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mgrova/SLAM_Wheel-E/c4879c20e14fab0ad2cd6c86704c5cfb6e2a71e6/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/mgrova/SLAM_Wheel-E/c4879c20e14fab0ad2cd6c86704c5cfb6e2a71e6/README.md
+  sha256: b739b2472fb0eda87f2f975bdd22753f26613cd852cfdcb59c785a0698d8f101
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

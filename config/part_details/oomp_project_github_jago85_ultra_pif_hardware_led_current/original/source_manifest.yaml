@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/jago85/UltraPIF_Hardware.git
+upstream_commit: 36978bc9ee9cd4313d5bb5ad45c0e83469e7268a
+upstream_ref: 36978bc9ee9cd4313d5bb5ad45c0e83469e7268a
+upstream_design: led/led
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jago85/UltraPIF_Hardware/36978bc9ee9cd4313d5bb5ad45c0e83469e7268a/led/led.kicad_pcb
+  sha256: e675b89c01a2c751e9cd2dca7b7b0f2a75e3e079e04df90b0b20ed17cd8fcbb9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jago85/UltraPIF_Hardware/36978bc9ee9cd4313d5bb5ad45c0e83469e7268a/led/led.sch
+  sha256: 254250318d2c1974345a4ad5034270e4e4a1b84247b45824a3f293af5b3afd46
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jago85/UltraPIF_Hardware/36978bc9ee9cd4313d5bb5ad45c0e83469e7268a/led/led.pro
+  sha256: 41ff293add04402a916e82a455f35d788ed1c5b8688916c0cf616e8d523af435
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jago85/UltraPIF_Hardware/36978bc9ee9cd4313d5bb5ad45c0e83469e7268a/led/led-cache.lib
+  sha256: 12a656a66c47d3a2ed776f7d0f9c3b520514dc159b1fcc375eabc3b70504f266
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/jago85/UltraPIF_Hardware/36978bc9ee9cd4313d5bb5ad45c0e83469e7268a/LICENSE.md
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jago85/UltraPIF_Hardware/36978bc9ee9cd4313d5bb5ad45c0e83469e7268a/README.md
+  sha256: 38404ca417fb6a03a1a8f5512470e0c224d1e2e7bcceb69677989916bfffcff8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,45 @@
+title: POWERHAT
+family: power_converter_buck
+pattern:
+- board_pattern
+- power
+- converter
+- buck
+note: A K7805 module supplies 5 V to a 40-position header and two distribution rows.
+check: Check the board orientation and module input range before use.
+nodes:
+- - connector/power
+  - Barrel input
+  - - J1
+    - C1
+  - The jack and input capacitor connect to VBAT.
+- - power_supply/converter/buck
+  - 5 V conversion
+  - - REG1
+    - C2
+    - LED1
+    - R1
+  - The module connects VBAT to the 5 V output with a 10 µF capacitor.
+- - connector/power
+  - Supply headers
+  - - U$2
+    - JP1
+    - JP2
+  - Only supply and ground are present at the 40-pin header. Two rows distribute them separately.
+edges:
+- - 0
+  - 1
+  - Input
+  - VBAT
+- - 1
+  - 2
+  - Output
+  - 5V
+nested:
+  B2:
+  - module: indicator
+    label: Output indicator
+    refs:
+    - LED1
+    - R1
+    note: The blue LED and resistor span 5 V and return.

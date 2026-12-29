@@ -1,0 +1,43 @@
+format: kicad
+upstream_repository: https://github.com/jkominek/piano-conversion.git
+upstream_commit: 59c0b437d8d34075846fe6bd410fccb402b1dabe
+upstream_ref: 59c0b437d8d34075846fe6bd410fccb402b1dabe
+upstream_design: hardware/main-board/main-board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/main-board/main-board.kicad_pcb
+  sha256: fbc48d1d07e66a5e65af86e1dee74e433e35564ae0ac8a85a57cca2a12640f38
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/main-board/main-board.kicad_sch
+  sha256: 2a856ca3ffcbabc56a7a3af0156020c23ae50c1db1d76cb749851d36713a8663
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/main-board/main-board.kicad_pro
+  sha256: ab58e3055785f2eee4f21f32fa32902cc4159145fdf33f6bc49a7ccad97fd288
+- path: Power.kicad_sch
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/main-board/Power.kicad_sch
+  sha256: fc3190a2f4430ab5511c08368472c4e361b5f76895b90b89c6ccc2b6fac816ae
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/main-board/fp-lib-table
+  sha256: d1ca5a347a61538a50d3445fbbdaa6bbf9408ada7d6f6a756cf74fcbc5dfc0c3
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/main-board/sym-lib-table
+  sha256: df1f39aec6339a749b2007c1dc428ef0f426736437febf8b8f82227ad2aa640c
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/LICENSE
+  sha256: a861632bb30440bb926f6f0fd7b1f93aa4e0a57a4b0f0a5f2bd0f3f1fb8630a6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/README.md
+  sha256: db4c42d4ce83c96a9eb0a75338250647e006518617d67da72540e4594a837226
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/README.md
+  sha256: 7ee4b198957b0ce963e738be8840fb8f0eb5dc189a148a127fa71ab3f288f009
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/main-board/fp-lib-table
+  - hardware/main-board/sym-lib-table
+  footprints: 152
+  symbols: 238
+  sheets: 2
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

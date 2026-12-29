@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/mark-belbin/motor-controller.git
+upstream_commit: f2d5679f1a071e67b399c5067814610af8afba9b
+upstream_ref: f2d5679f1a071e67b399c5067814610af8afba9b
+upstream_design: hardware/RPM Sensor/RPM Sensor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/hardware/RPM%20Sensor/RPM%20Sensor.kicad_pcb
+  sha256: e82c72498f9f390a1b1bff3960147e5a01cd10d5e0de1ca9477128f63387da84
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/hardware/RPM%20Sensor/RPM%20Sensor.sch
+  sha256: 611af160d10da7ace5586fe19c1ddc9118580f6308c070d097a7e07786cc8886
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/hardware/RPM%20Sensor/RPM%20Sensor.pro
+  sha256: 2acde2ab56a89fcb1ae3b2c152da3e62d3a07da6e2e89a7ceb064ba1fc0e3f64
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/hardware/RPM%20Sensor/RPM%20Sensor-cache.lib
+  sha256: 4d41d232a3261f75908d183f6a54d1941c6374fb8044eee0929853a06f4605e4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/README.md
+  sha256: 38b6df94d62bf1d0c8a7584ad3e50e28f716c86a45596237f192ca1a8c96e632
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

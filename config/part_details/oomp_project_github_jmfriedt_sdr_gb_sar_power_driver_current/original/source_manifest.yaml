@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/jmfriedt/SDR-GB-SAR.git
+upstream_commit: 1340a0b1cf03495222ec96971261a4f8081c1c2d
+upstream_ref: 1340a0b1cf03495222ec96971261a4f8081c1c2d
+upstream_design: power_driver/power_driver
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jmfriedt/SDR-GB-SAR/1340a0b1cf03495222ec96971261a4f8081c1c2d/power_driver/power_driver.kicad_pcb
+  sha256: 19a3615c67e9c26afc957cf96a8b7195b34eed1f8f39488d490667f9ee5a1468
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/jmfriedt/SDR-GB-SAR/1340a0b1cf03495222ec96971261a4f8081c1c2d/power_driver/power_driver.kicad_sch
+  sha256: 0baa37986a99cfac4af91b283031edddae8c13d303c0f3e8bd15ec174252eb26
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/jmfriedt/SDR-GB-SAR/1340a0b1cf03495222ec96971261a4f8081c1c2d/power_driver/power_driver.kicad_pro
+  sha256: fd301c30845fa08c223c258b776bff87d680c7ee1924eb5de9e6de0ecec444ba
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/jmfriedt/SDR-GB-SAR/1340a0b1cf03495222ec96971261a4f8081c1c2d/README.md
+  sha256: eb24dabed6334fd2f7884e9244bc2919206923bff6dd54af01df0757036a2c8f
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jmfriedt/SDR-GB-SAR/1340a0b1cf03495222ec96971261a4f8081c1c2d/power_driver/README.md
+  sha256: cd4d63d525f30bb1e79fa8bb022b51593cbe1200aadb0f699d0dde52b225fbf0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

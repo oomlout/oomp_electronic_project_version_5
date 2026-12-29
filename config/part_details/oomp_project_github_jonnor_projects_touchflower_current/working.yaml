@@ -1,0 +1,316 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: jonnor
+taxonomy_5: projects
+project_github_user: jonnor
+project_github_repository: projects
+project_github_url: https://github.com/jonnor/projects
+project_git_url: https://github.com/jonnor/projects.git
+project_git_ref: 88bf59accd405e3e42babad0dd5706febb1889a0
+project_sparse_checkout: true
+project_version: current
+project_file_folder: jewelry/touchflower/touchflower
+project_file_basename: touchflower
+project_file_path: jewelry/touchflower/touchflower/touchflower
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: touchflower
+taxonomy_7: current
+project_board: touchflower
+project_board_name: touchflower
+project_board_url: https://github.com/jonnor/projects/blob/88bf59accd405e3e42babad0dd5706febb1889a0/jewelry/touchflower/touchflower/touchflower.kicad_pcb
+project_legacy_kicad_sources:
+- jewelry/touchflower/touchflower/touchflower.pro
+- jewelry/touchflower/touchflower/touchflower.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-README.md
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: b3f5959ff943
+  batch: 164
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 88bf59accd405e3e42babad0dd5706febb1889a0
+  files:
+    working.kicad_pcb: 506b942781dcb95c9c3eb0d62e09a541e6d637be27374d28f4a5c93609c46061
+    working.sch: 1b824adf8d263c2ac5ed3ddf84c20636f5db92616323f97a9198725439fbe32c
+  restriction_flags: []
+  notices: 2
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ad5069b0a4e9398c157632712929d032b6591b4d619e36237aada04751dff3b5
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1114f9c3c24f741e9b84f26fefc98bba8faa42b811b2b21b377842ccc52a02f9
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x01
+    footprint: Pin_Headers:Pin_Header_Straight_1x01_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: C
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LEDs:LED_1206_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: J3
+    value: Conn_01x01
+    footprint: Pin_Headers:Pin_Header_Straight_1x01_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: TPP223-BA6
+    footprint: touchflower:SOT-223-6-extraspace
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: R
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x01
+    footprint: Pin_Headers:Pin_Header_Straight_1x01_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 10.6
+  height: 10.6
+  thickness: 1.6
+  origin:
+  - -5.3
+  - -5.3
+  outline:
+  - - - 10.6
+      - 5.3
+    - - 10.5819
+      - 5.7377
+    - - 10.5277
+      - 6.1724
+    - - 10.4378
+      - 6.6011
+    - - 10.3128
+      - 7.0209
+    - - 10.1536
+      - 7.429
+    - - 9.9612
+      - 7.8225
+    - - 9.737
+      - 8.1988
+    - - 9.4824
+      - 8.5553
+    - - 9.1993
+      - 8.8896
+    - - 8.8896
+      - 9.1993
+    - - 8.5553
+      - 9.4824
+    - - 8.1988
+      - 9.737
+    - - 7.8225
+      - 9.9612
+    - - 7.429
+      - 10.1536
+    - - 7.0209
+      - 10.3128
+    - - 6.6011
+      - 10.4378
+    - - 6.1724
+      - 10.5277
+    - - 5.7377
+      - 10.5819
+    - - 5.3
+      - 10.6
+    - - 5.3
+      - 10.6
+    - - 4.8623
+      - 10.5819
+    - - 4.4276
+      - 10.5277
+    - - 3.9989
+      - 10.4378
+    - - 3.5791
+      - 10.3128
+    - - 3.171
+      - 10.1536
+    - - 2.7775
+      - 9.9612
+    - - 2.4012
+      - 9.737
+    - - 2.0447
+      - 9.4824
+    - - 1.7104
+      - 9.1993
+    - - 1.4007
+      - 8.8896
+    - - 1.1176
+      - 8.5553
+    - - 0.863
+      - 8.1988
+    - - 0.6388
+      - 7.8225
+    - - 0.4464
+      - 7.429
+    - - 0.2872
+      - 7.0209
+    - - 0.1622
+      - 6.6011
+    - - 0.0723
+      - 6.1724
+    - - 0.0181
+      - 5.7377
+    - - 0.0
+      - 5.3
+    - - 0.0
+      - 5.3
+    - - 0.0181
+      - 4.8623
+    - - 0.0723
+      - 4.4276
+    - - 0.1622
+      - 3.9989
+    - - 0.2872
+      - 3.5791
+    - - 0.4464
+      - 3.171
+    - - 0.6388
+      - 2.7775
+    - - 0.863
+      - 2.4012
+    - - 1.1176
+      - 2.0447
+    - - 1.4007
+      - 1.7104
+    - - 1.7104
+      - 1.4007
+    - - 2.0447
+      - 1.1176
+    - - 2.4012
+      - 0.863
+    - - 2.7775
+      - 0.6388
+    - - 3.171
+      - 0.4464
+    - - 3.5791
+      - 0.2872
+    - - 3.9989
+      - 0.1622
+    - - 4.4276
+      - 0.0723
+    - - 4.8623
+      - 0.0181
+    - - 5.3
+      - 0.0
+    - - 5.3
+      - 0.0
+    - - 5.7377
+      - 0.0181
+    - - 6.1724
+      - 0.0723
+    - - 6.6011
+      - 0.1622
+    - - 7.0209
+      - 0.2872
+    - - 7.429
+      - 0.4464
+    - - 7.8225
+      - 0.6388
+    - - 8.1988
+      - 0.863
+    - - 8.5553
+      - 1.1176
+    - - 8.8896
+      - 1.4007
+    - - 9.1993
+      - 1.7104
+    - - 9.4824
+      - 2.0447
+    - - 9.737
+      - 2.4012
+    - - 9.9612
+      - 2.7775
+    - - 10.1536
+      - 3.171
+    - - 10.3128
+      - 3.5791
+    - - 10.4378
+      - 3.9989
+    - - 10.5277
+      - 4.4276
+    - - 10.5819
+      - 4.8623
+    - - 10.6
+      - 5.3
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.84
+    y: 8.856
+  - reference: J3
+    pin: '1'
+    name: /sensor
+    net: /sensor
+    description: PCB net, function unverified
+    side: front
+    x: 2.125
+    y: 8.602
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.49
+    y: 2.76
+# END generated CAD

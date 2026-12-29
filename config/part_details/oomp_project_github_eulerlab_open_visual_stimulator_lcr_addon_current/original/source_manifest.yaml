@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/eulerlab/open-visual-stimulator.git
+upstream_commit: c628fb573bcde3dd4c0369f16222ea2575973ced
+upstream_ref: c628fb573bcde3dd4c0369f16222ea2575973ced
+upstream_design: boards/lcr_add-on/Lcr_addon
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/boards/lcr_add-on/Lcr_addon.kicad_pcb
+  sha256: 22a9b0a1485d39053639a9297e9cf3d9313827f3339baed1304df3eda5fde20b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/boards/lcr_add-on/Lcr_addon.sch
+  sha256: ad2fbc37e3a7dcd458ff09d9cfad07a7f5060bd6db50414b895fb61002f9e7fc
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/boards/lcr_add-on/Lcr_addon.pro
+  sha256: 95d9fe80730baebe64f737067e4b4936bd7649d8ad8586235f4ab5f634f8aba8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/boards/lcr_add-on/Lcr_addon-cache.lib
+  sha256: 4e72795aa9cd2fb22bee723ce356ac74d7a8ad5466142f34a73ef61dbee84b6d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/LICENSE
+  sha256: 8f09fa2856f7c236514106206059f9182313c380c31a7144a8b00eb7aeda4f2b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/README.md
+  sha256: 5ee5900ce30c1ff76c31809c59a63723e6e500470ca815fe1c6b4701de4cbddd
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/boards/lcr_add-on/README.md
+  sha256: b0866460cb47c594dbb1dd71e7288af1e74090c5e20cb4a7d796eaedf5f777fa
+- path: upstream/4-readme.md
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/boards/readme.md
+  sha256: d5400bf9f94b7361f5c94b58dcb78532f372d13bba3970b142da8fceb8ea6de6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

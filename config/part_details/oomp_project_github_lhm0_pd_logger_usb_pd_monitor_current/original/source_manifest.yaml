@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/lhm0/pd_logger.git
+upstream_commit: b2d2148cbcd9296b6503f4aecc88e49c6bd66b5a
+upstream_ref: b2d2148cbcd9296b6503f4aecc88e49c6bd66b5a
+upstream_design: electronics/USB_PD_monitor_STM32_V1/USB_PD_monitor_V1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/lhm0/pd_logger/b2d2148cbcd9296b6503f4aecc88e49c6bd66b5a/electronics/USB_PD_monitor_STM32_V1/USB_PD_monitor_V1.kicad_pcb
+  sha256: ea1755e440a3f92ad57f1f371865ec8c02aa3355a60adbb75aa5d52d2b8ec9fe
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/lhm0/pd_logger/b2d2148cbcd9296b6503f4aecc88e49c6bd66b5a/electronics/USB_PD_monitor_STM32_V1/USB_PD_monitor_V1.kicad_sch
+  sha256: a36cb24766144775acdf382081eea3287f454c39683e04d1cb321a2133d3094c
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/lhm0/pd_logger/b2d2148cbcd9296b6503f4aecc88e49c6bd66b5a/electronics/USB_PD_monitor_STM32_V1/USB_PD_monitor_V1.kicad_pro
+  sha256: a764aeb1a552d6edfb4b164d47a28cb0626325f4efd6fed603778bbe1b40e5b8
+- path: current_sensing.kicad_sch
+  source_url: https://raw.githubusercontent.com/lhm0/pd_logger/b2d2148cbcd9296b6503f4aecc88e49c6bd66b5a/electronics/USB_PD_monitor_STM32_V1/current_sensing.kicad_sch
+  sha256: 5ff0eff0342face270458fe51c142c5fb08d423e69980e6ab4b8d5e9b1a020d1
+- path: MCU.kicad_sch
+  source_url: https://raw.githubusercontent.com/lhm0/pd_logger/b2d2148cbcd9296b6503f4aecc88e49c6bd66b5a/electronics/USB_PD_monitor_STM32_V1/MCU.kicad_sch
+  sha256: 001ddd0b583375d7c3e05ede8237af03ed088dfe365bbcc99f41a8a4a258acbf
+- path: upstream/1-License.txt
+  source_url: https://raw.githubusercontent.com/lhm0/pd_logger/b2d2148cbcd9296b6503f4aecc88e49c6bd66b5a/License.txt
+  sha256: 1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/lhm0/pd_logger/b2d2148cbcd9296b6503f4aecc88e49c6bd66b5a/readme.md
+  sha256: bde77f49da0c6f74f9cf39db0a139532a697cea03f773815b7f198db5baf7fff
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

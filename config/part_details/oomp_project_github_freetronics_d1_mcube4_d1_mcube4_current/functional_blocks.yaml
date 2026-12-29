@@ -1,0 +1,41 @@
+title: D1MCUBE4
+family: interface_level_translation
+pattern:
+- board_pattern
+- interface
+- level_translation
+note: A host GPIO signal is translated for an external data connection.
+check: The APA106 position shows no connection to DATA. Verify its relationship to the assembled circuit.
+nodes:
+- - connector/gpio/header
+  - Host headers
+  - - H1
+    - H2
+  - The two eight-way headers expose D5 and both logic supplies.
+- - interface/level_translation
+  - Data level shifter
+  - - U$3
+    - R1
+    - R2
+  - D5 and DATA connect through a MOSFET with pull-ups to different supplies.
+- - connector/header/power_data
+  - External pixel connections
+  - - JP1
+    - JP2
+    - JP3
+    - JP4
+  - The four pads expose ground twice, 5 V and DATA.
+- - lighting/addressable_led
+  - APA106 position
+  - - U$2
+  - Only VDD and ground have named connections to the pixel footprint.
+edges:
+- - 0
+  - 1
+  - Control
+  - D5
+- - 1
+  - 2
+  - Output
+  - DATA
+nested: {}

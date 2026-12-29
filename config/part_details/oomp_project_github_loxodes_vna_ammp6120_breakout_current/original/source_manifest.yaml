@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/ammp6120_breakout/ammp6120_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/ammp6120_breakout/ammp6120_breakout.kicad_pcb
+  sha256: 8e1128c4f22e1e4ef03902c969d0d9ac91c031375803ca65671e73658e744767
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/ammp6120_breakout/ammp6120_breakout.sch
+  sha256: 443e1123671871ee060dc4b98668b8e9685600a8c2d87605b1ec59db7960a492
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/ammp6120_breakout/ammp6120_breakout.pro
+  sha256: a02381fd54d6fa8eb96761814a0fecd8151863dd33f6ceb769b7dc72d25af7bf
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/ammp6120_breakout/ammp6120_breakout-cache.lib
+  sha256: ddc2993539a26c9f8018399098940f981b0d80cf7f75dfdd63f748a296db0f86
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

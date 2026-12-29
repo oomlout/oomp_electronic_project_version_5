@@ -1,0 +1,35 @@
+title: BeeBlue
+family: radio_bluetooth
+pattern:
+- board_pattern
+- radio
+- bluetooth
+note: An HC-05 module connects to an XBee-format footprint through two optional configuration links.
+check: Check jumper state and module pin functions. The copper uses anonymous net labels.
+nodes:
+- - connector/module
+  - XBee socket
+  - - XB1
+  - The XBee footprint exposes three direct nets to the HC-05 and a separate reset option.
+- - radio/bluetooth
+  - HC-05 module
+  - - U1
+    - SJ1
+    - SJ2
+  - The Bluetooth module connects to XB1 with optional configuration links.
+edges:
+- - 0
+  - 1
+  - Module connections
+  - N$2
+  - N$3
+  - N$4
+  - N$6
+nested:
+  B2:
+  - module: configuration
+    label: Mode and reset links
+    refs:
+    - SJ1
+    - SJ2
+    note: SJ1 is marked COMMAND MODE and SJ2 RESET ENABLE.

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/sk099-microsynkie/microsynkie
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk099-microsynkie/microsynkie.kicad_pcb
+  sha256: b047c0c9c19eb0c3f243affec679d3546c7e6c433a772be7e11d7366abbc8148
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk099-microsynkie/microsynkie.sch
+  sha256: f598f8094dbe83688262c6930e874000c0834128bf81ea70992b310e76134c79
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk099-microsynkie/microsynkie.pro
+  sha256: 2fb264bd0a8a194f19277873daa4d456285961704630fd62ec7f7b8a65a4d174
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk099-microsynkie/microsynkie-cache.lib
+  sha256: 363dc9a9dff39fdc4b8bd571187dc610e596c17a193cc9b21657efb9925cd4c3
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

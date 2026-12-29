@@ -1,0 +1,550 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: greatscottgadgets
+taxonomy_5: misc
+project_github_user: greatscottgadgets
+project_github_repository: misc
+project_github_url: https://github.com/greatscottgadgets/misc
+project_git_url: https://github.com/greatscottgadgets/misc.git
+project_git_ref: 219830f3ff276ea2280d2f955ffb787c41baa436
+project_sparse_checkout: true
+project_version: current
+project_file_folder: evaluation-boards/sky13350
+project_file_basename: sky13350
+project_file_path: evaluation-boards/sky13350/sky13350
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: sky13350
+taxonomy_7: current
+project_board: sky13350
+project_board_name: sky13350
+project_board_url: https://github.com/greatscottgadgets/misc/blob/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/sky13350/sky13350.kicad_pcb
+project_legacy_kicad_sources:
+- evaluation-boards/sky13350/sky13350.pro
+- evaluation-boards/sky13350/sky13350.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: b90adcb8d60a
+  batch: 154
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 219830f3ff276ea2280d2f955ffb787c41baa436
+  files:
+    working.kicad_pcb: b37bc7cf11b4e51b082513f22e41bfebb0de1831b4a692ae90e11fdacf29a863
+    working.sch: b0f9cbe78302540d28587c77dd224280844c95d981bd44b1c9a981426dee5866
+  restriction_flags:
+  - upstream/1-LICENSE
+  notices: 2
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d85a3304afaa455e55b6041773bb1a2b5fa8690437f2fb12b079dc441dd713d4
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9182ff5aca5dc3a3af38a8abf3a07991a1f2710c7f348d2c7db191cde4ffe212
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: gsg-modules:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: gsg-modules:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 100nF
+    footprint: gsg-modules:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: SMA
+    footprint: gsg-modules:SMA-VERTICAL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: SMA
+    footprint: gsg-modules:SMA-VERTICAL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: SMA
+    footprint: gsg-modules:SMA-VERTICAL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: CONN_01X03
+    footprint: gsg-modules:HEADER-1x3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: CONN_01X03
+    footprint: gsg-modules:HEADER-1x3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P3
+    value: CONN_01X03
+    footprint: gsg-modules:HEADER-1x3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P4
+    value: CONN_01X03
+    footprint: gsg-modules:HEADER-1x3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P5
+    value: CONN_01X03
+    footprint: gsg-modules:HEADER-1x3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P6
+    value: CONN_01X03
+    footprint: gsg-modules:HEADER-1x3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P7
+    value: CONN_01X02
+    footprint: gsg-modules:HEADER-1x2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P8
+    value: CONN_01X02
+    footprint: gsg-modules:HEADER-1x2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: SKY13350
+    footprint: gsg-modules:SKY13350-385LF
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 33pF
+    footprint: gsg-modules:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_33_pico_farad
+    candidate: null
+  - reference: C5
+    value: 33pF
+    footprint: gsg-modules:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_33_pico_farad
+    candidate: null
+  - reference: L1
+    value: 15uH
+    footprint: gsg-modules:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0603_15_micro_henry
+  - reference: L2
+    value: 15uH
+    footprint: gsg-modules:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0603_15_micro_henry
+  - reference: L3
+    value: 15uH
+    footprint: gsg-modules:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0603_15_micro_henry
+  - reference: L4
+    value: 15uH
+    footprint: gsg-modules:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0603_15_micro_henry
+  - reference: L5
+    value: 15uH
+    footprint: gsg-modules:0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0603_15_micro_henry
+  status: ready
+  width: 42.164
+  height: 32.004
+  thickness: 1.6
+  origin:
+  - 131.318
+  - 81.788
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 42.164
+      - 0.0
+  - - - 0.0
+      - 32.004
+    - - 0.0
+      - 0.0
+  - - - 42.164
+      - 0.0
+    - - 42.164
+      - 32.004
+  - - - 42.164
+      - 32.004
+    - - 0.0
+      - 32.004
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(C1-Pad2)
+    net: Net-(C1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 4.699
+    y: 20.066
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.159
+    y: 17.526
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.159
+    y: 22.606
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.239
+    y: 17.526
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.239
+    y: 22.606
+  - reference: J2
+    pin: '1'
+    name: Net-(C2-Pad1)
+    net: Net-(C2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 37.465
+    y: 20.066
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 34.925
+    y: 17.526
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 34.925
+    y: 22.606
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 40.005
+    y: 17.526
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 40.005
+    y: 22.606
+  - reference: J3
+    pin: '1'
+    name: Net-(C3-Pad1)
+    net: Net-(C3-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 21.082
+    y: 4.699
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.542
+    y: 2.159
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.542
+    y: 7.239
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.622
+    y: 2.159
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.622
+    y: 7.239
+  - reference: P1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.192
+    y: 24.384
+  - reference: P1
+    pin: '2'
+    name: Net-(L1-Pad1)
+    net: Net-(L1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 14.732
+    y: 24.384
+  - reference: P1
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.272
+    y: 24.384
+  - reference: P2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.272
+    y: 29.464
+  - reference: P2
+    pin: '2'
+    name: Net-(L5-Pad1)
+    net: Net-(L5-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 19.812
+    y: 29.464
+  - reference: P2
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 22.352
+    y: 29.464
+  - reference: P3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.572
+    y: 4.064
+  - reference: P3
+    pin: '2'
+    name: Net-(C4-Pad1)
+    net: Net-(C4-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 7.112
+    y: 4.064
+  - reference: P3
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 9.652
+    y: 4.064
+  - reference: P4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.512
+    y: 4.064
+  - reference: P4
+    pin: '2'
+    name: Net-(C5-Pad2)
+    net: Net-(C5-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 35.052
+    y: 4.064
+  - reference: P4
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 37.592
+    y: 4.064
+  - reference: P5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.892
+    y: 24.384
+  - reference: P5
+    pin: '2'
+    name: Net-(L2-Pad1)
+    net: Net-(L2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 27.432
+    y: 24.384
+  - reference: P5
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 29.972
+    y: 24.384
+  - reference: P6
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.892
+    y: 11.684
+  - reference: P6
+    pin: '2'
+    name: Net-(L3-Pad1)
+    net: Net-(L3-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 24.892
+    y: 14.224
+  - reference: P6
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 24.892
+    y: 16.764
+  - reference: P7
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 35.052
+    y: 29.464
+  - reference: P7
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 37.592
+    y: 29.464
+  - reference: P8
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.572
+    y: 29.464
+  - reference: P8
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.112
+    y: 29.464
+# END generated CAD

@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/kaminaris/GigaESC.git
+upstream_commit: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_ref: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_design: HardwareProtection/HardwareProtection
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/HardwareProtection/HardwareProtection.kicad_pcb
+  sha256: e4a640715fdb020aeac7ce8c124f2dd0f4cbd7ce5bd5186d32e701b80afc83fa
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/HardwareProtection/HardwareProtection.kicad_sch
+  sha256: cb168456d48ea08acfdaff6f99e5352908307e5f669b98022a42102221754592
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/HardwareProtection/HardwareProtection.kicad_pro
+  sha256: cb63fb0346acd24a721678a6771c31b6797a647213b44b7e0b962b3b341ee336
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/HardwareProtection/fp-lib-table
+  sha256: b93b3a6dc8e0cbb4888e81bd54d97c7dbe5d7fab01aa23a28ba330048ebb2770
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/HardwareProtection/sym-lib-table
+  sha256: db830c3aad9f93924a62f6c463b1a7eaba5abb10e2965acd7f81b538502023cf
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LICENSE.txt
+  sha256: 1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/README.md
+  sha256: 6e6f3305022640a2003b3cad1378af89cb28a831b20954e8bbec4f44e8226983
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - HardwareProtection/fp-lib-table
+  - HardwareProtection/sym-lib-table
+  footprints: 11
+  symbols: 28
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

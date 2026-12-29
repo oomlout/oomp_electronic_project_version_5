@@ -1,0 +1,1303 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: freetronics
+taxonomy_5: lspm
+project_github_user: freetronics
+project_github_repository: LSPM
+project_github_url: https://github.com/freetronics/LSPM
+project_git_url: https://github.com/freetronics/LSPM.git
+project_git_ref: 2304267cef559e5240ae8f74edc65b1ec224929c
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: LSPM
+project_file_path: LSPM
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: lspm
+taxonomy_7: current
+project_board: lspm
+project_board_name: LSPM
+project_board_url: https://github.com/freetronics/LSPM/blob/2304267cef559e5240ae8f74edc65b1ec224929c/LSPM.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-README.md
+  - upstream/2-Changes.txt
+  - upstream/3-Contrib.txt
+  - upstream/4-License_TAPR.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 8da0b36563b6
+  linked_cad: true
+  batch: 22
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c70ae2fd39e44b9ecf3a456b8a0bc40f84300fe5716c1b2eaf6da7f3383b988c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: eeb78796e3bb48e569a6ef9d47a4a329cf7a4f9389c15d0d8ed31f318c8bcedb
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U$9
+    value: M14
+    footprint: working-import-fps:1X14
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+    candidate: null
+  - reference: U$5
+    value: M14
+    footprint: working-import-fps:1X14
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+    candidate: null
+  - reference: H2
+    value: CUBESATBUSH
+    footprint: working-import-fps:CUBESATBUS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$11
+    value: M14
+    footprint: working-import-fps:1X14
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+    candidate: null
+  - reference: H1
+    value: CUBESATBUSH
+    footprint: working-import-fps:CUBESATBUS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$7
+    value: M14
+    footprint: working-import-fps:1X14
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+    candidate: null
+  - reference: U$6
+    value: M14
+    footprint: working-import-fps:1X14
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+    candidate: null
+  - reference: H2BREAKOUT0
+    value: CUBESATBUSH
+    footprint: working-import-fps:CUBESATBUS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: H1BREAKOUT0
+    value: CUBESATBUSH
+    footprint: working-import-fps:CUBESATBUS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$1
+    value: M14
+    footprint: working-import-fps:1X14
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+    candidate: null
+  - reference: U$10
+    value: M14
+    footprint: working-import-fps:1X14
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+    candidate: null
+  - reference: U$2
+    value: M14
+    footprint: working-import-fps:1X14
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+    candidate: null
+  status: ready
+  width: 95.45
+  height: 90.3
+  thickness: 1.6
+  origin:
+  - 162.2695
+  - 103.3511
+  outline:
+  - - - 0.0
+      - 4.0
+    - - 0.0
+      - 86.3
+  - - - 0.0
+      - 4.0
+    - - 0.0102
+      - 3.7523
+    - - 0.0409
+      - 3.5062
+    - - 0.0918
+      - 3.2635
+    - - 0.1625
+      - 3.0259
+    - - 0.2527
+      - 2.7949
+    - - 0.3616
+      - 2.5722
+    - - 0.4885
+      - 2.3592
+    - - 0.6326
+      - 2.1574
+    - - 0.7928
+      - 1.9682
+    - - 0.9682
+      - 1.7928
+    - - 1.1574
+      - 1.6326
+    - - 1.3592
+      - 1.4885
+    - - 1.5722
+      - 1.3616
+    - - 1.7949
+      - 1.2527
+    - - 2.0259
+      - 1.1625
+    - - 2.2635
+      - 1.0918
+    - - 2.5062
+      - 1.0409
+    - - 2.7523
+      - 1.0102
+    - - 3.0
+      - 1.0
+  - - - 3.0
+      - 89.3
+    - - 2.7523
+      - 89.2898
+    - - 2.5062
+      - 89.2591
+    - - 2.2635
+      - 89.2082
+    - - 2.0259
+      - 89.1375
+    - - 1.7949
+      - 89.0473
+    - - 1.5722
+      - 88.9384
+    - - 1.3592
+      - 88.8115
+    - - 1.1574
+      - 88.6674
+    - - 0.9682
+      - 88.5072
+    - - 0.7928
+      - 88.3318
+    - - 0.6326
+      - 88.1426
+    - - 0.4885
+      - 87.9408
+    - - 0.3616
+      - 87.7278
+    - - 0.2527
+      - 87.5051
+    - - 0.1625
+      - 87.2741
+    - - 0.0918
+      - 87.0365
+    - - 0.0409
+      - 86.7938
+    - - 0.0102
+      - 86.5477
+    - - 0.0
+      - 86.3
+  - - - 3.0
+      - 89.3
+    - - 7.81
+      - 89.3
+  - - - 7.81
+      - 89.3
+    - - 10.23
+      - 90.3
+  - - - 9.0
+      - 1.0
+    - - 3.0
+      - 1.0
+  - - - 10.23
+      - 90.3
+    - - 62.65
+      - 90.3
+  - - - 11.2
+      - 0.0
+    - - 9.0
+      - 1.0
+  - - - 62.65
+      - 90.3
+    - - 66.94
+      - 88.0
+  - - - 66.94
+      - 88.0
+    - - 92.45
+      - 88.0
+  - - - 79.56
+      - 0.0
+    - - 11.2
+      - 0.0
+  - - - 86.64
+      - 4.7
+    - - 79.56
+      - 0.0
+  - - - 92.45
+      - 4.7
+    - - 86.64
+      - 4.7
+  - - - 92.45
+      - 4.7
+    - - 92.6977
+      - 4.7102
+    - - 92.9438
+      - 4.7409
+    - - 93.1865
+      - 4.7918
+    - - 93.4241
+      - 4.8625
+    - - 93.6551
+      - 4.9527
+    - - 93.8778
+      - 5.0616
+    - - 94.0908
+      - 5.1885
+    - - 94.2926
+      - 5.3326
+    - - 94.4818
+      - 5.4928
+    - - 94.6572
+      - 5.6682
+    - - 94.8174
+      - 5.8574
+    - - 94.9615
+      - 6.0592
+    - - 95.0884
+      - 6.2722
+    - - 95.1973
+      - 6.4949
+    - - 95.2875
+      - 6.7259
+    - - 95.3582
+      - 6.9635
+    - - 95.4091
+      - 7.2062
+    - - 95.4398
+      - 7.4523
+    - - 95.45
+      - 7.7
+  - - - 93.55
+      - 17.39
+    - - 95.45
+      - 13.56
+  - - - 93.55
+      - 74.25
+    - - 93.55
+      - 17.39
+  - - - 95.45
+      - 13.56
+    - - 95.45
+      - 7.7
+  - - - 95.45
+      - 77.99
+    - - 93.55
+      - 74.25
+  - - - 95.45
+      - 85.0
+    - - 95.4398
+      - 85.2477
+    - - 95.4091
+      - 85.4938
+    - - 95.3582
+      - 85.7365
+    - - 95.2875
+      - 85.9741
+    - - 95.1973
+      - 86.2051
+    - - 95.0884
+      - 86.4278
+    - - 94.9615
+      - 86.6408
+    - - 94.8174
+      - 86.8426
+    - - 94.6572
+      - 87.0318
+    - - 94.4818
+      - 87.2072
+    - - 94.2926
+      - 87.3674
+    - - 94.0908
+      - 87.5115
+    - - 93.8778
+      - 87.6384
+    - - 93.6551
+      - 87.7473
+    - - 93.4241
+      - 87.8375
+    - - 93.1865
+      - 87.9082
+    - - 92.9438
+      - 87.9591
+    - - 92.6977
+      - 87.9898
+    - - 92.45
+      - 88.0
+  - - - 95.45
+      - 85.0
+    - - 95.45
+      - 77.99
+  holes:
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 4.91
+    y: 5.23
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 90.63
+    y: 82.7
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 90.63
+    y: 9.04
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 4.91
+    y: 85.25
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: U$9
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 80.14
+  - reference: U$9
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 77.6
+  - reference: U$9
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 75.06
+  - reference: U$9
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 72.52
+  - reference: U$9
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 69.98
+  - reference: U$9
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 67.44
+  - reference: U$9
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 64.9
+  - reference: U$9
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 62.36
+  - reference: U$9
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 59.82
+  - reference: U$9
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 57.28
+  - reference: U$9
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 54.74
+  - reference: U$9
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 52.2
+  - reference: U$9
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 49.66
+  - reference: U$9
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 47.12
+  - reference: U$5
+    pin: '1'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 80.14
+  - reference: U$5
+    pin: '2'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 77.6
+  - reference: U$5
+    pin: '3'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 75.06
+  - reference: U$5
+    pin: '4'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 72.52
+  - reference: U$5
+    pin: '5'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 69.98
+  - reference: U$5
+    pin: '6'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 67.44
+  - reference: U$5
+    pin: '7'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 64.9
+  - reference: U$5
+    pin: '8'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 62.36
+  - reference: U$5
+    pin: '9'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 59.82
+  - reference: U$5
+    pin: '10'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 57.28
+  - reference: U$5
+    pin: '11'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 54.74
+  - reference: U$5
+    pin: '12'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 52.2
+  - reference: U$5
+    pin: '13'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 49.66
+  - reference: U$5
+    pin: '14'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 47.12
+  - reference: U$11
+    pin: '1'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 80.14
+  - reference: U$11
+    pin: '2'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 77.6
+  - reference: U$11
+    pin: '3'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 75.06
+  - reference: U$11
+    pin: '4'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 72.52
+  - reference: U$11
+    pin: '5'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 69.98
+  - reference: U$11
+    pin: '6'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 67.44
+  - reference: U$11
+    pin: '7'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 64.9
+  - reference: U$11
+    pin: '8'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 62.36
+  - reference: U$11
+    pin: '9'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 59.82
+  - reference: U$11
+    pin: '10'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 57.28
+  - reference: U$11
+    pin: '11'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 54.74
+  - reference: U$11
+    pin: '12'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 52.2
+  - reference: U$11
+    pin: '13'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 49.66
+  - reference: U$11
+    pin: '14'
+    name: VCC_SYS
+    net: VCC_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 47.12
+  - reference: U$7
+    pin: '1'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 44.58
+  - reference: U$7
+    pin: '2'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 42.04
+  - reference: U$7
+    pin: '3'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 39.5
+  - reference: U$7
+    pin: '4'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 36.96
+  - reference: U$7
+    pin: '5'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 34.42
+  - reference: U$7
+    pin: '6'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 31.88
+  - reference: U$7
+    pin: '7'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 29.34
+  - reference: U$7
+    pin: '8'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 26.8
+  - reference: U$7
+    pin: '9'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 24.26
+  - reference: U$7
+    pin: '10'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 21.72
+  - reference: U$7
+    pin: '11'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 19.18
+  - reference: U$7
+    pin: '12'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 16.64
+  - reference: U$7
+    pin: '13'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 14.1
+  - reference: U$7
+    pin: '14'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 66.04
+    y: 11.56
+  - reference: U$6
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 44.58
+  - reference: U$6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 42.04
+  - reference: U$6
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 39.5
+  - reference: U$6
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 36.96
+  - reference: U$6
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 34.42
+  - reference: U$6
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 31.88
+  - reference: U$6
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 29.34
+  - reference: U$6
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 26.8
+  - reference: U$6
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 24.26
+  - reference: U$6
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 21.72
+  - reference: U$6
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 19.18
+  - reference: U$6
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 16.64
+  - reference: U$6
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 14.1
+  - reference: U$6
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 11.56
+  - reference: U$1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 80.14
+  - reference: U$1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 77.6
+  - reference: U$1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 75.06
+  - reference: U$1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 72.52
+  - reference: U$1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 69.98
+  - reference: U$1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 67.44
+  - reference: U$1
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 64.9
+  - reference: U$1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 62.36
+  - reference: U$1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 59.82
+  - reference: U$1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 57.28
+  - reference: U$1
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 54.74
+  - reference: U$1
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 52.2
+  - reference: U$1
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 49.66
+  - reference: U$1
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 47.12
+  - reference: U$10
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 11.56
+  - reference: U$10
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 14.1
+  - reference: U$10
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 16.64
+  - reference: U$10
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 19.18
+  - reference: U$10
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 21.72
+  - reference: U$10
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 24.26
+  - reference: U$10
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 26.8
+  - reference: U$10
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 29.34
+  - reference: U$10
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 31.88
+  - reference: U$10
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 34.42
+  - reference: U$10
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 36.96
+  - reference: U$10
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 39.5
+  - reference: U$10
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 42.04
+  - reference: U$10
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 63.5
+    y: 44.58
+  - reference: U$2
+    pin: '1'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 44.58
+  - reference: U$2
+    pin: '2'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 42.04
+  - reference: U$2
+    pin: '3'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 39.5
+  - reference: U$2
+    pin: '4'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 36.96
+  - reference: U$2
+    pin: '5'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 34.42
+  - reference: U$2
+    pin: '6'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 31.88
+  - reference: U$2
+    pin: '7'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 29.34
+  - reference: U$2
+    pin: '8'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 26.8
+  - reference: U$2
+    pin: '9'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 24.26
+  - reference: U$2
+    pin: '10'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 21.72
+  - reference: U$2
+    pin: '11'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 19.18
+  - reference: U$2
+    pin: '12'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 16.64
+  - reference: U$2
+    pin: '13'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 14.1
+  - reference: U$2
+    pin: '14'
+    name: +5V_SYS
+    net: +5V_SYS
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 11.56
+# END generated CAD

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/amp_macom_vga/amp_macom_vga
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/amp_macom_vga/amp_macom_vga.kicad_pcb
+  sha256: 976db1b90519191f0fa05d377751b6bf199f14edf978a284d1719b2a0de3ea43
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/amp_macom_vga/amp_macom_vga.sch
+  sha256: 18a8587ce01cd3876b5eeb7405416a15940bf434a25de8f00eeb4873b6603da4
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/amp_macom_vga/amp_macom_vga.pro
+  sha256: 90ccd5372a26449452173d8c0322af9a6ac0c6c128412edf452a4ad2aa40a10d
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/amp_macom_vga/amp_macom_vga-cache.lib
+  sha256: aa7813395f65b1b41c61d1a4943181520604debb5f0ac18d8269da055d0c974f
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

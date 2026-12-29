@@ -1,0 +1,164 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: hisashin
+taxonomy_5: q_ninja
+project_github_user: hisashin
+project_github_repository: qNinja
+project_github_url: https://github.com/hisashin/qNinja
+project_git_url: https://github.com/hisashin/qNinja.git
+project_git_ref: db01a96e371069aaa587f608d0bcc0034084d6b5
+project_sparse_checkout: true
+project_version: current
+project_file_folder: kicad/Ninja/batch02/breakout_DIN4
+project_file_basename: breakout_DIN4
+project_file_path: kicad/Ninja/batch02/breakout_DIN4/breakout_DIN4
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: breakout_din4
+taxonomy_7: current
+project_board: breakout_din4
+project_board_name: breakout_DIN4
+project_board_url: https://github.com/hisashin/qNinja/blob/db01a96e371069aaa587f608d0bcc0034084d6b5/kicad/Ninja/batch02/breakout_DIN4/breakout_DIN4.kicad_pcb
+project_legacy_kicad_sources:
+- kicad/Ninja/batch02/breakout_DIN4/breakout_DIN4.pro
+- kicad/Ninja/batch02/breakout_DIN4/breakout_DIN4.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: a8aa6482f8ec
+  batch: 155
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: db01a96e371069aaa587f608d0bcc0034084d6b5
+  files:
+    working.kicad_pcb: c02744893de6951379b2b1d7087458243c9db15372fdfcae2dd013533bd404c5
+    working.sch: d651bc66519cd1acd80b4c4f6f68bb27f120ab9dc24160218563760a59b84980
+  restriction_flags:
+  - upstream/1-LICENSE
+  notices: 2
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 72ebb7b6a800a5abf22b078f5f99d0ae5ff331ae3355f8388d8318949cb1f227
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 098dc778246946618af9d4da6dd0712462d0431e3825ec70e37ad60dd2ea0546
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: DIN4_PWR
+    footprint: Ninja-qPCR:DN4_PWR
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x04_Male
+    footprint: Pin_Headers:Pin_Header_Straight_1x04_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 17.78
+  thickness: 1.6
+  origin:
+  - 104.14
+  - 96.52
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 17.78
+  - - - 0.0
+      - 17.78
+    - - 10.16
+      - 17.78
+  - - - 10.16
+      - 17.78
+    - - 20.32
+      - 17.78
+  - - - 20.32
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 20.32
+      - 17.78
+    - - 20.32
+      - 0.0
+  holes:
+  - reference: U1
+    role: locating
+    x: 7.66
+    y: 14.08
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 12.66
+    y: 14.08
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.35
+    y: 2.54
+  - reference: J1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.89
+    y: 2.54
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 2.54
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 2.54
+# END generated CAD

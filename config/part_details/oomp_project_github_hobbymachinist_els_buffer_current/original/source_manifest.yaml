@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/hobbymachinist/els.git
+upstream_commit: 03cfc7efa513142ef48f77a85858262047a75a55
+upstream_ref: 03cfc7efa513142ef48f77a85858262047a75a55
+upstream_design: hw/buffer/buffer
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/hw/buffer/buffer.kicad_pcb
+  sha256: e786b3b6d6febeabdd3483ef48305fc39d169c6955167fd04b7b10f3391dc9ec
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/hw/buffer/buffer.sch
+  sha256: 9080a019ead9ff6515fefb7ce417810f312a4044f42be4d6464d5029fc05166e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/hw/buffer/buffer.pro
+  sha256: 6012dad3eee25240fee5c9d1cebdd1c05bc57ce2440f39418dd7d2453232b222
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/hw/buffer/buffer-cache.lib
+  sha256: 04e2d1d5cdb82ad1fe61a351aced2e78fa6e9e7f2bab0747e60929f71e636c13
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/README.md
+  sha256: 5ca10407d7c3316c227d35bbd077553037bb68277bcedc39e3aca593711356eb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

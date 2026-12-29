@@ -1,0 +1,105 @@
+title: FW2-17-LEDLevelDisplay
+family: display_bargraph
+pattern:
+- board_pattern
+- display
+- bargraph
+note: Ten transistor branches drive separate LEDs from a common rail. Successive diode junctions tap the input network.
+check: Thresholds and response to input amplitude are unmeasured.
+nodes:
+- - analog/amplifier
+  - Input network
+  - - Q1
+    - D1
+    - R1
+    - R2
+    - JP1
+    - JP2
+    - C1
+    - C2
+    - VR1
+  - The input reaches VR1 through R1. C1 couples the wiper to the BC557 stage.
+- - analog/diode
+  - Threshold ladder
+  - - D2
+    - D3
+    - D4
+    - D5
+    - D6
+    - D7
+    - D8
+    - D9
+    - D10
+    - R13
+    - R14
+    - R15
+    - R16
+    - R17
+    - R18
+    - R19
+    - R20
+    - R21
+    - R22
+  - Consecutive 1N4148 junctions feed ten transistor resistors.
+- - display/led
+  - LED channels
+  - - LED1
+    - LED2
+    - LED3
+    - LED4
+    - LED5
+    - LED6
+    - LED7
+    - LED8
+    - LED9
+    - LED10
+    - R3
+    - R4
+    - R5
+    - R6
+    - R7
+    - R8
+    - R9
+    - R10
+    - R11
+    - R12
+    - Q2
+    - Q3
+    - Q4
+    - Q5
+    - Q6
+    - Q7
+    - Q8
+    - Q9
+    - Q10
+    - Q11
+  - Each BC547 has a separate LED and series resistor.
+- - connector/power
+  - DC input
+  - - JP3
+    - JP4
+  - The two power terminals supply the LED bank and transistor returns.
+edges:
+- - 0
+  - 1
+  - Drive
+  - N$13
+- - 1
+  - 2
+  - Bases
+  - N$2
+  - N$12
+  - N$5
+- - 2
+  - 3
+  - Supply
+  - N$6
+  - N$15
+nested:
+  B1:
+  - module: adjustment
+    label: Input adjustment
+    refs:
+    - VR1
+    - R1
+    note: VR1 forms an adjustable divider with R1.

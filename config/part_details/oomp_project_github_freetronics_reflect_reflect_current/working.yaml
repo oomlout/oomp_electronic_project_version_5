@@ -1,0 +1,422 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: freetronics
+taxonomy_5: reflect
+project_github_user: freetronics
+project_github_repository: REFLECT
+project_github_url: https://github.com/freetronics/REFLECT
+project_git_url: https://github.com/freetronics/REFLECT.git
+project_git_ref: 129259b61c0ade59918baee3b347575a188ba9b2
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Reflect
+project_file_path: Reflect
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: reflect
+taxonomy_7: current
+project_board: reflect
+project_board_name: Reflect
+project_board_url: https://github.com/freetronics/REFLECT/blob/129259b61c0ade59918baee3b347575a188ba9b2/Reflect.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-README.md
+  - upstream/2-Changes.txt
+  - upstream/3-Contrib.txt
+  - upstream/4-License_TAPR.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 168ad99fb681
+  linked_cad: true
+  batch: 23
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 490bc66482794cd1b53f182418d410eb31201c0429ee843ff17af74b324ef55a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7b35adcc77dd6afb6850c3fc7ce4e062a4fd106b0c54f86dd07fee82e5926695
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R3
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: IC2
+    value: QRE1113GR
+    footprint: working-import-fps:QRE1113GR
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 100R
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R1
+    value: 100R
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: IC1
+    value: QRE1113GR
+    footprint: working-import-fps:QRE1113GR
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X03
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:1X03
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  status: ready
+  width: 36.5844
+  height: 9.1524
+  thickness: 1.6
+  origin:
+  - 191.7023
+  - 143.9249
+  outline:
+  - - - 0.0042
+      - 1.7822
+    - - 0.0042
+      - 7.1162
+  - - - 0.0042
+      - 1.7822
+    - - 0.0212
+      - 1.6253
+    - - 0.0511
+      - 1.4704
+    - - 0.0937
+      - 1.3185
+    - - 0.1487
+      - 1.1706
+    - - 0.2157
+      - 1.0277
+    - - 0.2943
+      - 0.8909
+    - - 0.3839
+      - 0.761
+    - - 0.4839
+      - 0.639
+    - - 0.5937
+      - 0.5256
+    - - 0.7125
+      - 0.4217
+    - - 0.8394
+      - 0.3279
+    - - 0.9736
+      - 0.245
+    - - 1.1143
+      - 0.1734
+    - - 1.2603
+      - 0.1137
+    - - 1.4108
+      - 0.0662
+    - - 1.5647
+      - 0.0314
+    - - 1.7209
+      - 0.0093
+    - - 1.8785
+      - 0.0002
+    - - 1.9093
+      - 0.0
+    - - 2.0362
+      - 0.0042
+  - - - 1.7822
+      - 9.1482
+    - - 1.6253
+      - 9.1312
+    - - 1.4704
+      - 9.1013
+    - - 1.3185
+      - 9.0587
+    - - 1.1706
+      - 9.0037
+    - - 1.0277
+      - 8.9367
+    - - 0.8909
+      - 8.8581
+    - - 0.761
+      - 8.7685
+    - - 0.639
+      - 8.6685
+    - - 0.5256
+      - 8.5587
+    - - 0.4217
+      - 8.44
+    - - 0.3279
+      - 8.3131
+    - - 0.245
+      - 8.1788
+    - - 0.1734
+      - 8.0382
+    - - 0.1137
+      - 7.8921
+    - - 0.0662
+      - 7.7416
+    - - 0.0314
+      - 7.5878
+    - - 0.0093
+      - 7.4315
+    - - 0.0002
+      - 7.274
+    - - 0.0
+      - 7.2431
+    - - 0.0042
+      - 7.1162
+  - - - 1.7822
+      - 9.1482
+    - - 34.5482
+      - 9.1482
+  - - - 2.0362
+      - 0.0042
+    - - 34.8022
+      - 0.0042
+  - - - 34.8022
+      - 0.0042
+    - - 34.9591
+      - 0.0212
+    - - 35.114
+      - 0.0511
+    - - 35.266
+      - 0.0937
+    - - 35.4139
+      - 0.1487
+    - - 35.5567
+      - 0.2157
+    - - 35.6936
+      - 0.2943
+    - - 35.8235
+      - 0.3839
+    - - 35.9455
+      - 0.4839
+    - - 36.0589
+      - 0.5937
+    - - 36.1628
+      - 0.7125
+    - - 36.2565
+      - 0.8394
+    - - 36.3395
+      - 0.9736
+    - - 36.411
+      - 1.1143
+    - - 36.4708
+      - 1.2603
+    - - 36.5182
+      - 1.4108
+    - - 36.5531
+      - 1.5647
+    - - 36.5751
+      - 1.7209
+    - - 36.5842
+      - 1.8785
+    - - 36.5844
+      - 1.9093
+    - - 36.5802
+      - 2.0362
+  - - - 36.5802
+      - 7.3702
+    - - 36.5632
+      - 7.5271
+    - - 36.5333
+      - 7.682
+    - - 36.4907
+      - 7.834
+    - - 36.4357
+      - 7.9819
+    - - 36.3687
+      - 8.1247
+    - - 36.2901
+      - 8.2616
+    - - 36.2005
+      - 8.3915
+    - - 36.1005
+      - 8.5135
+    - - 35.9907
+      - 8.6269
+    - - 35.872
+      - 8.7308
+    - - 35.7451
+      - 8.8245
+    - - 35.6108
+      - 8.9075
+    - - 35.4702
+      - 8.979
+    - - 35.3241
+      - 9.0388
+    - - 35.1736
+      - 9.0862
+    - - 35.0198
+      - 9.1211
+    - - 34.8635
+      - 9.1431
+    - - 34.706
+      - 9.1522
+    - - 34.6751
+      - 9.1524
+    - - 34.5482
+      - 9.1482
+  - - - 36.5802
+      - 7.3702
+    - - 36.5802
+      - 2.0362
+  holes:
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 18.2922
+    y: 0.7662
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 18.2922
+    y: 1.7822
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: UNK_HOLE_7
+    role: mounting
+    x: 18.2922
+    y: 6.8622
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: UNK_HOLE_4
+    role: mounting
+    x: 18.2922
+    y: 2.7982
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 2.1632
+    y: 4.5762
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  - reference: UNK_HOLE_8
+    role: mounting
+    x: 18.2922
+    y: 8.3862
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: UNK_HOLE_6
+    role: mounting
+    x: 18.2922
+    y: 5.8462
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: UNK_HOLE_5
+    role: mounting
+    x: 18.2922
+    y: 3.8142
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 34.4212
+    y: 4.5762
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 11.9422
+    y: 7.8782
+  - reference: JP1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 14.4822
+    y: 7.8782
+  - reference: JP1
+    pin: '3'
+    name: OUT1
+    net: OUT1
+    description: PCB net, function unverified
+    side: back
+    x: 17.0222
+    y: 7.8782
+  - reference: JP2
+    pin: '1'
+    name: OUT2
+    net: OUT2
+    description: PCB net, function unverified
+    side: back
+    x: 19.5622
+    y: 7.8782
+  - reference: JP2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 22.1022
+    y: 7.8782
+  - reference: JP2
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 24.6422
+    y: 7.8782
+# END generated CAD

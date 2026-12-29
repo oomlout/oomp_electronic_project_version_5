@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ManiacalLabs/AllPixel.git
+upstream_commit: 20bef16a42ae6cde7445153fe22a3c419e95f3a8
+upstream_ref: 20bef16a42ae6cde7445153fe22a3c419e95f3a8
+upstream_design: PCB/AllPixelMini/PCB/APmini
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixelMini/PCB/APmini.kicad_pcb
+  sha256: 82802ab8ec9441aba6a67dc191725147b13f7bc73906b3f4ebec65a149924082
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixelMini/PCB/APmini.sch
+  sha256: 989e3a7f63d4c1a169de09f51a54865a19a22aaca0160e56e641417843434735
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixelMini/PCB/APmini.pro
+  sha256: c29b2c7d22965561a732b01802961045633d7a431bb4ca1dfbd4cac1b61e093a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixelMini/PCB/APmini-cache.lib
+  sha256: 8ec86d32fb2db63a8fef57fbc0de5de65fd70dbd92bf2cea68102c0d280996b9
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/LICENSE
+  sha256: 7ec622437835cd63c069ad6cc5e8cb595848011a2ecb86b33b0150bd20fd5f85
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/README.md
+  sha256: 126aa2513f7e9631e4d53960a290a2ea284a56b33aa5a005c7a509b217f4b0ec
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

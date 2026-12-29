@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Miceuz/soil-moisture-sensor-analog.git
+upstream_commit: cd1b46ed087bfe245058b6ad0dd36345e3ec270e
+upstream_ref: cd1b46ed087bfe245058b6ad0dd36345e3ec270e
+upstream_design: analog-moist-sensor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Miceuz/soil-moisture-sensor-analog/cd1b46ed087bfe245058b6ad0dd36345e3ec270e/analog-moist-sensor.kicad_pcb
+  sha256: 5e681cbbb856665be2d01b16be4971dcb1dfd70001e3e045c66e1c5d8d12150a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Miceuz/soil-moisture-sensor-analog/cd1b46ed087bfe245058b6ad0dd36345e3ec270e/analog-moist-sensor.sch
+  sha256: fa437caeaacdc766c40f5c801ee77707292a2852237bb10dda1ad8403e2f3196
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Miceuz/soil-moisture-sensor-analog/cd1b46ed087bfe245058b6ad0dd36345e3ec270e/analog-moist-sensor.pro
+  sha256: a67e3e547b28fa117dc958b291a5c465f84868b0b60b5810d2c7a94087681680
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Miceuz/soil-moisture-sensor-analog/cd1b46ed087bfe245058b6ad0dd36345e3ec270e/analog-moist-sensor-cache.lib
+  sha256: bc8028b0785fd0045c60d3e30c6b93b04f7b1ca549ea786ded2c97646a94aff9
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/Miceuz/soil-moisture-sensor-analog/cd1b46ed087bfe245058b6ad0dd36345e3ec270e/LICENSE
+  sha256: cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Miceuz/soil-moisture-sensor-analog/cd1b46ed087bfe245058b6ad0dd36345e3ec270e/README.md
+  sha256: 776b5af6cd744e0c8b5e595df84bfcefbf114ab214131d804ec5c7e30a646c13
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

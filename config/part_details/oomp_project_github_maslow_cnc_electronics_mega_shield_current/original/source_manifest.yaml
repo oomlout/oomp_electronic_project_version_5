@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/MaslowCNC/Electronics.git
+upstream_commit: 6e76fefc5c7f05fa3468c026130af98cc06b0bf8
+upstream_ref: 6e76fefc5c7f05fa3468c026130af98cc06b0bf8
+upstream_design: PowerDistribution/KiCad/MegaShield
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/MaslowCNC/Electronics/6e76fefc5c7f05fa3468c026130af98cc06b0bf8/PowerDistribution/KiCad/MegaShield.kicad_pcb
+  sha256: 6f2f0ae4961d9f8b9b6765d132614ff00a7c163610cd0df68ef9972fd2e2b37d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/MaslowCNC/Electronics/6e76fefc5c7f05fa3468c026130af98cc06b0bf8/PowerDistribution/KiCad/MegaShield.sch
+  sha256: 0ffb2e1bd9d54059bd222dfb4d2816386e5dff38bcd3168353b4dd2d06ea7913
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/MaslowCNC/Electronics/6e76fefc5c7f05fa3468c026130af98cc06b0bf8/PowerDistribution/KiCad/MegaShield.pro
+  sha256: faa3d1119dcafdc58c70bbf2f7f5842adf856e98e82215ece71b3ffe3c95778e
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/MaslowCNC/Electronics/6e76fefc5c7f05fa3468c026130af98cc06b0bf8/PowerDistribution/KiCad/MegaShield-cache.lib
+  sha256: 8e870ee270f61aa92bbf12dfe62a566adfbd17ffd8e26b9e9fff1b8e5646f8dd
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/MaslowCNC/Electronics/6e76fefc5c7f05fa3468c026130af98cc06b0bf8/LICENSE
+  sha256: 60d2c28d19d2bdf7bbaa59829e7a595234265e8111a01ccb74d25d6c4d2d013a
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/MaslowCNC/Electronics/6e76fefc5c7f05fa3468c026130af98cc06b0bf8/README.md
+  sha256: 6f05fd6c564c4543af45698f3c604b2bbc8160285dda0569d817461565dbb31e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

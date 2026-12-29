@@ -1,0 +1,49 @@
+title: WIFILED
+family: lighting_controller
+pattern:
+- board_pattern
+- lighting
+- controller
+note: An ESP01 socket drives a transistor LED branch from the serial TX node.
+check: J2 is marked FTDI but has isolated A0 to A5 nets. Confirm any external wiring before use.
+nodes:
+- - radio/wifi
+  - ESP01 module socket
+  - - J9
+    - SW1
+    - SW2
+    - R6
+  - The module has a pull-up and two grounded switches.
+- - drive/mosfet
+  - LED switch
+  - - Q1
+    - LED1
+    - R1
+    - R2
+    - R5
+  - The TX signal reaches Q1 through R2. Q1 switches the blue LED branch.
+- - connector/power
+  - 3.3 V input
+  - - JP1
+  - JP1 supplies the module and LED branch.
+- - connector/header/data
+  - Isolated header
+  - - J2
+  - This header has six independent labels with no corresponding ESP01 pins on those nets.
+edges:
+- - 0
+  - 1
+  - Drive
+  - TX
+- - 0
+  - 2
+  - Power
+  - 3.3V
+nested:
+  B1:
+  - module: control
+    label: Reset and reflash
+    refs:
+    - SW1
+    - SW2
+    note: The two switches pull different socket pins to ground.

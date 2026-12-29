@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/goran-mahovlic/ulx3s-extensions.git
+upstream_commit: e40e76ac9fefc5821d9be046c94c1b8111ea6c4c
+upstream_ref: e40e76ac9fefc5821d9be046c94c1b8111ea6c4c
+upstream_design: LoRa/LoRa
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/LoRa/LoRa.kicad_pcb
+  sha256: 3b068144b87dfaf7725c7e6eaf9cd768770c942f5f45579cad242830308b8bec
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/LoRa/LoRa.sch
+  sha256: feac723dc340ac15c4054174ce3fbddc6668593ae215cdfb19ca7db970b30fcf
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/LoRa/LoRa.pro
+  sha256: a545d0a5053fc557c347b2cecb5d8808203a210ddc103d5a3ea8663ec31b5057
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/LoRa/LoRa-cache.lib
+  sha256: 87d63732aa3322116d5f973ccbd268b7aaaf1f06e9e118852d99768ac2df7d0e
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/LICENSE.md
+  sha256: f00beedd06b2f95ca177a266cfcd2f6d227355f4d6ebb655adcc6c5aad17fe51
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/README.md
+  sha256: d95c9fe77e5de6ef9f6366b5da9022599ced4d568d5b8a4714a4fde1ad942a06
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

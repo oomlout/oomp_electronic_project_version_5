@@ -1,0 +1,38 @@
+format: kicad
+upstream_repository: https://github.com/lukasloetkolben/OpenpilotHardware.git
+upstream_commit: 9f3c524d187365f6a8f621bb7d86d639cdee7e8c
+upstream_ref: 9f3c524d187365f6a8f621bb7d86d639cdee7e8c
+upstream_design: OBDPower/kicad_project/OBDPower
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/lukasloetkolben/OpenpilotHardware/9f3c524d187365f6a8f621bb7d86d639cdee7e8c/OBDPower/kicad_project/OBDPower.kicad_pcb
+  sha256: 7987f6403b398e9444926d56c993e8be841138ec93b19a37ee8058d540052091
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/lukasloetkolben/OpenpilotHardware/9f3c524d187365f6a8f621bb7d86d639cdee7e8c/OBDPower/kicad_project/OBDPower.kicad_sch
+  sha256: 10c6e8676c56619625987f632615f83dadbdfe6b1599aa419ccd7c5f87d98308
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/lukasloetkolben/OpenpilotHardware/9f3c524d187365f6a8f621bb7d86d639cdee7e8c/OBDPower/kicad_project/OBDPower.kicad_pro
+  sha256: 627e5d0afcdc9a43ff8616ba4e8be634291e922b9af7e9fcde928ee26cd98de2
+- path: OBDPower.pretty/OBDII.kicad_mod
+  source_url: https://raw.githubusercontent.com/lukasloetkolben/OpenpilotHardware/9f3c524d187365f6a8f621bb7d86d639cdee7e8c/OBDPower/kicad_project/OBDPower.pretty/OBDII.kicad_mod
+  sha256: 83ce5075b527680cb98e49a270722c7ec799322edf3d2ce75a587eed91039cc5
+- path: OBDPower.pretty/OBDII_MIN.kicad_mod
+  source_url: https://raw.githubusercontent.com/lukasloetkolben/OpenpilotHardware/9f3c524d187365f6a8f621bb7d86d639cdee7e8c/OBDPower/kicad_project/OBDPower.pretty/OBDII_MIN.kicad_mod
+  sha256: f4c2c3b6094a1dd0bb048995043ca7c5b846cc0a5a0183d82770e4a27c107b9d
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/lukasloetkolben/OpenpilotHardware/9f3c524d187365f6a8f621bb7d86d639cdee7e8c/OBDPower/kicad_project/fp-lib-table
+  sha256: f7f4d47971c07d64a6cd39e7d9829c1d1f0f9306f7011fa9969fa385ce5d92e7
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/lukasloetkolben/OpenpilotHardware/9f3c524d187365f6a8f621bb7d86d639cdee7e8c/OBDPower/kicad_project/sym-lib-table
+  sha256: 2a1efc4ebfe0099500e0b00444101581b26bc4a3352f24cb09381b9f12311701
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/lukasloetkolben/OpenpilotHardware/9f3c524d187365f6a8f621bb7d86d639cdee7e8c/LICENSE
+  sha256: 9035db7c5b72d230490cc4739a037015f7479f98bcc24c39a16e630d93a5ebf1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/lukasloetkolben/OpenpilotHardware/9f3c524d187365f6a8f621bb7d86d639cdee7e8c/OBDPower/README.md
+  sha256: 5a3a349ce28dab8889268f88d8bc5e8cc36380619f8b0b57c9d1ffec94508994
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/lukasloetkolben/OpenpilotHardware/9f3c524d187365f6a8f621bb7d86d639cdee7e8c/README.md
+  sha256: ea09733ea7866b456a402a562d72e9ebfc32952de6df1ea6c863455e2e55c899
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

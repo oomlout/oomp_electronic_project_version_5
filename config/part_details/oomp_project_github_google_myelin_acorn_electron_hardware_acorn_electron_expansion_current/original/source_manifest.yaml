@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/google/myelin-acorn-electron-hardware.git
+upstream_commit: 452596b3cdd7ed3b6f13906a528611b4029a216f
+upstream_ref: 452596b3cdd7ed3b6f13906a528611b4029a216f
+upstream_design: expansion_minispartan_breakout/pcb/acorn-electron-expansion
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/google/myelin-acorn-electron-hardware/452596b3cdd7ed3b6f13906a528611b4029a216f/expansion_minispartan_breakout/pcb/acorn-electron-expansion.kicad_pcb
+  sha256: 54a7d386fcb319327b9f099e21603de9512c0726d8442fc7fc5cde11fe0f41ea
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/google/myelin-acorn-electron-hardware/452596b3cdd7ed3b6f13906a528611b4029a216f/expansion_minispartan_breakout/pcb/acorn-electron-expansion.sch
+  sha256: 2a44384cf175b698afca7043d4cca6c3d6e2086c56765a139ce08f32fa54823f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/google/myelin-acorn-electron-hardware/452596b3cdd7ed3b6f13906a528611b4029a216f/expansion_minispartan_breakout/pcb/acorn-electron-expansion.pro
+  sha256: 94d3b48e5182cdbf0346903ce56e5d3301d9222bf712dacee6f0bf8176453952
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/google/myelin-acorn-electron-hardware/452596b3cdd7ed3b6f13906a528611b4029a216f/expansion_minispartan_breakout/pcb/acorn-electron-expansion-cache.lib
+  sha256: 7db55817c93f7965acd61a62d7be364fa61e61427df9755b56f434694dcb0104
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/google/myelin-acorn-electron-hardware/452596b3cdd7ed3b6f13906a528611b4029a216f/LICENSE
+  sha256: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/google/myelin-acorn-electron-hardware/452596b3cdd7ed3b6f13906a528611b4029a216f/README.md
+  sha256: 36d64a74572410ff59396a16ba069ac602fd08ad709d605d7b5e22440610413b
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/google/myelin-acorn-electron-hardware/452596b3cdd7ed3b6f13906a528611b4029a216f/expansion_minispartan_breakout/README.md
+  sha256: ff7aca8f4911107433fa5d6d52e386b1baae541e075da7e543ba6d805670eaf2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

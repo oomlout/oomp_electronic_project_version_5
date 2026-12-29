@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/jkominek/piano-conversion.git
+upstream_commit: 59c0b437d8d34075846fe6bd410fccb402b1dabe
+upstream_ref: 59c0b437d8d34075846fe6bd410fccb402b1dabe
+upstream_design: hardware/link-adapter/link-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/link-adapter/link-adapter.kicad_pcb
+  sha256: 066f9f5c45cb69736366e9c09cae5aafe9f69f8c68e1704f26544f4e4577241e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/link-adapter/link-adapter.sch
+  sha256: 599ad74939488b8d332677ba5caf2d24ca5287c97e666d4e979267ddefcc6747
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/link-adapter/link-adapter.pro
+  sha256: 86cb4575bc801fee5448448e2f4394fda96b2f847f69714786608433537fdbfd
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/link-adapter/link-adapter-cache.lib
+  sha256: c3727933c9d576c0a3cc64af10b262b52f7db153cacf9c34568ce4f0962256c3
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/LICENSE
+  sha256: a861632bb30440bb926f6f0fd7b1f93aa4e0a57a4b0f0a5f2bd0f3f1fb8630a6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/README.md
+  sha256: db4c42d4ce83c96a9eb0a75338250647e006518617d67da72540e4594a837226
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/README.md
+  sha256: 7ee4b198957b0ce963e738be8840fb8f0eb5dc189a148a127fa71ab3f288f009
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

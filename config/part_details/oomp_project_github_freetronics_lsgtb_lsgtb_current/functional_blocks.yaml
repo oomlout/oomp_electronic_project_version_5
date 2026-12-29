@@ -1,0 +1,66 @@
+title: LSGTB
+family: adapter_terminal
+pattern:
+- board_pattern
+- adapter
+- terminal
+note: A CubeSat bus adapter exposes power, two serial signals and spare lines at terminal blocks and a 25-pin connector.
+check: Check terminal order, battery rails and separate analogue ground before use.
+nodes:
+- - connector/header/power_data
+  - CubeSat headers
+  - - H1
+    - H2
+    - MNT1
+    - MNT2
+    - MNT3
+    - MNT4
+  - H1 carries the two bus signals. H2 carries supply rails and both returns.
+- - connector/terminal
+  - Screw terminals
+  - - JP1
+    - JP2
+    - JP3
+    - JP4
+  - JP1 and JP2 expose supply and serial connections. JP3 and JP4 share four spare lines.
+- - connector/header/power_data
+  - 25-pin connection
+  - - X1
+  - X1 combines the rails, serial bus, battery lines and spares.
+- - indicator/led
+  - Rail indicators
+  - - LED4
+    - R11
+    - LED5
+    - R12
+  - Separate LEDs monitor 5 V and 3.3 V.
+edges:
+- - 0
+  - 1
+  - Bus
+  - SDA
+  - SCL
+  - VBATT45
+  - VBATT46
+- - 0
+  - 3
+  - Supply
+  - 5V
+  - 3.3V
+- - 1
+  - 2
+  - Spares
+  - SPARE1
+  - SPARE2
+  - SPARE3
+  - SPARE4
+nested:
+  B1:
+  - module: mounting
+    label: Grounded mounting holes
+    refs:
+    - MNT1
+    - MNT2
+    - MNT3
+    - MNT4
+    note: All four positions connect to GND.

@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/Vein-Finder.git
+upstream_commit: 8afc9cca2d11d9601958a7bf09558534bbbd24a6
+upstream_ref: 8afc9cca2d11d9601958a7bf09558534bbbd24a6
+upstream_design: hardware/VeinFinder_Thruhole_LedBoard/VeinFinder_Thruhole_LedBoard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Vein-Finder/8afc9cca2d11d9601958a7bf09558534bbbd24a6/hardware/VeinFinder_Thruhole_LedBoard/VeinFinder_Thruhole_LedBoard.kicad_pcb
+  sha256: 78813b75cfd8af27b5cb971804e4ff63d6faa9795866c389216d468865c4ca7b
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Vein-Finder/8afc9cca2d11d9601958a7bf09558534bbbd24a6/hardware/VeinFinder_Thruhole_LedBoard/VeinFinder_Thruhole_LedBoard.kicad_sch
+  sha256: ee3572c6fb5471e1d77027dc11a11687a15e3ad74139ef052d130220596c4eeb
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Vein-Finder/8afc9cca2d11d9601958a7bf09558534bbbd24a6/hardware/VeinFinder_Thruhole_LedBoard/VeinFinder_Thruhole_LedBoard.kicad_pro
+  sha256: 23ce242126c82e5ddea832815b0c971df464fd177c9e1af007b529e0bf162c8f
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Vein-Finder/8afc9cca2d11d9601958a7bf09558534bbbd24a6/hardware/VeinFinder_Thruhole_LedBoard/fp-lib-table
+  sha256: de99ee68adc390457c52c4be53ad1614287d7af0365af15fd6d904dc9f33cb67
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Vein-Finder/8afc9cca2d11d9601958a7bf09558534bbbd24a6/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Vein-Finder/8afc9cca2d11d9601958a7bf09558534bbbd24a6/README.md
+  sha256: acbf1fc3f9467bfd2d2c1e83f1b020953d82aa36af4be941a87fe46e625ba3db
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/VeinFinder_Thruhole_LedBoard/fp-lib-table
+  footprints: 43
+  symbols: 44
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

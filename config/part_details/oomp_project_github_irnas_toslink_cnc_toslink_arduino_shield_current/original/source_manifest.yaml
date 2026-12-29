@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/IRNAS/ToslinkCNC.git
+upstream_commit: 8185b34480adab512e7a136c66f6c2fb2e0067b5
+upstream_ref: 8185b34480adab512e7a136c66f6c2fb2e0067b5
+upstream_design: Transmitter/shield KiCAD project/toslink_arduino_shield
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/IRNAS/ToslinkCNC/8185b34480adab512e7a136c66f6c2fb2e0067b5/Transmitter/shield%20KiCAD%20project/toslink_arduino_shield.kicad_pcb
+  sha256: 6697ee310e922502af9292973fcad80a62ede39be7bfdf2ffd817463c6034fc6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/IRNAS/ToslinkCNC/8185b34480adab512e7a136c66f6c2fb2e0067b5/Transmitter/shield%20KiCAD%20project/toslink_arduino_shield.sch
+  sha256: a45360d528658ff429cffb92940100552d360717d64cebb12db146a284cb97b4
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/IRNAS/ToslinkCNC/8185b34480adab512e7a136c66f6c2fb2e0067b5/Transmitter/shield%20KiCAD%20project/toslink_arduino_shield.pro
+  sha256: 04ef8114f603c3683a5c9ccc72afbf7d82367e1335d417b7dcc76bb87323538b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/IRNAS/ToslinkCNC/8185b34480adab512e7a136c66f6c2fb2e0067b5/Transmitter/shield%20KiCAD%20project/toslink_arduino_shield-cache.lib
+  sha256: bab1c80b21f5415ef54b6383ec67e9abb6a9ac8e0b9bc72bca6b83dbd7a62671
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/IRNAS/ToslinkCNC/8185b34480adab512e7a136c66f6c2fb2e0067b5/LICENSE
+  sha256: 52ca7ee0a1e4acc99896cbf4dd1f345e94f846bd239455a5b64fedd8c21b7355
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/IRNAS/ToslinkCNC/8185b34480adab512e7a136c66f6c2fb2e0067b5/README.md
+  sha256: 7ff7b2973fb2c6a276a8492751da34ef6bb2c69bffbadc40c5665530b2eec6c9
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

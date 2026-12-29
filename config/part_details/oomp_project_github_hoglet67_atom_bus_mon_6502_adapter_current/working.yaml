@@ -1,0 +1,1539 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: hoglet67
+taxonomy_5: atom_bus_mon
+project_github_user: hoglet67
+project_github_repository: AtomBusMon
+project_github_url: https://github.com/hoglet67/AtomBusMon
+project_git_url: https://github.com/hoglet67/AtomBusMon.git
+project_git_ref: 7d0a837a778f521ea33adb6fde1a31a4faefe3da
+project_sparse_checkout: true
+project_version: current
+project_file_folder: kicad/6502/v1
+project_file_basename: 6502_adapter
+project_file_path: kicad/6502/v1/6502_adapter
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: 6502_adapter
+taxonomy_7: current
+project_board: 6502_adapter
+project_board_name: 6502_adapter
+project_board_url: https://github.com/hoglet67/AtomBusMon/blob/7d0a837a778f521ea33adb6fde1a31a4faefe3da/kicad/6502/v1/6502_adapter.kicad_pcb
+project_legacy_kicad_sources:
+- kicad/6502/v1/6502_adapter.pro
+- kicad/6502/v1/6502_adapter.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-LICENSE.txt
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: c15f8a44bc5d
+  batch: 10
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 7d0a837a778f521ea33adb6fde1a31a4faefe3da
+  files:
+    working.kicad_pcb: c04e56852bf44a88a7db95f1dfe4ec03e9e50db3bb73af5d079d1cbf77185ab4
+    working.sch: e9f216a884ab920607172273dec537ea7c68c821885897ec36abe928e493ea63
+  restriction_flags:
+  - upstream/1-LICENSE.txt
+  notices: 2
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 08e06d9dca2208034a264f5f9370dc5e26e068a892a9fa534f72d610917751d3
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0582a62f40887cacccabb26977614c7100238eb7eab6c129201d6f6ef03ac41c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C7
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C9
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 22K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22000_ohm
+    candidate: null
+  - reference: U2
+    value: 74LVC4245
+    footprint: footprints:SOIC-24W_7.5x15.4mm_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: 74LVC4245
+    footprint: footprints:SOIC-24W_7.5x15.4mm_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U5
+    value: 74LVC4245
+    footprint: footprints:SOIC-24W_7.5x15.4mm_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: Conn_02x20_Odd_Even
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D5
+    value: PMEG3010BEA
+    footprint: Diode_SMD:D_SOD-323_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_323
+  - reference: SW1
+    value: SW_Push
+    footprint: footprints:SW_Tactile_SKHH_Angled
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U7
+    value: 74LV1T125
+    footprint: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U8
+    value: 74LV1T125
+    footprint: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U9
+    value: 74LV1T125
+    footprint: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 22K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22000_ohm
+    candidate: null
+  - reference: R2
+    value: 22K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22000_ohm
+    candidate: null
+  - reference: R6
+    value: 22K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22000_ohm
+    candidate: null
+  - reference: U6
+    value: 74LVC4245
+    footprint: footprints:SOIC-24W_7.5x15.4mm_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: '330'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_330_ohm
+    candidate: null
+  - reference: R7
+    value: '330'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_330_ohm
+    candidate: null
+  - reference: R5
+    value: 22K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22000_ohm
+    candidate: null
+  - reference: SW2
+    value: SW_Push
+    footprint: footprints:SW_Tactile_SKHH_Angled
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_THT:LED_D3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R9
+    value: '330'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_330_ohm
+    candidate: null
+  - reference: P2
+    value: Conn_02x20_Odd_Even
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D4
+    value: PMEG3010BEA
+    footprint: Diode_SMD:D_SOD-323_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_323
+  - reference: D3
+    value: LED
+    footprint: LED_THT:LED_D3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: LED
+    footprint: LED_THT:LED_D3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C14
+    value: 10uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C12
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: 22K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22000_ohm
+    candidate: null
+  - reference: U4
+    value: 74LVC4245
+    footprint: footprints:SOIC-24W_7.5x15.4mm_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C11
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C13
+    value: 10uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C10
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R14
+    value: '0'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_0_ohm
+    candidate: null
+  - reference: C15
+    value: '0'
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0805_0_pico_farad
+  - reference: C8
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R15
+    value: 22K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_22000_ohm
+    candidate: null
+  - reference: LK3
+    value: Conn_01x02
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: P3
+    value: Conn_01x03
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: U1
+    value: WD65C02
+    footprint: footprints:dip40_smt_header
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R12
+    value: '0'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_0_ohm
+    candidate: null
+  - reference: R11
+    value: '0'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_0_ohm
+    candidate: null
+  - reference: R13
+    value: '0'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_0_ohm
+    candidate: null
+  - reference: R10
+    value: '0'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_0_ohm
+    candidate: null
+  - reference: R20
+    value: 22K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_22000_ohm
+    candidate: null
+  - reference: R19
+    value: 22K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_22000_ohm
+    candidate: null
+  - reference: LK1
+    value: Conn_01x03
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: LK2
+    value: Conn_01x02
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R18
+    value: 22K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_22000_ohm
+    candidate: null
+  - reference: R17
+    value: 22K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_22000_ohm
+    candidate: null
+  - reference: R16
+    value: 22K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_22000_ohm
+    candidate: null
+  status: ready
+  width: 49.022
+  height: 75.184
+  thickness: 1.6
+  origin:
+  - 168.529
+  - 49.784
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 49.022
+      - 0.0
+  - - - 0.0
+      - 75.184
+    - - 0.0
+      - 0.0
+  - - - 49.022
+      - 0.0
+    - - 49.022
+      - 75.184
+  - - - 49.022
+      - 75.184
+    - - 0.0
+      - 75.184
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: Net-(P1-Pad1)
+    net: Net-(P1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 64.516
+  - reference: P1
+    pin: '2'
+    name: Net-(P1-Pad2)
+    net: Net-(P1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 64.516
+  - reference: P1
+    pin: '3'
+    name: /LV_TRIG1
+    net: /LV_TRIG1
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 61.976
+  - reference: P1
+    pin: '4'
+    name: Net-(P1-Pad4)
+    net: Net-(P1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 61.976
+  - reference: P1
+    pin: '5'
+    name: /LV_TRIG0
+    net: /LV_TRIG0
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 59.436
+  - reference: P1
+    pin: '6'
+    name: Net-(P1-Pad6)
+    net: Net-(P1-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 59.436
+  - reference: P1
+    pin: '7'
+    name: /LV_OERW
+    net: /LV_OERW
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 56.896
+  - reference: P1
+    pin: '8'
+    name: Net-(P1-Pad8)
+    net: Net-(P1-Pad8)
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 56.896
+  - reference: P1
+    pin: '9'
+    name: /LV_RnW
+    net: /LV_RnW
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 54.356
+  - reference: P1
+    pin: '10'
+    name: Net-(P1-Pad10)
+    net: Net-(P1-Pad10)
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 54.356
+  - reference: P1
+    pin: '11'
+    name: /VIN1
+    net: /VIN1
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 51.816
+  - reference: P1
+    pin: '12'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 47.371
+    y: 51.816
+  - reference: P1
+    pin: '13'
+    name: Net-(P1-Pad13)
+    net: Net-(P1-Pad13)
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 49.276
+  - reference: P1
+    pin: '14'
+    name: Net-(P1-Pad14)
+    net: Net-(P1-Pad14)
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 49.276
+  - reference: P1
+    pin: '15'
+    name: /LV_D7
+    net: /LV_D7
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 46.736
+  - reference: P1
+    pin: '16'
+    name: /LV_D6
+    net: /LV_D6
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 46.736
+  - reference: P1
+    pin: '17'
+    name: /LV_D5
+    net: /LV_D5
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 44.196
+  - reference: P1
+    pin: '18'
+    name: /LV_D4
+    net: /LV_D4
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 44.196
+  - reference: P1
+    pin: '19'
+    name: /LV_D3
+    net: /LV_D3
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 41.656
+  - reference: P1
+    pin: '20'
+    name: /LV_D2
+    net: /LV_D2
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 41.656
+  - reference: P1
+    pin: '21'
+    name: /LV_D1
+    net: /LV_D1
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 39.116
+  - reference: P1
+    pin: '22'
+    name: /LV_D0
+    net: /LV_D0
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 39.116
+  - reference: P1
+    pin: '23'
+    name: /LV_OED
+    net: /LV_OED
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 36.576
+  - reference: P1
+    pin: '24'
+    name: /LV_DIRD
+    net: /LV_DIRD
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 36.576
+  - reference: P1
+    pin: '25'
+    name: /ID1
+    net: /ID1
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 34.036
+  - reference: P1
+    pin: '26'
+    name: /ID0
+    net: /ID0
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 34.036
+  - reference: P1
+    pin: '27'
+    name: /ID3
+    net: /ID3
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 31.496
+  - reference: P1
+    pin: '28'
+    name: /ID2
+    net: /ID2
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 31.496
+  - reference: P1
+    pin: '29'
+    name: /3V3
+    net: /3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 44.831
+    y: 28.956
+  - reference: P1
+    pin: '30'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 47.371
+    y: 28.956
+  - reference: P1
+    pin: '31'
+    name: /LV_nNMI
+    net: /LV_nNMI
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 26.416
+  - reference: P1
+    pin: '32'
+    name: /LV_BE
+    net: /LV_BE
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 26.416
+  - reference: P1
+    pin: '33'
+    name: /LV_PHI2
+    net: /LV_PHI2
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 23.876
+  - reference: P1
+    pin: '34'
+    name: /LV_nIRQ
+    net: /LV_nIRQ
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 23.876
+  - reference: P1
+    pin: '35'
+    name: /LV_nSO
+    net: /LV_nSO
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 21.336
+  - reference: P1
+    pin: '36'
+    name: /LV_RDY
+    net: /LV_RDY
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 21.336
+  - reference: P1
+    pin: '37'
+    name: /LV_nRST
+    net: /LV_nRST
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 18.796
+  - reference: P1
+    pin: '38'
+    name: Net-(P1-Pad38)
+    net: Net-(P1-Pad38)
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 18.796
+  - reference: P1
+    pin: '39'
+    name: /SW2
+    net: /SW2
+    description: PCB net, function unverified
+    side: front
+    x: 44.831
+    y: 16.256
+  - reference: P1
+    pin: '40'
+    name: /LED3
+    net: /LED3
+    description: PCB net, function unverified
+    side: front
+    x: 47.371
+    y: 16.256
+  - reference: P2
+    pin: '1'
+    name: /SW1
+    net: /SW1
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 16.256
+  - reference: P2
+    pin: '2'
+    name: /LED1
+    net: /LED1
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 16.256
+  - reference: P2
+    pin: '3'
+    name: Net-(P2-Pad3)
+    net: Net-(P2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 18.796
+  - reference: P2
+    pin: '4'
+    name: /LED2
+    net: /LED2
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 18.796
+  - reference: P2
+    pin: '5'
+    name: /LV_PHI2OUT
+    net: /LV_PHI2OUT
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 21.336
+  - reference: P2
+    pin: '6'
+    name: /LV_nVP
+    net: /LV_nVP
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 21.336
+  - reference: P2
+    pin: '7'
+    name: /LV_nML
+    net: /LV_nML
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 23.876
+  - reference: P2
+    pin: '8'
+    name: /LV_PHI1OUT
+    net: /LV_PHI1OUT
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 23.876
+  - reference: P2
+    pin: '9'
+    name: /LV_SYNC
+    net: /LV_SYNC
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 26.416
+  - reference: P2
+    pin: '10'
+    name: /LV_RnW2
+    net: /LV_RnW2
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 26.416
+  - reference: P2
+    pin: '11'
+    name: /VIN2
+    net: /VIN2
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 28.956
+  - reference: P2
+    pin: '12'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 1.651
+    y: 28.956
+  - reference: P2
+    pin: '13'
+    name: Net-(P2-Pad13)
+    net: Net-(P2-Pad13)
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 31.496
+  - reference: P2
+    pin: '14'
+    name: Net-(P2-Pad14)
+    net: Net-(P2-Pad14)
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 31.496
+  - reference: P2
+    pin: '15'
+    name: Net-(P2-Pad15)
+    net: Net-(P2-Pad15)
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 34.036
+  - reference: P2
+    pin: '16'
+    name: Net-(P2-Pad16)
+    net: Net-(P2-Pad16)
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 34.036
+  - reference: P2
+    pin: '17'
+    name: /LV_A1
+    net: /LV_A1
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 36.576
+  - reference: P2
+    pin: '18'
+    name: /LV_A0
+    net: /LV_A0
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 36.576
+  - reference: P2
+    pin: '19'
+    name: /LV_A3
+    net: /LV_A3
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 39.116
+  - reference: P2
+    pin: '20'
+    name: /LV_A2
+    net: /LV_A2
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 39.116
+  - reference: P2
+    pin: '21'
+    name: /LV_A5
+    net: /LV_A5
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 41.656
+  - reference: P2
+    pin: '22'
+    name: /LV_A4
+    net: /LV_A4
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 41.656
+  - reference: P2
+    pin: '23'
+    name: /LV_A7
+    net: /LV_A7
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 44.196
+  - reference: P2
+    pin: '24'
+    name: /LV_A6
+    net: /LV_A6
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 44.196
+  - reference: P2
+    pin: '25'
+    name: Net-(P2-Pad25)
+    net: Net-(P2-Pad25)
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 46.736
+  - reference: P2
+    pin: '26'
+    name: /LV_OEAL
+    net: /LV_OEAL
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 46.736
+  - reference: P2
+    pin: '27'
+    name: Net-(P2-Pad27)
+    net: Net-(P2-Pad27)
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 49.276
+  - reference: P2
+    pin: '28'
+    name: Net-(P2-Pad28)
+    net: Net-(P2-Pad28)
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 49.276
+  - reference: P2
+    pin: '29'
+    name: /3V3
+    net: /3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.191
+    y: 51.816
+  - reference: P2
+    pin: '30'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 1.651
+    y: 51.816
+  - reference: P2
+    pin: '31'
+    name: /LV_A14
+    net: /LV_A14
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 54.356
+  - reference: P2
+    pin: '32'
+    name: /LV_A15
+    net: /LV_A15
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 54.356
+  - reference: P2
+    pin: '33'
+    name: /LV_A12
+    net: /LV_A12
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 56.896
+  - reference: P2
+    pin: '34'
+    name: /LV_A13
+    net: /LV_A13
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 56.896
+  - reference: P2
+    pin: '35'
+    name: /LV_A9
+    net: /LV_A9
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 59.436
+  - reference: P2
+    pin: '36'
+    name: /LV_A8
+    net: /LV_A8
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 59.436
+  - reference: P2
+    pin: '37'
+    name: /LV_A11
+    net: /LV_A11
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 61.976
+  - reference: P2
+    pin: '38'
+    name: /LV_A10
+    net: /LV_A10
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 61.976
+  - reference: P2
+    pin: '39'
+    name: /JUMPER
+    net: /JUMPER
+    description: PCB net, function unverified
+    side: front
+    x: 4.191
+    y: 64.516
+  - reference: P2
+    pin: '40'
+    name: /LV_OEAH
+    net: /LV_OEAH
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 64.516
+  - reference: LK3
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 11.176
+    y: 70.866
+  - reference: LK3
+    pin: '2'
+    name: /JUMPER
+    net: /JUMPER
+    description: PCB net, function unverified
+    side: back
+    x: 11.176
+    y: 73.406
+  - reference: P3
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 38.481
+    y: 73.406
+  - reference: P3
+    pin: '2'
+    name: /TRIG0
+    net: /TRIG0
+    description: PCB net, function unverified
+    side: back
+    x: 38.481
+    y: 70.866
+  - reference: P3
+    pin: '3'
+    name: /TRIG1
+    net: /TRIG1
+    description: PCB net, function unverified
+    side: back
+    x: 38.481
+    y: 68.326
+  - reference: U1
+    pin: '1'
+    name: Net-(LK1-Pad2)
+    net: Net-(LK1-Pad2)
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 16.256
+  - reference: U1
+    pin: '2'
+    name: /RDY
+    net: /RDY
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 18.796
+  - reference: U1
+    pin: '3'
+    name: /PHI1OUT
+    net: /PHI1OUT
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 21.336
+  - reference: U1
+    pin: '4'
+    name: /nIRQ
+    net: /nIRQ
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 23.876
+  - reference: U1
+    pin: '5'
+    name: Net-(LK2-Pad1)
+    net: Net-(LK2-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 26.416
+  - reference: U1
+    pin: '6'
+    name: /nNMI
+    net: /nNMI
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 28.956
+  - reference: U1
+    pin: '7'
+    name: /SYNC
+    net: /SYNC
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 31.496
+  - reference: U1
+    pin: '8'
+    name: /5V
+    net: /5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 16.891
+    y: 34.036
+  - reference: U1
+    pin: '9'
+    name: /A0
+    net: /A0
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 36.576
+  - reference: U1
+    pin: '10'
+    name: /A1
+    net: /A1
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 39.116
+  - reference: U1
+    pin: '11'
+    name: /A2
+    net: /A2
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 41.656
+  - reference: U1
+    pin: '12'
+    name: /A3
+    net: /A3
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 44.196
+  - reference: U1
+    pin: '13'
+    name: /A4
+    net: /A4
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 46.736
+  - reference: U1
+    pin: '14'
+    name: /A5
+    net: /A5
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 49.276
+  - reference: U1
+    pin: '15'
+    name: /A6
+    net: /A6
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 51.816
+  - reference: U1
+    pin: '16'
+    name: /A7
+    net: /A7
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 54.356
+  - reference: U1
+    pin: '17'
+    name: /A8
+    net: /A8
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 56.896
+  - reference: U1
+    pin: '18'
+    name: /A9
+    net: /A9
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 59.436
+  - reference: U1
+    pin: '19'
+    name: /A10
+    net: /A10
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 61.976
+  - reference: U1
+    pin: '20'
+    name: /A11
+    net: /A11
+    description: PCB net, function unverified
+    side: back
+    x: 16.891
+    y: 64.516
+  - reference: U1
+    pin: '21'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 32.131
+    y: 64.516
+  - reference: U1
+    pin: '22'
+    name: /A12
+    net: /A12
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 61.976
+  - reference: U1
+    pin: '23'
+    name: /A13
+    net: /A13
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 59.436
+  - reference: U1
+    pin: '24'
+    name: /A14
+    net: /A14
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 56.896
+  - reference: U1
+    pin: '25'
+    name: /A15
+    net: /A15
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 54.356
+  - reference: U1
+    pin: '26'
+    name: /D7
+    net: /D7
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 51.816
+  - reference: U1
+    pin: '27'
+    name: /D6
+    net: /D6
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 49.276
+  - reference: U1
+    pin: '28'
+    name: /D5
+    net: /D5
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 46.736
+  - reference: U1
+    pin: '29'
+    name: /D4
+    net: /D4
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 44.196
+  - reference: U1
+    pin: '30'
+    name: /D3
+    net: /D3
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 41.656
+  - reference: U1
+    pin: '31'
+    name: /D2
+    net: /D2
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 39.116
+  - reference: U1
+    pin: '32'
+    name: /D1
+    net: /D1
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 36.576
+  - reference: U1
+    pin: '33'
+    name: /D0
+    net: /D0
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 34.036
+  - reference: U1
+    pin: '34'
+    name: /RnW
+    net: /RnW
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 31.496
+  - reference: U1
+    pin: '35'
+    name: Net-(U1-Pad35)
+    net: Net-(U1-Pad35)
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 28.956
+  - reference: U1
+    pin: '36'
+    name: /BE
+    net: /BE
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 26.416
+  - reference: U1
+    pin: '37'
+    name: /PHI2
+    net: /PHI2
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 23.876
+  - reference: U1
+    pin: '38'
+    name: /nSO
+    net: /nSO
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 21.336
+  - reference: U1
+    pin: '39'
+    name: /PHI2OUT
+    net: /PHI2OUT
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 18.796
+  - reference: U1
+    pin: '40'
+    name: /nRST
+    net: /nRST
+    description: PCB net, function unverified
+    side: back
+    x: 32.131
+    y: 16.256
+  - reference: LK1
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 11.176
+    y: 8.001
+  - reference: LK1
+    pin: '2'
+    name: Net-(LK1-Pad2)
+    net: Net-(LK1-Pad2)
+    description: PCB net, function unverified
+    side: back
+    x: 11.176
+    y: 10.541
+  - reference: LK1
+    pin: '3'
+    name: /nVP
+    net: /nVP
+    description: PCB net, function unverified
+    side: back
+    x: 11.176
+    y: 13.081
+  - reference: LK2
+    pin: '1'
+    name: Net-(LK2-Pad1)
+    net: Net-(LK2-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 37.211
+    y: 11.811
+  - reference: LK2
+    pin: '2'
+    name: /nML
+    net: /nML
+    description: PCB net, function unverified
+    side: back
+    x: 37.211
+    y: 9.271
+# END generated CAD

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ManiacalLabs/AllPixel.git
+upstream_commit: 20bef16a42ae6cde7445153fe22a3c419e95f3a8
+upstream_ref: 20bef16a42ae6cde7445153fe22a3c419e95f3a8
+upstream_design: PCB/AllPixel/PowerTap
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixel/PowerTap.kicad_pcb
+  sha256: c2c41b0d4b23b073154252f86ecbe45c15990e1f1ae96573afe268cc81b03931
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixel/PowerTap.sch
+  sha256: 042263ef8bfca53b2d0ab3adca862d01cb0df9c3ec515da8a196f60b50a8189b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixel/PowerTap.pro
+  sha256: 182da8a80d7cad8655b42b98ffbed5c104e328c8b1eaae686bc403d5e2128dfa
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixel/PowerTap-cache.lib
+  sha256: aa990fe2f1f4856bcb35de982ce03cadda19b75f9ac145295d5d07b286419221
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/LICENSE
+  sha256: 7ec622437835cd63c069ad6cc5e8cb595848011a2ecb86b33b0150bd20fd5f85
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/README.md
+  sha256: 126aa2513f7e9631e4d53960a290a2ea284a56b33aa5a005c7a509b217f4b0ec
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

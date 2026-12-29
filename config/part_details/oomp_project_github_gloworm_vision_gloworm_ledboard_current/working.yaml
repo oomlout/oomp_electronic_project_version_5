@@ -1,0 +1,424 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: gloworm_vision
+taxonomy_5: gloworm
+project_github_user: gloworm_vision
+project_github_repository: gloworm
+project_github_url: https://github.com/gloworm-vision/gloworm
+project_git_url: https://github.com/gloworm-vision/gloworm.git
+project_git_ref: 016d5e808887e1e0e5b233c69f605bd2b659a5b7
+project_sparse_checkout: true
+project_version: current
+project_file_folder: pcb/ledboard
+project_file_basename: ledboard
+project_file_path: pcb/ledboard/ledboard
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: ledboard
+taxonomy_7: current
+project_board: ledboard
+project_board_name: ledboard
+project_board_url: https://github.com/gloworm-vision/gloworm/blob/016d5e808887e1e0e5b233c69f605bd2b659a5b7/pcb/ledboard/ledboard.kicad_pcb
+project_legacy_kicad_sources:
+- pcb/ledboard/ledboard.pro
+- pcb/ledboard/ledboard.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - working-cache.lib
+  - upstream/1-LICENSE.md
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 1ddf04e9e2da
+  linked_cad: true
+  batch: 9
+hardware_evidence:
+  licence: CERN-OHL-P-2.0
+  scope: CAD title block. Retain Franklin Harding credit.
+  source: working.kicad_pcb
+  line: 18
+  evidence: Licensed under CERN-OHL-P v2
+  sha256: 8ec7561b6f89b6210e81f2afd8657dae63d4b0081f0fdbbd91f58b9906c1104a
+  url: https://raw.githubusercontent.com/gloworm-vision/gloworm/016d5e808887e1e0e5b233c69f605bd2b659a5b7/pcb/ledboard/ledboard.kicad_pcb
+  commit: 016d5e808887e1e0e5b233c69f605bd2b659a5b7
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 010482a4ae3e4dac28da6ba1154583deebb20684f5a17e1112e7e7a05717c98c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2a6608fb1e7a4b85e707fd9224c6efb5c01f20f71173ed4a727891a582f4d0f5
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 10u
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: C2
+    value: 10u
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: L1
+    value: 33u
+    footprint: Inductor_SMD:L_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L2
+    value: 33u
+    footprint: Inductor_SMD:L_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: GRN
+    footprint: ledboard:LED_1W_3W_R8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: GRN
+    footprint: ledboard:LED_1W_3W_R8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D5
+    value: GRN
+    footprint: ledboard:LED_1W_3W_R8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D6
+    value: GRN
+    footprint: ledboard:LED_1W_3W_R8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 47k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_47000_ohm
+    candidate: null
+  - reference: R6
+    value: 47k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_47000_ohm
+    candidate: null
+  - reference: R7
+    value: 47k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_47000_ohm
+    candidate: null
+  - reference: R8
+    value: 47k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_47000_ohm
+    candidate: null
+  - reference: D7
+    value: GRN
+    footprint: ledboard:LTST-S220
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D8
+    value: RED
+    footprint: ledboard:LTST-S220
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: '180'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_180_ohm
+    candidate: null
+  - reference: R4
+    value: '180'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_180_ohm
+    candidate: null
+  - reference: U1
+    value: AL8860
+    footprint: ledboard:TSOT-23-5_RoundRect
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: AL8860
+    footprint: ledboard:TSOT-23-5_RoundRect
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: D1
+    value: SBR3U30P1-7
+    footprint: Diode_SMD:D_PowerDI-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D4
+    value: SBR3U30P1-7
+    footprint: Diode_SMD:D_PowerDI-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 0.3, 1%
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_0_3_ohm
+    candidate: null
+  - reference: R2
+    value: 0.3, 1%
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_0_3_ohm
+    candidate: null
+  - reference: C5
+    value: 10u
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: C6
+    value: 10u
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: J1
+    value: LEFT
+    footprint: ledboard:PinHeader_1x02_P2.54mm_Vertical_RoundRect
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: PWR_L
+    footprint: ledboard:PinHeader_1x02_P2.54mm_Vertical_RoundRect
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: RIGHT
+    footprint: ledboard:PinHeader_1x02_P2.54mm_Vertical_RoundRect
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: PWR_R
+    footprint: ledboard:PinHeader_1x02_P2.54mm_Vertical_RoundRect
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 74.0
+  height: 27.5
+  thickness: 1.6
+  origin:
+  - 33.0
+  - 40.0
+  outline:
+  - - - 0.0
+      - 27.5
+    - - 0.0
+      - 0.0
+  - - - 24.0
+      - 4.0
+    - - 24.5
+      - 3.5
+  - - - 24.0
+      - 27.5
+    - - 0.0
+      - 27.5
+  - - - 24.0
+      - 27.5
+    - - 24.0
+      - 4.0
+  - - - 24.5
+      - 3.5
+    - - 49.5
+      - 3.5
+  - - - 49.5
+      - 3.5
+    - - 50.0
+      - 4.0
+  - - - 50.0
+      - 4.0
+    - - 50.0
+      - 27.5
+  - - - 50.0
+      - 27.5
+    - - 74.0
+      - 27.5
+  - - - 74.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 74.0
+      - 27.5
+    - - 74.0
+      - 0.0
+  holes:
+  - reference: REF**
+    role: mounting
+    x: 71.75
+    y: 2.25
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 2.25
+    y: 2.25
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 71.75
+    y: 25.25
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 2.25
+    y: 25.25
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /USR_LED_A
+    net: /USR_LED_A
+    description: PCB net, function unverified
+    side: back
+    x: 6.5
+    y: 2.25
+  - reference: J1
+    pin: '2'
+    name: /CTRL_L
+    net: /CTRL_L
+    description: PCB net, function unverified
+    side: back
+    x: 9.04
+    y: 2.25
+  - reference: J2
+    pin: '1'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 22.0
+    y: 23.0
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 22.0
+    y: 25.54
+  - reference: J3
+    pin: '1'
+    name: /USR_LED_B
+    net: /USR_LED_B
+    description: PCB net, function unverified
+    side: back
+    x: 67.5
+    y: 2.25
+  - reference: J3
+    pin: '2'
+    name: /CTRL_R
+    net: /CTRL_R
+    description: PCB net, function unverified
+    side: back
+    x: 64.96
+    y: 2.25
+  - reference: J4
+    pin: '1'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 52.0
+    y: 23.0
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 52.0
+    y: 25.54
+# END generated CAD

@@ -1,0 +1,132 @@
+title: Pwrmon
+family: sensor_current
+pattern:
+- board_pattern
+- sensor
+- current
+note: Proposed from the project description and CAD evidence including LTC2945. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - communication/i2c/pullups
+  - Bus pull-ups
+  - - R4
+    - R5
+  - Check rail and enable links
+- - analog/capacitor
+  - Capacitor
+  - - C2
+  - 100nF
+- - analog/rail_bias
+  - Rail bias
+  - - R1
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R6
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R7
+  - 10K
+- - analog/resistor
+  - Resistor
+  - - R75
+  - 0.02R 2010
+- - configuration/address
+  - Address
+  - - SJ1
+  - SJ2W
+- - configuration/address
+  - Address
+  - - SJ2
+  - SJ2W
+- - connector/header
+  - Header
+  - - INT0
+  - M01PTH
+- - connector/header
+  - Header
+  - - VIN0
+  - M02PTH
+- - connector/header
+  - Header
+  - - VOUT0
+  - M02PTH
+- - connector/header
+  - Header
+  - - MCU0
+  - MCU
+- - unresolved/device
+  - Device
+  - - LTC2945
+  - LTC2945_SMD
+edges:
+- - 7
+  - 12
+  - Net-(LTC2945-ADR0)
+  - Net-(LTC2945-ADR0)
+- - 6
+  - 12
+  - Net-(LTC2945-ADR1)
+  - Net-(LTC2945-ADR1)
+- - 2
+  - 8
+  - Net-(LTC2945-ALERT)
+  - Net-(LTC2945-ALERT)
+- - 2
+  - 12
+  - Net-(LTC2945-ALERT)
+  - Net-(LTC2945-ALERT)
+- - 1
+  - 12
+  - Net-(LTC2945-INTVCC)
+  - Net-(LTC2945-INTVCC)
+- - 5
+  - 9
+  - Net-(LTC2945-SENSE+)
+  - Net-(LTC2945-SENSE+)
+- - 5
+  - 12
+  - 2 nets
+  - Net-(LTC2945-SENSE+)
+  - Net-(LTC2945-SENSE-)
+- - 5
+  - 10
+  - Net-(LTC2945-SENSE-)
+  - Net-(LTC2945-SENSE-)
+- - 3
+  - 7
+  - Net-(R6-Pad2)
+  - Net-(R6-Pad2)
+- - 4
+  - 6
+  - Net-(R7-Pad2)
+  - Net-(R7-Pad2)
+- - 0
+  - 11
+  - 2 nets
+  - SCL
+  - SDA
+- - 0
+  - 12
+  - 2 nets
+  - SCL
+  - SDA
+nested:
+  B1:
+  - module: communication_i2c_pullup
+    label: R4
+    refs:
+    - R4
+    note: SDA · VCC
+  - module: communication_i2c_pullup
+    label: R5
+    refs:
+    - R5
+    note: SCL · VCC
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: ab231617b959
+  pattern_signal: LTC2945

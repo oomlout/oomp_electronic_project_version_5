@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/lshachar/Arduino_Fanatec_Wheel.git
+upstream_commit: 6e44de8f9d8fd4364041a5addec6d0714d0501f5
+upstream_ref: 6e44de8f9d8fd4364041a5addec6d0714d0501f5
+upstream_design: Schematics & pcb layout/KiCad/arduino-fanatec-pcb
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/lshachar/Arduino_Fanatec_Wheel/6e44de8f9d8fd4364041a5addec6d0714d0501f5/Schematics%20%26%20pcb%20layout/KiCad/arduino-fanatec-pcb.kicad_pcb
+  sha256: d95d29ebe9f4faf67ff089f460c970176b0fa758efe0c6ca821cbc2582fa3858
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/lshachar/Arduino_Fanatec_Wheel/6e44de8f9d8fd4364041a5addec6d0714d0501f5/Schematics%20%26%20pcb%20layout/KiCad/arduino-fanatec-pcb.sch
+  sha256: 9406a6caf7bf38bd391a18c7db77510c6b2c349e17370e818d2cae8b4c2364c3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/lshachar/Arduino_Fanatec_Wheel/6e44de8f9d8fd4364041a5addec6d0714d0501f5/Schematics%20%26%20pcb%20layout/KiCad/arduino-fanatec-pcb.pro
+  sha256: 6d1b54e2c3f66d32683f1fc633ed6af0fc97bd867e641499ef2ce4803c7c3487
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/lshachar/Arduino_Fanatec_Wheel/6e44de8f9d8fd4364041a5addec6d0714d0501f5/Schematics%20%26%20pcb%20layout/KiCad/arduino-fanatec-pcb-cache.lib
+  sha256: 0ace9d74679bcace001cb652531f9c864928e6beaaec188bd41c63e0eaa8a978
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/lshachar/Arduino_Fanatec_Wheel/6e44de8f9d8fd4364041a5addec6d0714d0501f5/README.md
+  sha256: 15d6e860bf6f6acc30fb753487f0c5b016b71536cf150a5a52ccff264f23a5a7
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/lshachar/Arduino_Fanatec_Wheel/6e44de8f9d8fd4364041a5addec6d0714d0501f5/Schematics%20%26%20pcb%20layout/README.md
+  sha256: 2427fc3ed1c5357c41e0f8b00ed7f222173afa96e347be813d13920e5f137b67
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

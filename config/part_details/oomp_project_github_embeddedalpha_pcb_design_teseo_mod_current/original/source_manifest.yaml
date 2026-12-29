@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/embeddedalpha/PCB-Design.git
+upstream_commit: a6170a87b2f39b09be0f116fe120563eab830cb1
+upstream_ref: a6170a87b2f39b09be0f116fe120563eab830cb1
+upstream_design: Teseo GNSS Breakout/Teseo_Mod
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/embeddedalpha/PCB-Design/a6170a87b2f39b09be0f116fe120563eab830cb1/Teseo%20GNSS%20Breakout/Teseo_Mod.kicad_pcb
+  sha256: 6ed45e3daebbccc4f75a61556176ff7bca2614e2eb56ce883ded8d3381353662
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/embeddedalpha/PCB-Design/a6170a87b2f39b09be0f116fe120563eab830cb1/Teseo%20GNSS%20Breakout/Teseo_Mod.sch
+  sha256: 4d08561d29bb52cc879e1cec522a77b5ded5e3239e8be5fda5ce643783de80fc
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/embeddedalpha/PCB-Design/a6170a87b2f39b09be0f116fe120563eab830cb1/Teseo%20GNSS%20Breakout/Teseo_Mod.pro
+  sha256: 94c71a6f4ffcf3e75e645cefe26089668563c6d9f1f3d28d3b582e0d56d1c519
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/embeddedalpha/PCB-Design/a6170a87b2f39b09be0f116fe120563eab830cb1/Teseo%20GNSS%20Breakout/Teseo_Mod-cache.lib
+  sha256: 603e3008632454e5ef4ed3ed8607cd3b80b49e1b99e8fe9d64833aa9e2c73316
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/embeddedalpha/PCB-Design/a6170a87b2f39b09be0f116fe120563eab830cb1/LICENSE
+  sha256: f8fb9da126c8f43de782fe76923a662e6ccc8970ce45dc89640dabbac63e3514
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/embeddedalpha/PCB-Design/a6170a87b2f39b09be0f116fe120563eab830cb1/README.md
+  sha256: 024d981a2699485081f50c8fb7665c383984b8d10535acffa65e35cf13323033
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/embeddedalpha/PCB-Design/a6170a87b2f39b09be0f116fe120563eab830cb1/Teseo%20GNSS%20Breakout/README.md
+  sha256: 9b742bfe64bd4d2cb8591c91dc6b77a050189131cc5f4447b975fbcc5c6e4b50
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

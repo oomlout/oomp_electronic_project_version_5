@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/GBert/misc.git
+upstream_commit: fafa332b76237878faeb6a7a11081ed7df4d46aa
+upstream_ref: fafa332b76237878faeb6a7a11081ed7df4d46aa
+upstream_design: BPi-CAN/BPi-CAN
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/BPi-CAN/BPi-CAN.kicad_pcb
+  sha256: 438dffa78f7e3d52718217ed3752323002de35226ce78c5acd3572ffaaccfbe4
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/BPi-CAN/BPi-CAN.sch
+  sha256: c99c3056b512f8edabf869f58745f5f3cd6f51b46ca3197cc5f9b619a660c56c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/BPi-CAN/BPi-CAN.pro
+  sha256: efbb50490d45442147181ded870d6166aa7e5349a4138cfc59d83d958dd16624
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/BPi-CAN/BPi-CAN-cache.lib
+  sha256: fccab36915b072f2ad4509c272cfe98140b08dc3e690fa3680de4ff9184379dd
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/BPi-CAN/README.md
+  sha256: da1b7588f4997f3530ea490b60059ce301dedb95bc877dc98317193ae9a941fb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

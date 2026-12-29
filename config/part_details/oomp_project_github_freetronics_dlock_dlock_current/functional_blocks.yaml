@@ -1,0 +1,87 @@
+title: DLOCK
+family: drive_solenoid
+pattern:
+- board_pattern
+- drive
+- solenoid
+note: A MOSFET switches the door strike and a diode bridges its two output contacts.
+check: Verify the external strike, release contact and the VIN link before use.
+nodes:
+- - connector/arduino_shield
+  - Host and programming headers
+  - - J7
+    - J9
+    - J8
+    - J6
+    - J2
+    - SW1
+    - C1
+  - The shield exposes analogue, digital and programming contacts with reset.
+- - drive/solenoid
+  - Strike output
+  - - Q1
+    - D1
+    - J4
+    - J5
+    - R4
+    - R5
+    - LED2
+    - R3
+  - D9 drives the MOSFET through R4. The switched node reaches STRIKE and RELEASE.
+- - connector/power
+  - Input and supply indicators
+  - - J3
+    - J1
+    - C2
+    - R1
+    - LED1
+    - R2
+    - LED3
+  - J1 exposes VIN and 12 V. Two LED branches monitor the separate rails.
+- - connector/gpio/header
+  - Accessory ports
+  - - J10
+    - J11
+  - Two ports expose D8 and D2/D3 with 5 V and return.
+edges:
+- - 0
+  - 1
+  - Control
+  - D9
+- - 0
+  - 2
+  - Power
+  - VIN
+  - 5V
+- - 1
+  - 2
+  - Strike rail
+  - 12V
+- - 3
+  - 0
+  - Digital
+  - D2
+  - D3
+  - D8
+nested:
+  B2:
+  - module: protection
+    label: Flyback path
+    refs:
+    - D1
+    note: D1 connects the switched node to 12 V.
+  - module: indicator
+    label: Output indication
+    refs:
+    - R3
+    - LED2
+    note: The red indicator monitors the switched branch.
+  B3:
+  - module: indicator
+    label: Power LEDs
+    refs:
+    - LED1
+    - R1
+    - LED3
+    - R2
+    note: The blue LED connects to 5 V and the green LED to 12 V.

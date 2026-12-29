@@ -1,0 +1,20 @@
+format: eagle
+upstream_repository: https://github.com/mjbots/power_dist.git
+upstream_commit: 5936cba4d5ece42328b94f7169f05d28672f154c
+upstream_ref: 5936cba4d5ece42328b94f7169f05d28672f154c
+upstream_design: hw/power_dist/r4.3b/power_dist
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/mjbots/power_dist/5936cba4d5ece42328b94f7169f05d28672f154c/hw/power_dist/r4.3b/power_dist.brd
+  sha256: d1923e0ffb46b1715f47f3e7e67c1766f1e2f9bc45e21752e9716aed74ade364
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mjbots/power_dist/5936cba4d5ece42328b94f7169f05d28672f154c/hw/power_dist/r4.3b/power_dist.sch
+  sha256: 4fe63b801be5dcc7e3ae6de20d09e151b5c83479b77117f13eac6fa869f65698
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mjbots/power_dist/5936cba4d5ece42328b94f7169f05d28672f154c/LICENSE
+  sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/mjbots/power_dist/5936cba4d5ece42328b94f7169f05d28672f154c/README.md
+  sha256: 21715042fe1441fb61bc58dae92ccfaea39e46037345f3309bc696c67f96a4c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

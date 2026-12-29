@@ -1,0 +1,171 @@
+title: ElevenR3
+family: mcu_avr
+pattern:
+- board_pattern
+- mcu
+- avr
+note: A main ATmega328P and a dedicated ATmega16U2 share serial and reset control. Separate programming headers
+  serve the two controllers.
+check: Confirm the USB controller firmware, reset links and source-selection behaviour.
+nodes:
+- - controller/avr
+  - Main ATmega328P
+  - - IC1
+    - S1
+    - X1
+    - C2
+    - C3
+    - C4
+    - R1
+    - C8
+    - C9
+    - R6
+    - SJ1
+    - C10
+  - The main controller exposes SPI, serial, analogue and digital signals.
+- - communication/usb_uart
+  - USB ATmega16U2
+  - - IC2
+    - R4
+    - R5
+    - R11
+    - X2
+    - R12
+    - R13
+    - C12
+    - C13
+    - C14
+    - C6
+    - SJ3
+  - The second AVR connects USB data to the serial and DTR lines.
+- - connector/usb
+  - USB input
+  - - P1
+    - F1
+    - R14
+    - R15
+    - SJ2
+    - Z1
+    - Z2
+    - L1
+  - The USB port supplies USBVCC and two protected data lines.
+- - power_supply/linear_regulator
+  - External supply
+  - - J5
+    - D1
+    - IC3
+    - C1
+    - C5
+    - IC5
+    - C7
+    - P5V0
+    - PGND0
+  - A diode feeds VIN from the barrel jack. IC3 supplies 5 V and IC5 supplies 3.3 V.
+- - power_supply/switch
+  - Source selection
+  - - IC4
+    - R8
+    - R9
+    - C11
+    - Q1
+  - The LM358 senses a VIN divider and a 3.3 V reference. Q1 connects USBVCC to 5 V.
+- - connector/arduino/shield
+  - Shield headers
+  - - J1
+    - J2
+    - J3
+    - J4
+  - The analogue header shares SDA and SCL with the digital row.
+- - programming/avr
+  - AVR programming
+  - - P2
+    - P3
+  - Each AVR has its own SPI programming and reset lines.
+- - indicator/led
+  - Activity and power
+  - - R2
+    - R3
+    - LED1
+    - LED2
+    - Q2
+    - LED3
+    - R7
+    - R10
+    - LED4
+  - Serial activity, D13 and supply indicators use four LED branches.
+edges:
+- - 0
+  - 1
+  - Serial
+  - D0_RX
+  - D1_TX
+  - DTR
+- - 1
+  - 2
+  - USB
+  - RD-
+  - RD+
+- - 3
+  - 4
+  - Voltage
+  - VIN
+  - 5V
+  - 3V3
+- - 2
+  - 4
+  - Power
+  - USBVCC
+- - 0
+  - 5
+  - I/O
+  - A0
+  - D2
+  - A4_SDA
+  - A5_SCL
+- - 0
+  - 6
+  - Main
+  - RESET
+  - D13_SCK
+  - D11_MOSI
+  - D12_MISO
+- - 1
+  - 6
+  - USB AVR
+  - SCK2
+  - MISO2
+  - MOSI2
+  - RESET2
+- - 1
+  - 7
+  - Status
+  - RXLED
+  - TXLED
+- - 0
+  - 7
+  - D13
+  - D13_SCK
+- - 0
+  - 3
+  - Supply
+  - 5V
+nested:
+  B1:
+  - module: clock
+    label: 16 MHz oscillator
+    refs:
+    - X1
+    - R6
+    - C2
+    - C3
+    note: The main clock has a 1 MΩ resistor and two load capacitors.
+  B2:
+  - module: clock
+    label: USB clock
+    refs:
+    - X2
+    - R12
+    - R13
+    - C12
+    - C13
+    note: The second 16 MHz oscillator includes R13 in series.

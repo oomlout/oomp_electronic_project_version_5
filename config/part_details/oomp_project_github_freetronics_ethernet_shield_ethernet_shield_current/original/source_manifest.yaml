@@ -1,0 +1,26 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/EthernetShield.git
+upstream_commit: 3778e2333a16f73cc8736d626347ce285c8dc205
+upstream_ref: 3778e2333a16f73cc8736d626347ce285c8dc205
+upstream_design: EthernetShield
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/EthernetShield/3778e2333a16f73cc8736d626347ce285c8dc205/EthernetShield.brd
+  sha256: 5bf6f2f89a6035abf9d98866f3029873c7b95c830c910c822c3bd51f4784c649
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/EthernetShield/3778e2333a16f73cc8736d626347ce285c8dc205/EthernetShield.sch
+  sha256: 5ab5111d5c989b10ea343530556d53e3f7eaea99ecc644570a68ad56a901d498
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/EthernetShield/3778e2333a16f73cc8736d626347ce285c8dc205/README.md
+  sha256: 2ef9a071e055a626547fd08bfda097c2ede7c40d06e96c351a8e0b71a462ccba
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/EthernetShield/3778e2333a16f73cc8736d626347ce285c8dc205/license/Changes.txt
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/3-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/EthernetShield/3778e2333a16f73cc8736d626347ce285c8dc205/license/Contrib.txt
+  sha256: e06346a75ecc2119abdb205fa4f702c950c5f3a8298374c8c1f2ecf42db583b3
+- path: upstream/4-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/EthernetShield/3778e2333a16f73cc8736d626347ce285c8dc205/license/License_TAPR.txt
+  sha256: fb4f4bbe0c9027d8a04f889f1de9af79915d4ccb31423e2bf4414d97e03ce539
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

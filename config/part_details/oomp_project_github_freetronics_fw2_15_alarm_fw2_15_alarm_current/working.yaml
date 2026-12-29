@@ -1,0 +1,487 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: freetronics
+taxonomy_5: fw2_15_alarm
+project_github_user: freetronics
+project_github_repository: FW2-15-Alarm
+project_github_url: https://github.com/freetronics/FW2-15-Alarm
+project_git_url: https://github.com/freetronics/FW2-15-Alarm.git
+project_git_ref: 0ec5081424f6223013634f7c36d239617df81daf
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: FW2-15-Alarm
+project_file_path: FW2-15-Alarm
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: fw2_15_alarm
+taxonomy_7: current
+project_board: fw2_15_alarm
+project_board_name: FW2-15-Alarm
+project_board_url: https://github.com/freetronics/FW2-15-Alarm/blob/0ec5081424f6223013634f7c36d239617df81daf/FW2-15-Alarm.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-README.md
+  - upstream/2-Changes.txt
+  - upstream/3-Contrib.txt
+  - upstream/4-License_TAPR.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 13ef204e9b4a
+  linked_cad: true
+  batch: 22
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a2a88c98b54468e2ce5778e91a0d156f142ed595510c397efc31bfc9401aa6c6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 817ab0606c20c85daaff8af0856e7075bac45bb7d1806c2da7f2385cc1f12f9c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP3
+    value: SPKR+
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: Q1
+    value: BC547
+    footprint: working-import-fps:TO-92
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 100K
+    footprint: working-import-fps:FREETRONICS_AXIAL-0.4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP7
+    value: SPKR-
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: C5
+    value: 100nF
+    footprint: working-import-fps:CAP-PTH-SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP4
+    value: SPKR-
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: JP1
+    value: BAT-
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: JP6
+    value: PWR-
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R3
+    value: 4M7
+    footprint: working-import-fps:FREETRONICS_AXIAL-0.4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP9
+    value: PWR-
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R1
+    value: 220K
+    footprint: working-import-fps:FREETRONICS_AXIAL-0.4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 100K
+    footprint: working-import-fps:FREETRONICS_AXIAL-0.4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 100nF
+    footprint: working-import-fps:CAP-PTH-SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RLY1
+    value: G5LE
+    footprint: working-import-fps:G5LE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: BAT+
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: D2
+    value: 1N4001
+    footprint: working-import-fps:DIODE-1N4001
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 47K
+    footprint: working-import-fps:FREETRONICS_AXIAL-0.4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 100nF
+    footprint: working-import-fps:CAP-PTH-SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP5
+    value: PWR-
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: IC1
+    value: LM555N
+    footprint: working-import-fps:DIL08
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: working-import-fps:CAP-PTH-SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP8
+    value: PWR+
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: D1
+    value: 1N4001
+    footprint: working-import-fps:DIODE-1N4001
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: working-import-fps:CAP-PTH-SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 62.0
+  height: 37.0
+  thickness: 1.6
+  origin:
+  - 178.9945
+  - 130.0011
+  outline:
+  - - - 0.0
+      - 3.0
+    - - 0.0
+      - 34.0
+  - - - 0.0
+      - 3.0
+    - - 0.0102
+      - 2.7523
+    - - 0.0409
+      - 2.5062
+    - - 0.0918
+      - 2.2635
+    - - 0.1625
+      - 2.0259
+    - - 0.2527
+      - 1.7949
+    - - 0.3616
+      - 1.5722
+    - - 0.4885
+      - 1.3592
+    - - 0.6326
+      - 1.1574
+    - - 0.7928
+      - 0.9682
+    - - 0.9682
+      - 0.7928
+    - - 1.1574
+      - 0.6326
+    - - 1.3592
+      - 0.4885
+    - - 1.5722
+      - 0.3616
+    - - 1.7949
+      - 0.2527
+    - - 2.0259
+      - 0.1625
+    - - 2.2635
+      - 0.0918
+    - - 2.5062
+      - 0.0409
+    - - 2.7523
+      - 0.0102
+    - - 3.0
+      - 0.0
+  - - - 3.0
+      - 37.0
+    - - 2.7523
+      - 36.9898
+    - - 2.5062
+      - 36.9591
+    - - 2.2635
+      - 36.9082
+    - - 2.0259
+      - 36.8375
+    - - 1.7949
+      - 36.7473
+    - - 1.5722
+      - 36.6384
+    - - 1.3592
+      - 36.5115
+    - - 1.1574
+      - 36.3674
+    - - 0.9682
+      - 36.2072
+    - - 0.7928
+      - 36.0318
+    - - 0.6326
+      - 35.8426
+    - - 0.4885
+      - 35.6408
+    - - 0.3616
+      - 35.4278
+    - - 0.2527
+      - 35.2051
+    - - 0.1625
+      - 34.9741
+    - - 0.0918
+      - 34.7365
+    - - 0.0409
+      - 34.4938
+    - - 0.0102
+      - 34.2477
+    - - 0.0
+      - 34.0
+  - - - 3.0
+      - 37.0
+    - - 59.0
+      - 37.0
+  - - - 59.0
+      - 0.0
+    - - 3.0
+      - 0.0
+  - - - 59.0
+      - 0.0
+    - - 59.2477
+      - 0.0102
+    - - 59.4938
+      - 0.0409
+    - - 59.7365
+      - 0.0918
+    - - 59.9741
+      - 0.1625
+    - - 60.2051
+      - 0.2527
+    - - 60.4278
+      - 0.3616
+    - - 60.6408
+      - 0.4885
+    - - 60.8426
+      - 0.6326
+    - - 61.0318
+      - 0.7928
+    - - 61.2072
+      - 0.9682
+    - - 61.3674
+      - 1.1574
+    - - 61.5115
+      - 1.3592
+    - - 61.6384
+      - 1.5722
+    - - 61.7473
+      - 1.7949
+    - - 61.8375
+      - 2.0259
+    - - 61.9082
+      - 2.2635
+    - - 61.9591
+      - 2.5062
+    - - 61.9898
+      - 2.7523
+    - - 62.0
+      - 3.0
+  - - - 62.0
+      - 34.0
+    - - 61.9898
+      - 34.2477
+    - - 61.9591
+      - 34.4938
+    - - 61.9082
+      - 34.7365
+    - - 61.8375
+      - 34.9741
+    - - 61.7473
+      - 35.2051
+    - - 61.6384
+      - 35.4278
+    - - 61.5115
+      - 35.6408
+    - - 61.3674
+      - 35.8426
+    - - 61.2072
+      - 36.0318
+    - - 61.0318
+      - 36.2072
+    - - 60.8426
+      - 36.3674
+    - - 60.6408
+      - 36.5115
+    - - 60.4278
+      - 36.6384
+    - - 60.2051
+      - 36.7473
+    - - 59.9741
+      - 36.8375
+    - - 59.7365
+      - 36.9082
+    - - 59.4938
+      - 36.9591
+    - - 59.2477
+      - 36.9898
+    - - 59.0
+      - 37.0
+  - - - 62.0
+      - 34.0
+    - - 62.0
+      - 3.0
+  holes: []
+  pins:
+  - reference: JP3
+    pin: '1'
+    name: N$6
+    net: N$6
+    description: PCB net, function unverified
+    side: front
+    x: 55.88
+    y: 5.25
+  - reference: JP7
+    pin: '1'
+    name: N$7
+    net: N$7
+    description: PCB net, function unverified
+    side: front
+    x: 45.72
+    y: 5.25
+  - reference: JP4
+    pin: '1'
+    name: N$5
+    net: N$5
+    description: PCB net, function unverified
+    side: front
+    x: 50.8
+    y: 5.25
+  - reference: JP1
+    pin: '1'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 5.25
+  - reference: JP6
+    pin: '1'
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 5.25
+  - reference: JP9
+    pin: '1'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 2.71
+  - reference: JP2
+    pin: '1'
+    name: N$12
+    net: N$12
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 5.25
+  - reference: JP5
+    pin: '1'
+    name: N$13
+    net: N$13
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 5.25
+  - reference: JP8
+    pin: '1'
+    name: N$13
+    net: N$13
+    description: PCB net, function unverified
+    side: front
+    x: 39.37
+    y: 2.71
+# END generated CAD

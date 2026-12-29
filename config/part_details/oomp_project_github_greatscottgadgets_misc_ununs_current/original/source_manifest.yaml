@@ -1,0 +1,49 @@
+format: kicad
+upstream_repository: https://github.com/greatscottgadgets/misc.git
+upstream_commit: 219830f3ff276ea2280d2f955ffb787c41baa436
+upstream_ref: 219830f3ff276ea2280d2f955ffb787c41baa436
+upstream_design: evaluation-boards/ununs/ununs
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/ununs/ununs.kicad_pcb
+  sha256: ef839bebf228aa4b80729b36d17b18b4e63b8d71c458f554aa5265fe213a19d0
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/ununs/ununs.kicad_sch
+  sha256: 76692c2a7ccfa7b37d202a5aa15f14cae4a3863750b957e401a8c4da3894ea34
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/ununs/ununs.kicad_pro
+  sha256: 5b7915718bcf4afcfa74bf5d1cd691793408e3bfbab2aed3ee4a8ac1d8e126a0
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/ununs/fp-lib-table
+  sha256: 4c018f99d902a0724612890cb563b542d9ff38960f463911bafb1bc63f224cf1
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/ununs/sym-lib-table
+  sha256: 0de0c80e2e680956f6234cb39a42032408cd160070bb8526762609b9dbdec9b3
+- path: ununs.kicad_sym
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/ununs/ununs.kicad_sym
+  sha256: 5d21b83cc13e6ae8e691c8496f661efba9d79965d5e6a07fd4ab2743dde54973
+- path: ununs.pretty/F_Cinch_VF320_Vertical.kicad_mod
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/ununs/ununs.pretty/F_Cinch_VF320_Vertical.kicad_mod
+  sha256: f58b0620b6c65cdd4ce8c9a6548d4bbcc8960c00eaf8d8ae10a74f29d917853b
+- path: ununs.pretty/HHM15112A1.kicad_mod
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/ununs/ununs.pretty/HHM15112A1.kicad_mod
+  sha256: f7630bd08959b8fdedffb48d0769691d72b84d756c297e12bf8397aaec4145a7
+- path: ununs.pretty/SMA-EDGE.kicad_mod
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/ununs/ununs.pretty/SMA-EDGE.kicad_mod
+  sha256: 15e26f912cf811ecc7dc36347b0f9cb11e52c04274c40621026c240a3a698778
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/LICENSE
+  sha256: 39db8f9acf036595a2566ea3fe560bc7bd65d8749f088e0f4a4ef2f8a6cb4b34
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/README.md
+  sha256: c2ebbfe3280fe0b4d1fb6b5cdb3b2d5918a83a17ce08661eb3f16eb92ac7f967
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - evaluation-boards/ununs/fp-lib-table
+  - evaluation-boards/ununs/sym-lib-table
+  footprints: 77
+  symbols: 148
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

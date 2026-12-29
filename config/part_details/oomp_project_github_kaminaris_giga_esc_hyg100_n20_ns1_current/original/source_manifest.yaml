@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/kaminaris/GigaESC.git
+upstream_commit: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_ref: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_design: MosfetBoard/HYG100N20NS1/HYG100N20NS1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/HYG100N20NS1/HYG100N20NS1.kicad_pcb
+  sha256: bd8101032e0b622fd0edd59b956544cca816454c5b8d23f75573ede439998230
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/HYG100N20NS1/HYG100N20NS1.kicad_sch
+  sha256: 613d423d4ecebb41b016088aa217e07a122cfd067c2b8f1357accbd6ba7a39e0
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/HYG100N20NS1/HYG100N20NS1.kicad_pro
+  sha256: 0233b4b2f5b3c952c68f07167f206f16bb813a24840d40604ad357b7e4351af4
+- path: PhaseMosfets.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/HYG100N20NS1/PhaseMosfets.kicad_sch
+  sha256: 50cac3c6569b1e8cf6bf2ef4658ec59f4b170cd5003f0a0c948926f31e4fa2ea
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/HYG100N20NS1/fp-lib-table
+  sha256: 3a42f52049260c85b0d388e1ba1172a827e1cc3510afbc26033986987241d1fb
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/HYG100N20NS1/sym-lib-table
+  sha256: b798360fb6e9390c0d97b75c2f5dba62e9aefe32fee8afb57dd2c46b5952a050
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LICENSE.txt
+  sha256: 1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/README.md
+  sha256: 6e6f3305022640a2003b3cad1378af89cb28a831b20954e8bbec4f44e8226983
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - MosfetBoard/HYG100N20NS1/fp-lib-table
+  - MosfetBoard/HYG100N20NS1/sym-lib-table
+  footprints: 88
+  symbols: 47
+  sheets: 2
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -1,0 +1,43 @@
+title: LSPM
+family: prototyping
+pattern:
+- board_pattern
+- prototyping
+note: Two CubeSat headers are duplicated at breakout positions alongside separate banks of power contacts.
+check: The CAD labels do not specify VCC_SYS voltage or allowable rail current.
+nodes:
+- - connector/header/data
+  - First header
+  - - H1
+    - H1BREAKOUT0
+  - H1 positions have corresponding breakout signals.
+- - connector/header/power_data
+  - Second header
+  - - H2
+    - H2BREAKOUT0
+  - H2 carries system power and ground alongside individual contacts.
+- - connector/power
+  - System power contacts
+  - - U$1
+    - U$2
+    - U$5
+    - U$6
+    - U$7
+    - U$9
+    - U$10
+    - U$11
+  - The contact banks distribute ground, VCC_SYS and +5V_SYS.
+edges:
+- - 1
+  - 2
+  - Supplies
+  - +5V_SYS
+  - VCC_SYS
+nested:
+  B3:
+  - module: distribution
+    label: 5 V contacts
+    refs:
+    - U$2
+    - U$7
+    note: Both positions share +5V_SYS.

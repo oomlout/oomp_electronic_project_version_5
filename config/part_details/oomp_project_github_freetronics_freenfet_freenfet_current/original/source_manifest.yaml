@@ -1,0 +1,26 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/FREENFET.git
+upstream_commit: 07cf18c99db30337d70502c7c56fb80aa9b7f136
+upstream_ref: 07cf18c99db30337d70502c7c56fb80aa9b7f136
+upstream_design: FREENFET
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/FREENFET/07cf18c99db30337d70502c7c56fb80aa9b7f136/FREENFET.brd
+  sha256: 561fac0ff333eac33f2481b16a85590f9b6b47935aa006f201146f9e7002b137
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/FREENFET/07cf18c99db30337d70502c7c56fb80aa9b7f136/FREENFET.sch
+  sha256: 09ae425261a6f92193dd1cc54c25c7ffc9856aee0342b808ffdf48c1751e513d
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/FREENFET/07cf18c99db30337d70502c7c56fb80aa9b7f136/README.md
+  sha256: 350789b424d987153460480a528ce912ad76cc073d7c9111f72b42b2abba43f6
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/FREENFET/07cf18c99db30337d70502c7c56fb80aa9b7f136/license/Changes.txt
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/3-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/FREENFET/07cf18c99db30337d70502c7c56fb80aa9b7f136/license/Contrib.txt
+  sha256: fc74ab38e8d5cac53fc071fdd1c78ac083be54249a894b0f670a0c5df5aa2067
+- path: upstream/4-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/FREENFET/07cf18c99db30337d70502c7c56fb80aa9b7f136/license/License_TAPR.txt
+  sha256: fb4f4bbe0c9027d8a04f889f1de9af79915d4ccb31423e2bf4414d97e03ce539
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

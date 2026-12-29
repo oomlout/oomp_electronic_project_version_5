@@ -1,0 +1,59 @@
+title: ProtoShieldBasic
+family: prototyping
+pattern:
+- board_pattern
+- prototyping
+note: Stackable shield headers provide breakout rows, a reset button and accessible supply rails.
+check: MISO, SCK and MOSI are separately named from D11 to D13. Check external connections.
+nodes:
+- - connector/arduino/shield
+  - Shield interface
+  - - POWER0
+    - SLP0
+    - J1
+    - J2
+    - J3
+    - SL1
+    - SL2
+    - SL3
+  - The two sets of headers expose common analogue, digital and power lines.
+- - connector/power
+  - Supply rails
+  - - PADS_5V0
+    - PADS_GND0
+    - C2
+    - LED1
+    - R1
+  - The prototyping rails share the 5 V supply and ground.
+- - input/button
+  - Host reset
+  - - S1
+  - S1 connects RESET to ground.
+- - connector/header/power_data
+  - SPI breakouts
+  - - JP1
+    - JP2
+    - JP3
+  - The two three-pin headers share JP1 signals, power and reset.
+edges:
+- - 0
+  - 1
+  - Power
+  - 5V
+- - 0
+  - 2
+  - Reset
+  - RESET
+- - 0
+  - 3
+  - Host
+  - RESET
+  - 5V
+nested:
+  B2:
+  - module: indicator
+    label: Power light
+    refs:
+    - LED1
+    - R1
+    note: The LED and series resistor monitor 5 V.

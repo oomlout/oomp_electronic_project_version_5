@@ -1,0 +1,42 @@
+title: MACMOD
+family: storage_eeprom
+pattern:
+- board_pattern
+- storage
+- eeprom
+note: A four-pin I2C module connects an address EEPROM to the host supply and two bus lines.
+check: Verify bus voltage, strap state and actual stored address.
+nodes:
+- - memory/eeprom
+  - 24AA025E48 memory
+  - - IC1
+  - The EEPROM connects to SDA and SCL and the 5 V supply.
+- - connector/i2c
+  - Host header
+  - - JP1
+  - The host provides 5 V, return and both bus signals.
+- - configuration/strap
+  - Selectable pull-ups
+  - - SJ1
+    - R1
+    - R2
+  - SJ1 connects the pull-up pair to 5 V.
+edges:
+- - 0
+  - 1
+  - I2C
+  - SDA
+  - SCL
+- - 0
+  - 2
+  - Pull-ups
+  - SDA
+  - SCL
+nested:
+  B3:
+  - module: pullups
+    label: Bus bias
+    refs:
+    - R1
+    - R2
+    note: Each 4.7 kΩ resistor serves one bus line.

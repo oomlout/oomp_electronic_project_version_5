@@ -1,0 +1,906 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: misaka0x2730
+taxonomy_5: rail_link
+project_github_user: misaka0x2730
+project_github_repository: RailLink
+project_github_url: https://github.com/Misaka0x2730/RailLink
+project_git_url: https://github.com/Misaka0x2730/RailLink.git
+project_git_ref: c119ce450d1b288c6161bd9b2cdca6e969b49c87
+project_sparse_checkout: true
+project_version: current
+project_file_folder: hardware-adapter/source
+project_file_basename: RailLink_Adapter
+project_file_path: hardware-adapter/source/RailLink_Adapter
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: rail_link_adapter
+taxonomy_7: current
+project_board: rail_link_adapter
+project_board_name: RailLink_Adapter
+project_board_url: https://github.com/Misaka0x2730/RailLink/blob/c119ce450d1b288c6161bd9b2cdca6e969b49c87/hardware-adapter/source/RailLink_Adapter.kicad_pcb
+project_legacy_kicad_sources:
+- hardware-adapter/source/RailLink_Adapter.pro
+- hardware-adapter/source/RailLink_Adapter.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - working-cache.lib
+  - upstream/1-LICENCE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 03d84c5aa68f
+  linked_cad: true
+  batch: 14
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a7983fb15b9d62c0b9b324c346db217c447f9abf2daa20d39667d8ad40b253e9
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7b846d2814690d5dba75ec61e29994df133d637ef29965910a873433fdfd8c37
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: 10-pin Cortex Debug
+    footprint: Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: 20-pin Cortex Debug + ETM
+    footprint: Connector_PinHeader_1.27mm:PinHeader_2x10_P1.27mm_Vertical_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: Standard JTAG
+    footprint: Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: RailLink
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_10_pin
+  - reference: J7
+    value: Ilya
+    footprint: Connector_JST:JST_XH_S6B-XH-A_1x06_P2.50mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: UART
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J3
+    value: TC2030-IDC-NL
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
+    candidate: null
+  status: ready
+  width: 42.0
+  height: 35.0
+  thickness: 1.176
+  origin:
+  - 110.0
+  - 55.0
+  outline:
+  - - - 0.0
+      - 3.0
+    - - 0.0102
+      - 2.7523
+    - - 0.0409
+      - 2.5062
+    - - 0.0918
+      - 2.2635
+    - - 0.1625
+      - 2.0259
+    - - 0.2527
+      - 1.7949
+    - - 0.3616
+      - 1.5722
+    - - 0.4885
+      - 1.3592
+    - - 0.6326
+      - 1.1574
+    - - 0.7928
+      - 0.9682
+    - - 0.9682
+      - 0.7928
+    - - 1.1574
+      - 0.6326
+    - - 1.3592
+      - 0.4885
+    - - 1.5722
+      - 0.3616
+    - - 1.7949
+      - 0.2527
+    - - 2.0259
+      - 0.1625
+    - - 2.2635
+      - 0.0918
+    - - 2.5062
+      - 0.0409
+    - - 2.7523
+      - 0.0102
+    - - 3.0
+      - 0.0
+  - - - 0.0
+      - 32.0
+    - - 0.0
+      - 3.0
+  - - - 3.0
+      - 0.0
+    - - 39.0
+      - 0.0
+  - - - 3.0
+      - 35.0
+    - - 2.7523
+      - 34.9898
+    - - 2.5062
+      - 34.9591
+    - - 2.2635
+      - 34.9082
+    - - 2.0259
+      - 34.8375
+    - - 1.7949
+      - 34.7473
+    - - 1.5722
+      - 34.6384
+    - - 1.3592
+      - 34.5115
+    - - 1.1574
+      - 34.3674
+    - - 0.9682
+      - 34.2072
+    - - 0.7928
+      - 34.0318
+    - - 0.6326
+      - 33.8426
+    - - 0.4885
+      - 33.6408
+    - - 0.3616
+      - 33.4278
+    - - 0.2527
+      - 33.2051
+    - - 0.1625
+      - 32.9741
+    - - 0.0918
+      - 32.7365
+    - - 0.0409
+      - 32.4938
+    - - 0.0102
+      - 32.2477
+    - - 0.0
+      - 32.0
+  - - - 39.0
+      - 0.0
+    - - 39.2477
+      - 0.0102
+    - - 39.4938
+      - 0.0409
+    - - 39.7365
+      - 0.0918
+    - - 39.9741
+      - 0.1625
+    - - 40.2051
+      - 0.2527
+    - - 40.4278
+      - 0.3616
+    - - 40.6408
+      - 0.4885
+    - - 40.8426
+      - 0.6326
+    - - 41.0318
+      - 0.7928
+    - - 41.2072
+      - 0.9682
+    - - 41.3674
+      - 1.1574
+    - - 41.5115
+      - 1.3592
+    - - 41.6384
+      - 1.5722
+    - - 41.7473
+      - 1.7949
+    - - 41.8375
+      - 2.0259
+    - - 41.9082
+      - 2.2635
+    - - 41.9591
+      - 2.5062
+    - - 41.9898
+      - 2.7523
+    - - 42.0
+      - 3.0
+  - - - 39.0
+      - 35.0
+    - - 3.0
+      - 35.0
+  - - - 42.0
+      - 3.0
+    - - 42.0
+      - 32.0
+  - - - 42.0
+      - 32.0
+    - - 41.9898
+      - 32.2477
+    - - 41.9591
+      - 32.4938
+    - - 41.9082
+      - 32.7365
+    - - 41.8375
+      - 32.9741
+    - - 41.7473
+      - 33.2051
+    - - 41.6384
+      - 33.4278
+    - - 41.5115
+      - 33.6408
+    - - 41.3674
+      - 33.8426
+    - - 41.2072
+      - 34.0318
+    - - 41.0318
+      - 34.2072
+    - - 40.8426
+      - 34.3674
+    - - 40.6408
+      - 34.5115
+    - - 40.4278
+      - 34.6384
+    - - 40.2051
+      - 34.7473
+    - - 39.9741
+      - 34.8375
+    - - 39.7365
+      - 34.9082
+    - - 39.4938
+      - 34.9591
+    - - 39.2477
+      - 34.9898
+    - - 39.0
+      - 35.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: /Vtref
+    net: /Vtref
+    description: PCB net, function unverified
+    side: front
+    x: 22.05
+    y: 27.96
+  - reference: J2
+    pin: '2'
+    name: /TMS
+    net: /TMS
+    description: PCB net, function unverified
+    side: front
+    x: 25.95
+    y: 27.96
+  - reference: J2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.05
+    y: 29.23
+  - reference: J2
+    pin: '4'
+    name: /TCK
+    net: /TCK
+    description: PCB net, function unverified
+    side: front
+    x: 25.95
+    y: 29.23
+  - reference: J2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.05
+    y: 30.5
+  - reference: J2
+    pin: '6'
+    name: /TDO
+    net: /TDO
+    description: PCB net, function unverified
+    side: front
+    x: 25.95
+    y: 30.5
+  - reference: J2
+    pin: '7'
+    name: /RXD
+    net: /RXD
+    description: PCB net, function unverified
+    side: front
+    x: 22.05
+    y: 31.77
+  - reference: J2
+    pin: '8'
+    name: /TDI
+    net: /TDI
+    description: PCB net, function unverified
+    side: front
+    x: 25.95
+    y: 31.77
+  - reference: J2
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.05
+    y: 33.04
+  - reference: J2
+    pin: '10'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 25.95
+    y: 33.04
+  - reference: J5
+    pin: '1'
+    name: /Vtref
+    net: /Vtref
+    description: PCB net, function unverified
+    side: front
+    x: 22.05
+    y: 1.785
+  - reference: J5
+    pin: '2'
+    name: /TMS
+    net: /TMS
+    description: PCB net, function unverified
+    side: front
+    x: 25.95
+    y: 1.785
+  - reference: J5
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.05
+    y: 3.055
+  - reference: J5
+    pin: '4'
+    name: /TCK
+    net: /TCK
+    description: PCB net, function unverified
+    side: front
+    x: 25.95
+    y: 3.055
+  - reference: J5
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.05
+    y: 4.325
+  - reference: J5
+    pin: '6'
+    name: /TDO
+    net: /TDO
+    description: PCB net, function unverified
+    side: front
+    x: 25.95
+    y: 4.325
+  - reference: J5
+    pin: '7'
+    name: /RXD
+    net: /RXD
+    description: PCB net, function unverified
+    side: front
+    x: 22.05
+    y: 5.595
+  - reference: J5
+    pin: '8'
+    name: /TDI
+    net: /TDI
+    description: PCB net, function unverified
+    side: front
+    x: 25.95
+    y: 5.595
+  - reference: J5
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.05
+    y: 6.865
+  - reference: J5
+    pin: '10'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 25.95
+    y: 6.865
+  - reference: J5
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.05
+    y: 8.135
+  - reference: J5
+    pin: '12'
+    name: Net-(J5-Pad12)
+    net: Net-(J5-Pad12)
+    description: PCB net, function unverified
+    side: front
+    x: 25.95
+    y: 8.135
+  - reference: J5
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.05
+    y: 9.405
+  - reference: J5
+    pin: '14'
+    name: Net-(J5-Pad14)
+    net: Net-(J5-Pad14)
+    description: PCB net, function unverified
+    side: front
+    x: 25.95
+    y: 9.405
+  - reference: J5
+    pin: '15'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.05
+    y: 10.675
+  - reference: J5
+    pin: '16'
+    name: Net-(J5-Pad16)
+    net: Net-(J5-Pad16)
+    description: PCB net, function unverified
+    side: front
+    x: 25.95
+    y: 10.675
+  - reference: J5
+    pin: '17'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.05
+    y: 11.945
+  - reference: J5
+    pin: '18'
+    name: Net-(J5-Pad18)
+    net: Net-(J5-Pad18)
+    description: PCB net, function unverified
+    side: front
+    x: 25.95
+    y: 11.945
+  - reference: J5
+    pin: '19'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.05
+    y: 13.215
+  - reference: J5
+    pin: '20'
+    name: Net-(J5-Pad20)
+    net: Net-(J5-Pad20)
+    description: PCB net, function unverified
+    side: front
+    x: 25.95
+    y: 13.215
+  - reference: J4
+    pin: '1'
+    name: /Vtref
+    net: /Vtref
+    description: PCB net, function unverified
+    side: front
+    x: 13.2
+    y: 6.0
+  - reference: J4
+    pin: '2'
+    name: Net-(J4-Pad2)
+    net: Net-(J4-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 15.74
+    y: 6.0
+  - reference: J4
+    pin: '3'
+    name: Net-(J4-Pad3)
+    net: Net-(J4-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 13.2
+    y: 8.54
+  - reference: J4
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.74
+    y: 8.54
+  - reference: J4
+    pin: '5'
+    name: /TDI
+    net: /TDI
+    description: PCB net, function unverified
+    side: front
+    x: 13.2
+    y: 11.08
+  - reference: J4
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.74
+    y: 11.08
+  - reference: J4
+    pin: '7'
+    name: /TMS
+    net: /TMS
+    description: PCB net, function unverified
+    side: front
+    x: 13.2
+    y: 13.62
+  - reference: J4
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.74
+    y: 13.62
+  - reference: J4
+    pin: '9'
+    name: /TCK
+    net: /TCK
+    description: PCB net, function unverified
+    side: front
+    x: 13.2
+    y: 16.16
+  - reference: J4
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.74
+    y: 16.16
+  - reference: J4
+    pin: '11'
+    name: Net-(J4-Pad11)
+    net: Net-(J4-Pad11)
+    description: PCB net, function unverified
+    side: front
+    x: 13.2
+    y: 18.7
+  - reference: J4
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.74
+    y: 18.7
+  - reference: J4
+    pin: '13'
+    name: /TDO
+    net: /TDO
+    description: PCB net, function unverified
+    side: front
+    x: 13.2
+    y: 21.24
+  - reference: J4
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.74
+    y: 21.24
+  - reference: J4
+    pin: '15'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 13.2
+    y: 23.78
+  - reference: J4
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.74
+    y: 23.78
+  - reference: J4
+    pin: '17'
+    name: /RXD
+    net: /RXD
+    description: PCB net, function unverified
+    side: front
+    x: 13.2
+    y: 26.32
+  - reference: J4
+    pin: '18'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.74
+    y: 26.32
+  - reference: J4
+    pin: '19'
+    name: Net-(J4-Pad19)
+    net: Net-(J4-Pad19)
+    description: PCB net, function unverified
+    side: front
+    x: 13.2
+    y: 28.86
+  - reference: J4
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.74
+    y: 28.86
+  - reference: J1
+    pin: '1'
+    name: /Vtref
+    net: /Vtref
+    description: PCB net, function unverified
+    side: front
+    x: 4.94
+    y: 12.4
+  - reference: J1
+    pin: '2'
+    name: /TMS
+    net: /TMS
+    description: PCB net, function unverified
+    side: front
+    x: 2.4
+    y: 12.4
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.94
+    y: 14.94
+  - reference: J1
+    pin: '4'
+    name: /TCK
+    net: /TCK
+    description: PCB net, function unverified
+    side: front
+    x: 2.4
+    y: 14.94
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.94
+    y: 17.48
+  - reference: J1
+    pin: '6'
+    name: /TDO
+    net: /TDO
+    description: PCB net, function unverified
+    side: front
+    x: 2.4
+    y: 17.48
+  - reference: J1
+    pin: '7'
+    name: /RXD
+    net: /RXD
+    description: PCB net, function unverified
+    side: front
+    x: 4.94
+    y: 20.02
+  - reference: J1
+    pin: '8'
+    name: /TDI
+    net: /TDI
+    description: PCB net, function unverified
+    side: front
+    x: 2.4
+    y: 20.02
+  - reference: J1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.94
+    y: 22.56
+  - reference: J1
+    pin: '10'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 2.4
+    y: 22.56
+  - reference: J7
+    pin: '1'
+    name: /Vtref
+    net: /Vtref
+    description: PCB net, function unverified
+    side: front
+    x: 32.1
+    y: 29.8
+  - reference: J7
+    pin: '2'
+    name: /TCK
+    net: /TCK
+    description: PCB net, function unverified
+    side: front
+    x: 32.1
+    y: 27.3
+  - reference: J7
+    pin: '3'
+    name: /TMS
+    net: /TMS
+    description: PCB net, function unverified
+    side: front
+    x: 32.1
+    y: 24.8
+  - reference: J7
+    pin: '4'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 32.1
+    y: 22.3
+  - reference: J7
+    pin: '5'
+    name: /RXD
+    net: /RXD
+    description: PCB net, function unverified
+    side: front
+    x: 32.1
+    y: 19.8
+  - reference: J7
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.1
+    y: 17.3
+  - reference: J6
+    pin: '1'
+    name: /Vtref
+    net: /Vtref
+    description: PCB net, function unverified
+    side: front
+    x: 36.7
+    y: 2.4
+  - reference: J6
+    pin: '2'
+    name: /TDI
+    net: /TDI
+    description: PCB net, function unverified
+    side: front
+    x: 36.7
+    y: 4.94
+  - reference: J6
+    pin: '3'
+    name: /RXD
+    net: /RXD
+    description: PCB net, function unverified
+    side: front
+    x: 36.7
+    y: 7.48
+  - reference: J6
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.7
+    y: 10.02
+  - reference: J3
+    pin: '1'
+    name: /Vtref
+    net: /Vtref
+    description: PCB net, function unverified
+    side: front
+    x: 22.7
+    y: 17.4
+  - reference: J3
+    pin: '2'
+    name: /TMS
+    net: /TMS
+    description: PCB net, function unverified
+    side: front
+    x: 25.24
+    y: 17.4
+  - reference: J3
+    pin: '3'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 22.7
+    y: 19.94
+  - reference: J3
+    pin: '4'
+    name: /TCK
+    net: /TCK
+    description: PCB net, function unverified
+    side: front
+    x: 25.24
+    y: 19.94
+  - reference: J3
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.7
+    y: 22.48
+  - reference: J3
+    pin: '6'
+    name: /TDO
+    net: /TDO
+    description: PCB net, function unverified
+    side: front
+    x: 25.24
+    y: 22.48
+# END generated CAD

@@ -1,0 +1,513 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: google
+taxonomy_5: mozc_devices
+project_github_user: google
+project_github_repository: mozc-devices
+project_github_url: https://github.com/google/mozc-devices
+project_git_url: https://github.com/google/mozc-devices.git
+project_git_ref: 1e93c1bc9940063c4c4f65b5f211232dd4895f1b
+project_sparse_checkout: true
+project_version: current
+project_file_folder: mozc-yunomi/board/key
+project_file_basename: yunomi
+project_file_path: mozc-yunomi/board/key/yunomi
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: yunomi
+taxonomy_7: current
+project_board: yunomi
+project_board_name: yunomi
+project_board_url: https://github.com/google/mozc-devices/blob/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-yunomi/board/key/yunomi.kicad_pcb
+project_legacy_kicad_sources:
+- mozc-yunomi/board/key/yunomi.pro
+- mozc-yunomi/board/key/yunomi.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  - upstream/3-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 991dd9ff9d0f
+  batch: 151
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 1e93c1bc9940063c4c4f65b5f211232dd4895f1b
+  files:
+    working.kicad_pcb: 6875763f8808d2573a2ddf7b963099cf3ce569e68a0cdf6f17bfc8e53f15fbb2
+    working.sch: 272d0e8a854fd9089f2c0af7d973bb83b81a35dd7b15ea21cfd36296218063a9
+  restriction_flags: []
+  notices: 3
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 56971ba63938708860c51607c6bd661535b45c235bd15631a8df8fb0120de2f9
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 59bc573c40e6de231765e647c08a86cce01b9925613df661c9d6c91f2042c206
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SW1
+    value: SW_Push
+    footprint: daprice:SW_PG1350
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: SW_Push
+    footprint: daprice:SW_PG1350
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW3
+    value: SW_Push
+    footprint: daprice:SW_PG1350
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW4
+    value: SW_Push
+    footprint: daprice:SW_PG1350
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW5
+    value: SW_Push
+    footprint: daprice:SW_PG1350
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J11
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J12
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J1
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J2
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J3
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J4
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J5
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J6
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J7
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J8
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J9
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J10
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J13
+    value: Conn_01x02_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: D1
+    value: D
+    footprint: Diode_THT:D_DO-34_SOD68_P10.16mm_Horizontal
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: D
+    footprint: Diode_THT:D_DO-34_SOD68_P10.16mm_Horizontal
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: D
+    footprint: Diode_THT:D_DO-34_SOD68_P10.16mm_Horizontal
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D4
+    value: D
+    footprint: Diode_THT:D_DO-34_SOD68_P10.16mm_Horizontal
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D5
+    value: D
+    footprint: Diode_THT:D_DO-34_SOD68_P10.16mm_Horizontal
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 14.0
+  height: 100.0
+  thickness: 1.6
+  origin:
+  - 176.53
+  - 50.35
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 100.0
+  - - - 0.0
+      - 0.0
+    - - 14.0
+      - 0.0
+  - - - 0.0
+      - 100.0
+    - - 14.0
+      - 100.0
+  - - - 14.0
+      - 0.0
+    - - 14.0
+      - 100.0
+  holes:
+  - reference: SW1
+    role: locating
+    x: 1.5002
+    y: 9.5178
+    drill_x: 1.9
+    drill_y: 1.9
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 7.0002
+    y: 9.5178
+    drill_x: 3.4
+    drill_y: 3.4
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 12.2202
+    y: 5.3178
+    drill_x: 0.9906
+    drill_y: 0.9906
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 12.5002
+    y: 9.5178
+    drill_x: 1.9
+    drill_y: 1.9
+    plating: unplated
+  - reference: SW2
+    role: locating
+    x: 1.5231
+    y: 29.0225
+    drill_x: 1.9
+    drill_y: 1.9
+    plating: unplated
+  - reference: SW2
+    role: locating
+    x: 7.0231
+    y: 29.0225
+    drill_x: 3.4
+    drill_y: 3.4
+    plating: unplated
+  - reference: SW2
+    role: locating
+    x: 12.2431
+    y: 24.8225
+    drill_x: 0.9906
+    drill_y: 0.9906
+    plating: unplated
+  - reference: SW2
+    role: locating
+    x: 12.5231
+    y: 29.0225
+    drill_x: 1.9
+    drill_y: 1.9
+    plating: unplated
+  - reference: SW3
+    role: locating
+    x: 1.5053
+    y: 48.5474
+    drill_x: 1.9
+    drill_y: 1.9
+    plating: unplated
+  - reference: SW3
+    role: locating
+    x: 7.0053
+    y: 48.5474
+    drill_x: 3.4
+    drill_y: 3.4
+    plating: unplated
+  - reference: SW3
+    role: locating
+    x: 12.2253
+    y: 44.3474
+    drill_x: 0.9906
+    drill_y: 0.9906
+    plating: unplated
+  - reference: SW3
+    role: locating
+    x: 12.5053
+    y: 48.5474
+    drill_x: 1.9
+    drill_y: 1.9
+    plating: unplated
+  - reference: SW4
+    role: locating
+    x: 1.5053
+    y: 68.0267
+    drill_x: 1.9
+    drill_y: 1.9
+    plating: unplated
+  - reference: SW4
+    role: locating
+    x: 7.0053
+    y: 68.0267
+    drill_x: 3.4
+    drill_y: 3.4
+    plating: unplated
+  - reference: SW4
+    role: locating
+    x: 12.2253
+    y: 63.8267
+    drill_x: 0.9906
+    drill_y: 0.9906
+    plating: unplated
+  - reference: SW4
+    role: locating
+    x: 12.5053
+    y: 68.0267
+    drill_x: 1.9
+    drill_y: 1.9
+    plating: unplated
+  - reference: SW5
+    role: locating
+    x: 1.5206
+    y: 87.5187
+    drill_x: 1.9
+    drill_y: 1.9
+    plating: unplated
+  - reference: SW5
+    role: locating
+    x: 7.0206
+    y: 87.5187
+    drill_x: 3.4
+    drill_y: 3.4
+    plating: unplated
+  - reference: SW5
+    role: locating
+    x: 12.2406
+    y: 83.3187
+    drill_x: 0.9906
+    drill_y: 0.9906
+    plating: unplated
+  - reference: SW5
+    role: locating
+    x: 12.5206
+    y: 87.5187
+    drill_x: 1.9
+    drill_y: 1.9
+    plating: unplated
+  pins:
+  - reference: J11
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.2319
+    y: 1.2653
+  - reference: J12
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 12.8372
+    y: 1.2653
+  - reference: J1
+    pin: '1'
+    name: Net-(D1-Pad1)
+    net: Net-(D1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 1.303
+    y: 20.7776
+  - reference: J2
+    pin: '1'
+    name: Net-(D5-Pad1)
+    net: Net-(D5-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 12.7533
+    y: 20.7903
+  - reference: J3
+    pin: '1'
+    name: Net-(D2-Pad1)
+    net: Net-(D2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 1.3487
+    y: 40.2823
+  - reference: J4
+    pin: '1'
+    name: Net-(D1-Pad1)
+    net: Net-(D1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 12.6898
+    y: 40.2289
+  - reference: J5
+    pin: '1'
+    name: Net-(D3-Pad1)
+    net: Net-(D3-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 1.2929
+    y: 59.7336
+  - reference: J6
+    pin: '1'
+    name: Net-(D2-Pad1)
+    net: Net-(D2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 12.6924
+    y: 59.7844
+  - reference: J7
+    pin: '1'
+    name: Net-(D4-Pad1)
+    net: Net-(D4-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 1.3259
+    y: 79.256
+  - reference: J8
+    pin: '1'
+    name: Net-(D3-Pad1)
+    net: Net-(D3-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 12.7025
+    y: 79.2941
+  - reference: J9
+    pin: '1'
+    name: Net-(D5-Pad1)
+    net: Net-(D5-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 1.2497
+    y: 98.6845
+  - reference: J10
+    pin: '1'
+    name: Net-(D4-Pad1)
+    net: Net-(D4-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 12.7178
+    y: 98.7505
+  - reference: J13
+    pin: '1'
+    name: Net-(D5-Pad1)
+    net: Net-(D5-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 5.7455
+    y: 98.748
+  - reference: J13
+    pin: '2'
+    name: Net-(J13-Pad2)
+    net: Net-(J13-Pad2)
+    description: PCB net, function unverified
+    side: back
+    x: 8.2855
+    y: 98.748
+# END generated CAD

@@ -1,0 +1,113 @@
+title: toslink_arduino_shield
+family: controller_cnc
+pattern:
+- board_pattern
+- controller
+- cnc
+note: This shield distributes CNC step and direction signals between an Uno, a transceiver connector and three external
+  stepper interfaces.
+check: Check bridge selections before connecting external drivers. Neither a transceiver nor a motor power stage
+  is implemented by these connectors.
+nodes:
+- - connector/board_to_board
+  - Uno shield interface
+  - - P1
+  - The controller connection brings out three axes, limit inputs, triggers, I2C and UART.
+- - connector/board_to_board
+  - Optical interface connection
+  - - P2
+    - J9
+  - P2 carries the control and status signals. J9 links POWER to the +5V net.
+- - connector/header/power_data
+  - Three stepper interfaces
+  - - P3
+    - P4
+    - P5
+    - R1
+  - Each axis has its own step and direction nets. R1 pulls their common enable line high.
+- - connector/header/data
+  - Trigger inputs
+  - - P6
+    - R2
+    - R3
+    - R4
+  - Three 10 kΩ resistors pull the trigger inputs low.
+- - connector/header/data
+  - Limit inputs
+  - - P7
+  - The limit contacts share a common return.
+- - configuration/jumper
+  - Interface selection
+  - - J1
+    - J2
+    - J3
+    - J4
+    - J5
+    - J6
+    - J7
+    - J8
+  - The solder bridges select between trigger and UART signals, and between limit and I2C signals.
+edges:
+- - 0
+  - 1
+  - Motion
+  - STEP_X
+  - STEP_Y
+  - STEP_Z
+  - DIR_X
+  - DIR_Y
+  - DIR_Z
+  - ENABLE
+- - 0
+  - 2
+  - Axes
+  - STEP_X
+  - DIR_X
+  - STEP_Y
+  - DIR_Y
+  - STEP_Z
+  - DIR_Z
+- - 0
+  - 3
+  - Triggers
+  - TRIGGER1
+  - TRIGGER2
+  - TRIGGER3
+- - 0
+  - 4
+  - Limits
+  - LIMIT_X
+  - LIMIT_Y
+  - LIMIT_Z
+- - 0
+  - 5
+  - Options
+  - UART_TX
+  - UART_RX
+  - I2C_SCL
+  - I2C_SDA
+- - 1
+  - 5
+  - Selected
+  - TRIGGER3/UART_RX
+  - TRIGGER2/UART_TX
+  - LIMIT_X/I2C_SDA
+  - LIMIT_Y/I2C_SCL
+nested:
+  B6:
+  - module: configuration
+    label: UART choices
+    refs:
+    - J1
+    - J2
+    - J3
+    - J4
+    note: The two pairs select RX and TX or trigger lines.
+  - module: configuration
+    label: I2C choices
+    refs:
+    - J5
+    - J6
+    - J7
+    - J8
+    note: The two pairs select SDA and SCL or limit lines.

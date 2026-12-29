@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/jago85/UltraPIF_Hardware.git
+upstream_commit: 36978bc9ee9cd4313d5bb5ad45c0e83469e7268a
+upstream_ref: 36978bc9ee9cd4313d5bb5ad45c0e83469e7268a
+upstream_design: pif_adapter/pif_adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jago85/UltraPIF_Hardware/36978bc9ee9cd4313d5bb5ad45c0e83469e7268a/pif_adapter/pif_adapter.kicad_pcb
+  sha256: 1b8ac79bb588715bf84c16d4c6551d6dc859ec154b4d51084a38152c02711aa8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jago85/UltraPIF_Hardware/36978bc9ee9cd4313d5bb5ad45c0e83469e7268a/pif_adapter/pif_adapter.sch
+  sha256: 85d93f20e6c2a24201be522f1e1676b17c8c034fcb7529661a33ec823155033a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jago85/UltraPIF_Hardware/36978bc9ee9cd4313d5bb5ad45c0e83469e7268a/pif_adapter/pif_adapter.pro
+  sha256: 0d28f8a314cbf549c74edf6a61ad7484cfd9ff5f76734e75ed96ad2e5dfa88a8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jago85/UltraPIF_Hardware/36978bc9ee9cd4313d5bb5ad45c0e83469e7268a/pif_adapter/pif_adapter-cache.lib
+  sha256: 0d293b84b5ff0488f6634c055468e18fb7cf2213ab44852cd2780fd93eda951e
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/jago85/UltraPIF_Hardware/36978bc9ee9cd4313d5bb5ad45c0e83469e7268a/LICENSE.md
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jago85/UltraPIF_Hardware/36978bc9ee9cd4313d5bb5ad45c0e83469e7268a/README.md
+  sha256: 38404ca417fb6a03a1a8f5512470e0c224d1e2e7bcceb69677989916bfffcff8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

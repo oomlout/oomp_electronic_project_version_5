@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: HamRadio/VFO-001/Documents/Si5351ABreakoutBoard-master/pcb/Si5351ABreakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/VFO-001/Documents/Si5351ABreakoutBoard-master/pcb/Si5351ABreakout.kicad_pcb
+  sha256: 9c590a41c159366a72875a7c201ac07b3c00dc2c7b411a62b3dd3d21bffd46c1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/VFO-001/Documents/Si5351ABreakoutBoard-master/pcb/Si5351ABreakout.sch
+  sha256: baf8398a0b96774e72c6c13bca3f59d281d7f6941f7514ae606ceec08c6d41c9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/VFO-001/Documents/Si5351ABreakoutBoard-master/pcb/Si5351ABreakout.pro
+  sha256: 9d5584c5d1b3b9ccc1115928f9187d84caf8182f40571d4cd94e61a968176a63
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/VFO-001/Documents/Si5351ABreakoutBoard-master/pcb/Si5351ABreakout-cache.lib
+  sha256: ebc75fc54d590f3d92f925b70ee3a8b9f19310307cb032bcc50e209e7040eeda
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/VFO-001/Documents/Si5351ABreakoutBoard-master/README.md
+  sha256: 4ad9c2b278bd6410704d6068644253747d5807d9b6c144a90a865522a64106cd
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

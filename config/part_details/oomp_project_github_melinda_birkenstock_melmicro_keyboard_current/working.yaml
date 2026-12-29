@@ -1,0 +1,575 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: melinda_birkenstock
+taxonomy_5: melmicro
+project_github_user: melinda_birkenstock
+project_github_repository: melmicro
+project_github_url: https://github.com/MelindaBirkenstock/melmicro
+project_git_url: https://github.com/MelindaBirkenstock/melmicro.git
+project_git_ref: 31b7cc00dc6d6f84d26017653b0276c177c681f7
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: keyboard
+project_file_path: keyboard
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: keyboard
+taxonomy_7: current
+project_board: keyboard
+project_board_name: keyboard
+project_board_url: https://github.com/MelindaBirkenstock/melmicro/blob/31b7cc00dc6d6f84d26017653b0276c177c681f7/keyboard.kicad_pcb
+project_legacy_kicad_sources:
+- keyboard.pro
+- keyboard.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - working-cache.lib
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: c3c117a6490d
+  linked_cad: true
+  batch: 14
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c5ceb7faa3029bc3b3a83eff357dc62b235aeadc4ebea5c7c28d9e245ca954d6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 695f7fe258c31b89813c9dcb87126bf697b599ceb05165be476ce702a3e340fa
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 22pF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_22_pico_farad
+    candidate: null
+  - reference: C2
+    value: 22pF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_22_pico_farad
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C6
+    value: 10uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_micro_farad
+    candidate: null
+  - reference: C7
+    value: 1uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: F1
+    value: 500mA
+    footprint: Fuse:Fuse_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_fuse_1206_resettable
+    candidate: null
+  - reference: J1
+    value: Conn_01x12
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x12_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x12
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x12_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 5.1k
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_5100_ohm
+    candidate: null
+  - reference: R3
+    value: 22k
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_22000_ohm
+    candidate: null
+  - reference: R5
+    value: 5.1k
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_5100_ohm
+    candidate: null
+  - reference: R6
+    value: 10k
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: USB1
+    value: HRO-TYPE-C-31-M-12
+    footprint: Type-C:HRO-TYPE-C-31-M-12-Assembly
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y1
+    value: Crystal_GND24_Small
+    footprint: Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ATmega32U4-MU
+    footprint: Package_DFN_QFN:QFN-44-1EP_7x7mm_P0.5mm_EP5.2x5.2mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: ATmega32U4-AU
+    footprint: Package_QFP:TQFP-44_10x10mm_P0.8mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 22k
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_22000_ohm
+    candidate: null
+  status: ready
+  width: 17.8
+  height: 33.0
+  thickness: 1.6
+  origin:
+  - 307.1
+  - 155.7
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 2.5
+  - - - 0.0
+      - 33.0
+    - - 0.0
+      - 2.5
+  - - - 17.8
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 17.8
+      - 2.5
+    - - 17.8
+      - 0.0
+  - - - 17.8
+      - 2.5
+    - - 17.8
+      - 4.1
+  - - - 17.8
+      - 4.1
+    - - 17.8
+      - 33.0
+  - - - 17.8
+      - 33.0
+    - - 0.0
+      - 33.0
+  holes:
+  - reference: USB1
+    role: locating
+    x: 11.79
+    y: 4.75
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: USB1
+    role: locating
+    x: 6.01
+    y: 4.75
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: PD3
+    net: PD3
+    description: PCB net, function unverified
+    side: front
+    x: 1.28
+    y: 3.83
+  - reference: J1
+    pin: '2'
+    name: PD2
+    net: PD2
+    description: PCB net, function unverified
+    side: front
+    x: 1.28
+    y: 6.37
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.28
+    y: 8.91
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.28
+    y: 11.45
+  - reference: J1
+    pin: '5'
+    name: PD1
+    net: PD1
+    description: PCB net, function unverified
+    side: front
+    x: 1.28
+    y: 13.99
+  - reference: J1
+    pin: '6'
+    name: PD0
+    net: PD0
+    description: PCB net, function unverified
+    side: front
+    x: 1.28
+    y: 16.53
+  - reference: J1
+    pin: '7'
+    name: PD4
+    net: PD4
+    description: PCB net, function unverified
+    side: front
+    x: 1.28
+    y: 19.07
+  - reference: J1
+    pin: '8'
+    name: PC6
+    net: PC6
+    description: PCB net, function unverified
+    side: front
+    x: 1.28
+    y: 21.61
+  - reference: J1
+    pin: '9'
+    name: PD7
+    net: PD7
+    description: PCB net, function unverified
+    side: front
+    x: 1.28
+    y: 24.15
+  - reference: J1
+    pin: '10'
+    name: PE6
+    net: PE6
+    description: PCB net, function unverified
+    side: front
+    x: 1.28
+    y: 26.69
+  - reference: J1
+    pin: '11'
+    name: PB4
+    net: PB4
+    description: PCB net, function unverified
+    side: front
+    x: 1.28
+    y: 29.23
+  - reference: J1
+    pin: '12'
+    name: PB5
+    net: PB5
+    description: PCB net, function unverified
+    side: front
+    x: 1.28
+    y: 31.77
+  - reference: J2
+    pin: '1'
+    name: PB6
+    net: PB6
+    description: PCB net, function unverified
+    side: front
+    x: 16.52
+    y: 31.77
+  - reference: J2
+    pin: '2'
+    name: PB2
+    net: PB2
+    description: PCB net, function unverified
+    side: front
+    x: 16.52
+    y: 29.23
+  - reference: J2
+    pin: '3'
+    name: PB3
+    net: PB3
+    description: PCB net, function unverified
+    side: front
+    x: 16.52
+    y: 26.69
+  - reference: J2
+    pin: '4'
+    name: PB1
+    net: PB1
+    description: PCB net, function unverified
+    side: front
+    x: 16.52
+    y: 24.15
+  - reference: J2
+    pin: '5'
+    name: PF7
+    net: PF7
+    description: PCB net, function unverified
+    side: front
+    x: 16.52
+    y: 21.61
+  - reference: J2
+    pin: '6'
+    name: PF6
+    net: PF6
+    description: PCB net, function unverified
+    side: front
+    x: 16.52
+    y: 19.07
+  - reference: J2
+    pin: '7'
+    name: PF5
+    net: PF5
+    description: PCB net, function unverified
+    side: front
+    x: 16.52
+    y: 16.53
+  - reference: J2
+    pin: '8'
+    name: PF4
+    net: PF4
+    description: PCB net, function unverified
+    side: front
+    x: 16.52
+    y: 13.99
+  - reference: J2
+    pin: '9'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.52
+    y: 11.45
+  - reference: J2
+    pin: '10'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 16.52
+    y: 8.91
+  - reference: J2
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.52
+    y: 6.37
+  - reference: J2
+    pin: '12'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.52
+    y: 3.83
+  - reference: USB1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.125
+    y: 6.195
+  - reference: USB1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 11.35
+    y: 6.195
+  - reference: USB1
+    pin: '3'
+    name: Net-(USB1-Pad3)
+    net: Net-(USB1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 10.65
+    y: 6.195
+  - reference: USB1
+    pin: '4'
+    name: Net-(R2-Pad2)
+    net: Net-(R2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 10.15
+    y: 6.195
+  - reference: USB1
+    pin: '5'
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 9.65
+    y: 6.195
+  - reference: USB1
+    pin: '6'
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 9.15
+    y: 6.195
+  - reference: USB1
+    pin: '7'
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 8.65
+    y: 6.195
+  - reference: USB1
+    pin: '8'
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 8.15
+    y: 6.195
+  - reference: USB1
+    pin: '9'
+    name: Net-(USB1-Pad9)
+    net: Net-(USB1-Pad9)
+    description: PCB net, function unverified
+    side: front
+    x: 7.65
+    y: 6.195
+  - reference: USB1
+    pin: '10'
+    name: Net-(R5-Pad2)
+    net: Net-(R5-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 7.15
+    y: 6.195
+  - reference: USB1
+    pin: '11'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.45
+    y: 6.195
+  - reference: USB1
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.675
+    y: 6.195
+  - reference: USB1
+    pin: '13'
+    name: Net-(USB1-Pad13)
+    net: Net-(USB1-Pad13)
+    description: PCB net, function unverified
+    side: front
+    x: 13.22
+    y: 5.28
+  - reference: USB1
+    pin: '13'
+    name: Net-(USB1-Pad13)
+    net: Net-(USB1-Pad13)
+    description: PCB net, function unverified
+    side: front
+    x: 13.22
+    y: 1.1
+  - reference: USB1
+    pin: '13'
+    name: Net-(USB1-Pad13)
+    net: Net-(USB1-Pad13)
+    description: PCB net, function unverified
+    side: front
+    x: 4.58
+    y: 5.28
+  - reference: USB1
+    pin: '13'
+    name: Net-(USB1-Pad13)
+    net: Net-(USB1-Pad13)
+    description: PCB net, function unverified
+    side: front
+    x: 4.58
+    y: 1.1
+# END generated CAD

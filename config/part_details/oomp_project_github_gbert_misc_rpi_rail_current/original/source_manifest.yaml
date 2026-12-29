@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/GBert/misc.git
+upstream_commit: fafa332b76237878faeb6a7a11081ed7df4d46aa
+upstream_ref: fafa332b76237878faeb6a7a11081ed7df4d46aa
+upstream_design: RPi-Rail/RPi-Rail
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/RPi-Rail/RPi-Rail.kicad_pcb
+  sha256: add407ac5c852afba1c8e3d47107df6287b1745e679395b45d248e6967d7f8e6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/RPi-Rail/RPi-Rail.sch
+  sha256: 9b2bd9306d203ac4b45ca32f3f61477467ce1be22767ddf27384268e8ca31912
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/RPi-Rail/RPi-Rail.pro
+  sha256: f11418f5141f1d5cc7a4d9e05f5351056fdc885c5ab67181cadb251576a0901f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/RPi-Rail/RPi-Rail-cache.lib
+  sha256: f99ac40337a4e2ce12419078e0a47fc3f823cfda82f4279ccd87cfb6e78d7e9c
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/RPi-Rail/README.md
+  sha256: 9279e4c9b467ebf57c5b9aaf5f5af3919510400c8a52e15d7ff5545598c1bd51
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

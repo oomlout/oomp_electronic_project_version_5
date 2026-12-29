@@ -1,0 +1,23 @@
+format: eagle
+upstream_repository: https://github.com/google/mozc-devices.git
+upstream_commit: 1e93c1bc9940063c4c4f65b5f211232dd4895f1b
+upstream_ref: 1e93c1bc9940063c4c4f65b5f211232dd4895f1b
+upstream_design: mozc-mageru/wireless/board/board
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-mageru/wireless/board/board.brd
+  sha256: 8823e48c87a77e8334aa8732f7a98a4a443183e938bdd1e9d7af14e1f3d25f0d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-mageru/wireless/board/board.sch
+  sha256: cc8d1866040e053fdd81f0f781436ac41f3809a7a95d41e7e8efd83d93a5e1f9
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/LICENSE
+  sha256: 58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/README.md
+  sha256: e39fff435c8e5ccc8435d49c2b0b6e948f185db958483a1670dadd26e9b74a16
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-mageru/README.md
+  sha256: c26a22a31b8fd7a90ab27c22dfa50b6661ae8aeecd134b3e2946135b8e5a2029
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

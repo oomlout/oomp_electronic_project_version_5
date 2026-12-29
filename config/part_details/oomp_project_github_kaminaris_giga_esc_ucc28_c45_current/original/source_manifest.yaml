@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/kaminaris/GigaESC.git
+upstream_commit: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_ref: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_design: PowerBoard/UCC28C45/UCC28C45
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerBoard/UCC28C45/UCC28C45.kicad_pcb
+  sha256: b257ae1d0db7d78665743d2c21f4bf9771d8c1e01e75584bbd7973c0ff5cf858
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerBoard/UCC28C45/UCC28C45.kicad_sch
+  sha256: 694de27b709783ad8499b8e97c0e3106ce9ddd4da7e273b012db1bfd8b6b2a55
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerBoard/UCC28C45/UCC28C45.kicad_pro
+  sha256: 352ede7188d8780f1497526b97fa60fe188a0546fe9faf56bec8384675ad1bfa
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerBoard/UCC28C45/fp-lib-table
+  sha256: 6dcf1a0d2547322cfcd1d57e413925de8d93d916eb6fc7074c64d1305d6f3a58
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerBoard/UCC28C45/sym-lib-table
+  sha256: b798360fb6e9390c0d97b75c2f5dba62e9aefe32fee8afb57dd2c46b5952a050
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LICENSE.txt
+  sha256: 1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerBoard/UCC28C45/README.md
+  sha256: b53d87b90339479f3425cecc41cd7a245461186d59767c40f08641a949e32e6b
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/README.md
+  sha256: 6e6f3305022640a2003b3cad1378af89cb28a831b20954e8bbec4f44e8226983
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PowerBoard/UCC28C45/fp-lib-table
+  - PowerBoard/UCC28C45/sym-lib-table
+  footprints: 42
+  symbols: 86
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

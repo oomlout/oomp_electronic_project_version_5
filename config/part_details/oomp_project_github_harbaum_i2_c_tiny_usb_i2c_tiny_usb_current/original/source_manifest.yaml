@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/harbaum/I2C-Tiny-USB.git
+upstream_commit: afd66080d3ae3756b798a41f32ebf64625e693f3
+upstream_ref: afd66080d3ae3756b798a41f32ebf64625e693f3
+upstream_design: pcb/i2c-tiny-usb/i2c-tiny-usb
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/harbaum/I2C-Tiny-USB/afd66080d3ae3756b798a41f32ebf64625e693f3/pcb/i2c-tiny-usb/i2c-tiny-usb.kicad_pcb
+  sha256: 5e88762666180f708460cf880b9da1e6a4591be1939fd832cb3e68e1f09acc89
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/harbaum/I2C-Tiny-USB/afd66080d3ae3756b798a41f32ebf64625e693f3/pcb/i2c-tiny-usb/i2c-tiny-usb.sch
+  sha256: 64d6fc710a2187c1a9521e06ce29134b1c3384b5da0c7c35cc013de4b42a6cf0
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/harbaum/I2C-Tiny-USB/afd66080d3ae3756b798a41f32ebf64625e693f3/pcb/i2c-tiny-usb/i2c-tiny-usb.pro
+  sha256: 0be906dcd1b155a8b40d4af8a174ea234f9a7a5763882415ba80fc30a8597097
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/harbaum/I2C-Tiny-USB/afd66080d3ae3756b798a41f32ebf64625e693f3/pcb/i2c-tiny-usb/i2c-tiny-usb-cache.lib
+  sha256: 0a4b4065a929bc9e98cdf3ff6d0994e9d617b485c6a3bfabcec561a8f51a61ca
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/harbaum/I2C-Tiny-USB/afd66080d3ae3756b798a41f32ebf64625e693f3/README.md
+  sha256: 72880518eb2660c8b6e666a921d0cc750205890e9f26a4477da0276f1e56fc2a
+- path: upstream/2-ReadMe.md
+  source_url: https://raw.githubusercontent.com/harbaum/I2C-Tiny-USB/afd66080d3ae3756b798a41f32ebf64625e693f3/pcb/i2c-tiny-usb/ReadMe.md
+  sha256: e87318faeb9616ae62b22071ccf8ac11f40c44bcf586569786439134b6065f1f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

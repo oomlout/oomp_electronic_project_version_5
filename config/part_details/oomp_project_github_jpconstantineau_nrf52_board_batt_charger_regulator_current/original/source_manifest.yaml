@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/jpconstantineau/NRF52-Board.git
+upstream_commit: 9920f663311e9f3d2c9d60dabb2dcbbb2d85e006
+upstream_ref: 9920f663311e9f3d2c9d60dabb2dcbbb2d85e006
+upstream_design: Misc PCBs/Batt_Charger_Regulator/Batt_Charger_Regulator
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/Misc%20PCBs/Batt_Charger_Regulator/Batt_Charger_Regulator.kicad_pcb
+  sha256: 7d312bc59a63ad23fabc6e8a1bc5d7e11582b7a51a4f6ba450de5eca0a47f1a7
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/Misc%20PCBs/Batt_Charger_Regulator/Batt_Charger_Regulator.sch
+  sha256: a79f8108846b7891578354073d145c39368ecf8c2020aa34a1a0d8e147e6ef80
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/Misc%20PCBs/Batt_Charger_Regulator/Batt_Charger_Regulator.pro
+  sha256: 4228ee58c9df73f954cffc07fc2e43739dda0848560220b8a6b15a827d9331ef
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/Misc%20PCBs/Batt_Charger_Regulator/Batt_Charger_Regulator-cache.lib
+  sha256: 4948d574d0593f99cc5451f306dd9ea5d6c1526bfd8fa29c86bf60c972a6d82b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/LICENSE
+  sha256: 49f4fe5f5c49277f16cc364a941e98af33917166dfc4ded832dc817e78c578fc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/README.md
+  sha256: b1da47b794841e27823e5e135e3dd0b478021a2c76b089dc000e9d12d60f90fe
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

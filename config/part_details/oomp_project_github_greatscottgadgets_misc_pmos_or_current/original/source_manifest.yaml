@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/greatscottgadgets/misc.git
+upstream_commit: 219830f3ff276ea2280d2f955ffb787c41baa436
+upstream_ref: 219830f3ff276ea2280d2f955ffb787c41baa436
+upstream_design: evaluation-boards/pmos-or/pmos-or
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/pmos-or/pmos-or.kicad_pcb
+  sha256: fdac73ab83af2c6babe88ebd09ff435bad9588b6757a79cf3688d0a34c2b98ed
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/pmos-or/pmos-or.kicad_sch
+  sha256: 767b7c3955de5ded8c057de50af37bbdf3d2bdc8550dcf6c7d86e4b8eba1d171
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/pmos-or/pmos-or.kicad_pro
+  sha256: dda0bc8cd398deb888cc60102065e20824842fb51ae63de3e86c7826741241df
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/pmos-or/fp-lib-table
+  sha256: a50570afa2941f9df7ffd914d176b092028114a6c419cfc304f8f3c5dcf6183b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/LICENSE
+  sha256: 39db8f9acf036595a2566ea3fe560bc7bd65d8749f088e0f4a4ef2f8a6cb4b34
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/README.md
+  sha256: c2ebbfe3280fe0b4d1fb6b5cdb3b2d5918a83a17ce08661eb3f16eb92ac7f967
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - evaluation-boards/pmos-or/fp-lib-table
+  footprints: 46
+  symbols: 94
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

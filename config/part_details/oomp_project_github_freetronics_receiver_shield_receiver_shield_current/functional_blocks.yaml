@@ -1,0 +1,63 @@
+title: ReceiverShield
+family: radio
+pattern:
+- board_pattern
+- radio
+note: An RXB1 receiver connects to digital pin D8 through a resistor. D6 and D7 control indicator branches.
+check: Confirm the receiver frequency from its fitted marking.
+nodes:
+- - connector/arduino/shield
+  - Shield interface
+  - - J1
+    - J2
+    - J3
+    - J4
+    - SL1
+    - SL2
+    - SL3
+    - SL4
+    - S1
+  - Stacking headers expose the host signals and S1 can ground RESET.
+- - radio/receiver
+  - RXB1 receiver
+  - - RX1
+    - ANT0
+    - R2
+  - The antenna point connects to the receiver. R2 couples its signal to D8.
+- - connector/power
+  - Supply rails
+  - - PADS_GND0
+    - PADS_5V0
+    - C1
+    - LED1
+    - R1
+  - Prototyping pads and receiver share the 5 V rail.
+- - indicator/led
+  - User indicators
+  - - LED2
+    - LED3
+    - R3
+    - R4
+  - Green and red indicators have separate series resistors.
+edges:
+- - 0
+  - 1
+  - Receiver
+  - D8
+- - 0
+  - 2
+  - Supply
+  - 5V
+- - 0
+  - 3
+  - Status
+  - D6
+  - D7
+nested:
+  B3:
+  - module: indicator
+    label: Supply indicator
+    refs:
+    - LED1
+    - R1
+    note: The blue LED monitors the supply.

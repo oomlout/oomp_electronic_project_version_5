@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/sk060-lineselector/sk060-lineselector
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk060-lineselector/sk060-lineselector.kicad_pcb
+  sha256: 639ec3896ae742b866e71184f2312c3753fb5c5b115870371f328fedc7424cb3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk060-lineselector/sk060-lineselector.sch
+  sha256: 1188648132569ffdfb039c52a79b4e3b32867b122e64615f7b80d88d8c1d78e9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk060-lineselector/sk060-lineselector.pro
+  sha256: 04934b34280060c806e86733b0c2d126f7541eb58ed4e62c1d0280fb1cb9a7b8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk060-lineselector/sk060-lineselector-cache.lib
+  sha256: 211ccc63d9ae5d219de9db9d3c5cedad724503b934a450ecd8148310b415da78
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

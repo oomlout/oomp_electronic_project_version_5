@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/IRNAS/ToslinkCNC.git
+upstream_commit: 8185b34480adab512e7a136c66f6c2fb2e0067b5
+upstream_ref: 8185b34480adab512e7a136c66f6c2fb2e0067b5
+upstream_design: Receiver-Transceiver/receiver KiCAD project/ToslinkCNC_OneAxis
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/IRNAS/ToslinkCNC/8185b34480adab512e7a136c66f6c2fb2e0067b5/Receiver-Transceiver/receiver%20KiCAD%20project/ToslinkCNC_OneAxis.kicad_pcb
+  sha256: d0364631cb905415313826b3ce18edd782cb49749a0b793aa68c81a5b20c5978
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/IRNAS/ToslinkCNC/8185b34480adab512e7a136c66f6c2fb2e0067b5/Receiver-Transceiver/receiver%20KiCAD%20project/ToslinkCNC_OneAxis.sch
+  sha256: 6aad2851bec44f917ad0a9ebffa613d6b3405a0d5f4db07754bee9af5043dec3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/IRNAS/ToslinkCNC/8185b34480adab512e7a136c66f6c2fb2e0067b5/Receiver-Transceiver/receiver%20KiCAD%20project/ToslinkCNC_OneAxis.pro
+  sha256: 0585f9aca94d609572c65e7a913235d9db4b14e0757e537ca6a443274fdc4ce1
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/IRNAS/ToslinkCNC/8185b34480adab512e7a136c66f6c2fb2e0067b5/Receiver-Transceiver/receiver%20KiCAD%20project/ToslinkCNC_OneAxis-cache.lib
+  sha256: cb25b7de620f94cc793d45fa5ac6d12a510206096e4b55dec769424fcfaca70b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/IRNAS/ToslinkCNC/8185b34480adab512e7a136c66f6c2fb2e0067b5/LICENSE
+  sha256: 52ca7ee0a1e4acc99896cbf4dd1f345e94f846bd239455a5b64fedd8c21b7355
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/IRNAS/ToslinkCNC/8185b34480adab512e7a136c66f6c2fb2e0067b5/README.md
+  sha256: 7ff7b2973fb2c6a276a8492751da34ef6bb2c69bffbadc40c5665530b2eec6c9
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

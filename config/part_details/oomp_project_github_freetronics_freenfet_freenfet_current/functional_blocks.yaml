@@ -1,0 +1,57 @@
+title: FREENFET
+family: drive_mosfet
+pattern:
+- board_pattern
+- drive
+- mosfet
+note: One WS2811 output controls a MOSFET switch with daisy-chain data connections.
+check: Check the speed link and load requirements. The other two controller outputs have no external load circuit
+  here.
+nodes:
+- - lighting/controller
+  - WS2811 serial controller
+  - - IC1
+    - C1
+    - SJ1
+  - The controller receives DIN, forwards DOUT and drives a single output circuit.
+- - drive/mosfet
+  - MOSFET switch
+  - - Q2
+    - Q1
+    - R1
+    - R2
+    - R3
+    - JP3
+    - JP4
+  - The drain and source contacts expose the load path.
+- - connector/header/power_data
+  - Serial chain ports
+  - - JP1
+    - JP2
+  - Each three-terminal connection exposes data, supply and ground.
+edges:
+- - 0
+  - 1
+  - Control
+  - OUT1
+- - 0
+  - 2
+  - Chain
+  - DIN
+  - DOUT
+nested:
+  B1:
+  - module: configuration
+    label: Speed link
+    refs:
+    - SJ1
+    note: The LOW-SPEED link connects one control pin to VCC.
+  B2:
+  - module: driver
+    label: Gate drive
+    refs:
+    - Q1
+    - R1
+    - R2
+    - R3
+    note: The first output drives Q1 through R1. R3 biases the power transistor gate.

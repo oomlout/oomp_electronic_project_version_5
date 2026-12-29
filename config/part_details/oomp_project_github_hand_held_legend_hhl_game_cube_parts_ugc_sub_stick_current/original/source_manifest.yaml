@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/HandHeldLegend/HHL-GameCube-Parts.git
+upstream_commit: 2100e591c207cc9033ff08e32924df8ca8de2de4
+upstream_ref: 2100e591c207cc9033ff08e32924df8ca8de2de4
+upstream_design: PCB/SubStick/UGC_SubStick
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/HandHeldLegend/HHL-GameCube-Parts/2100e591c207cc9033ff08e32924df8ca8de2de4/PCB/SubStick/UGC_SubStick.kicad_pcb
+  sha256: dc6a8bef46de1ff5408d9c73bb3b1e7bc2eb55491e42ea287beadcd6cfe7f7d0
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/HandHeldLegend/HHL-GameCube-Parts/2100e591c207cc9033ff08e32924df8ca8de2de4/PCB/SubStick/UGC_SubStick.kicad_sch
+  sha256: 8e2dba2bb241ddc51772845da6c8fe38b281ee30936f92a1d12baa7455a3bf7a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/HandHeldLegend/HHL-GameCube-Parts/2100e591c207cc9033ff08e32924df8ca8de2de4/PCB/SubStick/UGC_SubStick.kicad_pro
+  sha256: 3969990534b225799a852837e5beaa8da26bf5f3da253dc7d2000073a820bd04
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/HandHeldLegend/HHL-GameCube-Parts/2100e591c207cc9033ff08e32924df8ca8de2de4/PCB/SubStick/fp-lib-table
+  sha256: 0ff610a0a89084cec245cf012a6c35b61050542f0f5954a0b20e2d8d3713a99e
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/HandHeldLegend/HHL-GameCube-Parts/2100e591c207cc9033ff08e32924df8ca8de2de4/PCB/SubStick/sym-lib-table
+  sha256: a02529f91f4e50517ce2ad3eb7839348d164a30ac50e7bd9477c5ca144b088b7
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/HandHeldLegend/HHL-GameCube-Parts/2100e591c207cc9033ff08e32924df8ca8de2de4/LICENSE.md
+  sha256: 8646559c866597b7bf28d110cde63de18f6d97354bf22559053301bc3ca492c5
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/HandHeldLegend/HHL-GameCube-Parts/2100e591c207cc9033ff08e32924df8ca8de2de4/README.md
+  sha256: 891a7ff9b253c77fa20dee87853855e99f61c509f0b85301c43173fb0be1df5d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PCB/SubStick/fp-lib-table
+  - PCB/SubStick/sym-lib-table
+  footprints: 1
+  symbols: 1
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

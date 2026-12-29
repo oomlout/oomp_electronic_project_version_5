@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: Raspberry Pi Cards/RP-Console/RPI-Console
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RP-Console/RPI-Console.kicad_pcb
+  sha256: 4d8b0d072c61aa024939c4c9442f0196d2e16ccee7ddf87d72f39558c0890bff
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RP-Console/RPI-Console.sch
+  sha256: 460b0798a0ec54244dcc989b758aef571793a1aaeebce0215dca7a53b07d0988
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RP-Console/RPI-Console.pro
+  sha256: b97609431d9a9ba12e3b6e5d65063b367999a8e88a24f44bd7ebe8134a184a4f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RP-Console/RPI-Console-cache.lib
+  sha256: 00ab45fd8296ede1b1469012f1aa5af3d8faa06ecbaaae8ba57ac427cad9a02d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

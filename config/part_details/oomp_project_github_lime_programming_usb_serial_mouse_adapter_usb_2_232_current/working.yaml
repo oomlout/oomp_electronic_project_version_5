@@ -1,0 +1,458 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: lime_programming
+taxonomy_5: usb_serial_mouse_adapter
+project_github_user: lime_programming
+project_github_repository: USB-serial-mouse-adapter
+project_github_url: https://github.com/LimeProgramming/USB-serial-mouse-adapter
+project_git_url: https://github.com/LimeProgramming/USB-serial-mouse-adapter.git
+project_git_ref: 9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab
+project_sparse_checkout: true
+project_version: current
+project_file_folder: KiCad/Phat
+project_file_basename: USB-2-232
+project_file_path: KiCad/Phat/USB-2-232
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: usb_2_232
+taxonomy_7: current
+project_board: usb_2_232
+project_board_name: USB-2-232
+project_board_url: https://github.com/LimeProgramming/USB-serial-mouse-adapter/blob/9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab/KiCad/Phat/USB-2-232.kicad_pcb
+project_legacy_kicad_sources:
+- KiCad/Phat/USB-2-232.pro
+- KiCad/Phat/USB-2-232.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: '922805120139'
+  batch: 12
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: 9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab
+  files:
+    working.kicad_pcb: e3b539ff43268490fe0b6d5a8026689a1491d04a9eed7a01a78570010c113e85
+    working.sch: c81ea3d768b1d837c65ffdde247f40c8778f7f6f139545a632a590382a2bb3a0
+  restriction_flags: []
+  notices: 2
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e06908c736606415aeb2a8616c360f12e7bad6a8bb23b26cd8300dcd2968db34
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6a0d274145e67a16215f9938b5fdd9fe3f86d6d08f5c76d7ed968374d89cc95a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C4
+    value: 1uf
+    footprint: usbpico:C_1206_3216MetricFlip
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_1_micro_farad
+    candidate: null
+  - reference: C3
+    value: 1uf
+    footprint: usbpico:C_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_1_micro_farad
+    candidate: null
+  - reference: C5
+    value: 1uf
+    footprint: usbpico:C_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_1_micro_farad
+    candidate: null
+  - reference: C6
+    value: 1uf
+    footprint: usbpico:C_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_1_micro_farad
+    candidate: null
+  - reference: C1
+    value: 10uf
+    footprint: usbpico:C_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: D1
+    value: LED_Small
+    footprint: usbpico:LED_D3.0mm_ALRT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: LED_Small
+    footprint: usbpico:LED_D3.0mm_PWR
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: rs232_1
+    value: DB9_Female_MountingHoles
+    footprint: Connector_Dsub:DSUB-9_Female_Horizontal_P2.77x2.84mm_EdgePinOffset7.70mm_Housed_MountingHolesOffset9.12mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: PWR-PINH
+    footprint: usbpico:PinHeader_ALT_PWR_IN
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 4.7K
+    footprint: usbpico:R_1206_3216Metric_bridgeflip
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_4700_ohm
+    candidate: null
+  - reference: R4
+    value: 4.7K
+    footprint: usbpico:R_1206_3216Metric_bridge
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_4700_ohm
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: usbpico:R_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: usbpico:R_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_10000_ohm
+    candidate: null
+  - reference: R5
+    value: 1K
+    footprint: usbpico:R_1206_3216Metric_LED
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_1000_ohm
+    candidate: null
+  - reference: R6
+    value: 1K
+    footprint: usbpico:R_1206_3216Metric_LED
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_1000_ohm
+    candidate: null
+  - reference: SW1
+    value: SW_DIP_x06
+    footprint: usbpico:SW_DIP_SPSTx06_Slide_9.78x17.42mm_W7.62mm_P2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: SW_MEC_5E
+    footprint: usbpico:SW_PUSH_6mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: MAX232
+    footprint: usbpico:max232_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: PICO_RP2040
+    footprint: usbpico:RPi_Pico_SMD_THv2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: USB-PINHEADER
+    footprint: usbpico:PinHeader_ALT_USB_IN
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: USB1
+    value: USB_A
+    footprint: usbpico:USB_A_Wuerth_614004134726_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x06_Male
+    footprint: USB-2-232:PinHeader_ALT_SERIAL_OUT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10uf
+    footprint: usbpico:C_1206_3216MetricFlip
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  status: ready
+  width: 79.699
+  height: 35.052
+  thickness: 1.6
+  origin:
+  - 122.031
+  - 75.692
+  outline:
+  - - - 0.0
+      - 1.397
+    - - 0.0
+      - 33.5915
+  - - - 11.827
+      - 1.397
+    - - 0.0
+      - 1.397
+  - - - 11.827
+      - 1.397
+    - - 14.113
+      - 0.0
+  - - - 11.827
+      - 33.5915
+    - - 0.0
+      - 33.5915
+  - - - 11.827
+      - 33.5915
+    - - 14.113
+      - 35.052
+  - - - 14.113
+      - 0.0
+    - - 79.699
+      - 0.0
+  - - - 79.699
+      - 0.0
+    - - 79.699
+      - 35.052
+  - - - 79.699
+      - 35.052
+    - - 14.113
+      - 35.052
+  holes:
+  - reference: REF**
+    role: locating
+    x: 78.375
+    y: 4.064
+    drill_x: 1.152
+    drill_y: 1.152
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.397
+    y: 32.258
+    drill_x: 1.152
+    drill_y: 1.152
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 57.277
+    y: 5.334
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 57.277
+    y: 7.874
+  - reference: J3
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 48.53
+    y: 9.525
+  - reference: J3
+    pin: '2'
+    name: Net-(J3-Pad2)
+    net: Net-(J3-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 45.99
+    y: 9.525
+  - reference: J3
+    pin: '3'
+    name: Net-(J3-Pad3)
+    net: Net-(J3-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 43.45
+    y: 9.525
+  - reference: J3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 40.91
+    y: 9.525
+  - reference: J3
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 38.37
+    y: 9.525
+  - reference: USB1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 67.945
+    y: 6.604
+  - reference: USB1
+    pin: '2'
+    name: Net-(J3-Pad2)
+    net: Net-(J3-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 65.945
+    y: 6.604
+  - reference: USB1
+    pin: '3'
+    name: Net-(J3-Pad3)
+    net: Net-(J3-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 63.945
+    y: 6.604
+  - reference: USB1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 61.945
+    y: 6.604
+  - reference: USB1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 68.675
+    y: 9.324
+  - reference: USB1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 68.675
+    y: 3.884
+  - reference: USB1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 61.675
+    y: 9.324
+  - reference: USB1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 61.675
+    y: 3.884
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 18.2278
+    y: 15.0028
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 20.7678
+    y: 15.0028
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pad3)
+    net: Net-(J1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 18.2278
+    y: 17.5428
+  - reference: J1
+    pin: '4'
+    name: Net-(J1-Pad4)
+    net: Net-(J1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 20.7678
+    y: 17.5428
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.2278
+    y: 20.0828
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.7678
+    y: 20.0828
+# END generated CAD

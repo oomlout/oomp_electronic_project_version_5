@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/jaromir-sukuba/J-SMU.git
+upstream_commit: 8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1
+upstream_ref: 8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1
+upstream_design: pcb/pcb_kicad/smu_pwr_P1/smu_pwr_1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jaromir-sukuba/J-SMU/8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1/pcb/pcb_kicad/smu_pwr_P1/smu_pwr_1.kicad_pcb
+  sha256: 2e006041fa6f9b4192ecfc62a2bc1ac7ded34debe381a1d18d69f7b0189638c5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jaromir-sukuba/J-SMU/8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1/pcb/pcb_kicad/smu_pwr_P1/smu_pwr_1.sch
+  sha256: 322e0b8e5578824af1080206cf45e4a135c7b5c430115b26d88c83f999363518
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jaromir-sukuba/J-SMU/8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1/pcb/pcb_kicad/smu_pwr_P1/smu_pwr_1.pro
+  sha256: 28eabc992fcd6527715e491e2ffd38b8fda67e138392cee1838d9ecd96c2b063
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jaromir-sukuba/J-SMU/8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1/pcb/pcb_kicad/smu_pwr_P1/smu_pwr_1-cache.lib
+  sha256: e024fa2901a10c02bf021d49d7e78b1425db7316745259fd3db4d90b2635cad1
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/jaromir-sukuba/J-SMU/8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1/README.md
+  sha256: 13c8be1434a143914bc7cd18127aeb1379eb04e6ae3d36706e83cdb77edfbdfd
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

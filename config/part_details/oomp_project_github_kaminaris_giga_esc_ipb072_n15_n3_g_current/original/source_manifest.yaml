@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/kaminaris/GigaESC.git
+upstream_commit: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_ref: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_design: MosfetBoard/IPB072N15N3G/IPB072N15N3G
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/IPB072N15N3G/IPB072N15N3G.kicad_pcb
+  sha256: 896c6e8533ffeb5ec124dcea226fa0317d9f6e338bf6e974d60c2519ac4dd208
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/IPB072N15N3G/IPB072N15N3G.kicad_sch
+  sha256: ebbc58134a9615595afd8221a04476caa239f9d51182a80f70fbe1270e9e0d8e
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/IPB072N15N3G/IPB072N15N3G.kicad_pro
+  sha256: 33b1b1baaf87ef8fc0fd0aecec6b026b51336edb37379299e2d37c47f05edb0b
+- path: PhaseMosfets.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/IPB072N15N3G/PhaseMosfets.kicad_sch
+  sha256: 107d6d2e404d8b7b3e506e35bac47cb516c43daea805b1603c8a882f552c929e
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/IPB072N15N3G/fp-lib-table
+  sha256: 3a42f52049260c85b0d388e1ba1172a827e1cc3510afbc26033986987241d1fb
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/IPB072N15N3G/sym-lib-table
+  sha256: b798360fb6e9390c0d97b75c2f5dba62e9aefe32fee8afb57dd2c46b5952a050
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LICENSE.txt
+  sha256: 1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/README.md
+  sha256: 6e6f3305022640a2003b3cad1378af89cb28a831b20954e8bbec4f44e8226983
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - MosfetBoard/IPB072N15N3G/fp-lib-table
+  - MosfetBoard/IPB072N15N3G/sym-lib-table
+  footprints: 88
+  symbols: 47
+  sheets: 2
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

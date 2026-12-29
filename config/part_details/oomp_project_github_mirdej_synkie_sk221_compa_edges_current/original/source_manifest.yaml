@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/sk221-compa-edges/sk221-compa-edges
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk221-compa-edges/sk221-compa-edges.kicad_pcb
+  sha256: a8f64298d0a136c640d8b8e1e766b52144ca9956ac60092e99717bf81aea3432
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk221-compa-edges/sk221-compa-edges.sch
+  sha256: 1dc1f90827be4da262f9d3a13fa71c31cb5f6394e4a468557ab88c000e3c8389
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk221-compa-edges/sk221-compa-edges.pro
+  sha256: 6437e4a7742381dc59ac44565aa1cf327c0f303f7b5cee5c6aefcbc83a6de513
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk221-compa-edges/sk221-compa-edges-cache.lib
+  sha256: 1fcc745e4e82b699df67105eb28c1e59b1a7fa1a1a6f82f021bfca166730c876
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

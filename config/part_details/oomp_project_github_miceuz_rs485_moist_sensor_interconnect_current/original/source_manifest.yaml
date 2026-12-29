@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Miceuz/rs485-moist-sensor.git
+upstream_commit: 8cba0cd29e35b25de832e92b6521192ec9c6ec69
+upstream_ref: 8cba0cd29e35b25de832e92b6521192ec9c6ec69
+upstream_design: interconnect/interconnect
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Miceuz/rs485-moist-sensor/8cba0cd29e35b25de832e92b6521192ec9c6ec69/interconnect/interconnect.kicad_pcb
+  sha256: 77cbcc9fe1445994289bf6be25e9b088a3b755688327bf2836d124dbbfbbaf1d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Miceuz/rs485-moist-sensor/8cba0cd29e35b25de832e92b6521192ec9c6ec69/interconnect/interconnect.sch
+  sha256: 80652a3a165c8338c64f1a621f037b29cca01a8c67f6bc96b2c51aa05a664800
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Miceuz/rs485-moist-sensor/8cba0cd29e35b25de832e92b6521192ec9c6ec69/interconnect/interconnect.pro
+  sha256: e54b78ab847dd96c2166ecb9e803f68370a0bc90c9ec6461544eac0b78d4958d
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Miceuz/rs485-moist-sensor/8cba0cd29e35b25de832e92b6521192ec9c6ec69/interconnect/interconnect-cache.lib
+  sha256: a13fd1c1ab87b92d6b51389559b0c74044d4a2f2626fa1bbaa855106d5e3b04b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/Miceuz/rs485-moist-sensor/8cba0cd29e35b25de832e92b6521192ec9c6ec69/LICENSE
+  sha256: cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Miceuz/rs485-moist-sensor/8cba0cd29e35b25de832e92b6521192ec9c6ec69/README.md
+  sha256: 391e606000e6df71ca8297006cc059941ee296b9ac9d3be43c46bc8f116b7f79
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 5

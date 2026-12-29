@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/kazkojima/esp32-phy.git
+upstream_commit: 3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d
+upstream_ref: 3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d
+upstream_design: hardware/esp32-wslan8720/esp32-wslan8720
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/kazkojima/esp32-phy/3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d/hardware/esp32-wslan8720/esp32-wslan8720.kicad_pcb
+  sha256: 62c8e7d33c5fccebd077244fb10db2250f533a177e01cb75881f912c6e75f9b1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/kazkojima/esp32-phy/3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d/hardware/esp32-wslan8720/esp32-wslan8720.sch
+  sha256: 93323eb165d699703e022b47a22ad21200e830e880ac8fe9c17fed6105696706
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/kazkojima/esp32-phy/3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d/hardware/esp32-wslan8720/esp32-wslan8720.pro
+  sha256: 7e40a882163c04d74d715a656cbd92bbcb910263745eae4507fc8be9fae392f6
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/kazkojima/esp32-phy/3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d/hardware/esp32-wslan8720/esp32-wslan8720-cache.lib
+  sha256: 0afcfe89532c965f971f725f5eb60530626275434f30e546166fd7bf79643788
+- path: upstream/1-COPYING
+  source_url: https://raw.githubusercontent.com/kazkojima/esp32-phy/3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d/COPYING
+  sha256: 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/kazkojima/esp32-phy/3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d/README.md
+  sha256: 338e13fb377d756878a272abf8e9b7f5672a61416171e0cd181c23e4f20ec01c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

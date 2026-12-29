@@ -1,0 +1,45 @@
+title: POEXTRACT
+family: power_converter
+pattern:
+- board_pattern
+- power
+- converter
+note: An AG9800 module connects a pair of RJ45 power nets to a DC output and indicator.
+check: Verify the module variant, input standard and jumper setting. The drawing does not establish a measured output
+  voltage.
+nodes:
+- - connector/ethernet
+  - RJ45 power input
+  - - U$1
+  - VIN+ and VIN- connect the jack to the converter module.
+- - power_supply/converter
+  - AG9800 conversion
+  - - REG1
+    - J1
+    - C2
+    - C5
+  - The converter drives +VDC with a link to a separate module pin.
+- - connector/terminal
+  - DC output
+  - - JP2
+    - LED1
+    - R1
+  - The two screw terminals and LED branch use +VDC and return.
+edges:
+- - 0
+  - 1
+  - Input
+  - VIN+
+  - VIN-
+- - 1
+  - 2
+  - Output
+  - +VDC
+nested:
+  B2:
+  - module: filter
+    label: Output capacitors
+    refs:
+    - C2
+    - C5
+    note: Both capacitors span +VDC and ground.

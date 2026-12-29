@@ -1,0 +1,588 @@
+title: GSMGPSShield
+family: radio_cellular
+pattern:
+- board_pattern
+- radio
+- cellular
+note: Proposed from the project description and CAD evidence including SIM908. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - indicator/activity
+  - Indicator
+  - - LED2
+    - R20
+  - Series branch, assembly unknown
+- - indicator/status/power
+  - Indicator
+  - - LED1
+    - R4
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED3
+    - R21
+  - Series branch, assembly unknown
+- - analog/capacitor
+  - Capacitor
+  - - C6
+  - 100nF
+- - analog/capacitor
+  - Capacitor
+  - - C7
+  - 100nF
+- - analog/capacitor
+  - Capacitor
+  - - C1
+  - 10nF
+- - analog/capacitor
+  - Capacitors · Net-(Z1-P$1)
+  - - C12
+    - C10
+    - C11
+  - 3 positions share GND and Net-(Z1-P$1). Both the sheet and copper agree on the grouping.
+- - analog/capacitor
+  - Capacitor
+  - - C8
+  - 1uF
+- - analog/capacitor
+  - Capacitor
+  - - C5
+  - 22pF
+- - analog/capacitor
+  - Capacitor
+  - - C13
+  - 33pF
+- - analog/capacitor
+  - Capacitor
+  - - C14
+  - 33pF
+- - analog/capacitor
+  - Capacitor
+  - - C9
+  - 33pF
+- - analog/diode
+  - Diode
+  - - D2
+  - B340A-13-F
+- - analog/diode
+  - Diode
+  - - D3
+  - NSR0340HT1G
+- - analog/diode
+  - Diode
+  - - D1
+  - SMF05CT1G
+- - analog/rail_bias
+  - Rail bias
+  - - R10
+  - 0R
+- - analog/rail_bias
+  - Rail bias
+  - - R11
+  - 0R
+- - analog/rail_bias
+  - Rail bias
+  - - R26
+  - 100K
+- - analog/rail_bias
+  - Rail bias
+  - - R27
+  - 100K
+- - analog/rail_bias
+  - Rail bias
+  - - R8
+  - 100K
+- - analog/rail_bias
+  - Rail bias
+  - - R12
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R13
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R16
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R17
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R18
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R19
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R23
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R24
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R9
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R6
+  - 22K 1%
+- - analog/rail_bias
+  - Rail bias
+  - - R3
+  - 51K 1%
+- - analog/resistor
+  - Resistor
+  - - R14
+  - 10R
+- - analog/resistor
+  - Resistor
+  - - R22
+  - 10R
+- - analog/resistor
+  - Resistor
+  - - R25
+  - 10R
+- - analog/resistor
+  - Resistor
+  - - R7
+  - 10R
+- - analog/resistor
+  - Resistor
+  - - R1
+  - 22R
+- - analog/resistor
+  - Resistor
+  - - R2
+  - 22R
+- - analog/resistor
+  - Resistor
+  - - R5
+  - 22R
+- - analog/resistor
+  - Resistor
+  - - R15
+  - 68R
+- - analog/transistor
+  - Transistor
+  - - Q1
+  - 2N7002
+- - analog/transistor
+  - Transistor
+  - - Q5
+  - 2N7002
+- - analog/transistor
+  - Transistor
+  - - Q6
+  - 2N7002
+- - analog/transistor
+  - Transistor
+  - - Q2
+  - RJU003N03 N-MOSFET
+- - analog/transistor
+  - Transistor
+  - - Q3
+  - RJU003N03 N-MOSFET
+- - analog/transistor
+  - Transistor
+  - - Q4
+  - RJU003N03 N-MOSFET
+- - analog/transistor
+  - Transistor
+  - - Q7
+  - RJU003N03 N-MOSFET
+- - connector/contact
+  - Contact
+  - - J5
+  - ARDUINO-SHIELD_R3_NOISP
+- - connector/contact
+  - Contact
+  - - J1
+  - Active GPS Antenna Bias
+- - connector/header
+  - Header
+  - - J4
+  - M05PTH
+- - connector/header
+  - Header
+  - - J3
+  - M08STD
+- - connector/header
+  - Header
+  - - J2
+  - M14
+- - input/switch
+  - Switch
+  - - S1
+  - 4UCON-18899
+- - power_supply/bypass
+  - Bypass
+  - - C2
+  - 10uF
+- - power_supply/bypass
+  - Bypass · +4.0V
+  - - C3
+    - C4
+  - 2 positions share +4.0V and GND. Both the sheet and copper agree on the grouping.
+- - power_supply/inductor
+  - Inductor
+  - - L1
+  - 10uH
+- - programming/debug_port
+  - Debug port
+  - - J6
+  - ICSPPTH
+- - unresolved/device
+  - Device
+  - - IC2
+  - C70710M0065002
+- - unresolved/device
+  - Device
+  - - B1
+  - CR1632 3V
+- - unresolved/device
+  - Device
+  - - Z1
+  - PGB102ST23
+- - unresolved/device
+  - Device
+  - - IC1
+  - RT8289
+- - unresolved/device
+  - Device
+  - - IC3
+  - SIM908
+edges:
+- - 49
+  - 60
+  - 8 nets
+  - ADC
+  - CTS
+  - PWM1
+  - PWM2
+  - PWM3
+  - RTS
+  - SCL
+  - SDA
+- - 25
+  - 44
+  - D2
+  - D2
+- - 25
+  - 46
+  - D2
+  - D2
+- - 27
+  - 45
+  - D3
+  - D3
+- - 27
+  - 46
+  - D3
+  - D3
+- - 21
+  - 42
+  - D4
+  - D4
+- - 21
+  - 46
+  - D4
+  - D4
+- - 23
+  - 43
+  - D5
+  - D5
+- - 23
+  - 46
+  - D5
+  - D5
+- - 34
+  - 46
+  - D6
+  - D6
+- - 48
+  - 60
+  - 4 nets
+  - DCD
+  - RI
+  - TEMP_BAT
+  - V_CHG
+- - 50
+  - 60
+  - 14 nets
+  - DISP_CLK
+  - DISP_CS
+  - DISP_D/C
+  - DISP_DATA
+  - GPIO1
+  - GPIO2
+  - GPIO3
+  - GPIO4
+  - GPIO5
+  - GPIO6
+  - MIC2+
+  - MIC2-
+  - SPK2+
+  - SPK2-
+- - 28
+  - 48
+  - DTR
+  - DTR
+- - 28
+  - 60
+  - DTR
+  - DTR
+- - 22
+  - 43
+  - GPS_RXD
+  - GPS_RXD
+- - 22
+  - 60
+  - GPS_RXD
+  - GPS_RXD
+- - 20
+  - 42
+  - GPS_TXD
+  - GPS_TXD
+- - 20
+  - 60
+  - GPS_TXD
+  - GPS_TXD
+- - 9
+  - 38
+  - MIC1+
+  - MIC1+
+- - 9
+  - 60
+  - MIC1+
+  - MIC1+
+- - 32
+  - 60
+  - NETWORK_LED
+  - NETWORK_LED
+- - 13
+  - 57
+  - Net-(B1-+)
+  - Net-(B1-+)
+- - 7
+  - 11
+  - Net-(C8-Pad1)
+  - Net-(C8-Pad1)
+- - 7
+  - 31
+  - Net-(C8-Pad1)
+  - Net-(C8-Pad1)
+- - 14
+  - 36
+  - Net-(D1-K3)
+  - Net-(D1-K3)
+- - 14
+  - 56
+  - 3 nets
+  - Net-(D1-K3)
+  - Net-(D1-K4)
+  - Net-(D1-K5)
+- - 14
+  - 35
+  - Net-(D1-K4)
+  - Net-(D1-K4)
+- - 14
+  - 37
+  - Net-(D1-K5)
+  - Net-(D1-K5)
+- - 5
+  - 59
+  - 2 nets
+  - Net-(IC1-BOOT)
+  - Net-(IC1-SW)
+- - 29
+  - 30
+  - Net-(IC1-FB)
+  - Net-(IC1-FB)
+- - 29
+  - 59
+  - Net-(IC1-FB)
+  - Net-(IC1-FB)
+- - 5
+  - 12
+  - Net-(IC1-SW)
+  - Net-(IC1-SW)
+- - 5
+  - 54
+  - Net-(IC1-SW)
+  - Net-(IC1-SW)
+- - 15
+  - 60
+  - Net-(IC3-MIC1N)
+  - Net-(IC3-MIC1N)
+- - 39
+  - 60
+  - Net-(IC3-PWRKEY)
+  - Net-(IC3-PWRKEY)
+- - 16
+  - 60
+  - Net-(IC3-SPK1N)
+  - Net-(IC3-SPK1N)
+- - 13
+  - 60
+  - Net-(IC3-V_RTC)
+  - Net-(IC3-V_RTC)
+- - 19
+  - 34
+  - Net-(Q1-G)
+  - Net-(Q1-G)
+- - 19
+  - 39
+  - Net-(Q1-G)
+  - Net-(Q1-G)
+- - 0
+  - 40
+  - Net-(Q5-D)
+  - Net-(Q5-D)
+- - 17
+  - 32
+  - Net-(Q5-G)
+  - Net-(Q5-G)
+- - 17
+  - 40
+  - Net-(Q5-G)
+  - Net-(Q5-G)
+- - 2
+  - 41
+  - Net-(Q6-D)
+  - Net-(Q6-D)
+- - 18
+  - 33
+  - Net-(Q6-G)
+  - Net-(Q6-G)
+- - 18
+  - 41
+  - Net-(Q6-G)
+  - Net-(Q6-G)
+- - 6
+  - 31
+  - Net-(Z1-P$1)
+  - Net-(Z1-P$1)
+- - 6
+  - 51
+  - Net-(Z1-P$1)
+  - Net-(Z1-P$1)
+- - 6
+  - 58
+  - Net-(Z1-P$1)
+  - Net-(Z1-P$1)
+- - 10
+  - 38
+  - Net-(Z1-P$2)
+  - Net-(Z1-P$2)
+- - 10
+  - 51
+  - Net-(Z1-P$2)
+  - Net-(Z1-P$2)
+- - 10
+  - 58
+  - Net-(Z1-P$2)
+  - Net-(Z1-P$2)
+- - 26
+  - 45
+  - RXD
+  - RXD
+- - 26
+  - 60
+  - RXD
+  - RXD
+- - 35
+  - 60
+  - SIM_CLK
+  - SIM_CLK
+- - 8
+  - 36
+  - SIM_DATA
+  - SIM_DATA
+- - 8
+  - 60
+  - SIM_DATA
+  - SIM_DATA
+- - 37
+  - 60
+  - SIM_RST
+  - SIM_RST
+- - 3
+  - 14
+  - SIM_VDD
+  - SIM_VDD
+- - 3
+  - 56
+  - SIM_VDD
+  - SIM_VDD
+- - 3
+  - 60
+  - SIM_VDD
+  - SIM_VDD
+- - 7
+  - 60
+  - SPK1+
+  - SPK1+
+- - 33
+  - 60
+  - STATUS_LED
+  - STATUS_LED
+- - 24
+  - 44
+  - TXD
+  - TXD
+- - 24
+  - 60
+  - TXD
+  - TXD
+- - 47
+  - 60
+  - 2 nets
+  - VANT_IN
+  - VANT_OUT
+nested:
+  B1:
+  - module: indicator_status
+    label: LED2
+    refs:
+    - LED2
+    note: Net-(LED2-PadA) · Net-(Q5-D)
+  - module: analog_rail_bias
+    label: R20
+    refs:
+    - R20
+    note: +4.0V · Net-(LED2-PadA)
+  B2:
+  - module: indicator_status
+    label: LED1
+    refs:
+    - LED1
+    note: GND · Net-(LED1-PadA)
+  - module: analog_rail_bias
+    label: R4
+    refs:
+    - R4
+    note: +4.0V · Net-(LED1-PadA)
+  B3:
+  - module: indicator_status
+    label: LED3
+    refs:
+    - LED3
+    note: Net-(LED3-PadA) · Net-(Q6-D)
+  - module: analog_rail_bias
+    label: R21
+    refs:
+    - R21
+    note: +4.0V · Net-(LED3-PadA)
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 7ba95dab86e4
+  pattern_signal: SIM908
+  parallel_groups: 2

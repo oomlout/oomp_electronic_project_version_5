@@ -1,0 +1,76 @@
+title: TerminalShield
+family: adapter_terminal
+pattern:
+- board_pattern
+- adapter
+- terminal
+note: A shield exposes analogue and digital pins at screw terminals, with separate links to three indicator circuits.
+check: PADS_GND is also a net name on the LED4 path. Confirm actual ground connections by terminal number.
+nodes:
+- - connector/arduino/shield
+  - Shield headers
+  - - J1
+    - J2
+    - J3
+    - J4
+    - J5
+    - J6
+    - SL1
+    - SL2
+    - SL3
+    - SL4
+    - SL5
+    - SL6
+    - S1
+  - The analogue, digital, I2C and power connections are accessible on the shield.
+- - connector/terminal
+  - Signal terminals
+  - - JP1
+    - JP2
+    - JP4
+  - Three terminal blocks expose analogue and digital I/O including SDA and SCL.
+- - connector/terminal
+  - Supply and spare terminals
+  - - JP11
+    - JP8
+    - PADS_5V0
+    - PADS_GND0
+    - LED1
+    - R1
+    - C1
+  - JP11 carries supply rails and reset. JP8 includes ground and individually named spare positions.
+- - indicator/led
+  - Patchable indicators
+  - - JP5
+    - JP6
+    - JP7
+    - LED2
+    - LED3
+    - LED4
+    - R2
+    - R3
+    - R4
+  - Each LED branch reaches its own patch point and shares ground.
+edges:
+- - 0
+  - 1
+  - Signals
+  - A0
+  - D0_RX
+  - D13_SCK
+  - SDA
+  - SCL
+- - 0
+  - 2
+  - Supply
+  - 5V
+  - 3V3
+  - RESET
+nested:
+  B3:
+  - module: indicator
+    label: Power indicator
+    refs:
+    - LED1
+    - R1
+    note: LED1 and R1 connect across 5 V and return.

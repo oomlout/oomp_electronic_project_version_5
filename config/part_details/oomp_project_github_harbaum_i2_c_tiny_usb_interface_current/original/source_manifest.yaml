@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/harbaum/I2C-Tiny-USB.git
+upstream_commit: afd66080d3ae3756b798a41f32ebf64625e693f3
+upstream_ref: afd66080d3ae3756b798a41f32ebf64625e693f3
+upstream_design: pcb/kicad/interface
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/harbaum/I2C-Tiny-USB/afd66080d3ae3756b798a41f32ebf64625e693f3/pcb/kicad/interface.kicad_pcb
+  sha256: 0f17741b40eb3860c6e128c2ef026b04033b5b27c0748274554190f14462e919
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/harbaum/I2C-Tiny-USB/afd66080d3ae3756b798a41f32ebf64625e693f3/pcb/kicad/interface.sch
+  sha256: 9296324ae56ff7567a8f48685134926f66050bee48a12dd54cf3e38734c129ff
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/harbaum/I2C-Tiny-USB/afd66080d3ae3756b798a41f32ebf64625e693f3/pcb/kicad/interface.pro
+  sha256: 07b7f7d76b90dcccda347108ed1294595d5058bb65a2461c8cb826c80b4c75a7
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/harbaum/I2C-Tiny-USB/afd66080d3ae3756b798a41f32ebf64625e693f3/README.md
+  sha256: 72880518eb2660c8b6e666a921d0cc750205890e9f26a4477da0276f1e56fc2a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 11826d8f43ba
+  cache_sha256: bf595a9d8762599cf242e63a653a01123dfaa49dac159abadd35200bf6f11fd2
+  evidence_sha256: 460131a25ea5dae4dbc0c8777e1551e7fd9e98cd04827d43b50b85a919d9fc9e
+  nets: 10
+  connectivity: 365ce27f556659f2f34406a14e39532cb40955784df2bd02227d61a7450571bc
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 2

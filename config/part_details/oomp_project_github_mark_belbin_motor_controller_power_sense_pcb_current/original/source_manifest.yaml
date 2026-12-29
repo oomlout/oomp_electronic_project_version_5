@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/mark-belbin/motor-controller.git
+upstream_commit: f2d5679f1a071e67b399c5067814610af8afba9b
+upstream_ref: f2d5679f1a071e67b399c5067814610af8afba9b
+upstream_design: hardware/Power Sense PCB/Power Sense PCB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/hardware/Power%20Sense%20PCB/Power%20Sense%20PCB.kicad_pcb
+  sha256: c4fb1d265d890c955f08d8138a5b8c4f95339d026bd6a160dc0810dd001f06da
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/hardware/Power%20Sense%20PCB/Power%20Sense%20PCB.sch
+  sha256: 0250369fc8b203e7e3bacb43fa87658963f7644973191f52e681a76fe54da852
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/hardware/Power%20Sense%20PCB/Power%20Sense%20PCB.pro
+  sha256: b5289a7daaaf711fbcbd7ec4b6e08141abc2f138c201f084f9ac38fd21afff2f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/hardware/Power%20Sense%20PCB/Power%20Sense%20PCB-cache.lib
+  sha256: 1248a629585659cf955a32c139fa04da5ddb192ddd9ae5aa2b5c8046956ecb32
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/README.md
+  sha256: 38b6df94d62bf1d0c8a7584ad3e50e28f716c86a45596237f192ca1a8c96e632
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

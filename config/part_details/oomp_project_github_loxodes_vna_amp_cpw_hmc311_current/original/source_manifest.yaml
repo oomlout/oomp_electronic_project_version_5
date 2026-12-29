@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/amp_cpw_hmc311/amp_cpw_hmc311
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/amp_cpw_hmc311/amp_cpw_hmc311.kicad_pcb
+  sha256: 0bd7bf2eddf61d0f2b18b6a9b6f7410ee62aa6cca01723fbf6e45ba1360f777b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/amp_cpw_hmc311/amp_cpw_hmc311.sch
+  sha256: 11190acb3a0dde39ac677d98dad815fa09de1c17199fb449049a7a5117e4edad
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/amp_cpw_hmc311/amp_cpw_hmc311.pro
+  sha256: cb4dd9b56682f41709b9e94880ec31e2729fcbf66831003377beb4a71a9b697c
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/amp_cpw_hmc311/amp_cpw_hmc311-cache.lib
+  sha256: 56cec7bc22ea8792ce72ccd4cb7e83507e490cd7fe24305fea436d92c5e4e489
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

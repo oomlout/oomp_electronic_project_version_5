@@ -1,0 +1,92 @@
+title: AVR28ZIF
+family: programming_avr
+pattern:
+- board_pattern
+- programming
+- avr
+note: The target socket supports both ICSP and serial connections with selectable power.
+check: Check JP3 and confirm socket orientation before installation.
+nodes:
+- - programming/adapter
+  - ATmega328P target
+  - - IC1
+    - S2
+    - R3
+    - C3
+  - The reset line joins both programming paths.
+- - programming/isp
+  - ICSP interface
+  - - H5
+    - R2
+    - LED2
+  - The ICSP header connects directly to SPI and RESET.
+- - connector/uart/header
+  - USB-TTL interface
+  - - H6
+  - Serial data, RTS and USB_VCC enter through H6.
+- - configuration/jumper
+  - Supply selection
+  - - JP3
+    - R1
+    - LED1
+  - JP3 places the 5 V rail between ICSP_VCC and USB_VCC.
+- - clock/crystal
+  - 16 MHz clock
+  - - Q1
+    - C1
+    - C2
+  - Q1 connects two target pins with 22 pF load capacitors.
+edges:
+- - 0
+  - 1
+  - SPI
+  - D11_MOSI
+  - D12_MISO
+  - D13_SCK
+  - RESET
+- - 0
+  - 2
+  - Serial
+  - D1_TX
+  - D0_RX
+  - RTS
+- - 3
+  - 1
+  - ICSP supply
+  - ICSP_VCC
+- - 3
+  - 2
+  - Serial supply
+  - USB_VCC
+- - 0
+  - 3
+  - Supply
+  - 5V
+- - 0
+  - 4
+  - Crystal
+  - N$1
+  - N$2
+nested:
+  B1:
+  - module: reset
+    label: Manual and serial reset
+    refs:
+    - R3
+    - S2
+    - C3
+    note: S2 grounds RESET. C3 couples RTS to the same node.
+  B2:
+  - module: indicator
+    label: Serial clock indicator
+    refs:
+    - R2
+    - LED2
+    note: The red LED is on the D13_SCK branch.
+  B4:
+  - module: indicator
+    label: Power LED
+    refs:
+    - LED1
+    - R1
+    note: The blue LED indicates the target supply.

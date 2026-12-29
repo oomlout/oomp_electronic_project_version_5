@@ -1,0 +1,153 @@
+title: EthernetShield
+family: interface_ethernet
+pattern:
+- board_pattern
+- interface
+- ethernet
+note: The shield connects a W5500 to an SPI header and an RJ45 jack. An I2C EEPROM has separate links to the shield
+  bus.
+check: Check the W5500 clock and supply contacts against the schematic. JP1 is a PoE connection point and does not
+  establish that a converter is present.
+nodes:
+- - connector/arduino/shield
+  - Shield interface
+  - - H1
+    - H2
+    - H3
+    - H4
+    - SP1
+    - SP2
+    - SP3
+    - SP4
+    - PADS_GND0
+    - PADS_5V0
+    - JP4
+    - SW1
+  - The shield uses JP4 for SPI and D10_SS for selection.
+- - communication/ethernet
+  - W5500 interface
+  - - IC1
+    - R14
+    - R16
+    - XTL1
+    - C12
+    - C13
+    - R15
+  - The device position has SPI, Ethernet pairs, activity signals and an external bias resistor.
+- - connector/ethernet
+  - RJ45 and PoE
+  - - SCK1
+    - R10
+    - R11
+    - R12
+    - R13
+    - C10
+    - C11
+    - JP1
+    - R8
+    - R9
+  - The RJ45 input and output pairs use separate 49.9 Ω termination branches.
+- - power_supply/linear_regulator
+  - 3.3 V supply
+  - - REG1
+    - REG2
+    - C1
+    - C2
+    - C3
+    - C4
+    - C7
+    - C8
+    - L1
+    - L2
+    - C14
+    - C15
+    - C16
+    - C17
+    - C19
+  - Both regulator positions connect 5 V to 3V3D. Two inductors separate analogue supply nodes.
+- - indicator/led
+  - Ethernet indicators
+  - - LED2
+    - LED4
+    - LED5
+    - LED6
+    - LED7
+    - R2
+    - R4
+    - R5
+    - R6
+    - R7
+  - Separate LEDs indicate activity, duplex, speed, link and supply.
+- - memory/eeprom
+  - Address EEPROM
+  - - IC2
+    - SJ1
+    - SJ2
+    - SJ3
+    - R18
+    - R19
+  - SJ1 and SJ2 link the EEPROM to the SDA and SCL lines. SJ3 controls the pull-up path.
+edges:
+- - 0
+  - 1
+  - SPI
+  - SCK
+  - MOSI
+  - MISO
+  - D10_SS
+- - 1
+  - 2
+  - Ethernet
+  - TXOP
+  - TXON
+  - RXIP
+  - RXIN
+- - 0
+  - 3
+  - Supply
+  - 5V
+- - 2
+  - 3
+  - Supply
+  - 3V3D
+  - 3V3A
+- - 1
+  - 4
+  - Status
+  - LINKLED
+  - ACTLED
+  - FDXLED
+  - SPDLED
+- - 0
+  - 5
+  - I2C
+  - SDA
+  - SCL
+  - IOREF
+nested:
+  B2:
+  - module: clock
+    label: 25 MHz network
+    refs:
+    - XTL1
+    - C12
+    - C13
+    - R15
+    note: A separate XTLP and XTLN network has two 13 pF load capacitors.
+  B3:
+  - module: power
+    label: PoE header
+    refs:
+    - JP1
+    note: Two jack nodes reach the header alongside VIN and return.
+  B4:
+  - module: filter
+    label: Analogue filters
+    refs:
+    - L1
+    - L2
+    - C14
+    - C16
+    - C17
+    - C19
+    note: L1 feeds 1V8A and L2 feeds 3V3A.

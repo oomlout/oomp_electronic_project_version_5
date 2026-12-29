@@ -1,0 +1,47 @@
+format: kicad
+upstream_repository: https://github.com/fjmilens3/cody-computer.git
+upstream_commit: 7d6ad3ec293123d4f080e6fbbc8f7b33a7d3329c
+upstream_ref: 7d6ad3ec293123d4f080e6fbbc8f7b33a7d3329c
+upstream_design: KiCad/CodyCartridge/CodyCartridge
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/fjmilens3/cody-computer/7d6ad3ec293123d4f080e6fbbc8f7b33a7d3329c/KiCad/CodyCartridge/CodyCartridge.kicad_pcb
+  sha256: 5fdbbe02f2cfcb90c58ac34e97858cf0ca355090cdcc22bf7b0450556387530f
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/fjmilens3/cody-computer/7d6ad3ec293123d4f080e6fbbc8f7b33a7d3329c/KiCad/CodyCartridge/CodyCartridge.kicad_sch
+  sha256: 144ba0d2a2ef80e4518bf2bfb64abdf269e90eb182ec3ca8d1310eb7815e7214
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/fjmilens3/cody-computer/7d6ad3ec293123d4f080e6fbbc8f7b33a7d3329c/KiCad/CodyCartridge/CodyCartridge.kicad_pro
+  sha256: cd3c995c705065deed8372e0f5698d39083c516dc2589de6826a02229f1ccb0a
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/fjmilens3/cody-computer/7d6ad3ec293123d4f080e6fbbc8f7b33a7d3329c/KiCad/CodyCartridge/fp-lib-table
+  sha256: b76869e47e38a02fccad4b3c6a8d527abbf73553503730fe6abf1abafb2838ae
+- path: shared/KiCad/CodyComponents.pretty/CodyKeyboardSwitch.kicad_mod
+  source_url: https://raw.githubusercontent.com/fjmilens3/cody-computer/7d6ad3ec293123d4f080e6fbbc8f7b33a7d3329c/KiCad/CodyComponents.pretty/CodyKeyboardSwitch.kicad_mod
+  sha256: 45c6442bfa38add77ec29e8c80310e5af006bda39c7c5b6f76837be40d1b7373
+- path: shared/KiCad/CodyComponents.pretty/CodyMountingBracket.kicad_mod
+  source_url: https://raw.githubusercontent.com/fjmilens3/cody-computer/7d6ad3ec293123d4f080e6fbbc8f7b33a7d3329c/KiCad/CodyComponents.pretty/CodyMountingBracket.kicad_mod
+  sha256: 52b22114271e1329f57521056757b6c3b931232962d7f87daa80794deae8f641
+- path: shared/KiCad/CodyComponents.pretty/CodyPawprint.kicad_mod
+  source_url: https://raw.githubusercontent.com/fjmilens3/cody-computer/7d6ad3ec293123d4f080e6fbbc8f7b33a7d3329c/KiCad/CodyComponents.pretty/CodyPawprint.kicad_mod
+  sha256: 82ee7e1de528f188901b47ac79628d3d247cd161669ab91e2f42d6810d051685
+- path: shared/KiCad/CodyComponents.pretty/CodyRCAJack.kicad_mod
+  source_url: https://raw.githubusercontent.com/fjmilens3/cody-computer/7d6ad3ec293123d4f080e6fbbc8f7b33a7d3329c/KiCad/CodyComponents.pretty/CodyRCAJack.kicad_mod
+  sha256: f1833468895b7ad8d210e7072dc962618c012f7a86685e21611f211fc71a2461
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/fjmilens3/cody-computer/7d6ad3ec293123d4f080e6fbbc8f7b33a7d3329c/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/fjmilens3/cody-computer/7d6ad3ec293123d4f080e6fbbc8f7b33a7d3329c/README.md
+  sha256: 62a179685973f4bb1499bcb144794682610e75c1eb0c328c33cf5e00fc9666cd
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+local_libraries:
+  fp-lib-table:
+    paths:
+      KiCad/CodyComponents.pretty/CodyKeyboardSwitch.kicad_mod: shared/KiCad/CodyComponents.pretty/CodyKeyboardSwitch.kicad_mod
+      KiCad/CodyComponents.pretty/CodyMountingBracket.kicad_mod: shared/KiCad/CodyComponents.pretty/CodyMountingBracket.kicad_mod
+      KiCad/CodyComponents.pretty/CodyPawprint.kicad_mod: shared/KiCad/CodyComponents.pretty/CodyPawprint.kicad_mod
+      KiCad/CodyComponents.pretty/CodyRCAJack.kicad_mod: shared/KiCad/CodyComponents.pretty/CodyRCAJack.kicad_mod
+    remap:
+      ${KIPRJMOD}/../CodyComponents.pretty: ${KIPRJMOD}/CodyComponents.pretty

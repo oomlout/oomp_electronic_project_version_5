@@ -1,0 +1,689 @@
+title: RelayDriverShield8
+family: drive_relay
+pattern:
+- board_pattern
+- drive
+- relay
+note: Proposed from the project description and CAD evidence including 2N7002. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - indicator/activity
+  - Indicator
+  - - LED1
+    - R1
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED3
+    - R7
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED5
+    - R13
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED7
+    - R19
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED2
+    - R2
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED4
+    - R8
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED6
+    - R14
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED8
+    - R20
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED10
+    - R26
+  - Series branch, assembly unknown
+- - indicator/status/power
+  - Indicator
+  - - LED9
+    - R25
+  - Series branch, assembly unknown
+- - analog/capacitor
+  - Capacitor
+  - - C1
+  - 100nF
+- - analog/diode
+  - Diode
+  - - D1
+  - 1N4004 SMB
+- - analog/diode
+  - Diode
+  - - D2
+  - 1N4004 SMB
+- - analog/diode
+  - Diode
+  - - D3
+  - 1N4004 SMB
+- - analog/diode
+  - Diode
+  - - D4
+  - 1N4004 SMB
+- - analog/diode
+  - Diode
+  - - D5
+  - 1N4004 SMB
+- - analog/diode
+  - Diode
+  - - D6
+  - 1N4004 SMB
+- - analog/diode
+  - Diode
+  - - D7
+  - 1N4004 SMB
+- - analog/diode
+  - Diode
+  - - D8
+  - 1N4004 SMB
+- - analog/diode
+  - Diode
+  - - D9
+  - 1N4004 SMB
+- - analog/rail_bias
+  - Rail bias
+  - - R11
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R12
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R17
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R18
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R23
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R24
+  - 10K
+- - configuration/address_bias
+  - Address bias
+  - - R29
+  - 10K
+- - configuration/address_bias
+  - Address bias
+  - - R30
+  - 10K
+- - configuration/address_bias
+  - Address bias
+  - - R31
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R5
+  - 10K
+- - analog/rail_bias
+  - Rail bias
+  - - R6
+  - 10K
+- - analog/resistor
+  - Resistor
+  - - R10
+  - 1K
+- - analog/resistor
+  - Resistor
+  - - R15
+  - 1K
+- - analog/resistor
+  - Resistor
+  - - R16
+  - 1K
+- - analog/resistor
+  - Resistor
+  - - R21
+  - 1K
+- - analog/resistor
+  - Resistor
+  - - R22
+  - 1K
+- - analog/resistor
+  - Resistor
+  - - R3
+  - 1K
+- - analog/resistor
+  - Resistor
+  - - R4
+  - 1K
+- - analog/resistor
+  - Resistor
+  - - R9
+  - 1K
+- - analog/resistor
+  - Resistor
+  - - R27
+  - 4K7
+- - analog/resistor
+  - Resistor
+  - - R28
+  - 4K7
+- - analog/transistor
+  - Transistor
+  - - Q1
+  - 2N7002
+- - analog/transistor
+  - Transistor
+  - - Q2
+  - 2N7002
+- - analog/transistor
+  - Transistor
+  - - Q3
+  - 2N7002
+- - analog/transistor
+  - Transistor
+  - - Q4
+  - 2N7002
+- - analog/transistor
+  - Transistor
+  - - Q5
+  - 2N7002
+- - analog/transistor
+  - Transistor
+  - - Q6
+  - 2N7002
+- - analog/transistor
+  - Transistor
+  - - Q7
+  - 2N7002
+- - analog/transistor
+  - Transistor
+  - - Q8
+  - 2N7002
+- - configuration/strap
+  - Strap
+  - - SJ1
+  - SJ2W
+- - configuration/strap
+  - Strap
+  - - SJ2
+  - SJ2W
+- - configuration/strap
+  - Strap
+  - - SJ3
+  - SJ2W
+- - configuration/strap
+  - Strap
+  - - SJ4
+  - SJN
+- - connector/contact
+  - Contact
+  - - JP3
+  - DCIN
+- - connector/contact
+  - Contact
+  - - JP1
+  - M08-SCREW-3.5MM
+- - connector/contact
+  - Contact
+  - - JP2
+  - M08-SCREW-3.5MM
+- - connector/header
+  - Header
+  - - J1
+  - Analog
+- - connector/header
+  - Header
+  - - J3
+  - Digital_0_7
+- - connector/header
+  - Header
+  - - J8
+  - M02X3-PIN
+- - connector/header
+  - Header
+  - - J4
+  - M10-STACKING
+- - connector/header
+  - Header
+  - - J2
+  - POWER
+- - connector/header
+  - Header
+  - - J7
+  - PWR SELECT
+- - programming/debug_port
+  - Debug port
+  - - J5
+  - ICSP-ST-BELOW
+- - programming/reset
+  - Reset
+  - - S1
+  - RESET
+- - unresolved/device
+  - Device
+  - - IC1
+  - MCP23017SO
+edges:
+- - 50
+  - 56
+  - A4_SDA
+  - A4_SDA
+- - 49
+  - 56
+  - A5_SCL
+  - A5_SCL
+- - 26
+  - 58
+  - ADDR0
+  - ADDR0
+- - 26
+  - 64
+  - ADDR0
+  - ADDR0
+- - 27
+  - 58
+  - ADDR1
+  - ADDR1
+- - 27
+  - 64
+  - ADDR1
+  - ADDR1
+- - 28
+  - 58
+  - ADDR2
+  - ADDR2
+- - 28
+  - 64
+  - ADDR2
+  - ADDR2
+- - 36
+  - 64
+  - GPA0
+  - GPA0
+- - 38
+  - 64
+  - GPA1
+  - GPA1
+- - 32
+  - 64
+  - GPA2
+  - GPA2
+- - 34
+  - 64
+  - GPA3
+  - GPA3
+- - 37
+  - 64
+  - GPA4
+  - GPA4
+- - 31
+  - 64
+  - GPA5
+  - GPA5
+- - 33
+  - 64
+  - GPA6
+  - GPA6
+- - 35
+  - 64
+  - GPA7
+  - GPA7
+- - 8
+  - 10
+  - IOREF
+  - IOREF
+- - 8
+  - 51
+  - IOREF
+  - IOREF
+- - 8
+  - 52
+  - IOREF
+  - IOREF
+- - 8
+  - 58
+  - IOREF
+  - IOREF
+- - 8
+  - 60
+  - IOREF
+  - IOREF
+- - 8
+  - 64
+  - IOREF
+  - IOREF
+- - 19
+  - 53
+  - Net-(D9-PadA)
+  - Net-(D9-PadA)
+- - 0
+  - 11
+  - Net-(Q1-D)
+  - Net-(Q1-D)
+- - 0
+  - 41
+  - Net-(Q1-D)
+  - Net-(Q1-D)
+- - 0
+  - 54
+  - Net-(Q1-D)
+  - Net-(Q1-D)
+- - 29
+  - 36
+  - Net-(Q1-G)
+  - Net-(Q1-G)
+- - 29
+  - 41
+  - Net-(Q1-G)
+  - Net-(Q1-G)
+- - 4
+  - 12
+  - Net-(Q2-D)
+  - Net-(Q2-D)
+- - 4
+  - 42
+  - Net-(Q2-D)
+  - Net-(Q2-D)
+- - 4
+  - 55
+  - Net-(Q2-D)
+  - Net-(Q2-D)
+- - 30
+  - 37
+  - Net-(Q2-G)
+  - Net-(Q2-G)
+- - 30
+  - 42
+  - Net-(Q2-G)
+  - Net-(Q2-G)
+- - 1
+  - 13
+  - Net-(Q3-D)
+  - Net-(Q3-D)
+- - 1
+  - 43
+  - Net-(Q3-D)
+  - Net-(Q3-D)
+- - 1
+  - 54
+  - Net-(Q3-D)
+  - Net-(Q3-D)
+- - 20
+  - 38
+  - Net-(Q3-G)
+  - Net-(Q3-G)
+- - 20
+  - 43
+  - Net-(Q3-G)
+  - Net-(Q3-G)
+- - 5
+  - 14
+  - Net-(Q4-D)
+  - Net-(Q4-D)
+- - 5
+  - 44
+  - Net-(Q4-D)
+  - Net-(Q4-D)
+- - 5
+  - 55
+  - Net-(Q4-D)
+  - Net-(Q4-D)
+- - 21
+  - 31
+  - Net-(Q4-G)
+  - Net-(Q4-G)
+- - 21
+  - 44
+  - Net-(Q4-G)
+  - Net-(Q4-G)
+- - 2
+  - 15
+  - Net-(Q5-D)
+  - Net-(Q5-D)
+- - 2
+  - 45
+  - Net-(Q5-D)
+  - Net-(Q5-D)
+- - 2
+  - 54
+  - Net-(Q5-D)
+  - Net-(Q5-D)
+- - 22
+  - 32
+  - Net-(Q5-G)
+  - Net-(Q5-G)
+- - 22
+  - 45
+  - Net-(Q5-G)
+  - Net-(Q5-G)
+- - 6
+  - 16
+  - Net-(Q6-D)
+  - Net-(Q6-D)
+- - 6
+  - 46
+  - Net-(Q6-D)
+  - Net-(Q6-D)
+- - 6
+  - 55
+  - Net-(Q6-D)
+  - Net-(Q6-D)
+- - 23
+  - 33
+  - Net-(Q6-G)
+  - Net-(Q6-G)
+- - 23
+  - 46
+  - Net-(Q6-G)
+  - Net-(Q6-G)
+- - 3
+  - 17
+  - Net-(Q7-D)
+  - Net-(Q7-D)
+- - 3
+  - 47
+  - Net-(Q7-D)
+  - Net-(Q7-D)
+- - 3
+  - 54
+  - Net-(Q7-D)
+  - Net-(Q7-D)
+- - 24
+  - 34
+  - Net-(Q7-G)
+  - Net-(Q7-G)
+- - 24
+  - 47
+  - Net-(Q7-G)
+  - Net-(Q7-G)
+- - 7
+  - 18
+  - Net-(Q8-D)
+  - Net-(Q8-D)
+- - 7
+  - 48
+  - Net-(Q8-D)
+  - Net-(Q8-D)
+- - 7
+  - 55
+  - Net-(Q8-D)
+  - Net-(Q8-D)
+- - 25
+  - 35
+  - Net-(Q8-G)
+  - Net-(Q8-G)
+- - 25
+  - 48
+  - Net-(Q8-G)
+  - Net-(Q8-G)
+- - 39
+  - 51
+  - Net-(R27-Pad2)
+  - Net-(R27-Pad2)
+- - 40
+  - 51
+  - Net-(R28-Pad2)
+  - Net-(R28-Pad2)
+- - 49
+  - 59
+  - R3_SCL
+  - R3_SCL
+- - 50
+  - 59
+  - R3_SDA
+  - R3_SDA
+- - 60
+  - 63
+  - RESET
+  - RESET
+- - 60
+  - 64
+  - RESET
+  - RESET
+- - 39
+  - 49
+  - SCL
+  - SCL
+- - 39
+  - 64
+  - SCL
+  - SCL
+- - 40
+  - 50
+  - SDA
+  - SDA
+- - 40
+  - 64
+  - SDA
+  - SDA
+nested:
+  B1:
+  - module: indicator_status
+    label: LED1
+    refs:
+    - LED1
+    note: 12V · Net-(LED1-PadC)
+  - module: analog_resistor
+    label: R1
+    refs:
+    - R1
+    note: Net-(LED1-PadC) · Net-(Q1-D)
+  B2:
+  - module: indicator_status
+    label: LED3
+    refs:
+    - LED3
+    note: 12V · Net-(LED3-PadC)
+  - module: analog_resistor
+    label: R7
+    refs:
+    - R7
+    note: Net-(LED3-PadC) · Net-(Q3-D)
+  B3:
+  - module: indicator_status
+    label: LED5
+    refs:
+    - LED5
+    note: 12V · Net-(LED5-PadC)
+  - module: analog_resistor
+    label: R13
+    refs:
+    - R13
+    note: Net-(LED5-PadC) · Net-(Q5-D)
+  B4:
+  - module: indicator_status
+    label: LED7
+    refs:
+    - LED7
+    note: 12V · Net-(LED7-PadC)
+  - module: analog_resistor
+    label: R19
+    refs:
+    - R19
+    note: Net-(LED7-PadC) · Net-(Q7-D)
+  B5:
+  - module: indicator_status
+    label: LED2
+    refs:
+    - LED2
+    note: 12V · Net-(LED2-PadC)
+  - module: analog_resistor
+    label: R2
+    refs:
+    - R2
+    note: Net-(LED2-PadC) · Net-(Q2-D)
+  B6:
+  - module: indicator_status
+    label: LED4
+    refs:
+    - LED4
+    note: 12V · Net-(LED4-PadC)
+  - module: analog_resistor
+    label: R8
+    refs:
+    - R8
+    note: Net-(LED4-PadC) · Net-(Q4-D)
+  B7:
+  - module: indicator_status
+    label: LED6
+    refs:
+    - LED6
+    note: 12V · Net-(LED6-PadC)
+  - module: analog_resistor
+    label: R14
+    refs:
+    - R14
+    note: Net-(LED6-PadC) · Net-(Q6-D)
+  B8:
+  - module: indicator_status
+    label: LED8
+    refs:
+    - LED8
+    note: 12V · Net-(LED8-PadC)
+  - module: analog_resistor
+    label: R20
+    refs:
+    - R20
+    note: Net-(LED8-PadC) · Net-(Q8-D)
+  B9:
+  - module: indicator_status
+    label: LED10
+    refs:
+    - LED10
+    note: GND · Net-(LED10-PadA)
+  - module: analog_resistor
+    label: R26
+    refs:
+    - R26
+    note: IOREF · Net-(LED10-PadA)
+  B10:
+  - module: indicator_status
+    label: LED9
+    refs:
+    - LED9
+    note: GND · Net-(LED9-PadA)
+  - module: analog_rail_bias
+    label: R25
+    refs:
+    - R25
+    note: 12V · Net-(LED9-PadA)
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 0cf10909cda0
+  pattern_signal: 2N7002

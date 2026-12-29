@@ -1,0 +1,2010 @@
+EESchema Schematic File Version 4
+LIBS:ESP32-Hub-cache
+EELAYER 26 0
+EELAYER END
+$Descr B 17000 11000
+encoding utf-8
+Sheet 1 1
+Title "ESP32-Hub BOARD"
+Date "2019-04-27"
+Rev "2"
+Comp "land-boards.com"
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L ESP32-Hub-rescue:MTG_HOLE-LandBoards MTG?1
+U 1 1 586AD5E2
+P 9000 10000
+F 0 "MTG?1" H 9000 10100 60  0000 C CNN
+F 1 "MTG_HOLE" H 9000 9900 60  0000 C CNN
+F 2 "LandBoards_MountHoles:MTG-6-32" H 9000 10000 60  0000 C CNN
+F 3 "" H 9000 10000 60  0000 C CNN
+	1    9000 10000
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:MTG_HOLE-LandBoards MTG2
+U 1 1 586AD65D
+P 9000 9700
+F 0 "MTG2" H 9000 9800 60  0000 C CNN
+F 1 "MTG_HOLE" H 9000 9600 60  0000 C CNN
+F 2 "LandBoards_MountHoles:MTG-6-32" H 9000 9700 60  0000 C CNN
+F 3 "" H 9000 9700 60  0000 C CNN
+	1    9000 9700
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:MTG_HOLE-LandBoards MTG3
+U 1 1 586AD691
+P 9000 10300
+F 0 "MTG3" H 9000 10400 60  0000 C CNN
+F 1 "MTG_HOLE" H 9000 10200 60  0000 C CNN
+F 2 "LandBoards_MountHoles:MTG-6-32" H 9000 10300 60  0000 C CNN
+F 3 "" H 9000 10300 60  0000 C CNN
+	1    9000 10300
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:MTG_HOLE-LandBoards MTG1
+U 1 1 586AD6D2
+P 9000 9400
+F 0 "MTG1" H 9000 9500 60  0000 C CNN
+F 1 "MTG_HOLE" H 9000 9300 60  0000 C CNN
+F 2 "LandBoards_MountHoles:MTG-6-32" H 9000 9400 60  0000 C CNN
+F 3 "" H 9000 9400 60  0000 C CNN
+	1    9000 9400
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:+5V-power #PWR01
+U 1 1 586AF77F
+P 1800 1100
+F 0 "#PWR01" H 1800 1190 20  0001 C CNN
+F 1 "+5V" H 1800 1190 30  0000 C CNN
+F 2 "" H 1800 1100 60  0000 C CNN
+F 3 "" H 1800 1100 60  0000 C CNN
+	1    1800 1100
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:COUPON-LandBoards TEST1
+U 1 1 59399B7A
+P 11350 10250
+F 0 "TEST1" H 11350 10550 60  0000 C CNN
+F 1 "COUPON" H 11350 10200 60  0000 C CNN
+F 2 "LandBoards_Marking:TEST_BLK-REAR" H 11350 10100 60  0000 C CNN
+F 3 "" H 11350 10250 60  0000 C CNN
+	1    11350 10250
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:GND-power #PWR03
+U 1 1 5C75909D
+P 3450 9450
+F 0 "#PWR03" H 3450 9200 50  0001 C CNN
+F 1 "GND" H 3450 9300 50  0000 C CNN
+F 2 "" H 3450 9450 60  0000 C CNN
+F 3 "" H 3450 9450 60  0000 C CNN
+	1    3450 9450
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:+5V-power #PWR05
+U 1 1 5C7568E3
+P 1250 2100
+F 0 "#PWR05" H 1250 2190 20  0001 C CNN
+F 1 "+5V" H 1250 2190 30  0000 C CNN
+F 2 "" H 1250 2100 60  0000 C CNN
+F 3 "" H 1250 2100 60  0000 C CNN
+	1    1250 2100
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:+3V3-power #PWR08
+U 1 1 5C7574C1
+P 3950 1800
+F 0 "#PWR08" H 3950 1650 50  0001 C CNN
+F 1 "+3V3" H 3950 1940 50  0000 C CNN
+F 2 "" H 3950 1800 50  0001 C CNN
+F 3 "" H 3950 1800 50  0001 C CNN
+	1    3950 1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:+5V-power #PWR010
+U 1 1 5C7581DE
+P 2200 3150
+F 0 "#PWR010" H 2200 3240 20  0001 C CNN
+F 1 "+5V" H 2200 3240 30  0000 C CNN
+F 2 "" H 2200 3150 60  0000 C CNN
+F 3 "" H 2200 3150 60  0000 C CNN
+	1    2200 3150
+	1    0    0    -1  
+$EndComp
+Text Notes 2050 4650 0    60   ~ 0
+FTDI CONNECTOR
+Text Label 2550 2150 0    60   ~ 0
+VO3
+Text Label 2300 1200 0    60   ~ 0
+DCIN
+$Comp
+L ESP32-Hub-rescue:GND-power #PWR012
+U 1 1 5C75CA4F
+P 11150 4600
+F 0 "#PWR012" H 11150 4350 50  0001 C CNN
+F 1 "GND" H 11150 4450 50  0000 C CNN
+F 2 "" H 11150 4600 60  0000 C CNN
+F 3 "" H 11150 4600 60  0000 C CNN
+	1    11150 4600
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:+3V3-power #PWR013
+U 1 1 5C75CD18
+P 11150 2500
+F 0 "#PWR013" H 11150 2350 50  0001 C CNN
+F 1 "+3V3" H 11150 2640 50  0000 C CNN
+F 2 "" H 11150 2500 50  0001 C CNN
+F 3 "" H 11150 2500 50  0001 C CNN
+	1    11150 2500
+	1    0    0    -1  
+$EndComp
+Text Label 10150 2900 0    60   ~ 0
+STM_SDA
+Text Label 10150 2800 0    60   ~ 0
+STM_SCL
+$Comp
+L ESP32-Hub-rescue:+3V3-power #PWR016
+U 1 1 5C760023
+P 9500 2100
+F 0 "#PWR016" H 9500 1950 50  0001 C CNN
+F 1 "+3V3" H 9500 2240 50  0000 C CNN
+F 2 "" H 9500 2100 50  0001 C CNN
+F 3 "" H 9500 2100 50  0001 C CNN
+	1    9500 2100
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:+3V3-power #PWR017
+U 1 1 5C7613A7
+P 10000 3500
+F 0 "#PWR017" H 10000 3350 50  0001 C CNN
+F 1 "+3V3" H 10000 3640 50  0000 C CNN
+F 2 "" H 10000 3500 50  0001 C CNN
+F 3 "" H 10000 3500 50  0001 C CNN
+	1    10000 3500
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:GND-power #PWR018
+U 1 1 5C761E7F
+P 10200 5150
+F 0 "#PWR018" H 10200 4900 50  0001 C CNN
+F 1 "GND" H 10200 5000 50  0000 C CNN
+F 2 "" H 10200 5150 60  0000 C CNN
+F 3 "" H 10200 5150 60  0000 C CNN
+	1    10200 5150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1800 1100 1800 1200
+Wire Wire Line
+	1650 1200 1800 1200
+Wire Wire Line
+	1650 1300 1750 1300
+Wire Wire Line
+	1750 1300 1750 1400
+Wire Wire Line
+	2600 1400 1750 1400
+Connection ~ 1750 1400
+Connection ~ 1750 1300
+Connection ~ 1800 1200
+Wire Wire Line
+	1300 2200 1250 2200
+Wire Wire Line
+	1250 2200 1250 2100
+Wire Wire Line
+	1850 2650 1850 2700
+Wire Wire Line
+	2450 2250 2550 2250
+Wire Wire Line
+	2550 2250 2550 2150
+Wire Wire Line
+	2100 1200 2100 800 
+Wire Wire Line
+	2100 800  2500 800 
+Wire Wire Line
+	2600 1200 2250 1200
+Wire Wire Line
+	2250 1200 2250 900 
+Wire Wire Line
+	2250 900  2500 900 
+Wire Wire Line
+	3950 2250 3950 2100
+Wire Wire Line
+	2200 3500 2050 3500
+Wire Wire Line
+	2050 3500 2050 4300
+Wire Wire Line
+	3850 2150 3850 2250
+Wire Wire Line
+	2200 3700 1800 3700
+Wire Wire Line
+	1800 3700 1800 3350
+Wire Wire Line
+	1900 3350 1900 3400
+Wire Wire Line
+	1900 3400 2200 3400
+Wire Wire Line
+	2200 3400 2200 3150
+Wire Wire Line
+	9300 2900 9700 2900
+Wire Wire Line
+	9300 3000 9900 3000
+Wire Wire Line
+	2200 3800 1450 3800
+Wire Wire Line
+	2200 3900 1450 3900
+Wire Wire Line
+	11150 4500 11150 4600
+Wire Wire Line
+	11150 2500 11150 2600
+Wire Wire Line
+	9300 2800 9500 2800
+Wire Wire Line
+	9500 2600 9500 2800
+Connection ~ 9500 2800
+Wire Wire Line
+	9700 2600 9700 2900
+Connection ~ 9700 2900
+Wire Wire Line
+	9900 2600 9900 3000
+Connection ~ 9900 3000
+Wire Wire Line
+	9500 2100 9500 2200
+Wire Wire Line
+	9500 2200 9700 2200
+Wire Wire Line
+	9900 2200 9900 2300
+Connection ~ 9500 2200
+Wire Wire Line
+	9700 2300 9700 2200
+Connection ~ 9700 2200
+Wire Wire Line
+	10750 4000 10400 4000
+Wire Wire Line
+	10400 3900 10400 4000
+Wire Wire Line
+	10200 4100 10300 4100
+Wire Wire Line
+	10200 4100 10200 3900
+Wire Wire Line
+	10000 4200 10200 4200
+Wire Wire Line
+	10000 4200 10000 3900
+Wire Wire Line
+	10000 3500 10000 3550
+Wire Wire Line
+	10000 3550 10200 3550
+Wire Wire Line
+	10400 3550 10400 3600
+Connection ~ 10000 3550
+Wire Wire Line
+	10200 3600 10200 3550
+Connection ~ 10200 3550
+Connection ~ 10400 4000
+Wire Wire Line
+	10300 4400 10300 4100
+Connection ~ 10300 4100
+Wire Wire Line
+	10200 4400 10200 4200
+Connection ~ 10200 4200
+Wire Wire Line
+	10200 4900 10200 5000
+Wire Wire Line
+	10200 5000 10300 5000
+Wire Wire Line
+	10300 5000 10300 4900
+Connection ~ 10200 5000
+Wire Wire Line
+	10400 5000 10400 4900
+Connection ~ 10300 5000
+Wire Wire Line
+	13650 1600 13800 1600
+Wire Wire Line
+	13650 1600 13650 1800
+Wire Wire Line
+	13800 1800 13800 1600
+Connection ~ 13800 1600
+Wire Wire Line
+	13950 1800 13950 1600
+Wire Wire Line
+	13050 1600 13200 1600
+Wire Wire Line
+	13050 1600 13050 1800
+Wire Wire Line
+	13200 1800 13200 1600
+Connection ~ 13200 1600
+Wire Wire Line
+	13350 1800 13350 1600
+Wire Wire Line
+	12450 1600 12450 1800
+Wire Wire Line
+	12600 1800 12600 1600
+Connection ~ 12600 1600
+Wire Wire Line
+	11850 1600 12000 1600
+Wire Wire Line
+	11850 1600 11850 1800
+Wire Wire Line
+	12000 1800 12000 1600
+Connection ~ 12000 1600
+Wire Wire Line
+	12150 1800 12150 1600
+Wire Wire Line
+	5900 8950 5200 8950
+Wire Wire Line
+	5900 8850 5200 8850
+Wire Wire Line
+	5900 8750 5200 8750
+Wire Wire Line
+	5900 8650 5200 8650
+Wire Wire Line
+	5900 8550 5200 8550
+Wire Wire Line
+	5900 8450 5200 8450
+Wire Wire Line
+	5900 8350 5200 8350
+Wire Wire Line
+	5900 8250 5200 8250
+Wire Wire Line
+	5900 8150 5200 8150
+Wire Wire Line
+	5900 8050 5200 8050
+Wire Wire Line
+	1800 7950 1700 7950
+Wire Wire Line
+	1700 7950 1700 8050
+Wire Wire Line
+	1800 8050 1700 8050
+Connection ~ 1700 8050
+Wire Wire Line
+	1800 8150 1700 8150
+Connection ~ 1700 8150
+Wire Wire Line
+	1800 8250 1700 8250
+Connection ~ 1700 8250
+Wire Wire Line
+	1800 8350 1700 8350
+Connection ~ 1700 8350
+Wire Wire Line
+	1800 8450 1700 8450
+Connection ~ 1700 8450
+Wire Wire Line
+	1800 8550 1700 8550
+Connection ~ 1700 8550
+Wire Wire Line
+	1800 8650 1700 8650
+Connection ~ 1700 8650
+Wire Wire Line
+	1800 8750 1700 8750
+Connection ~ 1700 8750
+Wire Wire Line
+	1800 8850 1700 8850
+Connection ~ 1700 8850
+Wire Wire Line
+	1800 8950 1700 8950
+Connection ~ 1700 8950
+Wire Wire Line
+	1800 9050 1700 9050
+Connection ~ 1700 9050
+Wire Wire Line
+	1800 9150 1700 9150
+Connection ~ 1700 9150
+Wire Wire Line
+	1800 9250 1700 9250
+Connection ~ 1700 9250
+Wire Wire Line
+	2400 7850 2400 7950
+Wire Wire Line
+	2300 7950 2400 7950
+Connection ~ 2400 7950
+Wire Wire Line
+	2300 8050 2400 8050
+Connection ~ 2400 8050
+Wire Wire Line
+	2300 8150 2400 8150
+Connection ~ 2400 8150
+Wire Wire Line
+	2300 8250 2400 8250
+Connection ~ 2400 8250
+Wire Wire Line
+	2300 8350 2400 8350
+Connection ~ 2400 8350
+Wire Wire Line
+	2300 8450 2400 8450
+Connection ~ 2400 8450
+Wire Wire Line
+	2300 8550 2400 8550
+Connection ~ 2400 8550
+Wire Wire Line
+	2300 8650 2400 8650
+Connection ~ 2400 8650
+Wire Wire Line
+	2300 8750 2400 8750
+Connection ~ 2400 8750
+Wire Wire Line
+	2300 8850 2400 8850
+Connection ~ 2400 8850
+Wire Wire Line
+	2300 8950 2400 8950
+Connection ~ 2400 8950
+Wire Wire Line
+	2300 9050 2400 9050
+Connection ~ 2400 9050
+Wire Wire Line
+	2300 9150 2400 9150
+Connection ~ 2400 9150
+Wire Wire Line
+	2300 9250 2400 9250
+$Comp
+L ESP32-Hub-rescue:+3V3-power #PWR021
+U 1 1 5C775566
+P 2400 7850
+F 0 "#PWR021" H 2400 7700 50  0001 C CNN
+F 1 "+3V3" H 2400 7990 50  0000 C CNN
+F 2 "" H 2400 7850 50  0001 C CNN
+F 3 "" H 2400 7850 50  0001 C CNN
+	1    2400 7850
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:GND-power #PWR022
+U 1 1 5C7755CB
+P 1700 9350
+F 0 "#PWR022" H 1700 9100 50  0001 C CNN
+F 1 "GND" H 1700 9200 50  0000 C CNN
+F 2 "" H 1700 9350 60  0000 C CNN
+F 3 "" H 1700 9350 60  0000 C CNN
+	1    1700 9350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6450 8250 6550 8250
+Wire Wire Line
+	6450 8050 6450 8150
+Wire Wire Line
+	6550 8350 6450 8350
+Connection ~ 6450 8350
+Wire Wire Line
+	6550 8450 6450 8450
+Connection ~ 6450 8450
+Wire Wire Line
+	6550 8550 6450 8550
+Connection ~ 6450 8550
+Wire Wire Line
+	6550 8650 6450 8650
+Connection ~ 6450 8650
+Wire Wire Line
+	6550 8750 6450 8750
+Connection ~ 6450 8750
+Wire Wire Line
+	6550 8850 6450 8850
+Connection ~ 6450 8850
+Wire Wire Line
+	6550 8950 6450 8950
+Connection ~ 6450 8950
+Wire Wire Line
+	6550 9050 6450 9050
+Connection ~ 6450 9050
+Wire Wire Line
+	6550 9150 6450 9150
+Connection ~ 6450 9150
+Wire Wire Line
+	6550 9250 6450 9250
+Connection ~ 6450 9250
+Wire Wire Line
+	6550 9350 6450 9350
+Connection ~ 6450 9350
+$Comp
+L ESP32-Hub-rescue:GND-power #PWR023
+U 1 1 5C77586C
+P 6450 9500
+F 0 "#PWR023" H 6450 9250 50  0001 C CNN
+F 1 "GND" H 6450 9350 50  0000 C CNN
+F 2 "" H 6450 9500 60  0000 C CNN
+F 3 "" H 6450 9500 60  0000 C CNN
+	1    6450 9500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7150 7950 7150 8050
+Wire Wire Line
+	7050 8050 7150 8050
+Connection ~ 7150 8050
+Wire Wire Line
+	7050 8150 7150 8150
+Connection ~ 7150 8150
+Wire Wire Line
+	7050 8250 7150 8250
+Connection ~ 7150 8250
+Wire Wire Line
+	7050 8350 7150 8350
+Connection ~ 7150 8350
+Wire Wire Line
+	7050 8450 7150 8450
+Connection ~ 7150 8450
+Wire Wire Line
+	7050 8550 7150 8550
+Connection ~ 7150 8550
+Wire Wire Line
+	7050 8650 7150 8650
+Connection ~ 7150 8650
+Wire Wire Line
+	7050 8750 7150 8750
+Connection ~ 7150 8750
+Wire Wire Line
+	7050 8850 7150 8850
+Connection ~ 7150 8850
+Wire Wire Line
+	7050 8950 7150 8950
+Connection ~ 7150 8950
+Wire Wire Line
+	7050 9050 7150 9050
+Connection ~ 7150 9050
+Wire Wire Line
+	7050 9150 7150 9150
+Connection ~ 7150 9150
+Wire Wire Line
+	7050 9250 7150 9250
+Connection ~ 7150 9250
+Wire Wire Line
+	7050 9350 7150 9350
+$Comp
+L ESP32-Hub-rescue:+3V3-power #PWR024
+U 1 1 5C7758EC
+P 7150 7950
+F 0 "#PWR024" H 7150 7800 50  0001 C CNN
+F 1 "+3V3" H 7150 8090 50  0000 C CNN
+F 2 "" H 7150 7950 50  0001 C CNN
+F 3 "" H 7150 7950 50  0001 C CNN
+	1    7150 7950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6450 8050 6550 8050
+Connection ~ 6450 8250
+Wire Wire Line
+	6550 8150 6450 8150
+Connection ~ 6450 8150
+$Comp
+L ESP32-Hub-rescue:+3V3-power #PWR0102
+U 1 1 5C780552
+P 11500 1300
+F 0 "#PWR0102" H 11500 1150 50  0001 C CNN
+F 1 "+3V3" H 11500 1440 50  0000 C CNN
+F 2 "" H 11500 1300 50  0001 C CNN
+F 3 "" H 11500 1300 50  0001 C CNN
+	1    11500 1300
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:+5V-power #PWR0103
+U 1 1 5C7805B3
+P 13950 1300
+F 0 "#PWR0103" H 13950 1390 20  0001 C CNN
+F 1 "+5V" H 13950 1390 30  0000 C CNN
+F 2 "" H 13950 1300 60  0000 C CNN
+F 3 "" H 13950 1300 60  0000 C CNN
+	1    13950 1300
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	12750 1600 12600 1600
+Wire Wire Line
+	1750 1400 1750 1600
+Wire Wire Line
+	1750 1300 2600 1300
+Wire Wire Line
+	1800 1200 2100 1200
+Wire Wire Line
+	9500 2800 10750 2800
+Wire Wire Line
+	9700 2900 10750 2900
+Wire Wire Line
+	9900 3000 10750 3000
+Wire Wire Line
+	9500 2200 9500 2300
+Wire Wire Line
+	9700 2200 9900 2200
+Wire Wire Line
+	10000 3550 10000 3600
+Wire Wire Line
+	10200 3550 10400 3550
+Wire Wire Line
+	10400 4000 10400 4400
+Wire Wire Line
+	10300 4100 10750 4100
+Wire Wire Line
+	10200 4200 10750 4200
+Wire Wire Line
+	10200 5000 10200 5150
+Wire Wire Line
+	10300 5000 10400 5000
+Wire Wire Line
+	13800 1600 13950 1600
+Wire Wire Line
+	13200 1600 13350 1600
+Wire Wire Line
+	12600 1600 12450 1600
+Wire Wire Line
+	12750 1600 12750 1800
+Wire Wire Line
+	12000 1600 12150 1600
+Wire Wire Line
+	1700 8050 1700 8150
+Wire Wire Line
+	1700 8150 1700 8250
+Wire Wire Line
+	1700 8250 1700 8350
+Wire Wire Line
+	1700 8350 1700 8450
+Wire Wire Line
+	1700 8450 1700 8550
+Wire Wire Line
+	1700 8550 1700 8650
+Wire Wire Line
+	1700 8650 1700 8750
+Wire Wire Line
+	1700 8750 1700 8850
+Wire Wire Line
+	1700 8850 1700 8950
+Wire Wire Line
+	1700 8950 1700 9050
+Wire Wire Line
+	1700 9050 1700 9150
+Wire Wire Line
+	1700 9150 1700 9250
+Wire Wire Line
+	2400 7950 2400 8050
+Wire Wire Line
+	2400 8050 2400 8150
+Wire Wire Line
+	2400 8150 2400 8250
+Wire Wire Line
+	2400 8250 2400 8350
+Wire Wire Line
+	2400 8350 2400 8450
+Wire Wire Line
+	2400 8450 2400 8550
+Wire Wire Line
+	2400 8550 2400 8650
+Wire Wire Line
+	2400 8650 2400 8750
+Wire Wire Line
+	2400 8750 2400 8850
+Wire Wire Line
+	2400 8850 2400 8950
+Wire Wire Line
+	2400 8950 2400 9050
+Wire Wire Line
+	2400 9050 2400 9150
+Wire Wire Line
+	2400 9150 2400 9250
+Wire Wire Line
+	6450 8350 6450 8450
+Wire Wire Line
+	6450 8450 6450 8550
+Wire Wire Line
+	6450 8550 6450 8650
+Wire Wire Line
+	6450 8650 6450 8750
+Wire Wire Line
+	6450 8750 6450 8850
+Wire Wire Line
+	6450 8850 6450 8950
+Wire Wire Line
+	6450 8950 6450 9050
+Wire Wire Line
+	6450 9050 6450 9150
+Wire Wire Line
+	6450 9150 6450 9250
+Wire Wire Line
+	6450 9250 6450 9350
+Wire Wire Line
+	7150 8050 7150 8150
+Wire Wire Line
+	7150 8150 7150 8250
+Wire Wire Line
+	7150 8250 7150 8350
+Wire Wire Line
+	7150 8350 7150 8450
+Wire Wire Line
+	7150 8450 7150 8550
+Wire Wire Line
+	7150 8550 7150 8650
+Wire Wire Line
+	7150 8650 7150 8750
+Wire Wire Line
+	7150 8750 7150 8850
+Wire Wire Line
+	7150 8850 7150 8950
+Wire Wire Line
+	7150 8950 7150 9050
+Wire Wire Line
+	7150 9050 7150 9150
+Wire Wire Line
+	7150 9150 7150 9250
+Wire Wire Line
+	7150 9250 7150 9350
+Wire Wire Line
+	6450 8250 6450 8350
+Wire Wire Line
+	6450 8150 6450 8250
+Wire Wire Line
+	12450 1600 12450 1300
+Connection ~ 12450 1600
+Wire Wire Line
+	13050 1300 13050 1600
+Connection ~ 13050 1600
+Wire Wire Line
+	13650 1300 13650 1600
+Connection ~ 13650 1600
+Wire Wire Line
+	11850 1300 11850 1600
+Connection ~ 11850 1600
+Wire Wire Line
+	11500 1300 11500 1400
+Wire Wire Line
+	11500 1400 11750 1400
+Wire Wire Line
+	13550 1400 13550 1300
+Wire Wire Line
+	12950 1300 12950 1400
+Connection ~ 12950 1400
+Wire Wire Line
+	12950 1400 13550 1400
+Wire Wire Line
+	12350 1300 12350 1400
+Connection ~ 12350 1400
+Wire Wire Line
+	12350 1400 12950 1400
+Wire Wire Line
+	11750 1300 11750 1400
+Connection ~ 11750 1400
+Wire Wire Line
+	11750 1400 12350 1400
+Wire Wire Line
+	11950 1300 11950 1500
+Wire Wire Line
+	11950 1500 12550 1500
+Wire Wire Line
+	13950 1500 13950 1300
+Wire Wire Line
+	13750 1300 13750 1500
+Connection ~ 13750 1500
+Wire Wire Line
+	13750 1500 13950 1500
+Wire Wire Line
+	13150 1300 13150 1500
+Connection ~ 13150 1500
+Wire Wire Line
+	13150 1500 13750 1500
+Wire Wire Line
+	12550 1300 12550 1500
+Connection ~ 12550 1500
+Wire Wire Line
+	12550 1500 13150 1500
+Wire Wire Line
+	11650 2800 11850 2800
+Wire Wire Line
+	11850 2100 11850 2800
+Connection ~ 11850 2800
+Wire Wire Line
+	11850 2800 15200 2800
+Wire Wire Line
+	11650 2900 12000 2900
+Wire Wire Line
+	11650 3000 12150 3000
+Wire Wire Line
+	12000 2100 12000 2900
+Connection ~ 12000 2900
+Wire Wire Line
+	12000 2900 15200 2900
+Wire Wire Line
+	12150 2100 12150 3000
+Connection ~ 12150 3000
+Wire Wire Line
+	12150 3000 15200 3000
+Wire Wire Line
+	11650 3200 12450 3200
+Wire Wire Line
+	14500 3200 14500 3500
+Wire Wire Line
+	14500 3500 15200 3500
+Wire Wire Line
+	11650 3300 12600 3300
+Wire Wire Line
+	14400 3300 14400 3600
+Wire Wire Line
+	14400 3600 15200 3600
+Wire Wire Line
+	11650 3400 12750 3400
+Wire Wire Line
+	14300 3400 14300 3700
+Wire Wire Line
+	14300 3700 15200 3700
+Wire Wire Line
+	11650 3600 13050 3600
+Wire Wire Line
+	13050 3600 13050 4200
+Wire Wire Line
+	13050 4200 15200 4200
+Wire Wire Line
+	11650 3700 13200 3700
+Wire Wire Line
+	13200 3700 13200 4300
+Wire Wire Line
+	13200 4300 15200 4300
+Wire Wire Line
+	11650 3800 13350 3800
+Wire Wire Line
+	13350 3800 13350 4400
+Wire Wire Line
+	13350 4400 15200 4400
+Wire Wire Line
+	11650 4000 12950 4000
+Wire Wire Line
+	12950 4000 12950 4900
+Wire Wire Line
+	12950 4900 13650 4900
+Wire Wire Line
+	11650 4100 12850 4100
+Wire Wire Line
+	12850 4100 12850 5000
+Wire Wire Line
+	12850 5000 13800 5000
+Wire Wire Line
+	11650 4200 12750 4200
+Wire Wire Line
+	12750 4200 12750 5100
+Wire Wire Line
+	12750 5100 13950 5100
+Wire Wire Line
+	15200 3300 14600 3300
+Connection ~ 14600 3300
+Wire Wire Line
+	14600 3300 14600 4000
+Wire Wire Line
+	15200 4000 14600 4000
+Connection ~ 14600 4000
+Wire Wire Line
+	14600 4000 14600 4700
+Wire Wire Line
+	15200 4700 14600 4700
+Connection ~ 14600 4700
+Wire Wire Line
+	14600 4700 14600 5450
+$Comp
+L ESP32-Hub-rescue:GND-power #PWR0104
+U 1 1 5D2BE257
+P 14600 5450
+F 0 "#PWR0104" H 14600 5200 50  0001 C CNN
+F 1 "GND" H 14600 5300 50  0000 C CNN
+F 2 "" H 14600 5450 60  0000 C CNN
+F 3 "" H 14600 5450 60  0000 C CNN
+	1    14600 5450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	15200 4800 14100 4800
+Wire Wire Line
+	14100 4800 14100 1600
+Wire Wire Line
+	14100 1600 13950 1600
+Connection ~ 13950 1600
+Wire Wire Line
+	12450 2100 12450 3200
+Connection ~ 12450 3200
+Wire Wire Line
+	12450 3200 14500 3200
+Wire Wire Line
+	12600 2100 12600 3300
+Connection ~ 12600 3300
+Wire Wire Line
+	12600 3300 14400 3300
+Wire Wire Line
+	12750 2100 12750 3400
+Connection ~ 12750 3400
+Wire Wire Line
+	12750 3400 14300 3400
+Wire Wire Line
+	13050 2100 13050 3600
+Connection ~ 13050 3600
+Wire Wire Line
+	13200 2100 13200 3700
+Connection ~ 13200 3700
+Wire Wire Line
+	13350 2100 13350 3800
+Connection ~ 13350 3800
+Wire Wire Line
+	15200 4100 13500 4100
+Wire Wire Line
+	13500 4100 13500 1600
+Wire Wire Line
+	13500 1600 13350 1600
+Connection ~ 13350 1600
+Wire Wire Line
+	15200 3400 14700 3400
+Wire Wire Line
+	14700 3400 14700 3100
+Wire Wire Line
+	14700 3100 12900 3100
+Wire Wire Line
+	12900 3100 12900 1600
+Wire Wire Line
+	12900 1600 12750 1600
+Connection ~ 12750 1600
+Wire Wire Line
+	15200 2700 12300 2700
+Wire Wire Line
+	12300 2700 12300 1600
+Wire Wire Line
+	12300 1600 12150 1600
+Connection ~ 12150 1600
+Wire Wire Line
+	13650 2100 13650 4900
+Connection ~ 13650 4900
+Wire Wire Line
+	13650 4900 15200 4900
+Wire Wire Line
+	13800 2100 13800 5000
+Connection ~ 13800 5000
+Wire Wire Line
+	13800 5000 15200 5000
+Wire Wire Line
+	13950 2100 13950 5100
+Connection ~ 13950 5100
+Wire Wire Line
+	13950 5100 15200 5100
+Text Label 5350 8050 0    50   ~ 0
+GP13
+Text Label 14750 3000 0    50   ~ 0
+INT0
+Text Label 14750 2800 0    50   ~ 0
+SC0
+Text Label 14750 2900 0    50   ~ 0
+SD0
+Text Label 14750 3700 0    50   ~ 0
+INT1
+Text Label 14750 3500 0    50   ~ 0
+SC1
+Text Label 14750 3600 0    50   ~ 0
+SD1
+Text Label 14750 4400 0    50   ~ 0
+INT2
+Text Label 14750 4200 0    50   ~ 0
+SC2
+Text Label 14750 4300 0    50   ~ 0
+SD2
+Text Label 14750 5100 0    50   ~ 0
+INT3
+Text Label 14750 4900 0    50   ~ 0
+SC3
+Text Label 14750 5000 0    50   ~ 0
+SD3
+Text Label 10600 4000 0    60   ~ 0
+A2
+Text Label 10600 4100 0    60   ~ 0
+A1
+Text Label 10600 4200 0    60   ~ 0
+A0
+Text Label 7500 3400 0    60   ~ 0
+STM_SDA
+Text Label 7500 3300 0    60   ~ 0
+STM_SCL
+Wire Wire Line
+	7400 3400 8250 3400
+Wire Wire Line
+	7400 3500 8250 3500
+$Comp
+L ESP32-Hub-rescue:+3V3-power #PWR0105
+U 1 1 5C9061D2
+P 8150 3250
+F 0 "#PWR0105" H 8150 3100 50  0001 C CNN
+F 1 "+3V3" H 8150 3390 50  0000 C CNN
+F 2 "" H 8150 3250 50  0001 C CNN
+F 3 "" H 8150 3250 50  0001 C CNN
+	1    8150 3250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8250 3600 8150 3600
+Wire Wire Line
+	8150 3600 8150 3250
+Wire Wire Line
+	8250 3700 8150 3700
+Wire Wire Line
+	8150 3700 8150 4050
+$Comp
+L ESP32-Hub-rescue:GND-power #PWR0106
+U 1 1 5C945BF0
+P 8150 4050
+F 0 "#PWR0106" H 8150 3800 50  0001 C CNN
+F 1 "GND" H 8150 3900 50  0000 C CNN
+F 2 "" H 8150 4050 60  0000 C CNN
+F 3 "" H 8150 4050 60  0000 C CNN
+	1    8150 4050
+	1    0    0    -1  
+$EndComp
+Connection ~ 2550 2150
+Wire Wire Line
+	2550 2150 2800 2150
+Wire Wire Line
+	2450 2150 2550 2150
+$Comp
+L ESP32-Hub-rescue:C-Device C3
+U 1 1 5CA2EF30
+P 3250 2400
+F 0 "C3" H 3365 2491 50  0000 L CNN
+F 1 "10uF" H 3365 2400 50  0000 L CNN
+F 2 "Capacitors_SMD:C_1206_HandSoldering" H 3000 2150 30  0000 L CNN
+F 3 "~" H 3250 2400 50  0001 C CNN
+	1    3250 2400
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:C-Device C2
+U 1 1 5CA2F02E
+P 2800 2400
+F 0 "C2" H 2915 2491 50  0000 L CNN
+F 1 "0.1uF" H 2915 2400 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 2550 1950 30  0000 L CNN
+F 3 "~" H 2800 2400 50  0001 C CNN
+	1    2800 2400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2800 2250 2800 2150
+Connection ~ 2800 2150
+Wire Wire Line
+	2800 2150 3250 2150
+Wire Wire Line
+	3250 2250 3250 2150
+Connection ~ 3250 2150
+Wire Wire Line
+	3250 2150 3850 2150
+Wire Wire Line
+	2800 2550 2800 2600
+Wire Wire Line
+	2800 2600 3250 2600
+Wire Wire Line
+	3250 2600 3250 2550
+Connection ~ 2800 2600
+Wire Wire Line
+	2800 2600 2800 2650
+$Comp
+L ESP32-Hub-rescue:C-Device C4
+U 1 1 5CAFBAEC
+P 10750 9100
+F 0 "C4" H 10865 9191 50  0000 L CNN
+F 1 "0.1uF" H 10865 9100 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 10400 8850 30  0000 L CNN
+F 3 "~" H 10750 9100 50  0001 C CNN
+	1    10750 9100
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:C-Device C5
+U 1 1 5CAFC032
+P 11200 9100
+F 0 "C5" H 11315 9191 50  0000 L CNN
+F 1 "0.1uF" H 11315 9100 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 10850 8850 30  0000 L CNN
+F 3 "~" H 11200 9100 50  0001 C CNN
+	1    11200 9100
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:C-Device C6
+U 1 1 5CAFC0BA
+P 11650 9100
+F 0 "C6" H 11765 9191 50  0000 L CNN
+F 1 "0.1uF" H 11765 9100 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0805_HandSoldering" H 11300 8850 30  0000 L CNN
+F 3 "~" H 11650 9100 50  0001 C CNN
+	1    11650 9100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10750 9250 10750 9300
+Wire Wire Line
+	10750 9300 11200 9300
+Wire Wire Line
+	11650 9300 11650 9250
+Wire Wire Line
+	11200 9250 11200 9300
+Connection ~ 11200 9300
+Wire Wire Line
+	11200 9300 11650 9300
+Wire Wire Line
+	10750 9300 10750 9400
+Connection ~ 10750 9300
+$Comp
+L ESP32-Hub-rescue:GND-power #PWR0101
+U 1 1 5CB6817D
+P 10750 9400
+F 0 "#PWR0101" H 10750 9150 50  0001 C CNN
+F 1 "GND" H 10750 9250 50  0000 C CNN
+F 2 "" H 10750 9400 60  0000 C CNN
+F 3 "" H 10750 9400 60  0000 C CNN
+	1    10750 9400
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:+3V3-power #PWR0109
+U 1 1 5CB685C0
+P 10750 8850
+F 0 "#PWR0109" H 10750 8700 50  0001 C CNN
+F 1 "+3V3" H 10750 8990 50  0000 C CNN
+F 2 "" H 10750 8850 50  0001 C CNN
+F 3 "" H 10750 8850 50  0001 C CNN
+	1    10750 8850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10750 8850 10750 8900
+Wire Wire Line
+	10750 8900 11200 8900
+Wire Wire Line
+	11650 8900 11650 8950
+Connection ~ 10750 8900
+Wire Wire Line
+	10750 8900 10750 8950
+Wire Wire Line
+	11200 8950 11200 8900
+Connection ~ 11200 8900
+Wire Wire Line
+	11200 8900 11650 8900
+$Comp
+L ESP32-Hub-rescue:Conn_02x08_Odd_Even-Connector_Generic P1
+U 1 1 5CC29DFE
+P 5300 3900
+F 0 "P1" H 5350 4300 50  0000 C CNN
+F 1 "Conn_02x08_Odd_Even" H 5500 3400 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_2x08_Pitch2.54mm" H 5300 3150 30  0000 C CNN
+F 3 "~" H 5300 3900 50  0001 C CNN
+	1    5300 3900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5100 3600 5000 3600
+Wire Wire Line
+	5000 3600 5000 3700
+Wire Wire Line
+	5600 4300 5700 4300
+Wire Wire Line
+	5700 4300 5700 4200
+$Comp
+L ESP32-Hub-rescue:GND-power #PWR011
+U 1 1 5CC79459
+P 5000 4400
+F 0 "#PWR011" H 5000 4150 50  0001 C CNN
+F 1 "GND" H 5000 4250 50  0000 C CNN
+F 2 "" H 5000 4400 60  0000 C CNN
+F 3 "" H 5000 4400 60  0000 C CNN
+	1    5000 4400
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:+5V-power #PWR014
+U 1 1 5CC79544
+P 5700 3500
+F 0 "#PWR014" H 5700 3590 20  0001 C CNN
+F 1 "+5V" H 5700 3590 30  0000 C CNN
+F 2 "" H 5700 3500 60  0000 C CNN
+F 3 "" H 5700 3500 60  0000 C CNN
+	1    5700 3500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5100 3700 5000 3700
+Connection ~ 5000 3700
+Wire Wire Line
+	5000 3700 5000 3800
+Wire Wire Line
+	5100 3800 5000 3800
+Connection ~ 5000 3800
+Wire Wire Line
+	5000 3800 5000 3900
+Wire Wire Line
+	5100 3900 5000 3900
+Connection ~ 5000 3900
+Wire Wire Line
+	5000 3900 5000 4000
+Wire Wire Line
+	5000 4000 5100 4000
+Connection ~ 5000 4000
+Wire Wire Line
+	5000 4000 5000 4100
+Wire Wire Line
+	5100 4100 5000 4100
+Connection ~ 5000 4100
+Wire Wire Line
+	5000 4100 5000 4200
+Wire Wire Line
+	5100 4200 5000 4200
+Connection ~ 5000 4200
+Wire Wire Line
+	5000 4200 5000 4300
+Wire Wire Line
+	5100 4300 5000 4300
+Connection ~ 5000 4300
+Wire Wire Line
+	5000 4300 5000 4400
+Wire Wire Line
+	5600 4200 5700 4200
+Connection ~ 5700 4200
+Wire Wire Line
+	5700 4200 5700 4100
+Wire Wire Line
+	5600 4100 5700 4100
+Connection ~ 5700 4100
+Wire Wire Line
+	5700 4100 5700 4000
+Wire Wire Line
+	5600 4000 5700 4000
+Connection ~ 5700 4000
+Wire Wire Line
+	5700 4000 5700 3900
+Wire Wire Line
+	5600 3900 5700 3900
+Connection ~ 5700 3900
+Wire Wire Line
+	5700 3900 5700 3800
+Wire Wire Line
+	5600 3800 5700 3800
+Connection ~ 5700 3800
+Wire Wire Line
+	5700 3800 5700 3700
+Wire Wire Line
+	5600 3700 5700 3700
+Connection ~ 5700 3700
+Wire Wire Line
+	5700 3700 5700 3600
+Wire Wire Line
+	5600 3600 5700 3600
+Connection ~ 5700 3600
+Wire Wire Line
+	5700 3600 5700 3500
+$Comp
+L ESP32-Hub-rescue:Conn_02x03_Odd_Even-Connector_Generic P8
+U 1 1 5CF3D6BD
+P 3800 5800
+F 0 "P8" H 3850 6000 50  0000 C CNN
+F 1 "Conn_02x03_Odd_Even" H 3850 5600 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_2x03_Pitch2.54mm" H 3850 5500 30  0000 C CNN
+F 3 "~" H 3800 5800 50  0001 C CNN
+	1    3800 5800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4250 5900 4100 5900
+Wire Wire Line
+	4800 5800 4100 5800
+Wire Wire Line
+	4250 5700 4100 5700
+Wire Wire Line
+	3600 5900 2900 5900
+Wire Wire Line
+	3600 5800 2900 5800
+Wire Wire Line
+	3600 5700 2900 5700
+$Comp
+L ESP32-Hub-rescue:+3V3-power #PWR0112
+U 1 1 5D0973AC
+P 4250 5650
+F 0 "#PWR0112" H 4250 5500 50  0001 C CNN
+F 1 "+3V3" H 4250 5790 50  0000 C CNN
+F 2 "" H 4250 5650 50  0001 C CNN
+F 3 "" H 4250 5650 50  0001 C CNN
+	1    4250 5650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4250 5650 4250 5700
+Wire Wire Line
+	4250 5900 4250 6200
+$Comp
+L ESP32-Hub-rescue:GND-power #PWR0113
+U 1 1 5D15EB5E
+P 4250 6200
+F 0 "#PWR0113" H 4250 5950 50  0001 C CNN
+F 1 "GND" H 4250 6050 50  0000 C CNN
+F 2 "" H 4250 6200 60  0000 C CNN
+F 3 "" H 4250 6200 60  0000 C CNN
+	1    4250 6200
+	1    0    0    -1  
+$EndComp
+Text Notes 3450 6300 0    100  ~ 20
+SPI BUS
+$Comp
+L ESP32-Hub-rescue:ESP32-ESP32 U1
+U 1 1 5C875761
+P 4350 8550
+F 0 "U1" H 4350 9500 50  0000 C CNN
+F 1 "ESP32" H 4350 7600 50  0000 C CNN
+F 2 "LandBoards_BoardOutlines:ESP32_EXP" H 4350 8550 50  0001 C CNN
+F 3 "DOCUMENTATION" H 4350 8550 50  0001 C CNN
+	1    4350 8550
+	-1   0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:GND-power #PWR0108
+U 1 1 5C875A68
+P 2800 2650
+F 0 "#PWR0108" H 2800 2400 50  0001 C CNN
+F 1 "GND" H 2805 2477 50  0000 C CNN
+F 2 "" H 2800 2650 50  0001 C CNN
+F 3 "" H 2800 2650 50  0001 C CNN
+	1    2800 2650
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:GND-power #PWR0114
+U 1 1 5C876006
+P 1750 1600
+F 0 "#PWR0114" H 1750 1350 50  0001 C CNN
+F 1 "GND" H 1755 1427 50  0000 C CNN
+F 2 "" H 1750 1600 50  0001 C CNN
+F 3 "" H 1750 1600 50  0001 C CNN
+	1    1750 1600
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R3
+U 1 1 5C87652B
+P 9900 2450
+F 0 "R3" H 9900 2600 50  0000 L CNN
+F 1 "2.2K" V 9900 2350 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 9830 2450 50  0001 C CNN
+F 3 "~" H 9900 2450 50  0001 C CNN
+	1    9900 2450
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R2
+U 1 1 5C87661F
+P 9700 2450
+F 0 "R2" H 9700 2600 50  0000 L CNN
+F 1 "2.2K" V 9700 2350 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 9630 2450 50  0001 C CNN
+F 3 "~" H 9700 2450 50  0001 C CNN
+	1    9700 2450
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R1
+U 1 1 5C8766BF
+P 9500 2450
+F 0 "R1" H 9500 2600 50  0000 L CNN
+F 1 "10K" V 9500 2350 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 9430 2450 50  0001 C CNN
+F 3 "~" H 9500 2450 50  0001 C CNN
+	1    9500 2450
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R7
+U 1 1 5C8A8DDE
+P 11850 1950
+F 0 "R7" V 11800 2050 50  0000 L CNN
+F 1 "2.2K" V 11850 1850 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 11780 1950 50  0001 C CNN
+F 3 "~" H 11850 1950 50  0001 C CNN
+	1    11850 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R8
+U 1 1 5C8A94C4
+P 12000 1950
+F 0 "R8" V 11950 2050 50  0000 L CNN
+F 1 "2.2K" V 12000 1850 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 11930 1950 50  0001 C CNN
+F 3 "~" H 12000 1950 50  0001 C CNN
+	1    12000 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R9
+U 1 1 5C8A9536
+P 12150 1950
+F 0 "R9" V 12100 2050 50  0000 L CNN
+F 1 "10K" V 12150 1850 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 12080 1950 50  0001 C CNN
+F 3 "~" H 12150 1950 50  0001 C CNN
+	1    12150 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R10
+U 1 1 5C8A95AA
+P 12450 1950
+F 0 "R10" V 12400 2050 50  0000 L CNN
+F 1 "2.2K" V 12450 1850 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 12380 1950 50  0001 C CNN
+F 3 "~" H 12450 1950 50  0001 C CNN
+	1    12450 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R11
+U 1 1 5C8A962A
+P 12600 1950
+F 0 "R11" V 12550 2050 50  0000 L CNN
+F 1 "2.2K" V 12600 1850 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 12530 1950 50  0001 C CNN
+F 3 "~" H 12600 1950 50  0001 C CNN
+	1    12600 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R12
+U 1 1 5C8A96AA
+P 12750 1950
+F 0 "R12" V 12700 2050 50  0000 L CNN
+F 1 "10K" V 12750 1850 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 12680 1950 50  0001 C CNN
+F 3 "~" H 12750 1950 50  0001 C CNN
+	1    12750 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R13
+U 1 1 5C8A9728
+P 13050 1950
+F 0 "R13" V 13000 2050 50  0000 L CNN
+F 1 "2.2K" V 13050 1850 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 12980 1950 50  0001 C CNN
+F 3 "~" H 13050 1950 50  0001 C CNN
+	1    13050 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R14
+U 1 1 5C8A97AA
+P 13200 1950
+F 0 "R14" V 13150 2050 50  0000 L CNN
+F 1 "2.2K" V 13200 1850 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 13130 1950 50  0001 C CNN
+F 3 "~" H 13200 1950 50  0001 C CNN
+	1    13200 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R15
+U 1 1 5C8A982C
+P 13350 1950
+F 0 "R15" V 13300 2050 50  0000 L CNN
+F 1 "10K" V 13350 1850 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 13280 1950 50  0001 C CNN
+F 3 "~" H 13350 1950 50  0001 C CNN
+	1    13350 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R16
+U 1 1 5C8A98B4
+P 13650 1950
+F 0 "R16" V 13600 2050 50  0000 L CNN
+F 1 "2.2K" V 13650 1850 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 13580 1950 50  0001 C CNN
+F 3 "~" H 13650 1950 50  0001 C CNN
+	1    13650 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R17
+U 1 1 5C8A993C
+P 13800 1950
+F 0 "R17" V 13750 2050 50  0000 L CNN
+F 1 "2.2K" V 13800 1850 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 13730 1950 50  0001 C CNN
+F 3 "~" H 13800 1950 50  0001 C CNN
+	1    13800 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R18
+U 1 1 5C8A99C4
+P 13950 1950
+F 0 "R18" V 13900 2050 50  0000 L CNN
+F 1 "10K" V 13950 1850 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 13880 1950 50  0001 C CNN
+F 3 "~" H 13950 1950 50  0001 C CNN
+	1    13950 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:Conn_01x03-Connector_Generic J8
+U 1 1 5CD8EC90
+P 13650 1100
+F 0 "J8" V 13616 912 50  0000 R CNN
+F 1 "Conn_01x03" V 13525 912 50  0000 R CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm" V 13750 1100 50  0000 C CNN
+F 3 "~" H 13650 1100 50  0001 C CNN
+	1    13650 1100
+	0    -1   -1   0   
+$EndComp
+$Comp
+L ESP32-Hub-rescue:Conn_01x03-Connector_Generic J6
+U 1 1 5CD8EE18
+P 13050 1100
+F 0 "J6" V 13016 912 50  0000 R CNN
+F 1 "Conn_01x03" V 12925 912 50  0000 R CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm" V 13150 1100 50  0000 C CNN
+F 3 "~" H 13050 1100 50  0001 C CNN
+	1    13050 1100
+	0    -1   -1   0   
+$EndComp
+$Comp
+L ESP32-Hub-rescue:Conn_01x03-Connector_Generic J5
+U 1 1 5CD8EEAE
+P 12450 1100
+F 0 "J5" V 12416 912 50  0000 R CNN
+F 1 "Conn_01x03" V 12325 912 50  0000 R CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm" V 12550 1100 50  0000 C CNN
+F 3 "~" H 12450 1100 50  0001 C CNN
+	1    12450 1100
+	0    -1   -1   0   
+$EndComp
+$Comp
+L ESP32-Hub-rescue:Conn_01x03-Connector_Generic J4
+U 1 1 5CD8EF4E
+P 11850 1100
+F 0 "J4" V 11816 912 50  0000 R CNN
+F 1 "Conn_01x03" V 11725 912 50  0000 R CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm" V 11950 1100 50  0000 C CNN
+F 3 "~" H 11850 1100 50  0001 C CNN
+	1    11850 1100
+	0    -1   -1   0   
+$EndComp
+$Comp
+L ESP32-Hub-rescue:Conn_01x05-Connector_Generic J9
+U 1 1 5CD8F618
+P 15400 2800
+F 0 "J9" H 15480 2842 50  0000 L CNN
+F 1 "Conn_01x05" H 15480 2751 50  0000 L CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm" H 15400 2500 50  0000 C CNN
+F 3 "~" H 15400 2800 50  0001 C CNN
+	1    15400 2800
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:Conn_01x05-Connector_Generic J10
+U 1 1 5CD8F6E0
+P 15400 3500
+F 0 "J10" H 15480 3542 50  0000 L CNN
+F 1 "Conn_01x05" H 15480 3451 50  0000 L CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm" H 15400 3200 50  0000 C CNN
+F 3 "~" H 15400 3500 50  0001 C CNN
+	1    15400 3500
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:Conn_01x05-Connector_Generic J11
+U 1 1 5CD8F78C
+P 15400 4900
+F 0 "J11" H 15480 4942 50  0000 L CNN
+F 1 "Conn_01x05" H 15480 4851 50  0000 L CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm" H 15400 4550 50  0000 C CNN
+F 3 "~" H 15400 4900 50  0001 C CNN
+	1    15400 4900
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:Conn_01x05-Connector_Generic J12
+U 1 1 5CD8F828
+P 15400 4200
+F 0 "J12" H 15480 4242 50  0000 L CNN
+F 1 "Conn_01x05" H 15480 4151 50  0000 L CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm" H 15350 3900 50  0000 C CNN
+F 3 "~" H 15400 4200 50  0001 C CNN
+	1    15400 4200
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:Conn_02x03_Odd_Even-Connector_Generic J3
+U 1 1 5CDC1E38
+P 10300 4600
+F 0 "J3" V 10304 4780 50  0000 L CNN
+F 1 "Conn_02x03_Odd_Even" V 10395 4780 50  0000 L CNN
+F 2 "Pin_Headers:Pin_Header_Straight_2x03_Pitch2.54mm" H 10300 4600 50  0001 C CNN
+F 3 "~" H 10300 4600 50  0001 C CNN
+	1    10300 4600
+	0    1    1    0   
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R4
+U 1 1 5CDC21F5
+P 10000 3750
+F 0 "R4" H 10000 3900 50  0000 L CNN
+F 1 "10K" V 10000 3650 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 9930 3750 50  0001 C CNN
+F 3 "~" H 10000 3750 50  0001 C CNN
+	1    10000 3750
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R5
+U 1 1 5CDC2629
+P 10200 3750
+F 0 "R5" H 10200 3900 50  0000 L CNN
+F 1 "10K" V 10200 3650 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 10130 3750 50  0001 C CNN
+F 3 "~" H 10200 3750 50  0001 C CNN
+	1    10200 3750
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:R-Device R6
+U 1 1 5CDC26AF
+P 10400 3750
+F 0 "R6" H 10400 3900 50  0000 L CNN
+F 1 "10K" V 10400 3650 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 10330 3750 50  0001 C CNN
+F 3 "~" H 10400 3750 50  0001 C CNN
+	1    10400 3750
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:TCA9544A-Interface_Expansion U3
+U 1 1 5CDF4B18
+P 11150 3500
+F 0 "U3" H 11350 4300 50  0000 C CNN
+F 1 "TCA9544A" H 11400 2600 50  0000 C CNN
+F 2 "Housings_SSOP:TSSOP-20_4.4x6.5mm_Pitch0.65mm" H 11800 2550 30  0000 C CNN
+F 3 "http://www.ti.com/lit/ds/symlink/tca9544a.pdf" H 11200 3750 50  0001 C CNN
+	1    11150 3500
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:GND-power #PWR0115
+U 1 1 5C876212
+P 2050 4300
+F 0 "#PWR0115" H 2050 4050 50  0001 C CNN
+F 1 "GND" H 2055 4127 50  0000 C CNN
+F 2 "" H 2050 4300 50  0001 C CNN
+F 3 "" H 2050 4300 50  0001 C CNN
+	1    2050 4300
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:Conn_01x02-Connector_Generic J15
+U 1 1 5C905C47
+P 1450 1200
+F 0 "J15" H 1370 1477 50  0000 C CNN
+F 1 "Conn_01x02" H 1370 1386 50  0000 C CNN
+F 2 "LandBoards_Conns:TB2-5MM" H 1370 1310 30  0000 C CNN
+F 3 "~" H 1450 1200 50  0001 C CNN
+	1    1450 1200
+	-1   0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:Conn_01x02-Connector_Generic H2
+U 1 1 5C905FC2
+P 2700 800
+F 0 "H2" H 2779 822 50  0000 L CNN
+F 1 "Conn_01x02" H 2779 731 50  0000 L CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm" H 2779 655 30  0000 L CNN
+F 3 "~" H 2700 800 50  0001 C CNN
+	1    2700 800 
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:DCJ0202-LandBoards_Conns J1
+U 1 1 5C9064A0
+P 2900 1300
+F 0 "J1" H 2743 1403 50  0000 R CNN
+F 1 "DCJ0202" H 2743 1312 50  0000 R CNN
+F 2 "LandBoards_Conns:DCJ-NEW" H 2950 1100 30  0000 R CNN
+F 3 "" H 2900 1300 60  0000 C CNN
+	1    2900 1300
+	-1   0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:AP1117-LandBoards_Semis U2
+U 1 1 5C906844
+P 1950 2150
+F 0 "U2" H 1875 2497 60  0000 C CNN
+F 1 "AP1117" H 1875 2391 60  0000 C CNN
+F 2 "LandBoards_SMD_Packages:SOT223" H 1875 2308 30  0000 C CNN
+F 3 "" H 1950 2150 60  0000 C CNN
+	1    1950 2150
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:GND-power #PWR0116
+U 1 1 5C906B9A
+P 1850 2700
+F 0 "#PWR0116" H 1850 2450 50  0001 C CNN
+F 1 "GND" H 1855 2527 50  0000 C CNN
+F 2 "" H 1850 2700 50  0001 C CNN
+F 3 "" H 1850 2700 50  0001 C CNN
+	1    1850 2700
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:Conn_01x02-Connector_Generic H1
+U 1 1 5C906D65
+P 3850 2450
+F 0 "H1" V 3678 2262 50  0000 R CNN
+F 1 "Conn_01x02" V 3769 2262 50  0000 R CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm" V 3950 2650 30  0000 R CNN
+F 3 "~" H 3850 2450 50  0001 C CNN
+	1    3850 2450
+	0    -1   1    0   
+$EndComp
+$Comp
+L ESP32-Hub-rescue:+5V-power #PWR0107
+U 1 1 5CA6E73D
+P 5850 7250
+F 0 "#PWR0107" H 5850 7340 20  0001 C CNN
+F 1 "+5V" H 5850 7340 30  0000 C CNN
+F 2 "" H 5850 7250 60  0000 C CNN
+F 3 "" H 5850 7250 60  0000 C CNN
+	1    5850 7250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3500 7950 3450 7950
+Wire Wire Line
+	3450 7950 3450 9450
+$Comp
+L ESP32-Hub-rescue:GND-power #PWR0110
+U 1 1 5CB5EDF0
+P 5250 9450
+F 0 "#PWR0110" H 5250 9200 50  0001 C CNN
+F 1 "GND" H 5250 9300 50  0000 C CNN
+F 2 "" H 5250 9450 60  0000 C CNN
+F 3 "" H 5250 9450 60  0000 C CNN
+	1    5250 9450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5250 9450 5250 7950
+Wire Wire Line
+	5250 7950 5200 7950
+Text Label 5350 8150 0    50   ~ 0
+GP12
+Text Label 5350 8250 0    50   ~ 0
+GP14
+Text Label 5350 8350 0    50   ~ 0
+GP27
+Text Label 5350 8450 0    50   ~ 0
+GP26
+Text Label 5350 8550 0    50   ~ 0
+GP25
+Text Label 5350 8650 0    50   ~ 0
+GP33
+Text Label 5350 8750 0    50   ~ 0
+GP32
+Text Label 5350 8850 0    50   ~ 0
+GP35
+Text Label 5350 8950 0    50   ~ 0
+GP34
+Text Label 3000 8050 0    50   ~ 0
+GP15
+Text Label 3000 8150 0    50   ~ 0
+GP2
+Text Label 3000 8250 0    50   ~ 0
+GP4
+Text Label 3000 8350 0    50   ~ 0
+RX1
+Text Label 3000 8450 0    50   ~ 0
+TX2
+Text Label 3000 8550 0    50   ~ 0
+GP5
+Text Label 3000 8650 0    50   ~ 0
+GP18
+Text Label 3000 8750 0    50   ~ 0
+GP19
+Text Label 3000 8950 0    50   ~ 0
+RX0
+Text Label 3000 9050 0    50   ~ 0
+TX0
+Text Label 3000 9250 0    50   ~ 0
+GP23
+$Comp
+L ESP32-Hub-rescue:Conn_01x14-Connector_Generic P12
+U 1 1 5CED420B
+P 2650 8550
+F 0 "P12" H 2650 9250 50  0000 C CNN
+F 1 "Conn_01x14" H 2650 7750 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x14_Pitch2.54mm" H 2650 7450 50  0000 C CNN
+F 3 "~" H 2650 8550 50  0001 C CNN
+	1    2650 8550
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	1700 9250 1700 9350
+$Comp
+L ESP32-Hub-rescue:Conn_01x14-Connector_Generic P13
+U 1 1 5CF2F06C
+P 6100 8550
+F 0 "P13" H 6100 9250 50  0000 C CNN
+F 1 "Conn_01x14" H 6100 7750 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x14_Pitch2.54mm" H 6050 7350 50  0000 C CNN
+F 3 "~" H 6100 8550 50  0001 C CNN
+	1    6100 8550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6450 9350 6450 9500
+Text Label 1600 3800 0    50   ~ 0
+RX0
+Text Label 1600 3900 0    50   ~ 0
+TX0
+$Comp
+L ESP32-Hub-rescue:FTDI-LandBoards_Cards J2
+U 1 1 5CF868F5
+P 2700 4100
+F 0 "J2" H 2750 4850 60  0000 R CNN
+F 1 "FTDI" H 2800 4050 60  0000 R CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x06_Pitch2.54mm" H 3150 3950 30  0000 R CNN
+F 3 "" H 2700 4100 60  0000 C CNN
+	1    2700 4100
+	-1   0    0    -1  
+$EndComp
+Text Label 3000 8850 0    50   ~ 0
+STM_SDA
+Text Label 3000 9150 0    50   ~ 0
+STM_SCL
+$Comp
+L ESP32-Hub-rescue:Conn_02x14_Odd_Even-Connector_Generic P11
+U 1 1 5D161087
+P 2000 8550
+F 0 "P11" H 2050 9367 50  0000 C CNN
+F 1 "Conn_02x14_Odd_Even" H 2050 9276 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_2x14_Pitch2.54mm" H 2000 8550 50  0001 C CNN
+F 3 "~" H 2000 8550 50  0001 C CNN
+	1    2000 8550
+	1    0    0    -1  
+$EndComp
+$Comp
+L ESP32-Hub-rescue:Conn_02x14_Odd_Even-Connector_Generic P2
+U 1 1 5D161570
+P 6750 8650
+F 0 "P2" H 6800 9467 50  0000 C CNN
+F 1 "Conn_02x14_Odd_Even" H 6800 9376 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_2x14_Pitch2.54mm" H 6750 8650 50  0001 C CNN
+F 3 "~" H 6750 8650 50  0001 C CNN
+	1    6750 8650
+	1    0    0    -1  
+$EndComp
+Text Label 7500 3500 0    60   ~ 0
+GP23
+Wire Wire Line
+	7400 3300 8250 3300
+$Comp
+L ESP32-Hub-rescue:Conn_01x05-Connector_Generic J7
+U 1 1 5D18C087
+P 8450 3500
+F 0 "J7" H 8400 3800 50  0000 L CNN
+F 1 "Conn_01x05" H 8400 3200 50  0000 L CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm" H 8450 3100 30  0000 C CNN
+F 3 "~" H 8450 3500 50  0001 C CNN
+	1    8450 3500
+	1    0    0    -1  
+$EndComp
+Text Label 10150 3000 0    60   ~ 0
+GP23
+Wire Wire Line
+	5200 9050 5900 9050
+Wire Wire Line
+	5200 9150 5900 9150
+Wire Wire Line
+	5900 9250 5200 9250
+Wire Wire Line
+	5200 7850 5750 7850
+Wire Wire Line
+	3050 7850 3050 7950
+Wire Wire Line
+	3050 7950 2850 7950
+Wire Wire Line
+	5750 7850 5750 7950
+Wire Wire Line
+	5750 7950 5900 7950
+Text Label 5350 9050 0    50   ~ 0
+VN
+Text Label 5350 9150 0    50   ~ 0
+VP
+Text Label 5350 9250 0    50   ~ 0
+EN
+Wire Wire Line
+	2850 8050 3500 8050
+Wire Wire Line
+	2850 8150 3500 8150
+Wire Wire Line
+	2850 8250 3500 8250
+Wire Wire Line
+	2850 8350 3500 8350
+Wire Wire Line
+	2850 8450 3500 8450
+Wire Wire Line
+	2850 8550 3500 8550
+Wire Wire Line
+	2850 8650 3500 8650
+Wire Wire Line
+	2850 8750 3500 8750
+Wire Wire Line
+	2850 8850 3500 8850
+Wire Wire Line
+	2850 8950 3500 8950
+Wire Wire Line
+	2850 9050 3500 9050
+Wire Wire Line
+	2850 9150 3500 9150
+Wire Wire Line
+	2850 9250 3500 9250
+Text Label 3100 5700 0    50   ~ 0
+GP19
+Text Label 3100 5800 0    50   ~ 0
+GP18
+Text Label 4400 5800 0    50   ~ 0
+GP23
+$Comp
+L ESP32-Hub-rescue:Conn_01x02-Connector_Generic H7
+U 1 1 5C96D214
+P 5500 7350
+F 0 "H7" H 5550 7450 50  0000 R CNN
+F 1 "Conn_01x02" H 5700 7150 50  0000 R CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm" H 5950 7100 30  0000 R CNN
+F 3 "~" H 5500 7350 50  0001 C CNN
+	1    5500 7350
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	5750 7450 5750 7850
+Wire Wire Line
+	5700 7450 5750 7450
+Wire Wire Line
+	5850 7350 5850 7250
+Wire Wire Line
+	5700 7350 5850 7350
+Connection ~ 5750 7850
+Wire Wire Line
+	3050 7850 3500 7850
+Wire Wire Line
+	14600 2600 15200 2600
+Wire Wire Line
+	14600 2600 14600 3300
+$Comp
+L Device:Polyfuse_Small F1
+U 1 1 5D5AF7EE
+P 3950 2000
+F 0 "F1" H 4018 2046 50  0000 L CNN
+F 1 "Polyfuse_Small" H 4018 1955 50  0000 L CNN
+F 2 "" H 4000 1800 50  0001 L CNN
+F 3 "~" H 3950 2000 50  0001 C CNN
+	1    3950 2000
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3950 1800 3950 1900
+$Comp
+L ESP32-Hub-rescue:Conn_01x02-Connector_Generic J16
+U 1 1 5D606844
+P 1900 3150
+F 0 "J16" V 2100 3150 50  0000 C CNN
+F 1 "Conn_01x02" V 2050 3100 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm" V 2000 3100 30  0000 C CNN
+F 3 "~" H 1900 3150 50  0001 C CNN
+	1    1900 3150
+	0    1    -1   0   
+$EndComp
+$EndSCHEMATC

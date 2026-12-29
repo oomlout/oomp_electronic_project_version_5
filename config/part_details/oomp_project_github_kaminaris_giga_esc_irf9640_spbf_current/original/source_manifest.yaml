@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/kaminaris/GigaESC.git
+upstream_commit: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_ref: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_design: PowerSwitchBoard/IRF9640SPBF/IRF9640SPBF
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerSwitchBoard/IRF9640SPBF/IRF9640SPBF.kicad_pcb
+  sha256: aec1b872f0b779aef3f1b3240d57147b7d386844e7d5451f5d14907b8855c7a8
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerSwitchBoard/IRF9640SPBF/IRF9640SPBF.kicad_sch
+  sha256: 61e4819761a96a4b39511edf2562a439e70720468ba000d5c1739904aba8dbc2
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerSwitchBoard/IRF9640SPBF/IRF9640SPBF.kicad_pro
+  sha256: cb7da455b30e513a6eb6619bb117ffc2f5f09043157264888c807b1c1307a695
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/PowerSwitchBoard/IRF9640SPBF/fp-lib-table
+  sha256: 6dcf1a0d2547322cfcd1d57e413925de8d93d916eb6fc7074c64d1305d6f3a58
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LICENSE.txt
+  sha256: 1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/README.md
+  sha256: 6e6f3305022640a2003b3cad1378af89cb28a831b20954e8bbec4f44e8226983
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PowerSwitchBoard/IRF9640SPBF/fp-lib-table
+  footprints: 12
+  symbols: 25
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

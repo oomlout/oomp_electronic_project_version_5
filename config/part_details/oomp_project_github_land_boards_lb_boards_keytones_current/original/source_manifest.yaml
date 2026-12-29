@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: Projects/Ketones/KEYTONES
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Projects/Ketones/KEYTONES.kicad_pcb
+  sha256: af488c677d35e842567acfa7507e5a9e27416365e4e63b40fe06baa6f5c882c1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Projects/Ketones/KEYTONES.sch
+  sha256: 61b43253dab5ecda34f63be8950b81f48a4364d9900e7e0be9fd5d23b9da4c74
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Projects/Ketones/KEYTONES.pro
+  sha256: ec69a07d74facbb25d33927704bca145a2a61747f19723d98525c8f2d29277b7
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Projects/Ketones/KEYTONES-cache.lib
+  sha256: 70b1ed1fa3ccb1e646a11fb730609e63324d745cc7405f4fb2280b51b456f0fb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

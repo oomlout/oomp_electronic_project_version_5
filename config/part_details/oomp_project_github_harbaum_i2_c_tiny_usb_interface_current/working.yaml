@@ -1,0 +1,283 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: harbaum
+taxonomy_5: i2_c_tiny_usb
+project_github_user: harbaum
+project_github_repository: I2C-Tiny-USB
+project_github_url: https://github.com/harbaum/I2C-Tiny-USB
+project_git_url: https://github.com/harbaum/I2C-Tiny-USB.git
+project_git_ref: afd66080d3ae3756b798a41f32ebf64625e693f3
+project_sparse_checkout: true
+project_version: current
+project_file_folder: pcb/kicad
+project_file_basename: interface
+project_file_path: pcb/kicad/interface
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: interface
+taxonomy_7: current
+project_board: interface
+project_board_name: interface
+project_board_url: https://github.com/harbaum/I2C-Tiny-USB/blob/afd66080d3ae3756b798a41f32ebf64625e693f3/pcb/kicad/interface.kicad_pcb
+project_legacy_kicad_sources:
+- pcb/kicad/interface.pro
+- pcb/kicad/interface.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 11826d8f43ba
+  batch: 154
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: afd66080d3ae3756b798a41f32ebf64625e693f3
+  files:
+    working.kicad_pcb: 0f17741b40eb3860c6e128c2ef026b04033b5b27c0748274554190f14462e919
+    working.sch: 9296324ae56ff7567a8f48685134926f66050bee48a12dd54cf3e38734c129ff
+  restriction_flags: []
+  notices: 1
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7706474bbc6c071a48273b70aedb65284f3dcfb2895ff3d684c58d484446e80c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5614f37783cf1d07be0ba58708b7cae34d8ed8b3e194c3e6dd5c4b4264ed233d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 22pF
+    footprint: Capacitors_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 22pF
+    footprint: Capacitors_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 10µF
+    footprint: Capacitors_THT:CP_Radial_D5.0mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: 3.6V
+    footprint: Diodes_THT:D_DO-35_SOD27_P10.16mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: 3.6V
+    footprint: Diodes_THT:D_DO-35_SOD27_P10.16mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: USB_B
+    footprint: Connectors:USB_B
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: Conn_01x04
+    footprint: Pin_Headers:Pin_Header_Straight_1x04_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: 12MHz
+    footprint: Crystals:Crystal_HC49-4H_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 68Ω
+    footprint: Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_68_ohm
+    candidate: null
+  - reference: R3
+    value: 68Ω
+    footprint: Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_68_ohm
+    candidate: null
+  - reference: R4
+    value: 10kΩ
+    footprint: Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_10000_ohm
+    candidate: null
+  - reference: R5
+    value: 10kΩ
+    footprint: Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_10000_ohm
+    candidate: null
+  - reference: U1
+    value: ATTINY45-20PU
+    footprint: Housings_DIP:DIP-8_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 2.2kΩ
+    footprint: Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_2200_ohm
+    candidate: null
+  - reference: C3
+    value: 100nF
+    footprint: Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 50.8
+  height: 35.56
+  thickness: 1.6
+  origin:
+  - 149.86
+  - 66.04
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 35.56
+  - - - 50.8
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 50.8
+      - 35.56
+    - - 0.0
+      - 35.56
+  - - - 50.8
+      - 35.56
+    - - 50.8
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.78
+    y: 19.05
+  - reference: J1
+    pin: '2'
+    name: Net-(D1-Pad1)
+    net: Net-(D1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 16.51
+  - reference: J1
+    pin: '3'
+    name: Net-(D2-Pad1)
+    net: Net-(D2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 15.78
+    y: 16.51
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.78
+    y: 19.05
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.08
+    y: 23.78
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.08
+    y: 11.78
+  - reference: JP1
+    pin: '1'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 48.26
+    y: 21.59
+  - reference: JP1
+    pin: '2'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 48.26
+    y: 19.05
+  - reference: JP1
+    pin: '3'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 48.26
+    y: 16.51
+  - reference: JP1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 48.26
+    y: 13.97
+# END generated CAD

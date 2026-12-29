@@ -1,0 +1,231 @@
+title: TESTDOG
+family: test_fixture
+pattern:
+- board_pattern
+- test
+- fixture
+note: Proposed from the project description and CAD evidence including GREEN PASS. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - indicator/activity
+  - Indicator
+  - - LED4
+    - R5
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED1
+    - R1
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED3
+    - R3
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - LED2
+    - R2
+  - Series branch, assembly unknown
+- - analog/rail_bias
+  - Rail bias
+  - - R4
+  - 1K 0603
+- - connector/header
+  - Header
+  - - J2
+  - Analog
+- - connector/header
+  - Header
+  - - SL2
+  - Analog
+- - connector/header
+  - Header
+  - - J1
+  - Digital_0_7
+- - connector/header
+  - Header
+  - - SL1
+  - Digital_0_7
+- - connector/header
+  - Header
+  - - J3
+  - Digital_8_13
+- - connector/header
+  - Header
+  - - SL3
+  - Digital_8_13
+- - connector/header
+  - Header
+  - - GND0
+  - M01PTH
+- - connector/header
+  - Header
+  - - IN0
+  - M01PTH
+- - connector/header
+  - Header
+  - - OUT0
+  - M01PTH
+- - connector/header
+  - Header
+  - - VCC0
+  - M01PTH
+- - connector/header
+  - Header
+  - - POWER0
+  - Power
+- - connector/header
+  - Header
+  - - SLP0
+  - Power
+- - input/switch
+  - Switch
+  - - S2
+  - START
+- - programming/reset
+  - Reset
+  - - S1
+  - RESET
+- - test/contact
+  - Contact
+  - - TP1
+  - M01PTH
+- - unresolved/device
+  - Device
+  - - PIEZO0
+  - BUZZERSMD12X12
+edges:
+- - 5
+  - 6
+  - 6 nets
+  - A0
+  - A1
+  - A2
+  - A3
+  - A4
+  - A5
+- - 9
+  - 10
+  - 9 nets
+  - AREF
+  - D10
+  - D11_MOSI
+  - D12_MISO
+  - D13_SCK
+  - D8
+  - D9
+  - SCL
+  - SDA
+- - 7
+  - 8
+  - 5 nets
+  - D0_RX
+  - D1_TX
+  - D5
+  - D6
+  - D7
+- - 1
+  - 7
+  - D2
+  - D2
+- - 1
+  - 8
+  - D2
+  - D2
+- - 3
+  - 7
+  - D3
+  - D3
+- - 3
+  - 8
+  - D3
+  - D3
+- - 2
+  - 7
+  - D4
+  - D4
+- - 2
+  - 8
+  - D4
+  - D4
+- - 9
+  - 17
+  - D8
+  - D8
+- - 9
+  - 20
+  - D9
+  - D9
+- - 0
+  - 15
+  - IOREF
+  - IOREF
+- - 0
+  - 16
+  - IOREF
+  - IOREF
+- - 15
+  - 16
+  - 2 nets
+  - NC
+  - RESET
+- - 4
+  - 17
+  - Net-(R4-Pad2)
+  - Net-(R4-Pad2)
+- - 15
+  - 18
+  - RESET
+  - RESET
+nested:
+  B1:
+  - module: indicator_status
+    label: LED4
+    refs:
+    - LED4
+    note: IOREF · Net-(LED4-PadC)
+  - module: analog_rail_bias
+    label: R5
+    refs:
+    - R5
+    note: GND · Net-(LED4-PadC)
+  B2:
+  - module: indicator_status
+    label: LED1
+    refs:
+    - LED1
+    note: D2 · Net-(LED1-PadC)
+  - module: analog_rail_bias
+    label: R1
+    refs:
+    - R1
+    note: GND · Net-(LED1-PadC)
+  B3:
+  - module: indicator_status
+    label: LED3
+    refs:
+    - LED3
+    note: D4 · Net-(LED3-PadC)
+  - module: analog_rail_bias
+    label: R3
+    refs:
+    - R3
+    note: GND · Net-(LED3-PadC)
+  B4:
+  - module: indicator_status
+    label: LED2
+    refs:
+    - LED2
+    note: D3 · Net-(LED2-PadC)
+  - module: analog_rail_bias
+    label: R2
+    refs:
+    - R2
+    note: GND · Net-(LED2-PadC)
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: dced23579c54
+  pattern_signal: GREEN PASS

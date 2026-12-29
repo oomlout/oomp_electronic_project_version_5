@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/GBert/misc.git
+upstream_commit: fafa332b76237878faeb6a7a11081ed7df4d46aa
+upstream_ref: fafa332b76237878faeb6a7a11081ed7df4d46aa
+upstream_design: CANBuster/CANBuster
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/CANBuster/CANBuster.kicad_pcb
+  sha256: 6e735b8bd8bcae78bb91636922e588198780e03043a60d64cec9e8a0956c1755
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/CANBuster/CANBuster.sch
+  sha256: 548fbf1b8d17400c4afcb227189b11c139e8256670fc2ee7b74049665a9ab68e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/CANBuster/CANBuster.pro
+  sha256: 2beaa87132f141ebdbf9c6dba6fcdd5a4e51c1dafe894c869f6154a5e4b7e7da
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/CANBuster/CANBuster-cache.lib
+  sha256: 24f76207dbbc11ebb777dc7b8c301a60f657f688b5bd0a0c54c0fbc4a0643d54
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/CANBuster/README.md
+  sha256: fc49d89fc94f6de0db3482187bdb03f843c94b0d01b7516d210cae39363b70b6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

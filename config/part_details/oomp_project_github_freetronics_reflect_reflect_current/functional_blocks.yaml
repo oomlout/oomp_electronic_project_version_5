@@ -1,0 +1,39 @@
+title: Reflect
+family: sensor_optical_reflective
+pattern:
+- board_pattern
+- sensor
+- optical
+- reflective
+note: Two independent reflective sensing channels use the same supply and separate output headers.
+check: Confirm emitter current, sensitivity and surface distance with the selected supply.
+nodes:
+- - sensor/optical
+  - Reflective channel 1
+  - - IC1
+    - R1
+    - R2
+  - The first QRE1113GR uses a 100 Ω resistor and 10 kΩ output bias.
+- - sensor/optical
+  - Reflective channel 2
+  - - IC2
+    - R4
+    - R3
+  - The second QRE1113GR uses a separate emitter resistor and output bias.
+- - connector/header/power_data
+  - Sensor outputs
+  - - JP1
+    - JP2
+  - Each three-pin header carries its own output and the common supply and return.
+edges:
+- - 0
+  - 2
+  - Channel 1
+  - OUT1
+  - VCC
+- - 1
+  - 2
+  - Channel 2
+  - OUT2
+  - VCC
+nested: {}

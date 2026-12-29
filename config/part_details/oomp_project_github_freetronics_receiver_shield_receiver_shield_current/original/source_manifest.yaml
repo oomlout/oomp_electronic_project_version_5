@@ -1,0 +1,26 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/ReceiverShield.git
+upstream_commit: bdaa5c19aa7ad4c32bc18052fae5ff6b359fa6f3
+upstream_ref: bdaa5c19aa7ad4c32bc18052fae5ff6b359fa6f3
+upstream_design: ReceiverShield
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/ReceiverShield/bdaa5c19aa7ad4c32bc18052fae5ff6b359fa6f3/ReceiverShield.brd
+  sha256: fd90f8fcdeb57580fa27bd798971025fdd4076c7d448ec81e4397a86929d1b00
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/ReceiverShield/bdaa5c19aa7ad4c32bc18052fae5ff6b359fa6f3/ReceiverShield.sch
+  sha256: 321970f0f96112ac6354c5453e4c87964fe59d98bd84601fca5161e3bf97a017
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/ReceiverShield/bdaa5c19aa7ad4c32bc18052fae5ff6b359fa6f3/README.md
+  sha256: 0354a9c8128eb71b7ebba63dc79388772f81a5bdf98c335d64f61bcaed8e811a
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/ReceiverShield/bdaa5c19aa7ad4c32bc18052fae5ff6b359fa6f3/license/Changes.txt
+  sha256: 7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6
+- path: upstream/3-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/ReceiverShield/bdaa5c19aa7ad4c32bc18052fae5ff6b359fa6f3/license/Contrib.txt
+  sha256: 9a3603c1cab3d7f6e0c82f1da9ac3aa583b2faf98dd4d76e6cc3d807f3994fd2
+- path: upstream/4-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/ReceiverShield/bdaa5c19aa7ad4c32bc18052fae5ff6b359fa6f3/license/License_TAPR.txt
+  sha256: 05d1ff60e3ec8106c6463230779a8bc8013d0611c308f130d9aac461bdf3fafa
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

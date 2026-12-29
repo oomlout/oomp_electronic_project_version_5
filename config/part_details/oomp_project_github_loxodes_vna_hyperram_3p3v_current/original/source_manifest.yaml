@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/hyperram/hyperram_3p3v/hyperram_3p3v
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/hyperram/hyperram_3p3v/hyperram_3p3v.kicad_pcb
+  sha256: fdfb0ae523b5237f39ad75d56276960ada8131e0bbd3222d59793de0a5fb09ce
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/hyperram/hyperram_3p3v/hyperram_3p3v.sch
+  sha256: 80cacb8264302536ea90bcf4e34ddd46932b3864836c40c74eaccde298adbcdf
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/hyperram/hyperram_3p3v/hyperram_3p3v.pro
+  sha256: 8644ad19b71c35b677b06efdcebd3ed7e75c7e2a1fe3f325ee39792d08a549ed
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/hyperram/hyperram_3p3v/hyperram_3p3v-cache.lib
+  sha256: f71a71dcd5eceaea088d0b45cc466050bfea8b60f17ae0f05a0956b5bea42c71
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

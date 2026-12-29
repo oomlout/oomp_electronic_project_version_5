@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/gaggi/27c160-tl866-adapter.git
+upstream_commit: 83d94ca6f2f5cd4f32564aa61508dbc898eb1bad
+upstream_ref: 83d94ca6f2f5cd4f32564aa61508dbc898eb1bad
+upstream_design: kicad/27C160_Adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/gaggi/27c160-tl866-adapter/83d94ca6f2f5cd4f32564aa61508dbc898eb1bad/kicad/27C160_Adapter.kicad_pcb
+  sha256: 287dac366330df506d68ddc8f1b2f3e012a7322dff46f0dfd07750d779f3fa2d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/gaggi/27c160-tl866-adapter/83d94ca6f2f5cd4f32564aa61508dbc898eb1bad/kicad/27C160_Adapter.sch
+  sha256: f2bdbb385bc6893b83456d99dd3b05fefdcdae3447afabfba930370ade6988a2
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/gaggi/27c160-tl866-adapter/83d94ca6f2f5cd4f32564aa61508dbc898eb1bad/kicad/27C160_Adapter.pro
+  sha256: 05a0744205d39c1729f7f3c9b2fdeb90761ff6000b7e17b275be6ecd0074cc41
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/gaggi/27c160-tl866-adapter/83d94ca6f2f5cd4f32564aa61508dbc898eb1bad/kicad/27C160_Adapter-cache.lib
+  sha256: cdc2398594720557d68b836d47fb3a1d2fa654e8bdf1cc9ac85856ef726da092
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/gaggi/27c160-tl866-adapter/83d94ca6f2f5cd4f32564aa61508dbc898eb1bad/README.md
+  sha256: 17ac54e73541022b6c43810c3d143930b1f71f5370896471d6be5c6a9ac4f657
+- path: upstream/2-license.txt
+  source_url: https://raw.githubusercontent.com/gaggi/27c160-tl866-adapter/83d94ca6f2f5cd4f32564aa61508dbc898eb1bad/license.txt
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/GBert/misc.git
+upstream_commit: fafa332b76237878faeb6a7a11081ed7df4d46aa
+upstream_ref: fafa332b76237878faeb6a7a11081ed7df4d46aa
+upstream_design: stm32-slcan/hardware/STM32-SLCAN/STM32-SLCAN
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/stm32-slcan/hardware/STM32-SLCAN/STM32-SLCAN.kicad_pcb
+  sha256: 12f5832561055f6bfd5c83e78aa192999171eae247a535e19caa0e44870d368e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/stm32-slcan/hardware/STM32-SLCAN/STM32-SLCAN.sch
+  sha256: 98761be66f3f38bc7fe4b23d2987abd1c1f598e2653341ac577fa9f1813d963c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/stm32-slcan/hardware/STM32-SLCAN/STM32-SLCAN.pro
+  sha256: 250dd7c2471117179a619e4125b0d8664905760b238b0558eeda75c4aa64bac9
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/stm32-slcan/hardware/STM32-SLCAN/STM32-SLCAN-cache.lib
+  sha256: 3f6d55542426f2e1b534d1815e51a1595a29e819f0c3c9e1fd9522d8d799ccc0
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/stm32-slcan/README.md
+  sha256: f3bb291ee08739319ca004014393dcd0d8a18987995d8e2b2b9ce770a4afb657
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

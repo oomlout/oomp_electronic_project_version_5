@@ -1,0 +1,422 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: freetronics
+taxonomy_5: pwrmon
+project_github_user: freetronics
+project_github_repository: PWRMON
+project_github_url: https://github.com/freetronics/PWRMON
+project_git_url: https://github.com/freetronics/PWRMON.git
+project_git_ref: b6070076a236428ec13d473154b05ee71acada10
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: Pwrmon
+project_file_path: Pwrmon
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: pwrmon
+taxonomy_7: current
+project_board: pwrmon
+project_board_name: Pwrmon
+project_board_url: https://github.com/freetronics/PWRMON/blob/b6070076a236428ec13d473154b05ee71acada10/Pwrmon.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: ab231617b959
+  linked_cad: true
+  batch: 23
+hardware_evidence:
+  licence: TAPR-OHL
+  scope: Design text. Local review only. Confirm attribution, version, changes and notification terms before distribution.
+  source: working.sch
+  line: 1732
+  evidence: 'Released under the TAPR Open Hardware License: www.tapr.org/ohl'
+  sha256: 2a821511fb1bce341c0460ce7565a2afd4ac2b13e8c1393b16aae87dea85d768
+  url: https://raw.githubusercontent.com/freetronics/PWRMON/b6070076a236428ec13d473154b05ee71acada10/Pwrmon.sch
+  commit: b6070076a236428ec13d473154b05ee71acada10
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 803fe4aefed9657423d9afe9348c65451f670d424002a3a14349c0c789cef9ca
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 93d674705cfafe9a98f5a24b1ca4612eb56a7921700d7e6314cc2f0957fe319f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R6
+    value: 10K
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R4
+    value: 4K7
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: MCU0
+    value: MCU
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R7
+    value: 10K
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: VIN0
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R75
+    value: 0.02R 2010
+    footprint: working-import-fps:R2010
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: INT0
+    value: M01PTH
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R5
+    value: 4K7
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: LTC2945
+    value: LTC2945_SMD
+    footprint: working-import-fps:QFN-12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: VOUT0
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  status: ready
+  width: 17.78
+  height: 17.78
+  thickness: 1.6
+  origin:
+  - 201.1045
+  - 139.6111
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 15.24
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 15.24
+      - 0.0
+  - - - 2.54
+      - 17.78
+    - - 2.3302
+      - 17.7713
+    - - 2.1219
+      - 17.7454
+    - - 1.9165
+      - 17.7023
+    - - 1.7153
+      - 17.6424
+    - - 1.5197
+      - 17.5661
+    - - 1.3311
+      - 17.4739
+    - - 1.1508
+      - 17.3664
+    - - 0.9799
+      - 17.2444
+    - - 0.8197
+      - 17.1087
+    - - 0.6713
+      - 16.9603
+    - - 0.5356
+      - 16.8001
+    - - 0.4136
+      - 16.6292
+    - - 0.3061
+      - 16.4489
+    - - 0.2139
+      - 16.2603
+    - - 0.1376
+      - 16.0647
+    - - 0.0777
+      - 15.8635
+    - - 0.0346
+      - 15.6581
+    - - 0.0087
+      - 15.4498
+    - - 0.0
+      - 15.24
+  - - - 2.54
+      - 17.78
+    - - 15.24
+      - 17.78
+  - - - 15.24
+      - 0.0
+    - - 15.4498
+      - 0.0087
+    - - 15.6581
+      - 0.0346
+    - - 15.8635
+      - 0.0777
+    - - 16.0647
+      - 0.1376
+    - - 16.2603
+      - 0.2139
+    - - 16.4489
+      - 0.3061
+    - - 16.6292
+      - 0.4136
+    - - 16.8001
+      - 0.5356
+    - - 16.9603
+      - 0.6713
+    - - 17.1087
+      - 0.8197
+    - - 17.2444
+      - 0.9799
+    - - 17.3664
+      - 1.1508
+    - - 17.4739
+      - 1.3311
+    - - 17.5661
+      - 1.5197
+    - - 17.6424
+      - 1.7153
+    - - 17.7023
+      - 1.9165
+    - - 17.7454
+      - 2.1219
+    - - 17.7713
+      - 2.3302
+    - - 17.78
+      - 2.54
+  - - - 17.78
+      - 15.24
+    - - 17.7713
+      - 15.4498
+    - - 17.7454
+      - 15.6581
+    - - 17.7023
+      - 15.8635
+    - - 17.6424
+      - 16.0647
+    - - 17.5661
+      - 16.2603
+    - - 17.4739
+      - 16.4489
+    - - 17.3664
+      - 16.6292
+    - - 17.2444
+      - 16.8001
+    - - 17.1087
+      - 16.9603
+    - - 16.9603
+      - 17.1087
+    - - 16.8001
+      - 17.2444
+    - - 16.6292
+      - 17.3664
+    - - 16.4489
+      - 17.4739
+    - - 16.2603
+      - 17.5661
+    - - 16.0647
+      - 17.6424
+    - - 15.8635
+      - 17.7023
+    - - 15.6581
+      - 17.7454
+    - - 15.4498
+      - 17.7713
+    - - 15.24
+      - 17.78
+  - - - 17.78
+      - 15.24
+    - - 17.78
+      - 2.54
+  holes:
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 2.54
+    y: 13.97
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 15.24
+    y: 13.97
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  pins:
+  - reference: MCU0
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.7
+    y: 16.51
+  - reference: MCU0
+    pin: '2'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 10.16
+    y: 16.51
+  - reference: MCU0
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 7.62
+    y: 16.51
+  - reference: MCU0
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 16.51
+  - reference: VIN0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.54
+    y: 5.08
+  - reference: VIN0
+    pin: '2'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 2.54
+  - reference: INT0
+    pin: '1'
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 7.366
+  - reference: VOUT0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.24
+    y: 5.08
+  - reference: VOUT0
+    pin: '2'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 2.54
+# END generated CAD

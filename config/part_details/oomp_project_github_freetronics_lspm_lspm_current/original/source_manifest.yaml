@@ -1,0 +1,26 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/LSPM.git
+upstream_commit: 2304267cef559e5240ae8f74edc65b1ec224929c
+upstream_ref: 2304267cef559e5240ae8f74edc65b1ec224929c
+upstream_design: LSPM
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/LSPM/2304267cef559e5240ae8f74edc65b1ec224929c/LSPM.brd
+  sha256: 41001394b9d7ed6969e7cd761164a84f4110333d2c0064385c028091ad4f0bab
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/LSPM/2304267cef559e5240ae8f74edc65b1ec224929c/LSPM.sch
+  sha256: 17d428d35e0e4b9f0f021169602d27b7f563b9ca1946844f3ca1bdcfb614c058
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/LSPM/2304267cef559e5240ae8f74edc65b1ec224929c/README.md
+  sha256: fff8852c3ace711b5820efd662ab67b733f1164e43b4fa4fa02b6d63f2e6b499
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/LSPM/2304267cef559e5240ae8f74edc65b1ec224929c/license/Changes.txt
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/3-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/LSPM/2304267cef559e5240ae8f74edc65b1ec224929c/license/Contrib.txt
+  sha256: fc74ab38e8d5cac53fc071fdd1c78ac083be54249a894b0f670a0c5df5aa2067
+- path: upstream/4-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/LSPM/2304267cef559e5240ae8f74edc65b1ec224929c/license/License_TAPR.txt
+  sha256: fb4f4bbe0c9027d8a04f889f1de9af79915d4ccb31423e2bf4414d97e03ce539
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

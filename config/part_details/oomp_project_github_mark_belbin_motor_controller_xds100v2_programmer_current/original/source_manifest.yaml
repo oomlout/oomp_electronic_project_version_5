@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/mark-belbin/motor-controller.git
+upstream_commit: f2d5679f1a071e67b399c5067814610af8afba9b
+upstream_ref: f2d5679f1a071e67b399c5067814610af8afba9b
+upstream_design: hardware/XDS100v2 Programmer/XDS100v2 Programmer
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/hardware/XDS100v2%20Programmer/XDS100v2%20Programmer.kicad_pcb
+  sha256: 732000720111904c16eabd7bbb81ee293b29720900a2fb025afc3fce2e5aaac1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/hardware/XDS100v2%20Programmer/XDS100v2%20Programmer.sch
+  sha256: 42caa887d1aea5e1811c6c31f739eeb1c2c49e5b54b70cf5f1dd3fcddb2fa855
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/hardware/XDS100v2%20Programmer/XDS100v2%20Programmer.pro
+  sha256: 6d47b336f99f1075e063228ee5a27df1bd3afcab1980c7781eb73e338206b7a0
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/hardware/XDS100v2%20Programmer/XDS100v2%20Programmer-cache.lib
+  sha256: 7a3441fd914ca95c36e88248f2c11188e9041b3a04267202e0a019eeca4374ae
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/mark-belbin/motor-controller/f2d5679f1a071e67b399c5067814610af8afba9b/README.md
+  sha256: 38b6df94d62bf1d0c8a7584ad3e50e28f716c86a45596237f192ca1a8c96e632
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

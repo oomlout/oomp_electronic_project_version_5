@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/lkesteloot/alice.git
+upstream_commit: 0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13
+upstream_ref: 0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13
+upstream_design: alice3/kicad/Z80-breakout/Z80-breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/lkesteloot/alice/0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13/alice3/kicad/Z80-breakout/Z80-breakout.kicad_pcb
+  sha256: c41bcc4199cdc88f25b2a8b25e3808d9102c4555eca0963ad7d1c23363870064
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/lkesteloot/alice/0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13/alice3/kicad/Z80-breakout/Z80-breakout.sch
+  sha256: 3de324bb38a11382e60652714ed2ebdffbac2cbe11a5f2847e6dce2f02da103b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/lkesteloot/alice/0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13/alice3/kicad/Z80-breakout/Z80-breakout.pro
+  sha256: 383298663080f6c948797d769ae1dcdf6bb22554d6acf3d62d8c57c2a050fb95
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/lkesteloot/alice/0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13/alice3/kicad/Z80-breakout/Z80-breakout-cache.lib
+  sha256: 618b45b98e01123cf19c1719be60363030d99c165354eebf40bfbaf20089f012
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/lkesteloot/alice/0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13/LICENSE
+  sha256: c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/lkesteloot/alice/0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13/README.md
+  sha256: c592674a491a3ba6b8be424a8c16f7428b8f9bff315da2b77b13509d7cdab9e1
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/lkesteloot/alice/0b18cb6ee8a98b06f2280ed1284ab10cf13e2b13/alice3/README.md
+  sha256: 2b8ed350f8bf2f759af9e51cbed83626120db3c0c77d3a4140485e8abebbe36e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

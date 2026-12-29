@@ -1,0 +1,109 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: freetronics
+taxonomy_5: bee_blue
+project_github_user: freetronics
+project_github_repository: BeeBlue
+project_github_url: https://github.com/freetronics/BeeBlue
+project_git_url: https://github.com/freetronics/BeeBlue.git
+project_git_ref: f3c8ac0eb3630c0f6126e239bd33c78dd3312d73
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: BeeBlue
+project_file_path: BeeBlue
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: bee_blue
+taxonomy_7: current
+project_board: bee_blue
+project_board_name: BeeBlue
+project_board_url: https://github.com/freetronics/BeeBlue/blob/f3c8ac0eb3630c0f6126e239bd33c78dd3312d73/BeeBlue.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-README.md
+  - upstream/2-Changes.txt
+  - upstream/3-Contrib.txt
+  - upstream/4-License_TAPR.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 02b38211908e
+  linked_cad: true
+  batch: 21
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 87af673617b8cb6dbc368180db575d4e95cb7e18fde3593981b5376dafe30473
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 69835b506307df4abbf3dd15517dbd34c16056f4fbef1e8f7ef8794f560d05cb
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: XB1
+    value: XBEE-PRO
+    footprint: working-import-fps:XBEE-PRO
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: HC_05
+    footprint: working-import-fps:BLUETOOTH_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 31.6738
+  height: 24.384
+  thickness: 1.6
+  origin:
+  - 194.1576
+  - 136.3091
+  outline:
+  - - - 0.0
+      - 6.3246
+    - - 0.0
+      - 18.0594
+  - - - 0.0
+      - 18.0594
+    - - 6.2738
+      - 24.384
+  - - - 6.2738
+      - 0.0
+    - - 0.0
+      - 6.3246
+  - - - 6.2738
+      - 24.384
+    - - 31.6738
+      - 24.384
+  - - - 31.6738
+      - 0.0
+    - - 6.2738
+      - 0.0
+  - - - 31.6738
+      - 24.384
+    - - 31.6738
+      - 0.0
+  holes: []
+  pins: []
+# END generated CAD

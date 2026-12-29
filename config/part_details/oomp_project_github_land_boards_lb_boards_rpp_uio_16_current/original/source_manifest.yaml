@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: Raspberry Pi Cards/RPP-UIO-16/RPP-UIO-16
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPP-UIO-16/RPP-UIO-16.kicad_pcb
+  sha256: af8c566fbb005775e8fef2b2ecee8afcfb0d310ff427b3ea6629970e3035ad5a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPP-UIO-16/RPP-UIO-16.sch
+  sha256: c380838ea4c0a76aab3b670155945eef069b1abecdad6ec83c13d2196c0642dc
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPP-UIO-16/RPP-UIO-16.pro
+  sha256: fe695f75a0c759c327711238f16e97083352f3be203f70377b41ee71fd5d74e3
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPP-UIO-16/RPP-UIO-16-cache.lib
+  sha256: 20cb8d9ea32a3d0393cda0006a19949b4ef5406a80172fa50c7333119167f0f2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

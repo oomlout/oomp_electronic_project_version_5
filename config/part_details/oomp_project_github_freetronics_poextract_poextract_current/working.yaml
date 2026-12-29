@@ -1,0 +1,356 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: freetronics
+taxonomy_5: poextract
+project_github_user: freetronics
+project_github_repository: POEXTRACT
+project_github_url: https://github.com/freetronics/POEXTRACT
+project_git_url: https://github.com/freetronics/POEXTRACT.git
+project_git_ref: c809a131ff7a8efd3ea67076c96bf05c002ca65d
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: POEXTRACT
+project_file_path: POEXTRACT
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: poextract
+taxonomy_7: current
+project_board: poextract
+project_board_name: POEXTRACT
+project_board_url: https://github.com/freetronics/POEXTRACT/blob/c809a131ff7a8efd3ea67076c96bf05c002ca65d/POEXTRACT.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-README.md
+  - upstream/2-Changes.txt
+  - upstream/3-Contrib.txt
+  - upstream/4-License_CC_BY-SA.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 69d912879f20
+  linked_cad: true
+  batch: 23
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4bfbf94af6f0ed546aab919f94290195680e23589ff7580bd043427e49352e2f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: dc9625bbb08dd32c67273ef39a6a893379450f7e6f603720b7da5b6187b31b3b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: LED1
+    value: BLUE
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_blue
+    candidate: null
+  - reference: C5
+    value: 10uF
+    footprint: working-import-fps:C1206
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: REG1
+    value: AG9800
+    footprint: working-import-fps:AG9800
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$1
+    value: HY931147C-RJ45
+    footprint: working-import-fps:HY931147C
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: ''
+    footprint: working-import-fps:SCREWTERMINAL-5MM-2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 2K2
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: C2
+    value: 100nF 0603
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  status: ready
+  width: 35.0
+  height: 45.0
+  thickness: 1.6
+  origin:
+  - 192.4945
+  - 126.0011
+  outline:
+  - - - 0.0
+      - 2.0
+    - - 0.0
+      - 43.0
+  - - - 0.0
+      - 2.0
+    - - 0.0068
+      - 1.8348
+    - - 0.0273
+      - 1.6708
+    - - 0.0612
+      - 1.509
+    - - 0.1084
+      - 1.3506
+    - - 0.1685
+      - 1.1966
+    - - 0.2411
+      - 1.0481
+    - - 0.3257
+      - 0.9061
+    - - 0.4218
+      - 0.7716
+    - - 0.5286
+      - 0.6455
+    - - 0.6455
+      - 0.5286
+    - - 0.7716
+      - 0.4218
+    - - 0.9061
+      - 0.3257
+    - - 1.0481
+      - 0.2411
+    - - 1.1966
+      - 0.1685
+    - - 1.3506
+      - 0.1084
+    - - 1.509
+      - 0.0612
+    - - 1.6708
+      - 0.0273
+    - - 1.8348
+      - 0.0068
+    - - 2.0
+      - 0.0
+  - - - 2.0
+      - 45.0
+    - - 2.0
+      - 45.0
+    - - 1.8348
+      - 44.9932
+    - - 1.6708
+      - 44.9727
+    - - 1.509
+      - 44.9388
+    - - 1.3506
+      - 44.8916
+    - - 1.1966
+      - 44.8315
+    - - 1.0481
+      - 44.7589
+    - - 0.9061
+      - 44.6743
+    - - 0.7716
+      - 44.5783
+    - - 0.6454
+      - 44.4714
+    - - 0.5286
+      - 44.3546
+    - - 0.4217
+      - 44.2284
+    - - 0.3257
+      - 44.0939
+    - - 0.2411
+      - 43.9519
+    - - 0.1685
+      - 43.8034
+    - - 0.1084
+      - 43.6494
+    - - 0.0612
+      - 43.491
+    - - 0.0273
+      - 43.3292
+    - - 0.0068
+      - 43.1652
+    - - 0.0
+      - 43.0
+    - - 0.0
+      - 43.0
+  - - - 2.0
+      - 45.0
+    - - 33.0
+      - 45.0
+  - - - 33.0
+      - 0.0
+    - - 2.0
+      - 0.0
+  - - - 33.0
+      - 0.0
+    - - 33.0
+      - 0.0
+    - - 33.1652
+      - 0.0068
+    - - 33.3292
+      - 0.0273
+    - - 33.491
+      - 0.0612
+    - - 33.6494
+      - 0.1084
+    - - 33.8034
+      - 0.1685
+    - - 33.9519
+      - 0.2411
+    - - 34.0939
+      - 0.3257
+    - - 34.2284
+      - 0.4217
+    - - 34.3546
+      - 0.5286
+    - - 34.4714
+      - 0.6454
+    - - 34.5783
+      - 0.7716
+    - - 34.6743
+      - 0.9061
+    - - 34.7589
+      - 1.0481
+    - - 34.8315
+      - 1.1966
+    - - 34.8916
+      - 1.3506
+    - - 34.9388
+      - 1.509
+    - - 34.9727
+      - 1.6708
+    - - 34.9932
+      - 1.8348
+    - - 35.0
+      - 2.0
+    - - 35.0
+      - 2.0
+  - - - 35.0
+      - 43.0
+    - - 34.9657
+      - 43.1864
+    - - 34.9165
+      - 43.3695
+    - - 34.8527
+      - 43.548
+    - - 34.7748
+      - 43.7208
+    - - 34.6833
+      - 43.8867
+    - - 34.5788
+      - 44.0448
+    - - 34.4619
+      - 44.194
+    - - 34.3333
+      - 44.3333
+    - - 34.194
+      - 44.4619
+    - - 34.0448
+      - 44.5788
+    - - 33.8867
+      - 44.6833
+    - - 33.7208
+      - 44.7748
+    - - 33.548
+      - 44.8527
+    - - 33.3695
+      - 44.9165
+    - - 33.1864
+      - 44.9657
+    - - 33.0
+      - 45.0
+  - - - 35.0
+      - 43.0
+    - - 35.0
+      - 2.0
+  holes:
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 2.0
+    y: 43.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 33.0
+    y: 2.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 32.0
+    y: 42.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: U$1
+    role: locating
+    x: 7.682
+    y: 27.207
+    drill_x: 3.25
+    drill_y: 3.25
+    plating: unplated
+  - reference: U$1
+    role: locating
+    x: 7.682
+    y: 38.637
+    drill_x: 3.25
+    drill_y: 3.25
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 2.0
+    y: 2.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: JP2
+    pin: '1'
+    name: +VDC
+    net: +VDC
+    description: PCB net, function unverified
+    side: front
+    x: 27.0
+    y: 30.5
+  - reference: JP2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.0
+    y: 35.5
+# END generated CAD

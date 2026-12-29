@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/hmc576_breakout/trl_thru
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/hmc576_breakout/trl_thru.kicad_pcb
+  sha256: 4a235958cd51c0e4bf24df37ff27194b0a9f2c525a7a034a1503d0e4eaf42744
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/hmc576_breakout/trl_thru.sch
+  sha256: 1a9e34cbe6261a8e5f7c8ecd8190133e37a78a981983fc1c6afd5f3bbc8eaf6f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/hmc576_breakout/trl_thru.pro
+  sha256: 2a6f48fe9e08d7a713cbf910f0e6f5f6b1cf695085bf757d5196ab9718d0e83a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/hmc576_breakout/trl_thru-cache.lib
+  sha256: 9ba5fa33526001a6c6c74bbd8510e64ae7797ae70c8cae7d64f43d45b3463079
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

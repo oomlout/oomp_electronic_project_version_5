@@ -1,0 +1,135 @@
+title: GPSModule
+family: gnss
+pattern:
+- board_pattern
+- gnss
+note: Proposed from the project description and CAD evidence including FGPMMOPA6H. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - indicator/activity
+  - Indicator
+  - - LED2
+    - R2
+  - Series branch, assembly unknown
+- - indicator/status/power
+  - Indicator
+  - - LED1
+    - R1
+  - Series branch, assembly unknown
+- - power_supply/linear_regulator/mcp1700
+  - MCP1700T-3302E
+  - - IC1
+  - power supply
+- - analog/capacitor
+  - Capacitors · +3V3
+  - - C3
+    - C2
+  - 2 positions share +3V3 and GND. Both the sheet and copper agree on the grouping.
+- - analog/capacitor
+  - Capacitor
+  - - C1
+  - 1uF 0603
+- - analog/capacitor
+  - Capacitor
+  - - C4
+  - 1uF 0603
+- - analog/resistor
+  - Resistor
+  - - R3
+  - 0R 0603
+- - analog/resistor
+  - Resistor
+  - - R4
+  - 0R 0603
+- - connector/contact
+  - Contact
+  - - J1
+  - U.FL-R-SMT-1(10)
+- - connector/header
+  - Header
+  - - J2
+  - Interface
+- - power_supply/inductor
+  - Inductor
+  - - L1
+  - 600R at 100MHz
+- - unresolved/device
+  - Device
+  - - B1
+  - CR1632 3V
+- - unresolved/device
+  - Device
+  - - IC2
+  - FGPMMOPA6H
+edges:
+- - 9
+  - 12
+  - 2 nets
+  - 1PPS
+  - ENABLE
+- - 0
+  - 9
+  - 3DFIX
+  - 3DFIX
+- - 0
+  - 12
+  - 3DFIX
+  - 3DFIX
+- - 2
+  - 4
+  - Net-(IC1-VI)
+  - Net-(IC1-VI)
+- - 2
+  - 10
+  - Net-(IC1-VI)
+  - Net-(IC1-VI)
+- - 8
+  - 12
+  - Net-(IC2-EX_ANT)
+  - Net-(IC2-EX_ANT)
+- - 6
+  - 9
+  - Net-(J2-Pad5)
+  - Net-(J2-Pad5)
+- - 7
+  - 9
+  - Net-(J2-Pad6)
+  - Net-(J2-Pad6)
+- - 7
+  - 12
+  - RXD
+  - RXD
+- - 6
+  - 12
+  - TXD
+  - TXD
+nested:
+  B1:
+  - module: indicator_status
+    label: LED2
+    refs:
+    - LED2
+    note: 3DFIX · Net-(LED2-PadA)
+  - module: analog_rail_bias
+    label: R2
+    refs:
+    - R2
+    note: +3V3 · Net-(LED2-PadA)
+  B2:
+  - module: indicator_status
+    label: LED1
+    refs:
+    - LED1
+    note: GND · Net-(LED1-PadA)
+  - module: analog_rail_bias
+    label: R1
+    refs:
+    - R1
+    note: +3V3 · Net-(LED1-PadA)
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 788db8672bdf
+  pattern_signal: FGPMMOPA6H
+  parallel_groups: 1

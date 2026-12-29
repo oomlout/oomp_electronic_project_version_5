@@ -1,0 +1,51 @@
+title: PBASE420
+family: power_converter_linear
+pattern:
+- board_pattern
+- power
+- converter
+- linear
+note: The jack supplies a linear regulator through D1. A switch selects connections around the regulator reference.
+check: Confirm the exact LD1117 variant and switch setting before relying on a particular output voltage.
+nodes:
+- - connector/power
+  - Barrel input
+  - - J4
+    - D1
+    - C1
+  - The series diode and input capacitor feed VIN.
+- - power_supply/linear_regulator
+  - LD1117 supply
+  - - REG1
+    - SW1
+    - R2
+    - R3
+    - R4
+    - C2
+  - The regulator connects VIN to VCC with a switched reference network.
+- - connector/power
+  - Output headers
+  - - J2
+    - J3
+    - LED1
+    - R1
+  - Both headers carry VCC and return. A blue indicator monitors VCC.
+edges:
+- - 0
+  - 1
+  - Input
+  - VIN
+- - 1
+  - 2
+  - Output
+  - VCC
+nested:
+  B2:
+  - module: feedback
+    label: Reference selection
+    refs:
+    - SW1
+    - R2
+    - R3
+    - R4
+    note: SW1 connects to the divider and a separate return resistor.

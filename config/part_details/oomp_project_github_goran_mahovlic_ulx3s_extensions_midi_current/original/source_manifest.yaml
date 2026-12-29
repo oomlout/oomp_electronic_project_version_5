@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/goran-mahovlic/ulx3s-extensions.git
+upstream_commit: e40e76ac9fefc5821d9be046c94c1b8111ea6c4c
+upstream_ref: e40e76ac9fefc5821d9be046c94c1b8111ea6c4c
+upstream_design: MIDI/midi
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/MIDI/midi.kicad_pcb
+  sha256: 9e07b8f0cb4f4a0b76402768ff001f2e798ee6cc5e4d890de4c9cb5745196e55
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/MIDI/midi.sch
+  sha256: 4de4ea4839ca4bc9950a01b1a1131ddf0962d1f88388f44a7de6adb2bdcf4d37
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/MIDI/midi.pro
+  sha256: bcd67a58d9986ba763066d7ca1384fd18fb45b9559807ccb2f36c34814099bbc
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/MIDI/midi-cache.lib
+  sha256: f807dfb507a1b2d2f220012af792c8cf31cd1ec95217aa6c067dd7d11b5a7f63
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/LICENSE.md
+  sha256: f00beedd06b2f95ca177a266cfcd2f6d227355f4d6ebb655adcc6c5aad17fe51
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/README.md
+  sha256: d95c9fe77e5de6ef9f6366b5da9022599ced4d568d5b8a4714a4fde1ad942a06
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

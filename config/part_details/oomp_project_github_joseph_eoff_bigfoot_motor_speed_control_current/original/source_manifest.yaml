@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/JosephEoff/Bigfoot.git
+upstream_commit: 57b3388daaf87e43ddc54a823f63475b2e124e95
+upstream_ref: 57b3388daaf87e43ddc54a823f63475b2e124e95
+upstream_design: KiCad-Files/MotorSpeedControl
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/JosephEoff/Bigfoot/57b3388daaf87e43ddc54a823f63475b2e124e95/KiCad-Files/MotorSpeedControl.kicad_pcb
+  sha256: ef9597c21ed1a21e9defce6d5ad27bafc8ff8fa773684fedfdb6fe21cd9740cb
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/JosephEoff/Bigfoot/57b3388daaf87e43ddc54a823f63475b2e124e95/KiCad-Files/MotorSpeedControl.sch
+  sha256: cdc215030d8a4a28f3b96faf28e4e4d9be29e9174020e4ae7bd9078eb037b681
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/JosephEoff/Bigfoot/57b3388daaf87e43ddc54a823f63475b2e124e95/KiCad-Files/MotorSpeedControl.pro
+  sha256: ff1003ff846b575664e4bc22079aac4eb60ccebfa83a0b777f2b0fc94f49129a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/JosephEoff/Bigfoot/57b3388daaf87e43ddc54a823f63475b2e124e95/KiCad-Files/MotorSpeedControl-cache.lib
+  sha256: 0aeba3760819657f7cece7ccf0ec3eb780d5f8e63990e7b59b3ad7992550f0da
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/JosephEoff/Bigfoot/57b3388daaf87e43ddc54a823f63475b2e124e95/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/JosephEoff/Bigfoot/57b3388daaf87e43ddc54a823f63475b2e124e95/README.md
+  sha256: 3af3108f95653750b33fb1af62c2b65c94c403b734c99b143b54825800a306a4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

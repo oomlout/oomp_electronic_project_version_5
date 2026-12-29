@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Jana-Marie/USB-LED-Otter.git
+upstream_commit: 69a556e363dded3b96d79bd564bedf71d41ad129
+upstream_ref: 69a556e363dded3b96d79bd564bedf71d41ad129
+upstream_design: USB-LED-Otter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Jana-Marie/USB-LED-Otter/69a556e363dded3b96d79bd564bedf71d41ad129/USB-LED-Otter.kicad_pcb
+  sha256: 4b1cb16ff578f71f8d314545c50d22509e3a4680224c29992add4f24e2ad129e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Jana-Marie/USB-LED-Otter/69a556e363dded3b96d79bd564bedf71d41ad129/USB-LED-Otter.sch
+  sha256: e1bb06c4590fe46f5b57c24a7b6aaa4a7ad5bbbb537685493d503092e109b488
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Jana-Marie/USB-LED-Otter/69a556e363dded3b96d79bd564bedf71d41ad129/USB-LED-Otter.pro
+  sha256: 5a7c1c0952e171a9521f84ce89fd23566f39fe3243cdf32b00d79e4bcad6ce5c
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/Jana-Marie/USB-LED-Otter/69a556e363dded3b96d79bd564bedf71d41ad129/LICENSE.md
+  sha256: 94e4835c8760715a365cf7ec0c182d97d4d9b0b3538cff1b48eb6401c2888cff
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Jana-Marie/USB-LED-Otter/69a556e363dded3b96d79bd564bedf71d41ad129/README.md
+  sha256: cc613707b94df629e105f34a1065cca7fe6e427d6346ed43ce8ce19f3395e438
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 3e7e35611e7b
+  cache_sha256: 217f25999e1ea7b03a5928f2fcc0944b68fff25f9a962893fcd8af2d0f94c9ea
+  evidence_sha256: f67278fbf5b843e4647ec208f5b97d1ac7b16f8908de100f40946bb5ebf64fd3
+  nets: 10
+  connectivity: a1af802d766c06eeb6e4b4c0eb5d2a9cbe205814737365ed9f388e7d85be9541
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

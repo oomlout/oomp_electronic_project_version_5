@@ -1,0 +1,63 @@
+title: FW2-15-Alarm
+family: drive_relay
+pattern:
+- board_pattern
+- drive
+- relay
+note: The alarm board has relay contacts, a transistor input network and an LM555 position with isolated timer signals.
+check: IC1 has no connected timing or output signals. The two PWR labels on JP5 and JP8 share a net. Check the intended
+  assembly before wiring.
+nodes:
+- - connector/power
+  - Battery and power terminals
+  - - JP2
+    - JP1
+    - JP5
+    - JP8
+    - JP9
+    - D2
+  - D2 separates the battery input from the common JP5 and JP8 node.
+- - analog/switch
+  - Transistor network
+  - - Q1
+    - C1
+    - C2
+    - C3
+    - C4
+    - C5
+    - R1
+    - R2
+    - R3
+    - R4
+    - R5
+    - JP6
+  - Q1 shares a return with JP1 and receives the JP6 input through R1.
+- - drive/relay
+  - Relay contacts
+  - - RLY1
+    - D1
+    - JP3
+    - JP4
+    - JP7
+  - D1 spans the coil. Three separate terminals connect to relay contacts.
+- - clock/timer
+  - Isolated LM555
+  - - IC1
+  - The timer supply pins are on separate named nets and the remaining pins have no connections.
+edges:
+- - 0
+  - 1
+  - Return
+  - N$2
+- - 0
+  - 2
+  - Return
+  - N$2
+nested:
+  B2:
+  - module: filter
+    label: Input filter
+    refs:
+    - C1
+    - R1
+    note: C1 spans the Q1 base and return.

@@ -1,0 +1,26 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/DONKEY.git
+upstream_commit: a6811859bfb1607292e33b8c1a8d55622c4fdad3
+upstream_ref: a6811859bfb1607292e33b8c1a8d55622c4fdad3
+upstream_design: DONKEY
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/DONKEY/a6811859bfb1607292e33b8c1a8d55622c4fdad3/DONKEY.brd
+  sha256: 723c70459934b21b300ed4c3517d48d4101efcd4e39d6bf08e8c944c6d56616c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/DONKEY/a6811859bfb1607292e33b8c1a8d55622c4fdad3/DONKEY.sch
+  sha256: 743d718f3f3c8b6fef047056bc4aebef4e500da836f75fbb2fda45bd39c4571f
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/DONKEY/a6811859bfb1607292e33b8c1a8d55622c4fdad3/README.md
+  sha256: 2518afcdb992c4b3be3a8e03fb5e8c14da8af8be9fec9a5d1d9ea17d9b25b0d2
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/DONKEY/a6811859bfb1607292e33b8c1a8d55622c4fdad3/license/Changes.txt
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/3-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/DONKEY/a6811859bfb1607292e33b8c1a8d55622c4fdad3/license/Contrib.txt
+  sha256: d62a9c2933d0709da549b295d844447608a6fed2b4b964aff0c5b89564f7503d
+- path: upstream/4-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/DONKEY/a6811859bfb1607292e33b8c1a8d55622c4fdad3/license/License_TAPR.txt
+  sha256: fb4f4bbe0c9027d8a04f889f1de9af79915d4ccb31423e2bf4414d97e03ce539
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

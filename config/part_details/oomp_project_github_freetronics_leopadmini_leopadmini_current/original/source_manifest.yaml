@@ -1,0 +1,26 @@
+format: eagle
+upstream_repository: https://github.com/freetronics/LEOPADMINI.git
+upstream_commit: 99bd8fdf076144314329f8a36b419c66af758b1a
+upstream_ref: 99bd8fdf076144314329f8a36b419c66af758b1a
+upstream_design: LEOPADMINI
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/freetronics/LEOPADMINI/99bd8fdf076144314329f8a36b419c66af758b1a/LEOPADMINI.brd
+  sha256: 3216f07e1dc2d244786ff2bb9661ab886ab6e3a16d521c7ce020d3659e40533f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/freetronics/LEOPADMINI/99bd8fdf076144314329f8a36b419c66af758b1a/LEOPADMINI.sch
+  sha256: 806073afe77959a8a53042a4154531fb2288dc29c1da15132be0208198167089
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/freetronics/LEOPADMINI/99bd8fdf076144314329f8a36b419c66af758b1a/README.md
+  sha256: b214bd313470a9a3bf42a060e0b71ec51562b587ac31cff50fd3ab1014847261
+- path: upstream/2-Changes.txt
+  source_url: https://raw.githubusercontent.com/freetronics/LEOPADMINI/99bd8fdf076144314329f8a36b419c66af758b1a/license/Changes.txt
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/3-Contrib.txt
+  source_url: https://raw.githubusercontent.com/freetronics/LEOPADMINI/99bd8fdf076144314329f8a36b419c66af758b1a/license/Contrib.txt
+  sha256: fc74ab38e8d5cac53fc071fdd1c78ac083be54249a894b0f670a0c5df5aa2067
+- path: upstream/4-License_TAPR.txt
+  source_url: https://raw.githubusercontent.com/freetronics/LEOPADMINI/99bd8fdf076144314329f8a36b419c66af758b1a/license/License_TAPR.txt
+  sha256: fb4f4bbe0c9027d8a04f889f1de9af79915d4ccb31423e2bf4414d97e03ce539
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

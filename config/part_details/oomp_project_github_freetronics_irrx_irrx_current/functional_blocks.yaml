@@ -1,0 +1,59 @@
+title: IRRX
+family: sensor_optical_infrared_receiver
+pattern:
+- board_pattern
+- sensor
+- optical
+- infrared
+- receiver
+note: Proposed from the project description and CAD evidence including TSOP4838. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - analog/capacitor
+  - Capacitor
+  - - C1
+  - 0.1u
+- - analog/resistor
+  - Resistor
+  - - R1
+  - 100R
+- - connector/header
+  - Header
+  - - GND0
+  - M01PTH
+- - connector/header
+  - Header
+  - - OUT0
+  - M01PTH
+- - connector/header
+  - Header
+  - - VCC0
+  - M01PTH
+- - unresolved/device
+  - Device
+  - - TSOP4838
+  - TSOP4838
+edges:
+- - 0
+  - 1
+  - Net-(C1-Pad1)
+  - Net-(C1-Pad1)
+- - 0
+  - 4
+  - Net-(C1-Pad1)
+  - Net-(C1-Pad1)
+- - 3
+  - 5
+  - Net-(TSOP4838-OUT)
+  - Net-(TSOP4838-OUT)
+- - 1
+  - 5
+  - Net-(TSOP4838-VCC)
+  - Net-(TSOP4838-VCC)
+nested: {}
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: e734ab2e9687
+  pattern_signal: TSOP4838

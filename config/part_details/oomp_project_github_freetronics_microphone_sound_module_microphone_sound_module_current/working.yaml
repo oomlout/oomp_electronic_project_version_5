@@ -1,0 +1,477 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: freetronics
+taxonomy_5: microphone_sound_module
+project_github_user: freetronics
+project_github_repository: MicrophoneSoundModule
+project_github_url: https://github.com/freetronics/MicrophoneSoundModule
+project_git_url: https://github.com/freetronics/MicrophoneSoundModule.git
+project_git_ref: 9079b454b75e377a8977f5f20082eebbd46605c8
+project_sparse_checkout: false
+project_version: current
+project_file_folder: ''
+project_file_basename: MicrophoneSoundModule
+project_file_path: MicrophoneSoundModule
+project_file_path_original: ''
+project_file_extensions:
+- .brd
+- .sch
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: microphone_sound_module
+taxonomy_7: current
+project_board: microphone_sound_module
+project_board_name: MicrophoneSoundModule
+project_board_url: https://github.com/freetronics/MicrophoneSoundModule/blob/9079b454b75e377a8977f5f20082eebbd46605c8/MicrophoneSoundModule.brd
+project_source_format: eagle
+source:
+  format: eagle
+  folder: original
+  files:
+  - working.brd
+  - working.sch
+  - upstream/1-_rewrite_README.md
+  - upstream/2-Changes.txt
+  - upstream/3-Contrib.txt
+  - upstream/4-License_TAPR.txt
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+catalogue_expansion:
+  key: 5f9250521ce6
+  linked_cad: true
+  batch: 23
+hardware_evidence:
+  licence: TAPR-OHL-1.0
+  scope: Design text. Local review only. Confirm attribution, version, changes and notification terms before distribution.
+  source: working.sch
+  line: 1120
+  evidence: 'Released under the TAPR Open Hardware License: www.tapr.org/ohl'
+  sha256: c1b4e567a891f2436a39361aec8b7e553a10c64d2048566410723810158856a0
+  url: https://raw.githubusercontent.com/freetronics/MicrophoneSoundModule/9079b454b75e377a8977f5f20082eebbd46605c8/MicrophoneSoundModule.sch
+  commit: 9079b454b75e377a8977f5f20082eebbd46605c8
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c70fe778d66f2f76b28a12e6c2b33c953e47b65f8c2d37193342ad7f090935fe
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 47def728aba64b3a9b33ddee2bac0f45bf2c615b47e58648f52cb72bfe8ada5e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R9
+    value: 680R
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_680_ohm
+    candidate: null
+  - reference: C3
+    value: 2.2uF 10V
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_micro_farad
+    candidate: null
+  - reference: C4
+    value: 4.7uF 10V
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: R8
+    value: 100K
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: MIC1
+    value: MIC9.7MM
+    footprint: MIC-9.7MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 2K2
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: MIC0
+    value: M01PTH
+    footprint: 1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: SPL0
+    value: M01PTH
+    footprint: 1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: C2
+    value: 12pF
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_12_pico_farad
+    candidate: null
+  - reference: C6
+    value: 2.2uF 10V X5R
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_micro_farad
+    candidate: null
+  - reference: C1
+    value: 4.7uF 0603
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: R10
+    value: 1K2
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1200_ohm
+    candidate: null
+  - reference: R7
+    value: 47K
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_47000_ohm
+    candidate: null
+  - reference: R4
+    value: 1M
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: GND1
+    value: M01PTH
+    footprint: 1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R6
+    value: 10K 1%
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C5
+    value: 100nF
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R5
+    value: 10K 1%
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: LED1
+    value: SD/JADE-GREEN
+    footprint: LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: IC1
+    value: TLC272 TSSOP8
+    footprint: TSSOP8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: VCC1
+    value: M01PTH
+    footprint: 1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: '0603'
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  status: ready
+  width: 22.86
+  height: 17.78
+  thickness: 1.6
+  origin:
+  - 198.5645
+  - 139.6111
+  outline:
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 15.24
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 0.0
+    - - 20.32
+      - 0.0
+  - - - 2.54
+      - 17.78
+    - - 2.3302
+      - 17.7713
+    - - 2.1219
+      - 17.7454
+    - - 1.9165
+      - 17.7023
+    - - 1.7153
+      - 17.6424
+    - - 1.5197
+      - 17.5661
+    - - 1.3311
+      - 17.4739
+    - - 1.1508
+      - 17.3664
+    - - 0.9799
+      - 17.2444
+    - - 0.8197
+      - 17.1087
+    - - 0.6713
+      - 16.9603
+    - - 0.5356
+      - 16.8001
+    - - 0.4136
+      - 16.6292
+    - - 0.3061
+      - 16.4489
+    - - 0.2139
+      - 16.2603
+    - - 0.1376
+      - 16.0647
+    - - 0.0777
+      - 15.8635
+    - - 0.0346
+      - 15.6581
+    - - 0.0087
+      - 15.4498
+    - - 0.0
+      - 15.24
+  - - - 2.54
+      - 17.78
+    - - 20.32
+      - 17.78
+  - - - 20.32
+      - 0.0
+    - - 20.5298
+      - 0.0087
+    - - 20.7381
+      - 0.0346
+    - - 20.9435
+      - 0.0777
+    - - 21.1447
+      - 0.1376
+    - - 21.3403
+      - 0.2139
+    - - 21.5289
+      - 0.3061
+    - - 21.7092
+      - 0.4136
+    - - 21.8801
+      - 0.5356
+    - - 22.0403
+      - 0.6713
+    - - 22.1887
+      - 0.8197
+    - - 22.3244
+      - 0.9799
+    - - 22.4464
+      - 1.1508
+    - - 22.5539
+      - 1.3311
+    - - 22.6461
+      - 1.5197
+    - - 22.7224
+      - 1.7153
+    - - 22.7823
+      - 1.9165
+    - - 22.8254
+      - 2.1219
+    - - 22.8513
+      - 2.3302
+    - - 22.86
+      - 2.54
+  - - - 22.86
+      - 2.54
+    - - 22.86
+      - 15.24
+  - - - 22.86
+      - 15.24
+    - - 22.8513
+      - 15.4498
+    - - 22.8254
+      - 15.6581
+    - - 22.7823
+      - 15.8635
+    - - 22.7224
+      - 16.0647
+    - - 22.6461
+      - 16.2603
+    - - 22.5539
+      - 16.4489
+    - - 22.4464
+      - 16.6292
+    - - 22.3244
+      - 16.8001
+    - - 22.1887
+      - 16.9603
+    - - 22.0403
+      - 17.1087
+    - - 21.8801
+      - 17.2444
+    - - 21.7092
+      - 17.3664
+    - - 21.5289
+      - 17.4739
+    - - 21.3403
+      - 17.5661
+    - - 21.1447
+      - 17.6424
+    - - 20.9435
+      - 17.7023
+    - - 20.7381
+      - 17.7454
+    - - 20.5298
+      - 17.7713
+    - - 20.32
+      - 17.78
+  holes:
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 20.32
+    y: 2.54
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 2.54
+    y: 15.24
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 20.32
+    y: 15.24
+    drill_x: 3.175
+    drill_y: 3.175
+    plating: unplated
+  pins:
+  - reference: MIC0
+    pin: '1'
+    name: N$6
+    net: N$6
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 15.24
+  - reference: SPL0
+    pin: '1'
+    name: N$9
+    net: N$9
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 15.24
+  - reference: GND1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 15.24
+  - reference: VCC1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.24
+    y: 15.24
+# END generated CAD

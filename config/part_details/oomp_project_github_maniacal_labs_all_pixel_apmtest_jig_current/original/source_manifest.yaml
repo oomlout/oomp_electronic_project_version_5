@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/ManiacalLabs/AllPixel.git
+upstream_commit: 20bef16a42ae6cde7445153fe22a3c419e95f3a8
+upstream_ref: 20bef16a42ae6cde7445153fe22a3c419e95f3a8
+upstream_design: PCB/AllPixelMini/TestJig/PCB/APMTestJig
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixelMini/TestJig/PCB/APMTestJig.kicad_pcb
+  sha256: e952085c6c773e64bc82b7807cccccc3ba4d6680ee48d85ce2032492e0599430
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixelMini/TestJig/PCB/APMTestJig.sch
+  sha256: 5bc20bc31e3ff95ce5fa3fa397a57f8a5a358213e8b3d772f369d911661d6d0c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixelMini/TestJig/PCB/APMTestJig.pro
+  sha256: 51d196ad83d7afb0fe91e37d058e420fb32b4685cb7d1567a50e658ca3aff339
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixelMini/TestJig/PCB/APMTestJig-cache.lib
+  sha256: c654380bd1eae3ac07292a97e2beddf100c498442d6cbaec5fa4ab608ce1c627
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/LICENSE
+  sha256: 7ec622437835cd63c069ad6cc5e8cb595848011a2ecb86b33b0150bd20fd5f85
+- path: upstream/2-README
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixelMini/TestJig/PCB/README
+  sha256: b48b995d895fcb9cc9b5cdef5a302e0b4b14667af181edec6064cd2cb58d7daf
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/ManiacalLabs/AllPixel/20bef16a42ae6cde7445153fe22a3c419e95f3a8/README.md
+  sha256: 126aa2513f7e9631e4d53960a290a2ea284a56b33aa5a005c7a509b217f4b0ec
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

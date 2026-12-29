@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: Raspberry Pi Cards/RPIO-TINY-2/RPIO-TINY-2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPIO-TINY-2/RPIO-TINY-2.kicad_pcb
+  sha256: b3c602f0ce1cf1c4e86645c09ee2f48ae15d7eb66231cc0e1bbcc9dc69d54c21
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPIO-TINY-2/RPIO-TINY-2.sch
+  sha256: 252c43d61f060030456ecc03e34b779a8f52c8f80c6e2e7c60af3c5d9d892ad6
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPIO-TINY-2/RPIO-TINY-2.pro
+  sha256: 101c29527c4e7923542d4bcf7b0db0a3d962b4e05ccbe7b2defcf139d3c118f2
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPIO-TINY-2/RPIO-TINY-2-cache.lib
+  sha256: 2516fff1e7fb8896b3b22e899517577c1d2e7fa0dae55770c10c267d5d8f7d00
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/minisystem/880.git
+upstream_commit: 581eb7b9dda236f579902a9df290b32004351089
+upstream_ref: 581eb7b9dda236f579902a9df290b32004351089
+upstream_design: B3W_4050_adapter/B3W-4050-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/minisystem/880/581eb7b9dda236f579902a9df290b32004351089/B3W_4050_adapter/B3W-4050-adapter.kicad_pcb
+  sha256: 325b4fbc181437e17c647fca3d9f3793cf17f9cd2da8fffa5bb04ac67bf5c013
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/minisystem/880/581eb7b9dda236f579902a9df290b32004351089/B3W_4050_adapter/B3W-4050-adapter.sch
+  sha256: 5dc1502fe2030db2012e255c714c742602be01353a0f1a1af245201553041b4d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/minisystem/880/581eb7b9dda236f579902a9df290b32004351089/B3W_4050_adapter/B3W-4050-adapter.pro
+  sha256: 652515fecceb39128df2111d3cd3579a3096d72c842e0c189e7019b60cd5719a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/minisystem/880/581eb7b9dda236f579902a9df290b32004351089/B3W_4050_adapter/B3W-4050-adapter-cache.lib
+  sha256: 2629c6c303ceedaf2af9db9946984c9ba8f9c13f1381e9deb692c517f884a3c8
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/minisystem/880/581eb7b9dda236f579902a9df290b32004351089/README.md
+  sha256: 5109b061839bce7b854a5b71a7eb8ef0e24a8fecb596ffd26792b7b044543db0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

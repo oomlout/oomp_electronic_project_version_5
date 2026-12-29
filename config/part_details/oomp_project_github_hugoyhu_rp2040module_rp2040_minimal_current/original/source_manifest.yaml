@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/Hugoyhu/rp2040module.git
+upstream_commit: f79977129246bd440cb9aed7a5b921507614673c
+upstream_ref: f79977129246bd440cb9aed7a5b921507614673c
+upstream_design: RP2040_minimal
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Hugoyhu/rp2040module/f79977129246bd440cb9aed7a5b921507614673c/RP2040_minimal.kicad_pcb
+  sha256: 6c66a4571da6674bdb742365a018390e89b9a29c27e64de628f6e396408ac28d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Hugoyhu/rp2040module/f79977129246bd440cb9aed7a5b921507614673c/RP2040_minimal.sch
+  sha256: 3073768ac9042098061547864509bd51649cddb93f63aa1be0657a9105f725f9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Hugoyhu/rp2040module/f79977129246bd440cb9aed7a5b921507614673c/RP2040_minimal.pro
+  sha256: 7e358eda3594074c1ef32b2f4d11b266e18f0fdd9133ec2199998d3819ce3b3f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Hugoyhu/rp2040module/f79977129246bd440cb9aed7a5b921507614673c/RP2040_minimal-cache.lib
+  sha256: 9bf88a3489ce8ef65d4db4a0ade4a124cfa652cc53c0b147a0f569710bef39b5
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Hugoyhu/rp2040module/f79977129246bd440cb9aed7a5b921507614673c/README.md
+  sha256: cbfc50284d9f87209b237110a4aef41e31763739b35fe2d8a8bdd5e62bfbc567
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

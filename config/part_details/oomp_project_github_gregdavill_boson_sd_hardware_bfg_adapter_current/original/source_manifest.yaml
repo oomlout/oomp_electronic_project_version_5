@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/gregdavill/boson-sd-hardware.git
+upstream_commit: 7452e2aa36c17df62a85406aa18bbb22b4865916
+upstream_ref: 7452e2aa36c17df62a85406aa18bbb22b4865916
+upstream_design: hw/programmerAdapter/bfgAdapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/gregdavill/boson-sd-hardware/7452e2aa36c17df62a85406aa18bbb22b4865916/hw/programmerAdapter/bfgAdapter.kicad_pcb
+  sha256: c747f8ad3aed55eaf8290ba0fa624ca823e4111471a4099873754963c4df1bc4
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/gregdavill/boson-sd-hardware/7452e2aa36c17df62a85406aa18bbb22b4865916/hw/programmerAdapter/bfgAdapter.sch
+  sha256: e79769206888d791b69f9479ea0b08390ebe33d4013371d135abcc9c436c0e9e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/gregdavill/boson-sd-hardware/7452e2aa36c17df62a85406aa18bbb22b4865916/hw/programmerAdapter/bfgAdapter.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/gregdavill/boson-sd-hardware/7452e2aa36c17df62a85406aa18bbb22b4865916/hw/programmerAdapter/bfgAdapter-cache.lib
+  sha256: 31fd9bf929dfe5e3c08c50fe997f8b8842bb5ec91d7636eadf71acff918f0742
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/gregdavill/boson-sd-hardware/7452e2aa36c17df62a85406aa18bbb22b4865916/LICENSE
+  sha256: 9fcf07ddbd8cba1531260faa6a66ef276f3ea4d9a2fac58cec929a597cf52e8b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/gregdavill/boson-sd-hardware/7452e2aa36c17df62a85406aa18bbb22b4865916/README.md
+  sha256: 8a1502f019bab0f4ba1c6eeda2a895f93d6381107ae8c277dabdfa856b88c910
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/gregdavill/boson-sd-hardware/7452e2aa36c17df62a85406aa18bbb22b4865916/hw/programmerAdapter/README.md
+  sha256: fe33fc0a79859a375089e9e52b70f805cfa5d2f45320a12ccc5ce185f2ee2976
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

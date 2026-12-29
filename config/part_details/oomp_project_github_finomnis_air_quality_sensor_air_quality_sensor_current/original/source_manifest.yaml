@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Finomnis/AirQualitySensor.git
+upstream_commit: 87992f21d5ba3a8bdf615046eaf24af0d131058e
+upstream_ref: 87992f21d5ba3a8bdf615046eaf24af0d131058e
+upstream_design: hardware/dev/AirQualitySensor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Finomnis/AirQualitySensor/87992f21d5ba3a8bdf615046eaf24af0d131058e/hardware/dev/AirQualitySensor.kicad_pcb
+  sha256: 430f28e960c413c0ce0c6c7b2c721701f884f349a428fd36ceebb7f191c76263
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Finomnis/AirQualitySensor/87992f21d5ba3a8bdf615046eaf24af0d131058e/hardware/dev/AirQualitySensor.sch
+  sha256: e50ded9f320a24a68d9ea025d7d61e6e255369e66a91decff6a282da02819532
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Finomnis/AirQualitySensor/87992f21d5ba3a8bdf615046eaf24af0d131058e/hardware/dev/AirQualitySensor.pro
+  sha256: 39c00c976d1216f2a13793e57dd8e2fe81d031caf81f9980f7879d1f55d8ffdb
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Finomnis/AirQualitySensor/87992f21d5ba3a8bdf615046eaf24af0d131058e/hardware/dev/AirQualitySensor-cache.lib
+  sha256: b37184469a342b6fbe0b1e46ebc0f5404f2b70ad7e95b4c113132cb47d92def1
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/Finomnis/AirQualitySensor/87992f21d5ba3a8bdf615046eaf24af0d131058e/LICENSE
+  sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Finomnis/AirQualitySensor/87992f21d5ba3a8bdf615046eaf24af0d131058e/README.md
+  sha256: d0278b38ef0d1ce9c7608d78639bc2846af01f4fd8bbb9935e5b0c6cce0098d3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

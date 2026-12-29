@@ -1,0 +1,219 @@
+title: ledboard
+family: lighting_led_driver
+pattern:
+- board_pattern
+- lighting
+- led_driver
+note: Proposed from the project description and CAD evidence including AL8860. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - indicator/activity
+  - Indicator
+  - - D7
+    - R3
+  - Series branch, assembly unknown
+- - indicator/activity
+  - Indicator
+  - - D8
+    - R4
+  - Series branch, assembly unknown
+- - analog/diode
+  - Diode
+  - - D1
+  - SBR3U30P1-7
+- - analog/diode
+  - Diode
+  - - D4
+  - SBR3U30P1-7
+- - analog/rail_bias
+  - Rail bias
+  - - R1
+  - 0.3, 1%
+- - analog/rail_bias
+  - Rail bias
+  - - R2
+  - 0.3, 1%
+- - analog/rail_bias
+  - Rail bias
+  - - R5
+  - 47k
+- - analog/rail_bias
+  - Rail bias
+  - - R6
+  - 47k
+- - analog/rail_bias
+  - Rail bias
+  - - R7
+  - 47k
+- - analog/rail_bias
+  - Rail bias
+  - - R8
+  - 47k
+- - connector/header
+  - Header
+  - - J1
+  - LEFT
+- - connector/header
+  - Header
+  - - J2
+  - PWR_L
+- - connector/header
+  - Header
+  - - J4
+  - PWR_R
+- - connector/header
+  - Header
+  - - J3
+  - RIGHT
+- - indicator/status
+  - Status
+  - - U1
+  - AL8860
+- - indicator/status
+  - Status
+  - - U2
+  - AL8860
+- - indicator/status
+  - Status
+  - - D2
+  - GRN
+- - indicator/status
+  - Status
+  - - D3
+  - GRN
+- - indicator/status
+  - Status
+  - - D5
+  - GRN
+- - indicator/status
+  - Status
+  - - D6
+  - GRN
+- - power_supply/bypass
+  - Bypass · +12V
+  - - C3
+    - C4
+    - C1
+    - C2
+    - C5
+    - C6
+  - 6 positions share +12V and GND. Both the sheet and copper agree on the grouping.
+- - power_supply/inductor
+  - Inductor
+  - - L1
+  - 33u
+- - power_supply/inductor
+  - Inductor
+  - - L2
+  - 33u
+edges:
+- - 6
+  - 10
+  - /CTRL_L
+  - /CTRL_L
+- - 6
+  - 14
+  - /CTRL_L
+  - /CTRL_L
+- - 9
+  - 13
+  - /CTRL_R
+  - /CTRL_R
+- - 9
+  - 15
+  - /CTRL_R
+  - /CTRL_R
+- - 0
+  - 7
+  - /USR_LED_A
+  - /USR_LED_A
+- - 0
+  - 10
+  - /USR_LED_A
+  - /USR_LED_A
+- - 1
+  - 8
+  - /USR_LED_B
+  - /USR_LED_B
+- - 1
+  - 13
+  - /USR_LED_B
+  - /USR_LED_B
+- - 2
+  - 14
+  - Net-(D1-A)
+  - Net-(D1-A)
+- - 2
+  - 21
+  - Net-(D1-A)
+  - Net-(D1-A)
+- - 4
+  - 14
+  - Net-(D2-A)
+  - Net-(D2-A)
+- - 4
+  - 16
+  - Net-(D2-A)
+  - Net-(D2-A)
+- - 16
+  - 17
+  - Net-(D2-K)
+  - Net-(D2-K)
+- - 17
+  - 21
+  - Net-(D3-K)
+  - Net-(D3-K)
+- - 3
+  - 15
+  - Net-(D4-A)
+  - Net-(D4-A)
+- - 3
+  - 22
+  - Net-(D4-A)
+  - Net-(D4-A)
+- - 5
+  - 15
+  - Net-(D5-A)
+  - Net-(D5-A)
+- - 5
+  - 18
+  - Net-(D5-A)
+  - Net-(D5-A)
+- - 18
+  - 19
+  - Net-(D5-K)
+  - Net-(D5-K)
+- - 19
+  - 22
+  - Net-(D6-K)
+  - Net-(D6-K)
+nested:
+  B1:
+  - module: indicator_status
+    label: D7
+    refs:
+    - D7
+    note: GND · Net-(D7-A)
+  - module: analog_resistor
+    label: R3
+    refs:
+    - R3
+    note: /USR_LED_A · Net-(D7-A)
+  B2:
+  - module: indicator_status
+    label: D8
+    refs:
+    - D8
+    note: GND · Net-(D8-A)
+  - module: analog_resistor
+    label: R4
+    refs:
+    - R4
+    note: /USR_LED_B · Net-(D8-A)
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 1ddf04e9e2da
+  pattern_signal: AL8860
+  parallel_groups: 1

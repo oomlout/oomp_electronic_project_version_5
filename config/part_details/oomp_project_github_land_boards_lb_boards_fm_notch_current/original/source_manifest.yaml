@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: HamRadio/FM-NOTCH/FM-NOTCH
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/FM-NOTCH/FM-NOTCH.kicad_pcb
+  sha256: a386e17dd628e1b4db13a107c4673990d351d0ec94bc0ad7e633b1bcab53a328
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/FM-NOTCH/FM-NOTCH.sch
+  sha256: 301718533ccabbbf11ec7fb279e7501456863098f082457a46da8961ac4e719f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/FM-NOTCH/FM-NOTCH.pro
+  sha256: f9333114eb6d9902aa69df808c19f70fb37b1d2a5eb8509d4be10a8717b82011
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/FM-NOTCH/FM-NOTCH-cache.lib
+  sha256: 77f8d9ee17672e785182ac36c3323676d601e5edeab9df812763b9b2dac3ee4f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/jdesiloniz/svpdev.git
+upstream_commit: 043ea7211d2dc416eaf6d826b448f06802f8158a
+upstream_ref: 043ea7211d2dc416eaf6d826b448f06802f8158a
+upstream_design: boards/svp-eprom-board/svp-eeprom-board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/svp-eprom-board/svp-eeprom-board.kicad_pcb
+  sha256: fa129e384e5b5b0cfbd399b663624c6bcbc1f10d596dc06a1ae93b666ade134f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/svp-eprom-board/svp-eeprom-board.sch
+  sha256: 59959d3839b20fde2139deea1e706819c014e89b4e3a239360336fd6f6029b20
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/svp-eprom-board/svp-eeprom-board.pro
+  sha256: 11ec6cf2456a9a2a43e88dc23b79f6b76b96800b6f50aa8ac147627a9ada6d44
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/svp-eprom-board/svp-eeprom-board-cache.lib
+  sha256: 283ad3398430a86c679790d4ec7f932fc5b981bd35c2d263cab89503e4712a1a
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/LICENSE
+  sha256: a301b558d115b7b1848eafa96f657c79879b96fafba62c5adc076ec779b75248
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/README.md
+  sha256: 8ad9d7112315d8841786e7b17fd4abf6ac1c099115ecd4eaccbde83ec7d3b5fe
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/README.md
+  sha256: a859f4ac0e11d60008315877567a6e0c2dae576d2d898d873c26ae6d52613b4b
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/svp-eprom-board/README.md
+  sha256: 9f2cf1d05dc6c3da1dfa1e53beb4e75eb9fb75e2720501f11c76695c4623692d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4
