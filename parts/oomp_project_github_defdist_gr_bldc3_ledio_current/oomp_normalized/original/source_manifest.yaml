@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/Defdist/GrBLDC3.git
+upstream_commit: 1f2628d7fab4dde6cf6e14ae623ad22c204c084e
+upstream_ref: 1f2628d7fab4dde6cf6e14ae623ad22c204c084e
+upstream_design: LEDIO PCB/LEDIO 1.0/LEDIO
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Defdist/GrBLDC3/1f2628d7fab4dde6cf6e14ae623ad22c204c084e/LEDIO%20PCB/LEDIO%201.0/LEDIO.kicad_pcb
+  sha256: 85b0c35e6ce138df83c7f6b0751844bea26a315c69373ca1cd8d8d5e36809aed
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Defdist/GrBLDC3/1f2628d7fab4dde6cf6e14ae623ad22c204c084e/LEDIO%20PCB/LEDIO%201.0/LEDIO.sch
+  sha256: 8fb306f0b48c62b84bb58211143502a97b6da85b0e1700e34e60720455177470
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Defdist/GrBLDC3/1f2628d7fab4dde6cf6e14ae623ad22c204c084e/LEDIO%20PCB/LEDIO%201.0/LEDIO.pro
+  sha256: f80e66c8ae04407576727ab5aec5427239a4858a916cc0ffe9e8bdc0a346584f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Defdist/GrBLDC3/1f2628d7fab4dde6cf6e14ae623ad22c204c084e/LEDIO%20PCB/LEDIO%201.0/LEDIO-cache.lib
+  sha256: e92f9c1d8dc1765dd0742640e440203e8dcbf799dcd03f2595a91198d0ad18fc
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Defdist/GrBLDC3/1f2628d7fab4dde6cf6e14ae623ad22c204c084e/README.md
+  sha256: baaa91e5551d54de7e516510326afec8b4b8d408f3094800a2cf546ff7dd2d54
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

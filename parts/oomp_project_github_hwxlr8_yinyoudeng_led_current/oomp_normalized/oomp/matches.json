@@ -1,0 +1,266 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "8bde7393fca604f5923aeee9c767f6b0375c91141c3041314e40452db76a052b",
+  "pcb_sha256": "c845cdc4e59fda1b6753e80cc14db7f3d531d774b2c16c47702e15e0826ca2bf",
+  "references": {
+    "#PWR01": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR02": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "+5V",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR03": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR05": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR06": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "C1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0805_100_nano_farad",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_capacitor_0805_100_nano_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0805",
+        "value": "100nF",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "D1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "WS2812B",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc",
+          "score": 0.1788,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w",
+          "score": 0.1683,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6",
+          "score": 0.1632,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_5_mm_blue",
+          "score": 0.1309,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_5_mm_white",
+          "score": 0.1302,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "D2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "diode",
+        "package_size": null,
+        "value": "D_Schottky",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_diode_schottky_0402",
+          "score": 0.3194,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+          "score": 0.264,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
+          "score": 0.2582,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
+          "score": 0.2582,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
+          "score": 0.241,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "G***": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "LOGO",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "SW1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "SW_Push",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "U1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "ATtiny13A-SS",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    }
+  }
+}

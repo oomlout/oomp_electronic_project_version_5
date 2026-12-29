@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/andypugh/ESP-Heat.git
+upstream_commit: 019b64760cfe3711fc1aaa5f0618915c871da814
+upstream_ref: 019b64760cfe3711fc1aaa5f0618915c871da814
+upstream_design: hardware/KiCad/Temp~Sensor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/andypugh/ESP-Heat/019b64760cfe3711fc1aaa5f0618915c871da814/hardware/KiCad/Temp~Sensor.kicad_pcb
+  sha256: 7149e33669647959f65b867404ad5c75bbd49f3836d24c2720cc5b72064c3f61
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/andypugh/ESP-Heat/019b64760cfe3711fc1aaa5f0618915c871da814/hardware/KiCad/Temp~Sensor.sch
+  sha256: 3013521593fc1c49895be3ae838a0a6d139f89c45daa217e9d06538087696fd2
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/andypugh/ESP-Heat/019b64760cfe3711fc1aaa5f0618915c871da814/hardware/KiCad/Temp~Sensor.pro
+  sha256: b2dc1f1e8f7778b949c4f4cad0976f96b9a98f93485037553226d53d4d37945a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/andypugh/ESP-Heat/019b64760cfe3711fc1aaa5f0618915c871da814/hardware/KiCad/Temp~Sensor-cache.lib
+  sha256: 4ec1761d9a809c2f67cc4f2cf298a554b6976a63878273d41c36a474c3349a81
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/andypugh/ESP-Heat/019b64760cfe3711fc1aaa5f0618915c871da814/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/andypugh/ESP-Heat/019b64760cfe3711fc1aaa5f0618915c871da814/README.md
+  sha256: acfc7bcc9707e062aeabb62d75a6e76aaca000ad6eb801e86850fd619f63fdc4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

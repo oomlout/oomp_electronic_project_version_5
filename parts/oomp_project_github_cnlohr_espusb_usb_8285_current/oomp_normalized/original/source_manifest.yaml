@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/cnlohr/espusb.git
+upstream_commit: 0a60b983234908e9cc68529544c259ca47c99b27
+upstream_ref: 0a60b983234908e9cc68529544c259ca47c99b27
+upstream_design: hardware/usb_8285/usb_8285
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/cnlohr/espusb/0a60b983234908e9cc68529544c259ca47c99b27/hardware/usb_8285/usb_8285.kicad_pcb
+  sha256: a1599c9766e10391175be2dbf36f73e6bb5f1938132c817821d66780a2d3d526
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/cnlohr/espusb/0a60b983234908e9cc68529544c259ca47c99b27/hardware/usb_8285/usb_8285.sch
+  sha256: 9ceea99f998e837506fb277b26c1107a6ed9541565612e9e86748f043042b88f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/cnlohr/espusb/0a60b983234908e9cc68529544c259ca47c99b27/hardware/usb_8285/usb_8285.pro
+  sha256: 00135136b1c34d8262d7b7ed44b1ea6facf7f5f7d05bea2ad79042d0754a1504
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/cnlohr/espusb/0a60b983234908e9cc68529544c259ca47c99b27/hardware/usb_8285/usb_8285-cache.lib
+  sha256: 8a6959bac7efcac44a8170a958020e3511c7f0e55324317a57b3451f2eee623c
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/cnlohr/espusb/0a60b983234908e9cc68529544c259ca47c99b27/README.md
+  sha256: f5c4836625d906078dd638606337305c921a28b9d899f8ff68ce971e9d14e3e4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/cnlohr/espusb/0a60b983234908e9cc68529544c259ca47c99b27/hardware/usb_8285/README.md
+  sha256: 3b1fbfdb8585becd159c76d0faaf1e9620296959c768efdf9a1c63830dea766e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

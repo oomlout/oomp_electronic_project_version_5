@@ -59,3 +59,83 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 03743f3f96d074c39b880f1a29d7d8cb7fbc2d3a76ef78746d7c5ca4a80f33c8
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c845cdc4e59fda1b6753e80cc14db7f3d531d774b2c16c47702e15e0826ca2bf
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D2
+    value: D_Schottky
+    footprint: Diode_SMD:D_Powermite_AK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ATtiny13A-SS
+    footprint: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: SW1
+    value: SW_Push
+    footprint: Button_Switch_SMD:SW_SPST_TL3342
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 10.17
+  height: 22.32
+  thickness: 1.6
+  origin:
+  - 151.13
+  - 76.878
+  outline:
+  - - - 1.81
+      - 22.32
+    - - 8.36
+      - 22.32
+  - - - 0.0
+      - 0.0
+    - - 10.17
+      - 0.0
+  - - - 0.0
+      - 15.32
+    - - 1.81
+      - 15.32
+  - - - 8.36
+      - 15.32
+    - - 10.17
+      - 15.32
+  - - - 10.17
+      - 0.0
+    - - 10.17
+      - 15.32
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 15.32
+  - - - 8.36
+      - 15.32
+    - - 8.36
+      - 22.32
+  - - - 1.81
+      - 15.32
+    - - 1.81
+      - 22.32
+  holes: []
+  pins: []
+# END generated CAD

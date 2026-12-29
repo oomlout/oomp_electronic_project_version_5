@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/FOSSEE/OpenPLC.git
+upstream_commit: bae9eb84194ad98cf73cf1982dab654bf30947cb
+upstream_ref: bae9eb84194ad98cf73cf1982dab654bf30947cb
+upstream_design: OpenPLC_modules/motor/motor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/motor/motor.kicad_pcb
+  sha256: 4ede426c3b59fc246b2439342471665a351595a63b31df7bf54ae5bceddd0347
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/motor/motor.sch
+  sha256: c4444d264f99700ec1065c10a3fba5aeb96c937626651ae5a55a570693ba4c30
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/motor/motor.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/motor/motor-cache.lib
+  sha256: 2a985d46f65e64c0c0e73eeb7a955d8528ab4f8c5f4ae81c53bb34d9a3f81b84
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/LICENSE
+  sha256: 567ed4c12dcbef086a1060704e7c005ca1d751134f5289c67906c85b2f9dd00f
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/LICENSE
+  sha256: ab1c58467f32e1a4857cda244b3038ffcdc2e70057d1d02ea3b86a4935a65e73
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/README.md
+  sha256: 6a79437890de85bd31373455966a3e6f9ea511746406abe3ec09432203f0f943
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

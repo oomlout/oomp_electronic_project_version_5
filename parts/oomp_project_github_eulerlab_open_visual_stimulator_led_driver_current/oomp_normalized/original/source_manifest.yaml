@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/eulerlab/open-visual-stimulator.git
+upstream_commit: c628fb573bcde3dd4c0369f16222ea2575973ced
+upstream_ref: c628fb573bcde3dd4c0369f16222ea2575973ced
+upstream_design: boards/mosfet_circuit/led_driver
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/boards/mosfet_circuit/led_driver.kicad_pcb
+  sha256: 0bec3b4d09f87602c7c597ef79e3e69277f7d90c72a59ad900b32071703a7fd0
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/boards/mosfet_circuit/led_driver.sch
+  sha256: ef1fa704a354fb0219d056a344e5f82f237a09e4dfa58661908ddb3346738149
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/boards/mosfet_circuit/led_driver.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/boards/mosfet_circuit/led_driver-cache.lib
+  sha256: 53543aa11deb5062e1c32ebe7eb8bb55c95d23a2a2f1271826f4458b2031f4c5
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/LICENSE
+  sha256: 8f09fa2856f7c236514106206059f9182313c380c31a7144a8b00eb7aeda4f2b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/README.md
+  sha256: 5ee5900ce30c1ff76c31809c59a63723e6e500470ca815fe1c6b4701de4cbddd
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/boards/mosfet_circuit/README.md
+  sha256: 99952f153ae71ea1463899f1972e9c4716faa78e13457378bcd1031fa33c1258
+- path: upstream/4-readme.md
+  source_url: https://raw.githubusercontent.com/eulerlab/open-visual-stimulator/c628fb573bcde3dd4c0369f16222ea2575973ced/boards/readme.md
+  sha256: d5400bf9f94b7361f5c94b58dcb78532f372d13bba3970b142da8fceb8ea6de6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

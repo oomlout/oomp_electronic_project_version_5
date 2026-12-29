@@ -59,3 +59,391 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ba21698a054a6419a949486723d5defc071bf292d433ab3c6f999ca3b5523e99
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7153f06aa0b9426c2cd059f5db3f2d9fca79de71a3b27f46fe86369c7ee4bf32
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: Conn_01x10_Pin
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: R4
+    value: 100K
+    footprint: Resistor100K:CRCW0603100KFKEA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 2K
+    footprint: Resistor2K:0603WAF2001T5E
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2000_ohm
+    candidate: null
+  - reference: J1
+    value: 54-00174
+    footprint: AudioJack:54-00174
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 100K
+    footprint: Resistor100K:CRCW0603100KFKEA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: Teensy4.0
+    footprint: Teensy:Teensy40
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: DFR0934
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: Resistor1K:RCG06031K00FKEA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: Capacitor10uF:CL10A106KP8NNNC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x10_Pin
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  status: ready
+  width: 54.5
+  height: 32.95
+  thickness: 1.6
+  origin:
+  - 113.05
+  - 87.35
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 26.45
+    - - 8.0
+      - 32.95
+    - - 46.5
+      - 32.95
+    - - 54.5
+      - 26.45
+    - - 54.5
+      - 0.0
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: J1
+    role: locating
+    x: 8.95
+    y: 17.95
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 8.95
+    y: 24.95
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 11.025
+    y: 4.05
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: H2
+    role: mounting
+    x: 43.475
+    y: 4.05
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: LED1
+    net: LED1
+    description: PCB net, function unverified
+    side: front
+    x: 1.795
+    y: 24.65
+  - reference: J2
+    pin: '2'
+    name: LED2
+    net: LED2
+    description: PCB net, function unverified
+    side: front
+    x: 1.795
+    y: 22.11
+  - reference: J2
+    pin: '3'
+    name: LED3
+    net: LED3
+    description: PCB net, function unverified
+    side: front
+    x: 1.795
+    y: 19.57
+  - reference: J2
+    pin: '4'
+    name: LED4
+    net: LED4
+    description: PCB net, function unverified
+    side: front
+    x: 1.795
+    y: 17.03
+  - reference: J2
+    pin: '5'
+    name: LED5
+    net: LED5
+    description: PCB net, function unverified
+    side: front
+    x: 1.795
+    y: 14.49
+  - reference: J2
+    pin: '6'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.795
+    y: 11.95
+  - reference: J2
+    pin: '7'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.795
+    y: 9.41
+  - reference: J2
+    pin: '8'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.795
+    y: 6.87
+  - reference: J2
+    pin: '9'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.795
+    y: 4.33
+  - reference: J2
+    pin: '10'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.795
+    y: 1.79
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.95
+    y: 14.65
+  - reference: J1
+    pin: '2'
+    name: AUDIO
+    net: AUDIO
+    description: PCB net, function unverified
+    side: front
+    x: 6.1
+    y: 15.45
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.8
+    y: 15.45
+  - reference: J1
+    pin: '4_1'
+    name: /TIP 1
+    net: /TIP 1
+    description: PCB net, function unverified
+    side: front
+    x: 5.65
+    y: 23.45
+  - reference: J1
+    pin: '4_2'
+    name: /TIP 2
+    net: /TIP 2
+    description: PCB net, function unverified
+    side: front
+    x: 12.25
+    y: 23.45
+  - reference: J4
+    pin: '1'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 37.446
+    y: 4.9
+  - reference: J4
+    pin: '2'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 34.906
+    y: 4.9
+  - reference: J4
+    pin: '3'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 32.366
+    y: 4.9
+  - reference: J4
+    pin: '4'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 29.826
+    y: 4.9
+  - reference: J4
+    pin: '5'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 27.286
+    y: 4.9
+  - reference: J4
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.746
+    y: 4.9
+  - reference: J4
+    pin: '7'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 22.206
+    y: 4.9
+  - reference: J3
+    pin: '1'
+    name: LED1
+    net: LED1
+    description: PCB net, function unverified
+    side: front
+    x: 52.705
+    y: 24.65
+  - reference: J3
+    pin: '2'
+    name: LED2
+    net: LED2
+    description: PCB net, function unverified
+    side: front
+    x: 52.705
+    y: 22.11
+  - reference: J3
+    pin: '3'
+    name: LED3
+    net: LED3
+    description: PCB net, function unverified
+    side: front
+    x: 52.705
+    y: 19.57
+  - reference: J3
+    pin: '4'
+    name: LED4
+    net: LED4
+    description: PCB net, function unverified
+    side: front
+    x: 52.705
+    y: 17.03
+  - reference: J3
+    pin: '5'
+    name: LED5
+    net: LED5
+    description: PCB net, function unverified
+    side: front
+    x: 52.705
+    y: 14.49
+  - reference: J3
+    pin: '6'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 52.705
+    y: 11.95
+  - reference: J3
+    pin: '7'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 52.705
+    y: 9.41
+  - reference: J3
+    pin: '8'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 52.705
+    y: 6.87
+  - reference: J3
+    pin: '9'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 52.705
+    y: 4.33
+  - reference: J3
+    pin: '10'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 52.705
+    y: 1.79
+# END generated CAD

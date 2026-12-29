@@ -50,3 +50,474 @@ catalogue_expansion:
   linked_cad: true
   batch: 6
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c9c281c14735792709975b66177ece4e31660bba78d8a61fdb77fffed109d6d1
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5536c567efa781b625fcfc97b614fb638838d87dc1122afbdc1ab875a290411b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Transducer
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: J4
+    value: Conn_01x05
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: C1
+    value: 22pF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_22_pico_farad
+    candidate: null
+  - reference: C2
+    value: 22pF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_22_pico_farad
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R3
+    value: 1K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: J3
+    value: Conn_01x04
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: C8
+    value: 1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C7
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: J2
+    value: Thermistor (10K)
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: '330'
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C9
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: SW1
+    value: ~{RESET}
+    footprint: Button_Switch_SMD:PTS810SJG250SMTRLFS
+    side: front
+    status: matched
+    oomp_id: electronic_switch_tactile_surface_mount_pts810
+    candidate: null
+  - reference: Y1
+    value: 32768Hz
+    footprint: Crystal:XTAL_ABS07-32.768KHZ-T
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ATSAMD21G18A-A
+    footprint: Package_QFP:TQFP-48_7x7mm_P0.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  status: ready
+  width: 22.16
+  height: 28.0
+  thickness: 1.6
+  origin:
+  - 116.84
+  - 93.74
+  outline:
+  - - - 20.16
+      - 28.0
+    - - 2.0
+      - 28.0
+  - - - 2.0
+      - 28.0
+    - - 2.0
+      - 28.0
+    - - 1.8348
+      - 27.9932
+    - - 1.6708
+      - 27.9727
+    - - 1.509
+      - 27.9388
+    - - 1.3506
+      - 27.8916
+    - - 1.1966
+      - 27.8315
+    - - 1.0481
+      - 27.7589
+    - - 0.9061
+      - 27.6743
+    - - 0.7716
+      - 27.5783
+    - - 0.6454
+      - 27.4714
+    - - 0.5286
+      - 27.3546
+    - - 0.4217
+      - 27.2284
+    - - 0.3257
+      - 27.0939
+    - - 0.2411
+      - 26.9519
+    - - 0.1685
+      - 26.8034
+    - - 0.1084
+      - 26.6494
+    - - 0.0612
+      - 26.491
+    - - 0.0273
+      - 26.3292
+    - - 0.0068
+      - 26.1652
+    - - 0.0
+      - 26.0
+    - - 0.0
+      - 26.0
+  - - - 20.16
+      - 0.0
+    - - 2.01
+      - 0.0
+  - - - 0.0
+      - 26.0
+    - - 0.01
+      - 2.0
+  - - - 22.16
+      - 26.0
+    - - 22.16
+      - 2.0
+  - - - 20.16
+      - 0.0
+    - - 20.16
+      - 0.0
+    - - 20.3252
+      - 0.0068
+    - - 20.4892
+      - 0.0273
+    - - 20.651
+      - 0.0612
+    - - 20.8094
+      - 0.1084
+    - - 20.9634
+      - 0.1685
+    - - 21.1119
+      - 0.2411
+    - - 21.2539
+      - 0.3257
+    - - 21.3884
+      - 0.4217
+    - - 21.5146
+      - 0.5286
+    - - 21.6314
+      - 0.6454
+    - - 21.7383
+      - 0.7716
+    - - 21.8343
+      - 0.9061
+    - - 21.9189
+      - 1.0481
+    - - 21.9915
+      - 1.1966
+    - - 22.0516
+      - 1.3506
+    - - 22.0988
+      - 1.509
+    - - 22.1327
+      - 1.6708
+    - - 22.1532
+      - 1.8348
+    - - 22.16
+      - 2.0
+    - - 22.16
+      - 2.0
+  - - - 22.16
+      - 26.0
+    - - 22.16
+      - 26.0
+    - - 22.1532
+      - 26.1652
+    - - 22.1327
+      - 26.3292
+    - - 22.0988
+      - 26.491
+    - - 22.0516
+      - 26.6494
+    - - 21.9915
+      - 26.8034
+    - - 21.9189
+      - 26.9519
+    - - 21.8343
+      - 27.0939
+    - - 21.7383
+      - 27.2284
+    - - 21.6314
+      - 27.3546
+    - - 21.5146
+      - 27.4714
+    - - 21.3884
+      - 27.5783
+    - - 21.2539
+      - 27.6743
+    - - 21.1119
+      - 27.7589
+    - - 20.9634
+      - 27.8315
+    - - 20.8094
+      - 27.8916
+    - - 20.651
+      - 27.9388
+    - - 20.4892
+      - 27.9727
+    - - 20.3252
+      - 27.9932
+    - - 20.16
+      - 28.0
+    - - 20.16
+      - 28.0
+  - - - 0.01
+      - 2.0
+    - - 0.01
+      - 2.0
+    - - 0.0168
+      - 1.8348
+    - - 0.0373
+      - 1.6708
+    - - 0.0712
+      - 1.509
+    - - 0.1184
+      - 1.3506
+    - - 0.1785
+      - 1.1966
+    - - 0.2511
+      - 1.0481
+    - - 0.3357
+      - 0.9061
+    - - 0.4317
+      - 0.7716
+    - - 0.5386
+      - 0.6454
+    - - 0.6554
+      - 0.5286
+    - - 0.7816
+      - 0.4217
+    - - 0.9161
+      - 0.3257
+    - - 1.0581
+      - 0.2411
+    - - 1.2066
+      - 0.1685
+    - - 1.3606
+      - 0.1084
+    - - 1.519
+      - 0.0612
+    - - 1.6808
+      - 0.0273
+    - - 1.8448
+      - 0.0068
+    - - 2.01
+      - 0.0
+    - - 2.01
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.96
+    y: 25.16
+  - reference: J1
+    pin: '2'
+    name: /PT
+    net: /PT
+    description: PCB net, function unverified
+    side: front
+    x: 14.42
+    y: 25.16
+  - reference: J1
+    pin: '3'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 11.88
+    y: 25.16
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.26
+    y: 7.865
+  - reference: J4
+    pin: '2'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 20.26
+    y: 10.405
+  - reference: J4
+    pin: '3'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 20.26
+    y: 12.945
+  - reference: J4
+    pin: '4'
+    name: /INT
+    net: /INT
+    description: Interrupt (inferred)
+    side: front
+    x: 20.26
+    y: 15.485
+  - reference: J4
+    pin: '5'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 20.26
+    y: 18.025
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.77
+    y: 1.96
+  - reference: J3
+    pin: '2'
+    name: /SWDIO
+    net: /SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 7.31
+    y: 1.96
+  - reference: J3
+    pin: '3'
+    name: /SWCLK
+    net: /SWCLK
+    description: PCB net, function unverified
+    side: front
+    x: 9.85
+    y: 1.96
+  - reference: J3
+    pin: '4'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.39
+    y: 1.96
+  - reference: J2
+    pin: '1'
+    name: /~{THERM}
+    net: /~{THERM}
+    description: PCB net, function unverified
+    side: front
+    x: 3.985
+    y: 25.26
+  - reference: J2
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.525
+    y: 25.26
+# END generated CAD

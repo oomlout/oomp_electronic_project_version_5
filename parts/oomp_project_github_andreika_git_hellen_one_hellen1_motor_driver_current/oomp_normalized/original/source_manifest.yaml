@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/andreika-git/hellen-one.git
+upstream_commit: 5076e80f26c6b55b28050d13bea6c6bae1ff14c4
+upstream_ref: 5076e80f26c6b55b28050d13bea6c6bae1ff14c4
+upstream_design: kicad/modules/hellen1-motor-driver/hellen1-motor-driver
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-motor-driver/hellen1-motor-driver.kicad_pcb
+  sha256: 02cdd94ffea0e1263eb9682b69b82782b55b56cacb539d76b66292223da9309c
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-motor-driver/hellen1-motor-driver.kicad_sch
+  sha256: 7e6e18ce15261c0e5b7a0e5c4b5e4400fbb2835eceea7d50771c905b56b927ac
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-motor-driver/hellen1-motor-driver.kicad_pro
+  sha256: 8e8e741a5c53c961e503988fd3515158d9796fb5c419d959a12962c8d0bc3e15
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-motor-driver/fp-lib-table
+  sha256: 98af8398cf3e3bb1e76f30bd55a79a40f17bb5030b5a17893c121024deae9408
+- path: hellen1-motor-driver.kicad_dru
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-motor-driver/hellen1-motor-driver.kicad_dru
+  sha256: ddc7da4d66f8d00c9a5230f9c3b22e1116a6aad378114a40a9278546fbad7213
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-motor-driver/sym-lib-table
+  sha256: fbcb932aa4a7e88c120fd451e5ba9d0303ef53b95d99615b6a06e78553ddee2b
+- path: upstream/1-readme.md
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/readme.md
+  sha256: 739473fa4b06462bf0e037a5b033b58d1ee2efe1af4a50f69f9bbf6902372c7d
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/readme.md
+  sha256: 64e5d126094b44c617bca08cf522d9803e564834a2009d8e7f81efe789407e33
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - kicad/modules/hellen1-motor-driver/fp-lib-table
+  - kicad/modules/hellen1-motor-driver/sym-lib-table
+  footprints: 17
+  symbols: 36
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

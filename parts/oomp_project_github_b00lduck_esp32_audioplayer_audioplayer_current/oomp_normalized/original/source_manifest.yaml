@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/b00lduck/esp32-audioplayer.git
+upstream_commit: 86474ca10f2eb89418f9f4a9cc40f315cb1e59d5
+upstream_ref: 86474ca10f2eb89418f9f4a9cc40f315cb1e59d5
+upstream_design: kicad/mainboard/audioplayer
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/b00lduck/esp32-audioplayer/86474ca10f2eb89418f9f4a9cc40f315cb1e59d5/kicad/mainboard/audioplayer.kicad_pcb
+  sha256: eae0d1e40d33fecebac6341b50fecd9df30df87a8e5a5af9abb657102b9fbcd8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/b00lduck/esp32-audioplayer/86474ca10f2eb89418f9f4a9cc40f315cb1e59d5/kicad/mainboard/audioplayer.sch
+  sha256: e035164b2dac5bb878a1a9044460bce75021d8105309f4947c9dce8764f8f0be
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/b00lduck/esp32-audioplayer/86474ca10f2eb89418f9f4a9cc40f315cb1e59d5/kicad/mainboard/audioplayer.pro
+  sha256: 97bd1912acbb5040aca00714ff0cb2431e55b7997abde58098d8e1589f206988
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/b00lduck/esp32-audioplayer/86474ca10f2eb89418f9f4a9cc40f315cb1e59d5/kicad/mainboard/audioplayer-cache.lib
+  sha256: 683249b02983002c3623337edc89f7533f2ea4758b0f95c3d35ec87ac28808fe
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/b00lduck/esp32-audioplayer/86474ca10f2eb89418f9f4a9cc40f315cb1e59d5/LICENSE
+  sha256: 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/b00lduck/esp32-audioplayer/86474ca10f2eb89418f9f4a9cc40f315cb1e59d5/README.md
+  sha256: 4ec64e2d51e914c118926cbe8cedcd948d7fdc184741dd932ff3a4b0927d3ffe
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

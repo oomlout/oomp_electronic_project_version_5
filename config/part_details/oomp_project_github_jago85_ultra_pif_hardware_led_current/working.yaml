@@ -60,3 +60,191 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 939e8b3fe3f7f352c30c594c96b37d7cb4e28adb4b0536329351843c7c8d8dc3
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 37b70ad18d9a97e8dbe2fcf90a887f906008abf916b037630496181bd0662595
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: Q1
+    value: Q_NMOS_GSD
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q2
+    value: Q_NMOS_GSD
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q3
+    value: Q_NMOS_GSD
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R4
+    value: '27'
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_27_ohm
+    candidate: null
+  - reference: J4
+    value: CONN_01X01
+    footprint: Connector_Wire:SolderWirePad_1x01_Drill0.8mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: CONN_01X01
+    footprint: Connector_Wire:SolderWirePad_1x01_Drill0.8mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 1u
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R5
+    value: '56'
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_56_ohm
+    candidate: null
+  - reference: R6
+    value: '82'
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_82_ohm
+    candidate: null
+  - reference: LD1
+    value: LED_RAGB
+    footprint: LED_THT:LED_D5.0mm-4_RGB
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: CONN_01X01
+    footprint: led:SolderWirePad_1x01_SMD_0.8x1.3mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: CONN_01X01
+    footprint: led:SolderWirePad_1x01_SMD_0.8x1.3mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: CONN_01X01
+    footprint: led:SolderWirePad_1x01_SMD_0.8x1.3mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 12.0
+  height: 12.0
+  thickness: 1.6
+  origin:
+  - 94.0
+  - 88.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 12.0
+      - 0.0
+  - - - 0.0
+      - 12.0
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 12.0
+    - - 12.0
+      - 12.0
+  - - - 12.0
+      - 0.0
+    - - 12.0
+      - 12.0
+  holes: []
+  pins:
+  - reference: J4
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.0
+    y: 10.0
+  - reference: J5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.0
+    y: 10.0
+  - reference: J2
+    pin: '1'
+    name: /GREEN
+    net: /GREEN
+    description: PCB net, function unverified
+    side: back
+    x: 6.0
+    y: 2.9
+  - reference: J3
+    pin: '1'
+    name: /RED
+    net: /RED
+    description: PCB net, function unverified
+    side: back
+    x: 4.73
+    y: 2.9
+  - reference: J1
+    pin: '1'
+    name: /BLUE
+    net: /BLUE
+    description: PCB net, function unverified
+    side: back
+    x: 7.27
+    y: 2.9
+# END generated CAD

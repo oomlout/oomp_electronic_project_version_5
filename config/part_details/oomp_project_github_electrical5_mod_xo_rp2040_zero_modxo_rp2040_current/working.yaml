@@ -57,3 +57,242 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6ad235a05a8d2dfb7037f387c97a8528a85fe774c211532b130ac311dcee2bb5
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1da29583b42fd1063bcfa33cb49a1a2fa97b438f8031ac75b65161395f270e9a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: RB551VM-30TE-17
+    footprint: Diode_SMD:D_MELF-RM10_Universal_Handsoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: XBOX_LPC
+    footprint: xbox_lpc:xbox_lpc
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 100Ω
+    footprint: Resistors_Universal:Resistor_SMD+THTuniversal_1206_RM10_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_100_ohm
+    candidate: null
+  - reference: R3
+    value: 100Ω
+    footprint: Resistors_Universal:Resistor_SMD+THTuniversal_1206_RM10_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_100_ohm
+    candidate: null
+  - reference: R2
+    value: 100Ω
+    footprint: Resistors_Universal:Resistor_SMD+THTuniversal_1206_RM10_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_100_ohm
+    candidate: null
+  - reference: U1
+    value: rp2040-zero
+    footprint: RP2040-Zero:rp2040-zero-tht
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 100Ω
+    footprint: Resistors_Universal:Resistor_SMD+THTuniversal_1206_RM10_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_100_ohm
+    candidate: null
+  status: ready
+  width: 42.7
+  height: 27.6
+  thickness: 1.6
+  origin:
+  - 136.7
+  - 42.4
+  outline:
+  - - - 42.7
+      - 25.6
+    - - 42.7
+      - 2.0
+  - - - 40.7
+      - 27.6
+    - - 42.7
+      - 25.6
+  - - - 0.0
+      - 25.6
+    - - 0.0
+      - 2.0
+  - - - 2.0
+      - 27.6
+    - - 40.7
+      - 27.6
+  - - - 2.0
+      - 0.0
+    - - 40.7
+      - 0.0
+  - - - 0.0
+      - 2.0
+    - - 2.0
+      - 0.0
+  - - - 2.0
+      - 27.6
+    - - 0.0
+      - 25.6
+  - - - 42.7
+      - 2.0
+    - - 40.7
+      - 0.0
+  - - - 4.98
+      - 2.09
+    - - 16.98
+      - 2.09
+    - - 16.98
+      - 22.73
+    - - 4.98
+      - 22.73
+    - - 4.98
+      - 2.09
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: LCLK
+    net: LCLK
+    description: PCB net, function unverified
+    side: front
+    x: 39.2
+    y: 21.6
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.66
+    y: 21.6
+  - reference: J1
+    pin: '3'
+    name: LFRAME
+    net: LFRAME
+    description: PCB net, function unverified
+    side: front
+    x: 39.2
+    y: 19.06
+  - reference: J1
+    pin: '4'
+    name: unconnected-(J1-PWR_(v1.6)-Pad4)
+    net: unconnected-(J1-PWR_(v1.6)-Pad4)
+    description: No named connection in PCB
+    side: front
+    x: 36.66
+    y: 19.06
+  - reference: J1
+    pin: '5'
+    name: LRESET
+    net: LRESET
+    description: PCB net, function unverified
+    side: front
+    x: 39.2
+    y: 16.52
+  - reference: J1
+    pin: '6'
+    name: Net-(D1-A)
+    net: Net-(D1-A)
+    description: PCB net, function unverified
+    side: front
+    x: 36.66
+    y: 16.52
+  - reference: J1
+    pin: '7'
+    name: LAD3
+    net: LAD3
+    description: PCB net, function unverified
+    side: front
+    x: 39.2
+    y: 13.98
+  - reference: J1
+    pin: '8'
+    name: LAD2
+    net: LAD2
+    description: PCB net, function unverified
+    side: front
+    x: 36.66
+    y: 13.98
+  - reference: J1
+    pin: '9'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 39.2
+    y: 11.44
+  - reference: J1
+    pin: '10'
+    name: LAD1
+    net: LAD1
+    description: PCB net, function unverified
+    side: front
+    x: 36.66
+    y: 11.44
+  - reference: J1
+    pin: '11'
+    name: LAD0
+    net: LAD0
+    description: PCB net, function unverified
+    side: front
+    x: 39.2
+    y: 8.9
+  - reference: J1
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.66
+    y: 8.9
+  - reference: J1
+    pin: '13'
+    name: unconnected-(J1-SCL-Pad13)
+    net: unconnected-(J1-SCL-Pad13)
+    description: I2C clock (inferred)
+    side: front
+    x: 39.2
+    y: 6.36
+  - reference: J1
+    pin: '14'
+    name: unconnected-(J1-SDA-Pad14)
+    net: unconnected-(J1-SDA-Pad14)
+    description: I2C data (inferred)
+    side: front
+    x: 36.66
+    y: 6.36
+  - reference: J1
+    pin: '15'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 39.2
+    y: 3.82
+  - reference: J1
+    pin: '16'
+    name: unconnected-(J1-SERIRQ_(v1.0)-Pad16)
+    net: unconnected-(J1-SERIRQ_(v1.0)-Pad16)
+    description: No named connection in PCB
+    side: front
+    x: 36.66
+    y: 3.82
+# END generated CAD

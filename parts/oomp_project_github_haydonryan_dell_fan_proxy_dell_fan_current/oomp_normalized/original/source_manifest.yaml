@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/haydonryan/dell-fan-proxy.git
+upstream_commit: dd5ee7fa8cd38eef5c41921eceac7e6d446a4bc0
+upstream_ref: dd5ee7fa8cd38eef5c41921eceac7e6d446a4bc0
+upstream_design: Arduino Shield/dell-fan
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/haydonryan/dell-fan-proxy/dd5ee7fa8cd38eef5c41921eceac7e6d446a4bc0/Arduino%20Shield/dell-fan.kicad_pcb
+  sha256: b4ee8b6eb2a4532448fdd120cb0a2555259ce2a9b2b3a855f435d17faecdb0e4
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/haydonryan/dell-fan-proxy/dd5ee7fa8cd38eef5c41921eceac7e6d446a4bc0/Arduino%20Shield/dell-fan.sch
+  sha256: f2d7fc685f1bc8ebf5423300d0f853452bf64fd02858b8f1535d2c8d188252d9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/haydonryan/dell-fan-proxy/dd5ee7fa8cd38eef5c41921eceac7e6d446a4bc0/Arduino%20Shield/dell-fan.pro
+  sha256: 5355e548d6fdb318a1229d111612f34655107701fbc14a2c4b28a1aed22ac172
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/haydonryan/dell-fan-proxy/dd5ee7fa8cd38eef5c41921eceac7e6d446a4bc0/Arduino%20Shield/dell-fan-cache.lib
+  sha256: bc8ad42cd85eebc89c09886c86c1a9e7654ec8fbbdf674165fc5cdb9fad79555
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/haydonryan/dell-fan-proxy/dd5ee7fa8cd38eef5c41921eceac7e6d446a4bc0/README.md
+  sha256: 61ec8c06710775f1b5ef76ed9c90c171edb6d9f4b4eec1a07fa5b0c92f498cfa
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

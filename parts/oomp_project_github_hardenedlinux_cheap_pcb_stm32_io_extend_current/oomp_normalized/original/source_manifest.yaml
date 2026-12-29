@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/hardenedlinux/cheap-pcb.git
+upstream_commit: 25e0cc0ada7d20e2731903b43f7d8a167f69b0cc
+upstream_ref: 25e0cc0ada7d20e2731903b43f7d8a167f69b0cc
+upstream_design: stm32-io-extend/v1/stm32-io-extend
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/hardenedlinux/cheap-pcb/25e0cc0ada7d20e2731903b43f7d8a167f69b0cc/stm32-io-extend/v1/stm32-io-extend.kicad_pcb
+  sha256: 99401506b2f47840c6f6460930b560775d2897aa80ea3bb174342edd5bc0822d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/hardenedlinux/cheap-pcb/25e0cc0ada7d20e2731903b43f7d8a167f69b0cc/stm32-io-extend/v1/stm32-io-extend.sch
+  sha256: 82a6abcdc376e9338fa86a9ca724455efbbdf9051239c5e69d8f58c282fd8513
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/hardenedlinux/cheap-pcb/25e0cc0ada7d20e2731903b43f7d8a167f69b0cc/stm32-io-extend/v1/stm32-io-extend.pro
+  sha256: d0bab26fa089064ad4700447ee19445516b329e419876a3788b914d745ef0664
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/hardenedlinux/cheap-pcb/25e0cc0ada7d20e2731903b43f7d8a167f69b0cc/stm32-io-extend/v1/stm32-io-extend-cache.lib
+  sha256: 3ddfbffeeb71540b3f7c58688243bbe5f82edf79d57934c5941b7eca06fc9884
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/hardenedlinux/cheap-pcb/25e0cc0ada7d20e2731903b43f7d8a167f69b0cc/LICENSE
+  sha256: a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499
+- path: upstream/2-README
+  source_url: https://raw.githubusercontent.com/hardenedlinux/cheap-pcb/25e0cc0ada7d20e2731903b43f7d8a167f69b0cc/README
+  sha256: 4bc119c519a57b6074e54cfb22b226dd67cdb8419a628696d9ecec3dde997fc1
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

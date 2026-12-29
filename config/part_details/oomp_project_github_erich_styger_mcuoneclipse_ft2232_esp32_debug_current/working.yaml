@@ -61,3 +61,482 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 37eade935430a59ce90ff422d6c6dc5ad44364cfa842f607043f6faf5aac83de
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 91625ef6ee5455e8b7559d1cc16eac57643a32a356f645644cca87857abf89aa
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x03
+    footprint: Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: SWD_JTAG_10pin
+    footprint: McuOnEclipse:SWD_Pin_Header_Straight_2x05_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: FT2232_Breakout
+    footprint: McuOnEclipse:FT2232_Breakout_Pin_Header_Straight_2x19_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 4k3
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R2
+    value: 4k3
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  status: ready
+  width: 39.15
+  height: 51.825
+  thickness: 1.6
+  origin:
+  - 123.325
+  - 65.825
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 51.825
+  - - - 0.0
+      - 51.825
+    - - 39.15
+      - 51.825
+  - - - 39.15
+      - 0.025
+    - - 0.0
+      - 0.0
+  - - - 39.15
+      - 51.825
+    - - 39.15
+      - 0.025
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Rx
+    net: Rx
+    description: Serial receive (inferred)
+    side: front
+    x: 28.525
+    y: 41.15
+  - reference: J1
+    pin: '2'
+    name: Tx
+    net: Tx
+    description: Serial transmit (inferred)
+    side: front
+    x: 28.525
+    y: 43.69
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.525
+    y: 46.23
+  - reference: U2
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.3
+    y: 16.425
+  - reference: U2
+    pin: '2'
+    name: TMS
+    net: TMS
+    description: PCB net, function unverified
+    side: front
+    x: 16.3
+    y: 15.155
+  - reference: U2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.57
+    y: 16.425
+  - reference: U2
+    pin: '4'
+    name: TCLK
+    net: TCLK
+    description: PCB net, function unverified
+    side: front
+    x: 17.57
+    y: 15.155
+  - reference: U2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.84
+    y: 16.425
+  - reference: U2
+    pin: '6'
+    name: TDO
+    net: TDO
+    description: PCB net, function unverified
+    side: front
+    x: 18.84
+    y: 15.155
+  - reference: U2
+    pin: '7'
+    name: Net-(U2-Pad7)
+    net: Net-(U2-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 20.11
+    y: 16.425
+  - reference: U2
+    pin: '8'
+    name: TDI
+    net: TDI
+    description: PCB net, function unverified
+    side: front
+    x: 20.11
+    y: 15.155
+  - reference: U2
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.38
+    y: 16.425
+  - reference: U2
+    pin: '10'
+    name: Net-(U2-Pad10)
+    net: Net-(U2-Pad10)
+    description: PCB net, function unverified
+    side: front
+    x: 21.38
+    y: 15.155
+  - reference: U1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.15
+    y: 2.925
+  - reference: U1
+    pin: '2'
+    name: Net-(U1-Pad2)
+    net: Net-(U1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 5.465
+  - reference: U1
+    pin: '3'
+    name: Net-(U1-Pad3)
+    net: Net-(U1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 8.005
+  - reference: U1
+    pin: '4'
+    name: TCLK
+    net: TCLK
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 10.545
+  - reference: U1
+    pin: '5'
+    name: TDI
+    net: TDI
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 13.085
+  - reference: U1
+    pin: '6'
+    name: TDO
+    net: TDO
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 15.625
+  - reference: U1
+    pin: '7'
+    name: TMS
+    net: TMS
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 18.165
+  - reference: U1
+    pin: '8'
+    name: Net-(U1-Pad8)
+    net: Net-(U1-Pad8)
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 20.705
+  - reference: U1
+    pin: '9'
+    name: Net-(U1-Pad9)
+    net: Net-(U1-Pad9)
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 23.245
+  - reference: U1
+    pin: '10'
+    name: Net-(U1-Pad10)
+    net: Net-(U1-Pad10)
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 25.785
+  - reference: U1
+    pin: '11'
+    name: Net-(U1-Pad11)
+    net: Net-(U1-Pad11)
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 28.325
+  - reference: U1
+    pin: '12'
+    name: Net-(U1-Pad12)
+    net: Net-(U1-Pad12)
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 30.865
+  - reference: U1
+    pin: '13'
+    name: Net-(U1-Pad13)
+    net: Net-(U1-Pad13)
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 33.405
+  - reference: U1
+    pin: '14'
+    name: Net-(U1-Pad14)
+    net: Net-(U1-Pad14)
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 35.945
+  - reference: U1
+    pin: '15'
+    name: Net-(U1-Pad15)
+    net: Net-(U1-Pad15)
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 38.485
+  - reference: U1
+    pin: '16'
+    name: Net-(U1-Pad16)
+    net: Net-(U1-Pad16)
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 41.025
+  - reference: U1
+    pin: '17'
+    name: Net-(U1-Pad17)
+    net: Net-(U1-Pad17)
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 43.565
+  - reference: U1
+    pin: '18'
+    name: Net-(U1-Pad18)
+    net: Net-(U1-Pad18)
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 46.105
+  - reference: U1
+    pin: '19'
+    name: Net-(U1-Pad19)
+    net: Net-(U1-Pad19)
+    description: PCB net, function unverified
+    side: front
+    x: 3.15
+    y: 48.645
+  - reference: U1
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.65
+    y: 48.545
+  - reference: U1
+    pin: '21'
+    name: Net-(U1-Pad21)
+    net: Net-(U1-Pad21)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 46.005
+  - reference: U1
+    pin: '22'
+    name: Net-(U1-Pad22)
+    net: Net-(U1-Pad22)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 43.465
+  - reference: U1
+    pin: '23'
+    name: Tx
+    net: Tx
+    description: Serial transmit (inferred)
+    side: front
+    x: 35.65
+    y: 40.925
+  - reference: U1
+    pin: '24'
+    name: Rx
+    net: Rx
+    description: Serial receive (inferred)
+    side: front
+    x: 35.65
+    y: 38.385
+  - reference: U1
+    pin: '25'
+    name: Net-(U1-Pad25)
+    net: Net-(U1-Pad25)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 35.845
+  - reference: U1
+    pin: '26'
+    name: Net-(U1-Pad26)
+    net: Net-(U1-Pad26)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 33.305
+  - reference: U1
+    pin: '27'
+    name: Net-(U1-Pad27)
+    net: Net-(U1-Pad27)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 30.765
+  - reference: U1
+    pin: '28'
+    name: Net-(U1-Pad28)
+    net: Net-(U1-Pad28)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 28.225
+  - reference: U1
+    pin: '29'
+    name: Net-(U1-Pad29)
+    net: Net-(U1-Pad29)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 25.685
+  - reference: U1
+    pin: '30'
+    name: Net-(U1-Pad30)
+    net: Net-(U1-Pad30)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 23.145
+  - reference: U1
+    pin: '31'
+    name: Net-(U1-Pad31)
+    net: Net-(U1-Pad31)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 20.605
+  - reference: U1
+    pin: '32'
+    name: Net-(U1-Pad32)
+    net: Net-(U1-Pad32)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 18.065
+  - reference: U1
+    pin: '33'
+    name: Net-(U1-Pad33)
+    net: Net-(U1-Pad33)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 15.525
+  - reference: U1
+    pin: '34'
+    name: Net-(U1-Pad34)
+    net: Net-(U1-Pad34)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 12.985
+  - reference: U1
+    pin: '35'
+    name: Net-(U1-Pad35)
+    net: Net-(U1-Pad35)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 10.445
+  - reference: U1
+    pin: '36'
+    name: Net-(U1-Pad36)
+    net: Net-(U1-Pad36)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 7.905
+  - reference: U1
+    pin: '37'
+    name: Net-(U1-Pad37)
+    net: Net-(U1-Pad37)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 5.365
+  - reference: U1
+    pin: '38'
+    name: Net-(U1-Pad38)
+    net: Net-(U1-Pad38)
+    description: PCB net, function unverified
+    side: front
+    x: 35.65
+    y: 2.825
+# END generated CAD

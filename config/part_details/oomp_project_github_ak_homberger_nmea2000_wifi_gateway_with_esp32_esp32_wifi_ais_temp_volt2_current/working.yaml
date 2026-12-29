@@ -60,3 +60,333 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 82e2da7a729ad6c51399e137c4f95ceb288a7b1c55055319227d7e9639882efe
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a8a494db061f45d5e7dd75e7918f9e0ca0f758ea7d27b675ed251f392ad863fb
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: AIS
+    footprint: TerminalBlock:TerminalBlock_bornier-2_P5.08mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: BC547
+    footprint: Package_TO_SOT_THT:TO-92_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: 1N4001
+    footprint: Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 4K7
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_4700_ohm
+    candidate: null
+  - reference: B1
+    value: Buzzer
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: J2
+    value: D24V10F5
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: R3
+    value: 27K
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_27000_ohm
+    candidate: null
+  - reference: J5
+    value: CAN-Transceiver
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: Q2
+    value: BC547
+    footprint: Package_TO_SOT_THT:TO-92_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 3K3
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_3300_ohm
+    candidate: null
+  - reference: R4
+    value: 4K7
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_4700_ohm
+    candidate: null
+  - reference: SW1
+    value: SW_Push
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 33K
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_33000_ohm
+    candidate: null
+  - reference: R2
+    value: 100K
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_100000_ohm
+    candidate: null
+  - reference: U1
+    value: ESP32
+    footprint: ESP32_Devkit_38Pins:ESP32_Devkit_38Pins
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: 1N4148
+    footprint: Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: DS18B20
+    footprint: TerminalBlock:TerminalBlock_bornier-3_P5.08mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Power
+    footprint: TerminalBlock:TerminalBlock_bornier-2_P5.08mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 80.01
+  height: 54.864
+  thickness: 1.6
+  origin:
+  - 96.52
+  - 56.896
+  outline:
+  - - - 0.0
+      - 54.864
+    - - 0.0254
+      - 0.0254
+  - - - 0.0254
+      - 0.0254
+    - - 80.01
+      - 0.0
+  - - - 80.01
+      - 0.0
+    - - 80.01
+      - 54.864
+  - - - 80.01
+      - 54.864
+    - - 0.0
+      - 54.864
+  holes: []
+  pins:
+  - reference: J3
+    pin: '1'
+    name: Net-(J3-Pad1)
+    net: Net-(J3-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 74.93
+    y: 7.874
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 74.93
+    y: 2.794
+  - reference: B1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 27.94
+    y: 44.704
+  - reference: B1
+    pin: '2'
+    name: Net-(B1-Pad2)
+    net: Net-(B1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 47.244
+  - reference: B1
+    pin: '3'
+    name: Net-(B1-Pad3)
+    net: Net-(B1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 49.784
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 40.894
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pad2)
+    net: Net-(J2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 43.434
+  - reference: J2
+    pin: '3'
+    name: Net-(D1-Pad1)
+    net: Net-(D1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 45.974
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 48.514
+  - reference: J2
+    pin: '5'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.08
+    y: 51.054
+  - reference: J5
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 49.53
+    y: 43.434
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 49.53
+    y: 45.974
+  - reference: J5
+    pin: '3'
+    name: Net-(J5-Pad3)
+    net: Net-(J5-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 49.53
+    y: 48.514
+  - reference: J5
+    pin: '4'
+    name: Net-(J5-Pad4)
+    net: Net-(J5-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 49.53
+    y: 51.054
+  - reference: SW1
+    pin: '1'
+    name: Net-(SW1-Pad1)
+    net: Net-(SW1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 34.544
+  - reference: SW1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 34.544
+  - reference: J4
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 74.93
+    y: 37.084
+  - reference: J4
+    pin: '2'
+    name: Net-(J4-Pad2)
+    net: Net-(J4-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 74.93
+    y: 32.004
+  - reference: J4
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 74.93
+    y: 26.924
+  - reference: J1
+    pin: '1'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 74.93
+    y: 19.939
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 74.93
+    y: 14.859
+# END generated CAD

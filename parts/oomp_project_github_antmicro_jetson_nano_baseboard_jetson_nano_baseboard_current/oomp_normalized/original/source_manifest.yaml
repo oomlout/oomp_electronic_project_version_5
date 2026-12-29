@@ -1,0 +1,44 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/jetson-nano-baseboard.git
+upstream_commit: d8d0b2d71ab4cc4bcdb204a09f78be40d4c8cda3
+upstream_ref: d8d0b2d71ab4cc4bcdb204a09f78be40d4c8cda3
+upstream_design: jetson-nano-baseboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-nano-baseboard/d8d0b2d71ab4cc4bcdb204a09f78be40d4c8cda3/jetson-nano-baseboard.kicad_pcb
+  sha256: 8fc7b361091f1ab5b2026f65fc0c0ea42e16caa705cd52e63c3c48e6ba887252
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-nano-baseboard/d8d0b2d71ab4cc4bcdb204a09f78be40d4c8cda3/jetson-nano-baseboard.kicad_sch
+  sha256: 1bd02d35d7efb0923c0ba81c316f3fc00da681c35631c77b23ba59f8b5ced1e6
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-nano-baseboard/d8d0b2d71ab4cc4bcdb204a09f78be40d4c8cda3/jetson-nano-baseboard.kicad_pro
+  sha256: df9d8ef7e70df558e713226b39ef62d1e715ec580c19004db1b45285edd8d7af
+- path: supply.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-nano-baseboard/d8d0b2d71ab4cc4bcdb204a09f78be40d4c8cda3/supply.kicad_sch
+  sha256: 39c1d49840b96ab5b4223bea87df96caeb9c48f2440a5db1df5bd97135f547e8
+- path: usb-debug.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-nano-baseboard/d8d0b2d71ab4cc4bcdb204a09f78be40d4c8cda3/usb-debug.kicad_sch
+  sha256: 4fdacbda183be4cbfcab911298a59ba1d4eabc9fdd029e961304c0f8301da668
+- path: interfaces.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-nano-baseboard/d8d0b2d71ab4cc4bcdb204a09f78be40d4c8cda3/interfaces.kicad_sch
+  sha256: 2ffe89023755c82ae70cb770cdb65b78792c86214b9f6e19adecc6759b07b392
+- path: display.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-nano-baseboard/d8d0b2d71ab4cc4bcdb204a09f78be40d4c8cda3/display.kicad_sch
+  sha256: e39344869b8cd63721e2e905c8e626fda19b050039a35cb864aeb02ae899d574
+- path: id-serial.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-nano-baseboard/d8d0b2d71ab4cc4bcdb204a09f78be40d4c8cda3/id-serial.kicad_sch
+  sha256: 3cf3bc5e1be46cef64406e7e584b91434c0c7ec63d65963ac4682cc5c83a4fc5
+- path: csi.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-nano-baseboard/d8d0b2d71ab4cc4bcdb204a09f78be40d4c8cda3/csi.kicad_sch
+  sha256: a59429099e76cb2a2d9f6d1f59c0444bdc6ce1e98d4b198a4f2ce0bc224b3020
+- path: som.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-nano-baseboard/d8d0b2d71ab4cc4bcdb204a09f78be40d4c8cda3/som.kicad_sch
+  sha256: 31e4900e22f7380e123b795963484e0bd9a25b6a76d7b1f6f1c6b124580dc7bb
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-nano-baseboard/d8d0b2d71ab4cc4bcdb204a09f78be40d4c8cda3/LICENSE
+  sha256: c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-nano-baseboard/d8d0b2d71ab4cc4bcdb204a09f78be40d4c8cda3/README.md
+  sha256: cd964852c997e0c197d31720c5c93efd351953ab6fdc16ad92d33e11a95a4a84
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

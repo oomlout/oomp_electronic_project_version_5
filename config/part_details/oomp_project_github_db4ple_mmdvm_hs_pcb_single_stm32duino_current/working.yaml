@@ -59,3 +59,380 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 91019c28d00592dc469b5500c8afb1ef7b50d55a153ff5b45b09967492f6f245
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 283bdcb34bf32a8cc7ab232574e7beb404d550dbfc65a598e6f6c41b797044a8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: stm32f103c8t6-module-china
+    footprint: myelin-kicad:stm32f103c8t6-module-china
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: RF7021SE
+    footprint: Pin_Headers:Pin_Header_Straight_2x07_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: DISP_I2C
+    footprint: Pin_Headers:Pin_Header_Angled_1x04_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P3
+    value: DISP_SER
+    footprint: Pin_Headers:Pin_Header_Angled_1x03_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P4
+    value: HOST_SER
+    footprint: Pin_Headers:Pin_Header_Angled_1x04_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LEDs:LED_0805
+    side: back
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D2
+    value: LED
+    footprint: LEDs:LED_0805
+    side: back
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D3
+    value: LED
+    footprint: LEDs:LED_0805
+    side: back
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D4
+    value: LED
+    footprint: LEDs:LED_0805
+    side: back
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D5
+    value: LED
+    footprint: LEDs:LED_0805
+    side: back
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D6
+    value: LED
+    footprint: LEDs:LED_0805
+    side: back
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D7
+    value: LED
+    footprint: LEDs:LED_0805
+    side: back
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: R1
+    value: 1K5
+    footprint: Resistors_SMD:R_0805
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_1500_ohm
+    candidate: null
+  - reference: R2
+    value: 1K5
+    footprint: Resistors_SMD:R_0805
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_1500_ohm
+    candidate: null
+  - reference: R3
+    value: 1K5
+    footprint: Resistors_SMD:R_0805
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_1500_ohm
+    candidate: null
+  - reference: R4
+    value: 1K5
+    footprint: Resistors_SMD:R_0805
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_1500_ohm
+    candidate: null
+  - reference: R5
+    value: 1K5
+    footprint: Resistors_SMD:R_0805
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_1500_ohm
+    candidate: null
+  - reference: R6
+    value: 1K5
+    footprint: Resistors_SMD:R_0805
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_1500_ohm
+    candidate: null
+  - reference: R7
+    value: 1K5
+    footprint: Resistors_SMD:R_0805
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_1500_ohm
+    candidate: null
+  status: ready
+  width: 87.63
+  height: 48.26
+  thickness: 1.6
+  origin:
+  - 100.33
+  - 35.56
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 48.26
+  - - - 0.0
+      - 48.26
+    - - 86.36
+      - 48.26
+  - - - 86.36
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 86.36
+      - 0.0
+    - - 87.63
+      - 0.0
+  - - - 86.36
+      - 48.26
+    - - 87.63
+      - 48.26
+  - - - 87.63
+      - 48.26
+    - - 87.63
+      - 0.0
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 82.55
+    y: 11.43
+  - reference: P1
+    pin: '2'
+    name: PAC
+    net: PAC
+    description: PCB net, function unverified
+    side: front
+    x: 82.55
+    y: 13.97
+  - reference: P1
+    pin: '3'
+    name: CE
+    net: CE
+    description: PCB net, function unverified
+    side: front
+    x: 80.01
+    y: 11.43
+  - reference: P1
+    pin: '4'
+    name: SLE
+    net: SLE
+    description: PCB net, function unverified
+    side: front
+    x: 80.01
+    y: 13.97
+  - reference: P1
+    pin: '5'
+    name: SDATA
+    net: SDATA
+    description: PCB net, function unverified
+    side: front
+    x: 77.47
+    y: 11.43
+  - reference: P1
+    pin: '6'
+    name: SREAD
+    net: SREAD
+    description: PCB net, function unverified
+    side: front
+    x: 77.47
+    y: 13.97
+  - reference: P1
+    pin: '7'
+    name: CLKOUT
+    net: CLKOUT
+    description: PCB net, function unverified
+    side: front
+    x: 74.93
+    y: 11.43
+  - reference: P1
+    pin: '8'
+    name: SCLK
+    net: SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 74.93
+    y: 13.97
+  - reference: P1
+    pin: '9'
+    name: DATAOUT
+    net: DATAOUT
+    description: PCB net, function unverified
+    side: front
+    x: 72.39
+    y: 11.43
+  - reference: P1
+    pin: '10'
+    name: Net-(P1-Pad10)
+    net: Net-(P1-Pad10)
+    description: PCB net, function unverified
+    side: front
+    x: 72.39
+    y: 13.97
+  - reference: P1
+    pin: '11'
+    name: Net-(P1-Pad11)
+    net: Net-(P1-Pad11)
+    description: PCB net, function unverified
+    side: front
+    x: 69.85
+    y: 11.43
+  - reference: P1
+    pin: '12'
+    name: DATAIN
+    net: DATAIN
+    description: PCB net, function unverified
+    side: front
+    x: 69.85
+    y: 13.97
+  - reference: P1
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 67.31
+    y: 11.43
+  - reference: P1
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 67.31
+    y: 13.97
+  - reference: P2
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.62
+    y: 10.16
+  - reference: P2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.16
+    y: 10.16
+  - reference: P2
+    pin: '3'
+    name: Net-(P2-Pad3)
+    net: Net-(P2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 10.16
+  - reference: P2
+    pin: '4'
+    name: Net-(P2-Pad4)
+    net: Net-(P2-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 10.16
+  - reference: P3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.48
+    y: 10.16
+  - reference: P3
+    pin: '2'
+    name: DISP_RX
+    net: DISP_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 33.02
+    y: 10.16
+  - reference: P3
+    pin: '3'
+    name: DISP_TX
+    net: DISP_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 35.56
+    y: 10.16
+  - reference: P4
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 22.86
+    y: 38.1
+  - reference: P4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.32
+    y: 38.1
+  - reference: P4
+    pin: '3'
+    name: HOST_RX
+    net: HOST_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 17.78
+    y: 38.1
+  - reference: P4
+    pin: '4'
+    name: HOST_TX
+    net: HOST_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 15.24
+    y: 38.1
+# END generated CAD

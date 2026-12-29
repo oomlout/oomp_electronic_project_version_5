@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Ardumower/ardumower.git
+upstream_commit: 3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87
+upstream_ref: 3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87
+upstream_design: pcb/Produzierte_Platinen/INA169_StromSensor_V1.1_geschlossen/ina169_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Ardumower/ardumower/3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87/pcb/Produzierte_Platinen/INA169_StromSensor_V1.1_geschlossen/ina169_breakout.kicad_pcb
+  sha256: 82ab99192131ee24731e43c4b2d8d330c9d4bb6edbae14c8c0ef10bd91031754
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Ardumower/ardumower/3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87/pcb/Produzierte_Platinen/INA169_StromSensor_V1.1_geschlossen/ina169_breakout.sch
+  sha256: c619bdd894363e903e9300b8c47aa842289f3e9c9804a9a912f931713b5caef0
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Ardumower/ardumower/3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87/pcb/Produzierte_Platinen/INA169_StromSensor_V1.1_geschlossen/ina169_breakout.pro
+  sha256: 6ae9c164d35ae865018a61186f69c1413701bca516d4da27c67ca1ceb8d09f92
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Ardumower/ardumower/3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87/pcb/Produzierte_Platinen/INA169_StromSensor_V1.1_geschlossen/ina169_breakout-cache.lib
+  sha256: 7a96623c6ac6f9000d16c90111fb6cfbb51404933da86ed010d32c4e3bca4594
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Ardumower/ardumower/3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87/README.md
+  sha256: edc3def7c0833932636f9b54303c7fad9f65d45cb129fb80298928816cdb7d0e
+- path: upstream/2-license.txt
+  source_url: https://raw.githubusercontent.com/Ardumower/ardumower/3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87/pcb/license.txt
+  sha256: 62b231a663b3b751ff176ec77deafc54f3522a9482bb39dcc059e9e450d04c67
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/eeucalyptus/ch32v003-usbpd.git
+upstream_commit: b27d3e4057642c0790ce5910f0c49cac60bf25cb
+upstream_ref: b27d3e4057642c0790ce5910f0c49cac60bf25cb
+upstream_design: board/ch32v003_usbpd
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/eeucalyptus/ch32v003-usbpd/b27d3e4057642c0790ce5910f0c49cac60bf25cb/board/ch32v003_usbpd.kicad_pcb
+  sha256: 11046f0b2725a15485ae70f7e4fa8b85014aafeca56d6e315aa5130d50384a66
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/eeucalyptus/ch32v003-usbpd/b27d3e4057642c0790ce5910f0c49cac60bf25cb/board/ch32v003_usbpd.kicad_sch
+  sha256: 4061beed9baee3ce2ca657cd454a0f6342ab09ed471736ab1bd016c9925c6cf5
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/eeucalyptus/ch32v003-usbpd/b27d3e4057642c0790ce5910f0c49cac60bf25cb/board/ch32v003_usbpd.kicad_pro
+  sha256: b836a088da92250a3e34f9a2e03ba6bb89603cda523fc8e6fcabeaca743796c0
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/eeucalyptus/ch32v003-usbpd/b27d3e4057642c0790ce5910f0c49cac60bf25cb/LICENSE
+  sha256: e46f827afecc45d98f8d184a315b1393229778d130eca589eac525b434c90c6e
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/eeucalyptus/ch32v003-usbpd/b27d3e4057642c0790ce5910f0c49cac60bf25cb/README.md
+  sha256: c14316820f17158809b9c31ff3224bfce1fcd5414f6a366d72a93cca3bbf0e65
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

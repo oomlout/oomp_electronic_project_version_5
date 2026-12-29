@@ -60,3 +60,478 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 53f0727c25389ebb5c5d55b493d7b5d82930e740a263be32a70af07850869590
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7de08490040c736967b4e360fe4ad6ea695cdb6e1783620c230a95f32e28409b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: X1
+    value: SG3225CAN 24.0000M-TJGA3
+    footprint: Oscillator:Oscillator_SMD_SeikoEpson_SG8002CE-4Pin_3.2x2.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R3
+    value: 33K
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_33000_ohm
+    candidate: null
+  - reference: R2
+    value: 2.7K
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2700_ohm
+    candidate: null
+  - reference: R1
+    value: 2.7K
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2700_ohm
+    candidate: null
+  - reference: U2
+    value: AP2112-3.3V
+    footprint: Package_TO_SOT_SMD:SOT-23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: U1
+    value: '~'
+    footprint: wiimote-ir-sensor:wiimote-pixart-camera-inline_slim
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 13.0
+  height: 22.5
+  thickness: 1.6
+  origin:
+  - 100.0
+  - 99.0
+  outline:
+  - - - 0.0
+      - 8.5
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 8.5
+    - - 1.5
+      - 8.5
+  - - - 0.0
+      - 12.0
+    - - 0.0
+      - 15.5
+  - - - 0.0
+      - 19.0
+    - - 0.0
+      - 22.5
+  - - - 0.0
+      - 22.5
+    - - 13.0
+      - 22.5
+  - - - 1.5
+      - 12.0
+    - - 0.0
+      - 12.0
+  - - - 1.5
+      - 12.0
+    - - 1.5
+      - 8.5
+  - - - 1.5
+      - 15.5
+    - - 0.0
+      - 15.5
+  - - - 1.5
+      - 19.0
+    - - 0.0
+      - 19.0
+  - - - 1.5
+      - 19.0
+    - - 1.5
+      - 15.5
+  - - - 1.8
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 1.8
+      - 0.0
+    - - 1.8
+      - 5.0
+  - - - 11.2
+      - 0.0
+    - - 11.2
+      - 5.0
+  - - - 11.2
+      - 5.0
+    - - 1.8
+      - 5.0
+  - - - 11.5
+      - 12.0
+    - - 11.5
+      - 8.5
+  - - - 11.5
+      - 12.0
+    - - 13.0
+      - 12.0
+  - - - 11.5
+      - 15.5
+    - - 13.0
+      - 15.5
+  - - - 11.5
+      - 19.0
+    - - 11.5
+      - 15.5
+  - - - 11.5
+      - 19.0
+    - - 13.0
+      - 19.0
+  - - - 13.0
+      - 0.0
+    - - 11.2
+      - 0.0
+  - - - 13.0
+      - 8.5
+    - - 11.5
+      - 8.5
+  - - - 13.0
+      - 8.5
+    - - 13.0
+      - 0.0
+  - - - 13.0
+      - 12.0
+    - - 13.0
+      - 15.5
+  - - - 13.0
+      - 19.0
+    - - 13.0
+      - 22.5
+  holes:
+  - reference: REF**
+    role: locating
+    x: 1.5
+    y: 5.1
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.5
+    y: 19.9
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.5
+    y: 12.15
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.5
+    y: 6.7
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.5
+    y: 8.3
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.5
+    y: 21.5
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.5
+    y: 19.1
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.5
+    y: 7.5
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.5
+    y: 22.3
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.5
+    y: 13.75
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.5
+    y: 5.9
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.5
+    y: 15.35
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.2
+    y: 4.75
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.5
+    y: 13.75
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.5
+    y: 22.3
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.5
+    y: 21.5
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.5
+    y: 5.1
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.5
+    y: 20.7
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.5
+    y: 20.7
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.5
+    y: 19.9
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.5
+    y: 12.95
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.5
+    y: 15.35
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.5
+    y: 12.15
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.5
+    y: 6.7
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.5
+    y: 7.5
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.5
+    y: 12.95
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.5
+    y: 14.55
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.5
+    y: 19.1
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.5
+    y: 5.9
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 1.8
+    y: 4.75
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.5
+    y: 14.55
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 11.5
+    y: 8.3
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: unplated
+  pins:
+  - reference: X1
+    pin: '1'
+    name: unconnected-(X1-~{ST}-Pad1)
+    net: unconnected-(X1-~{ST}-Pad1)
+    description: No named connection in PCB
+    side: front
+    x: 7.7
+    y: 11.5
+  - reference: X1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.7
+    y: 9.1
+  - reference: X1
+    pin: '3'
+    name: /CLK
+    net: /CLK
+    description: PCB net, function unverified
+    side: front
+    x: 5.8
+    y: 9.1
+  - reference: X1
+    pin: '4'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.8
+    y: 11.5
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.35
+    y: 21.25
+  - reference: J1
+    pin: '2'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 4.9
+    y: 19.9
+  - reference: J1
+    pin: '3'
+    name: /CLK
+    net: /CLK
+    description: PCB net, function unverified
+    side: front
+    x: 6.45
+    y: 21.25
+  - reference: J1
+    pin: '4'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 8.0
+    y: 19.9
+  - reference: J1
+    pin: '5'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 9.55
+    y: 21.25
+# END generated CAD

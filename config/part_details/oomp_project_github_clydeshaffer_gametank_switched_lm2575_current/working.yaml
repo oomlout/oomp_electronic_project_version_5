@@ -69,3 +69,180 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 89846d10536c4c71f779b77c4c5ecd2b82ebe86a3fab9a8ddb6f9e39b7ae7ab5
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1291f16cb7ae5dd5262b40c2748a77b11e48a910d0157c3095220e11ee06aa2f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: IC1
+    value: ''
+    footprint: switched-lm2575:TO220-51
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: ''
+    footprint: switched-lm2575:0207_10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100uF
+    footprint: switched-lm2575:E2,5-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: 470uH
+    footprint: switched-lm2575:SMCC12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: switched-lm2575:SPC4077
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 330uF
+    footprint: switched-lm2575:E3,5-8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: UNK5V0
+    value: ''
+    footprint: switched-lm2575:3,81_1,4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: 1N5819-B
+    footprint: switched-lm2575:DO41-7.6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: switched-lm2575:1X02
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: GND0
+    value: ''
+    footprint: switched-lm2575:3,81_1,4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 38.1
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 129.4511
+  - 92.3036
+  outline:
+  - - - 0.0
+      - 5.08
+    - - 0.0
+      - 11.43
+  - - - 17.78
+      - 25.4
+    - - 35.56
+      - 25.4
+  - - - 38.1
+      - 12.7
+    - - 38.1
+      - 0.0
+  - - - 0.0
+      - 11.43
+    - - 5.08
+      - 16.51
+  - - - 5.08
+      - 16.51
+    - - 17.78
+      - 16.51
+  - - - 17.78
+      - 16.51
+    - - 17.78
+      - 25.4
+  - - - 35.56
+      - 25.4
+    - - 35.56
+      - 15.24
+  - - - 35.56
+      - 15.24
+    - - 38.1
+      - 12.7
+  - - - 5.08
+      - 0.0
+    - - 0.0
+      - 5.08
+  - - - 38.1
+      - 0.0
+    - - 5.08
+      - 0.0
+  holes:
+  - reference: '@HOLE0'
+    role: locating
+    x: 26.67
+    y: 21.59
+    drill_x: 3.2766
+    drill_y: 3.2766
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.02
+    y: 4.62
+  - reference: J1
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 28.22
+    y: 7.62
+  - reference: J1
+    pin: '3'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 33.02
+    y: 10.62
+  - reference: JP1
+    pin: '1'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 18.796
+    y: 13.081
+  - reference: JP1
+    pin: '2'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.256
+    y: 13.081
+# END generated CAD

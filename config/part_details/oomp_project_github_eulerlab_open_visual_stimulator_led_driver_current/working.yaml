@@ -53,3 +53,180 @@ catalogue_expansion:
   linked_cad: true
   batch: 8
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6fff8b3d8adca2d05d49bf40fcdfe0e787cd7f5b0189ebc0329528fc74823ca5
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 02c0a6a4567f9f33f923f13a3f94bd48b4770c517e58468a8fb689d2e0b5a857
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Vin
+    footprint: TerminalBlock:TerminalBlock_Altech_AK300-2_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: control_in
+    footprint: Connector_Coaxial_extra:BNC_Amphenol_B6252HB-NPP3G-50_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: LED
+    footprint: TerminalBlock:TerminalBlock_Altech_AK300-2_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: N_chan_mosfet
+    footprint: Package_TO_SOT_SMD:TDSON-8-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q2
+    value: P-Chan_mosfet
+    footprint: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '220'
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_220_ohm
+    candidate: null
+  - reference: R2
+    value: '220'
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_220_ohm
+    candidate: null
+  - reference: R3
+    value: 1k
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+    candidate: null
+  - reference: R4
+    value: 0.5 20W
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_quarter_watt_through_hole_0_5_ohm
+  - reference: RV2
+    value: pot_min5W
+    footprint: Potentiometer_THT:Potentiometer_ACP_CA14-H5_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 67.31
+  height: 33.02
+  thickness: 1.6
+  origin:
+  - 158.75
+  - 68.58
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 33.02
+  - - - 0.0
+      - 33.02
+    - - 67.31
+      - 33.02
+  - - - 67.31
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 67.31
+      - 33.02
+    - - 67.31
+      - 0.0
+  holes:
+  - reference: REF**
+    role: mounting
+    x: 57.15
+    y: 21.59
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 9.144
+    y: 3.8735
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.144
+    y: 8.8735
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 23.1775
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.16
+    y: 28.2575
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.24
+    y: 25.7175
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.16
+    y: 18.0975
+  - reference: J4
+    pin: '1'
+    name: Net-(J4-Pad1)
+    net: Net-(J4-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 59.055
+    y: 9.525
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 59.055
+    y: 4.525
+# END generated CAD

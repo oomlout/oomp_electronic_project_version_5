@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/atx/avr-mqtt-board.git
+upstream_commit: 99b3a15b2a7e24eeb2c614380730657b8760814d
+upstream_ref: 99b3a15b2a7e24eeb2c614380730657b8760814d
+upstream_design: pcb/avr-sensors
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/atx/avr-mqtt-board/99b3a15b2a7e24eeb2c614380730657b8760814d/pcb/avr-sensors.kicad_pcb
+  sha256: a723894b0e1828fe8e498021788259478ffa86d794b945cc7767cb092fe72f41
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/atx/avr-mqtt-board/99b3a15b2a7e24eeb2c614380730657b8760814d/pcb/avr-sensors.sch
+  sha256: c29fef120982a62bfe9a5067e8b21bbde4b99904016aae8a08ccec9e8b7ce1ea
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/atx/avr-mqtt-board/99b3a15b2a7e24eeb2c614380730657b8760814d/pcb/avr-sensors.pro
+  sha256: 5ebb658f758b6cf6a59b7762eb739482f100015287ada7336b777e181c6014a2
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/atx/avr-mqtt-board/99b3a15b2a7e24eeb2c614380730657b8760814d/pcb/avr-sensors-cache.lib
+  sha256: 2552e5696e9823f2830d9d9107394ac7870af62cf319a4ab5d67cf601ca24a6a
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/atx/avr-mqtt-board/99b3a15b2a7e24eeb2c614380730657b8760814d/LICENSE
+  sha256: e1c0ad728983d8a57335e52cf1064f1affd1d454173d8cebd3ed8b4a72b48704
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/atx/avr-mqtt-board/99b3a15b2a7e24eeb2c614380730657b8760814d/README.md
+  sha256: ca4d033a420d96d69cd9aafcc124e7cf1aa7246ed9068ec3ebae76b30f4257b2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

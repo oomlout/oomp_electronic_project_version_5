@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/but0n/IrDA-stm32.git
+upstream_commit: 69753b1289bafc2b1724a423d41b9bd76c13761e
+upstream_ref: 69753b1289bafc2b1724a423d41b9bd76c13761e
+upstream_design: Hardware/ir4stm32
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/but0n/IrDA-stm32/69753b1289bafc2b1724a423d41b9bd76c13761e/Hardware/ir4stm32.kicad_pcb
+  sha256: 6c3730b78b8cfe23073d42b24bdbb3bc5197afdc66f746c2323ef6cca45b4126
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/but0n/IrDA-stm32/69753b1289bafc2b1724a423d41b9bd76c13761e/Hardware/ir4stm32.sch
+  sha256: 81903986d9967b828cbc2590bf9c1afbc538d2d6d197373708d969e011227ada
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/but0n/IrDA-stm32/69753b1289bafc2b1724a423d41b9bd76c13761e/Hardware/ir4stm32.pro
+  sha256: ba0dc860d55ecca27937fb229ad1fca92b59c08087bda47bbb7ecc68043ddeab
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/but0n/IrDA-stm32/69753b1289bafc2b1724a423d41b9bd76c13761e/Hardware/ir4stm32-cache.lib
+  sha256: 49f6a7eaed082f677aed59f7d6c8a2f9f2af055202e5a21fbfb78f3ba88b3f33
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/but0n/IrDA-stm32/69753b1289bafc2b1724a423d41b9bd76c13761e/README.md
+  sha256: 39ce45b744dc644cb2cdc56989cb7a136013e2f3393fd67f001726fd804587f1
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -61,3 +61,60 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 60b2a827e0a709bb3204b7b2a4f1fcc62fa5bdee94600c6ccea0742b19aeb19a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b5036ee2f906fb908a7d4ff3176a0724ceb2b3343de9453f68f5ebc71f814474
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U2
+    value: ATtiny85-20SU
+    footprint: attiny_x4-x5_adapter:SOIJ-8_5.3x5.3mm_P1.27mm_Flipped
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: ATtiny402-SS
+    footprint: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 9.5
+  height: 6.0
+  thickness: 1.6
+  origin:
+  - 145.25
+  - 97.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 6.0
+  - - - 0.0
+      - 6.0
+    - - 9.5
+      - 6.0
+  - - - 9.5
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 9.5
+      - 6.0
+    - - 9.5
+      - 0.0
+  holes: []
+  pins: []
+# END generated CAD

@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/eivindbohler/tinyllama2.git
+upstream_commit: 590d78670a59858ba2f0cd507eb1e80f3dfce37b
+upstream_ref: 590d78670a59858ba2f0cd507eb1e80f3dfce37b
+upstream_design: wavetable-adapter/kicad/TinyLlama-Wavetable
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/eivindbohler/tinyllama2/590d78670a59858ba2f0cd507eb1e80f3dfce37b/wavetable-adapter/kicad/TinyLlama-Wavetable.kicad_pcb
+  sha256: 037d821a5f196b29be115f6bd84cfa713756aa0ff980419521c4cb6a616cfef8
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/eivindbohler/tinyllama2/590d78670a59858ba2f0cd507eb1e80f3dfce37b/wavetable-adapter/kicad/TinyLlama-Wavetable.kicad_sch
+  sha256: 22acbc1cd228e6256e29297ed912a9f01e8c0a6729fb818807736fe150570aad
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/eivindbohler/tinyllama2/590d78670a59858ba2f0cd507eb1e80f3dfce37b/wavetable-adapter/kicad/TinyLlama-Wavetable.kicad_pro
+  sha256: 6fd968661132310f5b581f7e173f08f1f40897c87523a385aa2514fa0d421fad
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/eivindbohler/tinyllama2/590d78670a59858ba2f0cd507eb1e80f3dfce37b/wavetable-adapter/kicad/fp-lib-table
+  sha256: 83f4433887d7512bb131b1eb7b11ba51265b8a3cbf4405839c9cfb096c718faa
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/eivindbohler/tinyllama2/590d78670a59858ba2f0cd507eb1e80f3dfce37b/wavetable-adapter/kicad/sym-lib-table
+  sha256: fed2f06c61ab57854b48f347ee13874ada839b3e5c77f13b387ea7778873b597
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/eivindbohler/tinyllama2/590d78670a59858ba2f0cd507eb1e80f3dfce37b/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/eivindbohler/tinyllama2/590d78670a59858ba2f0cd507eb1e80f3dfce37b/README.md
+  sha256: 67b983f3e171dfaf22941aeca8b9ca74a39ef24c185f3aeac104a513416759b6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - wavetable-adapter/kicad/fp-lib-table
+  - wavetable-adapter/kicad/sym-lib-table
+  footprints: 11
+  symbols: 29
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -60,3 +60,354 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 209f786f1be82ce227cbfd1dcac3b5a1a5161fe866e6cc690760c17b5cf7aee7
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: dea08b63e23e3dba06492afdd2adf526718c360ea5a1a0932baffb3d8deb4e7c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: Power
+    footprint: TerminalBlock:TerminalBlock_bornier-2_P5.08mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: Ant.
+    footprint: Connector_Pin:Pin_D1.0mm_L10.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: D24V10F5
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: U1
+    value: esp32_38_pins
+    footprint: ESP32_Devkit_38Pins:ESP32_Devkit_38Pins
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3-2
+    value: 433MHz Receiver
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: D1
+    value: 1N4001
+    footprint: Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: BC547
+    footprint: Package_TO_SOT_THT:TO-92_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: CAN-Transceiver
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J6
+    value: Ant.
+    footprint: Connector_Pin:Pin_D1.0mm_L10.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: 433 MHz Transmitter
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J3-1
+    value: Ant
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R1
+    value: 3K3
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_3300_ohm
+    candidate: null
+  - reference: B1
+    value: Buzzer
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  status: ready
+  width: 69.85
+  height: 50.8
+  thickness: 1.6
+  origin:
+  - 63.5
+  - 95.25
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 69.85
+      - 0.0
+  - - - 0.0
+      - 50.8
+    - - 0.0
+      - 0.0
+  - - - 69.85
+      - 0.0
+    - - 69.85
+      - 50.8
+  - - - 69.85
+      - 50.8
+    - - 0.0
+      - 50.8
+  holes: []
+  pins:
+  - reference: J3
+    pin: '1'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 65.405
+    y: 16.51
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 65.405
+    y: 21.59
+  - reference: J5
+    pin: '1'
+    name: Net-(J1-Pad4)
+    net: Net-(J1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 2.54
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 2.54
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pad2)
+    net: Net-(J2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 5.08
+  - reference: J2
+    pin: '3'
+    name: Net-(D1-Pad1)
+    net: Net-(D1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 7.62
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 10.16
+  - reference: J2
+    pin: '5'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.05
+    y: 12.7
+  - reference: J3-2
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 35.56
+    y: 17.78
+  - reference: J3-2
+    pin: '2'
+    name: Net-(J3-2-Pad2)
+    net: Net-(J3-2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 38.1
+    y: 17.78
+  - reference: J3-2
+    pin: '3'
+    name: Net-(J3-2-Pad3)
+    net: Net-(J3-2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 17.78
+  - reference: J3-2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 43.18
+    y: 17.78
+  - reference: J4
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 41.91
+    y: 2.54
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 41.91
+    y: 5.08
+  - reference: J4
+    pin: '3'
+    name: Net-(J4-Pad3)
+    net: Net-(J4-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 41.91
+    y: 7.62
+  - reference: J4
+    pin: '4'
+    name: Net-(J4-Pad4)
+    net: Net-(J4-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 41.91
+    y: 10.16
+  - reference: J6
+    pin: '1'
+    name: Net-(J3-1-Pad1)
+    net: Net-(J3-1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 10.16
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.16
+    y: 10.16
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 7.62
+  - reference: J1
+    pin: '3'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.16
+    y: 5.08
+  - reference: J1
+    pin: '4'
+    name: Net-(J1-Pad4)
+    net: Net-(J1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 2.54
+  - reference: J3-1
+    pin: '1'
+    name: Net-(J3-1-Pad1)
+    net: Net-(J3-1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 17.78
+  - reference: J3-1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 17.78
+  - reference: J3-1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.62
+    y: 17.78
+  - reference: J3-1
+    pin: '4'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.16
+    y: 17.78
+  - reference: B1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 62.865
+    y: 45.72
+  - reference: B1
+    pin: '2'
+    name: Net-(B1-Pad2)
+    net: Net-(B1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 62.865
+    y: 43.18
+  - reference: B1
+    pin: '3'
+    name: Net-(B1-Pad3)
+    net: Net-(B1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 62.865
+    y: 40.64
+# END generated CAD

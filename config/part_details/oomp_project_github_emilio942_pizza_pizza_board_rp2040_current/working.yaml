@@ -48,3 +48,224 @@ catalogue_expansion:
   linked_cad: true
   batch: 8
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: b5d8237c78ba4aefaf880eaeb16a8238e24f1a5e6df8eb9346f553759c316d5c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c3852d832328aaa66513fddd36d7ae502f0029f8bb0002e6700ceea11dd8480d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: RP2040
+    footprint: Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP5.6x5.6mm
+    side: front
+    status: matched
+    oomp_id: electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040
+    candidate: null
+  - reference: U2
+    value: W25Q16JVSSIQ
+    footprint: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: USB_C
+    footprint: Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: Y1
+    value: 12MHz
+    footprint: Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm
+    side: front
+    status: matched
+    oomp_id: electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: SW1
+    value: RESET
+    footprint: Button_Switch_SMD:SW_SPST_CK_RS282G05A3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: R1
+    value: 330R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  status: ready
+  width: 50.0
+  height: 80.0
+  thickness: 1.6
+  origin:
+  - 0.0
+  - 0.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 50.0
+      - 0.0
+    - - 50.0
+      - 80.0
+    - - 0.0
+      - 80.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: A1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 21.75
+    y: 1.16
+  - reference: J1
+    pin: A4
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.55
+    y: 1.16
+  - reference: J1
+    pin: A5
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.75
+    y: 1.16
+  - reference: J1
+    pin: A6
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 24.75
+    y: 1.16
+  - reference: J1
+    pin: A7
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.25
+    y: 1.16
+  - reference: J1
+    pin: A8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 26.25
+    y: 1.16
+  - reference: J1
+    pin: A9
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.45
+    y: 1.16
+  - reference: J1
+    pin: A12
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 28.25
+    y: 1.16
+  - reference: J1
+    pin: B1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 28.25
+    y: 1.16
+  - reference: J1
+    pin: B4
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.45
+    y: 1.16
+  - reference: J1
+    pin: B5
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 26.25
+    y: 1.16
+  - reference: J1
+    pin: B6
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 25.25
+    y: 1.16
+  - reference: J1
+    pin: B7
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 24.75
+    y: 1.16
+  - reference: J1
+    pin: B8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.75
+    y: 1.16
+  - reference: J1
+    pin: B9
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.55
+    y: 1.16
+  - reference: J1
+    pin: B12
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 21.75
+    y: 1.16
+# END generated CAD

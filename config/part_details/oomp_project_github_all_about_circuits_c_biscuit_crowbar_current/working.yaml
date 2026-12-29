@@ -63,3 +63,155 @@ hardware_intake:
   notices: 4
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 220418ede58799af00381d7080d1d74d725c6b70d949c87af48db170dcc0a05b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: be7131456091a4e69c4305f1e1946785ad63f8cfdaba8e2679b4ca8269946137
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D2
+    value: RED
+    footprint: LEDs:LED-5MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LM431
+    footprint: TO_SOT_Packages_SMD:SOT-23_Handsoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sot_23
+  - reference: R3
+    value: '200'
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_200_ohm
+    candidate: null
+  - reference: R1
+    value: 3.48K
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_3480_ohm
+  - reference: R2
+    value: 2.49K
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_2490_ohm
+  - reference: R4
+    value: '220'
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_200_ohm
+    candidate: null
+  - reference: P1
+    value: CONN_01X01
+    footprint: Wire_Pads:SolderWirePad_single_SMD_5x10mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: CONN_01X01
+    footprint: Wire_Pads:SolderWirePad_single_SMD_5x10mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: F1
+    value: 3A
+    footprint: C-BISCUIT:3549-BLADE-CLIP
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: BT137S
+    footprint: TO_SOT_Packages_SMD:TO-252-2Lead
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P3
+    value: CONN_01X01
+    footprint: Wire_Pads:SolderWirePad_single_SMD_5x10mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P4
+    value: CONN_01X01
+    footprint: Wire_Pads:SolderWirePad_single_SMD_5x10mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 13.0
+  height: 37.2
+  thickness: 1.6
+  origin:
+  - 102.6
+  - 49.2
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 13.0
+      - 0.0
+  - - - 0.0
+      - 37.2
+    - - 0.0
+      - 0.0
+  - - - 13.0
+      - 0.0
+    - - 13.0
+      - 37.2
+  - - - 13.0
+      - 37.2
+    - - 0.0
+      - 37.2
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: /SUPPLY
+    net: /SUPPLY
+    description: PCB net, function unverified
+    side: front
+    x: 6.6
+    y: 3.6
+  - reference: P2
+    pin: '1'
+    name: /DEVICE
+    net: /DEVICE
+    description: PCB net, function unverified
+    side: front
+    x: 6.6
+    y: 33.8
+  - reference: P3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 6.6
+    y: 33.8
+  - reference: P4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 6.6
+    y: 3.6
+# END generated CAD

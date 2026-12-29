@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/Ingwie/OpenAVRc_Hw.git
+upstream_commit: adde23772d05da8c5463a333bbcf6ecb02b8b961
+upstream_ref: adde23772d05da8c5463a333bbcf6ecb02b8b961
+upstream_design: PCB openXsensor/openXsensor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Ingwie/OpenAVRc_Hw/adde23772d05da8c5463a333bbcf6ecb02b8b961/PCB%20openXsensor/openXsensor.kicad_pcb
+  sha256: cf315ad4787b994fb64c84d07f6a261a11439bee70f9e0e71793c016eef691f4
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Ingwie/OpenAVRc_Hw/adde23772d05da8c5463a333bbcf6ecb02b8b961/PCB%20openXsensor/openXsensor.sch
+  sha256: 6ab258f3e49cb569078e53d2b0b0caa5933e93df63118e832191f3eace5eee3d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Ingwie/OpenAVRc_Hw/adde23772d05da8c5463a333bbcf6ecb02b8b961/PCB%20openXsensor/openXsensor.pro
+  sha256: 3bccc7ee11369eefb961d0a86575684043adaa4d3a259116cea7940713d7bf41
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Ingwie/OpenAVRc_Hw/adde23772d05da8c5463a333bbcf6ecb02b8b961/PCB%20openXsensor/openXsensor-cache.lib
+  sha256: d3b8d0e0895fb386b6bcbc25730b5686255a3883ad868661980f1815afcece83
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Ingwie/OpenAVRc_Hw/adde23772d05da8c5463a333bbcf6ecb02b8b961/README.md
+  sha256: 2c29899de5d6546ecf5e78334e90b3611c5c4dab4b51dc22c84caa758545195e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -61,3 +61,198 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ff2685766c39915f343e433102f07f011f53b82db0d37bbea3614de073062fb6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 40a3170bdd6832e167bb1d02a5fe475982220bfe0f80d7383c4d7f8602f27792
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: X1
+    value: 16MHz
+    footprint: XTAL4P
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: SM0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: R5
+    value: 3.3k
+    footprint: SM0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_3300_ohm
+    candidate: null
+  - reference: U1
+    value: ATMEGAXU2
+    footprint: QFN32
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: 10p
+    footprint: NETWORK0606
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: 1u
+    footprint: NETWORK1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: '33'
+    footprint: NETWORK0606
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: AVRISP6
+    footprint: SMTEDGE6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: USB
+    footprint: USBPCB
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 12.0
+  height: 16.5
+  thickness: 1.6
+  origin:
+  - 51.0
+  - 40.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 12.0
+      - 0.0
+  - - - 0.0
+      - 12.0
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 12.0
+    - - 0.0
+      - 16.0
+  - - - 0.0
+      - 16.0
+    - - 0.0
+      - 16.5
+  - - - 0.0
+      - 16.5
+    - - 12.0
+      - 16.5
+  - - - 12.0
+      - 0.0
+    - - 12.0
+      - 12.0
+  - - - 12.0
+      - 12.0
+    - - 12.0
+      - 16.0
+  - - - 12.0
+      - 16.5
+    - - 12.0
+      - 16.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: N-0000026
+    net: N-0000026
+    description: PCB net, function unverified
+    side: front
+    x: 6.9286
+    y: 14.7349
+  - reference: J1
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 6.9286
+    y: 14.7349
+  - reference: J1
+    pin: '3'
+    name: N-0000021
+    net: N-0000021
+    description: PCB net, function unverified
+    side: front
+    x: 4.3886
+    y: 14.7349
+  - reference: J1
+    pin: '4'
+    name: N-0000013
+    net: N-0000013
+    description: PCB net, function unverified
+    side: back
+    x: 4.3886
+    y: 14.7349
+  - reference: J1
+    pin: '5'
+    name: N-0000025
+    net: N-0000025
+    description: PCB net, function unverified
+    side: front
+    x: 1.8486
+    y: 14.7349
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.8486
+    y: 14.7349
+  - reference: P1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 9.81
+    y: 6.5672
+  - reference: P1
+    pin: '2'
+    name: N-0000018
+    net: N-0000018
+    description: PCB net, function unverified
+    side: back
+    x: 7.0795
+    y: 6.8847
+  - reference: P1
+    pin: '3'
+    name: N-0000019
+    net: N-0000019
+    description: PCB net, function unverified
+    side: back
+    x: 4.9205
+    y: 6.8847
+  - reference: P1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.19
+    y: 6.5672
+# END generated CAD

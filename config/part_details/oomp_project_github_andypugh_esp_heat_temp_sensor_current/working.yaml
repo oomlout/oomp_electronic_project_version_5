@@ -60,3 +60,208 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: b80434c887f4702fae8468ca2770dbca1673219b8510d78d6b5f4b0cd7659955
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e1f06ba578430e45f4553f8e41a80e54d37145189c6b7e5fe191295591e0ff2c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Screw_Terminal_01x03
+    footprint: Connectors_Phoenix:PhoenixContact_MCV-G_03x3.50mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x03_Female
+    footprint: MyParts:Amphenol_FCI_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x03_Female
+    footprint: MyParts:RSProClamp
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: DS18B20
+    footprint: TO_SOT_Packages_THT:TO-92_Molded_Wide_Reverse
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: DS18B20
+    footprint: TO_SOT_Packages_THT:TO-92_Molded_Wide_Reverse
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LEDs:LED_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: R1
+    value: R1
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 38.1
+  thickness: 1.6
+  origin:
+  - 119.38
+  - 73.66
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 25.4
+      - 0.0
+  - - - 0.0
+      - 38.1
+    - - 0.0
+      - 0.0
+  - - - 25.4
+      - 0.0
+    - - 25.4
+      - 38.1
+  - - - 25.4
+      - 38.1
+    - - 0.0
+      - 38.1
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 9.144
+    y: 22.352
+  - reference: J1
+    pin: '2'
+    name: Net-(D1-Pad1)
+    net: Net-(D1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 12.644
+    y: 22.352
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pad3)
+    net: Net-(J1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 16.144
+    y: 22.352
+  - reference: J2
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 17.526
+  - reference: J2
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 25.146
+  - reference: J2
+    pin: '2'
+    name: Net-(D1-Pad1)
+    net: Net-(D1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 12.62
+    y: 17.526
+  - reference: J2
+    pin: '2'
+    name: Net-(D1-Pad1)
+    net: Net-(D1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 12.62
+    y: 25.146
+  - reference: J2
+    pin: '3'
+    name: Net-(J1-Pad3)
+    net: Net-(J1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 17.62
+    y: 17.526
+  - reference: J2
+    pin: '3'
+    name: Net-(J1-Pad3)
+    net: Net-(J1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 17.62
+    y: 25.146
+  - reference: J3
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 20.066
+  - reference: J3
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 25.146
+  - reference: J3
+    pin: '2'
+    name: Net-(D1-Pad1)
+    net: Net-(D1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 20.066
+  - reference: J3
+    pin: '2'
+    name: Net-(D1-Pad1)
+    net: Net-(D1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 25.146
+  - reference: J3
+    pin: '3'
+    name: Net-(J1-Pad3)
+    net: Net-(J1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 20.066
+  - reference: J3
+    pin: '3'
+    name: Net-(J1-Pad3)
+    net: Net-(J1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 25.146
+# END generated CAD

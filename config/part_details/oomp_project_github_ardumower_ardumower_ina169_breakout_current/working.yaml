@@ -62,3 +62,208 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 3c0d389c76a66199318c966fa580d3811ac76f03065e2937b8375d30e29ac3c6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 015b99e2d6cc18fd339e30cc6052b6ee31778c2751954311f8f1b6292db7d067
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitors_SMD:C_1206
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 0.1 1% 2W
+    footprint: Resistors_SMD:R_2512
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_2512_0_1_ohm
+    candidate: null
+  - reference: R2
+    value: 10K 1%
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10K 1%
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U1
+    value: INA169_IC
+    footprint: TO_SOT_Packages_SMD:SOT-23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: 5A
+    footprint: Connectors:GS2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: INA169 Breakout 2,5 / 5A (short pad JP1)
+    footprint: Zimprich:ina169_breakout_footprint_mit_unterem_Lötpad
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 22.94
+  height: 21.6
+  thickness: 1.6
+  origin:
+  - 136.57
+  - 91.79
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 22.94
+      - 0.0
+  - - - 0.0
+      - 21.6
+    - - 0.0
+      - 0.0
+  - - - 22.94
+      - 0.0
+    - - 22.94
+      - 21.6
+  - - - 22.94
+      - 21.6
+    - - 0.0
+      - 21.6
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: Net-(JP1-Pad1)
+    net: Net-(JP1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 19.0
+    y: 11.3975
+  - reference: JP1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.28
+    y: 11.3975
+  - reference: J1
+    pin: '1'
+    name: /VCC
+    net: /VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.3431
+    y: 19.0556
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.8831
+    y: 19.0556
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.0431
+    y: 6.3556
+  - reference: J1
+    pin: '3'
+    name: /Vin-
+    net: /Vin-
+    description: PCB net, function unverified
+    side: front
+    x: 10.1531
+    y: 5.7206
+  - reference: J1
+    pin: '3'
+    name: /Vin-
+    net: /Vin-
+    description: PCB net, function unverified
+    side: front
+    x: 10.1531
+    y: 8.8956
+  - reference: J1
+    pin: '3'
+    name: /Vin-
+    net: /Vin-
+    description: PCB net, function unverified
+    side: front
+    x: 11.4231
+    y: 16.5156
+  - reference: J1
+    pin: '3'
+    name: /Vin-
+    net: /Vin-
+    description: PCB net, function unverified
+    side: front
+    x: 11.4231
+    y: 19.0556
+  - reference: J1
+    pin: '4'
+    name: /Vin+
+    net: /Vin+
+    description: PCB net, function unverified
+    side: front
+    x: 13.9631
+    y: 16.5156
+  - reference: J1
+    pin: '4'
+    name: /Vin+
+    net: /Vin+
+    description: PCB net, function unverified
+    side: front
+    x: 13.9631
+    y: 19.0556
+  - reference: J1
+    pin: '4'
+    name: /Vin+
+    net: /Vin+
+    description: PCB net, function unverified
+    side: back
+    x: 15.2331
+    y: 5.7206
+  - reference: J1
+    pin: '4'
+    name: /Vin+
+    net: /Vin+
+    description: PCB net, function unverified
+    side: front
+    x: 15.2331
+    y: 8.8956
+  - reference: J1
+    pin: '5'
+    name: /Out
+    net: /Out
+    description: PCB net, function unverified
+    side: front
+    x: 16.5031
+    y: 19.0556
+  - reference: J1
+    pin: '5'
+    name: /Out
+    net: /Out
+    description: PCB net, function unverified
+    side: front
+    x: 19.0431
+    y: 16.5156
+# END generated CAD

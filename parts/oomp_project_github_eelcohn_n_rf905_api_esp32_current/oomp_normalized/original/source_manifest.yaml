@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/eelcohn/nRF905-API.git
+upstream_commit: 228f9d6da316d60b5c31782bf4ee621c6bac2fdf
+upstream_ref: 228f9d6da316d60b5c31782bf4ee621c6bac2fdf
+upstream_design: hardware/ESP32/ESP32
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/ESP32/ESP32.kicad_pcb
+  sha256: cbe7ca60e2c6b542d81572cfe57e5c8a907f118b13b11a937d9272ba1b1f3838
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/ESP32/ESP32.sch
+  sha256: 710b407a2281dbe56eea116eb8a88b8308dafbf8df51c4bfd6aac976638d2db7
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/ESP32/ESP32.pro
+  sha256: 9f1c73a628bf58ef4080f23e869e0a76e14e2bf49602fb94510c72d5347be19b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/ESP32/ESP32-cache.lib
+  sha256: c07256690db825b5af22d46ca1d17bbb9888dcee25f1497a9417e3e9fe45da8e
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/LICENSE
+  sha256: b8b3208f91591f8017bbcc430e0c24ddd9f914e2701257ccd3eb3492cdfe0fe6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/README.md
+  sha256: fbe28eec557faa0eef8d74de0116d37edc785519cdc7320b6920eac1676066cc
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

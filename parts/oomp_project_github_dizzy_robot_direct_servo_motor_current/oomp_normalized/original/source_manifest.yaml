@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/DizzyRobot/DirectServo.git
+upstream_commit: fb943000ca8baef56c25ec256ec7dac916cd0572
+upstream_ref: fb943000ca8baef56c25ec256ec7dac916cd0572
+upstream_design: Schematic/motor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/DizzyRobot/DirectServo/fb943000ca8baef56c25ec256ec7dac916cd0572/Schematic/motor.kicad_pcb
+  sha256: bf8fe0851429aa401d602bdea2b7fd1d1698cc1426363b0deefab49a93bbde24
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/DizzyRobot/DirectServo/fb943000ca8baef56c25ec256ec7dac916cd0572/Schematic/motor.sch
+  sha256: 0ae470ace688b0c7955d78b65bbf31d8732bf3067d0c128e048426d2b9ede9dd
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/DizzyRobot/DirectServo/fb943000ca8baef56c25ec256ec7dac916cd0572/Schematic/motor.pro
+  sha256: c0523d8a017e4abeb676ce2075e00d100b231fcdbcaf7337a9e7873d4df7e2b4
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/DizzyRobot/DirectServo/fb943000ca8baef56c25ec256ec7dac916cd0572/Schematic/motor-cache.lib
+  sha256: d84b2852b882fb48f392ccb5ceb9613017cb519d0557f9709a9a3cbabf73a3e7
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/DizzyRobot/DirectServo/fb943000ca8baef56c25ec256ec7dac916cd0572/README.md
+  sha256: 5b85acf7078355c0edb1534fd0201db4f47fa5b2192614cb045fe9ff16a586df
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2
