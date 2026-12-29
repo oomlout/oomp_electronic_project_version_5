@@ -1,0 +1,200 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 28c61eea73df401c48883a6f19e0fa6779381c6efd842d2ff501f908b27a188d
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fs2jgbc7\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: a335b336fe4cdf8d2477ef14cfcd24a5bbedb3a7349585333c41f604294208df
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fs2jgbc7\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 00d038d269de2686a7636140e73537defd303926352c4f5d93508ea3e09b2f03
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fs2jgbc7\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 4d77829b780fb57feb415012b3ca3af551169d459b571b31f6b536034b7c1bf5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fs2jgbc7\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 706b84b64acf85da001b816dba36e68ddd9526f8304a700625bc7962f6bbd3d6
+  working.kicad_sch: d7ee19220b1c136fbfcd2dba025e74c354b2b98564e0c86406f1558dd0f4241d
+  working.kicad_pro: 00d038d269de2686a7636140e73537defd303926352c4f5d93508ea3e09b2f03
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 14
+  symbols_converted: 0
+  symbols_skipped: 17
+footprints:
+- reference: K1
+  source: kicad-libraries:S3B-PH-SM4
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: kicad-libraries:SO-8
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Ref**
+  source: kicad-libraries:Logo_31x31
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Fiducial_Mark
+  source: kicad-libraries:Fiducial_Mark
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Fiducial_Mark
+  source: kicad-libraries:Fiducial_Mark
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: kicad-libraries:C0603E
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005a04a1b9
+- reference: C2
+  source: kicad-libraries:3528-21
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P1
+  source: kicad-libraries:CON-SENSOR
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: kicad-libraries:R0603E
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: kicad-libraries:R0603E
+  status: skipped
+  oomp_id: electronic_resistor_0603_1000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005a04a1ec
+- reference: U2
+  source: kicad-libraries:DRILL_NP
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U3
+  source: kicad-libraries:DRILL_NP
+  status: skipped
+  reason: No approved OOMP match.
+- reference: VAL
+  source: kicad-libraries:WEEE_7mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: VAL
+  source: kicad-libraries:CE_5mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - R1
+  source: cache:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: cache:C
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 98f9cdb1-c762-5e26-ac11-12cd5f0eee01
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: cache:R
+  status: skipped
+  oomp_id: electronic_resistor_0603_1000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: bc00559d-2801-51d0-947a-9ee0f990e947
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: cache:CP1
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - K1
+  source: cache:CONN_3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U3
+  source: cache:DRILL
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: cache:DRILL
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: cache:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: cache:CAT24C
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: cache:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR08'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P1
+  source: cache:CON-SENSOR
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 9
+  netlist_nets: 12
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

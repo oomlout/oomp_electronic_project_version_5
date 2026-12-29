@@ -1,0 +1,126 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 12a2e8b2dd5ebe5343f3ff39223eea1ba91b7fd90057042155b8be979796a375
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kw5tgeki\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: ba9adeb24725a104ff16eac771ed24e7324e80fb17549d48ec85223fba94a3a0
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kw5tgeki\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: bb8cbba0966730c5c2f3ea65b92bfd5ec422b1224c2788bc4f2a33f144decea2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kw5tgeki\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 1e1b2e1c736c62ce51437e4b6cd6bc64b5df20f202b8262ed610685e7bf50c6e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kw5tgeki\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: dc95e0f766a5b41a705e486fd0d62b6d40b67aa43a2d380765c932a2d5bb2231
+  working.kicad_sch: 8da8a72791df1f3c1738c533482560983aa4102011a12b0c53b3e1966ae897d1
+  working.kicad_pro: bb8cbba0966730c5c2f3ea65b92bfd5ec422b1224c2788bc4f2a33f144decea2
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 10
+footprints:
+- reference: P7
+  source: Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P8
+  source: Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P11
+  source: Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P12
+  source: Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P1
+  source: Pin_Headers:Pin_Header_Straight_2x04_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P2
+  source: Pin_Headers:Pin_Header_Straight_2x03_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P5
+  source: Pin_Headers:Pin_Header_Angled_1x03
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P6
+  source: Pin_Headers:Pin_Header_Angled_1x03
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR01'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P5
+  source: cache:CONN_01X03
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P6
+  source: cache:CONN_01X03
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P7
+  source: cache:CONN_01X01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P8
+  source: cache:CONN_01X01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P11
+  source: cache:CONN_01X01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P12
+  source: cache:CONN_01X01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P2
+  source: cache:CONN_02X03
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P1
+  source: cache:CONN_02X04
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 18
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {}
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.1524,
+        "track_width": 0.254,
+        "via_diameter": 0.6858,
+        "via_drill": 0.3556,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "Power",
+        "clearance": 0.1524,
+        "track_width": 0.508,
+        "via_diameter": 0.6858,
+        "via_drill": 0.3556,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+BATT"
+      }
+    ]
+  }
+}

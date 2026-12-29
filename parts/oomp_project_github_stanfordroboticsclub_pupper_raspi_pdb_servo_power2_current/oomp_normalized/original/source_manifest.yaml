@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/stanfordroboticsclub/Pupper-Raspi-PDB.git
+upstream_commit: def5f6a25342e5a919fd30eb8f043f82ad9d95e7
+upstream_ref: def5f6a25342e5a919fd30eb8f043f82ad9d95e7
+upstream_design: ServoPower2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/stanfordroboticsclub/Pupper-Raspi-PDB/def5f6a25342e5a919fd30eb8f043f82ad9d95e7/ServoPower2.kicad_pcb
+  sha256: aef489f4639004ceefbc1712e8fcbc233c3975e43e406e5a2cbd05f7db90f68d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/stanfordroboticsclub/Pupper-Raspi-PDB/def5f6a25342e5a919fd30eb8f043f82ad9d95e7/ServoPower2.sch
+  sha256: 9c4fdc128d42e02aacd419ca27b2d583f36b841257a49297b6f017247eb1d47a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/stanfordroboticsclub/Pupper-Raspi-PDB/def5f6a25342e5a919fd30eb8f043f82ad9d95e7/ServoPower2.pro
+  sha256: f884427954088d5ec44b7b6759a4904efa26e76da18fd3fe55c9bd8128992a1f
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/stanfordroboticsclub/Pupper-Raspi-PDB/def5f6a25342e5a919fd30eb8f043f82ad9d95e7/README.md
+  sha256: edaf422ff25ebf7d59650e592a41e44e3304ea2b324cb54599aa8c0991ab1556
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 6aa1039fd0a2
+  cache_sha256: 39052f116d144649bd957dc8eda209e8d2b60bb3f7ba361f053f63e2fcb77286
+  evidence_sha256: 76e59a705eb56c31e0efdcc3dd0e453c63e51dcd3237e3effec85d481de7d1c7
+  nets: 15
+  connectivity: f5b841247f11c30392596c0f2e2001ca5e6693eeff2162c76afc63b404091fa7
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

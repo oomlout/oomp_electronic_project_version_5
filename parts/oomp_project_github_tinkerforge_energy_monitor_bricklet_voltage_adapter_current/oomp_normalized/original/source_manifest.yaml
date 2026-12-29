@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/energy-monitor-bricklet.git
+upstream_commit: 6f1c1f1716ef27c66578af7e2835b0a1a7bb8f4f
+upstream_ref: 6f1c1f1716ef27c66578af7e2835b0a1a7bb8f4f
+upstream_design: hardware/voltage-adapter/voltage-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/energy-monitor-bricklet/6f1c1f1716ef27c66578af7e2835b0a1a7bb8f4f/hardware/voltage-adapter/voltage-adapter.kicad_pcb
+  sha256: 154e0f8f2b99559ff58ff4d4dc2df149e0856b52784cbccdc53ce40d323828ea
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/energy-monitor-bricklet/6f1c1f1716ef27c66578af7e2835b0a1a7bb8f4f/hardware/voltage-adapter/voltage-adapter.sch
+  sha256: c40a189fc7888b11fff9efde06ce0716204ef240abf7dee2c4714e0509cc4c21
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/energy-monitor-bricklet/6f1c1f1716ef27c66578af7e2835b0a1a7bb8f4f/hardware/voltage-adapter/voltage-adapter.pro
+  sha256: 326479104fc3cbc1cdaeb4d2e7b938aa7960db4dc9bb101c98808050f5bdf5e7
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/energy-monitor-bricklet/6f1c1f1716ef27c66578af7e2835b0a1a7bb8f4f/README.rst
+  sha256: 2baabece88f99bd32a2440bab7709813b394e00e8ae86169e5559be886137a75
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/energy-monitor-bricklet/6f1c1f1716ef27c66578af7e2835b0a1a7bb8f4f/hardware/LICENSE.txt
+  sha256: 907574a6424c174b20f60f8297474fad508e03043acdbab9a21349136b8385a6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: cb6c4152222b
+  cache_sha256: 2c740616daa024e12408b9b13b167baaa6ca3ae53fdb47fcb84a8b1b3f7be25c
+  evidence_sha256: f6d56173adcac5e41d9dfcc03544ee3f3125c2eccf8646da42f86bebb148b266
+  nets: 13
+  connectivity: 2e4610602300db158230475864ba6c075eab417870fcd9adf67356b8b50fa8db
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

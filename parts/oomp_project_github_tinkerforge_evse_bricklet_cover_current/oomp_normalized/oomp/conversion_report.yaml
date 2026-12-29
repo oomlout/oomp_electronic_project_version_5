@@ -1,0 +1,112 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: c08092f9e4f807338099e042cccb8e87263f4015a68728c9e8de80d4dfa1d966
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-h4g9fqq2\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 72701ca4cb830fd8e42ddd6337ee2e0c8b052bd96cde745c6bbbf3608dca3b28
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-h4g9fqq2\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 4d4c00453fbc3d41ba571b606063c023fb68df3f13513248f480d15ebd91a965
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-h4g9fqq2\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: dfe5930d96f61c84196747c085f017c7374aecc4c05a96ae7d7ba3645039bef1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-h4g9fqq2\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: d75be99d44149cb7621f5c1476249bdf572b6e76a2e556e0129ad9ca70614be5
+  working.kicad_sch: 21de04dd5a29449a41c29b937a0676774c91616a7a589952609a6d02f681f061
+  working.kicad_pro: 4d4c00453fbc3d41ba571b606063c023fb68df3f13513248f480d15ebd91a965
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 9
+footprints:
+- reference: G***
+  source: kicad-libraries:Logo_31x31
+  status: skipped
+  reason: No approved OOMP match.
+- reference: A101
+  source: kicad-libraries:DRILL_NP
+  status: skipped
+  reason: No approved OOMP match.
+- reference: A103
+  source: kicad-libraries:DRILL_NP
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW101
+  source: kicad-libraries:OS103011MS8QP1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW102
+  source: kicad-libraries:OS103011MS8QP1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P101
+  source: kicad-libraries:Pin_Header_Straight_Female_2x03_127
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - P101
+  source: cache:tinkerforge_CONN_02X03
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW101
+  source: cache:tinkerforge_OS103011MS8QP1
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW102
+  source: cache:tinkerforge_OS103011MS8QP1
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: cache:tinkerforge_3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: cache:tinkerforge_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: cache:tinkerforge_3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: cache:tinkerforge_3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: cache:tinkerforge_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0106'
+  source: cache:tinkerforge_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 6
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

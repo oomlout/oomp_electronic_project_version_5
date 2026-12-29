@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/load-cell-bricklet.git
+upstream_commit: 72a27af98e7e0bd746e226626e8c1043112a1629
+upstream_ref: 72a27af98e7e0bd746e226626e8c1043112a1629
+upstream_design: hardware/load-cell
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/load-cell-bricklet/72a27af98e7e0bd746e226626e8c1043112a1629/hardware/load-cell.kicad_pcb
+  sha256: 3858536a02bf2fe8c03b80a9cfab35c0b24bacb9a047f884bbb40d9d259575f8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/load-cell-bricklet/72a27af98e7e0bd746e226626e8c1043112a1629/hardware/load-cell.sch
+  sha256: b0f409d1fd3368f845c7776231d1cf26ef4c895b3cd307a456ee2127e318e116
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/load-cell-bricklet/72a27af98e7e0bd746e226626e8c1043112a1629/hardware/load-cell.pro
+  sha256: d712ee8d37803c013856c6899226199f8d1713983cee7d7478de0e099bf8f438
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/load-cell-bricklet/72a27af98e7e0bd746e226626e8c1043112a1629/README.rst
+  sha256: cc9e6f2608aa9d91851433249444257c5316d7fad3f21c75c8165ba11827069b
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/load-cell-bricklet/72a27af98e7e0bd746e226626e8c1043112a1629/hardware/LICENSE.txt
+  sha256: 22fcf89652793762303c77039dc3afe376b1bb98b30bcb6ed9acb4dee0853bd3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: a59989b3eb3b
+  cache_sha256: f28111dabfc412bee631b5a8c4640aae6a7e66c902fe68ce82517539fe761579
+  evidence_sha256: 08685fc945b1dcc689e0eae0a179e228181e176c52bd9063523421af261aa33e
+  nets: 15
+  connectivity: 60de175c7273582556b7a327e1ddd322a0dc70fdc5510e826e5224f66e98af53
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2

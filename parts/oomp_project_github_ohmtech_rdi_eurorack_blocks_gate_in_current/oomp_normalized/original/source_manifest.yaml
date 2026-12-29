@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/ohmtech-rdi/eurorack-blocks.git
+upstream_commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_design: blocks/gate-in/gate-in
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/gate-in/gate-in.kicad_pcb
+  sha256: af6ea330f50f844d6a8fa30261f54bdee85c839df547f0009298e62748480958
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/gate-in/gate-in.sch
+  sha256: f2a5a7a1965f1245d6f26fb11ba3cd69969044eb033494f2b0e2c213a8441c16
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/gate-in/gate-in.pro
+  sha256: 90bc5d37b0071902bade69e6c8981ec2feac7deb8bd275867b83d83390da67e0
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/LICENSE
+  sha256: 4896906712357e1d8729a9526e9c48e9f2df14532991c79ca860e8eb19ad9895
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/README.md
+  sha256: 3ba4219f876705f96a0ade2e4c62eb6a142250ba69a8d5a73e8f662f49bd5df4
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/gate-in/README.md
+  sha256: 1a01c732fe7628a81e5210650c8ea7a3c77c49569b576ca34ce646d612cec733
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 0e9c5518bba3
+  cache_sha256: 9c4435da8534f7bb3a13bc8baea0e2a5329846dc12cffd3eaef50692b3ad41b9
+  evidence_sha256: 642787e27454c90437c96fa904a202821d81af08be8aefaa68f4b093a2611370
+  nets: 6
+  connectivity: 71a2282abd6af2107a015d1fc8738cf554381280d85f673f288e427e12c7bf4f
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/dual-relay-bricklet.git
+upstream_commit: 3b9d5141fdf390d047e0aaa9e09f2e7e15d3a511
+upstream_ref: 3b9d5141fdf390d047e0aaa9e09f2e7e15d3a511
+upstream_design: hardware/dual-relay
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/dual-relay-bricklet/3b9d5141fdf390d047e0aaa9e09f2e7e15d3a511/hardware/dual-relay.kicad_pcb
+  sha256: de0010e0b1862b3b88d0714a836f655169d4027218450d6e90258d6effa00add
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/dual-relay-bricklet/3b9d5141fdf390d047e0aaa9e09f2e7e15d3a511/hardware/dual-relay.sch
+  sha256: db5d644f1aeb5f414542acfa214650a06b3655cd743d8d39dd6625f5a976e95f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/dual-relay-bricklet/3b9d5141fdf390d047e0aaa9e09f2e7e15d3a511/hardware/dual-relay.pro
+  sha256: a1069beb8f60656b1ce8e3990aeb945e48c5085952bf99e1523eacf7ba17c0ce
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/dual-relay-bricklet/3b9d5141fdf390d047e0aaa9e09f2e7e15d3a511/README.rst
+  sha256: 8bbbe3f116e1fc2570e1a5ad56c939435e87b246b67f67a98f77e9d12fa72334
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/dual-relay-bricklet/3b9d5141fdf390d047e0aaa9e09f2e7e15d3a511/hardware/LICENSE.txt
+  sha256: 2e134ea4e7ea0f1f5e735b3341e9f25a2b1bf0ec827837887cb2fecb1f4a14e3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: cd0153d26f30
+  cache_sha256: 9e9d7d7393db0efb1c612da4bcba3b0f357948ef1ef86c0c2ae097c7a3bb3d1d
+  evidence_sha256: 3ee49a5fb62ccbc604445d80d3732ff93753dcdbb1180e25d9a2eec6d00c2ed8
+  nets: 22
+  connectivity: c0ddf5685cc9134d0a8511981b39ef1eeada4c142593f60bfdc43ea715ec2f39
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2

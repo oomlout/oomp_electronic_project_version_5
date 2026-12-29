@@ -1,0 +1,69 @@
+{
+  "project": "oomp_project_github_ohmtech_rdi_eurorack_blocks_pot_current",
+  "board_sha256": "c8d664db01631ed986750f6dcf515406a832d8bdf8614f57e2e8bf72fef17483",
+  "model_source": "oomp_electronic_version_5",
+  "placements": [
+    {
+      "reference": "RV1",
+      "footprint_uuid": "00000000-0000-0000-0000-00005fcaf764",
+      "oomp_id": null,
+      "status": "unmatched"
+    },
+    {
+      "reference": "C1",
+      "footprint_uuid": "00000000-0000-0000-0000-00005fcb0d8a",
+      "oomp_id": "electronic_capacitor_0603_100_nano_farad",
+      "status": "placed",
+      "side": "F.Cu",
+      "pad_error_mm": 0.0125,
+      "models": [
+        {
+          "path": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+          "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1"
+        }
+      ]
+    },
+    {
+      "reference": "J1",
+      "footprint_uuid": "00000000-0000-0000-0000-00005fcaf48f",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_6_pin",
+      "status": "placed",
+      "side": "B.Cu",
+      "pad_error_mm": 0.0,
+      "models": [
+        {
+          "path": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x06_P2.54mm_Vertical.step",
+          "sha256": "d6113af109a14a67c50dcefd1cfc7b43b59b59afa85d808b2319e2452da91318"
+        }
+      ]
+    },
+    {
+      "reference": "J2",
+      "footprint_uuid": "00000000-0000-0000-0000-00005fcaf4a8",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+      "status": "placed",
+      "side": "B.Cu",
+      "pad_error_mm": 0.0,
+      "models": [
+        {
+          "path": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x01_P2.54mm_Vertical.step",
+          "sha256": "e8c49ca8dadec0cccdda815f693b649b4eecfea22429e8c3bce881ac3ce235b9"
+        }
+      ]
+    },
+    {
+      "reference": "J3",
+      "footprint_uuid": "00000000-0000-0000-0000-00005fcaf4bc",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+      "status": "placement_review",
+      "reason": "Unexpected single header outline"
+    }
+  ],
+  "counts": {
+    "placed": 3,
+    "excluded": 0,
+    "unmatched": 1,
+    "missing_model": 0,
+    "placement_review": 1
+  }
+}

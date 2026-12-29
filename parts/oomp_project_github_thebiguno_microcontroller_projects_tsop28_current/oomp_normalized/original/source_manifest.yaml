@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/thebiguno/microcontroller-projects.git
+upstream_commit: 18392f633ca0d69d443699438b9408bdb2b1edaa
+upstream_ref: 18392f633ca0d69d443699438b9408bdb2b1edaa
+upstream_design: projects/breakouts/tsop28/tsop28
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/projects/breakouts/tsop28/tsop28.kicad_pcb
+  sha256: b0053503506e40243ebdbcf2ca7c45b907ea4f764a963123ecb8956eccf30ece
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/projects/breakouts/tsop28/tsop28.sch
+  sha256: b32ec6acecbd5ca11cdf4db21e3142b938573efcd6be08127bee4f2380c49fad
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/projects/breakouts/tsop28/tsop28.pro
+  sha256: 88e117d2c6ed5a998077d80ad1e928b324f30388a72497dd6b153be2169ebe30
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/README.md
+  sha256: 77e61c95746f1f6d725b1e8d6fbd8ea54514dc10b588bd3a25b0f37634acd399
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: a34d8dac6eba
+  cache_sha256: 9e024d836d6198f1f83f58ec1f8be3586da6254c0ecf92bd0a5bb467c97e3e1f
+  evidence_sha256: c4ba7f8d77179a79b68b0f2d0a7464a38a7b3b55034afd5cab4cd796320d47ce
+  nets: 28
+  connectivity: 4cf1ace44fd4f0368bf1599304633f2ae84f0e76d2fb72f91664e3dbdce5b541
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 2

@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/thebiguno/microcontroller-projects.git
+upstream_commit: 18392f633ca0d69d443699438b9408bdb2b1edaa
+upstream_ref: 18392f633ca0d69d443699438b9408bdb2b1edaa
+upstream_design: projects/chiindii/rev2.1/kicad_fc/chiindii
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/projects/chiindii/rev2.1/kicad_fc/chiindii.kicad_pcb
+  sha256: 6b84e670c5044de5af907377793101df8bf8be0f4727abc136f201dcf0f41c42
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/projects/chiindii/rev2.1/kicad_fc/chiindii.sch
+  sha256: 1edcd18338b58ffaebb6643d5637e4831e3f9eaeeb4526bc5329252ead3918fc
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/projects/chiindii/rev2.1/kicad_fc/chiindii.pro
+  sha256: 31d716f976554c77894a70dbabcbaf06a015d28e800c38d318f23dd1061f80cc
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/thebiguno/microcontroller-projects/18392f633ca0d69d443699438b9408bdb2b1edaa/README.md
+  sha256: 77e61c95746f1f6d725b1e8d6fbd8ea54514dc10b588bd3a25b0f37634acd399
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 0170e1d0e95d
+  cache_sha256: 8e3f14a0df28ea9274d46a9387c56e591b8b6625c2a00e5c9a580a229c4bc585
+  evidence_sha256: bf206afc9d56ce48b07b00833fb2954425f4f3c7c8a831b8f17d0558cd674817
+  nets: 63
+  connectivity: f1b6ab8b1ddb8142a82df6cd2b72237cc86473713628a90d0dbfe21850fec748
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 2

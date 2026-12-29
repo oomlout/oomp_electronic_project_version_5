@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/switchcraft/kicad-projects.git
+upstream_commit: c4431d19f5f9744e1ce61736c6e1344b26afed14
+upstream_ref: c4431d19f5f9744e1ce61736c6e1344b26afed14
+upstream_design: pre-charge_controller/pre-charge_controller
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/switchcraft/kicad-projects/c4431d19f5f9744e1ce61736c6e1344b26afed14/pre-charge_controller/pre-charge_controller.kicad_pcb
+  sha256: b4bbf5f45db544899e7e3dc000da5fbaa0661c56a10ecc4753f3e0377c483616
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/switchcraft/kicad-projects/c4431d19f5f9744e1ce61736c6e1344b26afed14/pre-charge_controller/pre-charge_controller.sch
+  sha256: 33289452638b04f43bf739006aba95bbd6a7d2ee8777a0d59289114c928f87cd
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/switchcraft/kicad-projects/c4431d19f5f9744e1ce61736c6e1344b26afed14/pre-charge_controller/pre-charge_controller.pro
+  sha256: 37f85e69b57bab0db713655a71f1a65d4a956fd84b0b8463601410230cecaafc
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/switchcraft/kicad-projects/c4431d19f5f9744e1ce61736c6e1344b26afed14/README.md
+  sha256: 870d93b5bc8d731b7272508915a1692833fd8b092ccceebf9a044c996dd27a49
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: ea600199b2aa
+  cache_sha256: 2b4451db960e291d187cb51988d9908e4819a2a414b4725d7edaad9db886e099
+  evidence_sha256: d1715fca960217cc35c54415a1614ef6f0057c08e36d6de0ed85a8384be06137
+  nets: 35
+  connectivity: 6b21005b6cd797484e00a0eedcb48a2b0395b6740e2a0d5fb5fe64f877291e08
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 2

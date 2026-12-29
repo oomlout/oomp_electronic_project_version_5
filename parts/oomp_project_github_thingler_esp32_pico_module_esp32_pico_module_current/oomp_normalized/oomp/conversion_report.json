@@ -1,0 +1,215 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "4c6678a6865e2e6bcb42954b5ec1f96765600e10bb2b8473f26c9f2959b19ffa",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-gwslrims\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "cef9063b794541d229901b9effd420bc7bab793e0c611dae33e66ac835b1bc7a",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-gwslrims\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "52e8e64d1abfc55f7f60c5d3e32668bbc2511bad10c68aec7313a75d615eefda",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-gwslrims\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "19344b882e13b23e0f622fae735075dc47df983612f5b0938cc4ba68ca53cc89",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-gwslrims\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "0f0b8a18d1137dbf00acc27d027bcdd97ce4c8a5b0a60cac237915306718c6ca",
+    "working.kicad_sch": "6dbf087173f36f1861ab80c9fec29c4c0e0efe4c82ada26a4dfaea092d6e449c",
+    "working.kicad_pro": "52e8e64d1abfc55f7f60c5d3e32668bbc2511bad10c68aec7313a75d615eefda",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 9,
+    "symbols_converted": 0,
+    "symbols_skipped": 11
+  },
+  "footprints": [
+    {
+      "reference": "R1",
+      "source": "Resistor_SMD:R_0805_2012Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0805_10000_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "00000000-0000-0000-0000-00005e58104c"
+    },
+    {
+      "reference": "C1",
+      "source": "Capacitor_SMD:C_0805_2012Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0805_10_micro_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "00000000-0000-0000-0000-00005e586fbc"
+    },
+    {
+      "reference": "C2",
+      "source": "Capacitor_SMD:C_0805_2012Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0805_100_nano_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "00000000-0000-0000-0000-00005e58ad07"
+    },
+    {
+      "reference": "C4",
+      "source": "Capacitor_SMD:C_0805_2012Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0805_100_nano_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "00000000-0000-0000-0000-00005e58adc9"
+    },
+    {
+      "reference": "U2",
+      "source": "esp32-pico-module:AntennaTrace",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "AE1",
+      "source": "esp32-pico-module:wifi antenna",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U1",
+      "source": "esp32-pico-module:QFN-48",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J1",
+      "source": "esp32-pico-module:PinHeader_1x08",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J2",
+      "source": "esp32-pico-module:PinHeader_1x08",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "C2"
+      ],
+      "source": "cache:Device_C",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0805_100_nano_farad",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "522267c4-601b-545a-b138-d89394f939ee",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "cache:Connector_Conn_01x08_Male",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "AE1"
+      ],
+      "source": "cache:Device_Antenna_Chip",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "cache:Connector_Conn_01x08_Male",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "cache:power_+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR02"
+      ],
+      "source": "cache:power_Earth",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "cache:Device_R",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0805_10000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "a2435e0a-8d43-5605-b6fa-87ac0fa114b7",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C4"
+      ],
+      "source": "cache:Device_C",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0805_100_nano_farad",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "0de7e62e-b2a6-55d8-8874-7365b7e19e19",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C1"
+      ],
+      "source": "cache:Device_C",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0805_10_micro_farad",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "3460a1c7-3db6-5a1f-b1ae-6209c4c70c29",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U2"
+      ],
+      "source": "cache:esp32-pico-module_Antenna-Trace",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "cache:esp32-pico-module_ESP32_PICO_V3",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 9,
+    "netlist_nets": 44,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

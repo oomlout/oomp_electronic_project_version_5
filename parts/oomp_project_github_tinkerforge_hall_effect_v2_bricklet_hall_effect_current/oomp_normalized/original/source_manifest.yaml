@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/hall-effect-v2-bricklet.git
+upstream_commit: ee2eade76a72f47c0d6ecdf73a852e36bedfad8c
+upstream_ref: ee2eade76a72f47c0d6ecdf73a852e36bedfad8c
+upstream_design: hardware/hall-effect-v2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hall-effect-v2-bricklet/ee2eade76a72f47c0d6ecdf73a852e36bedfad8c/hardware/hall-effect-v2.kicad_pcb
+  sha256: ca527e6b6923969f5d804cafce037e225a3d3016a56eeabfbc546c74d6b75f51
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hall-effect-v2-bricklet/ee2eade76a72f47c0d6ecdf73a852e36bedfad8c/hardware/hall-effect-v2.sch
+  sha256: d9dcdcba7df428b2083793161a8667269b66a3380ccacc092239568fd753decd
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hall-effect-v2-bricklet/ee2eade76a72f47c0d6ecdf73a852e36bedfad8c/hardware/hall-effect-v2.pro
+  sha256: fcb8fd09087974b5edd8c2e32d40bd970c29bca175b0975aaabbefea0ed0a972
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hall-effect-v2-bricklet/ee2eade76a72f47c0d6ecdf73a852e36bedfad8c/README.rst
+  sha256: cf01b0735197d2903866a724c1a045f7d5b760fceceb022158594457b0e731a3
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/hall-effect-v2-bricklet/ee2eade76a72f47c0d6ecdf73a852e36bedfad8c/hardware/LICENSE.txt
+  sha256: f72a09a22240f54684d98e15b7daf6c848b764405f7281ea9d0b327c4c4807cc
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 13e680a2eaa5
+  cache_sha256: 5028ab8ef2e35d2a8c32961f0b37ccbb7691768456619ad86f11fa650549c98a
+  evidence_sha256: cb7b95c42573c6be9464078c3202f343d164e456ab0f15fbf1800076c0f368f2
+  nets: 20
+  connectivity: 5d25c5dc24cd0444d47af7144df082417719304cfb5f4400e096883e3bffa06d
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 4

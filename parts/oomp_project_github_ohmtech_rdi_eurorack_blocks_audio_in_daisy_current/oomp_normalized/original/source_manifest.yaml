@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/ohmtech-rdi/eurorack-blocks.git
+upstream_commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_design: blocks/audio-in-daisy/audio-in-daisy
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/audio-in-daisy/audio-in-daisy.kicad_pcb
+  sha256: f9559018b3425d8663a79f7a9cca2d7d6183800cf45c341cf25afebf37ff3e97
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/audio-in-daisy/audio-in-daisy.sch
+  sha256: 5751779aeb7a5cd6d2832987b8be1dfa335ed99c763da1b00b0d0154ee0bcccc
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/audio-in-daisy/audio-in-daisy.pro
+  sha256: 86417919cc23d3d6c93275e97594259d9b0bb596b27772462bcfac1dd54cfa76
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/LICENSE
+  sha256: 4896906712357e1d8729a9526e9c48e9f2df14532991c79ca860e8eb19ad9895
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/README.md
+  sha256: 3ba4219f876705f96a0ade2e4c62eb6a142250ba69a8d5a73e8f662f49bd5df4
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/audio-in-daisy/README.md
+  sha256: 248d5df0c9b6b8c94394f1c98c47e005b6f814bcc8fbd708a67d1da5fa3f7408
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: c99bf90990fa
+  cache_sha256: 88546da94b21e125ef082f0b90f4ec1b4e91f179ccba35d58ec5a0607c3b5d78
+  evidence_sha256: ade6b8c376fdd57792bd7cfb38b415a516e6fb5539a1d554be2f4cac7511c0fa
+  nets: 10
+  connectivity: 4edc0f2dee3e873b571d43a929309b8d2c4517c0a8b21901a85c526ed9d4ca8a
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

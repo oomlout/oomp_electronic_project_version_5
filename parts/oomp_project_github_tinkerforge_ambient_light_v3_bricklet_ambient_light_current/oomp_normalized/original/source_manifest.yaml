@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/ambient-light-v3-bricklet.git
+upstream_commit: f7230cd8bcb6f51bc8c31bb098c723a5d07d5197
+upstream_ref: f7230cd8bcb6f51bc8c31bb098c723a5d07d5197
+upstream_design: hardware/ambient-light-v3
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/ambient-light-v3-bricklet/f7230cd8bcb6f51bc8c31bb098c723a5d07d5197/hardware/ambient-light-v3.kicad_pcb
+  sha256: b0d9b7bbe759f13d5169e9363b62f6aed12111a0043b2acaa9752136a4b96467
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/ambient-light-v3-bricklet/f7230cd8bcb6f51bc8c31bb098c723a5d07d5197/hardware/ambient-light-v3.sch
+  sha256: 899721d18cdeb84a157f7d7388dcc56cc99b05c9cb170fd409cd44eb9af1bcee
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/ambient-light-v3-bricklet/f7230cd8bcb6f51bc8c31bb098c723a5d07d5197/hardware/ambient-light-v3.pro
+  sha256: 9d501aff6c2d3c4646a48d037e6dd491895e1273341fe71574dc9a67fd3869f4
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/ambient-light-v3-bricklet/f7230cd8bcb6f51bc8c31bb098c723a5d07d5197/README.rst
+  sha256: fe59b36d2b1044335f246163a6c43329ad9e192b0b3e889353d1034d4af1899f
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/ambient-light-v3-bricklet/f7230cd8bcb6f51bc8c31bb098c723a5d07d5197/hardware/LICENSE.txt
+  sha256: f72a09a22240f54684d98e15b7daf6c848b764405f7281ea9d0b327c4c4807cc
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 4de375ab3ed4
+  cache_sha256: 4c588a1af0cc71dbe3fc7a71b650c25ac4db516017eb812e717c15d1b0223be8
+  evidence_sha256: e222914bfebdcf0db7293d5015b6a1d0b8469af47a8f4513e35aff63c1d39eef
+  nets: 16
+  connectivity: 6d9187510cf9dd2f19348bb1eae1dd73a07ca8d69013d24033bdd42b90e0cfa6
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 4

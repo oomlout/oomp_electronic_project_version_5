@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/accelerometer-bricklet.git
+upstream_commit: 465466c707e3f2f30e8fce85c091f2447203287e
+upstream_ref: 465466c707e3f2f30e8fce85c091f2447203287e
+upstream_design: hardware/accelerometer
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/accelerometer-bricklet/465466c707e3f2f30e8fce85c091f2447203287e/hardware/accelerometer.kicad_pcb
+  sha256: ff5f45ca155a10c85f2faea27dcbcb9bf5808dff67cd0743f51d355a4d6c6b45
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/accelerometer-bricklet/465466c707e3f2f30e8fce85c091f2447203287e/hardware/accelerometer.sch
+  sha256: 758f8a0c30c1e954fd908d017f876c06e52fbfa1bfc96bf919ce729f35d7abdd
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/accelerometer-bricklet/465466c707e3f2f30e8fce85c091f2447203287e/hardware/accelerometer.pro
+  sha256: 5fac4fada0a4a8ddf31b4af0d4a946283b5883773f4bd003d5eff4754ff2094d
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/accelerometer-bricklet/465466c707e3f2f30e8fce85c091f2447203287e/README.rst
+  sha256: 86b6d2f0877eb47513aae4a906bbc502e21908b27c629e8c4afab8a0363522ab
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/accelerometer-bricklet/465466c707e3f2f30e8fce85c091f2447203287e/hardware/LICENSE.txt
+  sha256: 22fcf89652793762303c77039dc3afe376b1bb98b30bcb6ed9acb4dee0853bd3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 27a6377bfa61
+  cache_sha256: a980f2aebf23382511433a1a38a3b6ef9730ffeded844229b14dcf52e8c70b4b
+  evidence_sha256: f100f387dd9ede921963173f51b40a04a5b29b2c3876f514e1c188ccb9331bc9
+  nets: 9
+  connectivity: 8e266f27d09405f176b2f7b3664858fe80a85d4d2584804a496a3e8aac9f8c05
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2

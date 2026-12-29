@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/humidity-bricklet.git
+upstream_commit: 44e338a46f175164981c9dde0d57d9564469c342
+upstream_ref: 44e338a46f175164981c9dde0d57d9564469c342
+upstream_design: hardware/V2.0/humidity
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/humidity-bricklet/44e338a46f175164981c9dde0d57d9564469c342/hardware/V2.0/humidity.kicad_pcb
+  sha256: 5ffb64ca270426146d72110d753a33e3e92e5e57d0012a198816625544f159b1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/humidity-bricklet/44e338a46f175164981c9dde0d57d9564469c342/hardware/V2.0/humidity.sch
+  sha256: 3cac2bba7eba34de3b8b8e87b11bf01eb8df84318fb7bfdf020656550abb5246
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/humidity-bricklet/44e338a46f175164981c9dde0d57d9564469c342/hardware/V2.0/humidity.pro
+  sha256: 9f0a66af5ca19f144896e59e56812bd64a9a973e3513171013246c174f2e742b
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/humidity-bricklet/44e338a46f175164981c9dde0d57d9564469c342/README.rst
+  sha256: d8832e4cc099bfe6da88903480926c50a8ff71bf2fc5850db39fce451fe78ba7
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/humidity-bricklet/44e338a46f175164981c9dde0d57d9564469c342/hardware/LICENSE.txt
+  sha256: 2e134ea4e7ea0f1f5e735b3341e9f25a2b1bf0ec827837887cb2fecb1f4a14e3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: a5d97a8fc8fc
+  cache_sha256: 5d0c3b0626542924e7602e3bd1f05ec3625d388b79eb5f369d440f4a09975880
+  evidence_sha256: 6f78df1ff5bf99c0a0ffe1c2c842cf2f59dd05454739f65e58c1779d36849ff8
+  nets: 17
+  connectivity: 027e85054404bb4d967d126347540b2395edc24dd4ac2c29f00d4689af77d7b7
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2

@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/ohmtech-rdi/eurorack-blocks.git
+upstream_commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_design: blocks/multiplexer/multiplexer
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/multiplexer/multiplexer.kicad_pcb
+  sha256: 562c65441ded8f7fe4d098454c35598f9324648705ab795489ce6612e474ce66
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/multiplexer/multiplexer.sch
+  sha256: dc6178b4683b37f4322ff0316337f1b4a30cdd4ce0c29daf1297b7baac413c86
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/multiplexer/multiplexer.pro
+  sha256: 8d4adfdc1abf5f37bd0e748ea6c3754a98e74bb812d740fc70691b574912540d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/LICENSE
+  sha256: 4896906712357e1d8729a9526e9c48e9f2df14532991c79ca860e8eb19ad9895
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/README.md
+  sha256: 3ba4219f876705f96a0ade2e4c62eb6a142250ba69a8d5a73e8f662f49bd5df4
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/blocks/multiplexer/README.md
+  sha256: 09f6bd55289aaa23f1c11e64a32a51dd6de5355c36361bd5827f9e49b0264b41
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 7720c5b21f88
+  cache_sha256: 0a3b1d79fadaaec1aff28dc93536fbef26f2b144b1af72683b10a77bc26a4095
+  evidence_sha256: 5d8df07281f77069ece30af36f69c2896f3eda173983c34da368b84eea7df063
+  nets: 14
+  connectivity: a73ac31008a78b19e527248960e988f081cb8e505a4b1aef1a4c87fee70dee57
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

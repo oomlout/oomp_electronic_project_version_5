@@ -1,0 +1,184 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 74e532a98d9225f080d1c5f7a1b980615880d2f9110a108b2ef3eeae738ebb32
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-5rwph_le\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 3177216f8e961419453cb12bedcd3857b5eb40c8f050dc6bf97461e92de40d1d
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-5rwph_le\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: beedc6fe0e5cf3c5b1ecbcf9155f5602ad2f502e0a0c02a2f5168a5b7e520a99
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-5rwph_le\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 072f7eba65293bfca5ab7e66930c59ed1e65c33c371b07d9d0b37d931355f835
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-5rwph_le\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: c06179422fb805b571a28ac57bd2313b26e623a48878da833e20873ec87f6c28
+  working.kicad_sch: 39d5a178aebf18732c7ede920abf14758a65cebbbd6c1d69e44fc9cb0b908c6f
+  working.kicad_pro: beedc6fe0e5cf3c5b1ecbcf9155f5602ad2f502e0a0c02a2f5168a5b7e520a99
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 7
+  symbols_converted: 0
+  symbols_skipped: 17
+footprints:
+- reference: C1
+  source: Capacitors_SMD:C_0603
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000055b2bfab
+- reference: C2
+  source: Capacitors_SMD:C_0603
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000055b2bfb1
+- reference: C3
+  source: Capacitors_SMD:C_0603
+  status: skipped
+  oomp_id: electronic_capacitor_0603_10_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000055b2bfb7
+- reference: C4
+  source: Capacitors_SMD:C_0603
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000055b2bfbd
+- reference: C5
+  source: Capacitors_SMD:C_0603
+  status: skipped
+  oomp_id: electronic_capacitor_0603_10_micro_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000055b2bfc3
+- reference: P1
+  source: Pin_Headers:Pin_Header_Straight_1x04
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: LGA-24L
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - U1
+  source: cache:DIL24
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: cache:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: cache:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: cache:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C3
+  source: cache:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_10_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 438bd63d-ed89-52bd-a295-40a64234a5ed
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: cache:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 7a995a14-5eac-5e13-a681-09a5ca3d2843
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: cache:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: c58edcc2-36ec-57e0-831f-318612e06262
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C4
+  source: cache:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 19b848a9-92ea-54bb-84e6-cc33b14aff10
+  file: kicad_file.kicad_sch
+- references:
+  - C5
+  source: cache:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_10_micro_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 16f5f976-dd56-5760-ad70-c5aa4c8327b8
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR08'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P1
+  source: cache:CONN_01X04
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR09'
+  source: cache:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR010'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 7
+  netlist_nets: 11
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/breakout-v2-bricklet.git
+upstream_commit: e1f540171122b755a90b52822aa87af91f3bda3b
+upstream_ref: e1f540171122b755a90b52822aa87af91f3bda3b
+upstream_design: hardware/breakout-v2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/breakout-v2-bricklet/e1f540171122b755a90b52822aa87af91f3bda3b/hardware/breakout-v2.kicad_pcb
+  sha256: 36c4d60c60813a751419a1289075d97b54356f2ce42a60c60a86e02db342c8c6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/breakout-v2-bricklet/e1f540171122b755a90b52822aa87af91f3bda3b/hardware/breakout-v2.sch
+  sha256: cc4f1ca9ad97f1ca30cc82a32e7609a3211553ec0b8e61a1ab81e5ced82a0b7e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/breakout-v2-bricklet/e1f540171122b755a90b52822aa87af91f3bda3b/hardware/breakout-v2.pro
+  sha256: 6ca34057678f6c79bb5647b3432cb781554e65f37a5eceb4f69ef05eb1a469f2
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/breakout-v2-bricklet/e1f540171122b755a90b52822aa87af91f3bda3b/README.rst
+  sha256: 45b72427ffc53f89286bd8cd945ebe40cadf91342711bf864a15574cc4002d8c
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/breakout-v2-bricklet/e1f540171122b755a90b52822aa87af91f3bda3b/hardware/LICENSE.txt
+  sha256: c4ba737de1100b841f241ed53e1d7fcb08ef0260ee283bc561d826f1c416d393
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: abb8c70ea91a
+  cache_sha256: 8eb78819ad5eb801380209a341f246e9238786356e8479875d3f5124e7e810fc
+  evidence_sha256: 639d0a35af32baf1681a99b33995a6785c95ffcbcbd5f5800643c1c9ed889923
+  nets: 28
+  connectivity: d199a0ff890adbec08e086ec37423ca69510542cb19ce60f3441d4d07baa3bd6
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

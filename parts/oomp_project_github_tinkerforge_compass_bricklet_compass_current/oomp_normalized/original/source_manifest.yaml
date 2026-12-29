@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/compass-bricklet.git
+upstream_commit: df57d747ace6a866699a62a33f8a7c158a3c9335
+upstream_ref: df57d747ace6a866699a62a33f8a7c158a3c9335
+upstream_design: hardware/compass
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/compass-bricklet/df57d747ace6a866699a62a33f8a7c158a3c9335/hardware/compass.kicad_pcb
+  sha256: 4e76125d9f4fb061a6d2ea5c991e178b97152e9617c34a4836164c21e215b2b4
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/compass-bricklet/df57d747ace6a866699a62a33f8a7c158a3c9335/hardware/compass.sch
+  sha256: a611197c23f23f50b5564bb2babe708db0a77591c56d69e6a4340b36b949d7bc
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/compass-bricklet/df57d747ace6a866699a62a33f8a7c158a3c9335/hardware/compass.pro
+  sha256: 1397637cdc09217d35da157b74dee2a5f0431edc9c9cfc8f5c8f9a99570db98e
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/compass-bricklet/df57d747ace6a866699a62a33f8a7c158a3c9335/README.rst
+  sha256: 140589a2057e4739e45ec47df243910e8759e62c6e75f8db4df10ee6cf1bf78f
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/compass-bricklet/df57d747ace6a866699a62a33f8a7c158a3c9335/hardware/LICENSE.txt
+  sha256: 907574a6424c174b20f60f8297474fad508e03043acdbab9a21349136b8385a6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 64e96a5faa4f
+  cache_sha256: 4ff7adadd3938cb9e7a04d6f48bc7a8b203bd7d149588872406c0305fd43de1c
+  evidence_sha256: 77c1e951e9d4594f97b26fc00ee9df697791b28a26ae7b741e0eb170ac062e90
+  nets: 18
+  connectivity: 0063f90ae78e8d4ea36d07238aefba3c20fe0cea04a750432a3bc20dbc9696bb
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 4

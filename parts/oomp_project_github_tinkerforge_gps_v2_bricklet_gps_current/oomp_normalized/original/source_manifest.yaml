@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/gps-v2-bricklet.git
+upstream_commit: 8ccd7471e27fc0b24796617acd653d7f2cc0f3e9
+upstream_ref: 8ccd7471e27fc0b24796617acd653d7f2cc0f3e9
+upstream_design: hardware/gps-v2.1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/gps-v2-bricklet/8ccd7471e27fc0b24796617acd653d7f2cc0f3e9/hardware/gps-v2.1.kicad_pcb
+  sha256: fc3b7f8156237a6b5517992eef8ab6189c4c7adb2a9a4896b6aa15e7d9cd62f0
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/gps-v2-bricklet/8ccd7471e27fc0b24796617acd653d7f2cc0f3e9/hardware/gps-v2.1.sch
+  sha256: 33a51d48049df94eec1d79048135746f9a037b973311351949caa956341bcfd6
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/gps-v2-bricklet/8ccd7471e27fc0b24796617acd653d7f2cc0f3e9/hardware/gps-v2.1.pro
+  sha256: 364cda36b5c0f1930009c645dab16c819af70bf8a8d4a1ac00c8bf0675629849
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/gps-v2-bricklet/8ccd7471e27fc0b24796617acd653d7f2cc0f3e9/README.rst
+  sha256: 0b3931021dfd6428f46d05b595d20608681913ccfd936cddceb530bb3a7af78e
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/gps-v2-bricklet/8ccd7471e27fc0b24796617acd653d7f2cc0f3e9/hardware/LICENSE.txt
+  sha256: c4ba737de1100b841f241ed53e1d7fcb08ef0260ee283bc561d826f1c416d393
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 6e38eb214f8f
+  cache_sha256: f8f55fa0d62f4acabea7bd4922adb74649b4e9a7332e6b8310b9fafae026d679
+  evidence_sha256: d0f48d5de8fbb6db5477e23253a05a81e0fd7ef1cebfddb1fb62786c42baede5
+  nets: 35
+  connectivity: f21b5abf5d8662f44d01dc79d85198a44126a8555b293b05983267a5ff3fe4d9
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 4

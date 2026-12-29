@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/barometer-v2-bricklet.git
+upstream_commit: 8dc04ae49854be6165efb7fbcb9aef7645d31976
+upstream_ref: 8dc04ae49854be6165efb7fbcb9aef7645d31976
+upstream_design: hardware/barometer-v2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/barometer-v2-bricklet/8dc04ae49854be6165efb7fbcb9aef7645d31976/hardware/barometer-v2.kicad_pcb
+  sha256: 80c1028cfa756f56c35191d8f9560ec3c33f09498c5ce6748ac22df05a4b95b0
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/barometer-v2-bricklet/8dc04ae49854be6165efb7fbcb9aef7645d31976/hardware/barometer-v2.sch
+  sha256: a655634fe9d4863a12cbe6344d485d81acbc94fe942b689a23ef5bbb8f4bfaae
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/barometer-v2-bricklet/8dc04ae49854be6165efb7fbcb9aef7645d31976/hardware/barometer-v2.pro
+  sha256: 181338abccb994c888b2389654c9b4976916eb2d317674707ef7a62f0a442e95
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/barometer-v2-bricklet/8dc04ae49854be6165efb7fbcb9aef7645d31976/README.rst
+  sha256: 0aecc45f9c7b5e60589ffb5a8d8c49daaafb61a8a3f8c4c425efc8e7216e4abb
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/barometer-v2-bricklet/8dc04ae49854be6165efb7fbcb9aef7645d31976/hardware/LICENSE.txt
+  sha256: c4ba737de1100b841f241ed53e1d7fcb08ef0260ee283bc561d826f1c416d393
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: b5c1c31821d6
+  cache_sha256: 832b1165ca77646cc28746a19e6db4a7fef2e10bfdeee03b751143a81e1afb8b
+  evidence_sha256: 56f09c55ffab7801426f98f899cdc437a6bfb40b5da217adc98ca9b79241f87b
+  nets: 23
+  connectivity: 1a309fd4257f8ca07268d4d4a1007711d0ca33499170eb86cfdacd66e482bf72
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2

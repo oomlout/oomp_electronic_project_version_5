@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/distance-ir-v3-bricklet.git
+upstream_commit: fdeb5e39875533d53564af6a296008e6325d6e3c
+upstream_ref: fdeb5e39875533d53564af6a296008e6325d6e3c
+upstream_design: hardware/distance-ir-v3
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/distance-ir-v3-bricklet/fdeb5e39875533d53564af6a296008e6325d6e3c/hardware/distance-ir-v3.kicad_pcb
+  sha256: 21ad73526bc27d26e1ffa4c013a071577e5d956d5e37778cd08cb4220bd835f5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/distance-ir-v3-bricklet/fdeb5e39875533d53564af6a296008e6325d6e3c/hardware/distance-ir-v3.sch
+  sha256: 769378645bee4277b06030a8f28b63585573b3f50c0f1692aa2d9e5754edf351
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/distance-ir-v3-bricklet/fdeb5e39875533d53564af6a296008e6325d6e3c/hardware/distance-ir-v3.pro
+  sha256: abf289613b305017b943fadfebeccdd24b903a9da54669e4e2a3ae5320f0b275
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/distance-ir-v3-bricklet/fdeb5e39875533d53564af6a296008e6325d6e3c/README.rst
+  sha256: 13374850b10b80879844de83ac4118c44a7e865711c12089d4e0dc3d9ccc196d
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/distance-ir-v3-bricklet/fdeb5e39875533d53564af6a296008e6325d6e3c/hardware/LICENSE.txt
+  sha256: c4ba737de1100b841f241ed53e1d7fcb08ef0260ee283bc561d826f1c416d393
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 60d69982b744
+  cache_sha256: 73f062b3834549b4fa119344932dd060da7165afd2a62ad4545ae9150d21f241
+  evidence_sha256: 14582b6832cb4106e2f5b18aa3bb2f0e5e3aefdae037fa1b7447e8909e7cdb8c
+  nets: 18
+  connectivity: aa11aea7a9057b1fd766ae4e4b9749a4b9dadc373ddbe3a40ad1338824b63085
+  unconnected_fiducials: 3
+legacy_sheet: Eeschema 4

@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/analog-out-v2-bricklet.git
+upstream_commit: 30e76ff8a8e888c9f5e9921e8f80f7e151b61236
+upstream_ref: 30e76ff8a8e888c9f5e9921e8f80f7e151b61236
+upstream_design: hardware/analog-out-v2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/analog-out-v2-bricklet/30e76ff8a8e888c9f5e9921e8f80f7e151b61236/hardware/analog-out-v2.kicad_pcb
+  sha256: d628b3f99f654a9b53226b04adaeaea80c048c9cf1cb3f3ea7a9c89c00bacd74
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/analog-out-v2-bricklet/30e76ff8a8e888c9f5e9921e8f80f7e151b61236/hardware/analog-out-v2.sch
+  sha256: bce6f6e40045a8e4548afb04254f0af914e138a92428aaf3ed60d4f290a74844
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/analog-out-v2-bricklet/30e76ff8a8e888c9f5e9921e8f80f7e151b61236/hardware/analog-out-v2.pro
+  sha256: 76ea574569304b0c89f157871c0aabd9c8ad51b9713a4de21d58164854917b49
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/analog-out-v2-bricklet/30e76ff8a8e888c9f5e9921e8f80f7e151b61236/README.rst
+  sha256: d1cf09fd74684a5c6165d4f8f6d627bc0e4279a6988878b52f69731ec2474251
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/analog-out-v2-bricklet/30e76ff8a8e888c9f5e9921e8f80f7e151b61236/hardware/LICENSE.txt
+  sha256: 22fcf89652793762303c77039dc3afe376b1bb98b30bcb6ed9acb4dee0853bd3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 4c748c4eca76
+  cache_sha256: 24dd60e56008ad061476fbde668617fe9f77e58a142e497d0a8918aaa3909f81
+  evidence_sha256: 9ef36703f15f4447d5cd36cf7e033ec5e2f26dde2bb2bb17bc4228c13eef4b17
+  nets: 17
+  connectivity: 74176aa871258095c04798f92f1d3e86215c6014e260442a434bc56af400feee
+  unconnected_fiducials: 2
+legacy_sheet: Eeschema 2
