@@ -1,3 +1,91 @@
+connector_overrides:
+  MS1:
+    include: true
+    pins:
+      '1':
+        description: Feather reset
+        name: '!RESET'
+      '10':
+        description: Board net A5
+        name: A5
+      '11':
+        description: SPI clock
+        name: SCK
+      '12':
+        description: SPI data from host
+        name: MOSI
+      '13':
+        description: SPI data to host
+        name: MISO
+      '14':
+        description: Board net RX
+        name: RX
+      '15':
+        description: Board net TX
+        name: TX
+      '16':
+        description: Also routed to JP4.1
+        name: RESERVED
+      '17':
+        description: I2C data
+        name: SDA
+      '18':
+        description: I2C clock
+        name: SCL
+      '19':
+        description: Board net NEOPIXEL
+        name: D5
+      '2':
+        description: 3.3 V rail
+        name: 3V3
+      '20':
+        description: Board net IRQ
+        name: D6
+      '21':
+        description: Board net SWITCH
+        name: D9
+      '22':
+        description: Board net POWER
+        name: D10
+      '23':
+        description: Board net RED
+        name: D11
+      '24':
+        description: Board net GREEN
+        name: D12
+      '25':
+        description: Board net BLUE
+        name: D13
+      '26':
+        description: USB supply
+        name: USB
+      '27':
+        description: Board net ENABLE
+        name: EN
+      '28':
+        description: Feather battery rail
+        name: VBAT
+      '3':
+        description: Analog reference
+        name: AREF
+      '4':
+        description: Ground return
+        name: GND
+      '5':
+        description: Board net A0
+        name: A0
+      '6':
+        description: Board net A1
+        name: A1
+      '7':
+        description: Board net A2
+        name: A2
+      '8':
+        description: Board net A3
+        name: A3
+      '9':
+        description: Board net A4
+        name: A4
 distributors: []
 manufacturers: []
 name_proper: Project adafruit/Adafruit-Prop-Maker-FeatherWing-PCB Adafruit Prop Maker
@@ -36,8 +124,8 @@ project_products:
   provider: adafruit
   title: Adafruit Prop-Maker FeatherWing
 project_review_notes:
-- The Eagle schematic and PCB agree on 28 host signals per header at MS1. P$1 and P$2 are mounting holes. The pin
-  table follows the numbered contacts.
+- The Eagle schematic and PCB agree on 28 host signals per header at MS1. P$1 and
+  P$2 are mounting holes. The pin table follows the numbered contacts.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -57,92 +145,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_prop_maker_feather_wing_pcb
 taxonomy_6: adafruit_prop_maker_feather_wing
 taxonomy_7: current
-connector_overrides:
-  MS1:
-    include: true
-    pins:
-      '1':
-        name: '!RESET'
-        description: Feather reset
-      '2':
-        name: 3V3
-        description: 3.3 V rail
-      '3':
-        name: AREF
-        description: Analog reference
-      '4':
-        name: GND
-        description: Ground return
-      '5':
-        name: A0
-        description: Board net A0
-      '6':
-        name: A1
-        description: Board net A1
-      '7':
-        name: A2
-        description: Board net A2
-      '8':
-        name: A3
-        description: Board net A3
-      '9':
-        name: A4
-        description: Board net A4
-      '10':
-        name: A5
-        description: Board net A5
-      '11':
-        name: SCK
-        description: SPI clock
-      '12':
-        name: MOSI
-        description: SPI data from host
-      '13':
-        name: MISO
-        description: SPI data to host
-      '14':
-        name: RX
-        description: Board net RX
-      '15':
-        name: TX
-        description: Board net TX
-      '16':
-        name: RESERVED
-        description: Also routed to JP4.1
-      '17':
-        name: SDA
-        description: I2C data
-      '18':
-        name: SCL
-        description: I2C clock
-      '19':
-        name: D5
-        description: Board net NEOPIXEL
-      '20':
-        name: D6
-        description: Board net IRQ
-      '21':
-        name: D9
-        description: Board net SWITCH
-      '22':
-        name: D10
-        description: Board net POWER
-      '23':
-        name: D11
-        description: Board net RED
-      '24':
-        name: D12
-        description: Board net GREEN
-      '25':
-        name: D13
-        description: Board net BLUE
-      '26':
-        name: USB
-        description: USB supply
-      '27':
-        name: EN
-        description: Board net ENABLE
-      '28':
-        name: VBAT
-        description: Feather battery rail
-

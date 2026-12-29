@@ -51,7 +51,7 @@ OOMP matched **17 of 36 eligible references (47.2%)**. Those matches cover 6 dis
 | U2 | ADMP401 | ADMP401 | No supported OOMP component family could be inferred. |
 | U3 | ADMP401 | ADMP401 | No supported OOMP component family could be inferred. |
 | U4 | WM8960 | QFN-32 | No supported OOMP component family could be inferred. |
-| U5 | ATTINY84 | SO14 | No supported OOMP component family could be inferred. |
+| U5 | ATTINY84 | SO14 | Check microcontroller revision |
 | Y1 | 24 MHz | RESONATOR-SMD-3.2X2.5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -68,7 +68,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a289e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [display_audio](../../navigation/board_pattern/shield/display_audio/README.md) / [example_0001](../board_pattern_shield_display_audio/example/example_0001/README.md)
+Pattern awaiting review · [board_pattern](../../navigation/board_pattern/README.md) / [example_0024](../board_pattern/example/example_0024/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Top p HAT modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -104,7 +104,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Microcontroller · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a289e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny84](../../navigation/functional_block/controller/microcontroller/attiny84/README.md) / [example_0005](../functional_block_controller_microcontroller_attiny84/example/example_0005/README.md) | U5 ATTINY84 (unmatched) |
+| [B3 · Microcontroller · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a289e&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny84](../../navigation/functional_block/controller/microcontroller/attiny84/README.md) / [example_0005](../functional_block_controller_microcontroller_attiny84/example/example_0005/README.md) | [U5 ATTINY84](https://oom.lt/electronic_ic_microcontroller_avr_8_bit_soic_14_microchip_attiny84a_ssu) (candidate) |
 
 <a name="circuit-4"></a>
 ### Panel · J3 · 2.4" TFT

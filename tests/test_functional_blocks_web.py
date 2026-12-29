@@ -125,10 +125,14 @@ def test_current_module_folders_and_patterns():
     assert not set(retired).intersection(catalogue)
     for key,row in retired.items():
         assert row['status']=='superseded' and not row['examples']
-        if key.startswith('functional_block') or row.get('path',[""])[-1] in MAKERS:
-            assert not (ROOT/'parts'/key).exists()
-        else:
-            assert read(ROOT/'parts'/key/'working.yaml')==row
+        assert not (ROOT/'parts'/key).exists()
+    assigned = {r["board"]: path for path, rows in direct.items() for r in rows}
+    assert len(assigned) == 1883
+    for key,path in keys.items():
+        filename='catalogue.yaml' if key in table else 'working.yaml'
+        record=json.loads((ROOT/'parts'/key/filename).read_bytes())
+        assert record['id']==key and tuple(record['path'])==path
+        assert record["board_count"]==len(members[path]) and record["example_count"]==len(direct.get(path,[]))
     from concurrent.futures import ThreadPoolExecutor
     def compare(item):
         key,row=item
@@ -143,17 +147,10 @@ def test_current_module_folders_and_patterns():
             else:
                 assert (block_folder(key)/'working.yaml').is_file()
             return
-        path=tuple(row["path"])
-        if path[-1] in MAKERS:
+        # Historical parents can now split across several technical purposes.
+        assert all(x["board"] in assigned for x in row["examples"])
+        if key not in keys:
             assert not (ROOT/'parts'/key).exists()
-            assert not (ROOT/'navigation').joinpath(*path).exists()
-            assert {x["board"] for x in row["examples"]}<={x["board"] for x in direct[path[:-1]] if x["vendor"]==path[-1]}
-            return
-        filename='catalogue.yaml' if key in table else 'working.yaml'
-        record=json.loads((ROOT/'parts'/key/filename).read_bytes())
-        assert record['id']==key and record['path']==row['path']
-        assert record["board_count"]==len(members[path]) and record["example_count"]==len(direct.get(path,[]))
-        assert {x["board"] for x in row["examples"]}<={x["board"] for x in members[path]}
     # Independent read-only checks. Propagate the first exception in inventory order.
     with ThreadPoolExecutor(max_workers=4) as workers:
         list(workers.map(compare,catalogue.items()))
@@ -162,9 +159,11 @@ def test_current_module_folders_and_patterns():
         if prefix=='functional_block':
             expected={block_folder(k).name for k in expected if k not in retired and k not in lookup()}
         else:
-            expected=set(keys)|{k for k,v in retired.items() if k.startswith(prefix) and v["path"][-1] not in MAKERS}
+            expected=set(keys)
         assert {p.name for p in (ROOT/'parts').glob(prefix+'*') if p.is_dir()}==expected
-    assert set(table['board_pattern']['children'])=={'board_pattern_sensor_breakout','board_pattern_mcu_breakout'}
+    assert len(table['board_pattern']['children']) == 24
+    assert set(table['board_pattern']['children']) == {key for key,path in keys.items() if len(path)==2}
+    assert table['board_pattern_sensor']['board_count']==466
     for key,row in table.items():
         assert read(ROOT/'parts'/key/'working.yaml')==row
         assert key=='_'.join(taxonomy(row))

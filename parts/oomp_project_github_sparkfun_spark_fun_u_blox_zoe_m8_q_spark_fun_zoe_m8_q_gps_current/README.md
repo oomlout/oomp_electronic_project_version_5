@@ -42,7 +42,7 @@ OOMP matched **15 of 19 eligible references (78.9%)**. Those matches cover 14 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D1 | 0.5A/40V/420mV | SOD-323 | Component family was inferred, but package size was not. |
+| D1 | 0.5A/40V/420mV | SOD-323 | different land dimensions |
 | FB1 | FERRITE_BEAD-120_OHM-0402 | 0402 | The component value could not be normalized into an OOMP ID. |
 | L2 | 2.2uH | 0806 | Component family was inferred, but package size was not. |
 | U1 | U-BLOX_ZOE_M8Q-0-10 | UBLOX_ZOE_M8-0-10 | No supported OOMP component family could be inferred. |
@@ -61,7 +61,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e57a8d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_zoe_m8_q_spark_fun_zoe_m8_q_gps_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [i2c_uart](../../navigation/board_pattern/gnss/i2c_uart/README.md) / [example_0005](../board_pattern_gnss_i2c_uart/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0037](../board_pattern_gnss/example/example_0037/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun ZOE M8 Q GPS modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -80,7 +80,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Backup · B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e57a8d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0027](../functional_block_battery_backup/example/example_0027/README.md) | [B1 ML414H_IV01E_BATTERY](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h) · D1 0.5A/40V/420mV (unmatched) · [R1 3.3k](https://oom.lt/electronic_resistor_0603_3300_ohm) |
+| [B1 · Backup · B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e57a8d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0027](../functional_block_battery_backup/example/example_0027/README.md) | [B1 ML414H_IV01E_BATTERY](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h) · [D1 0.5A/40V/420mV](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) · [R1 3.3k](https://oom.lt/electronic_resistor_0603_3300_ohm) |
 
 <a name="circuit-2"></a>
 ### Radio · FB1 · FERRITE_BEAD-120_OHM-0402

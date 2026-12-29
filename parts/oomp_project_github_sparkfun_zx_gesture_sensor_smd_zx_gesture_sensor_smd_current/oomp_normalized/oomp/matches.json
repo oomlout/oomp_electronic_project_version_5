@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "302062a1ea8c91b3c751b21421f66a761b86c5989561149adee9c553ea31dba4",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "29db5f61ae85c46cc7fc3961839523395baa829b40fc3bf8c7fe3d1d40ee3c22",
   "pcb_sha256": "aaaa123867a49a02b6943a0bb2559dba55d5b0a291f5b66d6bb380c1e1ce315b",
   "references": {
     "#GND1": {
@@ -704,15 +704,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.107,
+          "oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
+          "score": 0.1125,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.1065,
+          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
+          "score": 0.107,
           "reasons": [
             "same component family"
           ]
@@ -757,15 +757,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.107,
+          "oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
+          "score": 0.1125,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.1065,
+          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
+          "score": 0.107,
           "reasons": [
             "same component family"
           ]
@@ -1016,15 +1016,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138",
-          "score": 0.1955,
+          "oomp_id": "electronic_transistor_sot_363_dual_mosfet_n_channel_enhancement_mode_60_volt_onsemi_2n7002dw",
+          "score": 0.2023,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_300_milliamp_cbi_mmbt7002k",
-          "score": 0.1817,
+          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138",
+          "score": 0.1955,
           "reasons": [
             "same component family"
           ]
@@ -1350,7 +1350,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1367,7 +1367,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1384,7 +1384,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1401,7 +1401,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1418,7 +1418,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1440,55 +1440,58 @@
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_amplifier_single_operational_sot_23_5_microchip_technology_mcp6021t_e_ot",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_amplifier_single_operational_sot_23_5_microchip_technology_mcp6021t_e_ot",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MCP6021T-E/OT",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_transistor_sot_26_mosfet_complementary_pair_enhancement_mode_20_volt_diodes_incorporated_dmc2700udm_7",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_transistor_sot_26_mosfet_complementary_pair_enhancement_mode_20_volt_diodes_incorporated_dmc2700udm_7",
       "inferred": {
-        "kind": null,
+        "kind": "transistor",
         "package_size": null,
         "value": "DMC2700UDM",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U4": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_transistor_sot_26_mosfet_complementary_pair_enhancement_mode_20_volt_diodes_incorporated_dmc2700udm_7",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_transistor_sot_26_mosfet_complementary_pair_enhancement_mode_20_volt_diodes_incorporated_dmc2700udm_7",
       "inferred": {
-        "kind": null,
+        "kind": "transistor",
         "package_size": null,
         "value": "DMC2700UDM",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U5": {
       "status": "unmatched",

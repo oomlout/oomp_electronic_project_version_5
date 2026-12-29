@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "2670eba552671e2033a27f655d01dcbad0b7b3f58551817c8a56d1e3c942524c",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "2abe06c3aba57e00121a198e01331f4e0d8fba3e0ace0b236947596faecfe385",
   "pcb_sha256": "f1e38c376cc7a7afaed1e11f6552bfe0c219c2a9dde1c0a1290984f3e21bf672",
   "references": {
     "#GND1": {
@@ -1110,21 +1110,37 @@
       "candidates": []
     },
     "S1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "DPDT",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "AYZ0202 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "19a2d80ce215",
+        "wiring": "698e0feb36f7",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "AYZ0202 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "S2": {
       "status": "unmatched",

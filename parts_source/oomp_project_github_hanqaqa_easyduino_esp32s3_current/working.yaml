@@ -30,6 +30,20 @@ project_match_overrides: {}
 project_review_notes: []
 project_sparse_checkout: true
 project_version: current
+source:
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - fp-lib-table
+  - sym-lib-table
+  - References.kicad_sch
+  folder: original
+  format: kicad
+  warnings:
+  - Legacy source acquisition recorded an error; see archived data/error.txt.
+  - 'fp-lib-table: unavailable local dependency Esp32_Kicad_libraries/footprints/Espressif.pretty'
+  - 'sym-lib-table: unavailable local dependency Esp32_Kicad_libraries/libraries/Espressif.kicad_sym'
 taxonomy_1: oomp
 taxonomy_2: project
 taxonomy_3: github

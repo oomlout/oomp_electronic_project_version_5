@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **15 of 20 eligible references (75.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 33 other references. The PCB contains 33 footprints. The last render placed 11 component models. Check model coverage for JP4, U1, JP3, SJ6, SJ8. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **15 of 18 eligible references (83.3%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 33 footprints. The last render placed 11 component models. Check model coverage for JP4, U1, JP3, SJ6, SJ8. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -50,8 +50,6 @@ OOMP matched **15 of 20 eligible references (75.0%)**. Those matches cover 4 dis
 | --- | --- | --- | --- |
 | JP3 | M10X2ROUND_NOSILK | 2X10_ROUND_NOSILK | No supported OOMP component family could be inferred. |
 | JP4 | M10X2ROUND_NOSILK | 2X10_ROUND_NOSILK | No supported OOMP component family could be inferred. |
-| SJ6 | A-VCC1 | PAD-JUMPER-2-NO_NO_SILK | No supported OOMP component family could be inferred. |
-| SJ8 | B-VCC2 | PAD-JUMPER-2-NO_NO_SILK | No supported OOMP component family could be inferred. |
 | U1 | SX1509 | QFN-28 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -68,7 +66,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4153c5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_sx1509_io_expander_spark_fun_sx1509_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c](../../navigation/board_pattern/interface/i2c/README.md) / [example_0006](../board_pattern_interface_i2c/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [io_expander](../../navigation/board_pattern/interface/io_expander/README.md) / [example_0002](../board_pattern_interface_io_expander/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun SX1509 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "507f79a1a166e8b06e7af6c666439662118155cff6b97743cf977929f256caa4",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "117109c664c2a2d5a2ed2325f06e2a387e771e4f845d4a97f919a8196e42cd50",
   "pcb_sha256": "32d5eafb776c803720bdbb8acbea568db384e48542b931b00160e787d2117191",
   "references": {
     "#GND1": {
@@ -789,14 +789,14 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
           "score": 0.1125,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
+          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.1125,
           "reasons": [
             "same component family"
@@ -876,14 +876,14 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
           "score": 0.1125,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
+          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.1125,
           "reasons": [
             "same component family"
@@ -1300,10 +1300,10 @@
       "candidates": []
     },
     "R2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_0_27_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_0_27_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1312,51 +1312,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0603_0_47_ohm",
-          "score": 0.83,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_0_22_ohm",
-          "score": 0.6832,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_2512_0_2_ohm",
-          "score": 0.6518,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_0_47_ohm",
-          "score": 0.5769,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_0_12_ohm",
-          "score": 0.4989,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R3": {
       "status": "matched",
@@ -1495,38 +1453,40 @@
       "candidates": []
     },
     "U4": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "SN74LVC1G66",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "SN74LVC1G66",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$1": {
       "status": "not_applicable",

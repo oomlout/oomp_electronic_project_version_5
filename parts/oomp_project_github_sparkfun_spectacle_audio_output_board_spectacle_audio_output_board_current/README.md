@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **63 of 76 eligible references (82.9%)**. Those matches cover 22 distinct catalogue entries. The matcher excluded 38 other references. The PCB contains 86 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **65 of 76 eligible references (85.5%)**. Those matches cover 23 distinct catalogue entries. The matcher excluded 38 other references. The PCB contains 86 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -45,6 +45,7 @@ OOMP matched **63 of 76 eligible references (82.9%)**. Those matches cover 22 di
 | R23, R24 | 2 | [`electronic_resistor_0603_20_ohm`](https://oom.lt/electronic_resistor_0603_20_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R25 | 1 | [`electronic_resistor_0603_10_ohm`](https://oom.lt/electronic_resistor_0603_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U6, U7 | 2 | [`electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr`](https://oom.lt/electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -60,8 +61,6 @@ OOMP matched **63 of 76 eligible references (82.9%)**. Those matches cover 22 di
 | U3 | 3.3V | SOT23-5 | No supported OOMP component family could be inferred. |
 | U4 | AT25SF041-SOIC8 | SO08 | No supported OOMP component family could be inferred. |
 | U5 | VS1000 | LQFP-48 | No supported OOMP component family could be inferred. |
-| U6 | SN74LVC1G66 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U7 | SN74LVC1G66 | SOT23-5 | No supported OOMP component family could be inferred. |
 | Y1 | 12MHz | CRYSTAL-SMD-5X3 | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -78,7 +77,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e46747) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spectacle_audio_output_board_spectacle_audio_output_board_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0044](../board_pattern_audio/example/example_0044/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0044](../board_pattern_audio/example/example_0044/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spectacle Audio Output Board modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -111,7 +110,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Analog switch · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e46747&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [analog_switch](../../navigation/functional_block/logic/analog_switch/README.md) / [example_0001](../functional_block_logic_analog_switch/example/example_0001/README.md) | U6 SN74LVC1G66 (unmatched) · U7 SN74LVC1G66 (unmatched) · [C23 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C24 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B4 · Analog switch · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e46747&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [analog_switch](../../navigation/functional_block/logic/analog_switch/README.md) / [example_0001](../functional_block_logic_analog_switch/example/example_0001/README.md) | [U6 SN74LVC1G66](https://oom.lt/electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr) · [U7 SN74LVC1G66](https://oom.lt/electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr) · [C23 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C24 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
 
 <a name="circuit-4"></a>
 ### Trrs · I²C · 2 × AUDIO_JACK_TRRSSMD_RA

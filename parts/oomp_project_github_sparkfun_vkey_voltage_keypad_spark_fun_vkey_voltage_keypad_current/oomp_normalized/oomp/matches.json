@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "fda002f4652f3013528fe1967e88de341056ad59ce2654f3746e8ed303abe000",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "51370e9e06b12b0e8165ca8e9b3a2f7cf71884154eccfcd3e5a95041e21c7b6a",
   "pcb_sha256": "c0710ebd8b2cc02f4bc3c65f99422266f1ea9c9526fccadf58325bb9ffe2fca6",
   "references": {
     "#GND1": {
@@ -161,7 +161,7 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "electronic_diode_schottky_sod_323",
+      "proposed_oomp_id": "electronic_diode_switching_sod_323_vishay_bas16ws_e3_08",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -169,45 +169,32 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "verify mirrored pin numbering"
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.4937,
+          "oomp_id": "electronic_diode_switching_sod_323_vishay_bas16ws_e3_08",
+          "score": 0.9,
           "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.4442,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.4442,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4238,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4152,
-          "reasons": [
-            "same component family"
+            "verify mirrored pin numbering"
           ]
         }
-      ]
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "b78ddd3e1d55",
+        "wiring": "1cab4138542b",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.05,
+          "y_mm": 0,
+          "w_percent": 21.25,
+          "h_percent": 38.33333333
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "verify mirrored pin numbering"
+      }
     },
     "FID1": {
       "status": "not_applicable",
@@ -390,8 +377,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138",
-          "score": 0.0691,
+          "oomp_id": "electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g",
+          "score": 0.0725,
           "reasons": [
             "same component family"
           ]
@@ -960,21 +947,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "LMV358",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     }
   }
 }

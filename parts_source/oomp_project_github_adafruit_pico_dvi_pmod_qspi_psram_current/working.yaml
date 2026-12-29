@@ -28,6 +28,15 @@ project_match_overrides: {}
 project_review_notes: []
 project_sparse_checkout: true
 project_version: current
+source:
+  files:
+  - working.kicad_pcb
+  - fp-lib-table
+  folder: original
+  format: kicad
+  warnings:
+  - No saved schematic.
+  - 'fp-lib-table: unavailable local dependency ../board/picodvi.pretty'
 taxonomy_1: oomp
 taxonomy_2: project
 taxonomy_3: github

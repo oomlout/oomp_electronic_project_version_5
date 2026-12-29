@@ -99,7 +99,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b51eec) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_xrp_controller_xrp_controller_beta_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [robot](../../navigation/board_pattern/controller/robot/README.md) / [example_0002](../board_pattern_controller_robot/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [robotics](../../navigation/board_pattern/controller/robotics/README.md) / [example_0006](../board_pattern_controller_robotics/example/example_0006/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="XRP Controller Beta modules">](oomp_normalized/presentation/module_square.svg)
 

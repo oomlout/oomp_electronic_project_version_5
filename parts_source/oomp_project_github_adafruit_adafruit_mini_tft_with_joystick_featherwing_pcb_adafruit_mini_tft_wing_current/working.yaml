@@ -1,3 +1,91 @@
+connector_overrides:
+  MS1:
+    include: true
+    pins:
+      '1':
+        description: Active-low reset via SW1 and IC2
+        name: '!RESET'
+      '10':
+        description: Unused by this Wing
+        name: A5
+      '11':
+        description: SPI clock to TFT
+        name: SCK
+      '12':
+        description: SPI data to TFT
+        name: MOSI
+      '13':
+        description: Unused by this Wing
+        name: MISO
+      '14':
+        description: Unused by this Wing
+        name: RX
+      '15':
+        description: Unused by this Wing
+        name: TX
+      '16':
+        description: Unused by this Wing
+        name: NC
+      '17':
+        description: I2C data to ATSAMD09
+        name: SDA
+      '18':
+        description: I2C clock to ATSAMD09
+        name: SCL
+      '19':
+        description: TFT chip select via SJ1
+        name: D5
+      '2':
+        description: 3.3 V for TFT and controller
+        name: 3.3V
+      '20':
+        description: TFT data/command via SJ2
+        name: D6
+      '21':
+        description: Optional chip select via SJ3
+        name: D9
+      '22':
+        description: Optional data/command via SJ4
+        name: D10
+      '23':
+        description: Optional chip select via SJ5
+        name: D11
+      '24':
+        description: Optional data/command via SJ6
+        name: D12
+      '25':
+        description: Unused by this Wing
+        name: D13
+      '26':
+        description: Unused by this Wing
+        name: USB
+      '27':
+        description: Unused by this Wing
+        name: EN
+      '28':
+        description: Unused by this Wing
+        name: VBAT
+      '3':
+        description: Unused by this Wing
+        name: AREF
+      '4':
+        description: Ground return
+        name: GND
+      '5':
+        description: Unused by this Wing
+        name: A0
+      '6':
+        description: Unused by this Wing
+        name: A1
+      '7':
+        description: Unused by this Wing
+        name: A2
+      '8':
+        description: Unused by this Wing
+        name: A3
+      '9':
+        description: Unused by this Wing
+        name: A4
 distributors: []
 manufacturers: []
 name_proper: Project adafruit/Adafruit-Mini-TFT-with-Joystick-Featherwing-PCB Adafruit
@@ -35,10 +123,11 @@ project_products:
   provider: adafruit
   title: Adafruit Mini Color TFT with Joystick FeatherWing
 project_review_notes:
-- MS1 is the sole Feather interface with 28 numbered positions and separate mounting holes P$1 and P$2. The display
-  uses SPI. The ATSAMD09 connects to I2C.
-- D5 and D6 route through SJ1 and SJ2 to CS and DC. SJ3 to SJ6 offer alternate connections. The PCB uses separate
-  nets on either side of each jumper. Verify the actual solder links before changing pin assignments.
+- MS1 is the sole Feather interface with 28 numbered positions and separate mounting
+  holes P$1 and P$2. The display uses SPI. The ATSAMD09 connects to I2C.
+- D5 and D6 route through SJ1 and SJ2 to CS and DC. SJ3 to SJ6 offer alternate connections.
+  The PCB uses separate nets on either side of each jumper. Verify the actual solder
+  links before changing pin assignments.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -58,92 +147,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_mini_tft_with_joystick_featherwing_pcb
 taxonomy_6: adafruit_mini_tft_wing
 taxonomy_7: current
-connector_overrides:
-  MS1:
-    include: true
-    pins:
-      '1':
-        name: '!RESET'
-        description: Active-low reset via SW1 and IC2
-      '2':
-        name: 3.3V
-        description: 3.3 V for TFT and controller
-      '3':
-        name: AREF
-        description: Unused by this Wing
-      '4':
-        name: GND
-        description: Ground return
-      '5':
-        name: A0
-        description: Unused by this Wing
-      '6':
-        name: A1
-        description: Unused by this Wing
-      '7':
-        name: A2
-        description: Unused by this Wing
-      '8':
-        name: A3
-        description: Unused by this Wing
-      '9':
-        name: A4
-        description: Unused by this Wing
-      '10':
-        name: A5
-        description: Unused by this Wing
-      '11':
-        name: SCK
-        description: SPI clock to TFT
-      '12':
-        name: MOSI
-        description: SPI data to TFT
-      '13':
-        name: MISO
-        description: Unused by this Wing
-      '14':
-        name: RX
-        description: Unused by this Wing
-      '15':
-        name: TX
-        description: Unused by this Wing
-      '16':
-        name: NC
-        description: Unused by this Wing
-      '17':
-        name: SDA
-        description: I2C data to ATSAMD09
-      '18':
-        name: SCL
-        description: I2C clock to ATSAMD09
-      '19':
-        name: D5
-        description: TFT chip select via SJ1
-      '20':
-        name: D6
-        description: TFT data/command via SJ2
-      '21':
-        name: D9
-        description: Optional chip select via SJ3
-      '22':
-        name: D10
-        description: Optional data/command via SJ4
-      '23':
-        name: D11
-        description: Optional chip select via SJ5
-      '24':
-        name: D12
-        description: Optional data/command via SJ6
-      '25':
-        name: D13
-        description: Unused by this Wing
-      '26':
-        name: USB
-        description: Unused by this Wing
-      '27':
-        name: EN
-        description: Unused by this Wing
-      '28':
-        name: VBAT
-        description: Unused by this Wing
-

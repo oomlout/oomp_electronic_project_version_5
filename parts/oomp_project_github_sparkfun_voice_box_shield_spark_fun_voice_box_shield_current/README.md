@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 34 eligible references (70.6%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 37 footprints. The last render placed 23 component models. Check model coverage for U1, JP2, C8, U2, R11, S1, IC1, R12, R8, C9, JP6.
+OOMP matched **26 of 33 eligible references (78.8%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 37 footprints. The last render placed 23 component models. Check model coverage for U1, JP2, C8, U2, R11, S1, IC1, R12, R8, C9, JP6.
 
 ### Matched parts
 
@@ -48,6 +48,7 @@ OOMP matched **24 of 34 eligible references (70.6%)**. Those matches cover 10 di
 | LED1 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R3, R4, R6, R7, R9, R10, R14 | 8 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2, R5 | 2 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R11, R12 | 2 | [`electronic_resistor_0603_28000_ohm`](https://oom.lt/electronic_resistor_0603_28000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R13 | 1 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
@@ -56,11 +57,8 @@ OOMP matched **24 of 34 eligible references (70.6%)**. Those matches cover 10 di
 | --- | --- | --- | --- |
 | C9 | 100 uF | EIA7343 | Component family was inferred, but package size was not. |
 | IC1 | OPAMP-DUALU | SO08 | No supported OOMP component family could be inferred. |
-| JP2 | JUMPER-32-3 | SJ_3_PASTE2&3 | No supported OOMP component family could be inferred. |
 | JP6 | 3.5mm SMD Audio Jack | AUDIO-JACK-3.5MM-SMD | No supported OOMP component family could be inferred. |
 | R8 | 10K Trimpot | TRIMPOT-3MM | PCB pad count or mounting type conflicts with the inferred part. |
-| R11 | 28k | 0603-RES | The exact normalized component is not present in the OOMP parts directory. |
-| R12 | 28k | 0603-RES | The exact normalized component is not present in the OOMP parts directory. |
 | S1 | Reset Switch | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
 | U1 | ARDUINO_SHIELDLABEL | DUEMILANOVE_SHIELD | No supported OOMP component family could be inferred. |
 | U2 | SPEAKJETSMD_WIDE | SO-18W | No supported OOMP component family could be inferred. |
@@ -79,7 +77,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ba5d9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_voice_box_shield_spark_fun_voice_box_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio_shield](../../navigation/board_pattern/audio_shield/README.md) / [speech](../../navigation/board_pattern/audio_shield/speech/README.md) / [example_0001](../board_pattern_audio_shield_speech/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [speech](../../navigation/board_pattern/audio/speech/README.md) / [example_0001](../board_pattern_audio_speech/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Voice Box Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -95,7 +93,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · RC filter · R11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ba5d9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [example_0010](../functional_block_analog_rc_filter/example/example_0010/README.md) | R11 28k (unmatched) · R12 28k (unmatched) · [C4 10 nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C7 10 nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · RC filter · R11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7ba5d9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [example_0010](../functional_block_analog_rc_filter/example/example_0010/README.md) | [R11 28k](https://oom.lt/electronic_resistor_0603_28000_ohm) · [R12 28k](https://oom.lt/electronic_resistor_0603_28000_ohm) · [C4 10 nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C7 10 nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Amplifier · IC1 · OPAMP-DUALU

@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **38 of 46 eligible references (82.6%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 39 other references. The PCB contains 55 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **40 of 46 eligible references (87.0%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 39 other references. The PCB contains 55 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -34,6 +34,7 @@ OOMP matched **38 of 46 eligible references (82.6%)**. Those matches cover 17 di
 | J7 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2, R3, R4, R12 | 5 | [`electronic_resistor_0402_560_ohm`](https://oom.lt/electronic_resistor_0402_560_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5, R6 | 2 | [`electronic_resistor_0603_47000_ohm`](https://oom.lt/electronic_resistor_0603_47000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R7, R8 | 2 | [`electronic_resistor_2512_0_05_ohm`](https://oom.lt/electronic_resistor_2512_0_05_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R9, R13 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R10 | 1 | [`electronic_resistor_0603_8200_ohm`](https://oom.lt/electronic_resistor_0603_8200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R11 | 1 | [`electronic_resistor_0603_787_ohm`](https://oom.lt/electronic_resistor_0603_787_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -50,8 +51,6 @@ OOMP matched **38 of 46 eligible references (82.6%)**. Those matches cover 17 di
 | J3 | AMP FCI 10103594-0001LF | USB-MICROB-PTH | No supported OOMP component family could be inferred. |
 | J4 | CONN_023.5MM_LOCK | SCREWTERMINAL-3.5MM-2_LOCK | Component family was inferred, but package size was not. |
 | Q1 | 60V/32A/35mΩ | TO220V | Component family was inferred, but package size was not. |
-| R7 | 0.05 | 2512 | The exact normalized component is not present in the OOMP parts directory. |
-| R8 | 0.05 | 2512 | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | CY8C5868LTI-LP039 | QFN-68 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -68,7 +67,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c92542) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_variable_load_variable_load_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [electronic_load](../../navigation/board_pattern/power/electronic_load/README.md) / [example_0001](../board_pattern_power_electronic_load/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [electronic_load](../../navigation/board_pattern/power/electronic_load/README.md) / [example_0001](../board_pattern_power_electronic_load/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Variable Load modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -86,7 +85,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Current sink · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c92542&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [current_sink](../../navigation/functional_block/drive/current_sink/README.md) / [example_0001](../functional_block_drive_current_sink/example/example_0001/README.md) | Q1 60V/32A/35mΩ (unmatched) · R7 0.05 (unmatched) · R8 0.05 (unmatched) |
+| [B1 · Current sink · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c92542&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [current_sink](../../navigation/functional_block/drive/current_sink/README.md) / [example_0001](../functional_block_drive_current_sink/example/example_0001/README.md) | Q1 60V/32A/35mΩ (unmatched) · [R7 0.05](https://oom.lt/electronic_resistor_2512_0_05_ohm) · [R8 0.05](https://oom.lt/electronic_resistor_2512_0_05_ohm) |
 
 <a name="circuit-2"></a>
 ### Activity · D1 · GREEN

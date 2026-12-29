@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **22 of 29 eligible references (75.9%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 32 other references. The PCB contains 38 footprints. Assembly placement coverage is unavailable.
+OOMP matched **23 of 29 eligible references (79.3%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 32 other references. The PCB contains 38 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -31,6 +31,7 @@ OOMP matched **22 of 29 eligible references (75.9%)**. Those matches cover 8 dis
 | LED1, LED2 | 2 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | LED3, LED4, LED5 | 3 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2, R3, R4, R5, R6, R7, R8, R11 | 9 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| S2 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | awaiting render |
 
 ### Unmatched parts
 
@@ -39,7 +40,6 @@ OOMP matched **22 of 29 eligible references (75.9%)**. Those matches cover 8 dis
 | Q1 | MOSFET-NCHANNELSMD | SOT23-3 | Component family was inferred, but package size was not. |
 | Q2 | MOSFET-NCHANNELSMD | SOT23-3 | Component family was inferred, but package size was not. |
 | S1 | SWITCH-MOMENTARY-2SMD | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
-| S2 | SWITCH-DPDTSMD | AYZ0202 | No supported OOMP component family could be inferred. |
 | U1 | ARDUINO_SHIELD | UNO_R3_SHIELD | No supported OOMP component family could be inferred. |
 | U2 | XBEE-1B3 | XBEE-SMD | No supported OOMP component family could be inferred. |
 | U4 | V_REG_LDOSMD | SOT23-5 | No supported OOMP component family could be inferred. |
@@ -58,7 +58,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcfccf) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_xbee_shield_xbee_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio_shield](../../navigation/board_pattern/radio_shield/README.md) / [uart](../../navigation/board_pattern/radio_shield/uart/README.md) / [example_0005](../board_pattern_radio_shield_uart/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [xbee](../../navigation/board_pattern/radio/xbee/README.md) / [example_0008](../board_pattern_radio_xbee/example/example_0008/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Xbee shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -158,7 +158,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B19 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcfccf&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0696](../functional_block_input_switch/example/example_0696/README.md) | S2 SWITCH-DPDTSMD (unmatched) |
+| [B19 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcfccf&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0696](../functional_block_input_switch/example/example_0696/README.md) | [S2 SWITCH-DPDTSMD](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 | [B20 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcfccf&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0697](../functional_block_input_switch/example/example_0697/README.md) | S1 SWITCH-MOMENTARY-2SMD (unmatched) |
 <!-- square:end -->
 

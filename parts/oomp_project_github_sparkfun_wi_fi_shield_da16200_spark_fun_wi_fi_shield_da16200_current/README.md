@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **15 of 21 eligible references (71.4%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 168 other references. The PCB contains 160 footprints. Assembly placement coverage is unavailable.
+OOMP matched **16 of 21 eligible references (76.2%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 168 other references. The PCB contains 160 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -32,6 +32,7 @@ OOMP matched **15 of 21 eligible references (71.4%)**. Those matches cover 9 dis
 | J5 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2, R3, R4, R5, R7, R8 | 6 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R6 | 1 | [`electronic_resistor_0603_200_ohm`](https://oom.lt/electronic_resistor_0603_200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| S1 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, probable geometry. Representative family only. | awaiting render |
 
 ### Unmatched parts
 
@@ -39,7 +40,6 @@ OOMP matched **15 of 21 eligible references (71.4%)**. Those matches cover 9 dis
 | --- | --- | --- | --- |
 | B1 | ARDUINO_UNO_R3_SHIELD | UNO_R3_SHIELD_NOLABELS_LOCK | No supported OOMP component family could be inferred. |
 | J1 | CORTEX_JTAG_DEBUG | 2X5-PTH-1.27MM-NO_SILK | No supported OOMP component family could be inferred. |
-| S1 | DPDT | SWITCH_DPDT_SMD_AYZ0202 | No supported OOMP component family could be inferred. |
 | S2 | Reset | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | S3 | MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | U1 | DA16200MOD | XCVR_DA16200MOD-AAC4WA32 | No supported OOMP component family could be inferred. |
@@ -58,7 +58,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=19650e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_wi_fi_shield_da16200_spark_fun_wi_fi_shield_da16200_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [wifi](../../navigation/board_pattern/shield/wifi/README.md) / [example_0001](../board_pattern_shield_wifi/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [wifi](../../navigation/board_pattern/radio/wifi/README.md) / [example_0003](../board_pattern_radio_wifi/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Wi Fi Shield DA16200 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -173,7 +173,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B22 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=19650e&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0463](../functional_block_input_switch/example/example_0463/README.md) | S1 DPDT (unmatched) |
+| [B22 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=19650e&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0463](../functional_block_input_switch/example/example_0463/README.md) | [S1 DPDT](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 | [B23 · Switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=19650e&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0464](../functional_block_input_switch/example/example_0464/README.md) | S3 MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL (unmatched) |
 
 <a name="circuit-14"></a>

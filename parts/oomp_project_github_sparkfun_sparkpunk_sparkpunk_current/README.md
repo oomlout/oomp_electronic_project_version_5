@@ -33,14 +33,13 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 70 eligible references (34.3%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 75 footprints. The last render placed 0 component models. Check model coverage for C1, S2, S6, JP14, JP5, C10, S3, JP7, S4, C4, C6, S5, JP12, D2, JP10, JP8, C13, JP17, C15, C2, C3, IC3, S1, JP16, C14, C11, JP11, JP9, IC2, D3, JP2, C16, C8, JP1, JP15, C7, C12, JP13, IC1, RV3, IC4, JP3, C5, D1, C9, J1, JP6, JP4, BAT1. The match total includes 7 mounting holes. The component BOM excludes them.
+OOMP matched **21 of 70 eligible references (30.0%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 75 footprints. The last render placed 0 component models. Check model coverage for C1, S2, S6, JP14, JP5, C10, S3, JP7, S4, C4, C6, S5, JP12, D2, JP10, JP8, C13, JP17, C15, C2, C3, IC3, S1, JP16, C14, C11, JP11, JP9, IC2, D3, JP2, C16, C8, JP1, JP15, C7, C12, JP13, IC1, RV3, IC4, JP3, C5, D1, C9, J1, JP6, JP4, BAT1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
 | JP1, JP2, JP3, JP4, JP5, JP6, JP7, JP8, JP9, JP10, JP11, JP12, JP13, JP14, JP15, JP16, JP17 | 17 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
-| RV1, RV2, RV4 | 3 | [`mechanical_mounting_hole_1_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -86,7 +85,10 @@ OOMP matched **24 of 70 eligible references (34.3%)**. Those matches cover 3 dis
 | R12 | 10k | AXIAL-0.3EZ | Component family was inferred, but package size was not. |
 | R13 | 10k | AXIAL-0.3EZ | Component family was inferred, but package size was not. |
 | R14 | 1k | AXIAL-0.3EZ | Component family was inferred, but package size was not. |
+| RV1 | 10k | ALPS_POT_KIT | PCB pad count or mounting type conflicts with the inferred part. |
+| RV2 | 10k | ALPS_POT_KIT | PCB pad count or mounting type conflicts with the inferred part. |
 | RV3 | 10k | POT_PANASONIC_DUAL_VERT_KIT | PCB pad count or mounting type conflicts with the inferred part. |
+| RV4 | 10k | ALPS_POT_KIT | PCB pad count or mounting type conflicts with the inferred part. |
 | S1 | SPDT | SWITCH-SPDT_KIT | No supported OOMP component family could be inferred. |
 | S2 | SPDT | SWITCH-SPDT_KIT | No supported OOMP component family could be inferred. |
 | S3 | SPDT | SWITCH-SPDT_KIT | No supported OOMP component family could be inferred. |
@@ -108,7 +110,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=135f0c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_sparkpunk_sparkpunk_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0004](../board_pattern_audio/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0004](../board_pattern_audio/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="sparkpunk modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -119,7 +121,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Timer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=135f0c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [7556](../../navigation/functional_block/clock/timer/7556/README.md) / [example_0001](../functional_block_clock_timer_7556/example/example_0001/README.md) | IC1 7556 (unmatched) · C1 .1uf (unmatched) · C2 .1uf (unmatched) · C3 1uf (unmatched) · C4 .47uf (unmatched) · R1 10k (unmatched) · R2 10k (unmatched) · [RV1 10k](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) · [RV2 10k](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) · R3 470 (unmatched) · R4 470 (unmatched) |
+| [B1 · Timer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=135f0c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [7556](../../navigation/functional_block/clock/timer/7556/README.md) / [example_0001](../functional_block_clock_timer_7556/example/example_0001/README.md) | IC1 7556 (unmatched) · C1 .1uf (unmatched) · C2 .1uf (unmatched) · C3 1uf (unmatched) · C4 .47uf (unmatched) · R1 10k (unmatched) · R2 10k (unmatched) · RV1 10k (unmatched) · RV2 10k (unmatched) · R3 470 (unmatched) · R4 470 (unmatched) |
 
 <a name="circuit-2"></a>
 ### Enable · S5 · SWITCH-MOMENTARY-LEDEZ
@@ -158,7 +160,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Output · IC4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=135f0c&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output](../../navigation/functional_block/audio/output/README.md) / [example_0003](../functional_block_audio_output/example/example_0003/README.md) | IC4 LM358 (unmatched) · [RV4 10k](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) · C14 10uf/25V (unmatched) · C15 10uf/25V (unmatched) |
+| [B10 · Output · IC4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=135f0c&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output](../../navigation/functional_block/audio/output/README.md) / [example_0003](../functional_block_audio_output/example/example_0003/README.md) | IC4 LM358 (unmatched) · RV4 10k (unmatched) · C14 10uf/25V (unmatched) · C15 10uf/25V (unmatched) |
 
 <a name="circuit-7"></a>
 ### Audio · J1 · AUDIO-JACK2KIT

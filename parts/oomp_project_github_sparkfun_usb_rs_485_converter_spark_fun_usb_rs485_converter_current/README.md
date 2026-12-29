@@ -58,7 +58,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b2ba0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_usb_rs_485_converter_spark_fun_usb_rs485_converter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [usb_bridge](../../navigation/board_pattern/usb_bridge/README.md) / [rs485](../../navigation/board_pattern/usb_bridge/rs485/README.md) / [example_0001](../board_pattern_usb_bridge_rs485/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_bridge](../../navigation/board_pattern/interface/usb_bridge/README.md) / [example_0003](../board_pattern_interface_usb_bridge/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun USB RS485 Converter modules">](oomp_normalized/presentation/module_square.svg)
 

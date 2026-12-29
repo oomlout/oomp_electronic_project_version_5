@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **112 of 140 eligible references (80.0%)**. Those matches cover 26 distinct catalogue entries. The matcher excluded 68 other references. The PCB contains 158 footprints. The last render placed 103 component models. Check model coverage for J10, FB3, U4, S3, D1, U3, U6, FB2, J11, D3, S4, J3, L1, J12, U5, R12, J4, J7, U2, R11, J5, J6, FB1, U1, J8, R17, S2, Q1, Y1, S1, J13, J14. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **119 of 140 eligible references (85.0%)**. Those matches cover 31 distinct catalogue entries. The matcher excluded 68 other references. The PCB contains 158 footprints. The last render placed 103 component models. Check model coverage for J10, FB3, U4, S3, D1, U3, U6, FB2, J11, D3, S4, J3, L1, J12, U5, R12, J4, J7, U2, R11, J5, J6, FB1, U1, J8, R17, S2, Q1, Y1, S1, J13, J14. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -47,11 +47,13 @@ OOMP matched **112 of 140 eligible references (80.0%)**. Those matches cover 26 
 | C20 | 1 | [`electronic_capacitor_0603_10_pico_farad`](https://oom.lt/electronic_capacitor_0603_10_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C25 | 1 | [`electronic_capacitor_0603_2_2_micro_farad`](https://oom.lt/electronic_capacitor_0603_2_2_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C29, C30, C32, C33, C34, C36, C38, C39, C40, C41, C42, C43, C44, C45, C46 | 15 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1, D3 | 2 | [`electronic_diode_schottky_sma_onsemi_mbra140t3g`](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | D2 | 1 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | H1, H2, H3, H4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | J1, J2 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J3, J6, J7, J8, J13 | 5 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | J15 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_5_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| Q1 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | R1 | 1 | [`electronic_resistor_0603_33_ohm`](https://oom.lt/electronic_resistor_0603_33_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2 | 1 | [`electronic_resistor_0603_1000000_ohm`](https://oom.lt/electronic_resistor_0603_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3, R18, R23 | 3 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -59,43 +61,39 @@ OOMP matched **112 of 140 eligible references (80.0%)**. Those matches cover 26 
 | R5 | 1 | [`electronic_resistor_0603_22000_ohm`](https://oom.lt/electronic_resistor_0603_22000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6, R9, R10, R19, R20, R21, R22, R29, R30, R31, R32, R33, R34, R35, R36 | 15 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7, R8 | 2 | [`electronic_resistor_0603_390_ohm`](https://oom.lt/electronic_resistor_0603_390_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R11, R12 | 2 | [`electronic_resistor_0603_240_ohm`](https://oom.lt/electronic_resistor_0603_240_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R13 | 1 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R14, R15 | 2 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R16 | 1 | [`electronic_resistor_0603_2_2_ohm`](https://oom.lt/electronic_resistor_0603_2_2_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R17 | 1 | [`electronic_resistor_0603_5620_ohm`](https://oom.lt/electronic_resistor_0603_5620_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R24, R25, R26, R27, R28 | 5 | [`electronic_resistor_0603_100_ohm`](https://oom.lt/electronic_resistor_0603_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R37, R38, R39, R40, R41, R42, R43, R44 | 8 | [`electronic_resistor_0603_10_ohm`](https://oom.lt/electronic_resistor_0603_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R45, R46, R47, R48 | 4 | [`electronic_resistor_0603_220_ohm`](https://oom.lt/electronic_resistor_0603_220_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U5 | 1 | [`electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125`](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D1 | MBRA140 | SMA-DIODE | Component family was inferred, but package size was not. |
-| D3 | MBRA140 | SMA-DIODE | Component family was inferred, but package size was not. |
 | FB1 | 470 | 0603 | No supported OOMP component family could be inferred. |
 | FB2 | 470 | 0603 | No supported OOMP component family could be inferred. |
 | FB3 | 470 | 0603 | No supported OOMP component family could be inferred. |
 | J4 | USB-MICROB{dblquote} | USB-B-MICRO-SMD_V03 | No supported OOMP component family could be inferred. |
 | J5 | CORTEX_DEBUGPTH | 2X5-PTH-1.27MM | No supported OOMP component family could be inferred. |
-| J9 | FTDI_DEVICE | FTDI_DEVICE_SIDE | Component family was inferred, but package size was not. |
+| J9 | FTDI_DEVICE | FTDI_DEVICE_SIDE | No supported OOMP component family could be inferred. |
 | J10 | TRIG2 | 2X8 | No supported OOMP component family could be inferred. |
 | J11 | TRIG1 | 2X8 | No supported OOMP component family could be inferred. |
 | J12 | USD-SDIO-SOCKET | MICRO-SD-SOCKET-SDIO | No supported OOMP component family could be inferred. |
 | J14 | AUDIO I/O | 2X10 | No supported OOMP component family could be inferred. |
 | L1 | 10uH | 0805 | The exact normalized component is not present in the OOMP parts directory. |
-| Q1 | 2.5A/30V | SOT23-3 | Component family was inferred, but package size was not. |
-| R11 | 240 | 0603-RES | The exact normalized component is not present in the OOMP parts directory. |
-| R12 | 240 | 0603-RES | The exact normalized component is not present in the OOMP parts directory. |
-| R17 | 5.62k | 0603-RES | The exact normalized component is not present in the OOMP parts directory. |
 | S1 | Reset | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
 | S2 | DNS | TACTILE-PTH-SIDEEZ | No supported OOMP component family could be inferred. |
 | S3 | User | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
 | S4 | DNS | TACTILE-PTH-SIDEEZ | No supported OOMP component family could be inferred. |
-| U1 | LM1117 | SOT223 | No supported OOMP component family could be inferred. |
-| U2 | LM1117 | SOT223 | No supported OOMP component family could be inferred. |
+| U1 | LM1117 | SOT223 | LM1117 needs evidence for adjustable output and feedback |
+| U2 | LM1117 | SOT223 | LM1117 needs evidence for adjustable output and feedback |
 | U3 | ATSAMS70N20A-AN | LQFP100 | No supported OOMP component family could be inferred. |
 | U4 | AK4618VQ | LQFP-48 | No supported OOMP component family could be inferred. |
-| U5 | 74AHC1G125 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U6 | 6N138M | 8-SMD | No supported OOMP component family could be inferred. |
 | Y1 | 11.2896 MHz | CRYSTAL-OSC-SMD-5X3 | Component family was inferred, but package size was not. |
 
@@ -113,7 +111,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_tsunami_tsunami_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [player](../../navigation/board_pattern/audio/player/README.md) / [example_0002](../board_pattern_audio_player/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [player](../../navigation/board_pattern/audio/player/README.md) / [example_0002](../board_pattern_audio_player/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="tsunami modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -165,7 +163,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0074](../functional_block_power_supply_linear_regulator/example/example_0074/README.md) | U1 LM1117 (unmatched) |
+| [B5 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0074](../functional_block_power_supply_linear_regulator/example/example_0074/README.md) | [U1 LM1117](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb) (candidate) |
 
 <a name="circuit-6"></a>
 ### Linear regulator · U2 · LM1117
@@ -174,7 +172,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0075](../functional_block_power_supply_linear_regulator/example/example_0075/README.md) | U2 LM1117 (unmatched) |
+| [B6 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0075](../functional_block_power_supply_linear_regulator/example/example_0075/README.md) | [U2 LM1117](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb) (candidate) |
 
 <a name="circuit-7"></a>
 ### Capacitor · 20 × 0.1uF · 14 × 1.0uF + 5 more
@@ -226,8 +224,8 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B46 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B46)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0426](../functional_block_analog_diode/example/example_0426/README.md) | D1 MBRA140 (unmatched) |
-| [B47 · Diode · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B47)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0427](../functional_block_analog_diode/example/example_0427/README.md) | D3 MBRA140 (unmatched) |
+| [B46 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B46)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0426](../functional_block_analog_diode/example/example_0426/README.md) | [D1 MBRA140](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) |
+| [B47 · Diode · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B47)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0427](../functional_block_analog_diode/example/example_0427/README.md) | [D3 MBRA140](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) |
 
 <a name="circuit-9"></a>
 ### Rail bias · 14 × 100k · 2 × 10K + 9 more
@@ -256,11 +254,11 @@ A linear regulator reduces an input voltage to a regulated output.
 | [B67 · Rail bias · R47](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B67)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1340](../functional_block_analog_rail_bias/example/example_1340/README.md) | [R47 220](https://oom.lt/electronic_resistor_0603_220_ohm) |
 | [B68 · Rail bias · R48](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B68)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1341](../functional_block_analog_rail_bias/example/example_1341/README.md) | [R48 220](https://oom.lt/electronic_resistor_0603_220_ohm) |
 | [B69 · Rail bias · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B69)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_2048](../functional_block_analog_rail_bias/example/example_2048/README.md) | [R5 22K](https://oom.lt/electronic_resistor_0603_22000_ohm) |
-| [B70 · Rail bias · R12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B70)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1342](../functional_block_analog_rail_bias/example/example_1342/README.md) | R12 240 (unmatched) |
+| [B70 · Rail bias · R12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B70)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1342](../functional_block_analog_rail_bias/example/example_1342/README.md) | [R12 240](https://oom.lt/electronic_resistor_0603_240_ohm) |
 | [B71 · Rail bias · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B71)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1343](../functional_block_analog_rail_bias/example/example_1343/README.md) | [R7 390](https://oom.lt/electronic_resistor_0603_390_ohm) |
 | [B72 · Rail bias · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B72)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1344](../functional_block_analog_rail_bias/example/example_1344/README.md) | [R8 390](https://oom.lt/electronic_resistor_0603_390_ohm) |
 | [B73 · Rail bias · R15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B73)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_2049](../functional_block_analog_rail_bias/example/example_2049/README.md) | [R15 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) |
-| [B74 · Rail bias · R17](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B74)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1345](../functional_block_analog_rail_bias/example/example_1345/README.md) | R17 5.62k (unmatched) |
+| [B74 · Rail bias · R17](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B74)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1345](../functional_block_analog_rail_bias/example/example_1345/README.md) | [R17 5.62k](https://oom.lt/electronic_resistor_0603_5620_ohm) |
 
 <a name="circuit-10"></a>
 ### Resistor · 8 × 10 · 5 × 100 + 2 more
@@ -282,14 +280,14 @@ A linear regulator reduces an input voltage to a regulated output.
 | [B87 · Resistor · R28](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B87)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0797](../functional_block_analog_resistor/example/example_0797/README.md) | [R28 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
 | [B88 · Resistor · R45](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B88)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0798](../functional_block_analog_resistor/example/example_0798/README.md) | [R45 220](https://oom.lt/electronic_resistor_0603_220_ohm) |
 | [B89 · Resistor · R46](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B89)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0799](../functional_block_analog_resistor/example/example_0799/README.md) | [R46 220](https://oom.lt/electronic_resistor_0603_220_ohm) |
-| [B90 · Resistor · R11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B90)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0800](../functional_block_analog_resistor/example/example_0800/README.md) | R11 240 (unmatched) |
+| [B90 · Resistor · R11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B90)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0800](../functional_block_analog_resistor/example/example_0800/README.md) | [R11 240](https://oom.lt/electronic_resistor_0603_240_ohm) |
 
 <a name="circuit-11"></a>
 ### Transistor · Q1 · 2.5A/30V
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B91 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B91)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0230](../functional_block_analog_transistor/example/example_0230/README.md) | Q1 2.5A/30V (unmatched) |
+| [B91 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B91)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0230](../functional_block_analog_transistor/example/example_0230/README.md) | [Q1 2.5A/30V](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) |
 
 <a name="circuit-12"></a>
 ### Codec · U4 · AK4618VQ
@@ -412,7 +410,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B114 · Buffer · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B114)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0029](../functional_block_logic_buffer/example/example_0029/README.md) | U5 74AHC1G125 (unmatched) |
+| [B114 · Buffer · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66fd32&block=B114)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0029](../functional_block_logic_buffer/example/example_0029/README.md) | [U5 74AHC1G125](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125) |
 
 <a name="circuit-28"></a>
 ### Removable · J12 · USD-SDIO-SOCKET

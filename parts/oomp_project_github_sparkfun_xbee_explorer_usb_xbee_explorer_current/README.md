@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **22 of 27 eligible references (81.5%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 32 other references. The PCB contains 37 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **23 of 27 eligible references (85.2%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 32 other references. The PCB contains 37 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -32,6 +32,7 @@ OOMP matched **22 of 27 eligible references (81.5%)**. Those matches cover 10 di
 | R2, R5 | 2 | [`electronic_resistor_0603_27_ohm`](https://oom.lt/electronic_resistor_0603_27_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4, R6, R8 | 3 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R7 | 1 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U4 | 1 | [`electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r`](https://oom.lt/electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U$5, U$9, U$10, U$11 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -41,7 +42,6 @@ OOMP matched **22 of 27 eligible references (81.5%)**. Those matches cover 10 di
 | S2 | Reset | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
 | U2 | XBEE-1B3 | XBEE-SMD | No supported OOMP component family could be inferred. |
 | U3 | MIC5219 3.3V | SOT23-5 | No supported OOMP component family could be inferred. |
-| U4 | FT231XS | SSOP20_L | No supported OOMP component family could be inferred. |
 | X1 | USBSMD | USB-MINIB | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -57,7 +57,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ab2406) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_xbee_explorer_usb_xbee_explorer_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [xbee](../../navigation/board_pattern/radio/xbee/README.md) / [example_0003](../board_pattern_radio_xbee/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [xbee](../../navigation/board_pattern/radio/xbee/README.md) / [example_0003](../board_pattern_radio_xbee/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="XBee Explorer USB modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -88,7 +88,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Usb uart · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ab2406&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ft231xs](../../navigation/functional_block/communication/usb_uart/ft231xs/README.md) / [example_0001](../functional_block_communication_usb_uart_ft231xs/example/example_0001/README.md)<br>↳ Local bypass · C5 0.1uF · 5V to GND<br>↳ Local bypass · C6 0.1uF · 3V-INT to GND | U4 FT231XS (unmatched) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B3 · Usb uart · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ab2406&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ft231xs](../../navigation/functional_block/communication/usb_uart/ft231xs/README.md) / [example_0001](../functional_block_communication_usb_uart_ft231xs/example/example_0001/README.md)<br>↳ Local bypass · C5 0.1uF · 5V to GND<br>↳ Local bypass · C6 0.1uF · 3V-INT to GND | [U4 FT231XS](https://oom.lt/electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-4"></a>
 ### Radio · U2 · XBEE-1B3

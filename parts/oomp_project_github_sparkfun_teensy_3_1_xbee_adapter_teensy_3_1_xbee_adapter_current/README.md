@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **17 of 21 eligible references (81.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 35 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **18 of 21 eligible references (85.7%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 35 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -28,6 +28,7 @@ OOMP matched **17 of 21 eligible references (81.0%)**. Those matches cover 6 dis
 | LED1, LED2 | 2 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | LED3, LED4, LED5 | 3 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2, R3, R4, R11 | 5 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| S2 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | awaiting render |
 | STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -36,7 +37,6 @@ OOMP matched **17 of 21 eligible references (81.0%)**. Those matches cover 6 dis
 | --- | --- | --- | --- |
 | JP1 | TEENSY-3.1NOSILK | TEENSY-3.1_NOSILK | No supported OOMP component family could be inferred. |
 | JP9 | CONN-09042 | XBEE-SMD | Component family was inferred, but package size was not. |
-| S2 | DPDT | AYZ0202 | No supported OOMP component family could be inferred. |
 | S3 | Reset | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -53,7 +53,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=499383) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_shield](../../navigation/board_pattern/host_shield/README.md) / [teensy](../../navigation/board_pattern/host_shield/teensy/README.md) / [xbee](../../navigation/board_pattern/host_shield/teensy/xbee/README.md) / [example_0001](../board_pattern_host_shield_teensy_xbee/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [xbee](../../navigation/board_pattern/radio/xbee/README.md) / [example_0007](../board_pattern_radio_xbee/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Teensy 3 1 XBee Adapter modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -69,7 +69,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Uart · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=499383&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [uart](../../navigation/functional_block/communication/uart/README.md) / [selector](../../navigation/functional_block/communication/uart/selector/README.md) / [example_0005](../functional_block_communication_uart_selector/example/example_0005/README.md) | S2 DPDT (unmatched) · SJ1 D_TX (unmatched) · SJ3 D_RX (unmatched) |
+| [B1 · Uart · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=499383&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [uart](../../navigation/functional_block/communication/uart/README.md) / [selector](../../navigation/functional_block/communication/uart/selector/README.md) / [example_0005](../functional_block_communication_uart_selector/example/example_0005/README.md) | [S2 DPDT](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) · SJ1 D_TX (unmatched) · SJ3 D_RX (unmatched) |
 
 <a name="circuit-2"></a>
 ### Activity · 3 × Green · 2 × Red

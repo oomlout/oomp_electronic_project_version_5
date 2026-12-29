@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **25 of 34 eligible references (73.5%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 50 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **28 of 34 eligible references (82.4%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 50 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -34,6 +34,8 @@ OOMP matched **25 of 34 eligible references (73.5%)**. Those matches cover 11 di
 | R10, R11 | 2 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R12 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | STANDOFF1, STANDOFF2 | 2 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_amplifier_single_operational_sot_23_5_microchip_technology_mcp6021t_e_ot`](https://oom.lt/electronic_ic_amplifier_single_operational_sot_23_5_microchip_technology_mcp6021t_e_ot) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
+| U3, U4 | 2 | [`electronic_transistor_sot_26_mosfet_complementary_pair_enhancement_mode_20_volt_diodes_incorporated_dmc2700udm_7`](https://oom.lt/electronic_transistor_sot_26_mosfet_complementary_pair_enhancement_mode_20_volt_diodes_incorporated_dmc2700udm_7) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -44,9 +46,6 @@ OOMP matched **25 of 34 eligible references (73.5%)**. Those matches cover 11 di
 | Q1 | MMBT2222A | SOT23-3 | Component family was inferred, but package size was not. |
 | Q2 | MOSFET-NCHANNEL2N7002PW | SOT323 | Component family was inferred, but package size was not. |
 | U1 | PIC16F1823-14PINTSSOP | TSSOP14 | No supported OOMP component family could be inferred. |
-| U2 | MCP6021T-E/OT | SOT23-5 | No supported OOMP component family could be inferred. |
-| U3 | DMC2700UDM | SOT26 | No supported OOMP component family could be inferred. |
-| U4 | DMC2700UDM | SOT26 | No supported OOMP component family could be inferred. |
 | U5 | TSSP57038 | TSOP572 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -63,7 +62,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b1b4a6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_zx_gesture_sensor_smd_zx_gesture_sensor_smd_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c](../../navigation/board_pattern/interface/i2c/README.md) / [example_0012](../board_pattern_interface_i2c/example/example_0012/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [optical](../../navigation/board_pattern/sensor/optical/README.md) / [gesture](../../navigation/board_pattern/sensor/optical/gesture/README.md) / [example_0005](../board_pattern_sensor_optical_gesture/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ZX Gesture Sensor SMD modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -90,7 +89,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Amplifier · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b1b4a6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [example_0030](../functional_block_analog_amplifier/example/example_0030/README.md) | U2 MCP6021T-E/OT (unmatched) |
+| [B2 · Amplifier · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b1b4a6&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [example_0030](../functional_block_analog_amplifier/example/example_0030/README.md) | [U2 MCP6021T-E/OT](https://oom.lt/electronic_ic_amplifier_single_operational_sot_23_5_microchip_technology_mcp6021t_e_ot) |
 
 <a name="circuit-3"></a>
 ### Capacitor · 2 × 10nF
@@ -197,8 +196,8 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B34 · Device · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b1b4a6&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [unresolved](../../navigation/functional_block/unresolved/README.md) / [device](../../navigation/functional_block/unresolved/device/README.md) / [example_0130](../functional_block_unresolved_device/example/example_0130/README.md) | U3 DMC2700UDM (unmatched) |
-| [B35 · Device · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b1b4a6&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [unresolved](../../navigation/functional_block/unresolved/README.md) / [device](../../navigation/functional_block/unresolved/device/README.md) / [example_0131](../functional_block_unresolved_device/example/example_0131/README.md) | U4 DMC2700UDM (unmatched) |
+| [B34 · Device · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b1b4a6&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [unresolved](../../navigation/functional_block/unresolved/README.md) / [device](../../navigation/functional_block/unresolved/device/README.md) / [example_0130](../functional_block_unresolved_device/example/example_0130/README.md) | [U3 DMC2700UDM](https://oom.lt/electronic_transistor_sot_26_mosfet_complementary_pair_enhancement_mode_20_volt_diodes_incorporated_dmc2700udm_7) |
+| [B35 · Device · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b1b4a6&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [unresolved](../../navigation/functional_block/unresolved/README.md) / [device](../../navigation/functional_block/unresolved/device/README.md) / [example_0131](../functional_block_unresolved_device/example/example_0131/README.md) | [U4 DMC2700UDM](https://oom.lt/electronic_transistor_sot_26_mosfet_complementary_pair_enhancement_mode_20_volt_diodes_incorporated_dmc2700udm_7) |
 | [B36 · Device · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b1b4a6&block=B36)<br>[functional_block](../../navigation/functional_block/README.md) / [unresolved](../../navigation/functional_block/unresolved/README.md) / [device](../../navigation/functional_block/unresolved/device/README.md) / [example_0132](../functional_block_unresolved_device/example/example_0132/README.md)<br>↳ Local bypass · C7 4.7uF · VCC to GND (inferred, 3.44 mm) | U1 PIC16F1823-14PINTSSOP (unmatched) |
 | [B28 · Local bypass for U1 (inferred) · C7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b1b4a6&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1269](../functional_block_power_supply_bypass/example/example_1269/README.md) | [C7 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
 | [B37 · Device · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b1b4a6&block=B37)<br>[functional_block](../../navigation/functional_block/README.md) / [unresolved](../../navigation/functional_block/unresolved/README.md) / [device](../../navigation/functional_block/unresolved/device/README.md) / [example_0133](../functional_block_unresolved_device/example/example_0133/README.md) | U5 TSSP57038 (unmatched) |

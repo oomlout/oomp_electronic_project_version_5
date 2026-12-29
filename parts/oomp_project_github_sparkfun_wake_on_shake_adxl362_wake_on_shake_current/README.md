@@ -59,7 +59,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd0a22) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_wake_on_shake_adxl362_wake_on_shake_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [motion_switch](../../navigation/board_pattern/motion_switch/README.md) / [example_0001](../board_pattern_motion_switch/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [motion](../../navigation/board_pattern/sensor/motion/README.md) / [acceleration](../../navigation/board_pattern/sensor/motion/acceleration/README.md) / [example_0032](../board_pattern_sensor_motion_acceleration/example/example_0032/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ADXL362 Wake On Shake modules">](oomp_normalized/presentation/module_square.svg)
 

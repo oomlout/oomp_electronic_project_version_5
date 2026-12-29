@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "57fbcc83e49f8adb339c469c2f2f9d3ba90c674554c9029cb87228097445bda9",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "7f5d9fb020821f654a9ffb2dc57b8eac201ca970cab8743b073ab2f3a4e35e7c",
   "pcb_sha256": "210042ac5de756152c53b9ae480b3e4ab21c66f4261acced754feecfc3da3473",
   "references": {
     "#FRAME1": {
@@ -412,7 +412,7 @@
       "candidates": []
     },
     "ADDR_RST0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -424,7 +424,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -788,7 +788,7 @@
       "candidates": []
     },
     "J5": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -800,45 +800,9 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Four exposed programming test pads."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin",
-          "score": 0.2513,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_3_pin",
-          "score": 0.2371,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_3_pin",
-          "score": 0.2187,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_38_pin",
-          "score": 0.2156,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_3_pin",
-          "score": 0.213,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "JP2": {
       "status": "not_applicable",
@@ -945,10 +909,10 @@
       "candidates": []
     },
     "R3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_4300_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_4300_ohm",
       "inferred": {
         "kind": "resistor",
@@ -957,50 +921,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
-          "score": 0.7051,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_3900_ohm",
-          "score": 0.7014,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_5100_ohm",
-          "score": 0.6792,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_3300_ohm",
-          "score": 0.6517,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_5600_ohm",
-          "score": 0.6507,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R4": {
       "status": "matched",

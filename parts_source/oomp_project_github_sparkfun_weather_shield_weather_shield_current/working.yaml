@@ -1,3 +1,103 @@
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      3.3V:
+        description: Unused on this board
+        name: 3.3V
+      5V:
+        description: Supply on 5V
+        name: 5V
+      A0:
+        description: Board net WDIR
+        name: A0
+      A1:
+        description: Board net LIGHT
+        name: A1
+      A2:
+        description: Board net BATT_LVL
+        name: A2
+      A3:
+        description: Board net 3.3V
+        name: A3
+      A4:
+        description: Board net HV_SDA
+        name: A4
+      A5:
+        description: Board net HV_SCL
+        name: A5
+      AREF:
+        description: Unused on this board
+        name: AREF
+      D10:
+        description: Unused on this board
+        name: D10
+      D11:
+        description: Unused on this board
+        name: D11
+      D12:
+        description: To JP1.1 via N$6
+        name: D12
+      D13:
+        description: Unused on this board
+        name: D13
+      D2:
+        description: Board net RAIN
+        name: D2
+      D3:
+        description: Board net WSPEED
+        name: D3
+      D4:
+        description: Board net GTXO to S2.3
+        name: D4
+      D5:
+        description: Board net GRXI to S2.6
+        name: D5
+      D6:
+        description: Board net PWR_CTL to R9.1
+        name: D6
+      D7:
+        description: Board net STAT1 to R1.1
+        name: D7
+      D8:
+        description: Board net STAT2 to R6.1
+        name: D8
+      D9:
+        description: Unused on this board
+        name: D9
+      GND@0:
+        description: Ground return
+        name: GND
+      GND@1:
+        description: Ground return
+        name: GND
+      GND@2:
+        description: Ground return
+        name: GND
+      IOREF:
+        description: Unused on this board
+        name: IOREF
+      NC:
+        description: Reserved position, no symbol pin
+        name: NC
+      RES:
+        description: Unused on this board
+        name: RESET
+      RX:
+        description: Board net RXI to S2.4
+        name: RX
+      SCL:
+        description: Board net HV_SCL
+        name: SCL
+      SDA:
+        description: Board net HV_SDA
+        name: SDA
+      TX:
+        description: Board net TXO to S2.1
+        name: TX
+      VIN:
+        description: Supply on VIN
+        name: VIN
 distributors: []
 manufacturers: []
 name_proper: Project sparkfun/Weather_Shield Weather Shield current
@@ -27,8 +127,8 @@ project_github_user: sparkfun
 project_match_blocked: {}
 project_match_overrides: {}
 project_review_notes:
-- U1 is the Arduino R3 interface. 23 of its 32 positions have a board net. The reserved NC position has a physical
-  pad and no mapped symbol pin.
+- U1 is the Arduino R3 interface. 23 of its 32 positions have a board net. The reserved
+  NC position has a physical pad and no mapped symbol pin.
 project_source_format: eagle
 project_sparse_checkout: true
 project_version: current
@@ -48,104 +148,3 @@ taxonomy_4: sparkfun
 taxonomy_5: weather_shield
 taxonomy_6: weather_shield
 taxonomy_7: current
-connector_overrides:
-  U1:
-    include: true
-    pins:
-      RES:
-        name: RESET
-        description: Unused on this board
-      3.3V:
-        name: 3.3V
-        description: Unused on this board
-      5V:
-        name: 5V
-        description: Supply on 5V
-      GND@0:
-        name: GND
-        description: Ground return
-      GND@1:
-        name: GND
-        description: Ground return
-      VIN:
-        name: VIN
-        description: Supply on VIN
-      A0:
-        name: A0
-        description: Board net WDIR
-      A1:
-        name: A1
-        description: Board net LIGHT
-      A2:
-        name: A2
-        description: Board net BATT_LVL
-      A3:
-        name: A3
-        description: Board net 3.3V
-      A4:
-        name: A4
-        description: Board net HV_SDA
-      A5:
-        name: A5
-        description: Board net HV_SCL
-      RX:
-        name: RX
-        description: Board net RXI to S2.4
-      TX:
-        name: TX
-        description: Board net TXO to S2.1
-      D2:
-        name: D2
-        description: Board net RAIN
-      D3:
-        name: D3
-        description: Board net WSPEED
-      D4:
-        name: D4
-        description: Board net GTXO to S2.3
-      D5:
-        name: D5
-        description: Board net GRXI to S2.6
-      D6:
-        name: D6
-        description: Board net PWR_CTL to R9.1
-      D7:
-        name: D7
-        description: Board net STAT1 to R1.1
-      D8:
-        name: D8
-        description: Board net STAT2 to R6.1
-      D9:
-        name: D9
-        description: Unused on this board
-      D10:
-        name: D10
-        description: Unused on this board
-      D11:
-        name: D11
-        description: Unused on this board
-      D12:
-        name: D12
-        description: To JP1.1 via N$6
-      D13:
-        name: D13
-        description: Unused on this board
-      GND@2:
-        name: GND
-        description: Ground return
-      AREF:
-        name: AREF
-        description: Unused on this board
-      SDA:
-        name: SDA
-        description: Board net HV_SDA
-      SCL:
-        name: SCL
-        description: Board net HV_SCL
-      IOREF:
-        name: IOREF
-        description: Unused on this board
-      NC:
-        name: NC
-        description: Reserved position, no symbol pin
-

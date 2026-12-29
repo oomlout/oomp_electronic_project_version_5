@@ -69,7 +69,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=db9253) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md) / [example_0031](../board_pattern_unclassified_pcb_only/example/example_0031/README.md)
+Pattern awaiting review · [board_pattern](../../navigation/board_pattern/README.md) / [example_0036](../board_pattern/example/example_0036/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Micro ATX modules">](oomp_normalized/presentation/module_square.svg)
 

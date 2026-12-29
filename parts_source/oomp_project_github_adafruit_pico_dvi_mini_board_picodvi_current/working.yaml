@@ -30,6 +30,19 @@ project_match_overrides: {}
 project_review_notes: []
 project_sparse_checkout: true
 project_version: current
+source:
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - fp-lib-table
+  - sym-lib-table
+  folder: original
+  format: kicad
+  warnings:
+  - 'fp-lib-table: unavailable local dependency picodvi.pretty'
+  - 'sym-lib-table: unavailable local dependency picodvi-rescue.lib'
+  - 'sym-lib-table: unavailable local dependency picodvi.lib'
 taxonomy_1: oomp
 taxonomy_2: project
 taxonomy_3: github

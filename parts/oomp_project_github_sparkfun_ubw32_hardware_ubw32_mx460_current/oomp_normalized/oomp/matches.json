@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "8c063cb73dde93c6c13403ea69526903afff0dbf750eab01be0530d842bfc8ea",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "89e764b2fddbb9d124a88a31d139fc5616a7f0d2dff29cfbf9e9c80531d68069",
   "pcb_sha256": "cbf3de6747180be1eb764d0501aa956d41efed759a69a83da34b107b7b19559b",
   "references": {
     "#FRAME2": {
@@ -785,6 +785,14 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+          "score": 0.7035,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
           "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_16_volt",
           "score": 0.7035,
           "reasons": [
@@ -810,14 +818,6 @@
         },
         {
           "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
-          "score": 0.7034,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej",
           "score": 0.7034,
           "reasons": [
             "same component family",
@@ -894,6 +894,14 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+          "score": 0.7035,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
           "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_16_volt",
           "score": 0.7035,
           "reasons": [
@@ -919,14 +927,6 @@
         },
         {
           "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
-          "score": 0.7034,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej",
           "score": 0.7034,
           "reasons": [
             "same component family",
@@ -1106,10 +1106,10 @@
       "candidates": []
     },
     "C16": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0402_11_pico_farad",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_capacitor_0402_11_pico_farad",
       "inferred": {
         "kind": "capacitor",
@@ -1118,61 +1118,15 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_capacitor_0402_8_2_pico_farad",
-          "score": 0.9075,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0402_6_8_pico_farad",
-          "score": 0.8506,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0402_5_6_pico_farad",
-          "score": 0.7916,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0402_4_7_pico_farad",
-          "score": 0.7383,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0402_3_9_pico_farad",
-          "score": 0.6816,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "C17": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0402_11_pico_farad",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_capacitor_0402_11_pico_farad",
       "inferred": {
         "kind": "capacitor",
@@ -1181,55 +1135,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_capacitor_0402_8_2_pico_farad",
-          "score": 0.9075,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0402_6_8_pico_farad",
-          "score": 0.8506,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0402_5_6_pico_farad",
-          "score": 0.7916,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0402_4_7_pico_farad",
-          "score": 0.7383,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0402_3_9_pico_farad",
-          "score": 0.6816,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "D1": {
       "status": "unmatched",
@@ -1255,6 +1163,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
+          "score": 0.2318,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_rectifier_sma_mdd_microdiode_semiconductor_m7",
           "score": 0.1883,
           "reasons": [
@@ -1270,13 +1185,6 @@
         },
         {
           "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
-          "score": 0.1872,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss16",
           "score": 0.1872,
           "reasons": [
             "same component family"
@@ -1557,21 +1465,37 @@
       "candidates": []
     },
     "PWR_SEL0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "AYZ0202",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "AYZ0202 contact map consistent, nominal geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "704d69d6f7fe",
+        "wiring": "20f6f75b60bc",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "AYZ0202 contact map consistent, nominal geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "Q1": {
       "status": "unmatched",
@@ -1850,10 +1774,10 @@
       "candidates": []
     },
     "R14": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_240_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0402_240_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1862,61 +1786,15 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0402_2400_ohm",
-          "score": 0.8422,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_0_ohm",
-          "score": 0.8416,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_120_ohm",
-          "score": 0.8415,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_200_ohm",
-          "score": 0.8415,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_220_ohm",
-          "score": 0.8415,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R15": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_715_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0402_715_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1925,61 +1803,15 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0402_75_ohm",
-          "score": 0.8247,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_15_ohm",
-          "score": 0.8243,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_750_ohm",
-          "score": 0.8239,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_150_ohm",
-          "score": 0.8235,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_7500_ohm",
-          "score": 0.8232,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R16": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_240_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0402_240_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1988,55 +1820,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0402_2400_ohm",
-          "score": 0.8422,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_0_ohm",
-          "score": 0.8416,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_120_ohm",
-          "score": 0.8415,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_200_ohm",
-          "score": 0.8415,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_220_ohm",
-          "score": 0.8415,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "RESET0": {
       "status": "unmatched",

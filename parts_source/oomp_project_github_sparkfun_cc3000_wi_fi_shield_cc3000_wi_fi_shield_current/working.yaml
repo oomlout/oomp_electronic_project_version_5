@@ -1,3 +1,142 @@
+connector_overrides:
+  U2:
+    include: true
+    pins:
+      3.3V:
+        description: Unused on this board
+        name: 3.3V
+      5V:
+        description: Supply on 5V
+        name: 5V
+      A0:
+        description: Unused on this board
+        name: A0
+      A1:
+        description: Unused on this board
+        name: A1
+      A2:
+        description: Unused on this board
+        name: A2
+      A3:
+        description: Unused on this board
+        name: A3
+      A4:
+        description: Unused on this board
+        name: A4
+      A5:
+        description: Unused on this board
+        name: A5
+      AREF:
+        description: To JP3.8
+        name: AREF
+      D10:
+        description: Board net CS_5V
+        name: D10
+      D11:
+        description: Board net MOSI_5V
+        name: D11
+      D12:
+        description: Board net MISO_3.3V
+        name: D12
+      D13:
+        description: Board net SCK_5V
+        name: D13
+      D2:
+        description: Board net INT_3.3V
+        name: D2
+      D3:
+        description: To JP2.4 via N$127
+        name: D3
+      D4:
+        description: To JP2.5 via N$130
+        name: D4
+      D5:
+        description: To JP2.6 via N$128
+        name: D5
+      D6:
+        description: To JP2.7 via N$129
+        name: D6
+      D7:
+        description: Board net EN_5V
+        name: D7
+      D8:
+        description: Board net SD_CS_5V
+        name: D8
+      D9:
+        description: To JP3.2 via N$131
+        name: D9
+      GND@0:
+        description: Ground return
+        name: GND
+      GND@1:
+        description: Ground return
+        name: GND
+      GND@2:
+        description: Ground return
+        name: GND
+      IOREF:
+        description: Unused on this board
+        name: IOREF
+      NC:
+        description: Reserved position, no symbol pin
+        name: NC
+      RES:
+        description: To JP4.5, S1.3 and others
+        name: RESET
+      RX:
+        description: To JP2.1 via N$125
+        name: RX
+      SCL:
+        description: I2C clock on SCL
+        name: SCL
+      SDA:
+        description: I2C data on SDA
+        name: SDA
+      TX:
+        description: To JP2.2 via N$126
+        name: TX
+      VIN:
+        description: Supply on VIN
+        name: VIN
+  U4:
+    include: true
+    pins:
+      '1':
+        description: No connection on this board
+        name: NC
+      '2':
+        description: Card select
+        name: CS
+      '3':
+        description: SPI data into the card
+        name: MOSI
+      '4':
+        description: Card supply, 3.3 V
+        name: 3V3
+      '5':
+        description: SPI clock to the card
+        name: SCK
+      '6':
+        description: Card ground
+        name: GND
+      '7':
+        description: SPI data out of the card
+        name: MISO
+      '8':
+        description: Reserved contact, unused
+        name: RSV
+      CD1:
+        description: Grounded shield pad
+        name: GND
+      CD2:
+        description: Grounded shield pad
+        name: GND
+      GND1:
+        description: Grounded shield pad
+        name: GND
+      GND3:
+        description: Grounded shield pad
+        name: GND
 distributors: []
 manufacturers: []
 name_proper: Project sparkfun/CC3000_WiFi_Shield CC3000 Wi Fi Shield current
@@ -33,10 +172,10 @@ project_products:
   title: CC3000_WiFi_Shield
 project_review_notes:
 - SJ1. Solder jumper formed by exposed copper pads.
-- U2 is the Arduino R3 interface. 23 of its 32 positions have a board net. The reserved NC position has a physical
-  pad and no mapped symbol pin.
-- U4 is the microSD socket. Pads 2, 3, 5 and 7 carry card select, MOSI, clock and MISO respectively. CD1 and CD2
-  are grounded shield contacts on this design.
+- U2 is the Arduino R3 interface. 23 of its 32 positions have a board net. The reserved
+  NC position has a physical pad and no mapped symbol pin.
+- U4 is the microSD socket. Pads 2, 3, 5 and 7 carry card select, MOSI, clock and
+  MISO respectively. CD1 and CD2 are grounded shield contacts on this design.
 project_source_format: eagle
 project_sparse_checkout: true
 project_version: current
@@ -56,143 +195,3 @@ taxonomy_4: sparkfun
 taxonomy_5: cc3000_wi_fi_shield
 taxonomy_6: cc3000_wi_fi_shield
 taxonomy_7: current
-connector_overrides:
-  U2:
-    include: true
-    pins:
-      RES:
-        name: RESET
-        description: To JP4.5, S1.3 and others
-      3.3V:
-        name: 3.3V
-        description: Unused on this board
-      5V:
-        name: 5V
-        description: Supply on 5V
-      GND@0:
-        name: GND
-        description: Ground return
-      GND@1:
-        name: GND
-        description: Ground return
-      VIN:
-        name: VIN
-        description: Supply on VIN
-      A0:
-        name: A0
-        description: Unused on this board
-      A1:
-        name: A1
-        description: Unused on this board
-      A2:
-        name: A2
-        description: Unused on this board
-      A3:
-        name: A3
-        description: Unused on this board
-      A4:
-        name: A4
-        description: Unused on this board
-      A5:
-        name: A5
-        description: Unused on this board
-      RX:
-        name: RX
-        description: To JP2.1 via N$125
-      TX:
-        name: TX
-        description: To JP2.2 via N$126
-      D2:
-        name: D2
-        description: Board net INT_3.3V
-      D3:
-        name: D3
-        description: To JP2.4 via N$127
-      D4:
-        name: D4
-        description: To JP2.5 via N$130
-      D5:
-        name: D5
-        description: To JP2.6 via N$128
-      D6:
-        name: D6
-        description: To JP2.7 via N$129
-      D7:
-        name: D7
-        description: Board net EN_5V
-      D8:
-        name: D8
-        description: Board net SD_CS_5V
-      D9:
-        name: D9
-        description: To JP3.2 via N$131
-      D10:
-        name: D10
-        description: Board net CS_5V
-      D11:
-        name: D11
-        description: Board net MOSI_5V
-      D12:
-        name: D12
-        description: Board net MISO_3.3V
-      D13:
-        name: D13
-        description: Board net SCK_5V
-      GND@2:
-        name: GND
-        description: Ground return
-      AREF:
-        name: AREF
-        description: To JP3.8
-      SDA:
-        name: SDA
-        description: I2C data on SDA
-      SCL:
-        name: SCL
-        description: I2C clock on SCL
-      IOREF:
-        name: IOREF
-        description: Unused on this board
-      NC:
-        name: NC
-        description: Reserved position, no symbol pin
-  U4:
-    include: true
-    pins:
-      CD2:
-        name: GND
-        description: Grounded shield pad
-      CD1:
-        name: GND
-        description: Grounded shield pad
-      GND3:
-        name: GND
-        description: Grounded shield pad
-      GND1:
-        name: GND
-        description: Grounded shield pad
-      '1':
-        name: NC
-        description: No connection on this board
-      '2':
-        name: CS
-        description: Card select
-      '3':
-        name: MOSI
-        description: SPI data into the card
-      '4':
-        name: 3V3
-        description: Card supply, 3.3 V
-      '5':
-        name: SCK
-        description: SPI clock to the card
-      '6':
-        name: GND
-        description: Card ground
-      '7':
-        name: MISO
-        description: SPI data out of the card
-      '8':
-        name: RSV
-        description: Reserved contact, unused
-

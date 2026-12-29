@@ -1,6 +1,6 @@
 # Five-board drawing pilot
 
-[Contact sheet](contact.png) · [Atlas](../../navigation/atlas/README.md) · [Commands and evidence rules](../../boards/board_atlas/README.md)
+[Contact sheet](contact.png) · [Browse boards](catalogue.md) · [Commands and evidence rules](../../boards/board_atlas/README.md)
 
 The contact sheet reads left to right from component identification through supply labels, communication labels, schematic detail and possible decoupling. Each linked guide has five printable A4 vector pages. The adjacent evidence records give the source hashes and exact pads selected for each overlay.
 

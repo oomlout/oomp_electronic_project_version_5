@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **41 of 69 eligible references (59.4%)**. Those matches cover 26 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 78 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **43 of 65 eligible references (66.2%)**. Those matches cover 28 distinct catalogue entries. The matcher excluded 52 other references. The PCB contains 78 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -39,6 +39,7 @@ OOMP matched **41 of 69 eligible references (59.4%)**. Those matches cover 26 di
 | J2, J3 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | J4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | J6 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| Q1 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | R1 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2, R14, R15 | 3 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3 | 1 | [`electronic_resistor_0603_47000_ohm`](https://oom.lt/electronic_resistor_0603_47000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -48,6 +49,7 @@ OOMP matched **41 of 69 eligible references (59.4%)**. Those matches cover 26 di
 | R8 | 1 | [`electronic_resistor_0603_2000_ohm`](https://oom.lt/electronic_resistor_0603_2000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R10, R11, R12 | 3 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R13 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U3 | 1 | [`electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125`](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | Y1 | 1 | [`electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf`](https://oom.lt/electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -60,7 +62,6 @@ OOMP matched **41 of 69 eligible references (59.4%)**. Those matches cover 26 di
 | J5 | JST_2MM_MALE | JST-2-SMD | No supported OOMP component family could be inferred. |
 | J7 | CORTEX_DEBUGPTH | 2X5-PTH-1.27MM | No supported OOMP component family could be inferred. |
 | L1 | FB - 30 Ohm | 0603 | No supported OOMP component family could be inferred. |
-| Q1 | 2.5A/30V | SOT23-3@1 | Component family was inferred, but package size was not. |
 | R9 | R_PROG | AXIAL-0.4 | Component family was inferred, but package size was not. |
 | S1 | SWITCH-MOMENTARY-212MM | TACTILE-PTH-12MM | No supported OOMP component family could be inferred. |
 | S2 | SWITCH-MOMENTARY-212MM | TACTILE-PTH-12MM | No supported OOMP component family could be inferred. |
@@ -70,18 +71,13 @@ OOMP matched **41 of 69 eligible references (59.4%)**. Those matches cover 26 di
 | S6 | SWITCH-MOMENTARY-2SIDE_EZ | TACTILE-PTH-SIDEEZ | No supported OOMP component family could be inferred. |
 | S7 | SWITCH_SPDT | KPS-1290 | No supported OOMP component family could be inferred. |
 | S8 | — | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
-| TP1 | — | PAD.03X.03 | No supported OOMP component family could be inferred. |
-| TP2 | — | PAD.03X.03 | No supported OOMP component family could be inferred. |
-| TP3 | — | PAD.03X.03 | No supported OOMP component family could be inferred. |
-| TP4 | — | PAD.03X.03 | No supported OOMP component family could be inferred. |
 | U1 | JOYSTICKPTH | JOYSTICK | No supported OOMP component family could be inferred. |
 | U2 | JOYSTICKPTH | JOYSTICK | No supported OOMP component family could be inferred. |
-| U3 | 74AHC1G125 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U4 | AP2112K-3.3V | SOT23-5 | No supported OOMP component family could be inferred. |
 | U5 | XBEE-2B3 | XBEE-SMD | No supported OOMP component family could be inferred. |
 | U6 | MAX1704X | TDFN-8 | No supported OOMP component family could be inferred. |
 | U7 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U8 | ATSAMD21G-A | TQFP-48 | No supported OOMP component family could be inferred. |
+| U8 | ATSAMD21G-A | TQFP-48 | Verify memory size and revision |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -97,7 +93,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c9cc0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_wireless_joystick_spark_fun_wireless_joy_stick_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [joystick](../../navigation/board_pattern/input/joystick/README.md) / [example_0001](../board_pattern_input_joystick/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [joystick](../../navigation/board_pattern/input/joystick/README.md) / [example_0001](../board_pattern_input_joystick/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Wireless Joy Stick modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -135,7 +131,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Load switch · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c9cc0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0020](../functional_block_power_supply_load_switch/example/example_0020/README.md) | Q1 2.5A/30V (unmatched) · U3 74AHC1G125 (unmatched) · F1 500mA (unmatched) · [R1 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R2 330](https://oom.lt/electronic_resistor_0603_330_ohm) · [R3 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) |
+| [B4 · Load switch · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c9cc0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0020](../functional_block_power_supply_load_switch/example/example_0020/README.md) | [Q1 2.5A/30V](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) · [U3 74AHC1G125](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125) · F1 500mA (unmatched) · [R1 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R2 330](https://oom.lt/electronic_resistor_0603_330_ohm) · [R3 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) |
 
 <a name="circuit-5"></a>
 ### Pullups · I²C · R10 · 4.7K
@@ -168,7 +164,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Microcontroller · U8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c9cc0&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21ga](../../navigation/functional_block/controller/microcontroller/atsamd21ga/README.md) / [example_0004](../functional_block_controller_microcontroller_atsamd21ga/example/example_0004/README.md) | U8 ATSAMD21G-A (unmatched) |
+| [B11 · Microcontroller · U8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7c9cc0&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21ga](../../navigation/functional_block/controller/microcontroller/atsamd21ga/README.md) / [example_0004](../functional_block_controller_microcontroller_atsamd21ga/example/example_0004/README.md) | [U8 ATSAMD21G-A](https://oom.lt/electronic_ic_microcontroller_arm_cortex_m0_plus_tqfp_48_microchip_atsamd21g18a_au) (candidate) |
 
 <a name="circuit-9"></a>
 ### Linear regulator · U4 · AP2112K-3.3V

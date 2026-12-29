@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **25 of 36 eligible references (69.4%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 44 other references. The PCB contains 44 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **27 of 36 eligible references (75.0%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 44 other references. The PCB contains 44 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -36,6 +36,7 @@ OOMP matched **25 of 36 eligible references (69.4%)**. Those matches cover 13 di
 | R3, R4 | 2 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5, R6 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U4, U5 | 2 | [`electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr`](https://oom.lt/electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -50,8 +51,6 @@ OOMP matched **25 of 36 eligible references (69.4%)**. Those matches cover 13 di
 | SW1 | SWITCH_SPST_4_PINRECT | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | SW2 | SWITCH_SPST_4_PINRECT | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | U1 | CY8C4245LQI-483 | QFN-40 | No supported OOMP component family could be inferred. |
-| U4 | SN74LVC1G66 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U5 | SN74LVC1G66 | SOT23-5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -67,7 +66,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4099b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spectacle_led_output_board_spectacle_led_control_board_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting_controller](../../navigation/board_pattern/lighting_controller/README.md) / [example_0006](../board_pattern_lighting_controller/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [controller](../../navigation/board_pattern/lighting/controller/README.md) / [example_0006](../board_pattern_lighting_controller/example/example_0006/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spectacle LED Control Board modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -138,9 +137,9 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Switch · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4099b&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [switch](../../navigation/functional_block/analog/switch/README.md) / [sn74lvc1g66](../../navigation/functional_block/analog/switch/sn74lvc1g66/README.md) / [example_0003](../functional_block_analog_switch_sn74lvc1g66/example/example_0003/README.md)<br>↳ Local bypass · C9 0.1uF · VIN to GND (inferred, 1.35 mm) | U4 SN74LVC1G66 (unmatched) |
+| [B8 · Switch · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4099b&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [switch](../../navigation/functional_block/analog/switch/README.md) / [sn74lvc1g66](../../navigation/functional_block/analog/switch/sn74lvc1g66/README.md) / [example_0003](../functional_block_analog_switch_sn74lvc1g66/example/example_0003/README.md)<br>↳ Local bypass · C9 0.1uF · VIN to GND (inferred, 1.35 mm) | [U4 SN74LVC1G66](https://oom.lt/electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr) |
 | [B21 · Local bypass for U4 (inferred) · C9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4099b&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1217](../functional_block_power_supply_bypass/example/example_1217/README.md) | [C9 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
-| [B9 · Switch · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4099b&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [switch](../../navigation/functional_block/analog/switch/README.md) / [sn74lvc1g66](../../navigation/functional_block/analog/switch/sn74lvc1g66/README.md) / [example_0004](../functional_block_analog_switch_sn74lvc1g66/example/example_0004/README.md)<br>↳ Local bypass · C10 0.1uF · VIN to GND (inferred, 1.50 mm) | U5 SN74LVC1G66 (unmatched) |
+| [B9 · Switch · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4099b&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [switch](../../navigation/functional_block/analog/switch/README.md) / [sn74lvc1g66](../../navigation/functional_block/analog/switch/sn74lvc1g66/README.md) / [example_0004](../functional_block_analog_switch_sn74lvc1g66/example/example_0004/README.md)<br>↳ Local bypass · C10 0.1uF · VIN to GND (inferred, 1.50 mm) | [U5 SN74LVC1G66](https://oom.lt/electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr) |
 | [B19 · Local bypass for U5 (inferred) · C10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4099b&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1217](../functional_block_power_supply_bypass/example/example_1217/README.md) | [C10 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
 
 <a name="circuit-9"></a>

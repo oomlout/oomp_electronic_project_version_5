@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **29 of 39 eligible references (74.4%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 46 other references. The PCB contains 49 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **32 of 39 eligible references (82.1%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 46 other references. The PCB contains 49 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -35,8 +35,10 @@ OOMP matched **29 of 39 eligible references (74.4%)**. Those matches cover 14 di
 | J5, J6, J7, J8, J9 | 5 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | J11 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R2 | 1 | [`electronic_resistor_0603_0_27_ohm`](https://oom.lt/electronic_resistor_0603_0_27_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R4 | 2 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5, R6 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U4, U5 | 2 | [`electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr`](https://oom.lt/electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -45,13 +47,10 @@ OOMP matched **29 of 39 eligible references (74.4%)**. Those matches cover 14 di
 | D1 | PESD1CAN | SOT23-3 | Component family was inferred, but package size was not. |
 | D4 | PESD1CAN | SOT23-3 | Component family was inferred, but package size was not. |
 | J3 | USB-MICROB | USB-B-MICRO-SMD_V03_RED_PASTE | No supported OOMP component family could be inferred. |
-| R2 | 0.27 | 0603-RES | The exact normalized component is not present in the OOMP parts directory. |
 | SW1 | SWITCH_SPST_4_PINRECT | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | SW2 | SWITCH_SPST_4_PINRECT | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | U1 | CY8C4146LQI-S422 | QFN-32 | No supported OOMP component family could be inferred. |
 | U2 | 3.3V/150mA | SOT23-5 | No supported OOMP component family could be inferred. |
-| U4 | SN74LVC1G66 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U5 | SN74LVC1G66 | SOT23-5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -67,7 +66,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfd3a9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spectacle_motion_board_spectacle_motion_board_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [servo_controller](../../navigation/board_pattern/servo_controller/README.md) / [example_0002](../board_pattern_servo_controller/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [servo](../../navigation/board_pattern/drive/servo/README.md) / [example_0007](../board_pattern_drive_servo/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spectacle Motion Board modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -145,16 +144,16 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfd3a9&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1880](../functional_block_analog_rail_bias/example/example_1880/README.md) | R2 0.27 (unmatched) |
+| [B9 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfd3a9&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1880](../functional_block_analog_rail_bias/example/example_1880/README.md) | [R2 0.27](https://oom.lt/electronic_resistor_0603_0_27_ohm) |
 
 <a name="circuit-10"></a>
 ### Switch · 2 × SN74LVC1G66
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Switch · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfd3a9&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [switch](../../navigation/functional_block/analog/switch/README.md) / [sn74lvc1g66](../../navigation/functional_block/analog/switch/sn74lvc1g66/README.md) / [example_0003](../functional_block_analog_switch_sn74lvc1g66/example/example_0003/README.md)<br>↳ Local bypass · C9 0.1uF · VIN to GND (inferred, 2.54 mm) | U4 SN74LVC1G66 (unmatched) |
+| [B10 · Switch · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfd3a9&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [switch](../../navigation/functional_block/analog/switch/README.md) / [sn74lvc1g66](../../navigation/functional_block/analog/switch/sn74lvc1g66/README.md) / [example_0003](../functional_block_analog_switch_sn74lvc1g66/example/example_0003/README.md)<br>↳ Local bypass · C9 0.1uF · VIN to GND (inferred, 2.54 mm) | [U4 SN74LVC1G66](https://oom.lt/electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr) |
 | [B24 · Local bypass for U4 (inferred) · C9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfd3a9&block=B24)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1217](../functional_block_power_supply_bypass/example/example_1217/README.md) | [C9 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
-| [B11 · Switch · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfd3a9&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [switch](../../navigation/functional_block/analog/switch/README.md) / [sn74lvc1g66](../../navigation/functional_block/analog/switch/sn74lvc1g66/README.md) / [example_0004](../functional_block_analog_switch_sn74lvc1g66/example/example_0004/README.md)<br>↳ Local bypass · C10 0.1uF · VIN to GND (inferred, 2.54 mm) | U5 SN74LVC1G66 (unmatched) |
+| [B11 · Switch · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfd3a9&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [switch](../../navigation/functional_block/analog/switch/README.md) / [sn74lvc1g66](../../navigation/functional_block/analog/switch/sn74lvc1g66/README.md) / [example_0004](../functional_block_analog_switch_sn74lvc1g66/example/example_0004/README.md)<br>↳ Local bypass · C10 0.1uF · VIN to GND (inferred, 2.54 mm) | [U5 SN74LVC1G66](https://oom.lt/electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr) |
 | [B23 · Local bypass for U5 (inferred) · C10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cfd3a9&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1217](../functional_block_power_supply_bypass/example/example_1217/README.md) | [C10 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
 
 <a name="circuit-11"></a>

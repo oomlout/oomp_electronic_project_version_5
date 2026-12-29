@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 11 eligible references (72.7%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 17 footprints. The last render placed 6 component models. Check model coverage for SJ1, U1, SJ2. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **8 of 9 eligible references (88.9%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 17 footprints. The last render placed 6 component models. Check model coverage for SJ1, U1, SJ2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,8 +49,6 @@ OOMP matched **8 of 11 eligible references (72.7%)**. Those matches cover 5 dist
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| SJ1 | JUMPER-PAD-3-NC_BY_PASTE | PAD-JUMPER-3-NC_BY_PASTE_YES_SILK_FULL_BOX | No supported OOMP component family could be inferred. |
-| SJ2 | SOLDERJUMPER_2WAYS | SJ_3 | No supported OOMP component family could be inferred. |
 | U1 | TSL2561FN | FN-6 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -67,7 +65,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=19b5cc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_tsl2561_luminosity_sensor_bob_spark_fun_tsl2561_sensor_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0035](../board_pattern_sensor_breakout_i2c/example/example_0035/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [optical](../../navigation/board_pattern/sensor/optical/README.md) / [ambient_light](../../navigation/board_pattern/sensor/optical/ambient_light/README.md) / [example_0002](../board_pattern_sensor_optical_ambient_light/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun TSL2561 Sensor Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

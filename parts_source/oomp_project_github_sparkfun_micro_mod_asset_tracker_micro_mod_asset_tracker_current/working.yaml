@@ -1,3 +1,28 @@
+connector_overrides:
+  E3:
+    include: true
+    pins:
+      GND@0:
+        description: SMA shell ground
+        name: GND
+      GND@1:
+        description: SMA shell ground
+        name: GND
+      SIG:
+        description: Centre to C18.2, L2.P$2
+        name: SIG
+  E4:
+    include: true
+    pins:
+      GND@0:
+        description: SMA shell ground
+        name: GND
+      GND@1:
+        description: SMA shell ground
+        name: GND
+      SIG:
+        description: Centre to D11.1, FB1.2
+        name: SARA_ANT_GNSS
 distributors: []
 manufacturers: []
 name_proper: Project sparkfun/MicroMod_Asset_Tracker Micro Mod Asset Tracker current
@@ -32,8 +57,10 @@ project_products:
   provider: sparkfun
   title: MicroMod Asset Tracker Carrier Board
 project_review_notes:
-- E3 is an edge SMA connector. The centre pad carries N$15. All 2 shell pads connect to ground.
-- E4 is an edge SMA connector. The centre pad carries SARA_ANT_GNSS. All 2 shell pads connect to ground.
+- E3 is an edge SMA connector. The centre pad carries N$15. All 2 shell pads connect
+  to ground.
+- E4 is an edge SMA connector. The centre pad carries SARA_ANT_GNSS. All 2 shell pads
+  connect to ground.
 project_source_format: eagle
 project_sparse_checkout: true
 project_version: current
@@ -53,29 +80,3 @@ taxonomy_4: sparkfun
 taxonomy_5: micro_mod_asset_tracker
 taxonomy_6: micro_mod_asset_tracker
 taxonomy_7: current
-connector_overrides:
-  E3:
-    include: true
-    pins:
-      GND@0:
-        name: GND
-        description: SMA shell ground
-      SIG:
-        name: SIG
-        description: Centre to C18.2, L2.P$2
-      GND@1:
-        name: GND
-        description: SMA shell ground
-  E4:
-    include: true
-    pins:
-      GND@0:
-        name: GND
-        description: SMA shell ground
-      SIG:
-        name: SARA_ANT_GNSS
-        description: Centre to D11.1, FB1.2
-      GND@1:
-        name: GND
-        description: SMA shell ground
-

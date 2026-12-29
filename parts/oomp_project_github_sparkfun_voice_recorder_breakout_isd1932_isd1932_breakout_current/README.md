@@ -38,7 +38,7 @@ OOMP matched **24 of 28 eligible references (85.7%)**. Those matches cover 10 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| S1 | SWITCH-SPSTSMD | AYZ0202 | No supported OOMP component family could be inferred. |
+| S1 | SWITCH-SPSTSMD | AYZ0202 | check pole mapping |
 | U1 | ISD1900ISD1932 | SO-28W | No supported OOMP component family could be inferred. |
 | U2 | MICELECTRET_SMD | MIC_ELECTRET_SMD | No supported OOMP component family could be inferred. |
 | U3 | AUDIO-JACK2SMD | AUDIO-JACK-3.5MM-SMD | No supported OOMP component family could be inferred. |
@@ -57,7 +57,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b15875) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_voice_recorder_breakout_isd1932_isd1932_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [recorder](../../navigation/board_pattern/audio/recorder/README.md) / [example_0001](../board_pattern_audio_recorder/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [recorder](../../navigation/board_pattern/audio/recorder/README.md) / [example_0001](../board_pattern_audio_recorder/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ISD1932 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -125,7 +125,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b15875&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0643](../functional_block_input_switch/example/example_0643/README.md) | S1 SWITCH-SPSTSMD (unmatched) |
+| [B10 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b15875&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0643](../functional_block_input_switch/example/example_0643/README.md) | [S1 SWITCH-SPSTSMD](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 
 <a name="circuit-9"></a>
 ### 5V rail bypass · 3 × 10uF

@@ -1,6 +1,6 @@
 # Documentation survey
 
-[Atlas](../../navigation/atlas/README.md) · [CSV](boards.csv) · [Full evidence](boards.json) · [Counts](summary.json) · [Pilot contact sheet](contact.png)
+[Browse boards](catalogue.md) · [CSV](boards.csv) · [Full evidence](boards.json) · [Counts](summary.json) · [Pilot contact sheet](contact.png)
 
 1,883 boards. Verification is limited to the stated document or identity check. The survey cannot establish circuit correctness, manufacturability or human approval.
 
@@ -8,7 +8,7 @@
 |---|---:|---:|---:|---:|---:|
 | identification | 0 | 0 | 0 | 1,883 | 0 |
 | mechanical | 4 | 0 | 0 | 1,879 | 0 |
-| electrical | 22 | 795 | 1,066 | 0 | 0 |
+| electrical | 22 | 794 | 1,067 | 0 | 0 |
 | explanation | 0 | 0 | 1,883 | 0 | 0 |
 | illustrations | 0 | 1,878 | 5 | 0 | 0 |
 | review | 1,883 | 0 | 0 | 0 | 0 |
@@ -19,7 +19,7 @@ Applicability is recorded separately for drawings that depend on a sheet or outl
 
 - Matching original source sets — 1,883 boards
 - Nonempty BOM — 1,847 boards
-- Connector rows — 1,835 boards
+- Connector rows — 1,836 boards
 - Schematic sheets — 1,832 boards
 - Nonempty layer plots — 1,883 boards
 - Consistent CAD, routing and layer hash fields — 1,883 boards
@@ -88,7 +88,6 @@ Applicability is recorded separately for drawings that depend on a sheet or outl
 - [Spark Fun APDS 9960 RGB and Gesture Sensor 2](../../parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_2_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
 - [Spark Fun APDS 9960 RGB and Gesture Sensor](../../parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
 - [Spark Fun Blackberry Trackballer Mounting PCB](../../parts/oomp_project_github_sparkfun_blackberry_trackballer_breakout_spark_fun_blackberry_trackballer_mounting_pcb_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export. Inspect both faces for edge contacts and custom connectors. Check the component list against PCB footprints.
-- [Spark Fun decade resistance box](../../parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
 - [Lumenati 3x3](../../parts/oomp_project_github_sparkfun_lumenati_3x3_lumenati_3x3_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
 - [Lumenati 4 pack](../../parts/oomp_project_github_sparkfun_lumenati_4_pack_lumenati_4_pack_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
 - [Lumenati 8 pack](../../parts/oomp_project_github_sparkfun_lumenati_8_pack_lumenati_8_pack_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.

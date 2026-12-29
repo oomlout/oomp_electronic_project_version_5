@@ -6,7 +6,7 @@ Explore open hardware one board at a time. Follow a trace, find a component in t
 
 For local model training, see [KiCad fundamentals and starter workflows](dataset_generator/fundamentals/README.md) and [KiCad with OOMP](boards/kicad_with_oomp/README.md).
 
-**[Browse all projects](navigation/oomp/project/github/README.md)** · **[Open a board explorer][explorer]** · **[Try an interactive BOM][bom]** · **[Find boards by component][usage]**
+**[Browse all projects](navigation/oomp/project/github/README.md)** · **[Match coverage](report/matching_coverage.md)** · **[Open a board explorer][explorer]** · **[Try an interactive BOM][bom]** · **[Find boards by component][usage]**
 
 [![Eight PCB assemblies rendered together in Blender, with a round Circuit Playground Express on the left, Bus Pirate 5 in the centre and Metro RP2350 on the right](docs/project-gallery.png)](docs/project-gallery.png)
 
@@ -16,15 +16,15 @@ For local model training, see [KiCad fundamentals and starter workflows](dataset
 
 Follow the Adafruit BME680 from a family of sensor boards down to one voltage regulator. All three views work directly on GitHub.
 
-| [Project](parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/README.md#inside-the-board) | [Pattern](parts/board_pattern_sensor_breakout_i2c/README.md) | [Function](parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/example/example_0002/README.md) |
+| [Project](parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/README.md#inside-the-board) | [Pattern](parts/board_pattern_sensor_environmental_multi_parameter/README.md) | [Function](parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/example/example_0002/README.md) |
 |---|---|---|
-| [<img src="report/functional_blocks/circuits/d42e21.png" width="290" alt="BME680 board modules">](parts/board_pattern_sensor_breakout_i2c/example/example_0276/README.md) | [<img src="report/functional_blocks/circuits/d42e21_pattern.png" width="290" alt="Observed functions across I²C sensor boards">](parts/board_pattern_sensor_breakout_i2c/README.md) | [<img src="report/functional_blocks/circuits/d42e21_function.png" width="290" alt="AP2112K input and output capacitors">](parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/example/example_0002/README.md) |
-| Find the sensor, bus and regulator on one board. | Compare [331 I²C sensor boards](parts/board_pattern_sensor_breakout_i2c/example/README.md) across four sources. | Trace C2 from VCC to ground and C3 from 3.3 V to ground. |
+| [<img src="report/functional_blocks/circuits/d42e21.png" width="290" alt="BME680 board modules">](parts/board_pattern_sensor_environmental_multi_parameter/example/example_0013/README.md) | [<img src="report/functional_blocks/circuits/d42e21_pattern.png" width="290" alt="Common modules on multi-parameter environmental boards">](parts/board_pattern_sensor_environmental_multi_parameter/README.md) | [<img src="report/functional_blocks/circuits/d42e21_function.png" width="290" alt="AP2112K input and output capacitors">](parts/functional_block_power_supply_linear_regulator_3_3_volt_ap2112k/example/example_0002/README.md) |
+| Find the sensor, bus and regulator on one board. | Compare [102 environmental sensor boards](parts/board_pattern_sensor_environmental/example/README.md) across sources. | Trace C2 from VCC to ground and C3 from 3.3 V to ground. |
 
 [Compare the BME680 and magnetic tile](report/functional_blocks/circuits/README.md) · [All board patterns](navigation/board_pattern/README.md) · [Functional blocks](navigation/functional_block/README.md) · [Connectors by use and pitch](navigation/functional_block/connector/README.md)
 
 <!-- atlas-overview:start -->
-## [Explore the board atlas](navigation/atlas/README.md)
+## [Explore the board catalogue](navigation/README.md)
 
 Browse 1,883 projects. The CAD and project records support at least one of these classifications for 1,623 boards. One board can appear in several groups.
 
@@ -35,7 +35,9 @@ Browse 1,883 projects. The CAD and project records support at least one of these
 | [Form factor](parts/form_factor/README.md) | 174 | Which mechanical layout should I check? | [Uno header banks](parts/form_factor_arduino_uno/example/example_0020/README.md) |
 | [Component role](parts/component_role/README.md) | 1,536 | What does this component do? | [Regulator input capacitor](parts/component_role_power_supply_input_bypass_capacitor/example/example_0474/README.md) |
 
-[![Board outlines, named contacts and component roles](report/board_atlas/categories.png)](navigation/atlas/README.md)
+[![Board outlines, named contacts and component roles](report/board_atlas/categories.png)](report/board_atlas/categories.png)
+
+[Filter and compare boards](report/board_atlas/catalogue.md) · [Documentation coverage](report/board_atlas/README.md)
 
 The [13 role sketches](report/board_atlas/component_roles.png) illustrate typical circuits. Board examples list the actual reference, pins and nets in Markdown. Check fit, voltage and pin order before reusing a design.
 <!-- atlas-overview:end -->

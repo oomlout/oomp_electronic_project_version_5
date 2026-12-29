@@ -5,6 +5,25 @@ from boards.build.catalogue import stages, working
 from boards.build.catalogue.diagrams import protect
 
 
+def test_skip_render_keeps_matching_and_shared_pass(tmp_path, monkeypatch):
+    name = fixture(tmp_path)
+    calls = []
+    monkeypatch.setattr(make, "ROOT", tmp_path)
+    monkeypatch.setattr("action_sync_component_catalog.matching_index", lambda: {"part_ids": ["part"]})
+    monkeypatch.setattr(make, "build", lambda root, key, **opts: calls.append((key, opts)) or "current")
+    monkeypatch.setattr(working, "generate_catalogue", lambda root, log: calls.append("catalogue"))
+    args = ["make", "all", "--skip-render"]
+    monkeypatch.setattr("sys.argv", args)
+    assert make.main() == 0
+    assert calls[0][0] == name and calls[1:] == ["catalogue"]
+    assert not any(calls[0][1].values())
+    for conflict in ("--full", "--cad-exports", "--assets-only"):
+        monkeypatch.setattr("sys.argv", args + [conflict])
+        with pytest.raises(SystemExit) as exc:
+            make.main()
+        assert exc.value.code == 2
+
+
 def fixture(root):
     board = "oomp_project_github_fixture"
     inputs = root / "config/part_details" / board
@@ -43,6 +62,7 @@ def test_failed_project_cannot_publish_a_fresh_catalogue(tmp_path, monkeypatch):
         working, "generate_catalogue", lambda *a: pytest.fail("should not publish")
     )
     assert make.build_all(tmp_path, assets_only=True) == 1
+    assert "Results unavailable" in (tmp_path / "report/matching_coverage.md").read_text("utf8")
 
 
 def test_coverage_and_manual_artwork(tmp_path):
@@ -74,6 +94,7 @@ def test_overview_is_repeatable_and_preserves_surrounding_text(tmp_path):
 
 def test_build_order_and_no_publishers():
     actions = [s for _, s in stages.pipeline(stages.ROOT, []) if isinstance(s, tuple)]
+    assert ("boards.build.matches.index.working",) in actions
     assert ("boards.board_atlas.working", "survey") in actions
     assert ("boards.board_atlas.working", "verify") in actions
     assert actions.index(("boards.functional_blocks.squares.working",)) < actions.index(
@@ -106,3 +127,35 @@ def test_pattern_without_electrical_blocks_and_single_board():
     )
     assert "Header" in svg
     ElementTree.fromstring(svg)
+
+
+def test_make_all_stop_after_current_board_and_resume(tmp_path, monkeypatch):
+    import os
+    name = fixture(tmp_path)
+    other = tmp_path / "config/part_details/oomp_project_github_second"
+    other.mkdir()
+    (other / "working.yaml").write_text("{}", encoding="utf8")
+    calls = []
+    folder = tmp_path / "data_not_in_git/make_all"
+    owner = folder / "worker.pid"
+    stop = folder / f"stop-{os.getpid()}"
+
+    def run_board(root, key, **opts):
+        assert owner.read_text() == str(os.getpid())
+        calls.append(key)
+        if len(calls) == 1:
+            stop.touch()
+        return "current"
+
+    monkeypatch.setattr(make, "ROOT", tmp_path)
+    monkeypatch.setattr(make, "build", run_board)
+    monkeypatch.setattr("sys.argv", ["make", "all", "--skip-render"])
+    monkeypatch.setattr("action_sync_component_catalog.matching_index", lambda: {"part_ids": []})
+    monkeypatch.setattr(working, "generate_catalogue", lambda root, log: calls.append("catalogue"))
+    assert make.main() == 130
+    assert calls == [name]
+    assert not owner.exists() and not stop.exists()
+    assert "Stopped at a safe point" in (folder / "progress.log").read_text()
+    assert make.main() == 0
+    assert calls == [name, name, other.name, "catalogue"]
+    assert not owner.exists()

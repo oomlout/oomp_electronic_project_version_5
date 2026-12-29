@@ -4,9 +4,25 @@ Start with [the human overview](README.md), [the board schema](config/part_detai
 
 ## Refresh all board matches
 
+The [matching index](report/matching_coverage.md) ranks every configured project using saved reference counts. The catalogue pass regenerates it during `make_all.bat`. To refresh just this page, run `python -m boards.build.matches.index.working`.
+
+[watch_make_all.bat](watch_make_all.bat) starts matching and documentation with rendering deferred. **Runs started by the watcher commit and push repository changes even if the build reports errors.** The [staged commit action](action_commit_in_stages.ps1) pushes existing commits, rebuilds the staging area and pushes batches of up to 10,000 files to the current branch on origin. This includes unrelated changes outside the generated files. Direct `make_all.bat` runs remain local. Attaching to an existing run keeps its original settings.
+
+Press Ctrl+C or Q, or run `watch_make_all.bat -Stop`. A deliberate stop finishes the current board or shared step and skips sync. During sync, it stops before the next batch. Use `-Once` for a status check without starting a build. See `data_not_in_git/make_all/progress.log` and `commit.log` for the build and Git output.
+
 Run `make.bat all` for the local catalogue. It checks the live electronics index once and processes each configured project through conversion, matching and the reference build. A changed catalogue or matcher invalidates saved matches. An unchanged run can reuse them. Use the default mode for this task. The assets-only mode deliberately reuses previous matches. See the [intake rules and replay](boards/matching/README.md) for evidence levels and tests.
 
 The [shared publication pass](boards/build/catalogue/README.md) follows the individual projects. Use `make.bat all --assets-only` for a full documentation build from saved CAD and matches. Use `make.bat all --catalogue-only` to restart at the shared pass. This includes diagram generation, numbered functional and pattern examples, the four atlas families, Markdown, indices, contact sheets and local checks. Keep the original harvest and its source hashes intact. A change in circuit membership requires reconciliation before building.
+
+## Render changed matches
+
+`make_all.bat` runs matching with Blender deferred. The match publisher saves `render_pending` in each board’s local `data_not_in_git/published_sha256.json` when the PCB or component placements change. With no render checkpoint it compares the previous match decisions, queuing first matches and changed decisions. A new explanation alone does not trigger Blender.
+
+- `action_render_queued.bat --list` shows pending boards and reasons.
+- `action_render_queued.bat` handles only that queue. Skips and failures stay pending for retry.
+- `action_render.bat` checks queued boards first and then checks the whole catalogue, including missing images, new models and studio settings.
+
+These render actions are local. [Queue implementation](boards/build/render_queue/working.py) · [Render checks](kicad_agents/render_cache.py)
 
 ## Rebuild one board
 

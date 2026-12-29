@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **44 of 59 eligible references (74.6%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 72 other references. The PCB contains 76 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **45 of 59 eligible references (76.3%)**. Those matches cover 22 distinct catalogue entries. The matcher excluded 72 other references. The PCB contains 76 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -25,6 +25,7 @@ OOMP matched **44 of 59 eligible references (74.6%)**. Those matches cover 21 di
 | --- | ---: | --- | --- | --- |
 | C1 | 1 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C2, C3, C4, C5, C6, C10, C12, C14 | 8 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| C7 | 1 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | C8 | 1 | [`electronic_capacitor_0805_1_micro_farad`](https://oom.lt/electronic_capacitor_0805_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C9 | 1 | [`electronic_capacitor_0603_2_2_micro_farad`](https://oom.lt/electronic_capacitor_0603_2_2_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C11 | 1 | [`electronic_capacitor_0603_47_pico_farad`](https://oom.lt/electronic_capacitor_0603_47_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -49,11 +50,10 @@ OOMP matched **44 of 59 eligible references (74.6%)**. Those matches cover 21 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C7 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
 | D1 | PESD1CAN | SOT23-3 | Component family was inferred, but package size was not. |
 | D2 | PESD1CAN | SOT23-3 | Component family was inferred, but package size was not. |
-| D4 | 0.5A/40V/420mV | SOD-323 | Component family was inferred, but package size was not. |
-| D5 | 0.5A/40V/420mV | SOD-323 | Component family was inferred, but package size was not. |
+| D4 | 0.5A/40V/420mV | SOD-323 | different land dimensions |
+| D5 | 0.5A/40V/420mV | SOD-323 | different land dimensions |
 | D7 | PESD1CAN | SOT23-3 | Component family was inferred, but package size was not. |
 | F1 | 500mA | PTC-1206 | No supported OOMP component family could be inferred. |
 | J1 | USB_MICRO-B_FEMALE-SMT | USB-B-MICRO-SMD | No supported OOMP component family could be inferred. |
@@ -62,8 +62,8 @@ OOMP matched **44 of 59 eligible references (74.6%)**. Those matches cover 21 di
 | S1 | RESET | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | S2 | BTN2 | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | U1 | AP2151 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U2 | ATSAMD21G-A | TQFP-48 | No supported OOMP component family could be inferred. |
-| U4 | W25Q32FV | SOIC-8 | No supported OOMP component family could be inferred. |
+| U2 | ATSAMD21G-A | TQFP-48 | Verify memory size and revision |
+| U4 | W25Q32FV | SOIC-8 | different contact centres |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -79,7 +79,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac050a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spectacle_director_board_spectacle_director_board_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [audio](../../navigation/board_pattern/controller/audio/README.md) / [example_0001](../board_pattern_controller_audio/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [example_0009](../board_pattern_controller/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spectacle Director Board modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -97,14 +97,14 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Load switch · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac050a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0022](../functional_block_power_supply_load_switch/example/example_0022/README.md) | U1 AP2151 (unmatched) · [R1 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · C7 10uF (unmatched) |
+| [B1 · Load switch · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac050a&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0022](../functional_block_power_supply_load_switch/example/example_0022/README.md) | U1 AP2151 (unmatched) · [R1 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C7 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 
 <a name="circuit-2"></a>
 ### RC filter · C13 · 0.22uF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · RC filter · C13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac050a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [example_0013](../functional_block_analog_rc_filter/example/example_0013/README.md) | [C13 0.22uF](https://oom.lt/electronic_capacitor_0603_220_nano_farad) · [C11 47pF](https://oom.lt/electronic_capacitor_0603_47_pico_farad) · D4 0.5A/40V/420mV (unmatched) · D5 0.5A/40V/420mV (unmatched) · [R5 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R7 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B2 · RC filter · C13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac050a&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rc_filter](../../navigation/functional_block/analog/rc_filter/README.md) / [example_0013](../functional_block_analog_rc_filter/example/example_0013/README.md) | [C13 0.22uF](https://oom.lt/electronic_capacitor_0603_220_nano_farad) · [C11 47pF](https://oom.lt/electronic_capacitor_0603_47_pico_farad) · [D4 0.5A/40V/420mV](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) · [D5 0.5A/40V/420mV](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) · [R5 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R7 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
 <a name="circuit-3"></a>
 ### Filter · FB1 · 30Ω/1.8A
@@ -158,7 +158,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac050a&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21ga](../../navigation/functional_block/controller/microcontroller/atsamd21ga/README.md) / [example_0007](../functional_block_controller_microcontroller_atsamd21ga/example/example_0007/README.md)<br>↳ Local bypass · C4 0.1uF · 3.3V to GND | U2 ATSAMD21G-A (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B12 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac050a&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21ga](../../navigation/functional_block/controller/microcontroller/atsamd21ga/README.md) / [example_0007](../functional_block_controller_microcontroller_atsamd21ga/example/example_0007/README.md)<br>↳ Local bypass · C4 0.1uF · 3.3V to GND | [U2 ATSAMD21G-A](https://oom.lt/electronic_ic_microcontroller_arm_cortex_m0_plus_tqfp_48_microchip_atsamd21g18a_au) (candidate) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-10"></a>
 ### Linear regulator · U3 · 3.3V
@@ -213,7 +213,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B23 · Flash · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac050a&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [flash](../../navigation/functional_block/memory/flash/README.md) / [example_0055](../functional_block_memory_flash/example/example_0055/README.md)<br>↳ Local bypass · C14 0.1uF · 3.3V to GND (inferred, 3.23 mm) | U4 W25Q32FV (unmatched) |
+| [B23 · Flash · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac050a&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [flash](../../navigation/functional_block/memory/flash/README.md) / [example_0055](../functional_block_memory_flash/example/example_0055/README.md)<br>↳ Local bypass · C14 0.1uF · 3.3V to GND (inferred, 3.23 mm) | [U4 W25Q32FV](https://oom.lt/electronic_ic_memory_serial_flash_32_megabit_soic_8_wide_winbond_w25q32fvssig) (candidate) |
 | [B25 · Local bypass for U4 (inferred) · C14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac050a&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1051](../functional_block_power_supply_bypass/example/example_1051/README.md) | [C14 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-17"></a>

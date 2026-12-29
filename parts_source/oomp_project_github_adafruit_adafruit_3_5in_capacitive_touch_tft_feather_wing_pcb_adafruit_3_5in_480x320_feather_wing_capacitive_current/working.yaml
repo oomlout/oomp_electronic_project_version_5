@@ -1,3 +1,175 @@
+connector_overrides:
+  MS2:
+    include: true
+    pins:
+      '1':
+        description: Feather reset
+        name: '!RESET'
+      1':
+        description: Feather reset
+        name: '!RESET'
+      '10':
+        description: Also routed to TP14.P$1
+        name: A5
+      10':
+        description: Also routed to TP14.P$1
+        name: A5
+      '11':
+        description: SPI clock
+        name: SCK
+      11':
+        description: SPI clock
+        name: SCK
+      '12':
+        description: SPI data from host
+        name: MOSI
+      12':
+        description: SPI data from host
+        name: MOSI
+      '13':
+        description: SPI data to host
+        name: MISO
+      13':
+        description: SPI data to host
+        name: MISO
+      '14':
+        description: Board net RX
+        name: RX
+      14':
+        description: Board net RX
+        name: RX
+      '15':
+        description: Board net TX
+        name: TX
+      15':
+        description: Board net TX
+        name: TX
+      '16':
+        description: Also routed to TP20.P$1
+        name: RESERVED
+      16':
+        description: Also routed to TP20.P$1
+        name: RESERVED
+      '17':
+        description: I2C data
+        name: SDA
+      17':
+        description: I2C data
+        name: SDA
+      '18':
+        description: I2C clock
+        name: SCL
+      18':
+        description: I2C clock
+        name: SCL
+      '19':
+        description: Also routed to SJ3.1
+        name: D5
+      19':
+        description: Also routed to SJ3.1
+        name: D5
+      '2':
+        description: 3.3 V rail
+        name: 3V3
+      2':
+        description: 3.3 V rail
+        name: 3V3
+      '20':
+        description: Also routed to SJ2.1
+        name: D6
+      20':
+        description: Also routed to SJ2.1
+        name: D6
+      '21':
+        description: Also routed to SJ1.1
+        name: D9
+      21':
+        description: Also routed to SJ1.1
+        name: D9
+      '22':
+        description: Also routed to SJ4.1
+        name: D10
+      22':
+        description: Also routed to SJ4.1
+        name: D10
+      '23':
+        description: Also routed to TP25.P$1
+        name: D11
+      23':
+        description: Also routed to TP25.P$1
+        name: D11
+      '24':
+        description: Also routed to TP24.P$1
+        name: D12
+      24':
+        description: Also routed to TP24.P$1
+        name: D12
+      '25':
+        description: Also routed to TP23.P$1
+        name: D13
+      25':
+        description: Also routed to TP23.P$1
+        name: D13
+      '26':
+        description: USB supply
+        name: USB
+      26':
+        description: USB supply
+        name: USB
+      '27':
+        description: Regulator enable
+        name: EN
+      27':
+        description: Regulator enable
+        name: EN
+      '28':
+        description: Feather battery rail
+        name: VBAT
+      28':
+        description: Feather battery rail
+        name: VBAT
+      '3':
+        description: Analog reference
+        name: AREF
+      3':
+        description: Analog reference
+        name: AREF
+      '4':
+        description: Ground return
+        name: GND
+      4':
+        description: Ground return
+        name: GND
+      '5':
+        description: Also routed to TP8.P$1
+        name: A0
+      5':
+        description: Also routed to TP8.P$1
+        name: A0
+      '6':
+        description: Also routed to TP9.P$1
+        name: A1
+      6':
+        description: Also routed to TP9.P$1
+        name: A1
+      '7':
+        description: Also routed to TP11.P$1
+        name: A2
+      7':
+        description: Also routed to TP11.P$1
+        name: A2
+      '8':
+        description: Also routed to TP12.P$1
+        name: A3
+      8':
+        description: Also routed to TP12.P$1
+        name: A3
+      '9':
+        description: Also routed to TP13.P$1
+        name: A4
+      9':
+        description: Also routed to TP13.P$1
+        name: A4
 distributors: []
 manufacturers: []
 name_proper: Project adafruit/Adafruit-3.5in-Capacitive-Touch-TFT-FeatherWing-PCB
@@ -36,8 +208,8 @@ project_products:
   title: Adafruit TFT FeatherWing - 3.5" 480x320 Capacitive Touchscreen - STEMMA QT
     / Qwiic
 project_review_notes:
-- The Eagle schematic and PCB agree on 28 host signals per header at MS2. Each signal uses two distinct surface
-  lands. Both appear in the pin table.
+- The Eagle schematic and PCB agree on 28 host signals per header at MS2. Each signal
+  uses two distinct surface lands. Both appear in the pin table.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -57,176 +229,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_3_5in_capacitive_touch_tft_feather_wing_pcb
 taxonomy_6: adafruit_3_5in_480x320_feather_wing_capacitive
 taxonomy_7: current
-connector_overrides:
-  MS2:
-    include: true
-    pins:
-      '1':
-        name: '!RESET'
-        description: Feather reset
-      1':
-        name: '!RESET'
-        description: Feather reset
-      '2':
-        name: 3V3
-        description: 3.3 V rail
-      2':
-        name: 3V3
-        description: 3.3 V rail
-      '3':
-        name: AREF
-        description: Analog reference
-      3':
-        name: AREF
-        description: Analog reference
-      '4':
-        name: GND
-        description: Ground return
-      4':
-        name: GND
-        description: Ground return
-      '5':
-        name: A0
-        description: Also routed to TP8.P$1
-      5':
-        name: A0
-        description: Also routed to TP8.P$1
-      '6':
-        name: A1
-        description: Also routed to TP9.P$1
-      6':
-        name: A1
-        description: Also routed to TP9.P$1
-      '7':
-        name: A2
-        description: Also routed to TP11.P$1
-      7':
-        name: A2
-        description: Also routed to TP11.P$1
-      '8':
-        name: A3
-        description: Also routed to TP12.P$1
-      8':
-        name: A3
-        description: Also routed to TP12.P$1
-      '9':
-        name: A4
-        description: Also routed to TP13.P$1
-      9':
-        name: A4
-        description: Also routed to TP13.P$1
-      '10':
-        name: A5
-        description: Also routed to TP14.P$1
-      10':
-        name: A5
-        description: Also routed to TP14.P$1
-      '11':
-        name: SCK
-        description: SPI clock
-      11':
-        name: SCK
-        description: SPI clock
-      '12':
-        name: MOSI
-        description: SPI data from host
-      12':
-        name: MOSI
-        description: SPI data from host
-      '13':
-        name: MISO
-        description: SPI data to host
-      13':
-        name: MISO
-        description: SPI data to host
-      '14':
-        name: RX
-        description: Board net RX
-      14':
-        name: RX
-        description: Board net RX
-      '15':
-        name: TX
-        description: Board net TX
-      15':
-        name: TX
-        description: Board net TX
-      '16':
-        name: RESERVED
-        description: Also routed to TP20.P$1
-      16':
-        name: RESERVED
-        description: Also routed to TP20.P$1
-      '17':
-        name: SDA
-        description: I2C data
-      17':
-        name: SDA
-        description: I2C data
-      '18':
-        name: SCL
-        description: I2C clock
-      18':
-        name: SCL
-        description: I2C clock
-      '19':
-        name: D5
-        description: Also routed to SJ3.1
-      19':
-        name: D5
-        description: Also routed to SJ3.1
-      '20':
-        name: D6
-        description: Also routed to SJ2.1
-      20':
-        name: D6
-        description: Also routed to SJ2.1
-      '21':
-        name: D9
-        description: Also routed to SJ1.1
-      21':
-        name: D9
-        description: Also routed to SJ1.1
-      '22':
-        name: D10
-        description: Also routed to SJ4.1
-      22':
-        name: D10
-        description: Also routed to SJ4.1
-      '23':
-        name: D11
-        description: Also routed to TP25.P$1
-      23':
-        name: D11
-        description: Also routed to TP25.P$1
-      '24':
-        name: D12
-        description: Also routed to TP24.P$1
-      24':
-        name: D12
-        description: Also routed to TP24.P$1
-      '25':
-        name: D13
-        description: Also routed to TP23.P$1
-      25':
-        name: D13
-        description: Also routed to TP23.P$1
-      '26':
-        name: USB
-        description: USB supply
-      26':
-        name: USB
-        description: USB supply
-      '27':
-        name: EN
-        description: Regulator enable
-      27':
-        name: EN
-        description: Regulator enable
-      '28':
-        name: VBAT
-        description: Feather battery rail
-      28':
-        name: VBAT
-        description: Feather battery rail
-

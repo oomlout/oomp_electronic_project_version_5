@@ -3,6 +3,28 @@ import pytest
 from boards.build.navigation.working import prune
 
 
+def test_retire_the_entire_generated_atlas_once(tmp_path):
+    nav = tmp_path / "navigation"
+    archive = tmp_path / "archive"
+    (nav / "atlas/gaps").mkdir(parents=True)
+    (nav / "README.md").write_text("[Projects](projects.md)")
+    (nav / "projects.md").write_text("Live projects")
+    legacy = {
+        "atlas/README.md": "# OOMP board atlas\n## Board lists and filters",
+        "atlas/index.html": '<title>Board atlas · OOMP</title><script type="application/json" id="data">[]</script>',
+        "atlas/gaps/README.md": "[Atlas](../README.md) · [Search](../index.html)",
+        "atlas/gaps/001.md": '[All groups](README.md)\n<a id="group-1"></a>',
+    }
+    for name, body in legacy.items():
+        (nav / name).write_text(body, encoding="utf8")
+    expected = {"README.md", "projects.md"}
+    assert set(prune(nav, archive, expected)) == set(legacy)
+    assert not (nav / "atlas").exists()
+    for name, body in legacy.items():
+        assert next(archive.glob("*/" + name)).read_text(encoding="utf8") == body
+    assert not prune(nav, archive, expected)
+
+
 def test_archive_stale_pages_and_preserve_notes(tmp_path):
     nav = tmp_path / "navigation"
     obsolete = nav / "functional_block/chip/maker/README.md"

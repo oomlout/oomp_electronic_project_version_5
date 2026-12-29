@@ -1,3 +1,91 @@
+connector_overrides:
+  MS1:
+    include: true
+    pins:
+      '1':
+        description: Active-low reset to SW7 and IC1
+        name: '!RESET'
+      '10':
+        description: Unused by this Wing
+        name: A5
+      '11':
+        description: Unused by this Wing
+        name: SCK
+      '12':
+        description: Unused by this Wing
+        name: MOSI
+      '13':
+        description: Unused by this Wing
+        name: MISO
+      '14':
+        description: Unused by this Wing
+        name: RX
+      '15':
+        description: Unused by this Wing
+        name: TX
+      '16':
+        description: Unused by this Wing
+        name: NC
+      '17':
+        description: I2C data to IC1 PA22
+        name: SDA
+      '18':
+        description: I2C clock to IC1 PA23
+        name: SCL
+      '19':
+        description: Optional IC1 PA04 via SJ1
+        name: D5
+      '2':
+        description: 3.3 V for joystick and IC1
+        name: 3.3V
+      '20':
+        description: Optional IC1 PA04 via SJ2
+        name: D6
+      '21':
+        description: Optional IC1 PA04 via SJ3
+        name: D9
+      '22':
+        description: Optional IC1 PA04 via SJ4
+        name: D10
+      '23':
+        description: Optional IC1 PA04 via SJ5
+        name: D11
+      '24':
+        description: Optional IC1 PA04 via SJ6
+        name: D12
+      '25':
+        description: Optional IC1 PA04 via SJ7
+        name: D13
+      '26':
+        description: Unused by this Wing
+        name: USB
+      '27':
+        description: Unused by this Wing
+        name: EN
+      '28':
+        description: Unused by this Wing
+        name: VBAT
+      '3':
+        description: Unused by this Wing
+        name: AREF
+      '4':
+        description: Ground return
+        name: GND
+      '5':
+        description: Unused by this Wing
+        name: A0
+      '6':
+        description: Unused by this Wing
+        name: A1
+      '7':
+        description: Unused by this Wing
+        name: A2
+      '8':
+        description: Unused by this Wing
+        name: A3
+      '9':
+        description: Unused by this Wing
+        name: A4
 distributors: []
 manufacturers: []
 name_proper: Project adafruit/Adafruit-Joy-Featherwing-PCB Joypad Feather Wing current
@@ -32,10 +120,10 @@ project_products:
   provider: adafruit
   title: Adafruit Joy FeatherWing
 project_review_notes:
-- Rev C has one 28-position Feather interface at MS1. IC1 handles the joystick and switches. The host uses SDA and
-  SCL on MS1 pins 17 and 18.
-- SJ1 to SJ7 can link D5, D6, D9, D10, D11, D12 or D13 to the same IC1 PA04 signal. The input sides are separate
-  PCB nets. Check the solder bridges on the actual board.
+- Rev C has one 28-position Feather interface at MS1. IC1 handles the joystick and
+  switches. The host uses SDA and SCL on MS1 pins 17 and 18.
+- SJ1 to SJ7 can link D5, D6, D9, D10, D11, D12 or D13 to the same IC1 PA04 signal.
+  The input sides are separate PCB nets. Check the solder bridges on the actual board.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -55,92 +143,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_joy_featherwing_pcb
 taxonomy_6: joypad_feather_wing
 taxonomy_7: current
-connector_overrides:
-  MS1:
-    include: true
-    pins:
-      '1':
-        name: '!RESET'
-        description: Active-low reset to SW7 and IC1
-      '2':
-        name: 3.3V
-        description: 3.3 V for joystick and IC1
-      '3':
-        name: AREF
-        description: Unused by this Wing
-      '4':
-        name: GND
-        description: Ground return
-      '5':
-        name: A0
-        description: Unused by this Wing
-      '6':
-        name: A1
-        description: Unused by this Wing
-      '7':
-        name: A2
-        description: Unused by this Wing
-      '8':
-        name: A3
-        description: Unused by this Wing
-      '9':
-        name: A4
-        description: Unused by this Wing
-      '10':
-        name: A5
-        description: Unused by this Wing
-      '11':
-        name: SCK
-        description: Unused by this Wing
-      '12':
-        name: MOSI
-        description: Unused by this Wing
-      '13':
-        name: MISO
-        description: Unused by this Wing
-      '14':
-        name: RX
-        description: Unused by this Wing
-      '15':
-        name: TX
-        description: Unused by this Wing
-      '16':
-        name: NC
-        description: Unused by this Wing
-      '17':
-        name: SDA
-        description: I2C data to IC1 PA22
-      '18':
-        name: SCL
-        description: I2C clock to IC1 PA23
-      '19':
-        name: D5
-        description: Optional IC1 PA04 via SJ1
-      '20':
-        name: D6
-        description: Optional IC1 PA04 via SJ2
-      '21':
-        name: D9
-        description: Optional IC1 PA04 via SJ3
-      '22':
-        name: D10
-        description: Optional IC1 PA04 via SJ4
-      '23':
-        name: D11
-        description: Optional IC1 PA04 via SJ5
-      '24':
-        name: D12
-        description: Optional IC1 PA04 via SJ6
-      '25':
-        name: D13
-        description: Optional IC1 PA04 via SJ7
-      '26':
-        name: USB
-        description: Unused by this Wing
-      '27':
-        name: EN
-        description: Unused by this Wing
-      '28':
-        name: VBAT
-        description: Unused by this Wing
-

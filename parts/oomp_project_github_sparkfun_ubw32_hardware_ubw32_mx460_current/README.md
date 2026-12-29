@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **40 of 60 eligible references (66.7%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 63 footprints. The last render placed 35 component models. Check model coverage for C16, PWR_SEL0, R14, R16, USER0, Q2, U2, U3, UNK3.3, Q1, J8, C1, U1, UNK5, PROGRAM0, RESET0, C17, GND0, D1, J2, R15, C5, J7. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **46 of 60 eligible references (76.7%)**. Those matches cover 22 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 63 footprints. The last render placed 35 component models. Check model coverage for C16, PWR_SEL0, R14, R16, USER0, Q2, U2, U3, UNK3.3, Q1, J8, C1, U1, UNK5, PROGRAM0, RESET0, C17, GND0, D1, J2, R15, C5, J7. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -42,6 +42,7 @@ OOMP matched **40 of 60 eligible references (66.7%)**. Those matches cover 18 di
 | C2, C3, C12, C13 | 4 | [`electronic_capacitor_0402_1_micro_farad`](https://oom.lt/electronic_capacitor_0402_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C4, C6, C7, C8, C9, C10, C11 | 7 | [`electronic_capacitor_0402_100_nano_farad`](https://oom.lt/electronic_capacitor_0402_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C14, C15 | 2 | [`electronic_capacitor_0402_18_pico_farad`](https://oom.lt/electronic_capacitor_0402_18_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C16, C17 | 2 | [`electronic_capacitor_0402_11_pico_farad`](https://oom.lt/electronic_capacitor_0402_11_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | F1 | 1 | [`electronic_fuse_1206_resettable`](https://oom.lt/electronic_fuse_1206_resettable) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | GND0, UNK3.3, UNK5 | 3 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | J1, JP1 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -52,9 +53,12 @@ OOMP matched **40 of 60 eligible references (66.7%)**. Those matches cover 18 di
 | LED2 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | LED3 | 1 | [`electronic_led_0603_yellow`](https://oom.lt/electronic_led_0603_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | PWR0 | 1 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| PWR_SEL0 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | unmatched |
 | R3, R5, R9, R10 | 4 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4, R6, R7, R8, R11 | 5 | [`electronic_resistor_0402_330_ohm`](https://oom.lt/electronic_resistor_0402_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R13 | 1 | [`electronic_resistor_0402_390_ohm`](https://oom.lt/electronic_resistor_0402_390_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R14, R16 | 2 | [`electronic_resistor_0402_240_ohm`](https://oom.lt/electronic_resistor_0402_240_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
+| R15 | 1 | [`electronic_resistor_0402_715_ohm`](https://oom.lt/electronic_resistor_0402_715_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | U$6, U$7 | 2 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | USB0 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
@@ -64,19 +68,13 @@ OOMP matched **40 of 60 eligible references (66.7%)**. Those matches cover 18 di
 | --- | --- | --- | --- |
 | C1 | 10uF | EIA3528 | Component family was inferred, but package size was not. |
 | C5 | 10uF | EIA3528 | Component family was inferred, but package size was not. |
-| C16 | 11pf | 0402-CAP | The exact normalized component is not present in the OOMP parts directory. |
-| C17 | 11pf | 0402-CAP | The exact normalized component is not present in the OOMP parts directory. |
 | D1 | DIODESMA | SMA-DIODE | Component family was inferred, but package size was not. |
 | J2 | JST-2-PTH | S2B-PH | No supported OOMP component family could be inferred. |
 | J7 | USB-A-S | USB-A-S | No supported OOMP component family could be inferred. |
 | J8 | USB-MINIB | USB-MINIB | No supported OOMP component family could be inferred. |
 | PROGRAM0 | TAC_SWITCHSND | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
-| PWR_SEL0 | AYZ0202 | AYZ0202 | No supported OOMP component family could be inferred. |
 | Q1 | 8MHz | CRYSTAL-SMD-5X3 | Component family was inferred, but package size was not. |
 | Q2 | 32.768KHz | CRYSTAL-32KHZ-SMD | Component family was inferred, but package size was not. |
-| R14 | 240 | 0402-RES | The exact normalized component is not present in the OOMP parts directory. |
-| R15 | 715 | 0402-RES | The exact normalized component is not present in the OOMP parts directory. |
-| R16 | 240 | 0402-RES | The exact normalized component is not present in the OOMP parts directory. |
 | RESET0 | TAC_SWITCHSND | TACTILE_SWITCH_SMD | PCB pad count or mounting type conflicts with the inferred part. |
 | U1 | PIC32MX460F512L TQFP100 | TQFP100 | No supported OOMP component family could be inferred. |
 | U2 | 3.3V | SOT223 | No supported OOMP component family could be inferred. |
@@ -97,7 +95,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ubw32_hardware_ubw32_mx460_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [pic32](../../navigation/board_pattern/mcu_breakout/pic32/README.md) / [example_0001](../board_pattern_mcu_breakout_pic32/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [pic32](../../navigation/board_pattern/mcu/pic32/README.md) / [example_0001](../board_pattern_mcu_pic32/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="UBW32 MX460 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -116,7 +114,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 | Circuit and taxonomy | Components |
 |---|---|
 | [B1 · Crystal · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0110](../functional_block_clock_crystal/example/example_0110/README.md) | Q1 8MHz (unmatched) · [C14 18pF](https://oom.lt/electronic_capacitor_0402_18_pico_farad) · [C15 18pF](https://oom.lt/electronic_capacitor_0402_18_pico_farad) |
-| [B2 · Crystal · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0111](../functional_block_clock_crystal/example/example_0111/README.md) | Q2 32.768KHz (unmatched) · C16 11pf (unmatched) · C17 11pf (unmatched) |
+| [B2 · Crystal · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0111](../functional_block_clock_crystal/example/example_0111/README.md) | Q2 32.768KHz (unmatched) · [C16 11pf](https://oom.lt/electronic_capacitor_0402_11_pico_farad) · [C17 11pf](https://oom.lt/electronic_capacitor_0402_11_pico_farad) |
 
 <a name="circuit-2"></a>
 ### Indicator · PWR0 · BLUE
@@ -188,10 +186,10 @@ A linear regulator reduces an input voltage to a regulated output.
 | [B15 · Rail bias · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1270](../functional_block_analog_rail_bias/example/example_1270/README.md) | [R3 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 | [B16 · Rail bias · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1271](../functional_block_analog_rail_bias/example/example_1271/README.md) | [R5 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 | [B17 · Rail bias · R9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1272](../functional_block_analog_rail_bias/example/example_1272/README.md) | [R9 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
-| [B18 · Rail bias · R14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1273](../functional_block_analog_rail_bias/example/example_1273/README.md) | R14 240 (unmatched) |
-| [B19 · Rail bias · R16](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1274](../functional_block_analog_rail_bias/example/example_1274/README.md) | R16 240 (unmatched) |
+| [B18 · Rail bias · R14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1273](../functional_block_analog_rail_bias/example/example_1273/README.md) | [R14 240](https://oom.lt/electronic_resistor_0402_240_ohm) |
+| [B19 · Rail bias · R16](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1274](../functional_block_analog_rail_bias/example/example_1274/README.md) | [R16 240](https://oom.lt/electronic_resistor_0402_240_ohm) |
 | [B20 · Rail bias · R13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1275](../functional_block_analog_rail_bias/example/example_1275/README.md) | [R13 390](https://oom.lt/electronic_resistor_0402_390_ohm) |
-| [B21 · Rail bias · R15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1276](../functional_block_analog_rail_bias/example/example_1276/README.md) | R15 715 (unmatched) |
+| [B21 · Rail bias · R15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1276](../functional_block_analog_rail_bias/example/example_1276/README.md) | [R15 715](https://oom.lt/electronic_resistor_0402_715_ohm) |
 
 <a name="circuit-10"></a>
 ### Contact · J2 · 4 pads
@@ -262,7 +260,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B34 · Switch · PWR_SEL0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0523](../functional_block_input_switch/example/example_0523/README.md) | PWR_SEL0 AYZ0202 (unmatched) |
+| [B34 · Switch · PWR_SEL0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0523](../functional_block_input_switch/example/example_0523/README.md) | [PWR_SEL0 AYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 | [B35 · Switch · PROGRAM0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0524](../functional_block_input_switch/example/example_0524/README.md) | PROGRAM0 TAC_SWITCHSND (unmatched) |
 | [B36 · Switch · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B36)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0525](../functional_block_input_switch/example/example_0525/README.md) | RESET0 TAC_SWITCHSND (unmatched) |
 | [B37 · Switch · USER0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5877c0&block=B37)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0526](../functional_block_input_switch/example/example_0526/README.md) | USER0 TAC_SWITCHSND (unmatched) |

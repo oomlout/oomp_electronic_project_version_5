@@ -1,3 +1,103 @@
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      3.3V:
+        description: Unused on this board
+        name: 3.3V
+      5V:
+        description: Board net VCC
+        name: 5V
+      A0:
+        description: Board net ANALOG0 to U2.3
+        name: A0
+      A1:
+        description: Board net ANALOG1 to U3.3
+        name: A1
+      A2:
+        description: Unused on this board
+        name: A2
+      A3:
+        description: Unused on this board
+        name: A3
+      A4:
+        description: Unused on this board
+        name: A4
+      A5:
+        description: Unused on this board
+        name: A5
+      AREF:
+        description: Unused on this board
+        name: AREF
+      D10:
+        description: To JP3.3 via N$12
+        name: D10
+      D11:
+        description: To JP3.4 via N$13
+        name: D11
+      D12:
+        description: To JP3.5 via N$14
+        name: D12
+      D13:
+        description: To JP3.6 via N$15
+        name: D13
+      D2:
+        description: Unused on this board
+        name: D2
+      D3:
+        description: Unused on this board
+        name: D3
+      D4:
+        description: Board net STROBE
+        name: D4
+      D5:
+        description: Board net RESET
+        name: D5
+      D6:
+        description: To JP2.1 via N$8
+        name: D6
+      D7:
+        description: To JP2.2 via N$9
+        name: D7
+      D8:
+        description: To JP3.1 via N$10
+        name: D8
+      D9:
+        description: To JP3.2 via N$11
+        name: D9
+      GND@0:
+        description: Ground return
+        name: GND
+      GND@1:
+        description: Ground return
+        name: GND
+      GND@2:
+        description: Ground return
+        name: GND
+      IOREF:
+        description: Unused on this board
+        name: IOREF
+      NC:
+        description: Reserved position, no symbol pin
+        name: NC
+      RES:
+        description: To S1.4 via N$227
+        name: RESET
+      RX:
+        description: Unused on this board
+        name: RX
+      SCL:
+        description: Unused on this board
+        name: SCL
+      SDA:
+        description: Unused on this board
+        name: SDA
+      TX:
+        description: Unused on this board
+        name: TX
+      VIN:
+        description: Unused on this board
+        name: VIN
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current
 id: oomp_project_github_sparkfun_spectrum_shield_spectrum_shield_current
@@ -33,11 +133,16 @@ project_github_url: https://github.com/sparkfun/Spectrum_Shield
 project_github_user: sparkfun
 project_match_blocked: {}
 project_match_overrides: {}
+project_products:
+- product_id: '13116'
+  product_url: https://www.sparkfun.com/products/13116
+  provider: sparkfun
+  title: SparkFun Spectrum Shield
 project_review_notes:
-- Reviewed sparkfun product 13116. Both Eagle files show V16. The product table assigns version 1.6 to DEV-13116
-  and retires 1.4.
-- U1 is the Arduino R3 interface. 17 of its 32 positions have a board net. The reserved NC position has a physical
-  pad and no mapped symbol pin.
+- Reviewed sparkfun product 13116. Both Eagle files show V16. The product table assigns
+  version 1.6 to DEV-13116 and retires 1.4.
+- U1 is the Arduino R3 interface. 17 of its 32 positions have a board net. The reserved
+  NC position has a physical pad and no mapped symbol pin.
 project_source_format: eagle
 project_sparse_checkout: true
 project_version: current
@@ -57,109 +162,3 @@ taxonomy_4: sparkfun
 taxonomy_5: spectrum_shield
 taxonomy_6: spectrum_shield
 taxonomy_7: current
-project_products:
-- provider: sparkfun
-  product_id: '13116'
-  title: SparkFun Spectrum Shield
-  product_url: https://www.sparkfun.com/products/13116
-connector_overrides:
-  U1:
-    include: true
-    pins:
-      RES:
-        name: RESET
-        description: To S1.4 via N$227
-      3.3V:
-        name: 3.3V
-        description: Unused on this board
-      5V:
-        name: 5V
-        description: Board net VCC
-      GND@0:
-        name: GND
-        description: Ground return
-      GND@1:
-        name: GND
-        description: Ground return
-      VIN:
-        name: VIN
-        description: Unused on this board
-      A0:
-        name: A0
-        description: Board net ANALOG0 to U2.3
-      A1:
-        name: A1
-        description: Board net ANALOG1 to U3.3
-      A2:
-        name: A2
-        description: Unused on this board
-      A3:
-        name: A3
-        description: Unused on this board
-      A4:
-        name: A4
-        description: Unused on this board
-      A5:
-        name: A5
-        description: Unused on this board
-      RX:
-        name: RX
-        description: Unused on this board
-      TX:
-        name: TX
-        description: Unused on this board
-      D2:
-        name: D2
-        description: Unused on this board
-      D3:
-        name: D3
-        description: Unused on this board
-      D4:
-        name: D4
-        description: Board net STROBE
-      D5:
-        name: D5
-        description: Board net RESET
-      D6:
-        name: D6
-        description: To JP2.1 via N$8
-      D7:
-        name: D7
-        description: To JP2.2 via N$9
-      D8:
-        name: D8
-        description: To JP3.1 via N$10
-      D9:
-        name: D9
-        description: To JP3.2 via N$11
-      D10:
-        name: D10
-        description: To JP3.3 via N$12
-      D11:
-        name: D11
-        description: To JP3.4 via N$13
-      D12:
-        name: D12
-        description: To JP3.5 via N$14
-      D13:
-        name: D13
-        description: To JP3.6 via N$15
-      GND@2:
-        name: GND
-        description: Ground return
-      AREF:
-        name: AREF
-        description: Unused on this board
-      SDA:
-        name: SDA
-        description: Unused on this board
-      SCL:
-        name: SCL
-        description: Unused on this board
-      IOREF:
-        name: IOREF
-        description: Unused on this board
-      NC:
-        name: NC
-        description: Reserved position, no symbol pin
-

@@ -41,7 +41,7 @@ OOMP matched **22 of 24 eligible references (91.7%)**. Those matches cover 13 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D2 | 0.5A/40V/420mV | SOD-323 | Component family was inferred, but package size was not. |
+| D2 | 0.5A/40V/420mV | SOD-323 | different land dimensions |
 | U1 | UBLOX_SAM_M8Q-0-10 | SAM-M8Q | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -58,7 +58,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=877a76) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_sam_m8_q_spark_fun_ublox_sam_m8_q_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [i2c_uart](../../navigation/board_pattern/gnss/i2c_uart/README.md) / [example_0002](../board_pattern_gnss_i2c_uart/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0022](../board_pattern_gnss/example/example_0022/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Ublox SAM M8 Q modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -75,7 +75,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Backup · BT1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=877a76&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0016](../functional_block_battery_backup/example/example_0016/README.md) | [BT1 6.8MM_COIN_CELL](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h) · D2 0.5A/40V/420mV (unmatched) · [R2 3.3k](https://oom.lt/electronic_resistor_0603_3300_ohm) · [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Backup · BT1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=877a76&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0016](../functional_block_battery_backup/example/example_0016/README.md) | [BT1 6.8MM_COIN_CELL](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h) · [D2 0.5A/40V/420mV](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) · [R2 3.3k](https://oom.lt/electronic_resistor_0603_3300_ohm) · [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-2"></a>
 ### I²C · JST · J1 · 4 pads · 1 mm

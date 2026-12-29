@@ -75,7 +75,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6411bb) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_stm32_thing_plus_spark_fun_stm32_thing_plus_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [stm32](../../navigation/board_pattern/mcu_breakout/stm32/README.md) / [example_0001](../board_pattern_mcu_breakout_stm32/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [stm32](../../navigation/board_pattern/mcu/stm32/README.md) / [example_0002](../board_pattern_mcu_stm32/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun STM32 Thing Plus modules">](oomp_normalized/presentation/module_square.svg)
 

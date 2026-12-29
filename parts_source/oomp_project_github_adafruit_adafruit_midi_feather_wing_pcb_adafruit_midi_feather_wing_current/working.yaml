@@ -1,187 +1,187 @@
 connector_overrides:
-  MS1:
-    include: true
-    pins:
-      '1':
-        name: '!RESET'
-        description: No other PCB contact
-      '2':
-        name: 3V
-        description: Supply rail on 3.3V
-      '3':
-        name: AREF
-        description: No other PCB contact
-      '4':
-        name: GND
-        description: Ground return
-      '5':
-        name: A0
-        description: No other PCB contact
-      '6':
-        name: A1
-        description: No other PCB contact
-      '7':
-        name: A2
-        description: No other PCB contact
-      '8':
-        name: A3
-        description: No other PCB contact
-      '9':
-        name: A4
-        description: No other PCB contact
-      '10':
-        name: A5
-        description: No other PCB contact
-      '11':
-        name: SCK
-        description: No other PCB contact
-      '12':
-        name: MOSI
-        description: No other PCB contact
-      '13':
-        name: MISO
-        description: No other PCB contact
-      '14':
-        name: RX
-        description: Receive MIDI via OK2
-      '15':
-        name: TX
-        description: Transmit MIDI via R4
-      '16':
-        name: NC
-        description: No other PCB contact
-      '17':
-        name: SDA
-        description: No other PCB contact
-      '18':
-        name: SCL
-        description: No other PCB contact
-      '19':
-        name: D5
-        description: No other PCB contact
-      '20':
-        name: D6
-        description: No other PCB contact
-      '21':
-        name: D9
-        description: No other PCB contact
-      '22':
-        name: D10
-        description: No other PCB contact
-      '23':
-        name: D11
-        description: No other PCB contact
-      '24':
-        name: D12
-        description: No other PCB contact
-      '25':
-        name: D13
-        description: No other PCB contact
-      '26':
-        name: USB
-        description: No other PCB contact
-      '27':
-        name: EN
-        description: No other PCB contact
-      '28':
-        name: VBAT
-        description: No other PCB contact
   MIDIIN0:
     include: true
     pins:
       '1':
-        name: NC
         description: Unused DIN contact
+        name: NC
       '2':
-        name: NC
         description: Unused DIN contact
+        name: NC
       '3':
-        name: NC
         description: Unused DIN contact
+        name: NC
       '4':
-        name: IN_SOURCE
         description: MIDI IN current source
+        name: IN_SOURCE
       '5':
-        name: IN_SINK
         description: MIDI IN current sink
+        name: IN_SINK
       PE:
-        name: Mount
         description: Isolated shell lug
+        name: Mount
       PE1:
-        name: Mount
         description: Isolated shell lug
+        name: Mount
       PE2:
-        name: Mount
         description: Isolated shell lug
+        name: Mount
       PE@:
-        name: Mount
         description: Isolated shell lug
+        name: Mount
   MIDIOUT0:
     include: true
     pins:
       '1':
-        name: NC
         description: Unused DIN contact
+        name: NC
       '2':
-        name: GND
         description: Ground connection
+        name: GND
       '3':
-        name: NC
         description: Unused DIN contact
+        name: NC
       '4':
-        name: OUT_SOURCE
         description: MIDI OUT current source
+        name: OUT_SOURCE
       '5':
-        name: OUT_SINK
         description: MIDI OUT current sink
+        name: OUT_SINK
       PE:
-        name: GND
         description: Grounded shell lug
+        name: GND
       PE1:
-        name: Mount
         description: Isolated shell lug
+        name: Mount
       PE2:
-        name: Mount
         description: Isolated shell lug
+        name: Mount
       PE@:
-        name: GND
         description: Grounded shell lug
+        name: GND
+  MS1:
+    include: true
+    pins:
+      '1':
+        description: No other PCB contact
+        name: '!RESET'
+      '10':
+        description: No other PCB contact
+        name: A5
+      '11':
+        description: No other PCB contact
+        name: SCK
+      '12':
+        description: No other PCB contact
+        name: MOSI
+      '13':
+        description: No other PCB contact
+        name: MISO
+      '14':
+        description: Receive MIDI via OK2
+        name: RX
+      '15':
+        description: Transmit MIDI via R4
+        name: TX
+      '16':
+        description: No other PCB contact
+        name: NC
+      '17':
+        description: No other PCB contact
+        name: SDA
+      '18':
+        description: No other PCB contact
+        name: SCL
+      '19':
+        description: No other PCB contact
+        name: D5
+      '2':
+        description: Supply rail on 3.3V
+        name: 3V
+      '20':
+        description: No other PCB contact
+        name: D6
+      '21':
+        description: No other PCB contact
+        name: D9
+      '22':
+        description: No other PCB contact
+        name: D10
+      '23':
+        description: No other PCB contact
+        name: D11
+      '24':
+        description: No other PCB contact
+        name: D12
+      '25':
+        description: No other PCB contact
+        name: D13
+      '26':
+        description: No other PCB contact
+        name: USB
+      '27':
+        description: No other PCB contact
+        name: EN
+      '28':
+        description: No other PCB contact
+        name: VBAT
+      '3':
+        description: No other PCB contact
+        name: AREF
+      '4':
+        description: Ground return
+        name: GND
+      '5':
+        description: No other PCB contact
+        name: A0
+      '6':
+        description: No other PCB contact
+        name: A1
+      '7':
+        description: No other PCB contact
+        name: A2
+      '8':
+        description: No other PCB contact
+        name: A3
+      '9':
+        description: No other PCB contact
+        name: A4
   X1:
     include: true
     pins:
       '1':
-        name: NC
         description: Isolated input contact
-      '3':
-        name: IN_SOURCE
-        description: 3.5 mm MIDI IN current source
-      '4':
-        name: IN_SINK
-        description: 3.5 mm MIDI IN current sink
-      '5':
-        name: IN_SINK
-        description: 3.5 mm MIDI IN current sink
+        name: NC
       '2':
-        name: IN_SOURCE
         description: 3.5 mm MIDI IN current source
+        name: IN_SOURCE
+      '3':
+        description: 3.5 mm MIDI IN current source
+        name: IN_SOURCE
+      '4':
+        description: 3.5 mm MIDI IN current sink
+        name: IN_SINK
+      '5':
+        description: 3.5 mm MIDI IN current sink
+        name: IN_SINK
   X2:
     include: true
     pins:
       '1':
-        name: GND
         description: Output ground
-      '3':
-        name: OUT_SOURCE
-        description: 3.5 mm MIDI OUT current source
-      '4':
-        name: OUT_SINK
-        description: 3.5 mm MIDI OUT current sink
-      '5':
-        name: OUT_SINK
-        description: 3.5 mm MIDI OUT current sink
+        name: GND
       '2':
-        name: OUT_SOURCE
         description: 3.5 mm MIDI OUT current source
+        name: OUT_SOURCE
+      '3':
+        description: 3.5 mm MIDI OUT current source
+        name: OUT_SOURCE
+      '4':
+        description: 3.5 mm MIDI OUT current sink
+        name: OUT_SINK
+      '5':
+        description: 3.5 mm MIDI OUT current sink
+        name: OUT_SINK
 distributors: []
 manufacturers: []
 name_proper: Project adafruit/Adafruit-MIDI-FeatherWing-PCB Adafruit MIDI Feather
@@ -214,13 +214,14 @@ project_github_user: adafruit
 project_match_blocked: {}
 project_match_overrides: {}
 project_review_notes:
-- MS1 supplies the 28 Feather positions. The Eagle schematic and PCB agree on the net for each pad. P$1 and P$2
-  are mechanical holes.
-- The host uses MIDI_RX and MIDI_TX. The mirrored header preserves the Eagle pad numbering. MT contacts on the DIN
-  sockets are shell lugs.
-- KiCad names MIDIIN and MIDIOUT as MIDIIN0 and MIDIOUT0. Each DIN footprint shares its centre with a 3.5 mm alternative,
-  X1 for input and X2 for output. Choose one footprint per port. The two pairs of jack contacts share the source
-  and sink nets. Of the two jack pad 1 contacts, X2 pad 1 is grounded and X1 pad 1 is isolated.
+- MS1 supplies the 28 Feather positions. The Eagle schematic and PCB agree on the
+  net for each pad. P$1 and P$2 are mechanical holes.
+- The host uses MIDI_RX and MIDI_TX. The mirrored header preserves the Eagle pad numbering.
+  MT contacts on the DIN sockets are shell lugs.
+- KiCad names MIDIIN and MIDIOUT as MIDIIN0 and MIDIOUT0. Each DIN footprint shares
+  its centre with a 3.5 mm alternative, X1 for input and X2 for output. Choose one
+  footprint per port. The two pairs of jack contacts share the source and sink nets.
+  Of the two jack pad 1 contacts, X2 pad 1 is grounded and X1 pad 1 is isolated.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -240,4 +241,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_midi_feather_wing_pcb
 taxonomy_6: adafruit_midi_feather_wing
 taxonomy_7: current
-

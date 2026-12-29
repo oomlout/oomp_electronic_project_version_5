@@ -1,3 +1,67 @@
+connector_overrides:
+  U$9:
+    include: true
+    pins:
+      '1':
+        description: No external PCB connection
+        name: Unused
+      1':
+        description: No external PCB connection
+        name: Unused
+      '10':
+        description: RXD to U1.21
+        name: RXD
+      10':
+        description: RXD to U1.21
+        name: RXD
+      '2':
+        description: +5V to R3.2 and others
+        name: +5V
+      2':
+        description: +5V to R3.2 and others
+        name: +5V
+      '3':
+        description: No external PCB connection
+        name: Unused
+      3':
+        description: No external PCB connection
+        name: Unused
+      '4':
+        description: +5V to R3.2 and others
+        name: +5V
+      4':
+        description: +5V to R3.2 and others
+        name: +5V
+      '5':
+        description: No external PCB connection
+        name: Unused
+      5':
+        description: No external PCB connection
+        name: Unused
+      '6':
+        description: Ground return
+        name: GND
+      6':
+        description: Ground return
+        name: GND
+      '7':
+        description: No external PCB connection
+        name: Unused
+      7':
+        description: No external PCB connection
+        name: Unused
+      '8':
+        description: TXD to U1.20
+        name: TXD
+      8':
+        description: TXD to U1.20
+        name: TXD
+      '9':
+        description: Ground return
+        name: GND
+      9':
+        description: Ground return
+        name: GND
 distributors: []
 manufacturers: []
 name_proper: Project adafruit/Adafruit-PiUART-PCB Adafruit Pi UART USB Micro current
@@ -27,9 +91,10 @@ project_github_user: adafruit
 project_match_blocked: {}
 project_match_overrides: {}
 project_review_notes:
-- U$9 uses the RASPBERRYPI_2X5_THMSMT footprint. The Eagle board and schematic agree on 20 mapped lands. Numbered
-  and primed pads share the same host signals.
-- Host TXD and RXD reach U1 pads 20 and 21. Positions 1, 3, 5 and 7 only connect locally to their paired lands.
+- U$9 uses the RASPBERRYPI_2X5_THMSMT footprint. The Eagle board and schematic agree
+  on 20 mapped lands. Numbered and primed pads share the same host signals.
+- Host TXD and RXD reach U1 pads 20 and 21. Positions 1, 3, 5 and 7 only connect locally
+  to their paired lands.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -49,68 +114,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_pi_uart_pcb
 taxonomy_6: adafruit_pi_uart_usb_micro
 taxonomy_7: current
-connector_overrides:
-  U$9:
-    include: true
-    pins:
-      '1':
-        name: Unused
-        description: No external PCB connection
-      '2':
-        name: +5V
-        description: +5V to R3.2 and others
-      '3':
-        name: Unused
-        description: No external PCB connection
-      '4':
-        name: +5V
-        description: +5V to R3.2 and others
-      '5':
-        name: Unused
-        description: No external PCB connection
-      '6':
-        name: GND
-        description: Ground return
-      2':
-        name: +5V
-        description: +5V to R3.2 and others
-      4':
-        name: +5V
-        description: +5V to R3.2 and others
-      6':
-        name: GND
-        description: Ground return
-      1':
-        name: Unused
-        description: No external PCB connection
-      3':
-        name: Unused
-        description: No external PCB connection
-      5':
-        name: Unused
-        description: No external PCB connection
-      7':
-        name: Unused
-        description: No external PCB connection
-      8':
-        name: TXD
-        description: TXD to U1.20
-      10':
-        name: RXD
-        description: RXD to U1.21
-      9':
-        name: GND
-        description: Ground return
-      '7':
-        name: Unused
-        description: No external PCB connection
-      '8':
-        name: TXD
-        description: TXD to U1.20
-      '9':
-        name: GND
-        description: Ground return
-      '10':
-        name: RXD
-        description: RXD to U1.21
-

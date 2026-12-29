@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **36 of 60 eligible references (60.0%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 63 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **37 of 60 eligible references (61.7%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 63 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -32,6 +32,7 @@ OOMP matched **36 of 60 eligible references (60.0%)**. Those matches cover 16 di
 | LED2 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | LED3 | 1 | [`electronic_led_0603_yellow`](https://oom.lt/electronic_led_0603_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | PWR0 | 1 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| PWR_SEL0 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | awaiting render |
 | R3, R5, R9, R10 | 4 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4, R6, R7, R8, R11 | 5 | [`electronic_resistor_0402_330_ohm`](https://oom.lt/electronic_resistor_0402_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R13 | 1 | [`electronic_resistor_0402_390_ohm`](https://oom.lt/electronic_resistor_0402_390_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -58,7 +59,6 @@ OOMP matched **36 of 60 eligible references (60.0%)**. Those matches cover 16 di
 | J8 | USB-MINIB | UBW32_MX460_v262:USB-MINIB | No supported OOMP component family could be inferred. |
 | JP1 | M02PTH | UBW32_MX460_v262:1X02 | No supported OOMP component family could be inferred. |
 | PROGRAM0 | TAC_SWITCHSND | UBW32_MX460_v262:TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
-| PWR_SEL0 | AYZ0202 | UBW32_MX460_v262:AYZ0202 | No supported OOMP component family could be inferred. |
 | Q1 | 8MHz | UBW32_MX460_v262:CRYSTAL-SMD-5X3 | Component family was inferred, but package size was not. |
 | Q2 | 32.768KHz | UBW32_MX460_v262:CRYSTAL-32KHZ-SMD | Component family was inferred, but package size was not. |
 | RESET0 | TAC_SWITCHSND | UBW32_MX460_v262:TACTILE_SWITCH_SMD | PCB pad count or mounting type conflicts with the inferred part. |
@@ -83,7 +83,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a32209) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ubw32_ubw32_mx460_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [pic32](../../navigation/board_pattern/mcu_breakout/pic32/README.md) / [example_0002](../board_pattern_mcu_breakout_pic32/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [pic32](../../navigation/board_pattern/mcu/pic32/README.md) / [example_0002](../board_pattern_mcu_pic32/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="UBW32 MX460 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -249,7 +249,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B35 · Switch · PWR_SEL0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a32209&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0628](../functional_block_input_switch/example/example_0628/README.md) | PWR_SEL0 AYZ0202 (unmatched) |
+| [B35 · Switch · PWR_SEL0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a32209&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0628](../functional_block_input_switch/example/example_0628/README.md) | [PWR_SEL0 AYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 | [B36 · Switch · PROGRAM0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a32209&block=B36)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0629](../functional_block_input_switch/example/example_0629/README.md) | PROGRAM0 TAC_SWITCHSND (unmatched) |
 | [B37 · Switch · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a32209&block=B37)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0630](../functional_block_input_switch/example/example_0630/README.md) | RESET0 TAC_SWITCHSND (unmatched) |
 | [B38 · Switch · USER0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a32209&block=B38)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0631](../functional_block_input_switch/example/example_0631/README.md) | USER0 TAC_SWITCHSND (unmatched) |

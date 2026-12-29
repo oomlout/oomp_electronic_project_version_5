@@ -1,3 +1,127 @@
+connector_overrides:
+  RPI1:
+    include: true
+    pins:
+      '1':
+        description: 3.3 V supply
+        name: 3.3V
+      '10':
+        description: RXD to CONN1.4
+        name: RXD
+      '11':
+        description: GPIO17 to CONN1.6
+        name: GPIO17
+      '12':
+        description: Host GPIO18, net BCLK to CONN1.7
+        name: BCLK
+      '13':
+        description: GPIO27 to CONN1.8
+        name: GPIO27
+      '14':
+        description: Ground return
+        name: GND
+      '15':
+        description: GPIO22 to CONN1.9
+        name: GPIO22
+      '16':
+        description: GPIO23 to CONN1.10
+        name: GPIO23
+      '17':
+        description: 3.3 V supply
+        name: 3.3V
+      '18':
+        description: GPIO24 to CONN1.11
+        name: GPIO24
+      '19':
+        description: Host MOSI, net SPI_MOSI
+        name: SPI_MOSI
+      '2':
+        description: 5 V supply
+        name: 5.0V
+      '20':
+        description: Ground return
+        name: GND
+      '21':
+        description: Host MISO, net SPI_MISO
+        name: SPI_MISO
+      '22':
+        description: GPIO25 to CONN1.12
+        name: GPIO25
+      '23':
+        description: Host SCLK, net SPI_SCLK
+        name: SPI_SCLK
+      '24':
+        description: Host CE0, net SPI_CE0
+        name: SPI_CE0
+      '25':
+        description: Ground return
+        name: GND
+      '26':
+        description: Host CE1, net SPI_CE1
+        name: SPI_CE1
+      '27':
+        description: No external pad on this net
+        name: EEDATA
+      '28':
+        description: No external pad on this net
+        name: EECLK
+      '29':
+        description: GPIO5 to CONN1.18
+        name: GPIO5
+      '3':
+        description: SDA to CONN1.1
+        name: SDA
+      '30':
+        description: Ground return
+        name: GND
+      '31':
+        description: GPIO6 to CONN1.19
+        name: GPIO6
+      '32':
+        description: GPIO12 to CONN1.20
+        name: GPIO12
+      '33':
+        description: GPIO13 to CONN1.21
+        name: GPIO13
+      '34':
+        description: Ground return
+        name: GND
+      '35':
+        description: Host GPIO19, net LRCLK
+        name: LRCLK
+      '36':
+        description: GPIO16 to CONN1.22
+        name: GPIO16
+      '37':
+        description: No external pad on this net
+        name: GPIO26
+      '38':
+        description: GPIO20 to CONN1.24
+        name: GPIO20
+      '39':
+        description: Ground return
+        name: GND
+      '4':
+        description: 5 V supply
+        name: 5.0V
+      '40':
+        description: Host GPIO21, net DIN to CONN1.25
+        name: DIN
+      '5':
+        description: SCL to CONN1.2
+        name: SCL
+      '6':
+        description: Ground return
+        name: GND
+      '7':
+        description: GPIO4 to CONN1.5
+        name: GPIO4
+      '8':
+        description: TXD to CONN1.3
+        name: TXD
+      '9':
+        description: Ground return
+        name: GND
 distributors: []
 manufacturers: []
 name_proper: Project adafruit/Adafruit-Arcade-Bonnet-PCB Adafruit Arcade Bonnet current
@@ -33,7 +157,8 @@ project_products:
   provider: adafruit
   title: Adafruit Arcade Bonnet
 project_review_notes:
-- RPI1 uses the PI_BONNET footprint. The Eagle board and schematic agree on 40 mapped lands.
+- RPI1 uses the PI_BONNET footprint. The Eagle board and schematic agree on 40 mapped
+  lands.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -53,128 +178,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_arcade_bonnet_pcb
 taxonomy_6: adafruit_arcade_bonnet
 taxonomy_7: current
-connector_overrides:
-  RPI1:
-    include: true
-    pins:
-      '1':
-        name: 3.3V
-        description: 3.3 V supply
-      '2':
-        name: 5.0V
-        description: 5 V supply
-      '3':
-        name: SDA
-        description: SDA to CONN1.1
-      '4':
-        name: 5.0V
-        description: 5 V supply
-      '5':
-        name: SCL
-        description: SCL to CONN1.2
-      '6':
-        name: GND
-        description: Ground return
-      '7':
-        name: GPIO4
-        description: GPIO4 to CONN1.5
-      '8':
-        name: TXD
-        description: TXD to CONN1.3
-      '9':
-        name: GND
-        description: Ground return
-      '10':
-        name: RXD
-        description: RXD to CONN1.4
-      '11':
-        name: GPIO17
-        description: GPIO17 to CONN1.6
-      '12':
-        name: BCLK
-        description: Host GPIO18, net BCLK to CONN1.7
-      '13':
-        name: GPIO27
-        description: GPIO27 to CONN1.8
-      '14':
-        name: GND
-        description: Ground return
-      '15':
-        name: GPIO22
-        description: GPIO22 to CONN1.9
-      '16':
-        name: GPIO23
-        description: GPIO23 to CONN1.10
-      '17':
-        name: 3.3V
-        description: 3.3 V supply
-      '18':
-        name: GPIO24
-        description: GPIO24 to CONN1.11
-      '19':
-        name: SPI_MOSI
-        description: Host MOSI, net SPI_MOSI
-      '20':
-        name: GND
-        description: Ground return
-      '21':
-        name: SPI_MISO
-        description: Host MISO, net SPI_MISO
-      '22':
-        name: GPIO25
-        description: GPIO25 to CONN1.12
-      '23':
-        name: SPI_SCLK
-        description: Host SCLK, net SPI_SCLK
-      '24':
-        name: SPI_CE0
-        description: Host CE0, net SPI_CE0
-      '25':
-        name: GND
-        description: Ground return
-      '26':
-        name: SPI_CE1
-        description: Host CE1, net SPI_CE1
-      '27':
-        name: EEDATA
-        description: No external pad on this net
-      '28':
-        name: EECLK
-        description: No external pad on this net
-      '29':
-        name: GPIO5
-        description: GPIO5 to CONN1.18
-      '30':
-        name: GND
-        description: Ground return
-      '31':
-        name: GPIO6
-        description: GPIO6 to CONN1.19
-      '32':
-        name: GPIO12
-        description: GPIO12 to CONN1.20
-      '33':
-        name: GPIO13
-        description: GPIO13 to CONN1.21
-      '34':
-        name: GND
-        description: Ground return
-      '35':
-        name: LRCLK
-        description: Host GPIO19, net LRCLK
-      '36':
-        name: GPIO16
-        description: GPIO16 to CONN1.22
-      '37':
-        name: GPIO26
-        description: No external pad on this net
-      '38':
-        name: GPIO20
-        description: GPIO20 to CONN1.24
-      '39':
-        name: GND
-        description: Ground return
-      '40':
-        name: DIN
-        description: Host GPIO21, net DIN to CONN1.25
-

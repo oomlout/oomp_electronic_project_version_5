@@ -11,11 +11,11 @@
 | Missing CAD | 0 |
 | Verification errors | 0 |
 | CAD records using saved match results | 1,883 |
-| Component rows | 44,883 |
-| Connector pad rows | 67,309 |
-| Outlined PCBs with no inferred connector pads | 44 |
+| Component rows | 44,407 |
+| Connector pad rows | 67,315 |
+| Outlined PCBs with no inferred connector pads | 43 |
 | Published reference files | 35,806 |
-| Reference files, MiB | 1,950.1 |
+| Reference files, MiB | 1,950.4 |
 
 A complete package includes a printable overview, dimension sheet, connector guide, CSV data, previews and combined PDF. Counts cover the generated reference package. Existing renders, interactive pages and optional KiCad exports have separate coverage.
 
@@ -29,7 +29,7 @@ The audit compares input and output hashes, CSV rows, A4 page counts and README 
 - [oomp_project_github_adafruit_mcume_mcume3_current](../parts/oomp_project_github_adafruit_mcume_mcume3_current/README.md) · No supported Edge.Cuts graphics in PCB
 
 <details>
-<summary>Review 44 boards without detected connectors</summary>
+<summary>Review 43 boards without detected connectors</summary>
 
 This includes designs that may have no connectors. Check edge contacts, solder pads and custom footprints before assigning pin functions. See the [override example](../config/part_details/README.md#review-a-connector).
 
@@ -69,7 +69,6 @@ This includes designs that may have no connectors. Check edge contacts, solder p
 - [oomp_project_github_adafruit_mcume_pcb_wrover_mcume_current](../parts/oomp_project_github_adafruit_mcume_pcb_wrover_mcume_current/README.md)
 - [oomp_project_github_adafruit_mcume_teensyextenderv2_current](../parts/oomp_project_github_adafruit_mcume_teensyextenderv2_current/README.md)
 - [oomp_project_github_sparkfun_blackberry_trackballer_breakout_spark_fun_blackberry_trackballer_mounting_pcb_current](../parts/oomp_project_github_sparkfun_blackberry_trackballer_breakout_spark_fun_blackberry_trackballer_mounting_pcb_current/README.md)
-- [oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current](../parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/README.md)
 - [oomp_project_github_sparkfun_proto_board_wombat_pth_spark_fun_protoboard_pth_current](../parts/oomp_project_github_sparkfun_proto_board_wombat_pth_spark_fun_protoboard_pth_current/README.md)
 - [oomp_project_github_sparkfun_solder_able_breadboard_sik_dip_board_current](../parts/oomp_project_github_sparkfun_solder_able_breadboard_sik_dip_board_current/README.md)
 - [oomp_project_github_sparkfun_spark_fun_pcb_ruler_spark_fun_ruler_current](../parts/oomp_project_github_sparkfun_spark_fun_pcb_ruler_spark_fun_ruler_current/README.md)

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "cb7192cf8446a9116d157c9f616c1a4924ae9d7ab99767240f45004ba1955bf1",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "107979b8500a2fb3317e2f0e179b221226935d3ef104b72e5c82ae71f6e43d45",
   "pcb_sha256": "fb4ff877537954f8566be52aa8d9b30ac0331fe600eb0fd6d0346b02f19c1eb8",
   "references": {
     "#GND1": {
@@ -871,21 +871,22 @@
       "candidates": []
     },
     "U4": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "FT231XS",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$1": {
       "status": "not_applicable",

@@ -1,3 +1,127 @@
+connector_overrides:
+  RPI1:
+    include: true
+    pins:
+      '1':
+        description: 3.3 V supply
+        name: 3.3V
+      '10':
+        description: RXD to JP2.10
+        name: RXD
+      '11':
+        description: GPIO17 to JP2.11
+        name: GPIO17
+      '12':
+        description: GPIO18 to JP2.12
+        name: GPIO18
+      '13':
+        description: GPIO27 to JP2.13
+        name: GPIO27
+      '14':
+        description: Ground return
+        name: GND
+      '15':
+        description: GPIO22 to JP2.15
+        name: GPIO22
+      '16':
+        description: GPIO23 to JP2.16
+        name: GPIO23
+      '17':
+        description: 3.3 V supply
+        name: 3.3V
+      '18':
+        description: Host GPIO24, net RT_INT
+        name: RT_INT
+      '19':
+        description: Host MOSI, net MOSI_3V to JP2.19
+        name: MOSI_3V
+      '2':
+        description: 5 V supply
+        name: 5.0V
+      '20':
+        description: Ground return
+        name: GND
+      '21':
+        description: MISO to JP2.21
+        name: MISO
+      '22':
+        description: Host GPIO25, net TFT_DC_3V
+        name: TFT_DC_3V
+      '23':
+        description: Host SCLK, net SCLK_3V to JP2.23
+        name: SCLK_3V
+      '24':
+        description: Host CE0, net TFT_CS_3V
+        name: TFT_CS_3V
+      '25':
+        description: Ground return
+        name: GND
+      '26':
+        description: Host CE1, net RT_CS_3V to JP2.26
+        name: RT_CS_3V
+      '27':
+        description: EEDATA to R5.1
+        name: EEDATA
+      '28':
+        description: EECLK to R9.1
+        name: EECLK
+      '29':
+        description: GPIO5 to SW2.P$1
+        name: GPIO5
+      '3':
+        description: SDA to JP2.3
+        name: SDA
+      '30':
+        description: Ground return
+        name: GND
+      '31':
+        description: GPIO6 to SW3.P$1
+        name: GPIO6
+      '32':
+        description: GPIO12 to SW1.P$1
+        name: GPIO12
+      '33':
+        description: GPIO13 to SW4.P$1
+        name: GPIO13
+      '34':
+        description: Ground return
+        name: GND
+      '35':
+        description: No external pad on this net
+        name: GPIO19
+      '36':
+        description: GPIO16 to SW5.P$1
+        name: GPIO16
+      '37':
+        description: No external pad on this net
+        name: GPIO26
+      '38':
+        description: No external pad on this net
+        name: GPIO20
+      '39':
+        description: Ground return
+        name: GND
+      '4':
+        description: 5 V supply
+        name: 5.0V
+      '40':
+        description: No external pad on this net
+        name: GPIO21
+      '5':
+        description: SCL to JP2.5
+        name: SCL
+      '6':
+        description: Ground return
+        name: GND
+      '7':
+        description: GPIO4 to JP2.7
+        name: GPIO4
+      '8':
+        description: TXD to JP2.8
+        name: TXD
+      '9':
+        description: Ground return
+        name: GND
 distributors: []
 manufacturers: []
 name_proper: Project adafruit/Adafruit-PiTFT-2.4-Inch-HAT-PCB Adafruit Pi TFT 2.4in
@@ -35,7 +159,8 @@ project_products:
   provider: adafruit
   title: Adafruit PiTFT 2.4 Inch HAT
 project_review_notes:
-- RPI1 uses the PI_HAT_NOSLOTS footprint. The Eagle board and schematic agree on 40 mapped lands.
+- RPI1 uses the PI_HAT_NOSLOTS footprint. The Eagle board and schematic agree on 40
+  mapped lands.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -55,128 +180,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_pi_tft_2_4_inch_hat_pcb
 taxonomy_6: adafruit_pi_tft_2_4in_hat
 taxonomy_7: current
-connector_overrides:
-  RPI1:
-    include: true
-    pins:
-      '1':
-        name: 3.3V
-        description: 3.3 V supply
-      '2':
-        name: 5.0V
-        description: 5 V supply
-      '3':
-        name: SDA
-        description: SDA to JP2.3
-      '4':
-        name: 5.0V
-        description: 5 V supply
-      '5':
-        name: SCL
-        description: SCL to JP2.5
-      '6':
-        name: GND
-        description: Ground return
-      '7':
-        name: GPIO4
-        description: GPIO4 to JP2.7
-      '8':
-        name: TXD
-        description: TXD to JP2.8
-      '9':
-        name: GND
-        description: Ground return
-      '10':
-        name: RXD
-        description: RXD to JP2.10
-      '11':
-        name: GPIO17
-        description: GPIO17 to JP2.11
-      '12':
-        name: GPIO18
-        description: GPIO18 to JP2.12
-      '13':
-        name: GPIO27
-        description: GPIO27 to JP2.13
-      '14':
-        name: GND
-        description: Ground return
-      '15':
-        name: GPIO22
-        description: GPIO22 to JP2.15
-      '16':
-        name: GPIO23
-        description: GPIO23 to JP2.16
-      '17':
-        name: 3.3V
-        description: 3.3 V supply
-      '18':
-        name: RT_INT
-        description: Host GPIO24, net RT_INT
-      '19':
-        name: MOSI_3V
-        description: Host MOSI, net MOSI_3V to JP2.19
-      '20':
-        name: GND
-        description: Ground return
-      '21':
-        name: MISO
-        description: MISO to JP2.21
-      '22':
-        name: TFT_DC_3V
-        description: Host GPIO25, net TFT_DC_3V
-      '23':
-        name: SCLK_3V
-        description: Host SCLK, net SCLK_3V to JP2.23
-      '24':
-        name: TFT_CS_3V
-        description: Host CE0, net TFT_CS_3V
-      '25':
-        name: GND
-        description: Ground return
-      '26':
-        name: RT_CS_3V
-        description: Host CE1, net RT_CS_3V to JP2.26
-      '27':
-        name: EEDATA
-        description: EEDATA to R5.1
-      '28':
-        name: EECLK
-        description: EECLK to R9.1
-      '29':
-        name: GPIO5
-        description: GPIO5 to SW2.P$1
-      '30':
-        name: GND
-        description: Ground return
-      '31':
-        name: GPIO6
-        description: GPIO6 to SW3.P$1
-      '32':
-        name: GPIO12
-        description: GPIO12 to SW1.P$1
-      '33':
-        name: GPIO13
-        description: GPIO13 to SW4.P$1
-      '34':
-        name: GND
-        description: Ground return
-      '35':
-        name: GPIO19
-        description: No external pad on this net
-      '36':
-        name: GPIO16
-        description: GPIO16 to SW5.P$1
-      '37':
-        name: GPIO26
-        description: No external pad on this net
-      '38':
-        name: GPIO20
-        description: No external pad on this net
-      '39':
-        name: GND
-        description: Ground return
-      '40':
-        name: GPIO21
-        description: No external pad on this net
-

@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **26 of 45 eligible references (57.8%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 52 other references. The PCB contains 52 footprints. Assembly placement coverage is unavailable.
+OOMP matched **30 of 45 eligible references (66.7%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 52 other references. The PCB contains 52 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -25,6 +25,7 @@ OOMP matched **26 of 45 eligible references (57.8%)**. Those matches cover 9 dis
 | --- | ---: | --- | --- | --- |
 | C1, C8 | 2 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C2, C5, C6, C7 | 4 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| C13, C14 | 2 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | D1 | 1 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D3 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -32,13 +33,13 @@ OOMP matched **26 of 45 eligible references (57.8%)**. Those matches cover 9 dis
 | R2, R3, R4, R5, R9, R17 | 6 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R8 | 1 | [`electronic_resistor_0603_3900_ohm`](https://oom.lt/electronic_resistor_0603_3900_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R10 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| S2 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | awaiting render |
+| U3 | 1 | [`electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8`](https://oom.lt/electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C13 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
-| C14 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
 | D5 | 250mA/100V | SOD-323 | Component family was inferred, but package size was not. |
 | D6 | 250mA/100V | SOD-323 | Component family was inferred, but package size was not. |
 | D7 | 250mA/100V | SOD-323 | Component family was inferred, but package size was not. |
@@ -50,9 +51,7 @@ OOMP matched **26 of 45 eligible references (57.8%)**. Those matches cover 9 dis
 | JP10-DNP0 | RJ11-WIND | RJ11-6 | No supported OOMP component family could be inferred. |
 | Q1 | 200mA/50V | SOT23-3 | Component family was inferred, but package size was not. |
 | Q2 | 200mA/50V | SOT23-3 | Component family was inferred, but package size was not. |
-| S2 | DPDT | AYZ0202 | No supported OOMP component family could be inferred. |
 | U1 | ARDUINO_R3_SHIELD | UNO_R3_SHIELD | No supported OOMP component family could be inferred. |
-| U3 | ALS-PT19 | ALS-PT19 | No supported OOMP component family could be inferred. |
 | U4 | MPL3115A2LGA8 | LGA8 | No supported OOMP component family could be inferred. |
 | U5 | SI7021 | SI7021 | No supported OOMP component family could be inferred. |
 | U6 | 3.3V/150mA | SOT23-5 | No supported OOMP component family could be inferred. |
@@ -71,7 +70,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59aae8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_weather_shield_weather_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_shield](../../navigation/board_pattern/sensor_shield/README.md) / [i2c](../../navigation/board_pattern/sensor_shield/i2c/README.md) / [example_0005](../board_pattern_sensor_shield_i2c/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [environmental](../../navigation/board_pattern/sensor/environmental/README.md) / [weather](../../navigation/board_pattern/sensor/environmental/weather/README.md) / [example_0002](../board_pattern_sensor_environmental_weather/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Weather Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -127,7 +126,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Linear regulator · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59aae8&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5205](../../navigation/functional_block/power_supply/linear_regulator/mic5205/README.md) / [example_0008](../functional_block_power_supply_linear_regulator_mic5205/example/example_0008/README.md)<br>↳ Input bypass · C13 10uF · VIN to GND<br>↳ Output bypass · C14 10uF · 3.3V to GND | U6 3.3V/150mA (unmatched) · C13 10uF (unmatched) · C14 10uF (unmatched) |
+| [B9 · Linear regulator · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59aae8&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5205](../../navigation/functional_block/power_supply/linear_regulator/mic5205/README.md) / [example_0008](../functional_block_power_supply_linear_regulator_mic5205/example/example_0008/README.md)<br>↳ Input bypass · C13 10uF · VIN to GND<br>↳ Output bypass · C14 10uF · 3.3V to GND | U6 3.3V/150mA (unmatched) · [C13 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) · [C14 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 
 <a name="circuit-6"></a>
 ### Environmental sensor · U4 · MPL3115A2LGA8
@@ -153,7 +152,7 @@ The sensor measures environmental conditions and makes the readings available to
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Optical sensor · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59aae8&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [alspt19](../../navigation/functional_block/sensor/optical/alspt19/README.md) / [example_0002](../functional_block_sensor_optical_alspt19/example/example_0002/README.md) | U3 ALS-PT19 (unmatched) |
+| [B12 · Optical sensor · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59aae8&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [alspt19](../../navigation/functional_block/sensor/optical/alspt19/README.md) / [example_0002](../functional_block_sensor_optical_alspt19/example/example_0002/README.md) | [U3 ALS-PT19](https://oom.lt/electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8) |
 
 <a name="circuit-9"></a>
 ### Capacitor · C6 · 0.1uF
@@ -217,7 +216,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B26 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59aae8&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0527](../functional_block_input_switch/example/example_0527/README.md) | S2 DPDT (unmatched) |
+| [B26 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59aae8&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0527](../functional_block_input_switch/example/example_0527/README.md) | [S2 DPDT](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 
 <a name="circuit-17"></a>
 ### 3.3V rail bypass · 0.1uF · 1.0uF

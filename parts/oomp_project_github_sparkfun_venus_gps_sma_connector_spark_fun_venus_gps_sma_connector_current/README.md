@@ -38,7 +38,7 @@ OOMP matched **16 of 20 eligible references (80.0%)**. Those matches cover 10 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D1 | BAS16 | SOD-323 | Component family was inferred, but package size was not. |
+| D1 | BAS16 | SOD-323 | missing net corroboration |
 | L1 | 33nH | C0402 | The exact normalized component is not present in the OOMP parts directory. |
 | R7 | 0 | GND-JUMP | Component family was inferred, but package size was not. |
 | U1 | VENUS638FLPX-L | VENUS638FLPX | No supported OOMP component family could be inferred. |
@@ -57,7 +57,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=565307) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_venus_gps_sma_connector_spark_fun_venus_gps_sma_connector_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [uart](../../navigation/board_pattern/gnss/uart/README.md) / [example_0002](../board_pattern_gnss_uart/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0016](../board_pattern_gnss/example/example_0016/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Venus GPS SMA Connector modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -80,7 +80,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Backup · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=565307&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0013](../functional_block_battery_backup/example/example_0013/README.md) | D1 BAS16 (unmatched) · [R3 330](https://oom.lt/electronic_resistor_0402_330_ohm) · SJ3 BAT (unmatched) |
+| [B2 · Backup · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=565307&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0013](../functional_block_battery_backup/example/example_0013/README.md) | [D1 BAS16](https://oom.lt/electronic_diode_switching_sod_323_vishay_bas16ws_e3_08) (candidate) · [R3 330](https://oom.lt/electronic_resistor_0402_330_ohm) · SJ3 BAT (unmatched) |
 
 <a name="circuit-3"></a>
 ### Activity · LED1 · Red

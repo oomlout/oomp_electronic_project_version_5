@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 22 eligible references (59.1%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 31 footprints. The last render placed 13 component models. Check model coverage for Q1, SJ2, JP9, D1, JP4, D2, U1, X1, JP3.
+OOMP matched **13 of 21 eligible references (61.9%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 31 footprints. The last render placed 13 component models. Check model coverage for Q1, SJ2, JP9, D1, JP4, D2, U1, X1, JP3.
 
 ### Matched parts
 
@@ -60,8 +60,7 @@ OOMP matched **13 of 22 eligible references (59.1%)**. Those matches cover 10 di
 | JP4 | M04SMD_STRAIGHT_COMBO | 1X04_SMD_STRAIGHT_COMBO | PCB pad count or mounting type conflicts with the inferred part. |
 | JP9 | AVR_SPI_PRG_6PTH | 2X3 | No supported OOMP component family could be inferred. |
 | Q1 | 16MHz | CRYSTAL-SMD-5X3 | Component family was inferred, but package size was not. |
-| SJ2 | NC | SJ_2S | No supported OOMP component family could be inferred. |
-| U1 | ATTINY84 | SO14 | No supported OOMP component family could be inferred. |
+| U1 | ATTINY84 | SO14 | Check microcontroller revision |
 | X1 | USB-A-H | USB-A-H | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -78,7 +77,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b8852d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_tiny_avr_programmer_tiny_programmer_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programmer](../../navigation/board_pattern/programmer/README.md) / [avr](../../navigation/board_pattern/programmer/avr/README.md) / [example_0003](../board_pattern_programmer_avr/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programming](../../navigation/board_pattern/programming/README.md) / [avr](../../navigation/board_pattern/programming/avr/README.md) / [example_0003](../board_pattern_programming_avr/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Tiny Programmer modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -117,7 +116,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Microcontroller · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b8852d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny84](../../navigation/functional_block/controller/microcontroller/attiny84/README.md) / [example_0008](../functional_block_controller_microcontroller_attiny84/example/example_0008/README.md)<br>↳ Local bypass · C3 10uF · VCC to GND | U1 ATTINY84 (unmatched) · [C3 10uF](https://oom.lt/electronic_capacitor_0402_10_micro_farad) |
+| [B4 · Microcontroller · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b8852d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny84](../../navigation/functional_block/controller/microcontroller/attiny84/README.md) / [example_0008](../functional_block_controller_microcontroller_attiny84/example/example_0008/README.md)<br>↳ Local bypass · C3 10uF · VCC to GND | [U1 ATTINY84](https://oom.lt/electronic_ic_microcontroller_avr_8_bit_soic_14_microchip_attiny84a_ssu) (candidate) · [C3 10uF](https://oom.lt/electronic_capacitor_0402_10_micro_farad) |
 
 <a name="circuit-5"></a>
 ### Strap · NC · SOLDERJUMPERNO

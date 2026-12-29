@@ -70,7 +70,11 @@ def test_pitch_and_purpose_require_evidence():
 
 def test_pattern_provenance_and_examples():
     members, _, direct = tree()
-    assert len(members) == 555
+    assert len(members) == 305
+    assert len([p for p in members if len(p)==2]) == 24
+    assert len(members[("board_pattern", "sensor")]) == 466
+    assert len(direct[("board_pattern", "display", "e_paper")]) == 15
+    assert len(direct[("board_pattern",)]) == 45
     rows = [r for v in direct.values() for r in v]
     assert (
         len({r["board"] for r in rows})
@@ -79,13 +83,27 @@ def test_pattern_provenance_and_examples():
         == 1883
     )
     assert all(MAKERS.isdisjoint(p) for p in members)
-    i2c = direct[("board_pattern", "sensor_breakout", "i2c")]
-    assert {"adafruit", "sparkfun"} <= {r["vendor"] for r in i2c}
-    for k in ("d42e21", "a1aca7"):
-        dest = next(r["address"] for r in i2c if r["board"] == k)
+    sensor = ("board_pattern", "sensor")
+    for family, count, broad in (("environmental", 102, 1), ("optical", 105, 2),
+                                 ("motion", 91, 0), ("temperature", 36, 0),
+                                 ("magnetic", 27, 0), ("gas", 50, 2)):
+        path = (*sensor, family)
+        assert len(members[path]) == count
+        assert len(direct.get(path, [])) == broad
+        index = (PARTS / "_".join(path) / "example/README.md").read_text("utf8")
+        for r in members[path]:
+            assert index.count(" · " + r["board"] + "](") == 1
+    assert {"0c4fe4", "fc6419"} <= {
+        r["board"] for r in direct[(*sensor, "environmental", "atmospheric_pressure")]
+    }
+    assert {"3bf145", "b49130"} <= {r["board"] for r in direct[(*sensor, "load_cell")]}
+    environmental = direct[(*sensor, "environmental", "multi_parameter")]
+    assert {"adafruit", "sparkfun"} <= {r["vendor"] for r in environmental}
+    for k in ("d42e21", "a1aca7", "abac98"):
+        dest = next(r["address"] for r in environmental if r["board"] == k)
         assert json.loads((PARTS / dest / "working.yaml").read_bytes())["board"] == k
-        assert dest.startswith("board_pattern_sensor_breakout_i2c/example/example_")
-    assert not (NAV / "board_pattern/sensor_breakout/i2c/sparkfun").exists()
+        assert dest.startswith("board_pattern_sensor_environmental_multi_parameter/example/example_")
+    assert not (NAV / "board_pattern/sensor_breakout").exists()
 
 
 def test_mcp_connector_filter():

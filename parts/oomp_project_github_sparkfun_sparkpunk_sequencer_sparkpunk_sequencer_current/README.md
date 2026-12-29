@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 152 eligible references (15.8%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 59 other references. The PCB contains 157 footprints. The last render placed 9 component models. Check model coverage for JP100, Q800, C7, LED700, SJ1, VR800, IC1, C2, VR700, D701, D2, S3, LED1, D3, S1, LED200, VR400, Q100, SJ2, D801, IC3, Q900, Q400, D501, VR900, D101, C3, C6, Q300, S600, S900, D600, JP4, D500, SJ5, LED400, VR200, LED1000, S200, S100, LED100, VR500, LED800, LED900, SJ3, D700, D1000, Q500, D1, D400, SJ4, D1001, IC6, IC4, JP1, D901, IC5, D601, VR600, D401, Q600, JP7, Q200, LED600, D100, D200, LED300, S400, C11, D800, JP5, D900, S800, IC2, C4, D300, S700, VR300, JP2, C8, LED500, Q1000, C1, Q700, S500, S5, D201, VR1000, JP6, VR100, S300, C5, C10, D301, S1000, JP3, C9, BAT1. The match total includes 7 mounting holes. The component BOM excludes them.
+OOMP matched **22 of 152 eligible references (14.5%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 59 other references. The PCB contains 157 footprints. The last render placed 9 component models. Check model coverage for JP100, Q800, C7, LED700, SJ1, VR800, IC1, C2, VR700, D701, D2, S3, LED1, D3, S1, LED200, VR400, Q100, SJ2, D801, IC3, Q900, Q400, D501, VR900, D101, C3, C6, Q300, S600, S900, D600, JP4, D500, SJ5, LED400, VR200, LED1000, S200, S100, LED100, VR500, LED800, LED900, SJ3, D700, D1000, Q500, D1, D400, SJ4, D1001, IC6, IC4, JP1, D901, IC5, D601, VR600, D401, Q600, JP7, Q200, LED600, D100, D200, LED300, S400, C11, D800, JP5, D900, S800, IC2, C4, D300, S700, VR300, JP2, C8, LED500, Q1000, C1, Q700, S500, S5, D201, VR1000, JP6, VR100, S300, C5, C10, D301, S1000, JP3, C9, BAT1. The match total includes 5 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -41,7 +41,6 @@ OOMP matched **24 of 152 eligible references (15.8%)**. Those matches cover 4 di
 | --- | ---: | --- | --- | --- |
 | JP1, JP2, JP3, JP4, JP5, JP6, JP7, JP100 | 8 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | JP200, JP300, JP400, JP500, JP600, JP700, JP800, JP900, JP1000 | 9 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| RV1, RV2 | 2 | [`mechanical_mounting_hole_1_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF5, STANDOFF6 | 5 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -148,6 +147,8 @@ OOMP matched **24 of 152 eligible references (15.8%)**. Those matches cover 4 di
 | R800 | 2.2k | AXIAL-0.3EZ | Component family was inferred, but package size was not. |
 | R900 | 2.2k | AXIAL-0.3EZ | Component family was inferred, but package size was not. |
 | R1000 | 2.2k | AXIAL-0.3EZ | Component family was inferred, but package size was not. |
+| RV1 | 10k | ALPS_POT_KIT | PCB pad count or mounting type conflicts with the inferred part. |
+| RV2 | 10k | ALPS_POT_KIT | PCB pad count or mounting type conflicts with the inferred part. |
 | S1 | SPDT | SWITCH-SPDT_KIT | No supported OOMP component family could be inferred. |
 | S3 | Play Button | TACTILE-PTH-LED-12MM-EZ | Component family was inferred, but package size was not. |
 | S5 | SPDT | SWITCH-SPDT_KIT | No supported OOMP component family could be inferred. |
@@ -191,7 +192,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75cf1d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_sparkpunk_sequencer_sparkpunk_sequencer_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [sequencer](../../navigation/board_pattern/audio/sequencer/README.md) / [example_0001](../board_pattern_audio_sequencer/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [sequencer](../../navigation/board_pattern/audio/sequencer/README.md) / [example_0001](../board_pattern_audio_sequencer/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="sparkpunk sequencer modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -206,7 +207,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Timer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75cf1d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [example_0002](../functional_block_clock_timer/example/example_0002/README.md) | IC1 7555 (unmatched) · R1 470 (unmatched) · [RV1 10k](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) · C2 10uf (unmatched) · C4 10uf (unmatched) |
+| [B1 · Timer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75cf1d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [example_0002](../functional_block_clock_timer/example/example_0002/README.md) | IC1 7555 (unmatched) · R1 470 (unmatched) · RV1 10k (unmatched) · C2 10uf (unmatched) · C4 10uf (unmatched) |
 
 <a name="circuit-2"></a>
 ### Flip flop · IC5 · CD4013B
@@ -306,7 +307,7 @@ The counter advances on clock pulses.
 | [B54 · Potentiometer · VR700](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75cf1d&block=B54)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0019](../functional_block_analog_potentiometer/example/example_0019/README.md) | VR700 10K (unmatched) |
 | [B55 · Potentiometer · VR800](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75cf1d&block=B55)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0020](../functional_block_analog_potentiometer/example/example_0020/README.md) | VR800 10K (unmatched) |
 | [B56 · Potentiometer · VR900](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75cf1d&block=B56)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0021](../functional_block_analog_potentiometer/example/example_0021/README.md) | VR900 10K (unmatched) |
-| [B57 · Potentiometer · RV2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75cf1d&block=B57)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0022](../functional_block_analog_potentiometer/example/example_0022/README.md) | [RV2 10k](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
+| [B57 · Potentiometer · RV2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75cf1d&block=B57)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0022](../functional_block_analog_potentiometer/example/example_0022/README.md) | RV2 10k (unmatched) |
 
 <a name="circuit-9"></a>
 ### Rail bias · 6 × 10k · 2 × 100k + 3 more

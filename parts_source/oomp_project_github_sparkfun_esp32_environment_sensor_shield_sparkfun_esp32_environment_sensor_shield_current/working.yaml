@@ -1,3 +1,127 @@
+connector_overrides:
+  B1:
+    include: true
+    pins:
+      '1':
+        description: Ground return
+        name: GND
+      '10':
+        description: To J4.10 via N$9
+        name: GPIO27
+      '11':
+        description: Board net SOIL_MOISTURE
+        name: GPIO26
+      '12':
+        description: Board net RAINFALL
+        name: GPIO25
+      '13':
+        description: Board net WIND_DIR
+        name: GPIO35
+      '14':
+        description: To J4.14 via N$11
+        name: GPIO34
+      '15':
+        description: To J4.15 via N$12
+        name: GPIO33
+      '16':
+        description: To J4.16 via N$13
+        name: GPIO32
+      '17':
+        description: To J4.17 via N$14
+        name: GPIO39
+      '18':
+        description: To J4.18 via N$15
+        name: GPIO38
+      '19':
+        description: To J4.19 via N$16
+        name: GPIO37
+      '2':
+        description: To J4.2 via N$6
+        name: VUSB
+      '20':
+        description: To J4.20 via N$17
+        name: GPIO36
+      '21':
+        description: Ground return
+        name: GND
+      '22':
+        description: Board net SDA
+        name: GPIO21
+      '23':
+        description: To J13.18 via N$28
+        name: TX
+      '24':
+        description: To J13.17 via N$27
+        name: RX
+      '25':
+        description: Board net SCL
+        name: GPIO22
+      '26':
+        description: To J13.15 via N$26
+        name: GPIO19
+      '27':
+        description: To J13.14 via N$25
+        name: GPIO23
+      '28':
+        description: To J13.13 via N$24
+        name: GPIO18
+      '29':
+        description: To J13.12 via N$23
+        name: GPIO5
+      '3':
+        description: To J4.3 via N$7
+        name: VBAT
+      '30':
+        description: Board net CCS811_!WAKE!
+        name: GPIO15
+      '31':
+        description: To J13.10 via N$21
+        name: GPIO2
+      '32':
+        description: To J13.9 via N$20
+        name: GPIO0
+      '33':
+        description: Board net CCS811_!RST!
+        name: GPIO4
+      '34':
+        description: Board net CCS811_!INT!
+        name: GPIO17
+      '35':
+        description: Board net LUX_INT
+        name: GPIO16
+      '36':
+        description: Board net 3.3V
+        name: 3V3
+      '37':
+        description: Ground return
+        name: GND
+      '38':
+        description: To J13.3 via N$19
+        name: VBAT
+      '39':
+        description: To J13.2 via N$18
+        name: VUSB
+      '4':
+        description: Ground return
+        name: GND
+      '40':
+        description: Ground return
+        name: GND
+      '5':
+        description: Board net 3.3V
+        name: 3V3
+      '6':
+        description: To J4.6 via N$8
+        name: RESET
+      '7':
+        description: Board net EXT_TEMPERATURE
+        name: GPIO13
+      '8':
+        description: To J4.8 via N$22
+        name: GPIO12
+      '9':
+        description: Board net WIND_SPEED
+        name: GPIO14
 distributors: []
 manufacturers: []
 name_proper: Project sparkfun/ESP32_Environment_Sensor_Shield sparkfun esp32 environment
@@ -55,128 +179,3 @@ taxonomy_4: sparkfun
 taxonomy_5: esp32_environment_sensor_shield
 taxonomy_6: sparkfun_esp32_environment_sensor_shield
 taxonomy_7: current
-connector_overrides:
-  B1:
-    include: true
-    pins:
-      '1':
-        name: GND
-        description: Ground return
-      '2':
-        name: VUSB
-        description: To J4.2 via N$6
-      '3':
-        name: VBAT
-        description: To J4.3 via N$7
-      '4':
-        name: GND
-        description: Ground return
-      '5':
-        name: 3V3
-        description: Board net 3.3V
-      '6':
-        name: RESET
-        description: To J4.6 via N$8
-      '7':
-        name: GPIO13
-        description: Board net EXT_TEMPERATURE
-      '8':
-        name: GPIO12
-        description: To J4.8 via N$22
-      '9':
-        name: GPIO14
-        description: Board net WIND_SPEED
-      '10':
-        name: GPIO27
-        description: To J4.10 via N$9
-      '11':
-        name: GPIO26
-        description: Board net SOIL_MOISTURE
-      '12':
-        name: GPIO25
-        description: Board net RAINFALL
-      '13':
-        name: GPIO35
-        description: Board net WIND_DIR
-      '14':
-        name: GPIO34
-        description: To J4.14 via N$11
-      '15':
-        name: GPIO33
-        description: To J4.15 via N$12
-      '16':
-        name: GPIO32
-        description: To J4.16 via N$13
-      '17':
-        name: GPIO39
-        description: To J4.17 via N$14
-      '18':
-        name: GPIO38
-        description: To J4.18 via N$15
-      '19':
-        name: GPIO37
-        description: To J4.19 via N$16
-      '20':
-        name: GPIO36
-        description: To J4.20 via N$17
-      '40':
-        name: GND
-        description: Ground return
-      '39':
-        name: VUSB
-        description: To J13.2 via N$18
-      '38':
-        name: VBAT
-        description: To J13.3 via N$19
-      '37':
-        name: GND
-        description: Ground return
-      '36':
-        name: 3V3
-        description: Board net 3.3V
-      '35':
-        name: GPIO16
-        description: Board net LUX_INT
-      '34':
-        name: GPIO17
-        description: Board net CCS811_!INT!
-      '33':
-        name: GPIO4
-        description: Board net CCS811_!RST!
-      '32':
-        name: GPIO0
-        description: To J13.9 via N$20
-      '31':
-        name: GPIO2
-        description: To J13.10 via N$21
-      '30':
-        name: GPIO15
-        description: Board net CCS811_!WAKE!
-      '29':
-        name: GPIO5
-        description: To J13.12 via N$23
-      '28':
-        name: GPIO18
-        description: To J13.13 via N$24
-      '27':
-        name: GPIO23
-        description: To J13.14 via N$25
-      '26':
-        name: GPIO19
-        description: To J13.15 via N$26
-      '25':
-        name: GPIO22
-        description: Board net SCL
-      '24':
-        name: RX
-        description: To J13.17 via N$27
-      '23':
-        name: TX
-        description: To J13.18 via N$28
-      '22':
-        name: GPIO21
-        description: Board net SDA
-      '21':
-        name: GND
-        description: Ground return
-

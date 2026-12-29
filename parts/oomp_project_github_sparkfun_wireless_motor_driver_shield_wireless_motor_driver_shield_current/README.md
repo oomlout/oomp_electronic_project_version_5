@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **55 of 75 eligible references (73.3%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 43 other references. The PCB contains 97 footprints. Assembly placement coverage is unavailable.
+OOMP matched **64 of 75 eligible references (85.3%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 43 other references. The PCB contains 97 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -29,19 +29,21 @@ OOMP matched **55 of 75 eligible references (73.3%)**. Those matches cover 12 di
 | D2, D8 | 2 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D3 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D4, D6 | 2 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| D9, D10 | 2 | [`electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f`](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | J3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP0, JP1, JP2, JP3, JP4, JP5, JP6, JP7, JP8, JP9, JP10, JP11, JP12, JP13, JP14, JP15, JP16, JP17, JP18, JP19, JP23, JP24 | 22 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP21, JP22 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| Q4, Q5, Q6 | 3 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | R1, R2, R3, R4, R6, R7, R8, R9, R10, R11, R12, R13, R14 | 13 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5 | 1 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R15, R16, R17, R18 | 4 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| S1, S2, S3 | 3 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | awaiting render |
+| U3 | 1 | [`electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el`](https://oom.lt/electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D9 | B340A | SMA-DIODE | Component family was inferred, but package size was not. |
-| D10 | B340A | SMA-DIODE | Component family was inferred, but package size was not. |
 | F2 | PTCSMD | PTC-1206 | No supported OOMP component family could be inferred. |
 | F3 | PTCSMD | PTC-1206 | No supported OOMP component family could be inferred. |
 | F4 | PTCSMD | PTC-1206 | No supported OOMP component family could be inferred. |
@@ -50,16 +52,9 @@ OOMP matched **55 of 75 eligible references (73.3%)**. Those matches cover 12 di
 | Q1 | MOSFET-NCHANNELBSS138 | SOT23-3 | Component family was inferred, but package size was not. |
 | Q2 | MOSFET-NCHANNELBSS138 | SOT23-3 | Component family was inferred, but package size was not. |
 | Q3 | MMBT2222A | SOT23-3 | Component family was inferred, but package size was not. |
-| Q4 | DMG2307L | SOT23-3 | Component family was inferred, but package size was not. |
-| Q5 | DMG2307L | SOT23-3 | Component family was inferred, but package size was not. |
-| Q6 | DMG2307L | SOT23-3 | Component family was inferred, but package size was not. |
-| S1 | SWITCH-DPDTAYZ0202 | AYZ0202 | No supported OOMP component family could be inferred. |
-| S2 | DPDT | AYZ0202 | No supported OOMP component family could be inferred. |
-| S3 | SWITCH-DPDTAYZ0202 | AYZ0202 | No supported OOMP component family could be inferred. |
 | S4 | RESET | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
 | U1 | XBEE-1XBEE-1_LOCK | XBEE-1_LOCK | No supported OOMP component family could be inferred. |
 | U2 | ARDUINO | UNO_R3_SHIELD_NOLABELS_LOCK | No supported OOMP component family could be inferred. |
-| U3 | TB6612FNG | SSOP24 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -75,7 +70,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [motor_shield](../../navigation/board_pattern/driver/motor_shield/README.md) / [example_0002](../board_pattern_driver_motor_shield/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [motor](../../navigation/board_pattern/drive/motor/README.md) / [example_0005](../board_pattern_drive_motor/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Wireless Motor Driver Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -107,7 +102,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Motor · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [tb6612](../../navigation/functional_block/drive/motor/tb6612/README.md) / [example_0011](../functional_block_drive_motor_tb6612/example/example_0011/README.md) | U3 TB6612FNG (unmatched) |
+| [B9 · Motor · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [tb6612](../../navigation/functional_block/drive/motor/tb6612/README.md) / [example_0011](../functional_block_drive_motor_tb6612/example/example_0011/README.md) | [U3 TB6612FNG](https://oom.lt/electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el) |
 
 <a name="circuit-3"></a>
 ### Capacitor · 2 × 0.1uF · 2 × 10uF
@@ -124,8 +119,8 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B14 · Diode · D10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0369](../functional_block_analog_diode/example/example_0369/README.md) | D10 B340A (unmatched) |
-| [B15 · Diode · D9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0370](../functional_block_analog_diode/example/example_0370/README.md) | D9 B340A (unmatched) |
+| [B14 · Diode · D10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0369](../functional_block_analog_diode/example/example_0369/README.md) | [D10 B340A](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) |
+| [B15 · Diode · D9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0370](../functional_block_analog_diode/example/example_0370/README.md) | [D9 B340A](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) |
 
 <a name="circuit-5"></a>
 ### Rail bias · 2 × 10k
@@ -153,9 +148,9 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B25 · Transistor · Q4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0176](../functional_block_analog_transistor/example/example_0176/README.md) | Q4 DMG2307L (unmatched) |
-| [B26 · Transistor · Q5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0177](../functional_block_analog_transistor/example/example_0177/README.md) | Q5 DMG2307L (unmatched) |
-| [B27 · Transistor · Q6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0178](../functional_block_analog_transistor/example/example_0178/README.md) | Q6 DMG2307L (unmatched) |
+| [B25 · Transistor · Q4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0176](../functional_block_analog_transistor/example/example_0176/README.md) | [Q4 DMG2307L](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) |
+| [B26 · Transistor · Q5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0177](../functional_block_analog_transistor/example/example_0177/README.md) | [Q5 DMG2307L](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) |
+| [B27 · Transistor · Q6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0178](../functional_block_analog_transistor/example/example_0178/README.md) | [Q6 DMG2307L](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) |
 | [B28 · Transistor · Q3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0179](../functional_block_analog_transistor/example/example_0179/README.md) | Q3 MMBT2222A (unmatched) |
 | [B29 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B29)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0180](../functional_block_analog_transistor/example/example_0180/README.md) | Q1 MOSFET-NCHANNELBSS138 (unmatched) |
 | [B30 · Transistor · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0181](../functional_block_analog_transistor/example/example_0181/README.md) | Q2 MOSFET-NCHANNELBSS138 (unmatched) |
@@ -253,9 +248,9 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B61 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B61)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0481](../functional_block_input_switch/example/example_0481/README.md) | S2 DPDT (unmatched) |
-| [B62 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B62)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0482](../functional_block_input_switch/example/example_0482/README.md) | S1 SWITCH-DPDTAYZ0202 (unmatched) |
-| [B63 · Switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B63)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0483](../functional_block_input_switch/example/example_0483/README.md) | S3 SWITCH-DPDTAYZ0202 (unmatched) |
+| [B61 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B61)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0481](../functional_block_input_switch/example/example_0481/README.md) | [S2 DPDT](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
+| [B62 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B62)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0482](../functional_block_input_switch/example/example_0482/README.md) | [S1 SWITCH-DPDTAYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
+| [B63 · Switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2315f0&block=B63)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0483](../functional_block_input_switch/example/example_0483/README.md) | [S3 SWITCH-DPDTAYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 
 <a name="circuit-18"></a>
 ### Reset · S4 · RESET

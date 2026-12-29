@@ -4,6 +4,27 @@ from unittest.mock import Mock
 import pytest
 
 import action_run_normalized_eagle as runner
+from boards.build.matches.reset.working import request
+
+
+def test_pending_match_consumed_only_after_success(tmp_path, monkeypatch):
+    board = tmp_path / "parts/oomp_project_example"
+    report = board / "oomp_normalized/oomp/matches.json"
+    runner.save_json(report, {"old": True})
+    assert request(board)
+    assert not request(board)
+    pending = board / "data_not_in_git" / runner.MATCH_PENDING
+    assert not runner.match_is_current(board, None)
+    action = Mock(side_effect=RuntimeError("interrupted"))
+    monkeypatch.setattr(runner, "build_action", action)
+    with pytest.raises(RuntimeError, match="interrupted"):
+        runner.run_action(board, "match")
+    assert pending.exists() and runner.load_json(report) == {"old": True}
+    action.side_effect = None
+    runner.run_action(board, "readme")
+    assert pending.exists()
+    runner.run_action(board, "match")
+    assert not pending.exists()
 
 
 def test_match_resume_clear_and_rebuild(tmp_path, monkeypatch):

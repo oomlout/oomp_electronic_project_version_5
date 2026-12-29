@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "6bec80697e514f85bcc172b590240205c1e827a2015b528082d05b331e14c73f",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "473545b5102ebca9edd87aa824ba9ee6860a7775fc9f572e655298457be8bbc2",
   "pcb_sha256": "b10b0abadfb8fc2bcb30243d1ca412fcd1d0ff0c0e5c26b3b21399aa1e20effa",
   "references": {
     "#FRAME1": {
@@ -399,7 +399,7 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "electronic_diode_schottky_sod_323",
+      "proposed_oomp_id": "electronic_diode_switching_sod_323_vishay_bas16ws_e3_08",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -407,45 +407,32 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "missing net corroboration"
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.4937,
+          "oomp_id": "electronic_diode_switching_sod_323_vishay_bas16ws_e3_08",
+          "score": 0.9,
           "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.4442,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.4442,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4238,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4152,
-          "reasons": [
-            "same component family"
+            "missing net corroboration"
           ]
         }
-      ]
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "b78ddd3e1d55",
+        "wiring": "1cab4138542b",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.05,
+          "y_mm": 0,
+          "w_percent": 21.25,
+          "h_percent": 38.33333333
+        },
+        "contacts": "missing net corroboration",
+        "order_confirmed": false,
+        "reason": "missing net corroboration"
+      }
     },
     "JP1": {
       "status": "matched",
@@ -583,38 +570,43 @@
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_inductor_0603_33_nano_henry",
-          "score": 0.3816,
+          "oomp_id": "electronic_inductor_0402_3_3_nano_henry",
+          "score": 0.4538,
           "reasons": [
-            "same component family"
+            "same component family",
+            "same package size"
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
-          "score": 0.3372,
+          "oomp_id": "electronic_inductor_0402_68_nano_henry",
+          "score": 0.4399,
           "reasons": [
-            "same component family"
+            "same component family",
+            "same package size"
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
-          "score": 0.3372,
+          "oomp_id": "electronic_inductor_0402_3_9_nano_henry",
+          "score": 0.4364,
           "reasons": [
-            "same component family"
+            "same component family",
+            "same package size"
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0805_1_micro_henry",
-          "score": 0.3355,
+          "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+          "score": 0.4356,
           "reasons": [
-            "same component family"
+            "same component family",
+            "same package size"
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0603_10_micro_henry",
-          "score": 0.3318,
+          "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+          "score": 0.4273,
           "reasons": [
-            "same component family"
+            "same component family",
+            "same package size"
           ]
         }
       ]

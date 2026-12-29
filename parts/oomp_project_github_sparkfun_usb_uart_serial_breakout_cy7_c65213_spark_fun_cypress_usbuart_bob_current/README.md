@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 23 eligible references (69.6%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 41 other references. The PCB contains 31 footprints. Assembly placement coverage is unavailable.
+OOMP matched **17 of 23 eligible references (73.9%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 41 other references. The PCB contains 31 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -32,6 +32,7 @@ OOMP matched **16 of 23 eligible references (69.6%)**. Those matches cover 11 di
 | D2 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | J2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | J4, J5 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_12_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R1 | 1 | [`electronic_resistor_0603_0_27_ohm`](https://oom.lt/electronic_resistor_0603_0_27_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R4 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
@@ -39,12 +40,11 @@ OOMP matched **16 of 23 eligible references (69.6%)**. Those matches cover 11 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D3 | PMEG4005EJ | SOD-323 | Component family was inferred, but package size was not. |
+| D3 | PMEG4005EJ | SOD-323 | different land dimensions |
 | D4 | 5.6V | SOD-323 | Component family was inferred, but package size was not. |
-| D5 | PMEG4005EJ | SOD-323 | Component family was inferred, but package size was not. |
+| D5 | PMEG4005EJ | SOD-323 | different land dimensions |
 | J1 | MICROB | USB-B-MICRO-SMD_V03 | Component family was inferred, but package size was not. |
 | J3 | FTDI_BASICPTH | FTDI_BASIC | No supported OOMP component family could be inferred. |
-| R1 | 0.27 | 0603-RES | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | CY7C65213 | SSOP28DB | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -61,7 +61,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c0bf4b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_usb_uart_serial_breakout_cy7_c65213_spark_fun_cypress_usbuart_bob_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [usb_uart](../../navigation/board_pattern/usb_uart/README.md) / [example_0006](../board_pattern_usb_uart/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_uart](../../navigation/board_pattern/interface/usb_uart/README.md) / [example_0020](../board_pattern_interface_usb_uart/example/example_0020/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Cypress USBUART BOB modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -77,7 +77,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Clamp · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c0bf4b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [clamp](../../navigation/functional_block/protection/clamp/README.md) / [example_0005](../functional_block_protection_clamp/example/example_0005/README.md) | D3 PMEG4005EJ (unmatched) · D5 PMEG4005EJ (unmatched) · [C7 10pF](https://oom.lt/electronic_capacitor_0603_10_pico_farad) · [C8 10pF](https://oom.lt/electronic_capacitor_0603_10_pico_farad) |
+| [B1 · Clamp · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c0bf4b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [clamp](../../navigation/functional_block/protection/clamp/README.md) / [example_0005](../functional_block_protection_clamp/example/example_0005/README.md) | [D3 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) · [D5 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) · [C7 10pF](https://oom.lt/electronic_capacitor_0603_10_pico_farad) · [C8 10pF](https://oom.lt/electronic_capacitor_0603_10_pico_farad) |
 
 <a name="circuit-2"></a>
 ### Activity · GREEN · RED
@@ -117,7 +117,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c0bf4b&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1808](../functional_block_analog_rail_bias/example/example_1808/README.md) | R1 0.27 (unmatched) |
+| [B9 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c0bf4b&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1808](../functional_block_analog_rail_bias/example/example_1808/README.md) | [R1 0.27](https://oom.lt/electronic_resistor_0603_0_27_ohm) |
 
 <a name="circuit-7"></a>
 ### Usb uart · U1 · CY7C65213

@@ -1,3 +1,91 @@
+connector_overrides:
+  MS1:
+    include: true
+    pins:
+      '1':
+        description: Unused by this display
+        name: '!RESET'
+      '10':
+        description: Unused by this display
+        name: A5
+      '11':
+        description: Unused by this display
+        name: SCK
+      '12':
+        description: Unused by this display
+        name: MOSI
+      '13':
+        description: Unused by this display
+        name: MISO
+      '14':
+        description: Unused by this display
+        name: RX
+      '15':
+        description: Unused by this display
+        name: TX
+      '16':
+        description: Unused by this display
+        name: NC
+      '17':
+        description: I2C data for the display driver
+        name: SDA
+      '18':
+        description: I2C clock for the display driver
+        name: SCL
+      '19':
+        description: Unused by this display
+        name: D5
+      '2':
+        description: Display supply on VDD
+        name: 3V
+      '20':
+        description: Unused by this display
+        name: D6
+      '21':
+        description: Unused by this display
+        name: D9
+      '22':
+        description: Unused by this display
+        name: D10
+      '23':
+        description: Unused by this display
+        name: D11
+      '24':
+        description: Unused by this display
+        name: D12
+      '25':
+        description: Unused by this display
+        name: D13
+      '26':
+        description: Unused by this display
+        name: USB
+      '27':
+        description: Unused by this display
+        name: EN
+      '28':
+        description: Unused by this display
+        name: VBAT
+      '3':
+        description: Unused by this display
+        name: AREF
+      '4':
+        description: Display ground return
+        name: GND
+      '5':
+        description: Unused by this display
+        name: A0
+      '6':
+        description: Unused by this display
+        name: A1
+      '7':
+        description: Unused by this display
+        name: A2
+      '8':
+        description: Unused by this display
+        name: A3
+      '9':
+        description: Unused by this display
+        name: A4
 distributors: []
 manufacturers: []
 name_proper: Project adafruit/Adafruit-LED-Backpack-FeatherWing-PCB 16x8 mono LED
@@ -30,8 +118,9 @@ project_github_user: adafruit
 project_match_blocked: {}
 project_match_overrides: {}
 project_review_notes:
-- MS1 is the only Feather header on this revision. The vendor device maps 28 numbered pads. Pins 2, 4, 17 and 18
-  carry VDD, GND, SDA and SCL. P$1 and P$2 are separate mounting holes.
+- MS1 is the only Feather header on this revision. The vendor device maps 28 numbered
+  pads. Pins 2, 4, 17 and 18 carry VDD, GND, SDA and SCL. P$1 and P$2 are separate
+  mounting holes.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -51,92 +140,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_led_backpack_feather_wing_pcb
 taxonomy_6: 16x8_mono_led_feather_wing
 taxonomy_7: current
-connector_overrides:
-  MS1:
-    include: true
-    pins:
-      '1':
-        name: '!RESET'
-        description: Unused by this display
-      '2':
-        name: 3V
-        description: Display supply on VDD
-      '3':
-        name: AREF
-        description: Unused by this display
-      '4':
-        name: GND
-        description: Display ground return
-      '5':
-        name: A0
-        description: Unused by this display
-      '6':
-        name: A1
-        description: Unused by this display
-      '7':
-        name: A2
-        description: Unused by this display
-      '8':
-        name: A3
-        description: Unused by this display
-      '9':
-        name: A4
-        description: Unused by this display
-      '10':
-        name: A5
-        description: Unused by this display
-      '11':
-        name: SCK
-        description: Unused by this display
-      '12':
-        name: MOSI
-        description: Unused by this display
-      '13':
-        name: MISO
-        description: Unused by this display
-      '14':
-        name: RX
-        description: Unused by this display
-      '15':
-        name: TX
-        description: Unused by this display
-      '16':
-        name: NC
-        description: Unused by this display
-      '17':
-        name: SDA
-        description: I2C data for the display driver
-      '18':
-        name: SCL
-        description: I2C clock for the display driver
-      '19':
-        name: D5
-        description: Unused by this display
-      '20':
-        name: D6
-        description: Unused by this display
-      '21':
-        name: D9
-        description: Unused by this display
-      '22':
-        name: D10
-        description: Unused by this display
-      '23':
-        name: D11
-        description: Unused by this display
-      '24':
-        name: D12
-        description: Unused by this display
-      '25':
-        name: D13
-        description: Unused by this display
-      '26':
-        name: USB
-        description: Unused by this display
-      '27':
-        name: EN
-        description: Unused by this display
-      '28':
-        name: VBAT
-        description: Unused by this display
-

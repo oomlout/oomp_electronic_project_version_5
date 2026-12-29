@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **62 of 93 eligible references (66.7%)**. Those matches cover 23 distinct catalogue entries. The matcher excluded 278 other references. The PCB contains 249 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **63 of 93 eligible references (67.7%)**. Those matches cover 24 distinct catalogue entries. The matcher excluded 278 other references. The PCB contains 249 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -45,6 +45,7 @@ OOMP matched **62 of 93 eligible references (66.7%)**. Those matches cover 23 di
 | R8, R11, R12, R15, R16, R24, R29, R30 | 8 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R19, R20 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R22, R23 | 2 | [`electronic_resistor_0603_47_ohm`](https://oom.lt/electronic_resistor_0603_47_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_power_management_adjustable_buck_converter_tsot_23_5_diodes_incorporated_ap3429akttr_g1`](https://oom.lt/electronic_ic_power_management_adjustable_buck_converter_tsot_23_5_diodes_incorporated_ap3429akttr_g1) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U8 | 1 | [`electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c`](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -75,7 +76,6 @@ OOMP matched **62 of 93 eligible references (66.7%)**. Those matches cover 23 di
 | Q11 | 20V/0.2A/8MHz/1.2Ω/1Vth | SOT-416FL | Component family was inferred, but package size was not. |
 | RESET0 | MOMENTARY-SWITCH-SPST-SMD-4.6X2.8MM | TACTILE_SWITCH_SMD_4.6X2.8MM | PCB pad count or mounting type conflicts with the inferred part. |
 | U1 | ESP-WROOM-3232D | ESP-WROOM-32D | No supported OOMP component family could be inferred. |
-| U2 | AP3429A | SOT23-5 | No supported OOMP component family could be inferred. |
 | U3 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U5 | BME680 | LGA3.0X3.0 | No supported OOMP component family could be inferred. |
 | U6 | 9DoF IMU | QFN24-3X3-ICM-20948 | No supported OOMP component family could be inferred. |
@@ -97,7 +97,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=02bc7c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_watershed_monitor_spark_fun_watershed_monitor_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [environment](../../navigation/board_pattern/data_logger/environment/README.md) / [example_0001](../board_pattern_data_logger_environment/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [environment](../../navigation/board_pattern/data_logger/environment/README.md) / [example_0001](../board_pattern_data_logger_environment/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Watershed Monitor modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -430,7 +430,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B89 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=02bc7c&block=B89)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [example_0003](../functional_block_power_supply_switching_converter/example/example_0003/README.md) | U2 AP3429A (unmatched) |
+| [B89 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=02bc7c&block=B89)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [example_0003](../functional_block_power_supply_switching_converter/example/example_0003/README.md) | [U2 AP3429A](https://oom.lt/electronic_ic_power_management_adjustable_buck_converter_tsot_23_5_diodes_incorporated_ap3429akttr_g1) |
 
 <a name="circuit-36"></a>
 ### Test contacts · TP1 · TEST-POINT3X4

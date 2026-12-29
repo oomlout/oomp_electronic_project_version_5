@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **36 of 48 eligible references (75.0%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 52 footprints. Assembly placement coverage is unavailable.
+OOMP matched **37 of 46 eligible references (80.4%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 52 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -30,6 +30,7 @@ OOMP matched **36 of 48 eligible references (75.0%)**. Those matches cover 15 di
 | C12 | 1 | [`electronic_capacitor_0603_68_pico_farad`](https://oom.lt/electronic_capacitor_0603_68_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R6, R12, R17, R18, R19, R21 | 7 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2, R13, R16 | 3 | [`electronic_resistor_0603_75000_ohm`](https://oom.lt/electronic_resistor_0603_75000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R3 | 1 | [`electronic_resistor_0603_4300_ohm`](https://oom.lt/electronic_resistor_0603_4300_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4, R9 | 2 | [`electronic_resistor_0603_120000_ohm`](https://oom.lt/electronic_resistor_0603_120000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5 | 1 | [`electronic_resistor_0603_3900_ohm`](https://oom.lt/electronic_resistor_0603_3900_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R7 | 1 | [`electronic_resistor_0603_3300000_ohm`](https://oom.lt/electronic_resistor_0603_3300000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -43,13 +44,10 @@ OOMP matched **36 of 48 eligible references (75.0%)**. Those matches cover 15 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| ADDR_RST0 | TEST_POINT35MIL | 1P-35MIL | No supported OOMP component family could be inferred. |
 | J1 | HEADER-4P-60/35MIL | 4P-65_35MIL | Component family was inferred, but package size was not. |
 | J2 | BM04B-SRSS-TB | JST-SH-4P-90 | No supported OOMP component family could be inferred. |
 | J3 | BM04B-SRSS-TB | JST-SH-4P-90 | No supported OOMP component family could be inferred. |
-| J5 | HEADER-4P-TEST_3.08_4P | TEST_3.08_4P | Component family was inferred, but package size was not. |
 | Q1 | 847 | SOT23 | Component family was inferred, but package size was not. |
-| R3 | 4.3K ±1% | 0603 | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | LMV324 | SO014 | No supported OOMP component family could be inferred. |
 | U2 | STM8L051 | TSSOP20 | No supported OOMP component family could be inferred. |
 | U3 | TCT40-16T | TCT40-16T_R | No supported OOMP component family could be inferred. |
@@ -70,7 +68,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_zio_qwiic_ultrasonic_distance_sensor_zio_ultrasonic_distance_sensor_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0029](../board_pattern_sensor_breakout_i2c/example/example_0029/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [ultrasonic](../../navigation/board_pattern/sensor/ultrasonic/README.md) / [example_0002](../board_pattern_sensor_ultrasonic/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Zio Ultrasonic Distance Sensor modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -114,7 +112,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Amplifier · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [lmv324](../../navigation/functional_block/analog/amplifier/lmv324/README.md) / [example_0001](../functional_block_analog_amplifier_lmv324/example/example_0001/README.md) | U1 LMV324 (unmatched) · [C2 1uF ±1% 50V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R16 75K ±1%](https://oom.lt/electronic_resistor_0603_75000_ohm) · [R15 6.8K ±1%](https://oom.lt/electronic_resistor_0603_6800_ohm) · [C11 1nF ±10% 50V](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [R14 220R ±1%](https://oom.lt/electronic_resistor_0603_220_ohm) · [C13 1nF ±10% 50V](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [C12 68pF ±10% 50V](https://oom.lt/electronic_capacitor_0603_68_pico_farad) · [R13 75K ±1%](https://oom.lt/electronic_resistor_0603_75000_ohm) · [R1 10K ±1%](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 10nF ±10% 50V](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [R2 75K ±1%](https://oom.lt/electronic_resistor_0603_75000_ohm) · R3 4.3K ±1% (unmatched) · [R4 120K ±1%](https://oom.lt/electronic_resistor_0603_120000_ohm) |
+| [B5 · Amplifier · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15a576&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [lmv324](../../navigation/functional_block/analog/amplifier/lmv324/README.md) / [example_0001](../functional_block_analog_amplifier_lmv324/example/example_0001/README.md) | U1 LMV324 (unmatched) · [C2 1uF ±1% 50V](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R16 75K ±1%](https://oom.lt/electronic_resistor_0603_75000_ohm) · [R15 6.8K ±1%](https://oom.lt/electronic_resistor_0603_6800_ohm) · [C11 1nF ±10% 50V](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [R14 220R ±1%](https://oom.lt/electronic_resistor_0603_220_ohm) · [C13 1nF ±10% 50V](https://oom.lt/electronic_capacitor_0603_1_nano_farad) · [C12 68pF ±10% 50V](https://oom.lt/electronic_capacitor_0603_68_pico_farad) · [R13 75K ±1%](https://oom.lt/electronic_resistor_0603_75000_ohm) · [R1 10K ±1%](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C1 10nF ±10% 50V](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [R2 75K ±1%](https://oom.lt/electronic_resistor_0603_75000_ohm) · [R3 4.3K ±1%](https://oom.lt/electronic_resistor_0603_4300_ohm) · [R4 120K ±1%](https://oom.lt/electronic_resistor_0603_120000_ohm) |
 
 <a name="circuit-6"></a>
 ### Reference filter · R12 · 10K ±1%

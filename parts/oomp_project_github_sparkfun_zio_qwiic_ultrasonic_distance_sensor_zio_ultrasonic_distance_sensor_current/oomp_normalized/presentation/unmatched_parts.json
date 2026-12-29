@@ -1,35 +1,6 @@
 {
-  "count": 12,
+  "count": 9,
   "components": [
-    {
-      "reference": "ADDR_RST0",
-      "fields": {
-        "reference": "ADDR_RST0",
-        "value": "TEST_POINT35MIL",
-        "footprint": "1P-35MIL",
-        "library_id": "working-eagle-import:TEST_POINT35MIL",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TEST_POINT35MIL",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/ADDR_RST0"
-    },
     {
       "reference": "J1",
       "fields": {
@@ -154,71 +125,6 @@
       "generated_directory": "components/J3"
     },
     {
-      "reference": "J5",
-      "fields": {
-        "reference": "J5",
-        "value": "HEADER-4P-TEST_3.08_4P",
-        "footprint": "TEST_3.08_4P",
-        "library_id": "working-eagle-import:HEADER-4P-TEST_3.08_4P",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "connector",
-          "package_size": null,
-          "value": "HEADER-4P-TEST_3.08_4P",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin",
-            "score": 0.2513,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_3_pin",
-            "score": 0.2371,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_3_pin",
-            "score": 0.2187,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_38_pin",
-            "score": 0.2156,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_3_pin",
-            "score": 0.213,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/J5"
-    },
-    {
       "reference": "Q1",
       "fields": {
         "reference": "Q1",
@@ -282,76 +188,6 @@
         ]
       },
       "generated_directory": "components/Q1"
-    },
-    {
-      "reference": "R3",
-      "fields": {
-        "reference": "R3",
-        "value": "4.3K ±1%",
-        "footprint": "0603",
-        "library_id": "working-eagle-import:R-0603",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_resistor_0603_4300_ohm",
-        "inferred": {
-          "kind": "resistor",
-          "package_size": "0603",
-          "value": "4.3K ±1%",
-          "mpn": null
-        },
-        "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
-            "score": 0.7051,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_3900_ohm",
-            "score": 0.7014,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_5100_ohm",
-            "score": 0.6792,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_3300_ohm",
-            "score": 0.6517,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_5600_ohm",
-            "score": 0.6507,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/R3"
     },
     {
       "reference": "U1",

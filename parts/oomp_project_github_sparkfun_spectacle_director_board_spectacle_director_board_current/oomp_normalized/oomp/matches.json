@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "dcbda01c59d5b4e90f4dccb260bdbf589a505d0f3a57cbdd2e5fdf38fd784696",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "f7e84051696ecf2cb1ca7e5ce9d634cb20a5470e52150b8b547e63d320e390c6",
   "pcb_sha256": "6dc390497027e1f7c5ff06bbcbb901d07ed813355ae22e99f1740eb895291462",
   "references": {
     "#GND1": {
@@ -1041,11 +1041,11 @@
       "candidates": []
     },
     "C7": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
       "inferred": {
         "kind": "capacitor",
         "package_size": "3216",
@@ -1053,55 +1053,10 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
-          "score": 0.9925,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_6_8_micro_farad_16_volt_avx_taja685k016rnej",
-          "score": 0.8743,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt",
-          "score": 0.7685,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt_avx_taja475k016rnej",
-          "score": 0.762,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_20_volt_avx_taja475k020rnej",
-          "score": 0.7606,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "C8": {
       "status": "matched",
@@ -1294,14 +1249,14 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
           "score": 0.1125,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
+          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.1125,
           "reasons": [
             "same component family"
@@ -1347,14 +1302,14 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
           "score": 0.1125,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
+          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.1125,
           "reasons": [
             "same component family"
@@ -1384,7 +1339,7 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "electronic_diode_schottky_sod_323",
+      "proposed_oomp_id": "electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -1392,52 +1347,39 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "different land dimensions"
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.5022,
+          "oomp_id": "electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115",
+          "score": 0.9,
           "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.455,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.455,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4455,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4368,
-          "reasons": [
-            "same component family"
+            "different land dimensions"
           ]
         }
-      ]
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "c2ae58e9e694",
+        "wiring": "0387059463ac",
+        "footprint": "different land dimensions",
+        "deviations": {
+          "x_mm": 0.05,
+          "y_mm": 0,
+          "w_percent": 26.0,
+          "h_percent": 66.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "different land dimensions"
+      }
     },
     "D5": {
       "status": "unmatched",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "electronic_diode_schottky_sod_323",
+      "proposed_oomp_id": "electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -1445,45 +1387,32 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "different land dimensions"
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.5022,
+          "oomp_id": "electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115",
+          "score": 0.9,
           "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.455,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.455,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4455,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4368,
-          "reasons": [
-            "same component family"
+            "different land dimensions"
           ]
         }
-      ]
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "c2ae58e9e694",
+        "wiring": "0387059463ac",
+        "footprint": "different land dimensions",
+        "deviations": {
+          "x_mm": 0.05,
+          "y_mm": 0,
+          "w_percent": 26.0,
+          "h_percent": 66.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "different land dimensions"
+      }
     },
     "D6": {
       "status": "matched",
@@ -1540,14 +1469,14 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
           "score": 0.1125,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
+          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.1125,
           "reasons": [
             "same component family"
@@ -1916,15 +1845,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-          "score": 0.1293,
+          "oomp_id": "electronic_transistor_sot_323_mosfet_n_channel_enhancement_mode_60_volt_310_milliamp_nexperia_2n7002pw_115",
+          "score": 0.1296,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_20_volt_1_2_amp_infineon_technologies_irlml2402trpbf",
-          "score": 0.1284,
+          "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
+          "score": 0.1293,
           "reasons": [
             "same component family"
           ]
@@ -1969,15 +1898,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-          "score": 0.1293,
+          "oomp_id": "electronic_transistor_sot_323_mosfet_n_channel_enhancement_mode_60_volt_310_milliamp_nexperia_2n7002pw_115",
+          "score": 0.1296,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_20_volt_1_2_amp_infineon_technologies_irlml2402trpbf",
-          "score": 0.1284,
+          "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
+          "score": 0.1293,
           "reasons": [
             "same component family"
           ]
@@ -2448,17 +2377,25 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_tqfp_48_microchip_atsamd21g18a_au",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "ATSAMD21G-A",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Verify memory size and revision"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_tqfp_48_microchip_atsamd21g18a_au",
+          "score": 0.9,
+          "reasons": [
+            "Verify memory size and revision"
+          ]
+        }
+      ]
     },
     "U3": {
       "status": "matched",
@@ -2482,17 +2419,40 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_ic_memory_serial_flash_32_megabit_soic_8_wide_winbond_w25q32fvssig",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "W25Q32FV",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "different contact centres"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_ic_memory_serial_flash_32_megabit_soic_8_wide_winbond_w25q32fvssig",
+          "score": 0.9,
+          "reasons": [
+            "different contact centres"
+          ]
+        }
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "9f19f84a6721",
+        "wiring": "d1397f0af123",
+        "footprint": "different contact centres",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.3363,
+          "w_percent": 6.21538462,
+          "h_percent": 4.72615385
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "different contact centres"
+      }
     },
     "U$1": {
       "status": "not_applicable",

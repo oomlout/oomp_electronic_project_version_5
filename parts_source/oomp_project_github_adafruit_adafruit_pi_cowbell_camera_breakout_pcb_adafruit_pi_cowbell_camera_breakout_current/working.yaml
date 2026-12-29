@@ -1,3 +1,127 @@
+connector_overrides:
+  CB1:
+    include: true
+    pins:
+      '1':
+        description: Host GPIO0, net VSYNC to X2.7
+        name: VSYNC
+      '10':
+        description: Host GPIO7, net DATA3 to X2.21
+        name: DATA3
+      '11':
+        description: Host GPIO8, net DATA4 to X2.22
+        name: DATA4
+      '12':
+        description: Host GPIO9, net DATA5 to X2.20
+        name: DATA5
+      '13':
+        description: Ground return
+        name: GND
+      '14':
+        description: Host GPIO10, net DATA6 to X2.18
+        name: DATA6
+      '15':
+        description: Host GPIO11, net DATA7 to X2.16
+        name: DATA7
+      '16':
+        description: Host GPIO12, net DATA8 to X2.14
+        name: DATA8
+      '17':
+        description: Host GPIO13, net DATA9 to X2.12
+        name: DATA9
+      '18':
+        description: Ground return
+        name: GND
+      '19':
+        description: Host GPIO14, net CAM_RST to C5.1
+        name: CAM_RST
+      '2':
+        description: Host GPIO1, net PWDN to R6.1
+        name: PWDN
+      '20':
+        description: GPIO15 to SJ1.2
+        name: GPIO15
+      '21':
+        description: Host GPIO16, net MISO to X1.7
+        name: MISO
+      '22':
+        description: Host GPIO17, net CARD_CS to R4.2
+        name: CARD_CS
+      '23':
+        description: Ground return
+        name: GND
+      '24':
+        description: Host GPIO18, net SCK to X1.5
+        name: SCK
+      '25':
+        description: Host GPIO19, net MOSI to X1.3
+        name: MOSI
+      '26':
+        description: No external pad on this net
+        name: GPIO20
+      '27':
+        description: No external pad on this net
+        name: GPIO21
+      '28':
+        description: Ground return
+        name: GND
+      '29':
+        description: Host GPIO22, net SHUTTER
+        name: SHUTTER
+      '3':
+        description: Ground return
+        name: GND
+      '30':
+        description: Host /RUN, net !RESET to SW2.A
+        name: '!RESET'
+      '31':
+        description: Host GPIO26/AD0, net AD0
+        name: AD0
+      '32':
+        description: No external pad on this net
+        name: GPIO27/AD1
+      '33':
+        description: Ground return
+        name: GND
+      '34':
+        description: No external pad on this net
+        name: GPIO28/AD2
+      '35':
+        description: No external pad on this net
+        name: ADC_VREF
+      '36':
+        description: 3.3 V supply
+        name: 3.3V
+      '37':
+        description: No external pad on this net
+        name: 3.3V_EN
+      '38':
+        description: Ground return
+        name: GND
+      '39':
+        description: No external pad on this net
+        name: VSYS
+      '4':
+        description: Host GPIO2, net HSYNC to X2.9
+        name: HSYNC
+      '40':
+        description: No external pad on this net
+        name: VBUS
+      '5':
+        description: Host GPIO3, net PCLK to C7.1
+        name: PCLK
+      '6':
+        description: Host GPIO4, net SDA to CONN1.3
+        name: SDA
+      '7':
+        description: Host GPIO5, net SCL to CONN1.4
+        name: SCL
+      '8':
+        description: Ground return
+        name: GND
+      '9':
+        description: Host GPIO6, net DATA2 to X2.19
+        name: DATA2
 distributors: []
 manufacturers: []
 name_proper: Project adafruit/Adafruit-PiCowbell-Camera-Breakout-PCB Adafruit Pi Cowbell
@@ -30,7 +154,8 @@ project_github_user: adafruit
 project_match_blocked: {}
 project_match_overrides: {}
 project_review_notes:
-- CB1 uses the PICOWBELL_THM footprint. The Eagle board and schematic agree on 40 mapped lands.
+- CB1 uses the PICOWBELL_THM footprint. The Eagle board and schematic agree on 40
+  mapped lands.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -50,128 +175,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_pi_cowbell_camera_breakout_pcb
 taxonomy_6: adafruit_pi_cowbell_camera_breakout
 taxonomy_7: current
-connector_overrides:
-  CB1:
-    include: true
-    pins:
-      '1':
-        name: VSYNC
-        description: Host GPIO0, net VSYNC to X2.7
-      '2':
-        name: PWDN
-        description: Host GPIO1, net PWDN to R6.1
-      '3':
-        name: GND
-        description: Ground return
-      '4':
-        name: HSYNC
-        description: Host GPIO2, net HSYNC to X2.9
-      '5':
-        name: PCLK
-        description: Host GPIO3, net PCLK to C7.1
-      '6':
-        name: SDA
-        description: Host GPIO4, net SDA to CONN1.3
-      '7':
-        name: SCL
-        description: Host GPIO5, net SCL to CONN1.4
-      '8':
-        name: GND
-        description: Ground return
-      '9':
-        name: DATA2
-        description: Host GPIO6, net DATA2 to X2.19
-      '10':
-        name: DATA3
-        description: Host GPIO7, net DATA3 to X2.21
-      '11':
-        name: DATA4
-        description: Host GPIO8, net DATA4 to X2.22
-      '12':
-        name: DATA5
-        description: Host GPIO9, net DATA5 to X2.20
-      '13':
-        name: GND
-        description: Ground return
-      '14':
-        name: DATA6
-        description: Host GPIO10, net DATA6 to X2.18
-      '15':
-        name: DATA7
-        description: Host GPIO11, net DATA7 to X2.16
-      '16':
-        name: DATA8
-        description: Host GPIO12, net DATA8 to X2.14
-      '17':
-        name: DATA9
-        description: Host GPIO13, net DATA9 to X2.12
-      '18':
-        name: GND
-        description: Ground return
-      '19':
-        name: CAM_RST
-        description: Host GPIO14, net CAM_RST to C5.1
-      '20':
-        name: GPIO15
-        description: GPIO15 to SJ1.2
-      '21':
-        name: MISO
-        description: Host GPIO16, net MISO to X1.7
-      '22':
-        name: CARD_CS
-        description: Host GPIO17, net CARD_CS to R4.2
-      '23':
-        name: GND
-        description: Ground return
-      '24':
-        name: SCK
-        description: Host GPIO18, net SCK to X1.5
-      '25':
-        name: MOSI
-        description: Host GPIO19, net MOSI to X1.3
-      '26':
-        name: GPIO20
-        description: No external pad on this net
-      '27':
-        name: GPIO21
-        description: No external pad on this net
-      '28':
-        name: GND
-        description: Ground return
-      '29':
-        name: SHUTTER
-        description: Host GPIO22, net SHUTTER
-      '30':
-        name: '!RESET'
-        description: Host /RUN, net !RESET to SW2.A
-      '31':
-        name: AD0
-        description: Host GPIO26/AD0, net AD0
-      '32':
-        name: GPIO27/AD1
-        description: No external pad on this net
-      '33':
-        name: GND
-        description: Ground return
-      '34':
-        name: GPIO28/AD2
-        description: No external pad on this net
-      '35':
-        name: ADC_VREF
-        description: No external pad on this net
-      '36':
-        name: 3.3V
-        description: 3.3 V supply
-      '37':
-        name: 3.3V_EN
-        description: No external pad on this net
-      '38':
-        name: GND
-        description: Ground return
-      '39':
-        name: VSYS
-        description: No external pad on this net
-      '40':
-        name: VBUS
-        description: No external pad on this net
-

@@ -293,3 +293,83 @@ def test_adopt_existing_render_without_launching_tools(tmp_path, monkeypatch):
     timestamps = [path.stat().st_mtime_ns for path in outputs]
     assert runner.run_action(board, 'render') == 'current'
     assert timestamps == [path.stat().st_mtime_ns for path in outputs]
+
+
+def test_match_publication_queues_only_changed_placements_and_survives_retry(tmp_path, monkeypatch):
+    queue = runner.render_queue
+    board = tmp_path/'parts/oomp_project_test'
+    pcb, _ = matched_board(board)
+    norm = board/'oomp_normalized'
+    scratch = board/'data_not_in_git'
+    report = norm/'oomp/matches.json'
+    ledger = queue.ledger(board)
+    runner.save_json(ledger, {group: runner.inventory(norm/group) for group in ('oomp', 'presentation')})
+    monkeypatch.setattr(runner, 'ensure_components', lambda: tmp_path/'parts')
+    monkeypatch.setattr(runner, 'blender_executable', lambda: 'blender')
+    monkeypatch.setattr(runner, 'COMPONENT_INDEX', pcb)
+    monkeypatch.setattr(runner, 'prepare_workbook', lambda b, run, src: run/'workbook')
+    calls = []
+    match = {'status': 'matched', 'accepted': True, 'oomp_id': 'part_a', 'reasons': ['reviewed']}
+
+    def stages(work, run, models, mode):
+        assert mode == 'match'
+        data = work/'data'
+        generated = data/'generated_data'
+        runner.save_json(generated/'project.json', {
+            'components': [{'reference': 'U1', 'pcb': {'uuid': '1'}, 'oomp': match}],
+            'summary': {'non_physical_symbol_count': 0, 'pcb_footprint_count': 1}})
+        runner.save_json(generated/'unmatched_parts.json', {'components': []})
+        (data/'kicad_file.kicad_pcb').write_bytes(pcb.read_bytes())
+
+    def export(work, models, cache):
+        calls.append('assembly')
+        cache.mkdir()
+        (cache/'assembly.glb').write_bytes(b'assembly')
+        runner.save_json(work/'data/blender/coverage.json', {'placements': [], 'counts': {'placed': 0}})
+
+    def blender(command, timeout):
+        if '--save-scene' in command:
+            calls.append('setup')
+            Path(command[-2]).write_bytes(b'scene')
+        else:
+            calls.append('render')
+            if calls.count('render') == 1:
+                raise RuntimeError('interrupted')
+            Image.new('RGB', (2, 2)).save(command[command.index('-o') + 1] + '0001.png')
+
+    monkeypatch.setattr(runner, 'run_stages', stages)
+    monkeypatch.setattr(assembly, 'export_assembly', export)
+    monkeypatch.setattr(assembly, 'run_checked', blender)
+    runner.run_action(board, 'match', force=True)
+    assert queue.partition([board]) == ([board], [])
+    runner.run_action(board, 'match', force=True)
+    assert not calls
+    assert queue.partition([board])[0] == [board]
+    readme = board/'README.md'
+    manual = '<!-- square:start -->\nKeep this diagram\n<!-- square:end -->\nAuthored note'
+    readme.write_text(runner.board_readme(norm/'original', norm, None) + manual, encoding='utf8')
+    pcb.write_text('changed')
+    assert runner.run_action(board, 'render') == 'skipped'
+    assert queue.partition([board])[0] == [board]
+    pcb.write_text('PCB')
+    with pytest.raises(RuntimeError, match='interrupted'):
+        runner.run_action(board, 'render')
+    assert queue.partition([board])[0] == [board]
+    runner.run_action(board, 'render')
+    assert calls == ['assembly', 'setup', 'render', 'render']
+    assert queue.partition([board]) == ([], [board])
+    page = readme.read_text(encoding='utf8')
+    assert manual in page and page.count('images/pcb_studio.png') == 1
+    match['reasons'] = ['new explanation']
+    runner.run_action(board, 'match', force=True)
+    assert not queue.partition([board])[0]
+    match['oomp_id'] = 'part_b'
+    runner.run_action(board, 'match', force=True)
+    assert queue.partition([board])[0] == [board]
+    match['oomp_id'] = 'part_a'
+    runner.run_action(board, 'match', force=True)
+    assert not queue.partition([board])[0]
+    match.update(status='unmatched', accepted=False)
+    runner.run_action(board, 'match', force=True)
+    assert queue.partition([board])[0] == [board]
+    assert runner.load_json(report)['references']['U1']['accepted'] is False
