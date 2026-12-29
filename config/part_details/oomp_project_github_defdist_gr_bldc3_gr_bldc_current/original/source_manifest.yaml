@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/Defdist/GrBLDC3.git
+upstream_commit: 1f2628d7fab4dde6cf6e14ae623ad22c204c084e
+upstream_ref: 1f2628d7fab4dde6cf6e14ae623ad22c204c084e
+upstream_design: GrBLDC V3.3/PCB (KiCAD)/GrBLDC
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Defdist/GrBLDC3/1f2628d7fab4dde6cf6e14ae623ad22c204c084e/GrBLDC%20V3.3/PCB%20%28KiCAD%29/GrBLDC.kicad_pcb
+  sha256: 065413f41dad2dc233e9e323746bcc943b50daacea12430f7962d40f155d1d7a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Defdist/GrBLDC3/1f2628d7fab4dde6cf6e14ae623ad22c204c084e/GrBLDC%20V3.3/PCB%20%28KiCAD%29/GrBLDC.sch
+  sha256: a69d0fbaaba9cceaad0b7398a8d74486726bc05955180ffacae97228d3150363
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Defdist/GrBLDC3/1f2628d7fab4dde6cf6e14ae623ad22c204c084e/GrBLDC%20V3.3/PCB%20%28KiCAD%29/GrBLDC.pro
+  sha256: 903bb6c46057950fa107088113aa37150034a15254ef96e67f3280f813c9b540
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Defdist/GrBLDC3/1f2628d7fab4dde6cf6e14ae623ad22c204c084e/GrBLDC%20V3.3/PCB%20%28KiCAD%29/GrBLDC-cache.lib
+  sha256: d2a6ace247cd3b4c99eb3443e3c05dbd387d7a671f344995ad5e61896a5181f1
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/Defdist/GrBLDC3/1f2628d7fab4dde6cf6e14ae623ad22c204c084e/GrBLDC%20V3.3/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Defdist/GrBLDC3/1f2628d7fab4dde6cf6e14ae623ad22c204c084e/GrBLDC%20V3.3/README.md
+  sha256: f22c35708a0ceb780286c459a572e3e0d5404b6009a3513a8f19d493fa47d75f
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/Defdist/GrBLDC3/1f2628d7fab4dde6cf6e14ae623ad22c204c084e/README.md
+  sha256: baaa91e5551d54de7e516510326afec8b4b8d408f3094800a2cf546ff7dd2d54
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

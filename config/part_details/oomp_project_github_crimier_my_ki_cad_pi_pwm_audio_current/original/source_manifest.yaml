@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Raspberry Pi stuff/pi_pwm_audio/pi_pwm_audio
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/pi_pwm_audio/pi_pwm_audio.kicad_pcb
+  sha256: b12c28c811af75d664f111e3925ca53b1fd35124c25a249b4bdb61a9ce5f80df
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/pi_pwm_audio/pi_pwm_audio.sch
+  sha256: 41a9c3d3460868491d177981d7dff1dda4c35c9df8d93201311094f68e50e7ab
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/pi_pwm_audio/pi_pwm_audio.pro
+  sha256: 30562bf5dd9e6c4ceef84d69aa91eac9c4f89a7ec597a3da69edb1b15de7f483
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/pi_pwm_audio/pi_pwm_audio-cache.lib
+  sha256: ae18a573fdc5d2a6531dc7ed821951686b06cd688d83bfbb63588bd749fbde81
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

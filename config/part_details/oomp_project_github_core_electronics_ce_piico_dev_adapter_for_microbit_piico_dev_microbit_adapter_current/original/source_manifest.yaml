@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CoreElectronics/CE-PiicoDev-Adapter-for-Microbit.git
+upstream_commit: dd6cb9907eec4c4046b3819f95beb5fe921c1737
+upstream_ref: dd6cb9907eec4c4046b3819f95beb5fe921c1737
+upstream_design: PCB/PiicoDev-microbit-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Adapter-for-Microbit/dd6cb9907eec4c4046b3819f95beb5fe921c1737/PCB/PiicoDev-microbit-adapter.kicad_pcb
+  sha256: a7a49bf3c643a27c0ce1b6fd07c53e0d5275981a2ab76fc3242dd9b7d7fa318b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Adapter-for-Microbit/dd6cb9907eec4c4046b3819f95beb5fe921c1737/PCB/PiicoDev-microbit-adapter.sch
+  sha256: 2e665e8a6f81230257714258b69ec3219c4cfeb335d39b5127f59720f01c4e99
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Adapter-for-Microbit/dd6cb9907eec4c4046b3819f95beb5fe921c1737/PCB/PiicoDev-microbit-adapter.pro
+  sha256: dea716c0a625fb3add621587d089bee29decbd0aed70a9505199546076472d57
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Adapter-for-Microbit/dd6cb9907eec4c4046b3819f95beb5fe921c1737/PCB/PiicoDev-microbit-adapter-cache.lib
+  sha256: 4feeb237aee0ab0077f9dd79edd8aa03aa56bfbab067c17ab0a7bb72c8b69c67
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Adapter-for-Microbit/dd6cb9907eec4c4046b3819f95beb5fe921c1737/LICENSE.md
+  sha256: bcfef27ea2201d896509bb069f787c4deb07265e1e79e040287c97498c823aed
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Adapter-for-Microbit/dd6cb9907eec4c4046b3819f95beb5fe921c1737/README.md
+  sha256: 99a8440411a88c874c33e134addf0587cae548938d5d9e73ee1a19b887ebe47f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

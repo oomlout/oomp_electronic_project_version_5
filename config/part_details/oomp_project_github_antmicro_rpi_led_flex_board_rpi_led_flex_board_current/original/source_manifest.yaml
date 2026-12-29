@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/rpi-led-flex-board.git
+upstream_commit: f3173e1bc9bad25c041942ed070d1fbf81a141f4
+upstream_ref: f3173e1bc9bad25c041942ed070d1fbf81a141f4
+upstream_design: rpi-led-flex-board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/rpi-led-flex-board/f3173e1bc9bad25c041942ed070d1fbf81a141f4/rpi-led-flex-board.kicad_pcb
+  sha256: e59ebe57b3e66b85c65aff7feba4ec67b1a0ee4faaff3fdc7a70767f177b0b78
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/antmicro/rpi-led-flex-board/f3173e1bc9bad25c041942ed070d1fbf81a141f4/rpi-led-flex-board.sch
+  sha256: 2a39747ccde7d98d10da25fc1affa8e920e0fbb0a4501ed8e01b88a3fb59cbff
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/antmicro/rpi-led-flex-board/f3173e1bc9bad25c041942ed070d1fbf81a141f4/rpi-led-flex-board.pro
+  sha256: 885590f7f432b5030d411f094d59e4ff97f721c587943a1f43c8d8ce135f9167
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/antmicro/rpi-led-flex-board/f3173e1bc9bad25c041942ed070d1fbf81a141f4/rpi-led-flex-board-cache.lib
+  sha256: cce7e1361a822b4daa160c86b607281eab8d0a23baeefb6abae2711266e0ba6d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/rpi-led-flex-board/f3173e1bc9bad25c041942ed070d1fbf81a141f4/LICENSE
+  sha256: f5af4259813b3c9466acfb587e96d087e2bfa1682851cb527932af861d78513d
+- path: upstream/2-README.rst
+  source_url: https://raw.githubusercontent.com/antmicro/rpi-led-flex-board/f3173e1bc9bad25c041942ed070d1fbf81a141f4/README.rst
+  sha256: f1a909ea1fd83c5a217e81482d5e49881413e04226450cdfc405cd6219d72ccc
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

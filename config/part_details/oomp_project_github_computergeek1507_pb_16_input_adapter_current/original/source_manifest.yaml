@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/computergeek1507/PB_16.git
+upstream_commit: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_ref: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_design: Input_Adapter/Input_Adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Input_Adapter/Input_Adapter.kicad_pcb
+  sha256: f2466cfe47a060af8d55d2b804bce2c0f1afcadea8341d26a04e70eba18356b2
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Input_Adapter/Input_Adapter.kicad_sch
+  sha256: ea0b41ccec9b669f76aec7344cac14db71607b48525ea86514f265f37844089d
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Input_Adapter/Input_Adapter.kicad_pro
+  sha256: cc1c3e064fc23113a4885239f1d9093a9f8907d2e7b7f5eedcfe075a05781fb2
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Input_Adapter/fp-lib-table
+  sha256: 3d7586d41bfc3d29a7751945a368dde9dbe21069aa9e94dd13c106b4b68ef6d0
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Input_Adapter/sym-lib-table
+  sha256: 27e62215251b297a081fe436eb54c21fbf0afaf2ceda7059fb4da52cb1a717d7
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Input_Adapter/README.md
+  sha256: c4e7fe912b63780860a41b3108b9fd651894fa85316647c0025cb5e647ee4d77
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/README.md
+  sha256: 880ad14401f1151bfe9037cd34cc5063bfa005185bbdd6e89fd7b1a94944f925
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - Input_Adapter/fp-lib-table
+  - Input_Adapter/sym-lib-table
+  footprints: 16
+  symbols: 38
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

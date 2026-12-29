@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/cnlohr/cnhardware.git
+upstream_commit: 61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f
+upstream_ref: 61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f
+upstream_design: esp32s2-funprog/esp32s2-funprog
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/esp32s2-funprog/esp32s2-funprog.kicad_pcb
+  sha256: a9e0fd5f9955f58176fd851b299af291b598b0e0c84fb38c98aa03180512fb31
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/esp32s2-funprog/esp32s2-funprog.kicad_sch
+  sha256: 0647ec5a126958876c22bc4ee4c1389bc81f13b47f32eb6f6b65180587231b6a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/esp32s2-funprog/esp32s2-funprog.kicad_pro
+  sha256: c58ddcba2f63340d9007afd916809d7f94b331d6bcf44f80929cd500c7721b09
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/LICENSE
+  sha256: c0cdc3a48b807caa83979fe3ebe781891564feebece9f8c378fe02e1c34be0da
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/README.md
+  sha256: 179640bcd70112962b67564031e83ee29bfa603ffead74cc287fb6c9dc71b19e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

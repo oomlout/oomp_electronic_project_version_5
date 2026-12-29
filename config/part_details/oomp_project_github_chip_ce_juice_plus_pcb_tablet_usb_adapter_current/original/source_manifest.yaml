@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ChipCE/juice-plus-pcb.git
+upstream_commit: a638b20197b43b7a7d0f0bab76df47310941f46d
+upstream_ref: a638b20197b43b7a7d0f0bab76df47310941f46d
+upstream_design: tablet-usb-adapter/tablet-usb-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/tablet-usb-adapter/tablet-usb-adapter.kicad_pcb
+  sha256: 7145d5165989d8a98e65f99287dcc3dd3fb36fe33142fd0c4188bccd0893a1a9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/tablet-usb-adapter/tablet-usb-adapter.sch
+  sha256: 2de3687e5fb236962306cfdf64210a145e9278f4a88d931242b7207061281ffa
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/tablet-usb-adapter/tablet-usb-adapter.pro
+  sha256: 2d59c32261e5a5674ba6177b207823409852b221c3e1a8bbd394f197fd163bf6
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/tablet-usb-adapter/tablet-usb-adapter-cache.lib
+  sha256: 3b2ea1cb9ed78140fac1ad0e572898982e6395b95f066e3ea6e1820f6973af68
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/README.md
+  sha256: 4ac99288191359a4b90229ddbb9b0c5661bbaf146a539df4307bbc62dd8819b4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

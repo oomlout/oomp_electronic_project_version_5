@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ChipCE/juice-plus-pcb.git
+upstream_commit: a638b20197b43b7a7d0f0bab76df47310941f46d
+upstream_ref: a638b20197b43b7a7d0f0bab76df47310941f46d
+upstream_design: zenfone-max-m2-battery-breakout/zenfone-max-m2-battery-breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/zenfone-max-m2-battery-breakout/zenfone-max-m2-battery-breakout.kicad_pcb
+  sha256: 3c9de5ecc07732413aa8ab145e94fcd78e590c58efc49de21697ca8d35634675
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/zenfone-max-m2-battery-breakout/zenfone-max-m2-battery-breakout.sch
+  sha256: 43e14ca319d847bc25a5056d32e1a7d66762982f23ddcbdf3b75cb88eddc35de
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/zenfone-max-m2-battery-breakout/zenfone-max-m2-battery-breakout.pro
+  sha256: c8ec38f91bb3282561a24801970d9fb58278eecc88f83338b0b8a1ab12c9cd62
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/zenfone-max-m2-battery-breakout/zenfone-max-m2-battery-breakout-cache.lib
+  sha256: dbd8866f4e5e9a9c83365e305407660c3032efed621af9c2be6d638d6b98fd8b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/README.md
+  sha256: 4ac99288191359a4b90229ddbb9b0c5661bbaf146a539df4307bbc62dd8819b4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

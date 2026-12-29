@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/environment-sensor.git
+upstream_commit: c8761240928e3aeb25eb5d77977b3b764567f9e0
+upstream_ref: c8761240928e3aeb25eb5d77977b3b764567f9e0
+upstream_design: environment-sensor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/environment-sensor/c8761240928e3aeb25eb5d77977b3b764567f9e0/environment-sensor.kicad_pcb
+  sha256: 493b0ee9eb319d68ea5c16f3ffa0dfcabeb585e1d0c35b6c45223b357ea2febc
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/environment-sensor/c8761240928e3aeb25eb5d77977b3b764567f9e0/environment-sensor.kicad_sch
+  sha256: adffa4720598afd395c863aa28277161942c798c64801eb8fd452e1a2b9203a9
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/environment-sensor/c8761240928e3aeb25eb5d77977b3b764567f9e0/environment-sensor.kicad_pro
+  sha256: 006d824ed344dc60ba74d3e0b4df4d326a3d444e3b5fdbfaa0c51b7ade59d9d0
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/environment-sensor/c8761240928e3aeb25eb5d77977b3b764567f9e0/LICENSE
+  sha256: 143d552f75f2f7534e00f0662f1c60ea9429d5aa3739f0937c5ce700159494b3
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/environment-sensor/c8761240928e3aeb25eb5d77977b3b764567f9e0/README.md
+  sha256: 83a0ea9fa6d535392626edc14bee23090d8b16708668922939c31e6ab8f1bd08
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

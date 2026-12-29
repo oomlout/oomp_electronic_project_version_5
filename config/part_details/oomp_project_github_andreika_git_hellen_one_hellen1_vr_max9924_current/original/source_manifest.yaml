@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/andreika-git/hellen-one.git
+upstream_commit: 5076e80f26c6b55b28050d13bea6c6bae1ff14c4
+upstream_ref: 5076e80f26c6b55b28050d13bea6c6bae1ff14c4
+upstream_design: kicad/modules/hellen1-vr-max9924/hellen1-vr-max9924
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-vr-max9924/hellen1-vr-max9924.kicad_pcb
+  sha256: f65f48f29c179ca2bcb87d563a92afea029125bcd4d88e3baf291eb941f169ea
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-vr-max9924/hellen1-vr-max9924.kicad_sch
+  sha256: f8117f91473b60363e247d59909f7a0298e6cd4e86cdbc40e9b45de331919866
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-vr-max9924/hellen1-vr-max9924.kicad_pro
+  sha256: 8cca7ad55cc2a5fb0ac3d41c3d5e9ec6aba97c122a5adbb799466034c22e1f51
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-vr-max9924/fp-lib-table
+  sha256: b288517161225959a6937e1f83071a529e38369fcce759997de39545897a04b2
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-vr-max9924/sym-lib-table
+  sha256: 2b70d5f12c1cc3418c51fdd2d9f20417d0e501e51028be8c02bc04e67c6c3cd6
+- path: upstream/1-readme.md
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/readme.md
+  sha256: 739473fa4b06462bf0e037a5b033b58d1ee2efe1af4a50f69f9bbf6902372c7d
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/readme.md
+  sha256: 64e5d126094b44c617bca08cf522d9803e564834a2009d8e7f81efe789407e33
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - kicad/modules/hellen1-vr-max9924/fp-lib-table
+  - kicad/modules/hellen1-vr-max9924/sym-lib-table
+  footprints: 13
+  symbols: 26
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

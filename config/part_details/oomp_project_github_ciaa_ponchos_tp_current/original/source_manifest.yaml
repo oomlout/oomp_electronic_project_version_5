@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ciaa/Ponchos.git
+upstream_commit: 92e067c23c31273b9d5906778861d23fa7c6a0ec
+upstream_ref: 92e067c23c31273b9d5906778861d23fa7c6a0ec
+upstream_design: Oximetro/TP
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Oximetro/TP.kicad_pcb
+  sha256: b1448f5f4e1e32e1b8050aab0577c6bfea014a87ed7898a0c0182f5057b3d818
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Oximetro/TP.sch
+  sha256: 9021c02a45f0e23fe0a59d09401000532583b4fbef33c38feeee8df7129151b3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Oximetro/TP.pro
+  sha256: 182a1f9353829f163247be1cba900af9ed948ae37751eafd91b9c46830fb235f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Oximetro/TP-cache.lib
+  sha256: 1c72acbdb31adcad1d1b7de544419d32cdbf346cd6804baba76ce8d1e3362f5a
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Oximetro/README.md
+  sha256: 72e282a435263a11a9f8e6bef431d8bae1cc30e7be0be437b31833783cbf051d
+- path: upstream/2-Readme.md
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Readme.md
+  sha256: d72bf00099dbac6c7970b4ae86fa56ef1bd4021ed58556c5166534f2e81bbb47
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

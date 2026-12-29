@@ -1,5 +1,7 @@
 # Catalogue expansion
 
+**For new boards start with [source intake](../source_check/README.md).** The supervisor below launches conversion, matching and generation. Keep it stopped during collection. Use the acquisition receipts and identity evidence without replaying the production ledger. This page covers the separate production and repair phases.
+
 Use the pinned plan in `data_not_in_git/next_catalogue`. Run the supervisor in the isolated copy while a full build owns the primary checkout. Confirm the active process and lock first. A second supervisor cannot join a running queue.
 
 ```powershell

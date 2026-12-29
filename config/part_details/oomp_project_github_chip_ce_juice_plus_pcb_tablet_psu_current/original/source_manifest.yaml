@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ChipCE/juice-plus-pcb.git
+upstream_commit: a638b20197b43b7a7d0f0bab76df47310941f46d
+upstream_ref: a638b20197b43b7a7d0f0bab76df47310941f46d
+upstream_design: tablet-psu/tablet-psu
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/tablet-psu/tablet-psu.kicad_pcb
+  sha256: 4dc049a6f77cf7c9b44596d2c1d28f649fec575bbbac7b7d91a6108c3b29fc00
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/tablet-psu/tablet-psu.sch
+  sha256: 5a01739d879e6606c0e0297cb5f6c47953427e113d91509a537d620804205532
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/tablet-psu/tablet-psu.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/tablet-psu/tablet-psu-cache.lib
+  sha256: c5c7b41d3183df7546ba68aad9a4bba8d569a8fdda39f6e94d8d80594599c5d5
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/README.md
+  sha256: 4ac99288191359a4b90229ddbb9b0c5661bbaf146a539df4307bbc62dd8819b4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,15 @@
+/goal Ingest every suitable remaining board in the OOMP expansion into the main checkout as verified source definitions. Stop before production.
+
+Read AGENTS.md, README_AI.md and boards/ingestion/source_check/README.md. Use the source sections of the import and proposal guides. Keep the previous production run paused, including its stop flags, ledgers and 111 registered boards.
+
+Work from data_not_in_git/next_catalogue/plan.json. Check its snapshot and current ownership. Reconcile the live IDs, original manifests, staged definitions, acquisition receipts and prior decisions. Reuse the local files first. Cover the ranked candidates, alternatives, recoverable holds and additional distinct boards in the same pinned repositories. Preserve the inventory, public IDs, manual edits, existing outputs and original CAD bytes.
+
+Use one writer and economical Python automation. Implement and test any missing source-only transfer and checkpoint tooling. Use project_intake selectively for difficult cases. Start with five new mixed-format boards, then continue automatically in batches of 25. Skip existing identical designs. Deduplicate mirrors, revisions and repeated layouts. Defer ambiguous cases with evidence and move on.
+
+For each new design verify provenance and collect the PCB, schematic, project where available, child sheets, required dependencies and notices. Download only missing inputs. Public GitHub hardware is eligible for local intake even if licensing is unclear. Retain attribution and warnings without assuming a licence.
+
+Install only the authored working.yaml and original/ tree with source_manifest.yaml under config/part_details/<id>/. Preserve linked_cad settings. Run boards.ingestion.source_check.working on the staged and installed sources. Count a board as ingested only when identity, evidence and installed hashes agree. Defer failures promptly. Leave quality investigation for a later pass.
+
+No conversion, matching, CAD generation, functional analysis, artwork, documentation generation, MCP refresh, shared builds, rendering, sync, commits, pushes or deployment. Do not modify the electronics library.
+
+Keep a separate resumable intake ledger, timestamped events, ready_ids.txt and deferred list. Report unique additions per hour, totals by outcome, storage, remaining issues and restart command. Stop after source intake and hand me the production list.

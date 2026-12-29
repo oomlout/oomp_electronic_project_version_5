@@ -1,0 +1,58 @@
+title: gas_sensor
+family: sensor_environmental_air_quality
+pattern:
+- board_pattern
+- sensor
+- environmental
+- air_quality
+note: A separate comparator provides a digital threshold output alongside the sensor signal.
+check: The source draws one comparator and the power unit of the LM393. Check the remaining inputs. No gas calibration
+  was performed.
+nodes:
+- - sensor/gas
+  - MQ-135 sensing element
+  - - A1
+    - R1
+  - The sensor and load resistor share A1, the analogue signal.
+- - analog/comparator
+  - LM393 threshold detector
+  - - U1
+    - RV1
+    - C1
+  - A potentiometer sets the comparison reference. The result appears on D1.
+- - indicator/status
+  - Threshold LED
+  - - D1
+    - R2
+  - R2 connects the LED to +5V. The output sinks LED current.
+- - indicator/status/power
+  - Power indicator
+  - - D2
+    - R3
+  - R3 connects the supply to the indicator LED.
+- - connector/header/power_data
+  - Four-pin header
+  - - J1
+  - Exposes supply, ground and the analogue and digital outputs.
+edges:
+- - 0
+  - 1
+  - Analogue
+  - A1
+- - 1
+  - 2
+  - Logic
+  - D1
+- - 0
+  - 4
+  - Signal
+  - A1
+- - 1
+  - 4
+  - Threshold
+  - D1
+- - 3
+  - 4
+  - Supply
+  - +5V
+nested: {}

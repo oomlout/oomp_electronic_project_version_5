@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/Christophe45/ESP32-Lorawan.git
+upstream_commit: 5d5cac6abb20214366916032f096e336f8ba12dc
+upstream_ref: 5d5cac6abb20214366916032f096e336f8ba12dc
+upstream_design: kicad lora node/lora node esp32 smd
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Christophe45/ESP32-Lorawan/5d5cac6abb20214366916032f096e336f8ba12dc/kicad%20lora%20node/lora%20node%20esp32%20smd.kicad_pcb
+  sha256: 1db160baa0aa12fc1e492b1971f64232e6d95b0cc2f370ab8b2d8b345c13194e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Christophe45/ESP32-Lorawan/5d5cac6abb20214366916032f096e336f8ba12dc/kicad%20lora%20node/lora%20node%20esp32%20smd.sch
+  sha256: 7fe1d169abcc5a7dbd776bb3b8d8cab5c9c919baec40b51c0b337bd580e54c58
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Christophe45/ESP32-Lorawan/5d5cac6abb20214366916032f096e336f8ba12dc/kicad%20lora%20node/lora%20node%20esp32%20smd.pro
+  sha256: 83c72006068a33ce73014326eb4f4a1d693c545c44ee5e53084f1255b65006b8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Christophe45/ESP32-Lorawan/5d5cac6abb20214366916032f096e336f8ba12dc/kicad%20lora%20node/lora%20node%20esp32%20smd-cache.lib
+  sha256: 44cc4a421e9fef88266dbd1fa0a9b9ca9ac781a34699d7942bbfa7d1ce0edc13
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Christophe45/ESP32-Lorawan/5d5cac6abb20214366916032f096e336f8ba12dc/README.md
+  sha256: 3e212a85abc56a75560bdb25fefc1bea8b6c6782f0e82e384bf6b85580eeaa25
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/abhignay/RP2040-BMI088.git
+upstream_commit: b555743587324745b8a669657bd16c8fc190168b
+upstream_ref: b555743587324745b8a669657bd16c8fc190168b
+upstream_design: RP2040+BMI/RP2040+BMI
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/abhignay/RP2040-BMI088/b555743587324745b8a669657bd16c8fc190168b/RP2040%2BBMI/RP2040%2BBMI.kicad_pcb
+  sha256: 1e842fb9bfdb28418663597a5caa4a839e747b4bd6832f77735329315aa94ccd
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/abhignay/RP2040-BMI088/b555743587324745b8a669657bd16c8fc190168b/RP2040%2BBMI/RP2040%2BBMI.sch
+  sha256: 5760c5b7788a9b66eb3845e88347685b1ad8563539fa6c92ab14b3570dbea5d6
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/abhignay/RP2040-BMI088/b555743587324745b8a669657bd16c8fc190168b/RP2040%2BBMI/RP2040%2BBMI.pro
+  sha256: 16b8293bc272bc0ac1bf3fec7b62d76a6aa29a97e9b5ab1b3034595e55141613
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/abhignay/RP2040-BMI088/b555743587324745b8a669657bd16c8fc190168b/RP2040%2BBMI/RP2040%2BBMI-cache.lib
+  sha256: 845d5b07b3c679e4979cd65acfbbedbfb1fb8422784611d31e8417b726b06e30
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/abhignay/RP2040-BMI088/b555743587324745b8a669657bd16c8fc190168b/README.md
+  sha256: 17db0c2751097dc52a29b4a999b44841e02b0b3922c0ed4f880eebe021cb6afb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

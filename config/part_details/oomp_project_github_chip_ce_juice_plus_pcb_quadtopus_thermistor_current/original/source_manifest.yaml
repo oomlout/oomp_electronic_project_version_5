@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ChipCE/juice-plus-pcb.git
+upstream_commit: a638b20197b43b7a7d0f0bab76df47310941f46d
+upstream_ref: a638b20197b43b7a7d0f0bab76df47310941f46d
+upstream_design: quadtopus-thermistor/quadtopus-thermistor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/quadtopus-thermistor/quadtopus-thermistor.kicad_pcb
+  sha256: 4d165d78030c37c959080bd31db41087b7ea05020e51e0e7d63c2d8632df7565
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/quadtopus-thermistor/quadtopus-thermistor.sch
+  sha256: c9bd736851ffdea160d008e9b6b7b0d227ec95614b96f084fff07b9939c0ef8c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/quadtopus-thermistor/quadtopus-thermistor.pro
+  sha256: 5ebc5733bf7227f98d2b026c10823ecb34bb1756726bcff3e42f733705735273
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/quadtopus-thermistor/quadtopus-thermistor-cache.lib
+  sha256: 2465695e94a01b73f271581b2bc7d9957eec622ede9032e837a93328d31614ba
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/README.md
+  sha256: 4ac99288191359a4b90229ddbb9b0c5661bbaf146a539df4307bbc62dd8819b4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,52 @@
+format: kicad
+upstream_repository: https://github.com/computergeek1507/PB_16.git
+upstream_commit: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_ref: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_design: ESP32-P4_16/ESP32-P4_16
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/ESP32-P4_16/ESP32-P4_16.kicad_pcb
+  sha256: b40b496179ee21acb4d5aea494efc2527e416d4031b5e9bc9caf5e563caa8f7b
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/ESP32-P4_16/ESP32-P4_16.kicad_sch
+  sha256: 5ed1ff170b784f4e632ec5b9641786ed45d4ca21b467fc1673dd75db8e952c8e
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/ESP32-P4_16/ESP32-P4_16.kicad_pro
+  sha256: 700d9ac4d0a19149c8317048733783e2b96991df667d5b66371019992186d4ff
+- path: ESP32.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/ESP32-P4_16/ESP32.kicad_sch
+  sha256: faeab3a076d92da9af92c70ca54fc51f206bd78108f738d1d574da66e0c21ec5
+- path: Output1_8.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/ESP32-P4_16/Output1_8.kicad_sch
+  sha256: 9b542f9f02825f9b73bf39c9979a42cd8461d9693977ac064669379d30b15794
+- path: Output9_16.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/ESP32-P4_16/Output9_16.kicad_sch
+  sha256: 3548745a04d143c18f9d03a76d09b9657ee5807647c3123be244a4752f499d20
+- path: Serial.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/ESP32-P4_16/Serial.kicad_sch
+  sha256: 5fcbee7ea50543e57e3a3f7442bb280c05a64344361a6f3b72e0a5f54d47d89b
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/ESP32-P4_16/fp-lib-table
+  sha256: 3f081bdddb3e90a914349c83522a316ca31bf989adf76283e057aac720942845
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/ESP32-P4_16/sym-lib-table
+  sha256: 993269942c4e6bbbfc0057ce6a6efd4d8474dcd33ae0bf8772573a6d11f5f58a
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/ESP32-P4_16/README.md
+  sha256: 6e2c398f6eab45085baa80583c48feeb674d85fc6bb09ae3f22cd2f338b34bc7
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/README.md
+  sha256: 880ad14401f1151bfe9037cd34cc5063bfa005185bbdd6e89fd7b1a94944f925
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - ESP32-P4_16/fp-lib-table
+  - ESP32-P4_16/sym-lib-table
+  footprints: 99
+  symbols: 157
+  sheets: 5
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Reverse-engineering/typec_interposer/typec_interposer
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Reverse-engineering/typec_interposer/typec_interposer.kicad_pcb
+  sha256: 7983fad81c77d01ac8b02f94f361eeddb88171a9de7e67a79135815a9af2f064
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Reverse-engineering/typec_interposer/typec_interposer.sch
+  sha256: 79858df0689115d934e89b4a320f8120eb0b62a7f31545de36bece6d4d470151
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Reverse-engineering/typec_interposer/typec_interposer.pro
+  sha256: 4cc48ce8f7f803c7049a39d9c1573f41c32110a10b97dfab35d0f034e27ed4d8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Reverse-engineering/typec_interposer/typec_interposer-cache.lib
+  sha256: 0bdee215be107ee0b5679944ce5165c01a9453ed99e0f1534cca27cba13bee90
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Reverse-engineering/typec_interposer/README.md
+  sha256: 2edb7e8a5d5453b3aa35979e4dd2588189485d14562f306b2bdd922b15a57ffa
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

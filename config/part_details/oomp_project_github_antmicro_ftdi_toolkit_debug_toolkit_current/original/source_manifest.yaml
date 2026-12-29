@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/ftdi-toolkit.git
+upstream_commit: 6e39ebff19d7230bfa5b8266008d1ca5334f2021
+upstream_ref: 6e39ebff19d7230bfa5b8266008d1ca5334f2021
+upstream_design: debug-toolkit
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/ftdi-toolkit/6e39ebff19d7230bfa5b8266008d1ca5334f2021/debug-toolkit.kicad_pcb
+  sha256: a0d17cbb461158ee473fd4208d3bbf3f8b315dc43927d38538f60e97044c6deb
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/ftdi-toolkit/6e39ebff19d7230bfa5b8266008d1ca5334f2021/debug-toolkit.kicad_sch
+  sha256: f3e50b1a6f2b599db88fc6581db1cf126b8dcce3f3ce49cdcf8ad81a4e2c5407
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/ftdi-toolkit/6e39ebff19d7230bfa5b8266008d1ca5334f2021/debug-toolkit.kicad_pro
+  sha256: 307bf7e0e3236d664c09bce5a8807a2a1df795c6f7f27b90c52c71144ceddf32
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/ftdi-toolkit/6e39ebff19d7230bfa5b8266008d1ca5334f2021/LICENSE
+  sha256: f1baf0a5b578870df0c2ff7bba1005d40a379d8ae85f0117759d83171848872e
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/ftdi-toolkit/6e39ebff19d7230bfa5b8266008d1ca5334f2021/README.md
+  sha256: bb9a6b65cfa094216735120251ab6d81d541345f9ab713a907e58570ed2310b2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

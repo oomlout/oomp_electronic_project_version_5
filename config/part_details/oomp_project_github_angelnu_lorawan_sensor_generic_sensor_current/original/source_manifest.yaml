@@ -1,0 +1,41 @@
+format: kicad
+upstream_repository: https://github.com/angelnu/LorawanSensor.git
+upstream_commit: 333d283c6be5dca27425b8ab5e4768c4795e1b8f
+upstream_ref: 333d283c6be5dca27425b8ab5e4768c4795e1b8f
+upstream_design: devices/GenericSensor/KiCad/GenericSensor_v1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/GenericSensor/KiCad/GenericSensor_v1.kicad_pcb
+  sha256: 293ab403f340e2271bb7c162a5fba38a76c4c8a07affb79272225d3faf17a6c0
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/GenericSensor/KiCad/GenericSensor_v1.sch
+  sha256: 24894bedfcbe1df8a25446aadbd72a1c38eef7abd77bc7ece7263bc18a6201b4
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/GenericSensor/KiCad/GenericSensor_v1.pro
+  sha256: 0eab03bb0036a1c5062d241798dada4478675f0057f876c901a0593ea0c64e6c
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/a7b973c4d1eed1d15a42436d32d62e4f7930d047/devices/GenericSensor/KiCad/GenericSensor_v1-cache.lib
+  sha256: 2e4a25d04dd790906f25207104c36a06070c3a0afd01fa96413ef3730694f273
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/LICENSE
+  sha256: e5d14344dd2ecbc7482943149305e2ba5e3a038c79fa47ca77c3cea4cdee45bf
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/README.md
+  sha256: e3a26df840a32ab6e03d1948dbd6cc268d8ca4a546a1c8e4cebd88be46bf16ea
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/GenericSensor/README.md
+  sha256: 6d49e0759820143143503a78ab19f7090caaeb726ea58ea34f3adb8b2ded4785
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- The authored symbol cache comes from an earlier commit with identical PCB, schematic and project bytes. See its
+  separate source URL.
+- Review translated schematic and project settings against working.sch and working.pro.
+historical_cache:
+  commit: a7b973c4d1eed1d15a42436d32d62e4f7930d047
+  path: devices/GenericSensor/KiCad/GenericSensor_v1-cache.lib
+  sha256: 2e4a25d04dd790906f25207104c36a06070c3a0afd01fa96413ef3730694f273
+  unchanged:
+    devices/GenericSensor/KiCad/GenericSensor_v1.kicad_pcb: 293ab403f340e2271bb7c162a5fba38a76c4c8a07affb79272225d3faf17a6c0
+    devices/GenericSensor/KiCad/GenericSensor_v1.sch: 24894bedfcbe1df8a25446aadbd72a1c38eef7abd77bc7ece7263bc18a6201b4
+    devices/GenericSensor/KiCad/GenericSensor_v1.pro: 0eab03bb0036a1c5062d241798dada4478675f0057f876c901a0593ea0c64e6c
+legacy_sheet: Eeschema 4

@@ -56,7 +56,8 @@ def source_map(row):
         if not row.get('project_path') or row.get('extra_sheets') or row.get('dependencies'):
             raise ValueError('Expected one legacy project, cache and sheet')
         cache=pcb.with_name(pcb.stem+'-cache.lib')
-        paths[str(cache)]='working-cache.lib'
+        if not row.get('symbol_recovery'):
+            paths[str(cache)]='working-cache.lib'
         modern=str(pcb.with_suffix('.kicad_pro'))
         if any(entry['path']==modern for entry in row.get('source_files',[])):
             paths[modern]='working.kicad_pro'
@@ -156,7 +157,7 @@ def payload(row, cache=None):
         yield raw, dict(path=local, source_url=url, sha256=digest)
 
 
-def stage(row, cache=None, base=STAGE, *, live=ROOT):
+def stage(row, cache=None, base=STAGE, *, live=ROOT, definition_only=False):
     if row.get("hold"):
         raise ValueError(row["hold"])
     repo = row["repository"]
@@ -166,10 +167,17 @@ def stage(row, cache=None, base=STAGE, *, live=ROOT):
     candidate = _candidate(row["pcb_path"], paths)
     _assign_board_names([candidate])
     candidate["board_name"] = row["project"]
+    if row.get("adapter_code"):
+        from boards.ingestion.collect.catalogue import adapter_key
+        if row["adapter_code"]!=adapter_key(repo,relative(row["pcb_path"]).with_suffix("")):
+            raise ValueError("Unverified adapter identity")
+        candidate["board"]=row["adapter_code"]
     if row.get('distinct_folder'):
         selected=row['distinct_folder']
         pcb=relative(row['pcb_path'])
-        if (pcb.stem!='board' or pcb.parent.name!='board' or selected!=pcb.parent.parent.name
+        if (not re.fullmatch('board(?:-latest)?|latest',pcb.stem)
+                or not re.fullmatch(r'(?:board-)?(?:latest|r\d+)|board',pcb.parent.name)
+                or selected!=pcb.parent.parent.name.replace('-','_')
                 or not re.fullmatch('[a-z][a-z0-9_]+',selected)):
             raise ValueError('Require reviewed generic board inside a named source folder')
         candidate["board"]=selected
@@ -232,6 +240,12 @@ def stage(row, cache=None, base=STAGE, *, live=ROOT):
                     warnings.append('The authored symbol cache comes from an earlier commit with identical PCB, schematic and project bytes. See its separate source URL.')
                 if row.get('legacy_sheet'):
                     version=(source/'working.sch').read_bytes().splitlines()[0].split()[-1].decode('ascii')
+                    if row.get('symbol_recovery'):
+                        from boards.ingestion.legacy_recovery.production.library import install
+                        install(source.parent,row)
+                        manifest['symbol_recovery']=row['symbol_recovery']
+                        warnings.append('Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify original edition and pin types before reuse. See recovery/evidence.json in the definition.')
+                        version=(source/'working.sch').read_bytes().splitlines()[0].split()[4].decode('ascii')
                     if version not in ('2','4','5'):raise ValueError('Unsupported legacy source version')
                     manifest['legacy_sheet']='Eeschema '+version
                     warnings.append('Review translated schematic and project settings against working.sch and working.pro.')
@@ -246,6 +260,8 @@ def stage(row, cache=None, base=STAGE, *, live=ROOT):
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 path.parent.rename(dest)
                 status = "staged"
+            if definition_only:
+                return status, key
             original = materialize(base/"parts"/key)
             verify(original, manifest)
             return status, key

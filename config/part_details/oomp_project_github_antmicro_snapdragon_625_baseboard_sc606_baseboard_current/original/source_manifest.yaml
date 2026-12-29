@@ -1,0 +1,53 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/snapdragon-625-baseboard.git
+upstream_commit: 149b52e32c64d0f68454da9ab6b094247ee589e1
+upstream_ref: 149b52e32c64d0f68454da9ab6b094247ee589e1
+upstream_design: sc606-baseboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/snapdragon-625-baseboard/149b52e32c64d0f68454da9ab6b094247ee589e1/sc606-baseboard.kicad_pcb
+  sha256: ebb40efb91313d80b61adb7cc6d26df27b444fa79b9c39a9104c1605739a781b
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/snapdragon-625-baseboard/149b52e32c64d0f68454da9ab6b094247ee589e1/sc606-baseboard.kicad_sch
+  sha256: 8e83a475ea7ee3a3138ea984fefc181df36fa33f168221feb02ab34c7827147c
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/snapdragon-625-baseboard/149b52e32c64d0f68454da9ab6b094247ee589e1/sc606-baseboard.kicad_pro
+  sha256: 4dbc9af2ec6ee7a21aed3af185c24ab2bf95d8e34f62226f04a7c634b780d3d6
+- path: som.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/snapdragon-625-baseboard/149b52e32c64d0f68454da9ab6b094247ee589e1/som.kicad_sch
+  sha256: 5d908dde6ca103b5a5722f257671d29c9ff8ca47bfdb09271ff829cb122f3f05
+- path: power_supply.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/snapdragon-625-baseboard/149b52e32c64d0f68454da9ab6b094247ee589e1/power_supply.kicad_sch
+  sha256: c1090e20b2c5a226107e4c2fa5796976bad2b5c7f30b3193b32ac77e63321410
+- path: serial_and_cameras_interfaces.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/snapdragon-625-baseboard/149b52e32c64d0f68454da9ab6b094247ee589e1/serial_and_cameras_interfaces.kicad_sch
+  sha256: 72eeeafa5c5429c7465d255219da27cd0054ff6a50a1f627ba5f200286003e99
+- path: display_module.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/snapdragon-625-baseboard/149b52e32c64d0f68454da9ab6b094247ee589e1/display_module.kicad_sch
+  sha256: c78d4805e1c1b66473e8ecaf377e17c683b8357f60699a307187e20a530413de
+- path: peripherals.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/snapdragon-625-baseboard/149b52e32c64d0f68454da9ab6b094247ee589e1/peripherals.kicad_sch
+  sha256: 79ca2c09703f94725917dd53f7607d8b53c9ebd8f81b2b5e356499f5f4eb56f8
+- path: USB_flash_debug.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/snapdragon-625-baseboard/149b52e32c64d0f68454da9ab6b094247ee589e1/USB_flash_debug.kicad_sch
+  sha256: e2bbfc2697e99d5f4536ae349b01f34d820fb831ff90cbf28570f42491f6a5cf
+- path: USB-PD.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/snapdragon-625-baseboard/149b52e32c64d0f68454da9ab6b094247ee589e1/USB-PD.kicad_sch
+  sha256: 466e08683f65667fbc4fcbcfb74cf5ae32895565644e901491b560ced6e72dc1
+- path: USB_HUB_Connectors.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/snapdragon-625-baseboard/149b52e32c64d0f68454da9ab6b094247ee589e1/USB_HUB_Connectors.kicad_sch
+  sha256: ae72bacee45cb04dec1d56b6e5a48d82f683451c957b9479cfe396b939a66f1e
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/antmicro/snapdragon-625-baseboard/149b52e32c64d0f68454da9ab6b094247ee589e1/fp-lib-table
+  sha256: a6afafe719599702e8160c08b0feec68f75214443dfd6f626f86b43fc7463924
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/antmicro/snapdragon-625-baseboard/149b52e32c64d0f68454da9ab6b094247ee589e1/sym-lib-table
+  sha256: 2a1efc4ebfe0099500e0b00444101581b26bc4a3352f24cb09381b9f12311701
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/snapdragon-625-baseboard/149b52e32c64d0f68454da9ab6b094247ee589e1/LICENSE
+  sha256: 13e993e5d0bc88c93c64d5dac18224e481ddf0789d370c7477940d33555292cd
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/snapdragon-625-baseboard/149b52e32c64d0f68454da9ab6b094247ee589e1/README.md
+  sha256: 74be82b8353b74fb3600bf6050a074aa6ac5f0e12e39c804beb14a8306a49738
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

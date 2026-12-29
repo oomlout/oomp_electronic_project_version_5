@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/byrantech/laptop.git
+upstream_commit: 007e853d2f83b203596a4d7961429e91b77840d3
+upstream_ref: 007e853d2f83b203596a4d7961429e91b77840d3
+upstream_design: motherboard/display_eval/display_eval
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/motherboard/display_eval/display_eval.kicad_pcb
+  sha256: cdc30e63fa4c2eaedfefc3949ef1815427e21b920fe3aadf5adcacfe666e850b
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/motherboard/display_eval/display_eval.kicad_sch
+  sha256: 435e611342c2141745012561c8ca9de60bd28ffed303bcdbdbd18d9142302407
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/motherboard/display_eval/display_eval.kicad_pro
+  sha256: 5db7c3c0594e9d030539da8c41cfdfd751dca4717d5ef563265cf2c942058f56
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/motherboard/display_eval/fp-lib-table
+  sha256: 02112ed75bc75a6f7547a6a1c516a50e341ea4941d122a837f08199f091cfd5d
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/motherboard/display_eval/sym-lib-table
+  sha256: 68d3f18a9174d823ed56924e23081c3d82dc307f05e770da7bf470c18a2e1270
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/LICENSE
+  sha256: a6ee79129c75236844d487e9d68bed9157b7019349dd062d931be9548722aa01
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/README.md
+  sha256: 5689a27ad57e0aad3e466ef4613a126625880699c701acbc692124846c286e9b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

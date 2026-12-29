@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Power stuff/tps2224_breakout/tps2224_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Power%20stuff/tps2224_breakout/tps2224_breakout.kicad_pcb
+  sha256: f505df0a56fd7e56629d02b862e308d5618a81875aa7612e4c7665fcabc5afa2
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Power%20stuff/tps2224_breakout/tps2224_breakout.sch
+  sha256: 9e4ec3cc26ed8b23cdd4f905b735c1e8568b76d00b4684bc751d328e6c59efd7
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Power%20stuff/tps2224_breakout/tps2224_breakout.pro
+  sha256: c5e7a7bf82a93b6dcaac3a13ffdda1abba5d216c7c36dc05505ed5123e797d17
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Power%20stuff/tps2224_breakout/tps2224_breakout-cache.lib
+  sha256: d682d42faa196e0893e28bf45846242d50f48944f54439fbdc679afe0daf532d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

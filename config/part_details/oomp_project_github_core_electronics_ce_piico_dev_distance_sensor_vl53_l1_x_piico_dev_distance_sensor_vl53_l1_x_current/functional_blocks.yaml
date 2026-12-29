@@ -1,0 +1,68 @@
+title: PiicoDev VL53L1X
+family: piicodev_time_of_flight
+pattern:
+- board_pattern
+- sensor
+- optical
+- distance
+- time_of_flight
+note: PiicoDev distance board with two switched pull-up networks. The PCB value says VL35L1x while the project name
+  says VL53L1X.
+check: Confirm the sensor marking and the interrupt and I2C jumper positions.
+nodes:
+- - sensor/optical/distance
+  - Time-of-flight sensor
+  - U1 C1 C2 R5
+  - The I2C sensor exposes interrupt and shutdown signals. R5 pulls shutdown high.
+- - connector/i2c/piicodev
+  - PiicoDev sockets
+  - J1 J2
+  - Both ports share power, ground, clock and data.
+- - connector/i2c/header
+  - I2C header
+  - J3
+  - Repeats both bus lines and the supply.
+- - communication/i2c/pullups
+  - I2C pull-ups
+  - JP3 R3 R4
+  - The solder jumper connects both bias resistors to +3V3.
+- - connector/header/gpio
+  - Shutdown and interrupt
+  - J4 J5 R2 JP4
+  - J4 exposes shutdown. JP4 enables the interrupt pull-up at J5.
+- - indicator/status/power
+  - Power indicator
+  - D1 R1 JP1
+  - The solder bridge disconnects the LED and its series resistor.
+nested:
+  B1:
+  - module: bypass
+    label: Supply bypass
+    refs:
+    - C1
+    - C2
+    note: Local capacitors filter +3V3 at the sensor.
+edges:
+- - 0
+  - 1
+  - Bus
+  - /SDA
+  - /SCL
+- - 0
+  - 2
+  - Bus
+  - /SDA
+  - /SCL
+- - 0
+  - 3
+  - Bus
+  - /SDA
+  - /SCL
+- - 0
+  - 4
+  - IRQ
+  - /INT
+- - 1
+  - 5
+  - Supply
+  - +3V3

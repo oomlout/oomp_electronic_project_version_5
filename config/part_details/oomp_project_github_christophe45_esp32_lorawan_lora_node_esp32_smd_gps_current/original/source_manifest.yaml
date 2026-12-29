@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/Christophe45/ESP32-Lorawan.git
+upstream_commit: 5d5cac6abb20214366916032f096e336f8ba12dc
+upstream_ref: 5d5cac6abb20214366916032f096e336f8ba12dc
+upstream_design: kicad lora node/lora node esp32 smd GPS
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Christophe45/ESP32-Lorawan/5d5cac6abb20214366916032f096e336f8ba12dc/kicad%20lora%20node/lora%20node%20esp32%20smd%20GPS.kicad_pcb
+  sha256: e3469baf315a8d6d19e8bcac8fdb86ce537d5de27cda95e91e35b7fdfe3c4f2a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Christophe45/ESP32-Lorawan/5d5cac6abb20214366916032f096e336f8ba12dc/kicad%20lora%20node/lora%20node%20esp32%20smd%20GPS.sch
+  sha256: c8842eab9f1ac8c9b363db6a4ca856c65075e86682e7103e4c7af0fbf5de9ca3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Christophe45/ESP32-Lorawan/5d5cac6abb20214366916032f096e336f8ba12dc/kicad%20lora%20node/lora%20node%20esp32%20smd%20GPS.pro
+  sha256: c1d1d14177f22142da9fd31bf7e6ed66b1edeb4f67eac305f3f33f04b1afc84b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Christophe45/ESP32-Lorawan/5d5cac6abb20214366916032f096e336f8ba12dc/kicad%20lora%20node/lora%20node%20esp32%20smd%20GPS-cache.lib
+  sha256: eeb8451e3008385563ca9e0dd4b6bde87b4478f6cf0bce77082c9ecbb26b2dda
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Christophe45/ESP32-Lorawan/5d5cac6abb20214366916032f096e336f8ba12dc/README.md
+  sha256: 3e212a85abc56a75560bdb25fefc1bea8b6c6782f0e82e384bf6b85580eeaa25
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

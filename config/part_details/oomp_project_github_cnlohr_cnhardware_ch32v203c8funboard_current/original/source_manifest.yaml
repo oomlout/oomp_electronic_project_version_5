@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/cnlohr/cnhardware.git
+upstream_commit: 61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f
+upstream_ref: 61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f
+upstream_design: ch32v20x/ch32v203c8funboard/ch32v203c8funboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/ch32v20x/ch32v203c8funboard/ch32v203c8funboard.kicad_pcb
+  sha256: b50d3ac4206067b0ba4bb3963c67fd50ec43a9717e93733df52cf60f9e4bc5a8
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/ch32v20x/ch32v203c8funboard/ch32v203c8funboard.kicad_sch
+  sha256: 98a1285aa84aeff9f1a66b473ccde1ba73f9db9da92f65571eb9fa378433971a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/ch32v20x/ch32v203c8funboard/ch32v203c8funboard.kicad_pro
+  sha256: ede456752444476ed060d4624232b4e5d27c718b0449591b50383bdece9f50b7
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/LICENSE
+  sha256: c0cdc3a48b807caa83979fe3ebe781891564feebece9f8c378fe02e1c34be0da
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/README.md
+  sha256: 179640bcd70112962b67564031e83ee29bfa603ffead74cc287fb6c9dc71b19e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

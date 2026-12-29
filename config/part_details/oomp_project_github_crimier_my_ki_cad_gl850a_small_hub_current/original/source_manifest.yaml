@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Peripherals/gl850a_small_hub/gl850a_small_hub
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Peripherals/gl850a_small_hub/gl850a_small_hub.kicad_pcb
+  sha256: a6b845f10608fe27ab160753eb23c610c52cdb5a8d70296a3daa58b548706913
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Peripherals/gl850a_small_hub/gl850a_small_hub.sch
+  sha256: 4411393db135dbf7a885f6d1bfc01591fe8ef933aea2a20975e8983bb129c850
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Peripherals/gl850a_small_hub/gl850a_small_hub.pro
+  sha256: c5afb0bb80e414a89d5e84d53c7664e6b09538be802f81bf92eac85923f0bf43
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Peripherals/gl850a_small_hub/gl850a_small_hub-cache.lib
+  sha256: d1e1fb824563a3c30a708f0ff7521c7cfe20ff7745d685cb6aed86dcb708fbaf
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

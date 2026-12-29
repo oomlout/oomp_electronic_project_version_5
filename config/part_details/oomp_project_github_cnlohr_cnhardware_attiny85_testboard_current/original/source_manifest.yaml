@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/cnlohr/cnhardware.git
+upstream_commit: 61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f
+upstream_ref: 61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f
+upstream_design: attiny85-testboard/attiny85-testboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/attiny85-testboard/attiny85-testboard.kicad_pcb
+  sha256: f86a219cd6628d46569edf9ea58b78a84605f14ba6ee095d95bb5392092b599d
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/attiny85-testboard/attiny85-testboard.kicad_sch
+  sha256: a785583eb41928e285b0a0d6b7ec1ec3bf1a7ae42798df9923c0ad64c4dbbc12
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/attiny85-testboard/attiny85-testboard.kicad_pro
+  sha256: 752dfdc82756bb7d8da68b9d6a7a73e7c7d2163f074ca84e6af8e5273f587a6b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/LICENSE
+  sha256: c0cdc3a48b807caa83979fe3ebe781891564feebece9f8c378fe02e1c34be0da
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/README.md
+  sha256: 179640bcd70112962b67564031e83ee29bfa603ffead74cc287fb6c9dc71b19e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

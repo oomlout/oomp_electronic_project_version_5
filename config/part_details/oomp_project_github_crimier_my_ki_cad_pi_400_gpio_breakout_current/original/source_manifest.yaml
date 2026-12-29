@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Raspberry Pi stuff/pi_400_gpio_breakout/pi_400_gpio_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/pi_400_gpio_breakout/pi_400_gpio_breakout.kicad_pcb
+  sha256: 539f8329bbfb814c7c2dad608ee905f75cdcc4d35054cf8836c69af24c397a0b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/pi_400_gpio_breakout/pi_400_gpio_breakout.sch
+  sha256: cc2bcad6ffd3fbb76818b948dc17544bf6fe1db599ff291ec34b19b51403552a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/pi_400_gpio_breakout/pi_400_gpio_breakout.pro
+  sha256: 2471b55b5f4a4a4dc09170979a3032c9a442dae266f7bc9f716c04dc64c5b642
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/pi_400_gpio_breakout/pi_400_gpio_breakout-cache.lib
+  sha256: 4fe2923035b1d6a0e7d0bd3b577f4777efacef8e20fd024087b6555f45dd9ec5
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/pi_400_gpio_breakout/README.md
+  sha256: 232259eea287cdec7fb8adf6b5ed2af172a51cbd6d30800a801e6bbf8a3a5579
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/dennisss/dacha.git
+upstream_commit: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_ref: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_design: pkg/cluster/machines/jbod/boards/backplane/latest/backplane
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cluster/machines/jbod/boards/backplane/latest/backplane.kicad_pcb
+  sha256: 4e971d1509701b6bdd1e01ca4501b745b931d8ea1dfbb0f12d018682f5dfe198
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cluster/machines/jbod/boards/backplane/latest/backplane.kicad_sch
+  sha256: 91ef52b26e81ae9a93d878cf8e296df75d1001bc80a79f3bea8139a9286a7f24
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cluster/machines/jbod/boards/backplane/latest/backplane.kicad_pro
+  sha256: 8ff6c07d15953390464b576cbb7bfac1eecbc6f67ad7a00f72caaf16f65821df
+- path: disk.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cluster/machines/jbod/boards/backplane/latest/disk.kicad_sch
+  sha256: 3bbb5055f6f9574e40319fc5440408a4ce9ee3c0285473f8a96e88a27e929fd5
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/LICENSE
+  sha256: 94a2255a530799344edcd0bf45b1fea24c9ab8a2f1b77d127a024f5d37cd32f3
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/README.md
+  sha256: ffa97fe5f7c49e4cd2044d6b1c048f47f2ccb9ef192bce822066e408e71976be
+- path: upstream/3-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cluster/machines/jbod/LICENSE
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

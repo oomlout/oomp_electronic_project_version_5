@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/arty-expansion-board.git
+upstream_commit: 715431bdda7c410146e381fa4a3a8fe375c77611
+upstream_ref: 715431bdda7c410146e381fa4a3a8fe375c77611
+upstream_design: arty-a7-expansion
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/arty-expansion-board/715431bdda7c410146e381fa4a3a8fe375c77611/arty-a7-expansion.kicad_pcb
+  sha256: 0f4e33c940b14b220f2e12e012166a67d90875bcd5b2f3e5d2a43fba51f858c5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/antmicro/arty-expansion-board/715431bdda7c410146e381fa4a3a8fe375c77611/arty-a7-expansion.sch
+  sha256: fce5ec30c022d4c1fe4178c4dc3c416c41288ac94e15583f69376953aded0238
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/antmicro/arty-expansion-board/715431bdda7c410146e381fa4a3a8fe375c77611/arty-a7-expansion.pro
+  sha256: 712b0f4404b3294b9b5024f87e262692b31eb1cbad2c4e0da7106fad9b8a1f57
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/antmicro/arty-expansion-board/715431bdda7c410146e381fa4a3a8fe375c77611/arty-a7-expansion-cache.lib
+  sha256: f4a14a80cfc05965c3b11b407ab887b6fdfe23d69928c470020ccce519e52e08
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/arty-expansion-board/715431bdda7c410146e381fa4a3a8fe375c77611/LICENSE
+  sha256: c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/arty-expansion-board/715431bdda7c410146e381fa4a3a8fe375c77611/README.md
+  sha256: e8dee65f57e7a795c853bf1c1d476a21488adc82d9be99132e23339283398913
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

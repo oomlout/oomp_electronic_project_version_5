@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/eatnooM/pixart-sensor-adapter.git
+upstream_commit: 3a7b73fe5019cb6cd7ec32eff2fee715ab1995cc
+upstream_ref: 3a7b73fe5019cb6cd7ec32eff2fee715ab1995cc
+upstream_design: inline/wiimote-ir-sensor-inline
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/eatnooM/pixart-sensor-adapter/3a7b73fe5019cb6cd7ec32eff2fee715ab1995cc/inline/wiimote-ir-sensor-inline.kicad_pcb
+  sha256: 7de08490040c736967b4e360fe4ad6ea695cdb6e1783620c230a95f32e28409b
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/eatnooM/pixart-sensor-adapter/3a7b73fe5019cb6cd7ec32eff2fee715ab1995cc/inline/wiimote-ir-sensor-inline.kicad_sch
+  sha256: 5b2db87bb514d861db954c7d95bbc01266dbfca1a5f9c1f1c54dfe29a31b90dd
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/eatnooM/pixart-sensor-adapter/3a7b73fe5019cb6cd7ec32eff2fee715ab1995cc/inline/wiimote-ir-sensor-inline.kicad_pro
+  sha256: 330b86575a18d43802a54c27c16db822c731264eb8fb128c2dfe088eea623ae1
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/eatnooM/pixart-sensor-adapter/3a7b73fe5019cb6cd7ec32eff2fee715ab1995cc/inline/fp-lib-table
+  sha256: 9c55f6a775e585eefeee250748b177ad51a40dcea9f9048d911fb7b2e9f7915c
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/eatnooM/pixart-sensor-adapter/3a7b73fe5019cb6cd7ec32eff2fee715ab1995cc/inline/sym-lib-table
+  sha256: 12090a283b35fc6c8c8233639ebd042aa41a4eef8cc46b240ebadca9f4047f8a
+- path: wiimote-ir-sensor-inline-panel-2-vert.kicad_dru
+  source_url: https://raw.githubusercontent.com/eatnooM/pixart-sensor-adapter/3a7b73fe5019cb6cd7ec32eff2fee715ab1995cc/inline/wiimote-ir-sensor-inline-panel-2-vert.kicad_dru
+  sha256: bbef6e119424cbf626d6fec0697069e203a9bde1d54f30517b179a0375f28b6b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/eatnooM/pixart-sensor-adapter/3a7b73fe5019cb6cd7ec32eff2fee715ab1995cc/LICENSE
+  sha256: 28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/eatnooM/pixart-sensor-adapter/3a7b73fe5019cb6cd7ec32eff2fee715ab1995cc/README.md
+  sha256: 23090dbf3bf7d110409604b86fcb5fd439792cba5344186b78e6c788be867e52
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - inline/fp-lib-table
+  - inline/sym-lib-table
+  footprints: 44
+  symbols: 20
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

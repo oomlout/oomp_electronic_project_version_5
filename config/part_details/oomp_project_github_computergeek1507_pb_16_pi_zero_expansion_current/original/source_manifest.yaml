@@ -1,0 +1,43 @@
+format: kicad
+upstream_repository: https://github.com/computergeek1507/PB_16.git
+upstream_commit: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_ref: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_design: Pi_Zero_Expansion_SMD/Pi_Zero_Expansion
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_Expansion_SMD/Pi_Zero_Expansion.kicad_pcb
+  sha256: fe7d98679ee538861157c6282f47ad4c9a94e70809fec6e04e6b90026c3d8abb
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_Expansion_SMD/Pi_Zero_Expansion.kicad_sch
+  sha256: e62de35068a18a0096556f4160eee84b731f297a87daf47c6846cc8a973de906
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_Expansion_SMD/Pi_Zero_Expansion.kicad_pro
+  sha256: 19ddab3f64042f531cb8b3c0618f25d2ef4cc090bdca5e5c1a2274798b7ae10e
+- path: Pi_Zero.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_Expansion_SMD/Pi_Zero.kicad_sch
+  sha256: ff664e0aec2635845bcb484dea82c2994e816eb40e68027fd364b60756e56584
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_Expansion_SMD/fp-lib-table
+  sha256: 98ca6027ae9362bc42043d068be3a83a81d6b4cc4488d89d95f8834867201861
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_Expansion_SMD/sym-lib-table
+  sha256: 3124267b185793f1b435a8f46c0a41e5d29f89463c1fda9c93f72606cf45d005
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_Expansion_SMD/README.md
+  sha256: 7c8cb0667a72b87cd22737f07479304fdc58c197c80a483679a231b9d909c80b
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/README.md
+  sha256: 880ad14401f1151bfe9037cd34cc5063bfa005185bbdd6e89fd7b1a94944f925
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - Pi_Zero_Expansion_SMD/fp-lib-table
+  - Pi_Zero_Expansion_SMD/sym-lib-table
+  footprints: 30
+  symbols: 68
+  sheets: 2
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

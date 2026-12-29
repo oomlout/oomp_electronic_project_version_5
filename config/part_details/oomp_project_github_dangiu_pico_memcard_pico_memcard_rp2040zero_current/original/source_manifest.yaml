@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/dangiu/PicoMemcard.git
+upstream_commit: 9ea646810366574740b03e3211b655de870a03dc
+upstream_ref: 9ea646810366574740b03e3211b655de870a03dc
+upstream_design: pcb/PicoMemcard-rp2040zero/PicoMemcard-rp2040zero
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dangiu/PicoMemcard/9ea646810366574740b03e3211b655de870a03dc/pcb/PicoMemcard-rp2040zero/PicoMemcard-rp2040zero.kicad_pcb
+  sha256: 661adb8f7dc76bfa55e1d4d7da3818bfea5d4e2c2a39ee3ec37b10018cb7c392
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/dangiu/PicoMemcard/9ea646810366574740b03e3211b655de870a03dc/pcb/PicoMemcard-rp2040zero/PicoMemcard-rp2040zero.kicad_sch
+  sha256: 6cfc9109ba565f5f91d34ae48dbbe6c73e26ff8d992fff750b1283500dd2bbc1
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/dangiu/PicoMemcard/9ea646810366574740b03e3211b655de870a03dc/pcb/PicoMemcard-rp2040zero/PicoMemcard-rp2040zero.kicad_pro
+  sha256: 15bc9b969288679223cc9b5f5301fe84928350eeba174a9225b725042d45af82
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/dangiu/PicoMemcard/9ea646810366574740b03e3211b655de870a03dc/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/dangiu/PicoMemcard/9ea646810366574740b03e3211b655de870a03dc/README.md
+  sha256: 17f6c74b820c601f547d260daa7c32bd06fc35a08e24e690de66e593b9a682df
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

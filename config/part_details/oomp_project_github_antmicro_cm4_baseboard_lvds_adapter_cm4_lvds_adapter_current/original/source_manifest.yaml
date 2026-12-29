@@ -1,0 +1,35 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/cm4-baseboard-lvds-adapter.git
+upstream_commit: 4af945ed558e58e4b8aea6fe909fc33d78b63f6f
+upstream_ref: 4af945ed558e58e4b8aea6fe909fc33d78b63f6f
+upstream_design: cm4-lvds-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/cm4-baseboard-lvds-adapter/4af945ed558e58e4b8aea6fe909fc33d78b63f6f/cm4-lvds-adapter.kicad_pcb
+  sha256: ad92256f934034acc82db7adc18de833ffe6b8092a9ce938d52e13bc3a63c28f
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/cm4-baseboard-lvds-adapter/4af945ed558e58e4b8aea6fe909fc33d78b63f6f/cm4-lvds-adapter.kicad_sch
+  sha256: 13d4e2239462f573285176c8cee56cd1787379666f716f62505e2e21668d1d24
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/cm4-baseboard-lvds-adapter/4af945ed558e58e4b8aea6fe909fc33d78b63f6f/cm4-lvds-adapter.kicad_pro
+  sha256: 24b7ff6fd5060bd30ed29affef661882918dc583c7c1515598fe126be8bebd9f
+- path: power.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/cm4-baseboard-lvds-adapter/4af945ed558e58e4b8aea6fe909fc33d78b63f6f/power.kicad_sch
+  sha256: 828d79ea8cf62099d9a8cba29cbfd9093d78e2cc6e7a6e6823d451a56ebc9d00
+- path: dsi-connector.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/cm4-baseboard-lvds-adapter/4af945ed558e58e4b8aea6fe909fc33d78b63f6f/dsi-connector.kicad_sch
+  sha256: e72cb86e93a83e897f0f791ae41b8da550e74d4a03d2ac26ca6407aed42912c3
+- path: lvds-connector.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/cm4-baseboard-lvds-adapter/4af945ed558e58e4b8aea6fe909fc33d78b63f6f/lvds-connector.kicad_sch
+  sha256: c46a7ff871cdf5ad8f79fc7772093f072b401f60321da91f54a80ad403a6160c
+- path: dsi-to-lvds.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/cm4-baseboard-lvds-adapter/4af945ed558e58e4b8aea6fe909fc33d78b63f6f/dsi-to-lvds.kicad_sch
+  sha256: b25f0db7241de30876fda365a83a0033f3b94a712e64fbca61ea017601cc823d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/cm4-baseboard-lvds-adapter/4af945ed558e58e4b8aea6fe909fc33d78b63f6f/LICENSE
+  sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/cm4-baseboard-lvds-adapter/4af945ed558e58e4b8aea6fe909fc33d78b63f6f/README.md
+  sha256: 558dabb2c95e4efe3fe6a8acb624cb331a9dbc6415d609c6161048011aa57304
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

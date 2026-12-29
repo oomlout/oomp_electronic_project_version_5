@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/BelaPlatform/gliss-hardware.git
+upstream_commit: b1a6499db3ea70daeddaa8500b2c74bb91a3cb13
+upstream_ref: b1a6499db3ea70daeddaa8500b2c74bb91a3cb13
+upstream_design: gliss_led/gliss_led
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/BelaPlatform/gliss-hardware/b1a6499db3ea70daeddaa8500b2c74bb91a3cb13/gliss_led/gliss_led.kicad_pcb
+  sha256: b61d9aaab2635b795b619b564c296095f3a32451aaf930c520d2feec5a9c02b2
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/BelaPlatform/gliss-hardware/b1a6499db3ea70daeddaa8500b2c74bb91a3cb13/gliss_led/gliss_led.kicad_sch
+  sha256: 6fb639fd4525927c2b36695b19d466e4cdfb871ab47de7529a69e531483a2103
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/BelaPlatform/gliss-hardware/b1a6499db3ea70daeddaa8500b2c74bb91a3cb13/gliss_led/gliss_led.kicad_pro
+  sha256: b12aef69f319456f02c8c1ed202b03c22510ea995d9d943939d0268f6026d3e2
+- path: led_board.kicad_sch
+  source_url: https://raw.githubusercontent.com/BelaPlatform/gliss-hardware/b1a6499db3ea70daeddaa8500b2c74bb91a3cb13/gliss_led/led_board.kicad_sch
+  sha256: e96ee4e47cd796d3bc4f1e9915e041fa4a28fa8976d4728458aedf12a2904b42
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/BelaPlatform/gliss-hardware/b1a6499db3ea70daeddaa8500b2c74bb91a3cb13/gliss_led/fp-lib-table
+  sha256: 2f616716de3a748c13627425e7f1bb959553e1542674129da00a77a7264fb94c
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/BelaPlatform/gliss-hardware/b1a6499db3ea70daeddaa8500b2c74bb91a3cb13/gliss_led/sym-lib-table
+  sha256: f39f3fe4f1c5ed2ecba3d12eda0ce47c8296e32c108bd66ffa0b82d9673b02e5
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/BelaPlatform/gliss-hardware/b1a6499db3ea70daeddaa8500b2c74bb91a3cb13/README.md
+  sha256: 452ecad60867a31d9eeb55ff1047bda8425cf94eb4c80d0fb5a51287f053835e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

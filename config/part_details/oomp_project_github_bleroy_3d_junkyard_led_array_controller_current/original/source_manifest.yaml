@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/bleroy/3d-junkyard.git
+upstream_commit: 3d50151eb63945c2cd0cabd6b520725d1df93d21
+upstream_ref: 3d50151eb63945c2cd0cabd6b520725d1df93d21
+upstream_design: misc-models/HexLattice/LedArrayController/LedArrayController
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/misc-models/HexLattice/LedArrayController/LedArrayController.kicad_pcb
+  sha256: d43b0b4bedb41e37cb9b3afcfcd36d2386ca2f088a5340eb751935c62bdf0653
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/misc-models/HexLattice/LedArrayController/LedArrayController.kicad_sch
+  sha256: 2d8f4e9e495a23f2a57193bb1523f0a91617d94638c49fc96381f084d8a991e6
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/misc-models/HexLattice/LedArrayController/LedArrayController.kicad_pro
+  sha256: 82c05929b0b80a6b9a6964e7cc8996ed2fac1ddbf0a9b90d54f5d8ff373f69c3
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/misc-models/HexLattice/LedArrayController/sym-lib-table
+  sha256: 3ecaa97666532b7534b0d890dc60cbe46c63c56932278128dc069c9a6852a74f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/LICENSE
+  sha256: 3f3ee77025cb79966bbf00d4920c16e9706443fb4b2b9f56e1b7a6827da4db32
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/README.md
+  sha256: 82e07e83985437a22478aaa7b4c61a7936e3d8474a363b272e7f48b0bc44f2a8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - misc-models/HexLattice/LedArrayController/sym-lib-table
+  footprints: 8
+  symbols: 7
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

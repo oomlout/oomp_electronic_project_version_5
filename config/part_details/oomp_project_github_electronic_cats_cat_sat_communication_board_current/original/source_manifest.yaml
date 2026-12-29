@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/CatSat.git
+upstream_commit: fad75007304b271cecf7428c48812e015e39a7cc
+upstream_ref: fad75007304b271cecf7428c48812e015e39a7cc
+upstream_design: CommunicationBoard/CommunicationBoard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/CommunicationBoard/CommunicationBoard.kicad_pcb
+  sha256: c593286b74aee84dea12f34e7375ba21572ec775e6c926eff81928ce1ce8f1dd
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/CommunicationBoard/CommunicationBoard.sch
+  sha256: f6db3a5c49210f7163dd65f6617d1e6f6bd358dcfd14f85493f533f712e13dd6
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/CommunicationBoard/CommunicationBoard.pro
+  sha256: 916d3ddc635cdc9967d702504e5c07280a095ec26eee5bbc2d57d75e79c998a6
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/CommunicationBoard/CommunicationBoard-cache.lib
+  sha256: c8cb8181b06546268df6537f30b97b655c3913c0071af9da844ebf894c08b350
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/LICENSE
+  sha256: c00d6e73abe8346ecabddb59b143aff4ce7f6d73eceda08edf00b3b7110f228b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/README.md
+  sha256: 800be9ac9842aacaf3fc5c4d98b82772078ce5f038e3df54149318785933f71f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Ardumower/ardumower.git
+upstream_commit: 3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87
+upstream_ref: 3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87
+upstream_design: pcb/Produzierte_Platinen/megashield_svn_0.5/ardumower mega shield svn
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Ardumower/ardumower/3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87/pcb/Produzierte_Platinen/megashield_svn_0.5/ardumower%20mega%20shield%20svn.kicad_pcb
+  sha256: 34acb0e6d03547d96daaaa0c04d06db0e6471a82f3061a770f8262ffffbf5574
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Ardumower/ardumower/3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87/pcb/Produzierte_Platinen/megashield_svn_0.5/ardumower%20mega%20shield%20svn.sch
+  sha256: b9e8332f18e278747cf6f77c2247deaf5604388d41014a8820c95cedffd48e61
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Ardumower/ardumower/3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87/pcb/Produzierte_Platinen/megashield_svn_0.5/ardumower%20mega%20shield%20svn.pro
+  sha256: 9ec66b037fe510f5ca53bc326126b112a64fd674460338c4f3737713c0a30d39
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Ardumower/ardumower/3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87/pcb/Produzierte_Platinen/megashield_svn_0.5/ardumower%20mega%20shield%20svn-cache.lib
+  sha256: fe67b3b109c01719529f1c0b2da9819e59ef99a66770cb3d7784ebdff1645883
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Ardumower/ardumower/3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87/README.md
+  sha256: edc3def7c0833932636f9b54303c7fad9f65d45cb129fb80298928816cdb7d0e
+- path: upstream/2-license.txt
+  source_url: https://raw.githubusercontent.com/Ardumower/ardumower/3d1ddf190dd7283b651f1ca38fa9aa5f17f8cf87/pcb/license.txt
+  sha256: 62b231a663b3b751ff176ec77deafc54f3522a9482bb39dcc059e9e450d04c67
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

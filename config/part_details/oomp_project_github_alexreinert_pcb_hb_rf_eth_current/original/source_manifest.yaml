@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/alexreinert/PCB.git
+upstream_commit: c09a3fe4a9a20234d9cb20a755c9593bd721ffed
+upstream_ref: c09a3fe4a9a20234d9cb20a755c9593bd721ffed
+upstream_design: HB-RF-ETH/HB-RF-ETH
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-RF-ETH/HB-RF-ETH.kicad_pcb
+  sha256: 53724813ad71c82047fbce0f65b8af943c59fd875b74b85a862884c9193ee391
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-RF-ETH/HB-RF-ETH.sch
+  sha256: 217abdd920388b9228c99e96b6c1695ef2f780084679c6361e9e1e85c7564d2a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-RF-ETH/HB-RF-ETH.pro
+  sha256: 058dd3888d4d50a53b55dbd0433ce1da1e5b86824c4b1a0cd74a1fa4ee501830
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-RF-ETH/HB-RF-ETH-cache.lib
+  sha256: af46d1ae866939759d706618990fa29aa7f403cac879ce8eb9182341c154ee48
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/LICENSE.md
+  sha256: 66eea18fe8cb99e0d178d838a4932be0d3af8a6f844e933a8bbb0054e22f2592
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/README.md
+  sha256: d3d7a9e4bbe155da8a83598d39132e3df863b8f69f7de0394ad7965913ad5282
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

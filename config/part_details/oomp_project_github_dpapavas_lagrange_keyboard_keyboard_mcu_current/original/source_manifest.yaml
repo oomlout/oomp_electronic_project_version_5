@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/dpapavas/lagrange-keyboard.git
+upstream_commit: bcf607f8f3f3d79cef81fdc86c4fd7c7a37df31b
+upstream_ref: bcf607f8f3f3d79cef81fdc86c4fd7c7a37df31b
+upstream_design: kicad/keyboard_mcu
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dpapavas/lagrange-keyboard/bcf607f8f3f3d79cef81fdc86c4fd7c7a37df31b/kicad/keyboard_mcu.kicad_pcb
+  sha256: e2f32f5b8cea425938f1ac93e78a018cfc7b6974c51dbf4d31790ff2ddb4c9a7
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/dpapavas/lagrange-keyboard/bcf607f8f3f3d79cef81fdc86c4fd7c7a37df31b/kicad/keyboard_mcu.sch
+  sha256: 80a3aa2354b04d43c61afa5c753e6b03e9d6c836c9a8468b8cc781232e1d5d0f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/dpapavas/lagrange-keyboard/bcf607f8f3f3d79cef81fdc86c4fd7c7a37df31b/kicad/keyboard_mcu.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/dpapavas/lagrange-keyboard/bcf607f8f3f3d79cef81fdc86c4fd7c7a37df31b/kicad/keyboard_mcu-cache.lib
+  sha256: 4fbe204d17c8ba0bee02a97dc6a4f043274101ac7f75914c788f8dbe966a468a
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/dpapavas/lagrange-keyboard/bcf607f8f3f3d79cef81fdc86c4fd7c7a37df31b/README.md
+  sha256: 78534d6c440ff965f1dffba781ee3ace5dd07bf8824409845d3e43d9c1fbb81b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/eelcohn/nRF905-API.git
+upstream_commit: 228f9d6da316d60b5c31782bf4ee621c6bac2fdf
+upstream_ref: 228f9d6da316d60b5c31782bf4ee621c6bac2fdf
+upstream_design: hardware/Wemos_D1/Wemos_D1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/Wemos_D1/Wemos_D1.kicad_pcb
+  sha256: 30f277ce8957f44b33170b7db2d040bc488bf295035b2d9a1d441f6b32215cc9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/Wemos_D1/Wemos_D1.sch
+  sha256: 7987be4cf5a792fb97eac42f460a4b978acf7a97a4992bcc457ea26a2b846aa2
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/Wemos_D1/Wemos_D1.pro
+  sha256: 9f1c73a628bf58ef4080f23e869e0a76e14e2bf49602fb94510c72d5347be19b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/Wemos_D1/Wemos_D1-cache.lib
+  sha256: fe4bed3847d46ba429ed5e2de7d33070d5375360e5db1b4f7ca4e9f0d83e9dc5
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/dvr0/bzzzbz.git
+upstream_commit: 1ccf9450437949d2aa2a947e98b4cb9db0b06bb2
+upstream_ref: 1ccf9450437949d2aa2a947e98b4cb9db0b06bb2
+upstream_design: hardware/v2.0/bz-hat/bz-hat
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dvr0/bzzzbz/1ccf9450437949d2aa2a947e98b4cb9db0b06bb2/hardware/v2.0/bz-hat/bz-hat.kicad_pcb
+  sha256: 7f601a7f3cc30c4a4b530185305ffa2135d7d6ffc96f1a2b42492db6a7ad7952
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/dvr0/bzzzbz/1ccf9450437949d2aa2a947e98b4cb9db0b06bb2/hardware/v2.0/bz-hat/bz-hat.sch
+  sha256: 430059416dd4d3a42ed4d725f9e66b4ae36753ff34b6470d9f260989103d2a85
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/dvr0/bzzzbz/1ccf9450437949d2aa2a947e98b4cb9db0b06bb2/hardware/v2.0/bz-hat/bz-hat.pro
+  sha256: ba493d795d8dd55b7cc3c1ad59b138bd4b8ae6eafc240eb903edb2fe792f5846
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/dvr0/bzzzbz/1ccf9450437949d2aa2a947e98b4cb9db0b06bb2/hardware/v2.0/bz-hat/bz-hat-cache.lib
+  sha256: e1be5f2dc2eec980105fa7c7f5b62ec42d77d3a0b2957b6b0580c9e1f33a28d3
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/dvr0/bzzzbz/1ccf9450437949d2aa2a947e98b4cb9db0b06bb2/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/dvr0/bzzzbz/1ccf9450437949d2aa2a947e98b4cb9db0b06bb2/README.md
+  sha256: 5da493844ce4ed338a4d6742dfda462c8d3ef36dff33aa5a9c321959a07ee77d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

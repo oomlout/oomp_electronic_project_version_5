@@ -1,0 +1,430 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: angelnu
+taxonomy_5: lorawan_sensor
+project_github_user: angelnu
+project_github_repository: LorawanSensor
+project_github_url: https://github.com/angelnu/LorawanSensor
+project_git_url: https://github.com/angelnu/LorawanSensor.git
+project_git_ref: 333d283c6be5dca27425b8ab5e4768c4795e1b8f
+project_sparse_checkout: true
+project_version: current
+project_file_folder: devices/GenericSensor/KiCad
+project_file_basename: GenericSensor_v1
+project_file_path: devices/GenericSensor/KiCad/GenericSensor_v1
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: generic_sensor
+taxonomy_7: current
+project_board: generic_sensor
+project_board_name: GenericSensor_v1
+project_board_url: https://github.com/angelnu/LorawanSensor/blob/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/GenericSensor/KiCad/GenericSensor_v1.kicad_pcb
+project_legacy_kicad_sources:
+- devices/GenericSensor/KiCad/GenericSensor_v1.pro
+- devices/GenericSensor/KiCad/GenericSensor_v1.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - working-cache.lib
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  - upstream/3-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - The authored symbol cache comes from an earlier commit with identical PCB, schematic and project bytes. See
+    its separate source URL.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 8b3bd239a5d5
+  linked_cad: true
+  batch: 4
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 92b955f35cf4f7ef62f9341b818c12ac4300007c098f27d2724fb987ecbc27cf
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: dadd07dda2274cb90f8494d6da6315549849da9b009f4e62bddbcce970bc4fc2
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: BT1
+    value: Battery_Cell
+    footprint: Battery:CR123_holder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BOOT
+    value: BOOT
+    footprint: Button_Switch_SMD:SW_SPST_TL3342
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x06_Male
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: Diode_SMD:D_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: AE1
+    value: Antenna_Chip
+    footprint: RF_Antenna:Texas_SWRA416_868MHz_915MHz
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RESET
+    value: RESET
+    footprint: Button_Switch_SMD:SW_SPST_TL3342
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x09_Male
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x09_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x04_Male
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x02_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10 pF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_pico_farad
+    candidate: null
+  - reference: C4
+    value: 100 nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: 100 nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C6
+    value: 100 nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C7
+    value: 100 nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C8
+    value: 1 uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: R3
+    value: 12K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_12000_ohm
+    candidate: null
+  - reference: U2
+    value: RFM95W-868S2
+    footprint: RF_Module:HOPERF_RFM9XW_SMD
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: STM32L041K6Tx
+    footprint: Package_QFP:LQFP-32_7x7mm_P0.8mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y1
+    value: 32KHz
+    footprint: Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_crystal_3215_surface_mount_2_pin_32_khz_20_pf
+  - reference: C1
+    value: 10 pF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_pico_farad
+    candidate: null
+  - reference: R7
+    value: 12K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_12000_ohm
+    candidate: null
+  - reference: C9
+    value: 100 nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: FB1
+    value: Ferrite_Bead_Small
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C10
+    value: 1 uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  status: ready
+  width: 24.9784
+  height: 59.7306
+  thickness: 1.6
+  origin:
+  - 124.7089
+  - 30.9118
+  outline:
+  - - - 0.0
+      - 59.6849
+    - - 0.061
+      - 0.0
+  - - - 0.061
+      - 0.0
+    - - 24.9784
+      - 0.0
+  - - - 23.7592
+      - 59.7306
+    - - 0.0
+      - 59.6849
+  - - - 24.9225
+      - 59.6697
+    - - 23.7592
+      - 59.7306
+  - - - 24.9784
+      - 0.0
+    - - 24.9225
+      - 59.6697
+  holes:
+  - reference: BT1
+    role: locating
+    x: 17.5031
+    y: 15.8242
+    drill_x: 1.98
+    drill_y: 1.98
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 2.5654
+    y: 3.4341
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 21.3868
+    y: 53.4924
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 21.2801
+    y: 36.0197
+  - reference: J1
+    pin: '2'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 21.2801
+    y: 38.5597
+  - reference: J1
+    pin: '3'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 21.2801
+    y: 41.0997
+  - reference: J1
+    pin: '4'
+    name: SWDIO
+    net: SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 21.2801
+    y: 43.6397
+  - reference: J1
+    pin: '5'
+    name: SWCLK
+    net: SWCLK
+    description: PCB net, function unverified
+    side: front
+    x: 21.2801
+    y: 46.1797
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.2801
+    y: 48.7197
+  - reference: J2
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.9355
+    y: 57.9374
+  - reference: J2
+    pin: '2'
+    name: B7
+    net: B7
+    description: PCB net, function unverified
+    side: front
+    x: 4.4755
+    y: 57.9374
+  - reference: J2
+    pin: '3'
+    name: B6
+    net: B6
+    description: PCB net, function unverified
+    side: front
+    x: 7.0155
+    y: 57.9374
+  - reference: J2
+    pin: '4'
+    name: B5
+    net: B5
+    description: PCB net, function unverified
+    side: front
+    x: 9.5555
+    y: 57.9374
+  - reference: J2
+    pin: '5'
+    name: B4
+    net: B4
+    description: PCB net, function unverified
+    side: front
+    x: 12.0955
+    y: 57.9374
+  - reference: J2
+    pin: '6'
+    name: B3
+    net: B3
+    description: PCB net, function unverified
+    side: front
+    x: 14.6355
+    y: 57.9374
+  - reference: J2
+    pin: '7'
+    name: A15
+    net: A15
+    description: PCB net, function unverified
+    side: front
+    x: 17.1755
+    y: 57.9374
+  - reference: J2
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.7155
+    y: 57.9374
+  - reference: J2
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.2555
+    y: 57.9374
+  - reference: J3
+    pin: '1'
+    name: A9
+    net: A9
+    description: PCB net, function unverified
+    side: front
+    x: 4.252
+    y: 8.6665
+  - reference: J3
+    pin: '2'
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: front
+    x: 1.712
+    y: 8.6665
+  - reference: J3
+    pin: '3'
+    name: A8
+    net: A8
+    description: PCB net, function unverified
+    side: front
+    x: 4.252
+    y: 11.2065
+  - reference: J3
+    pin: '4'
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 1.712
+    y: 11.2065
+# END generated CAD

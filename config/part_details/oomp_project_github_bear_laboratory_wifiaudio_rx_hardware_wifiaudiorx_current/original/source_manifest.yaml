@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/BearLaboratory/wifiaudio-rx-hardware.git
+upstream_commit: 466a8b58c049c9ec10183227013d02e9ef92e839
+upstream_ref: 466a8b58c049c9ec10183227013d02e9ef92e839
+upstream_design: wifiaudiorx
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/BearLaboratory/wifiaudio-rx-hardware/466a8b58c049c9ec10183227013d02e9ef92e839/wifiaudiorx.kicad_pcb
+  sha256: 78c28867b07571f4dc54c007939661991e3c9a0bad1ba149b41364a378b404df
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/BearLaboratory/wifiaudio-rx-hardware/466a8b58c049c9ec10183227013d02e9ef92e839/wifiaudiorx.sch
+  sha256: 90f36f8d81fdc53326321ad38df0d0cf9dcbc95901ea2916d7d29268acd8a9f2
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/BearLaboratory/wifiaudio-rx-hardware/466a8b58c049c9ec10183227013d02e9ef92e839/wifiaudiorx.pro
+  sha256: 5fd767cebe0888491ec583a6904a19b213da7811059f0a211dc80bd5882167e2
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/BearLaboratory/wifiaudio-rx-hardware/466a8b58c049c9ec10183227013d02e9ef92e839/wifiaudiorx-cache.lib
+  sha256: 646605537336b45e4e83d2157d2d02fd3501b2b5d3985276182746349d016e2b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/BearLaboratory/wifiaudio-rx-hardware/466a8b58c049c9ec10183227013d02e9ef92e839/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/BearLaboratory/wifiaudio-rx-hardware/466a8b58c049c9ec10183227013d02e9ef92e839/README.md
+  sha256: 2985926c7f4cebbc85d00eaef680efdb2fe594660904e6a7c8215ca8dc612ba1
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

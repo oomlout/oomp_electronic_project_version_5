@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/coredump-ch/rgb-led.git
+upstream_commit: c190bd2a1a87e0dffb57c853fdb6b780aea9d983
+upstream_ref: c190bd2a1a87e0dffb57c853fdb6b780aea9d983
+upstream_design: v2/pcb-v2.2/rgb-led-v2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/coredump-ch/rgb-led/c190bd2a1a87e0dffb57c853fdb6b780aea9d983/v2/pcb-v2.2/rgb-led-v2.kicad_pcb
+  sha256: a6ffdd3cf4e38f52147d39cdf1f9296bcbcd87864f33651c4e41cb8e83bbd831
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/coredump-ch/rgb-led/c190bd2a1a87e0dffb57c853fdb6b780aea9d983/v2/pcb-v2.2/rgb-led-v2.sch
+  sha256: ae942300a7df0057e828cbf9e18de7e6c0d72ee3e7aaf42777955feed47f0e34
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/coredump-ch/rgb-led/c190bd2a1a87e0dffb57c853fdb6b780aea9d983/v2/pcb-v2.2/rgb-led-v2.pro
+  sha256: ebfd3607b879faeeaf20ae94a15850f08520f9146b79748f23c09867dd432b7a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/coredump-ch/rgb-led/c190bd2a1a87e0dffb57c853fdb6b780aea9d983/v2/pcb-v2.2/rgb-led-v2-cache.lib
+  sha256: 0be4dd1258d731b9ac6cc71005261b95e74a4e04f4da71dcd7243575b59136a6
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/coredump-ch/rgb-led/c190bd2a1a87e0dffb57c853fdb6b780aea9d983/LICENSE.md
+  sha256: 7ea00ca463da94a0ce4333b3b4bf72c6c38c9eb2a90b6e5e88d4eb9f1a61c016
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/coredump-ch/rgb-led/c190bd2a1a87e0dffb57c853fdb6b780aea9d983/README.md
+  sha256: abd8f7294f50710705d602987597a779060ef9b5f2842f06e92b7d68aee618ed
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/coredump-ch/rgb-led/c190bd2a1a87e0dffb57c853fdb6b780aea9d983/v2/README.md
+  sha256: ad826077727c7e5a6a7cf3237fd1536e03d61c1f9a3c38c3e4d0d93e6cd9bb7a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

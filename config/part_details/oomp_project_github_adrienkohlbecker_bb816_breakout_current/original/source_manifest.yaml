@@ -1,0 +1,57 @@
+format: kicad
+upstream_repository: https://github.com/adrienkohlbecker/BB816.git
+upstream_commit: 7cd52d3e5fd7cdf47ea94bcc063ab2456148a424
+upstream_ref: 7cd52d3e5fd7cdf47ea94bcc063ab2456148a424
+upstream_design: hardware/breakout/breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/breakout/breakout.kicad_pcb
+  sha256: 5bf9d3b79ca71bc10f448adf3262f847ba46ca91f8e0dec06c6b15846ee29566
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/breakout/breakout.kicad_sch
+  sha256: c6782a6e5e48b0ef2dbe1878a37e87b1dbbada593621ddd025c33412708eebcc
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/breakout/breakout.kicad_pro
+  sha256: 2a5f82272f2e321c40b70b7486d42e97ad21ccec61dd2460178b3d872966f941
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/breakout/fp-lib-table
+  sha256: 634dda4bd9e588a853adf14b8fc65654b92a0994c4df3d8f4e5f8aead868fef5
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/breakout/sym-lib-table
+  sha256: 6c3b6cd49e370cc1eb71c732ecfcf5e999d073ac1d61fcaa9f71b352cb022c4f
+- path: shared/hardware/Footprints.pretty/0R_Jumper_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.kicad_mod
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/Footprints.pretty/0R_Jumper_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.kicad_mod
+  sha256: dc82134bcc7bb93131bb27076b893caf677515c9c98d1ed51fcc4f33dca206be
+- path: shared/hardware/Footprints.pretty/163179PHEX.kicad_mod
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/Footprints.pretty/163179PHEX.kicad_mod
+  sha256: 121d129058ea907d88703dc3f20c548677a73a9d868008a053cb9161135f6018
+- path: shared/hardware/Footprints.pretty/Teensy2.0++.kicad_mod
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/Footprints.pretty/Teensy2.0%2B%2B.kicad_mod
+  sha256: edc37e291cc09bb91ec455dc7b0c5eb403654504fb8664170264ab3402eb94f2
+- path: shared/hardware/BB816.kicad_sym
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/BB816.kicad_sym
+  sha256: 23b6c0a33f0c2661e00eb1f3adade47020d953751fd3b018b59e322d100f4fd0
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/README.md
+  sha256: 967780bd32675d628b5f0bbdd01108b926839359f7ac4a633dd46cb6f2ad4017
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/LICENSE.txt
+  sha256: 9682f98d4fe43f33e618a14da9b324f7b4c170fdc811ea261041898e4e0744ce
+- path: upstream/3-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/adrienkohlbecker/BB816/7cd52d3e5fd7cdf47ea94bcc063ab2456148a424/hardware/breakout/LICENSE.txt
+  sha256: 9682f98d4fe43f33e618a14da9b324f7b4c170fdc811ea261041898e4e0744ce
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+local_libraries:
+  fp-lib-table:
+    paths:
+      hardware/Footprints.pretty/0R_Jumper_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.kicad_mod: shared/hardware/Footprints.pretty/0R_Jumper_R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.kicad_mod
+      hardware/Footprints.pretty/163179PHEX.kicad_mod: shared/hardware/Footprints.pretty/163179PHEX.kicad_mod
+      hardware/Footprints.pretty/Teensy2.0++.kicad_mod: shared/hardware/Footprints.pretty/Teensy2.0++.kicad_mod
+    remap:
+      ${KIPRJMOD}/../Footprints.pretty: ${KIPRJMOD}/Footprints.pretty
+  sym-lib-table:
+    paths:
+      hardware/BB816.kicad_sym: shared/hardware/BB816.kicad_sym
+    remap:
+      ${KIPRJMOD}/../BB816.kicad_sym: ${KIPRJMOD}/BB816.kicad_sym

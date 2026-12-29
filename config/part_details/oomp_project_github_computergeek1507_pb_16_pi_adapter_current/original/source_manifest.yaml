@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/computergeek1507/PB_16.git
+upstream_commit: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_ref: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_design: Pi_Adapter/Pi_Adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Adapter/Pi_Adapter.kicad_pcb
+  sha256: 2763214b79929396f1467823b7194395be8e870100ab6ff79cea7804b903727f
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Adapter/Pi_Adapter.kicad_sch
+  sha256: 654e08851f1cac3bad3bf4cb99c96384ef1d309cf8a79d974ec4249351e1d0f6
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Adapter/Pi_Adapter.kicad_pro
+  sha256: 5959aeeaddf7a372405db06c0d0eee6827390645e52f237d18466f8935b46d36
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Adapter/fp-lib-table
+  sha256: 1d8bce228e597698ec063c4624c2d1a6cff6ca6c2013def12fbad6c672fb7bdc
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Adapter/sym-lib-table
+  sha256: 1a969003a10f1bad52f77d3aa7d91afe2eb20856cc945d74f6d7a11747e4abe5
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Adapter/README.md
+  sha256: 89e01300bde5684061d19dc43e1c94e54fc73860ae82668448e386019382d711
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/README.md
+  sha256: 880ad14401f1151bfe9037cd34cc5063bfa005185bbdd6e89fd7b1a94944f925
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - Pi_Adapter/fp-lib-table
+  - Pi_Adapter/sym-lib-table
+  footprints: 18
+  symbols: 46
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

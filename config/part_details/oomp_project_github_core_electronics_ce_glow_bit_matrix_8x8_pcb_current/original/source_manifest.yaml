@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CoreElectronics/CE-GlowBit-Matrix-8x8.git
+upstream_commit: 0d5064df9c0c2936c46df69d884d923af3e0c9ba
+upstream_ref: 0d5064df9c0c2936c46df69d884d923af3e0c9ba
+upstream_design: PCB/pcb
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-GlowBit-Matrix-8x8/0d5064df9c0c2936c46df69d884d923af3e0c9ba/PCB/pcb.kicad_pcb
+  sha256: 20270931ed29d9526dcca87ab700fa7006b679ba2acda331df4365571c6dc430
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-GlowBit-Matrix-8x8/0d5064df9c0c2936c46df69d884d923af3e0c9ba/PCB/pcb.sch
+  sha256: a7672ce166fcbdaa803001242ae2720a6dbcd992d4072c000cab9e313321074b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-GlowBit-Matrix-8x8/0d5064df9c0c2936c46df69d884d923af3e0c9ba/PCB/pcb.pro
+  sha256: d47e7ecfc6d354732aa5a78b2815029ff9b8ca78ddfd4cba11beaf2346d6dbaf
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-GlowBit-Matrix-8x8/0d5064df9c0c2936c46df69d884d923af3e0c9ba/PCB/pcb-cache.lib
+  sha256: ef77bef44df006d4be62cd837c1b815d40838b38337a6c3c589d13ac08cbbe37
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-GlowBit-Matrix-8x8/0d5064df9c0c2936c46df69d884d923af3e0c9ba/LICENSE.md
+  sha256: 9c1de95396fd2b522c2f117f5ed07edc0abc4f90f40dc29c53161019b9c9e4a4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-GlowBit-Matrix-8x8/0d5064df9c0c2936c46df69d884d923af3e0c9ba/README.md
+  sha256: 5fec13ae310dcfef3979c1f1c953233e458bd428deff3d2b34a0dba316653007
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

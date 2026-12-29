@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/cnlohr/cnhardware.git
+upstream_commit: 61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f
+upstream_ref: 61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f
+upstream_design: leddrivesim/leddrivesim/leddrivesim
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/leddrivesim/leddrivesim/leddrivesim.kicad_pcb
+  sha256: caa7ec9394d475416e3987d82ccd1e6c80c7539d2de5359c23551d475b88325f
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/leddrivesim/leddrivesim/leddrivesim.kicad_sch
+  sha256: c642e8110f422fec2a24363790dcede8b790ad24c0711b9281ddbc2f356c8aab
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/leddrivesim/leddrivesim/leddrivesim.kicad_pro
+  sha256: c3ce5c9e5a70b08dc1b00cae985552a87983c45edc060f83e730617b18b3bf31
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/LICENSE
+  sha256: c0cdc3a48b807caa83979fe3ebe781891564feebece9f8c378fe02e1c34be0da
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/README.md
+  sha256: 179640bcd70112962b67564031e83ee29bfa603ffead74cc287fb6c9dc71b19e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

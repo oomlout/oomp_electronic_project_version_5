@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/quickfeather-dev-board.git
+upstream_commit: 0d9464a02326a0a42880fd395301e15f458c54c1
+upstream_ref: 0d9464a02326a0a42880fd395301e15f458c54c1
+upstream_design: quickfeather-board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/quickfeather-dev-board/0d9464a02326a0a42880fd395301e15f458c54c1/quickfeather-board.kicad_pcb
+  sha256: 75acfe647abf9bdad269613ad9d7bd75749e51a82cc8d4776ca83bcdb69ffc48
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/quickfeather-dev-board/0d9464a02326a0a42880fd395301e15f458c54c1/quickfeather-board.kicad_sch
+  sha256: d39773579c01586f21c0c6d852a6b19929905f4ac887a559a598fc9c7b37ee75
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/quickfeather-dev-board/0d9464a02326a0a42880fd395301e15f458c54c1/quickfeather-board.kicad_pro
+  sha256: b95e155417ec7cf4c554b3158af2fb28c8cdb735fcd896855f0fcb5c5f73fdf8
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/antmicro/quickfeather-dev-board/0d9464a02326a0a42880fd395301e15f458c54c1/fp-lib-table
+  sha256: ff0c8162e5d83462c7c1c49ef7565fcbf0a171f4a9d6b6adb2d2b526164d4206
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/antmicro/quickfeather-dev-board/0d9464a02326a0a42880fd395301e15f458c54c1/sym-lib-table
+  sha256: 55b83bf29b2f1f039a44205e2b498058367a6bbb91051430cb38585aaa4d679f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/quickfeather-dev-board/0d9464a02326a0a42880fd395301e15f458c54c1/LICENSE
+  sha256: a0bd498de6b7991f563789715e3cf9f9a77860b6bb5b2c2b072fb3bb36361008
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/quickfeather-dev-board/0d9464a02326a0a42880fd395301e15f458c54c1/README.md
+  sha256: 72e312a588d5fc5fcfb6fe95472e86189b1442edb87b3146126d49b244f35a91
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -76,7 +76,15 @@ def conversion_inputs(board):
             item['local_libraries']=dict(recipe=checksum(Path(libs.__file__)),tables=manifest['local_libraries'])
         if manifest.get('legacy_sheet') in ('Eeschema 2','Eeschema 4','Eeschema 5'):
             from boards.ingestion.legacy_schematic import working as legacy_sch
-            if not {'working.sch','working-cache.lib','working.pro'}<=records.keys():raise ValueError('Missing legacy sources')
+            required={'working.sch','working.pro'}
+            if manifest.get('symbol_recovery'):
+                from boards.ingestion.legacy_recovery.production.library import inputs as recovery_inputs
+                item['symbol_recovery']=recovery_inputs(ROOT/'config/part_details'/board.name,manifest)
+                from boards.ingestion.legacy_recovery.production import board as recovered_board
+                if records['working.kicad_pcb'] in (recovered_board.COORDINATE,recovered_board.REFERENCE):
+                    item['verified_rewrite']=checksum(Path(recovered_board.__file__))
+            else:required.add('working-cache.lib')
+            if not required<=records.keys():raise ValueError('Missing legacy sources')
             item['legacy_sheet']=checksum(Path(legacy_sch.__file__))
             from boards.ingestion.expansion import legacy_identity
             kind=legacy_identity.applies(board.name,records)
@@ -171,12 +179,19 @@ def convert_sources(board, run, inputs):
         if inputs.get('local_libraries'):
             from boards.ingestion.local_libraries.working import relocate
             relocate(converted,yaml.safe_load((original/'source_manifest.yaml').read_bytes()))
-        if inputs.get('legacy_upgrade'):
+        if inputs.get('verified_rewrite'):
+            subprocess.run([sys.executable,'-B','-m','boards.ingestion.legacy_recovery.production.board',
+                            str(converted/'working.kicad_pcb')],cwd=ROOT,timeout=60,check=True,
+                           creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+        elif inputs.get('legacy_upgrade'):
             from boards.ingestion.legacy_board.working import upgrade
             upgrade(converted/'working.kicad_pcb')
         if inputs.get('legacy_sheet'):
             from boards.ingestion.legacy_schematic.working import upgrade as convert_sheet
-            if inputs.get('legacy_identity'):
+            if inputs.get('symbol_recovery'):
+                evidence=convert_sheet(converted,find_kicad_cli(),original/'working.kicad_pcb',
+                                       recovery=ROOT/'config/part_details'/board.name)
+            elif inputs.get('legacy_identity'):
                 from boards.ingestion.expansion.legacy_identity import convert
                 evidence=convert(converted,original,inputs['legacy_identity']['kind'],convert_sheet,find_kicad_cli())
             else:evidence=convert_sheet(converted,find_kicad_cli(),original/'working.kicad_pcb')

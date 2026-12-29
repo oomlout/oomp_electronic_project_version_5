@@ -1,10 +1,10 @@
 # Terra project ingestion
 
-For the pinned catalogue expansion, follow the [sequential expansion and recovery guide](expansion/README.md). The staged queue has its own supervisor, evidence checks and restart command.
+For new board intake follow [the source checklist](source_check/README.md). Collect the original files and authored definition, verify them, install new IDs and record the handoff. Stop there. Defer technical investigation. The old TODO queue and full build procedures below apply only when requested separately. Never restart the expansion supervisor to collect sources.
 
 Work from the repository root. Read [AGENTS.md](../../AGENTS.md), [README_AI.md](../../README_AI.md), [the importer guide](../../kicad_agents/PROJECT_IMPORT_AGENT.md) and [board definitions](../../config/part_details/README.md).
 
-## Resume first
+## Legacy queue and production recovery
 
 After a change to the matcher run `.\.venv\Scripts\python.exe -m boards.ingestion.audit.features.working` from the project root using the local Python environment. Append space-separated board IDs to limit the check. This reads the analysis identified by the saved match hash and compares current feature rules with the BOM and plated contact rows. Investigate each discrepancy on the original PCB. A clean report only covers known rules. Still inspect unusual unmatched footprints and the actual sheet previews.
 

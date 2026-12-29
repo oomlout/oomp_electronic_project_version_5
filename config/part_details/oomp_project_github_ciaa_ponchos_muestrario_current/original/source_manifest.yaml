@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/ciaa/Ponchos.git
+upstream_commit: 92e067c23c31273b9d5906778861d23fa7c6a0ec
+upstream_ref: 92e067c23c31273b9d5906778861d23fa7c6a0ec
+upstream_design: modelos/Muestrario/Muestrario
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/modelos/Muestrario/Muestrario.kicad_pcb
+  sha256: 258f1510b637a2d9e0c2686391dca1d307c0a65dae758cc7ea19adbdd3bec51c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/modelos/Muestrario/Muestrario.sch
+  sha256: c30216d9e2ee8951646ce74f08ec87958442f8f4cba62124245e6948bb313aa3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/modelos/Muestrario/Muestrario.pro
+  sha256: 9ff8e7012f1315d38a55cf5d439a530eef7b94b73f2c3681cff7d2d74f03df88
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/modelos/Muestrario/Muestrario-cache.lib
+  sha256: 07aacfa0bb76ba334dc42ccff39600c789c5ca867bd710ecef8b24f0a9823265
+- path: upstream/1-Readme.md
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Readme.md
+  sha256: d72bf00099dbac6c7970b4ae86fa56ef1bd4021ed58556c5166534f2e81bbb47
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

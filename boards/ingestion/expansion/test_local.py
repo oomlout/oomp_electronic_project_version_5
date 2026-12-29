@@ -8,6 +8,26 @@ import hashlib
 
 from boards.ingestion.local_libraries.working import PREFIX,resolve,relocate
 
+class PublicHardwareCredit(TestCase):
+    def test_poextract_retains_both_notices_only_for_reviewed_bytes(self):
+        from .notice_review import reviewed_notice, _POE_NOTICE, _POE_FILES
+        key = '69d912879f20'
+        source = dict(upstream_repository='https://github.com/freetronics/POEXTRACT.git',
+                      upstream_commit='c809a131ff7a8efd3ea67076c96bf05c002ca65d',
+                      files=[dict(path=p, sha256=h) for p,h in _POE_FILES.items()])
+        page = '\n'.join([_POE_NOTICE, *_POE_FILES])
+        self.assertTrue(reviewed_notice(key, source, _POE_NOTICE, page))
+        self.assertFalse(reviewed_notice('other', source, _POE_NOTICE, page))
+        self.assertFalse(reviewed_notice(key, source, '', page))
+        self.assertFalse(reviewed_notice(key, dict(source, upstream_commit='other'), _POE_NOTICE, page))
+        self.assertFalse(reviewed_notice(key, source, _POE_NOTICE, page.replace(_POE_NOTICE, '')))
+        self.assertFalse(reviewed_notice(key, source, _POE_NOTICE, page.replace('3-Contrib.txt', '')))
+        self.assertFalse(reviewed_notice(key, source, 'Review required.', page))
+        source['files'][0]['sha256'] = '0'*64
+        self.assertFalse(reviewed_notice(key, source, _POE_NOTICE, page))
+        self.assertFalse(reviewed_notice(key, source, 'Other design credit', page))
+
+
 class EagleClockCases(TestCase):
     def test_clock_requires_exact_design_and_revision(self):
         from . import eagle_labels as el

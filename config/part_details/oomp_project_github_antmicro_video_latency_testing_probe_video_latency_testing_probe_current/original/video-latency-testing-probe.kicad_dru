@@ -1,0 +1,16 @@
+(version 1)
+(rule "90Ohm-diff_USB_outer"
+	(constraint track_width (opt 0.15mm))
+	(constraint diff_pair_gap (opt 0.125mm))
+	(constraint clearance (opt 0.125mm))
+	(condition "(A.NetClass == '90Ohm-diff_USB')")
+	(layer outer)
+)
+
+(rule "90Ohm-diff_USB_In3"
+	(constraint track_width (opt 0.125mm))
+	(constraint diff_pair_gap (opt 0.23mm))
+	(constraint clearance (opt 0.23mm))
+	(condition "(A.NetClass == '90Ohm-diff_USB')")
+	(layer inner)
+)

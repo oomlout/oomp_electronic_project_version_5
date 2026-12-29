@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/dennisss/dacha.git
+upstream_commit: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_ref: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_design: doc/pi_rack/poe-bridge/poe-bridge
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/pi_rack/poe-bridge/poe-bridge.kicad_pcb
+  sha256: 0526e18971e64b22283ac0660de66238c2d0aa2f7468e700efb9de2d16e001bb
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/pi_rack/poe-bridge/poe-bridge.sch
+  sha256: 40b258a7475cd63da342b89051d44f9d955a06be0f4a3a929db8d4688a2b632e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/pi_rack/poe-bridge/poe-bridge.pro
+  sha256: e583cabae23b63d712016805593df95d7743d4832c0c51b8bd1980efd62ca5a3
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/LICENSE
+  sha256: 94a2255a530799344edcd0bf45b1fea24c9ab8a2f1b77d127a024f5d37cd32f3
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/README.md
+  sha256: ffa97fe5f7c49e4cd2044d6b1c048f47f2ccb9ef192bce822066e408e71976be
+- path: upstream/3-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/pi_rack/LICENSE
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/pi_rack/README.md
+  sha256: e4685133dab4fa1380e7cde497d96c304b7e8437550e84dec8b86838a702ba1e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 230d21436723
+  cache_sha256: be1e1bd759da8e46812b2f69021359f29c136bd3008323c71cea0d9ea8874869
+  evidence_sha256: c10ec3e78aed0cc01a0bac20af63a42ee02962142a5b0dcc3c9f38905e1b356b
+  nets: 4
+  connectivity: b51283a40fae024986594ebbbe303d51ebd0c599aa4a1b91177985209257045b
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

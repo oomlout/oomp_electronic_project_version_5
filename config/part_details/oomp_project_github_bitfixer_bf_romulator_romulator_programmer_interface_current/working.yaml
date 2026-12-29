@@ -1,0 +1,313 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: bitfixer
+taxonomy_5: bf_romulator
+project_github_user: bitfixer
+project_github_repository: bf-romulator
+project_github_url: https://github.com/bitfixer/bf-romulator
+project_git_url: https://github.com/bitfixer/bf-romulator.git
+project_git_ref: b5ea8eb955608c9de0cd2d66a81902444da6fcf7
+project_sparse_checkout: true
+project_version: current
+project_file_folder: pcb/romulator-programmer/romulator-programmer-interface
+project_file_basename: romulator-programmer-interface
+project_file_path: pcb/romulator-programmer/romulator-programmer-interface/romulator-programmer-interface
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: romulator_programmer_interface
+taxonomy_7: current
+project_board: romulator_programmer_interface
+project_board_name: romulator-programmer-interface
+project_board_url: https://github.com/bitfixer/bf-romulator/blob/b5ea8eb955608c9de0cd2d66a81902444da6fcf7/pcb/romulator-programmer/romulator-programmer-interface/romulator-programmer-interface.kicad_pcb
+project_legacy_kicad_sources:
+- pcb/romulator-programmer/romulator-programmer-interface/romulator-programmer-interface.pro
+- pcb/romulator-programmer/romulator-programmer-interface/romulator-programmer-interface.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 0ee681b4d07b
+  batch: 98
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: b5ea8eb955608c9de0cd2d66a81902444da6fcf7
+  files:
+    working.kicad_pcb: 4da0227e7da82f77f5d0b253eef62a5e96d9ba044f6e95151489c9dc521256cf
+    working.sch: afb66ca9516e8902fd212dbdba7d3a00861c7e71de92d4d458531ec51799f495
+  restriction_flags: []
+  notices: 1
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 39f589919797a0e674e51d0f593a0ad6ab5f4f507466926e42d5124c017ed640
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7ded64a8c65d426125191c8b83a99d235792227716add70e8467b5af0a08feb0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x02_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J2
+    value: Conn_01x02_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: U1
+    value: WeMos_D1_mini
+    footprint: Module:WEMOS_D1_mini_light
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_02x08_Odd_Even
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_16_pin
+  - reference: J4
+    value: Conn_01x02_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  status: ready
+  width: 37.592
+  height: 29.337
+  thickness: 1.6
+  origin:
+  - 131.445
+  - 69.342
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 29.337
+  - - - 0.0
+      - 29.337
+    - - 37.592
+      - 29.337
+  - - - 37.465
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 37.592
+      - 0.0
+    - - 37.465
+      - 0.0
+  - - - 37.592
+      - 29.337
+    - - 37.592
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 34.29
+    y: 23.622
+  - reference: J1
+    pin: '2'
+    name: 3v3IN
+    net: 3v3IN
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 23.622
+  - reference: J2
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 34.29
+    y: 27.432
+  - reference: J2
+    pin: '2'
+    name: 5VIN
+    net: 5VIN
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 27.432
+  - reference: J3
+    pin: '1'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 34.29
+    y: 19.812
+  - reference: J3
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 31.75
+    y: 19.812
+  - reference: J3
+    pin: '3'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 34.29
+    y: 17.272
+  - reference: J3
+    pin: '4'
+    name: DBG
+    net: DBG
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 17.272
+  - reference: J3
+    pin: '5'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 34.29
+    y: 14.732
+  - reference: J3
+    pin: '6'
+    name: CDONE
+    net: CDONE
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 14.732
+  - reference: J3
+    pin: '7'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 34.29
+    y: 12.192
+  - reference: J3
+    pin: '8'
+    name: Net-(J3-Pad8)
+    net: Net-(J3-Pad8)
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 12.192
+  - reference: J3
+    pin: '9'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 34.29
+    y: 9.652
+  - reference: J3
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 31.75
+    y: 9.652
+  - reference: J3
+    pin: '11'
+    name: Net-(J3-Pad11)
+    net: Net-(J3-Pad11)
+    description: PCB net, function unverified
+    side: front
+    x: 34.29
+    y: 7.112
+  - reference: J3
+    pin: '12'
+    name: Net-(J3-Pad12)
+    net: Net-(J3-Pad12)
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 7.112
+  - reference: J3
+    pin: '13'
+    name: Net-(J3-Pad13)
+    net: Net-(J3-Pad13)
+    description: PCB net, function unverified
+    side: front
+    x: 34.29
+    y: 4.572
+  - reference: J3
+    pin: '14'
+    name: Net-(J3-Pad14)
+    net: Net-(J3-Pad14)
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 4.572
+  - reference: J3
+    pin: '15'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 34.29
+    y: 2.032
+  - reference: J3
+    pin: '16'
+    name: Net-(J3-Pad16)
+    net: Net-(J3-Pad16)
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 2.032
+  - reference: J4
+    pin: '1'
+    name: CDONE
+    net: CDONE
+    description: PCB net, function unverified
+    side: front
+    x: 9.555
+    y: 14.908
+  - reference: J4
+    pin: '2'
+    name: GPIO0
+    net: GPIO0
+    description: PCB net, function unverified
+    side: front
+    x: 9.555
+    y: 17.448
+# END generated CAD

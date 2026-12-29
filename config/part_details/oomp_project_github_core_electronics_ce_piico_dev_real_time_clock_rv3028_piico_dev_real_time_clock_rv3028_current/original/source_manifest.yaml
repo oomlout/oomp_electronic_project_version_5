@@ -1,0 +1,43 @@
+format: kicad
+upstream_repository: https://github.com/CoreElectronics/CE-PiicoDev-Real-Time-Clock-RV3028.git
+upstream_commit: 39eebd72ed526e9e8f6439c7a15448c9d750c879
+upstream_ref: 39eebd72ed526e9e8f6439c7a15448c9d750c879
+upstream_design: PCB/PiicoDev-Real-Time-Clock-RV3028
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Real-Time-Clock-RV3028/39eebd72ed526e9e8f6439c7a15448c9d750c879/PCB/PiicoDev-Real-Time-Clock-RV3028.kicad_pcb
+  sha256: bcb6bbdae0639d598795ea20fc103bc75f934b80cc8641ced0eb393acf2e8b1e
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Real-Time-Clock-RV3028/39eebd72ed526e9e8f6439c7a15448c9d750c879/PCB/PiicoDev-Real-Time-Clock-RV3028.kicad_sch
+  sha256: 4f11589eb0b9600fd26285c60115c9d12d101bab2f119742a22bdc0b7ef473e8
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Real-Time-Clock-RV3028/39eebd72ed526e9e8f6439c7a15448c9d750c879/PCB/PiicoDev-Real-Time-Clock-RV3028.kicad_pro
+  sha256: 14f0ae60c6cb5993251b810c8be85b745676e108ce855ac260e94d6bd17bcbe3
+- path: PiicoDev Real Time Clock RV3028.pretty/PinHeader_1x01_P2.54mm_Vertical.kicad_mod
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Real-Time-Clock-RV3028/39eebd72ed526e9e8f6439c7a15448c9d750c879/PCB/PiicoDev%20Real%20Time%20Clock%20RV3028.pretty/PinHeader_1x01_P2.54mm_Vertical.kicad_mod
+  sha256: 0f5b0834e63f46fe1148c962db3bd7ce6588d27e81cf25c064e718478fa3d35d
+- path: PiicoDev Real Time Clock RV3028.pretty/PinHeader_1x07_P2.54mm_Vertical.kicad_mod
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Real-Time-Clock-RV3028/39eebd72ed526e9e8f6439c7a15448c9d750c879/PCB/PiicoDev%20Real%20Time%20Clock%20RV3028.pretty/PinHeader_1x07_P2.54mm_Vertical.kicad_mod
+  sha256: 28cf8a3aff2c8a9d4fb526c35a8fcbd7ae26fc041b6a67384417321b81994d6c
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Real-Time-Clock-RV3028/39eebd72ed526e9e8f6439c7a15448c9d750c879/PCB/fp-lib-table
+  sha256: e4126068966ec79cc780a3201b1767d8927cadca831627f052dc53d222553667
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Real-Time-Clock-RV3028/39eebd72ed526e9e8f6439c7a15448c9d750c879/PCB/sym-lib-table
+  sha256: 1ca131ea905b7245485fbd05290c1b7d83ab9dc9d04edf3c0224fd915db8b64b
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Real-Time-Clock-RV3028/39eebd72ed526e9e8f6439c7a15448c9d750c879/LICENSE.md
+  sha256: 9c1de95396fd2b522c2f117f5ed07edc0abc4f90f40dc29c53161019b9c9e4a4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Real-Time-Clock-RV3028/39eebd72ed526e9e8f6439c7a15448c9d750c879/README.md
+  sha256: d201da30880be9833b42eaa3c79d982a48ac93b3d0f2666a512a7c5176ef8711
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PCB/fp-lib-table
+  - PCB/sym-lib-table
+  footprints: 40
+  symbols: 43
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

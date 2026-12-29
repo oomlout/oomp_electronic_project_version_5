@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/dc-scm-rot-jumper-card.git
+upstream_commit: c9ae62e1924d879fc68ec40821711d3e858a50e0
+upstream_ref: c9ae62e1924d879fc68ec40821711d3e858a50e0
+upstream_design: dc-scm-rot-jumper-card
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/dc-scm-rot-jumper-card/c9ae62e1924d879fc68ec40821711d3e858a50e0/dc-scm-rot-jumper-card.kicad_pcb
+  sha256: b163f63024c698478903a1cf54efa7dddfdb8d7eadda33e50cb5afb4612ef089
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/antmicro/dc-scm-rot-jumper-card/c9ae62e1924d879fc68ec40821711d3e858a50e0/dc-scm-rot-jumper-card.sch
+  sha256: d9c2b99dbf3c38f191fca015507c9a53fb70f187c4b222eca83b0f83ebe1929a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/antmicro/dc-scm-rot-jumper-card/c9ae62e1924d879fc68ec40821711d3e858a50e0/dc-scm-rot-jumper-card.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/antmicro/dc-scm-rot-jumper-card/c9ae62e1924d879fc68ec40821711d3e858a50e0/dc-scm-rot-jumper-card-cache.lib
+  sha256: 56d364498d47ed380164498c71631c55f7b429836e6a556d34ffdd6c8d50de01
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/dc-scm-rot-jumper-card/c9ae62e1924d879fc68ec40821711d3e858a50e0/LICENSE
+  sha256: 4cd7d3248b2348062616497d280121473d0c2dd4325609f34b57ba349b07aff8
+- path: upstream/2-README.rst
+  source_url: https://raw.githubusercontent.com/antmicro/dc-scm-rot-jumper-card/c9ae62e1924d879fc68ec40821711d3e858a50e0/README.rst
+  sha256: 0f5daefe935786e085e82dca3bce9a941e787298811775c80275fe8a00dcf666
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

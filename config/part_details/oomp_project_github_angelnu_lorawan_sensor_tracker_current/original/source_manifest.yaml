@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/angelnu/LorawanSensor.git
+upstream_commit: 333d283c6be5dca27425b8ab5e4768c4795e1b8f
+upstream_ref: 333d283c6be5dca27425b8ab5e4768c4795e1b8f
+upstream_design: devices/tracker/KiCad/tracker_v1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/tracker/KiCad/tracker_v1.kicad_pcb
+  sha256: 15aa99e6290a2612535cbd2109dfe99b06bb796f1e624ef6056e07eb0802c710
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/tracker/KiCad/tracker_v1.sch
+  sha256: 051f320c6e4776792a1bf06d6b4f3dec27e83145388b2b9dddb366ce13c68232
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/tracker/KiCad/tracker_v1.pro
+  sha256: 0eab03bb0036a1c5062d241798dada4478675f0057f876c901a0593ea0c64e6c
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/tracker/KiCad/tracker_v1-cache.lib
+  sha256: d0d5cef0b5a7ece7a1735294dc48fed7236afb8a1c7ab625f2ea7e3dfb9da280
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/LICENSE
+  sha256: e5d14344dd2ecbc7482943149305e2ba5e3a038c79fa47ca77c3cea4cdee45bf
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/README.md
+  sha256: e3a26df840a32ab6e03d1948dbd6cc268d8ca4a546a1c8e4cebd88be46bf16ea
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/tracker/README.md
+  sha256: a472814b8bc66c38decddce17f1a81c5d4275910d825ccae9b3b0ccbbfbbca15
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,2023 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr A3 16535 11693
+encoding utf-8
+Sheet 1 1
+Title "zGlue GEM1 Adapter"
+Date ""
+Rev "1.0"
+Comp ""
+Comment1 "www.antmicro.com"
+Comment2 "Antmicro Ltd."
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L zglue-gem1-adapter:zGlue-GEM1 U1
+U 1 1 5D8CB9E8
+P 3400 3350
+F 0 "U1" H 3475 5765 50  0000 C CNN
+F 1 "zGlue-GEM1" H 3475 5674 50  0000 C CNN
+F 2 "zglue-dragon-adapter-footprints:Z-Glue_LGA-96" H 3400 3350 50  0001 C CNN
+F 3 "" H 3400 3350 50  0001 C CNN
+F 4 "GEM1" H 3400 3350 50  0001 C CNN "MPN"
+F 5 "zGlue/TSMC" H 3400 3350 50  0001 C CNN "Manufacturer"
+	1    3400 3350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2550 6500 2400 6500
+Wire Wire Line
+	2400 6500 2400 6600
+Wire Wire Line
+	2550 6600 2400 6600
+Connection ~ 2400 6600
+Wire Wire Line
+	2400 6600 2400 6750
+Wire Wire Line
+	4400 2950 5000 2950
+Wire Wire Line
+	4400 3050 5000 3050
+Wire Wire Line
+	4400 3150 5000 3150
+Wire Wire Line
+	4400 3250 5000 3250
+Text Label 4550 2950 0    50   ~ 0
+I2C_0_SCL
+Text Label 4550 3050 0    50   ~ 0
+I2C_0_SDA
+Text Label 4550 3150 0    50   ~ 0
+I2C_1_SCL
+Text Label 4550 3250 0    50   ~ 0
+I2C_1_SDA
+Wire Wire Line
+	4400 1200 5350 1200
+Text Label 4550 1200 0    50   ~ 0
+CSI_CLK_OUT_P
+Wire Wire Line
+	4400 1300 5350 1300
+Wire Wire Line
+	4400 1450 5350 1450
+Wire Wire Line
+	4400 1550 5350 1550
+Wire Wire Line
+	4400 1650 5350 1650
+Wire Wire Line
+	4400 1750 5350 1750
+Wire Wire Line
+	4400 1850 5350 1850
+Wire Wire Line
+	4400 1950 5350 1950
+Wire Wire Line
+	4400 2050 5350 2050
+Wire Wire Line
+	4400 2150 5350 2150
+Text Label 4550 1300 0    50   ~ 0
+CSI_CLK_OUT_N
+Text Label 4550 1450 0    50   ~ 0
+CSI_D1_OUT_P
+Text Label 4550 1550 0    50   ~ 0
+CSI_D1_OUT_N
+Text Label 4550 1650 0    50   ~ 0
+CSI_D2_OUT_P
+Text Label 4550 1750 0    50   ~ 0
+CSI_D2_OUT_N
+Text Label 4550 1850 0    50   ~ 0
+CSI_D3_OUT_P
+Text Label 4550 1950 0    50   ~ 0
+CSI_D3_OUT_N
+Text Label 4550 2050 0    50   ~ 0
+CSI_D4_OUT_P
+Text Label 4550 2150 0    50   ~ 0
+CSI_D4_OUT_N
+Wire Wire Line
+	2550 4000 1950 4000
+Wire Wire Line
+	2550 3400 1950 3400
+Wire Wire Line
+	2550 3500 1950 3500
+Text Label 1950 3400 0    50   ~ 0
+1V8_SYS
+Text Label 1950 3500 0    50   ~ 0
+3V3_SYS
+Wire Wire Line
+	2550 3050 1950 3050
+Text Label 1950 3050 0    50   ~ 0
+PWR_BTN
+Text Label 1950 4550 0    50   ~ 0
+3V3
+Wire Wire Line
+	2550 4550 1950 4550
+Wire Wire Line
+	2550 4100 1950 4100
+Text Label 1950 4100 0    50   ~ 0
+3V3_SYS
+Wire Wire Line
+	2550 4250 1950 4250
+Wire Wire Line
+	2550 4350 1950 4350
+Wire Wire Line
+	2550 4450 1950 4450
+Wire Wire Line
+	2550 3800 1950 3800
+Text Label 1950 3800 0    50   ~ 0
+VDDANA
+Wire Wire Line
+	2550 5150 1950 5150
+Text Label 1950 5150 0    50   ~ 0
+3V3_SYS
+Text Label 1950 4250 0    50   ~ 0
+1V8
+Text Label 1950 4350 0    50   ~ 0
+1V2
+Text Label 1950 4450 0    50   ~ 0
+2V5
+$Comp
+L zglue-gem1-adapter:TP_SMD1MM TP8
+U 1 1 5D8CA5C3
+P 1850 5000
+F 0 "TP8" V 1850 4900 50  0000 C CNN
+F 1 "TP_SMD1MM" H 1850 4900 50  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:Testpoint_smd_1mm" H 2050 5200 60  0001 L CNN
+F 3 "" H 2050 5300 60  0001 L CNN
+	1    1850 5000
+	0    1    1    0   
+$EndComp
+$Comp
+L zglue-gem1-adapter:TP_SMD1MM TP3
+U 1 1 5D8CA753
+P 1850 2950
+F 0 "TP3" V 1850 2850 50  0000 C CNN
+F 1 "TP_SMD1MM" H 1850 2850 50  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:Testpoint_smd_1mm" H 2050 3150 60  0001 L CNN
+F 3 "" H 2050 3250 60  0001 L CNN
+	1    1850 2950
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	2550 2850 1950 2850
+Wire Wire Line
+	2550 2750 1950 2750
+Wire Wire Line
+	2550 2650 1950 2650
+Wire Wire Line
+	2550 2550 1950 2550
+Text Label 1950 2550 0    50   ~ 0
+TDI
+Text Label 1950 2650 0    50   ~ 0
+TDO
+Text Label 1950 2750 0    50   ~ 0
+TMS
+Text Label 1950 2850 0    50   ~ 0
+TCK
+Wire Wire Line
+	2550 2350 1950 2350
+Text Label 1950 2350 0    50   ~ 0
+CSI_OE
+$Comp
+L zglue-gem1-adapter:TP_SMD1MM TP2
+U 1 1 5D8CFCA4
+P 1850 2450
+F 0 "TP2" V 1850 2350 50  0000 C CNN
+F 1 "TP_SMD1MM" H 1850 2350 50  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:Testpoint_smd_1mm" H 2050 2650 60  0001 L CNN
+F 3 "" H 2050 2750 60  0001 L CNN
+	1    1850 2450
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	1950 2950 2550 2950
+Text Label 1950 2950 0    50   ~ 0
+ZIP_EN_L
+Wire Wire Line
+	1950 2450 2550 2450
+Text Label 1950 2250 0    50   ~ 0
+CSI_INT
+Wire Wire Line
+	2550 2250 1950 2250
+Wire Wire Line
+	2550 2150 1950 2150
+Wire Wire Line
+	2550 2050 1950 2050
+Wire Wire Line
+	2550 1950 1950 1950
+Wire Wire Line
+	2550 1850 1950 1850
+Wire Wire Line
+	2550 1750 1950 1750
+Wire Wire Line
+	2550 1650 1950 1650
+Wire Wire Line
+	2550 1550 1950 1550
+Wire Wire Line
+	2550 1450 1950 1450
+Wire Wire Line
+	2550 1300 1950 1300
+Wire Wire Line
+	2550 1200 1950 1200
+Text Label 1950 1200 0    50   ~ 0
+CSI_CLK_IN_P
+Text Label 1950 1300 0    50   ~ 0
+CSI_CLK_IN_N
+Text Label 1950 1450 0    50   ~ 0
+CSI_D1_IN_P
+Text Label 1950 1550 0    50   ~ 0
+CSI_D1_IN_N
+Text Label 1950 1650 0    50   ~ 0
+CSI_D2_IN_P
+Text Label 1950 1750 0    50   ~ 0
+CSI_D2_IN_N
+Text Label 1950 1850 0    50   ~ 0
+CSI_D3_IN_P
+Text Label 1950 1950 0    50   ~ 0
+CSI_D3_IN_N
+Text Label 1950 2050 0    50   ~ 0
+CSI_D4_IN_P
+Text Label 1950 2150 0    50   ~ 0
+CSI_D4_IN_N
+Wire Wire Line
+	4400 2300 5350 2300
+Wire Wire Line
+	4400 2400 5350 2400
+Wire Wire Line
+	4400 2500 5350 2500
+Wire Wire Line
+	4400 2600 5350 2600
+Wire Wire Line
+	4400 2700 5350 2700
+Wire Wire Line
+	4400 2800 5350 2800
+Text Label 4550 2300 0    50   ~ 0
+CSI_D1_FP_P
+Text Label 4550 2400 0    50   ~ 0
+CSI_D1_FP_N
+Text Label 4550 2500 0    50   ~ 0
+CSI_D2_FP_P
+Text Label 4550 2600 0    50   ~ 0
+CSI_D2_FP_N
+Text Label 4550 2700 0    50   ~ 0
+CSI_CLK_FP_P
+Text Label 4550 2800 0    50   ~ 0
+CSI_CLK_FP_N
+Text Notes 8250 8100 0    50   ~ 0
+Place close to LGA Pads
+$Comp
+L zglue-gem1-adapter:TP_SMD1MM TP1
+U 1 1 5D8F0339
+P 1850 2250
+F 0 "TP1" V 1850 2150 50  0000 C CNN
+F 1 "TP_SMD1MM" H 1850 2150 50  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:Testpoint_smd_1mm" H 2050 2450 60  0001 L CNN
+F 3 "" H 2050 2550 60  0001 L CNN
+	1    1850 2250
+	0    1    1    0   
+$EndComp
+$Comp
+L zglue-gem1-adapter:TP_SMD1MM TP14
+U 1 1 5D8F3A5B
+P 5100 3400
+F 0 "TP14" V 5100 3250 50  0000 C CNN
+F 1 "TP_SMD1MM" H 5100 3300 50  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:Testpoint_smd_1mm" H 5300 3600 60  0001 L CNN
+F 3 "" H 5300 3700 60  0001 L CNN
+	1    5100 3400
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	4400 3400 5000 3400
+Wire Wire Line
+	4400 3500 5000 3500
+Wire Wire Line
+	4400 3600 5000 3600
+Text Label 4550 3400 0    50   ~ 0
+LED1_ISINK
+Text Label 4550 3500 0    50   ~ 0
+LED2_ISINK
+Text Label 4550 3600 0    50   ~ 0
+LED3_ISINK
+$Comp
+L zglue-gem1-adapter:TP_SMD1MM TP15
+U 1 1 5D8F8F8D
+P 5100 3500
+F 0 "TP15" V 5100 3350 50  0000 C CNN
+F 1 "TP_SMD1MM" H 5100 3400 50  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:Testpoint_smd_1mm" H 5300 3700 60  0001 L CNN
+F 3 "" H 5300 3800 60  0001 L CNN
+	1    5100 3500
+	0    -1   -1   0   
+$EndComp
+$Comp
+L zglue-gem1-adapter:TP_SMD1MM TP16
+U 1 1 5D8F8FB7
+P 5100 3600
+F 0 "TP16" V 5100 3450 50  0000 C CNN
+F 1 "TP_SMD1MM" H 5100 3500 50  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:Testpoint_smd_1mm" H 5300 3800 60  0001 L CNN
+F 3 "" H 5300 3900 60  0001 L CNN
+	1    5100 3600
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	4400 3750 5000 3750
+Wire Wire Line
+	4400 3850 5000 3850
+Wire Wire Line
+	4400 3950 5000 3950
+Text Label 4550 3750 0    50   ~ 0
+PROC_OUT_0
+Text Label 4550 3850 0    50   ~ 0
+PROC_OUT_1
+Text Label 4550 3950 0    50   ~ 0
+PROC_OUT_2
+Wire Wire Line
+	4400 4100 5000 4100
+Wire Wire Line
+	4400 4200 5000 4200
+Wire Wire Line
+	4400 4300 5000 4300
+Wire Wire Line
+	4400 4400 5000 4400
+Wire Wire Line
+	4400 4500 5000 4500
+Wire Wire Line
+	4400 4650 5000 4650
+Wire Wire Line
+	4400 4750 5000 4750
+Wire Wire Line
+	4400 4850 5000 4850
+Wire Wire Line
+	4400 4950 5000 4950
+Wire Wire Line
+	4400 5050 5000 5050
+Text Label 4550 4100 0    50   ~ 0
+PROC_RST
+Text Label 4550 4200 0    50   ~ 0
+PROC_SI
+Text Label 4550 4300 0    50   ~ 0
+PROC_SO
+Text Label 4550 4400 0    50   ~ 0
+PROC_SCK
+Text Label 4550 4500 0    50   ~ 0
+PROC_SS
+Text Label 4550 4650 0    50   ~ 0
+CTRL_RST
+Text Label 4550 4750 0    50   ~ 0
+CTRL_SI
+Text Label 4550 4850 0    50   ~ 0
+CTRL_SO
+Text Label 4550 4950 0    50   ~ 0
+CTRL_SCK
+Text Label 4550 5050 0    50   ~ 0
+CTRL_SS
+Wire Wire Line
+	4400 5300 5000 5300
+Wire Wire Line
+	4400 5400 5000 5400
+Wire Wire Line
+	4400 5500 5000 5500
+Wire Wire Line
+	2550 4900 1950 4900
+Wire Wire Line
+	2550 5000 1950 5000
+$Comp
+L zglue-gem1-adapter:TP_SMD1MM TP7
+U 1 1 5D9289B9
+P 1850 4900
+F 0 "TP7" V 1850 4800 50  0000 C CNN
+F 1 "TP_SMD1MM" H 1850 4800 50  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:Testpoint_smd_1mm" H 2050 5100 60  0001 L CNN
+F 3 "" H 2050 5200 60  0001 L CNN
+	1    1850 4900
+	0    1    1    0   
+$EndComp
+Text Label 1950 4900 0    50   ~ 0
+EXTCLK_EN
+Text Label 1950 5000 0    50   ~ 0
+EXT_CLK
+$Comp
+L zglue-gem1-adapter:GND #PWR01
+U 1 1 5D928CFA
+P 1850 3300
+F 0 "#PWR01" H 1850 3050 50  0001 C CNN
+F 1 "GND" V 1855 3172 50  0000 R CNN
+F 2 "" H 1850 3300 50  0001 C CNN
+F 3 "" H 1850 3300 50  0001 C CNN
+	1    1850 3300
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	2550 3200 1950 3200
+Text Label 1950 3200 0    50   ~ 0
+PC_RDY
+$Comp
+L zglue-gem1-adapter:TP_SMD1MM TP4
+U 1 1 5D92BE5C
+P 1850 3200
+F 0 "TP4" V 1850 3100 50  0000 C CNN
+F 1 "TP_SMD1MM" H 1850 3100 50  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:Testpoint_smd_1mm" H 2050 3400 60  0001 L CNN
+F 3 "" H 2050 3500 60  0001 L CNN
+	1    1850 3200
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	1850 3300 2550 3300
+Wire Wire Line
+	4400 6150 4950 6150
+$Comp
+L zglue-gem1-adapter:TP_SMD1MM TP12
+U 1 1 5D935A2A
+P 5050 6150
+F 0 "TP12" V 5050 6000 50  0000 C CNN
+F 1 "TP_SMD1MM" H 5050 6050 50  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:Testpoint_smd_1mm" H 5250 6350 60  0001 L CNN
+F 3 "" H 5250 6450 60  0001 L CNN
+	1    5050 6150
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	4400 5650 5000 5650
+Text Label 4550 5650 0    50   ~ 0
+SYS_CLK
+$Comp
+L zglue-gem1-adapter:TP_SMD1MM TP17
+U 1 1 5D9390AB
+P 5100 5650
+F 0 "TP17" V 5100 5500 50  0000 C CNN
+F 1 "TP_SMD1MM" H 5100 5550 50  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:Testpoint_smd_1mm" H 5300 5850 60  0001 L CNN
+F 3 "" H 5300 5950 60  0001 L CNN
+	1    5100 5650
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	4400 5800 5000 5800
+Wire Wire Line
+	4400 5900 5000 5900
+Wire Wire Line
+	4400 6000 5000 6000
+Text Label 4550 5800 0    50   ~ 0
+USB_DET
+Text Label 4550 5400 0    50   ~ 0
+DBG_RX
+Text Label 4550 5300 0    50   ~ 0
+DBG_TX
+Text Label 4550 5500 0    50   ~ 0
+CTRL_OUT
+Wire Wire Line
+	4400 5200 5000 5200
+Text Label 4550 5200 0    50   ~ 0
+DONE
+Text Label 4550 6000 0    50   ~ 0
+USB_D_N
+Text Label 4550 5900 0    50   ~ 0
+USB_D_P
+Text Label 4550 6150 0    50   ~ 0
+ULPM_WAKE
+$Comp
+L zglue-gem1-adapter:GND #PWR07
+U 1 1 5D947939
+P 2400 6750
+F 0 "#PWR07" H 2400 6500 50  0001 C CNN
+F 1 "GND" H 2405 6577 50  0000 C CNN
+F 2 "" H 2400 6750 50  0001 C CNN
+F 3 "" H 2400 6750 50  0001 C CNN
+	1    2400 6750
+	1    0    0    -1  
+$EndComp
+Text Label 1950 5350 0    50   ~ 0
+VPLL_A
+Text Label 1950 5550 0    50   ~ 0
+VPLL_B
+Text Label 1950 5650 0    50   ~ 0
+2V5_SYS
+Text Label 1950 5450 0    50   ~ 0
+1V2_SYS_B
+Text Label 1950 5250 0    50   ~ 0
+1V2_SYS_A
+Wire Wire Line
+	2550 5250 1950 5250
+Wire Wire Line
+	2550 5350 1950 5350
+Wire Wire Line
+	2550 5450 1950 5450
+Wire Wire Line
+	2550 5550 1950 5550
+Wire Wire Line
+	2550 5650 1950 5650
+Wire Wire Line
+	2550 5800 1950 5800
+Wire Wire Line
+	2550 6000 1950 6000
+Wire Wire Line
+	2550 5900 1950 5900
+$Comp
+L zglue-gem1-adapter:TP_SMD1MM TP9
+U 1 1 5D971A5D
+P 1850 5800
+F 0 "TP9" V 1850 5650 50  0000 C CNN
+F 1 "TP_SMD1MM" H 1850 5700 50  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:Testpoint_smd_1mm" H 2050 6000 60  0001 L CNN
+F 3 "" H 2050 6100 60  0001 L CNN
+	1    1850 5800
+	0    1    1    0   
+$EndComp
+$Comp
+L zglue-gem1-adapter:TP_SMD1MM TP10
+U 1 1 5D971AC3
+P 1850 5900
+F 0 "TP10" V 1850 5750 50  0000 C CNN
+F 1 "TP_SMD1MM" H 1850 5800 50  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:Testpoint_smd_1mm" H 2050 6100 60  0001 L CNN
+F 3 "" H 2050 6200 60  0001 L CNN
+	1    1850 5900
+	0    1    1    0   
+$EndComp
+$Comp
+L zglue-gem1-adapter:TP_SMD1MM TP11
+U 1 1 5D971AF5
+P 1850 6000
+F 0 "TP11" V 1850 5850 50  0000 C CNN
+F 1 "TP_SMD1MM" H 1850 5900 50  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:Testpoint_smd_1mm" H 2050 6200 60  0001 L CNN
+F 3 "" H 2050 6300 60  0001 L CNN
+	1    1850 6000
+	0    1    1    0   
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR02
+U 1 1 5D971BCB
+P 1850 3900
+F 0 "#PWR02" H 1850 3650 50  0001 C CNN
+F 1 "GND" V 1855 3772 50  0000 R CNN
+F 2 "" H 1850 3900 50  0001 C CNN
+F 3 "" H 1850 3900 50  0001 C CNN
+	1    1850 3900
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	1850 3900 2550 3900
+Wire Wire Line
+	2550 3600 1950 3600
+Text Label 1950 3600 0    50   ~ 0
+VSENSE
+Text Label 1950 5800 0    50   ~ 0
+PIO3
+Text Label 1950 5900 0    50   ~ 0
+PIO2
+Text Label 1950 6000 0    50   ~ 0
+PIO1
+$Comp
+L zglue-gem1-adapter:R_100R_0402 R12
+U 1 1 5D984F07
+P 8800 8450
+F 0 "R12" V 8755 8520 60  0000 L CNN
+F 1 "R_100R_0402" H 8800 8300 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 9000 8650 60  0001 L CNN
+F 3 "" H 8800 8450 50  0001 C CNN
+F 4 "BOURNS" H 9000 8850 60  0001 L CNN "Manufacturer"
+F 5 "CR0402-FX-1000GLF" H 9000 8750 60  0001 L CNN "MPN"
+F 6 "100R" V 8853 8520 50  0000 L CNN "Val"
+	1    8800 8450
+	0    1    1    0   
+$EndComp
+Text Label 8250 8300 0    50   ~ 0
+CSI_D1_FP_P
+Text Label 8250 8600 0    50   ~ 0
+CSI_D1_FP_N
+Text Label 9100 8300 0    50   ~ 0
+CSI_D2_FP_P
+Text Label 9100 8600 0    50   ~ 0
+CSI_D2_FP_N
+Text Label 10000 8300 0    50   ~ 0
+CSI_CLK_FP_P
+Text Label 10000 8600 0    50   ~ 0
+CSI_CLK_FP_N
+Wire Wire Line
+	8800 8300 8250 8300
+Wire Wire Line
+	8800 8600 8250 8600
+$Comp
+L zglue-gem1-adapter:R_100R_0402 R14
+U 1 1 5D998CAA
+P 9700 8450
+F 0 "R14" V 9655 8520 60  0000 L CNN
+F 1 "R_100R_0402" H 9700 8300 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 9900 8650 60  0001 L CNN
+F 3 "" H 9700 8450 50  0001 C CNN
+F 4 "BOURNS" H 9900 8850 60  0001 L CNN "Manufacturer"
+F 5 "CR0402-FX-1000GLF" H 9900 8750 60  0001 L CNN "MPN"
+F 6 "100R" V 9753 8520 50  0000 L CNN "Val"
+	1    9700 8450
+	0    1    1    0   
+$EndComp
+$Comp
+L zglue-gem1-adapter:R_100R_0402 R23
+U 1 1 5D998D12
+P 10600 8450
+F 0 "R23" V 10555 8520 60  0000 L CNN
+F 1 "R_100R_0402" H 10600 8300 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 10800 8650 60  0001 L CNN
+F 3 "" H 10600 8450 50  0001 C CNN
+F 4 "BOURNS" H 10800 8850 60  0001 L CNN "Manufacturer"
+F 5 "CR0402-FX-1000GLF" H 10800 8750 60  0001 L CNN "MPN"
+F 6 "100R" V 10653 8520 50  0000 L CNN "Val"
+	1    10600 8450
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	9700 8600 9100 8600
+Wire Wire Line
+	9700 8300 9100 8300
+Wire Wire Line
+	10600 8300 10000 8300
+Wire Wire Line
+	10600 8600 10000 8600
+Text Label 2750 8050 0    50   ~ 0
+3V3_SYS
+Text Label 1200 8750 0    50   ~ 0
+1V8
+Text Label 1200 10450 0    50   ~ 0
+1V2
+Text Notes 8200 7600 0    79   ~ 16
+Configuration resistors
+Text Notes 1550 800  0    79   ~ 16
+GEM1 chip
+$Comp
+L zglue-gem1-adapter:C_10u_0402 C1
+U 1 1 5DA0000B
+P 1450 8200
+F 0 "C1" H 1565 8245 60  0000 L CNN
+F 1 "C_10u_0402" H 1450 8050 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-cap" H 1650 8400 60  0001 L CNN
+F 3 "" H 1450 8200 50  0001 C CNN
+F 4 "TDK" H 1650 8600 60  0001 L CNN "Manufacturer"
+F 5 "C1005X5R0J106M050BC" H 1650 8500 60  0001 L CNN "MPN"
+F 6 "10u" H 1565 8147 50  0000 L CNN "Val"
+	1    1450 8200
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:C_100n_0402_6V3 C5
+U 1 1 5DA00317
+P 2500 8200
+F 0 "C5" H 2615 8245 60  0000 L CNN
+F 1 "C_100n_0402_6V3" H 2500 8050 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-cap" H 2700 8400 60  0001 L CNN
+F 3 "" H 2500 8200 50  0001 C CNN
+F 4 "Walsin" H 2700 8600 60  0001 L CNN "Manufacturer"
+F 5 "0402X104K6R3CT" H 2700 8500 60  0001 L CNN "MPN"
+F 6 "100n" H 2615 8147 50  0000 L CNN "Val"
+	1    2500 8200
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR03
+U 1 1 5DA0044B
+P 1450 8350
+F 0 "#PWR03" H 1450 8100 50  0001 C CNN
+F 1 "GND" H 1455 8177 50  0000 C CNN
+F 2 "" H 1450 8350 50  0001 C CNN
+F 3 "" H 1450 8350 50  0001 C CNN
+	1    1450 8350
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR08
+U 1 1 5DA004B2
+P 2500 8350
+F 0 "#PWR08" H 2500 8100 50  0001 C CNN
+F 1 "GND" H 2505 8177 50  0000 C CNN
+F 2 "" H 2500 8350 50  0001 C CNN
+F 3 "" H 2500 8350 50  0001 C CNN
+	1    2500 8350
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R1
+U 1 1 5DA005FB
+P 1650 8050
+F 0 "R1" H 1650 8263 60  0000 C CNN
+F 1 "R_0R_0402" H 1650 7900 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 1850 8250 60  0001 L CNN
+F 3 "" H 1650 8050 50  0001 C CNN
+F 4 "PANASONIC" H 1850 8450 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 1850 8350 60  0001 L CNN "MPN"
+F 6 "0R" H 1650 8165 50  0000 C CNN "Val"
+	1    1650 8050
+	1    0    0    -1  
+$EndComp
+Text Label 1200 8050 0    50   ~ 0
+3V3
+Text Notes 1200 7550 0    79   ~ 16
+Voltage filtering
+Text Label 2750 8750 0    50   ~ 0
+1V8_SYS
+$Comp
+L zglue-gem1-adapter:C_100n_0402_6V3 C6
+U 1 1 5DA29CBF
+P 2500 8900
+F 0 "C6" H 2615 8945 60  0000 L CNN
+F 1 "C_100n_0402_6V3" H 2500 8750 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-cap" H 2700 9100 60  0001 L CNN
+F 3 "" H 2500 8900 50  0001 C CNN
+F 4 "Walsin" H 2700 9300 60  0001 L CNN "Manufacturer"
+F 5 "0402X104K6R3CT" H 2700 9200 60  0001 L CNN "MPN"
+F 6 "100n" H 2615 8847 50  0000 L CNN "Val"
+	1    2500 8900
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR04
+U 1 1 5DA29CC6
+P 1450 9050
+F 0 "#PWR04" H 1450 8800 50  0001 C CNN
+F 1 "GND" H 1455 8877 50  0000 C CNN
+F 2 "" H 1450 9050 50  0001 C CNN
+F 3 "" H 1450 9050 50  0001 C CNN
+	1    1450 9050
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR09
+U 1 1 5DA29CCC
+P 2500 9050
+F 0 "#PWR09" H 2500 8800 50  0001 C CNN
+F 1 "GND" H 2505 8877 50  0000 C CNN
+F 2 "" H 2500 9050 50  0001 C CNN
+F 3 "" H 2500 9050 50  0001 C CNN
+	1    2500 9050
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R2
+U 1 1 5DA29CD5
+P 1650 8750
+F 0 "R2" H 1650 8963 60  0000 C CNN
+F 1 "R_0R_0402" H 1650 8600 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 1850 8950 60  0001 L CNN
+F 3 "" H 1650 8750 50  0001 C CNN
+F 4 "PANASONIC" H 1850 9150 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 1850 9050 60  0001 L CNN "MPN"
+F 6 "0R" H 1650 8865 50  0000 C CNN "Val"
+	1    1650 8750
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:C_2u2_0402 C2
+U 1 1 5DA30683
+P 1450 8900
+F 0 "C2" H 1565 8945 60  0000 L CNN
+F 1 "C_2u2_0402" H 1450 8750 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-cap" H 1650 9100 60  0001 L CNN
+F 3 "" H 1450 8900 50  0001 C CNN
+F 4 "TDK" H 1650 9300 60  0001 L CNN "Manufacturer"
+F 5 "C1005X5R1A225K050BC" H 1650 9200 60  0001 L CNN "MPN"
+F 6 "2u2" H 1565 8847 50  0000 L CNN "Val"
+	1    1450 8900
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:C_100n_0402_6V3 C8
+U 1 1 5DA307E8
+P 3350 10650
+F 0 "C8" H 3465 10695 60  0000 L CNN
+F 1 "C_100n_0402_6V3" H 3350 10500 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-cap" H 3550 10850 60  0001 L CNN
+F 3 "" H 3350 10650 50  0001 C CNN
+F 4 "Walsin" H 3550 11050 60  0001 L CNN "Manufacturer"
+F 5 "0402X104K6R3CT" H 3550 10950 60  0001 L CNN "MPN"
+F 6 "100n" H 3465 10597 50  0000 L CNN "Val"
+	1    3350 10650
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR06
+U 1 1 5DA307EF
+P 1450 10750
+F 0 "#PWR06" H 1450 10500 50  0001 C CNN
+F 1 "GND" H 1455 10577 50  0000 C CNN
+F 2 "" H 1450 10750 50  0001 C CNN
+F 3 "" H 1450 10750 50  0001 C CNN
+	1    1450 10750
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R4
+U 1 1 5DA307FE
+P 1650 10450
+F 0 "R4" H 1650 10663 60  0000 C CNN
+F 1 "R_0R_0402" H 1650 10300 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 1850 10650 60  0001 L CNN
+F 3 "" H 1650 10450 50  0001 C CNN
+F 4 "PANASONIC" H 1850 10850 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 1850 10750 60  0001 L CNN "MPN"
+F 6 "0R" H 1650 10565 50  0000 C CNN "Val"
+	1    1650 10450
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:C_2u2_0402 C4
+U 1 1 5DA3080C
+P 1450 10600
+F 0 "C4" H 1565 10645 60  0000 L CNN
+F 1 "C_2u2_0402" H 1450 10450 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-cap" H 1650 10800 60  0001 L CNN
+F 3 "" H 1450 10600 50  0001 C CNN
+F 4 "TDK" H 1650 11000 60  0001 L CNN "Manufacturer"
+F 5 "C1005X5R1A225K050BC" H 1650 10900 60  0001 L CNN "MPN"
+F 6 "2u2" H 1565 10547 50  0000 L CNN "Val"
+	1    1450 10600
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:C_100n_0402_6V3 C9
+U 1 1 5DA37CD2
+P 3750 10650
+F 0 "C9" H 3865 10695 60  0000 L CNN
+F 1 "C_100n_0402_6V3" H 3750 10500 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-cap" H 3950 10850 60  0001 L CNN
+F 3 "" H 3750 10650 50  0001 C CNN
+F 4 "Walsin" H 3950 11050 60  0001 L CNN "Manufacturer"
+F 5 "0402X104K6R3CT" H 3950 10950 60  0001 L CNN "MPN"
+F 6 "100n" H 3865 10597 50  0000 L CNN "Val"
+	1    3750 10650
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R5
+U 1 1 5DA37D7F
+P 3050 10250
+F 0 "R5" H 3000 10350 60  0000 C CNN
+F 1 "R_0R_0402" H 3050 10100 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 3250 10450 60  0001 L CNN
+F 3 "" H 3050 10250 50  0001 C CNN
+F 4 "PANASONIC" H 3250 10650 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 3250 10550 60  0001 L CNN "MPN"
+F 6 "0R" H 3150 10350 50  0000 C CNN "Val"
+	1    3050 10250
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R6
+U 1 1 5DA37E2F
+P 3050 10450
+F 0 "R6" H 3000 10550 60  0000 C CNN
+F 1 "R_0R_0402" H 3050 10300 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 3250 10650 60  0001 L CNN
+F 3 "" H 3050 10450 50  0001 C CNN
+F 4 "PANASONIC" H 3250 10850 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 3250 10750 60  0001 L CNN "MPN"
+F 6 "0R" H 3150 10550 50  0000 C CNN "Val"
+	1    3050 10450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2800 10250 2800 10450
+Connection ~ 2800 10450
+Wire Wire Line
+	2800 10450 2900 10450
+Text Label 2300 10450 0    50   ~ 0
+1V2_SYS
+Wire Wire Line
+	3200 10250 3750 10250
+Wire Wire Line
+	3200 10450 3350 10450
+$Comp
+L zglue-gem1-adapter:GND #PWR011
+U 1 1 5DA7B022
+P 3350 10800
+F 0 "#PWR011" H 3350 10550 50  0001 C CNN
+F 1 "GND" H 3355 10627 50  0000 C CNN
+F 2 "" H 3350 10800 50  0001 C CNN
+F 3 "" H 3350 10800 50  0001 C CNN
+	1    3350 10800
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR012
+U 1 1 5DA7B06F
+P 3750 10800
+F 0 "#PWR012" H 3750 10550 50  0001 C CNN
+F 1 "GND" H 3755 10627 50  0000 C CNN
+F 2 "" H 3750 10800 50  0001 C CNN
+F 3 "" H 3750 10800 50  0001 C CNN
+	1    3750 10800
+	1    0    0    -1  
+$EndComp
+Connection ~ 3350 10450
+Wire Wire Line
+	3750 10500 3750 10250
+Connection ~ 3750 10250
+Wire Wire Line
+	3750 10250 4400 10250
+Wire Wire Line
+	3350 10500 3350 10450
+Wire Wire Line
+	3350 10450 4400 10450
+Wire Wire Line
+	2900 10250 2800 10250
+Text Label 4000 10250 0    50   ~ 0
+1V2_SYS_A
+Text Label 4000 10450 0    50   ~ 0
+1V2_SYS_B
+Text Label 4850 10450 0    50   ~ 0
+1V2_SYS
+$Comp
+L zglue-gem1-adapter:R_100R_0402 R9
+U 1 1 5DAD7DDD
+P 5450 10200
+F 0 "R9" H 5400 10300 60  0000 C CNN
+F 1 "R_100R_0402" H 5450 10050 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 5650 10400 60  0001 L CNN
+F 3 "" H 5450 10200 50  0001 C CNN
+F 4 "BOURNS" H 5650 10600 60  0001 L CNN "Manufacturer"
+F 5 "CR0402-FX-1000GLF" H 5650 10500 60  0001 L CNN "MPN"
+F 6 "100R" H 5600 10300 50  0000 C CNN "Val"
+	1    5450 10200
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:R_100R_0402 R10
+U 1 1 5DAD7E79
+P 5450 10450
+F 0 "R10" H 5400 10550 60  0000 C CNN
+F 1 "R_100R_0402" H 5450 10300 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 5650 10650 60  0001 L CNN
+F 3 "" H 5450 10450 50  0001 C CNN
+F 4 "BOURNS" H 5650 10850 60  0001 L CNN "Manufacturer"
+F 5 "CR0402-FX-1000GLF" H 5650 10750 60  0001 L CNN "MPN"
+F 6 "100R" H 5600 10550 50  0000 C CNN "Val"
+	1    5450 10450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4850 10450 5200 10450
+Wire Wire Line
+	5200 10200 5200 10450
+Connection ~ 5200 10450
+Wire Wire Line
+	5200 10450 5300 10450
+Wire Wire Line
+	5600 10450 5750 10450
+Wire Wire Line
+	5600 10200 6500 10200
+Wire Wire Line
+	5300 10200 5200 10200
+$Comp
+L zglue-gem1-adapter:C_100n_0402_6V3 C12
+U 1 1 5DB184A0
+P 5750 10700
+F 0 "C12" H 5865 10745 60  0000 L CNN
+F 1 "C_100n_0402_6V3" H 5750 10550 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-cap" H 5950 10900 60  0001 L CNN
+F 3 "" H 5750 10700 50  0001 C CNN
+F 4 "Walsin" H 5950 11100 60  0001 L CNN "Manufacturer"
+F 5 "0402X104K6R3CT" H 5950 11000 60  0001 L CNN "MPN"
+F 6 "100n" H 5865 10647 50  0000 L CNN "Val"
+	1    5750 10700
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:C_100n_0402_6V3 C14
+U 1 1 5DB185A4
+P 6500 10700
+F 0 "C14" H 6615 10745 60  0000 L CNN
+F 1 "C_100n_0402_6V3" H 6500 10550 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-cap" H 6700 10900 60  0001 L CNN
+F 3 "" H 6500 10700 50  0001 C CNN
+F 4 "Walsin" H 6700 11100 60  0001 L CNN "Manufacturer"
+F 5 "0402X104K6R3CT" H 6700 11000 60  0001 L CNN "MPN"
+F 6 "100n" H 6615 10647 50  0000 L CNN "Val"
+	1    6500 10700
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:C_10n_0402 C13
+U 1 1 5DB2894E
+P 6150 10700
+F 0 "C13" H 6265 10745 60  0000 L CNN
+F 1 "C_10n_0402" H 6150 10550 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-cap" H 6350 10900 60  0001 L CNN
+F 3 "" H 6150 10700 50  0001 C CNN
+F 4 "AVX" H 6350 11100 60  0001 L CNN "Manufacturer"
+F 5 "04025G103ZAT2A" H 6350 11000 60  0001 L CNN "MPN"
+F 6 "10n" H 6265 10647 50  0000 L CNN "Val"
+	1    6150 10700
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:C_10n_0402 C15
+U 1 1 5DB289F4
+P 6900 10700
+F 0 "C15" H 7015 10745 60  0000 L CNN
+F 1 "C_10n_0402" H 6900 10550 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-cap" H 7100 10900 60  0001 L CNN
+F 3 "" H 6900 10700 50  0001 C CNN
+F 4 "AVX" H 7100 11100 60  0001 L CNN "Manufacturer"
+F 5 "04025G103ZAT2A" H 7100 11000 60  0001 L CNN "MPN"
+F 6 "10n" H 7015 10647 50  0000 L CNN "Val"
+	1    6900 10700
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR015
+U 1 1 5DB28A9A
+P 5750 10850
+F 0 "#PWR015" H 5750 10600 50  0001 C CNN
+F 1 "GND" H 5755 10677 50  0000 C CNN
+F 2 "" H 5750 10850 50  0001 C CNN
+F 3 "" H 5750 10850 50  0001 C CNN
+	1    5750 10850
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR016
+U 1 1 5DB28AF3
+P 6150 10850
+F 0 "#PWR016" H 6150 10600 50  0001 C CNN
+F 1 "GND" H 6155 10677 50  0000 C CNN
+F 2 "" H 6150 10850 50  0001 C CNN
+F 3 "" H 6150 10850 50  0001 C CNN
+	1    6150 10850
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR017
+U 1 1 5DB28B4C
+P 6500 10850
+F 0 "#PWR017" H 6500 10600 50  0001 C CNN
+F 1 "GND" H 6505 10677 50  0000 C CNN
+F 2 "" H 6500 10850 50  0001 C CNN
+F 3 "" H 6500 10850 50  0001 C CNN
+	1    6500 10850
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR019
+U 1 1 5DB28BA5
+P 6900 10850
+F 0 "#PWR019" H 6900 10600 50  0001 C CNN
+F 1 "GND" H 6905 10677 50  0000 C CNN
+F 2 "" H 6900 10850 50  0001 C CNN
+F 3 "" H 6900 10850 50  0001 C CNN
+	1    6900 10850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5750 10450 5750 10550
+Connection ~ 5750 10450
+Wire Wire Line
+	5750 10450 6150 10450
+Wire Wire Line
+	6150 10550 6150 10450
+Connection ~ 6150 10450
+Wire Wire Line
+	6150 10450 7400 10450
+Wire Wire Line
+	6500 10550 6500 10200
+Connection ~ 6500 10200
+Wire Wire Line
+	6500 10200 6900 10200
+Wire Wire Line
+	6900 10550 6900 10200
+Connection ~ 6900 10200
+Wire Wire Line
+	6900 10200 7400 10200
+Text Label 7100 10200 0    50   ~ 0
+VPLL_A
+Text Label 7100 10450 0    50   ~ 0
+VPLL_B
+Text Label 1200 9500 0    50   ~ 0
+2V5
+Text Label 2750 9500 0    50   ~ 0
+2V5_SYS
+$Comp
+L zglue-gem1-adapter:C_100n_0402_6V3 C7
+U 1 1 5DB84A77
+P 2500 9650
+F 0 "C7" H 2615 9695 60  0000 L CNN
+F 1 "C_100n_0402_6V3" H 2500 9500 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-cap" H 2700 9850 60  0001 L CNN
+F 3 "" H 2500 9650 50  0001 C CNN
+F 4 "Walsin" H 2700 10050 60  0001 L CNN "Manufacturer"
+F 5 "0402X104K6R3CT" H 2700 9950 60  0001 L CNN "MPN"
+F 6 "100n" H 2615 9597 50  0000 L CNN "Val"
+	1    2500 9650
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR05
+U 1 1 5DB84A7E
+P 1450 9800
+F 0 "#PWR05" H 1450 9550 50  0001 C CNN
+F 1 "GND" H 1455 9627 50  0000 C CNN
+F 2 "" H 1450 9800 50  0001 C CNN
+F 3 "" H 1450 9800 50  0001 C CNN
+	1    1450 9800
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR010
+U 1 1 5DB84A84
+P 2500 9800
+F 0 "#PWR010" H 2500 9550 50  0001 C CNN
+F 1 "GND" H 2505 9627 50  0000 C CNN
+F 2 "" H 2500 9800 50  0001 C CNN
+F 3 "" H 2500 9800 50  0001 C CNN
+	1    2500 9800
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R3
+U 1 1 5DB84A8D
+P 1650 9500
+F 0 "R3" H 1650 9713 60  0000 C CNN
+F 1 "R_0R_0402" H 1650 9350 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 1850 9700 60  0001 L CNN
+F 3 "" H 1650 9500 50  0001 C CNN
+F 4 "PANASONIC" H 1850 9900 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 1850 9800 60  0001 L CNN "MPN"
+F 6 "0R" H 1650 9615 50  0000 C CNN "Val"
+	1    1650 9500
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:C_2u2_0402 C3
+U 1 1 5DB84A9B
+P 1450 9650
+F 0 "C3" H 1565 9695 60  0000 L CNN
+F 1 "C_2u2_0402" H 1450 9500 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-cap" H 1650 9850 60  0001 L CNN
+F 3 "" H 1450 9650 50  0001 C CNN
+F 4 "TDK" H 1650 10050 60  0001 L CNN "Manufacturer"
+F 5 "C1005X5R1A225K050BC" H 1650 9950 60  0001 L CNN "MPN"
+F 6 "2u2" H 1565 9597 50  0000 L CNN "Val"
+	1    1450 9650
+	1    0    0    -1  
+$EndComp
+Text Label 8250 8850 0    50   ~ 0
+CSI_OE
+$Comp
+L zglue-gem1-adapter:R_10k_0402 R13
+U 1 1 5DBA0BF8
+P 8800 9000
+F 0 "R13" V 8755 9070 60  0000 L CNN
+F 1 "R_10k_0402" H 8800 8850 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 9000 9200 60  0001 L CNN
+F 3 "" H 8800 9000 50  0001 C CNN
+F 4 "VISHAY" H 9000 9400 60  0001 L CNN "Manufacturer"
+F 5 "CRCW040210K0FKEDHP" H 9000 9300 60  0001 L CNN "MPN"
+F 6 "10k" V 8853 9070 50  0000 L CNN "Val"
+	1    8800 9000
+	0    1    1    0   
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR018
+U 1 1 5DBA0ED8
+P 8800 9150
+F 0 "#PWR018" H 8800 8900 50  0001 C CNN
+F 1 "GND" H 8805 8977 50  0000 C CNN
+F 2 "" H 8800 9150 50  0001 C CNN
+F 3 "" H 8800 9150 50  0001 C CNN
+	1    8800 9150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8800 8850 8250 8850
+$Comp
+L zglue-gem1-adapter:GND #PWR014
+U 1 1 5DBB37C8
+P 5000 8500
+F 0 "#PWR014" H 5000 8250 50  0001 C CNN
+F 1 "GND" H 5005 8327 50  0000 C CNN
+F 2 "" H 5000 8500 50  0001 C CNN
+F 3 "" H 5000 8500 50  0001 C CNN
+	1    5000 8500
+	1    0    0    -1  
+$EndComp
+Text Label 3600 8050 0    50   ~ 0
+VUSB
+$Comp
+L zglue-gem1-adapter:C_100n_0402_6V3 C11
+U 1 1 5DBBCE74
+P 5000 8350
+F 0 "C11" H 5115 8395 60  0000 L CNN
+F 1 "C_100n_0402_6V3" H 5000 8200 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-cap" H 5200 8550 60  0001 L CNN
+F 3 "" H 5000 8350 50  0001 C CNN
+F 4 "Walsin" H 5200 8750 60  0001 L CNN "Manufacturer"
+F 5 "0402X104K6R3CT" H 5200 8650 60  0001 L CNN "MPN"
+F 6 "100n" H 5115 8297 50  0000 L CNN "Val"
+	1    5000 8350
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R7
+U 1 1 5DBC635C
+P 4200 7850
+F 0 "R7" H 4150 7950 60  0000 C CNN
+F 1 "R_0R_0402" H 4200 7700 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 4400 8050 60  0001 L CNN
+F 3 "" H 4200 7850 50  0001 C CNN
+F 4 "PANASONIC" H 4400 8250 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 4400 8150 60  0001 L CNN "MPN"
+F 6 "0R" H 4300 7950 50  0000 C CNN "Val"
+	1    4200 7850
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R8
+U 1 1 5DBC6690
+P 4200 8050
+F 0 "R8" H 4150 8150 60  0000 C CNN
+F 1 "R_0R_0402" H 4200 7900 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 4400 8250 60  0001 L CNN
+F 3 "" H 4200 8050 50  0001 C CNN
+F 4 "PANASONIC" H 4400 8450 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 4400 8350 60  0001 L CNN "MPN"
+F 6 "0R" H 4300 8150 50  0000 C CNN "Val"
+	1    4200 8050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3600 8050 3950 8050
+Wire Wire Line
+	4050 7850 3950 7850
+Wire Wire Line
+	3950 7850 3950 8050
+Connection ~ 3950 8050
+Wire Wire Line
+	3950 8050 4050 8050
+Wire Wire Line
+	4350 8050 4550 8050
+$Comp
+L zglue-gem1-adapter:GND #PWR013
+U 1 1 5DBFF3AE
+P 4550 8500
+F 0 "#PWR013" H 4550 8250 50  0001 C CNN
+F 1 "GND" H 4555 8327 50  0000 C CNN
+F 2 "" H 4550 8500 50  0001 C CNN
+F 3 "" H 4550 8500 50  0001 C CNN
+	1    4550 8500
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:C_100n_0402_6V3 C10
+U 1 1 5DBFF3B7
+P 4550 8350
+F 0 "C10" H 4250 8400 60  0000 L CNN
+F 1 "C_100n_0402_6V3" H 4550 8200 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-cap" H 4750 8550 60  0001 L CNN
+F 3 "" H 4550 8350 50  0001 C CNN
+F 4 "Walsin" H 4750 8750 60  0001 L CNN "Manufacturer"
+F 5 "0402X104K6R3CT" H 4750 8650 60  0001 L CNN "MPN"
+F 6 "100n" H 4250 8300 50  0000 L CNN "Val"
+	1    4550 8350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4550 8200 4550 8050
+Connection ~ 4550 8050
+Wire Wire Line
+	4550 8050 5400 8050
+Wire Wire Line
+	4350 7850 5000 7850
+Wire Wire Line
+	5000 7850 5000 8200
+Connection ~ 5000 7850
+Wire Wire Line
+	5000 7850 5400 7850
+Text Label 1950 4000 0    50   ~ 0
+VBATH
+Text Label 8300 6000 0    50   ~ 0
+CTRL_SI
+Text Label 8300 6150 0    50   ~ 0
+CTRL_SO
+Text Label 8300 6300 0    50   ~ 0
+CTRL_SCK
+Text Label 8300 6450 0    50   ~ 0
+CTRL_SS
+Text Label 11750 8300 0    50   ~ 0
+USB_DET
+Text Label 5100 8050 0    50   ~ 0
+VDDANA
+Text Label 5100 7850 0    50   ~ 0
+VBATH
+$Comp
+L zglue-gem1-adapter:R_1k5_0402 R11
+U 1 1 5DCE918C
+P 11550 8450
+F 0 "R11" V 11500 8200 60  0000 L CNN
+F 1 "R_1k5_0402" H 11550 8300 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 11750 8650 60  0001 L CNN
+F 3 "" H 11550 8450 50  0001 C CNN
+F 4 "PANASONIC_ELECTRONIC_COMPONENTS" H 11750 8850 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2RKF1501X" H 11750 8750 60  0001 L CNN "MPN"
+F 6 "1k5" V 11600 8200 50  0000 L CNN "Val"
+	1    11550 8450
+	0    1    1    0   
+$EndComp
+Text Label 11750 8600 0    50   ~ 0
+USB_D_P
+Wire Wire Line
+	11550 8300 12100 8300
+Wire Wire Line
+	11550 8600 12100 8600
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R15
+U 1 1 5E427308
+P 9000 5000
+F 0 "R15" H 9200 5050 60  0000 C CNN
+F 1 "R_0R_0402" H 9000 4850 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 9200 5200 60  0001 L CNN
+F 3 "" H 9000 5000 50  0001 C CNN
+F 4 "PANASONIC" H 9200 5400 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 9200 5300 60  0001 L CNN "MPN"
+F 6 "0R" H 9350 5050 50  0000 C CNN "Val"
+	1    9000 5000
+	1    0    0    -1  
+$EndComp
+Text Label 8300 5000 0    50   ~ 0
+PROC_SI
+Text Label 8300 5150 0    50   ~ 0
+PROC_SO
+Text Label 8300 5300 0    50   ~ 0
+PROC_SCK
+Text Label 8300 5450 0    50   ~ 0
+PROC_SS
+Wire Wire Line
+	8300 5000 8850 5000
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R16
+U 1 1 5E4A2EF4
+P 9000 5150
+F 0 "R16" H 9200 5200 60  0000 C CNN
+F 1 "R_0R_0402" H 9000 5000 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 9200 5350 60  0001 L CNN
+F 3 "" H 9000 5150 50  0001 C CNN
+F 4 "PANASONIC" H 9200 5550 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 9200 5450 60  0001 L CNN "MPN"
+F 6 "0R" H 9350 5200 50  0000 C CNN "Val"
+	1    9000 5150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8300 5150 8850 5150
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R17
+U 1 1 5E4B81FF
+P 9000 5300
+F 0 "R17" H 9200 5350 60  0000 C CNN
+F 1 "R_0R_0402" H 9000 5150 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 9200 5500 60  0001 L CNN
+F 3 "" H 9000 5300 50  0001 C CNN
+F 4 "PANASONIC" H 9200 5700 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 9200 5600 60  0001 L CNN "MPN"
+F 6 "0R" H 9350 5350 50  0000 C CNN "Val"
+	1    9000 5300
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8300 5300 8850 5300
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R18
+U 1 1 5E4CDB99
+P 9000 5450
+F 0 "R18" H 9200 5500 60  0000 C CNN
+F 1 "R_0R_0402" H 9000 5300 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 9200 5650 60  0001 L CNN
+F 3 "" H 9000 5450 50  0001 C CNN
+F 4 "PANASONIC" H 9200 5850 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 9200 5750 60  0001 L CNN "MPN"
+F 6 "0R" H 9350 5500 50  0000 C CNN "Val"
+	1    9000 5450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8300 5450 8850 5450
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R19
+U 1 1 5E57F379
+P 9000 6000
+F 0 "R19" H 9200 6050 60  0000 C CNN
+F 1 "R_0R_0402" H 9000 5850 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 9200 6200 60  0001 L CNN
+F 3 "" H 9000 6000 50  0001 C CNN
+F 4 "PANASONIC" H 9200 6400 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 9200 6300 60  0001 L CNN "MPN"
+F 6 "0R" H 9350 6050 50  0000 C CNN "Val"
+	1    9000 6000
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8300 6000 8850 6000
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R20
+U 1 1 5E57F389
+P 9000 6150
+F 0 "R20" H 9200 6200 60  0000 C CNN
+F 1 "R_0R_0402" H 9000 6000 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 9200 6350 60  0001 L CNN
+F 3 "" H 9000 6150 50  0001 C CNN
+F 4 "PANASONIC" H 9200 6550 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 9200 6450 60  0001 L CNN "MPN"
+F 6 "0R" H 9350 6200 50  0000 C CNN "Val"
+	1    9000 6150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8300 6150 8850 6150
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R21
+U 1 1 5E57F395
+P 9000 6300
+F 0 "R21" H 9200 6350 60  0000 C CNN
+F 1 "R_0R_0402" H 9000 6150 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 9200 6500 60  0001 L CNN
+F 3 "" H 9000 6300 50  0001 C CNN
+F 4 "PANASONIC" H 9200 6700 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 9200 6600 60  0001 L CNN "MPN"
+F 6 "0R" H 9350 6350 50  0000 C CNN "Val"
+	1    9000 6300
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8300 6300 8850 6300
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R22
+U 1 1 5E57F3A1
+P 9000 6450
+F 0 "R22" H 9200 6500 60  0000 C CNN
+F 1 "R_0R_0402" H 9000 6300 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 9200 6650 60  0001 L CNN
+F 3 "" H 9000 6450 50  0001 C CNN
+F 4 "PANASONIC" H 9200 6850 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 9200 6750 60  0001 L CNN "MPN"
+F 6 "0R" H 9350 6500 50  0000 C CNN "Val"
+	1    9000 6450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8300 6450 8850 6450
+Text Notes 8250 4300 0    79   ~ 16
+Debug resistors
+Text Label 9950 5000 2    50   ~ 0
+E_PROC_SI
+Text Label 9950 5150 2    50   ~ 0
+E_PROC_SO
+Text Label 10000 5300 2    50   ~ 0
+E_PROC_SCK
+Text Label 9950 5450 2    50   ~ 0
+E_PROC_SS
+Text Label 9500 6000 0    50   ~ 0
+E_CTRL_SI
+Text Label 9500 6150 0    50   ~ 0
+E_CTRL_SO
+Text Label 9500 6300 0    50   ~ 0
+E_CTRL_SCK
+Text Label 9500 6450 0    50   ~ 0
+E_CTRL_SS
+Wire Wire Line
+	9150 5000 10100 5000
+Wire Wire Line
+	9150 5150 10100 5150
+Wire Wire Line
+	9150 5300 10100 5300
+Wire Wire Line
+	9150 5450 10100 5450
+Wire Wire Line
+	9150 6000 10100 6000
+Wire Wire Line
+	9150 6150 10100 6150
+Wire Wire Line
+	9150 6300 10100 6300
+Wire Wire Line
+	9150 6450 10100 6450
+Text Label 1950 2450 0    50   ~ 0
+MIPI_SEL
+Text Notes 2400 4700 0    50   ~ 0
+NC
+Text Notes 2400 3700 0    50   ~ 0
+NC
+Text Notes 4450 6250 0    50   ~ 0
+NC
+Text Notes 2400 4800 0    50   ~ 0
+NC
+Wire Wire Line
+	12800 8300 13550 8300
+Text Label 13250 8300 0    50   ~ 0
+CSI_INT
+Text Label 13100 8600 0    50   ~ 0
+CSI_D1_IN_P
+$Comp
+L zglue-gem1-adapter:R_220R_0402 R24
+U 1 1 5DA2E339
+P 12800 8450
+F 0 "R24" V 12755 8520 60  0000 L CNN
+F 1 "R_220R_0402" H 12800 8300 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 13000 8650 60  0001 L CNN
+F 3 "" H 12800 8450 50  0001 C CNN
+F 4 "TE_CONNECTIVITY_/_NEOHM" H 13000 8850 60  0001 L CNN "Manufacturer"
+F 5 "CRG0402J220R" H 13000 8750 60  0001 L CNN "MPN"
+F 6 "220R" V 12853 8520 50  0000 L CNN "Val"
+	1    12800 8450
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	12800 8600 13550 8600
+NoConn ~ 2550 3700
+NoConn ~ 2550 4700
+NoConn ~ 2550 4800
+NoConn ~ 4400 6250
+NoConn ~ 2550 6150
+NoConn ~ 2550 6250
+NoConn ~ 2550 6350
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R25
+U 1 1 5DC78E2D
+P 9000 4850
+F 0 "R25" H 9200 4900 60  0000 C CNN
+F 1 "R_0R_0402" H 9000 4700 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 9200 5050 60  0001 L CNN
+F 3 "" H 9000 4850 50  0001 C CNN
+F 4 "PANASONIC" H 9200 5250 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 9200 5150 60  0001 L CNN "MPN"
+F 6 "0R" H 9350 4900 50  0000 C CNN "Val"
+	1    9000 4850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8850 4850 8300 4850
+Wire Wire Line
+	9150 4850 10100 4850
+Text Label 8300 4850 0    50   ~ 0
+PROC_RST
+Text Label 9550 4850 0    50   ~ 0
+E_PROC_RST
+$Comp
+L zglue-gem1-adapter:R_0R_0402 R26
+U 1 1 5DCC1CB8
+P 9000 5850
+F 0 "R26" H 9200 5900 60  0000 C CNN
+F 1 "R_0R_0402" H 9000 5700 60  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:0402-res" H 9200 6050 60  0001 L CNN
+F 3 "" H 9000 5850 50  0001 C CNN
+F 4 "PANASONIC" H 9200 6250 60  0001 L CNN "Manufacturer"
+F 5 "ERJ2GE0R00X" H 9200 6150 60  0001 L CNN "MPN"
+F 6 "0R" H 9350 5900 50  0000 C CNN "Val"
+	1    9000 5850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8850 5850 8300 5850
+Wire Wire Line
+	9150 5850 10100 5850
+Text Label 9500 5850 0    50   ~ 0
+CTRL_RST_FLASH_SOC_CS
+Text Label 8300 5850 0    50   ~ 0
+CTRL_RST
+$Comp
+L zglue-gem1-adapter:TP_SMD1MM TP5
+U 1 1 5DB1BFE4
+P 1850 3600
+F 0 "TP5" V 1850 3500 50  0000 C CNN
+F 1 "TP_SMD1MM" H 1850 3500 50  0001 C CNN
+F 2 "zglue-dragon-adapter-footprints:Testpoint_smd_1mm" H 2050 3800 60  0001 L CNN
+F 3 "" H 2050 3900 60  0001 L CNN
+	1    1850 3600
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	1800 10450 2800 10450
+Wire Wire Line
+	1800 8050 3050 8050
+Wire Wire Line
+	1200 8050 1500 8050
+Wire Wire Line
+	1800 8750 3050 8750
+Wire Wire Line
+	1200 8750 1500 8750
+Wire Wire Line
+	1200 10450 1500 10450
+Wire Wire Line
+	1800 9500 3050 9500
+Wire Wire Line
+	1200 9500 1500 9500
+Wire Notes Line
+	650  7000 16000 7000
+Wire Notes Line
+	7750 4000 16050 4000
+NoConn ~ 12200 3350
+NoConn ~ 12200 3250
+NoConn ~ 12200 3150
+NoConn ~ 12200 3050
+NoConn ~ 12200 2950
+NoConn ~ 12200 2850
+Text Notes 11700 3350 0    50   ~ 0
+Reserved
+Text Notes 11700 3250 0    50   ~ 0
+Reserved
+Text Notes 11700 3150 0    50   ~ 0
+Reserved
+Text Notes 11700 3050 0    50   ~ 0
+Reserved
+Text Notes 11700 2950 0    50   ~ 0
+Reserved
+Text Notes 11700 2850 0    50   ~ 0
+Reserved
+Text Label 9850 2550 0    50   ~ 0
+LED3_ISINK
+Text Label 9850 2450 0    50   ~ 0
+LED2_ISINK
+Text Label 9850 2350 0    50   ~ 0
+LED1_ISINK
+Wire Wire Line
+	12150 3450 12150 3550
+Connection ~ 12150 3450
+Wire Wire Line
+	12150 3450 12200 3450
+Text Notes 12150 1400 0    50   ~ 0
+Mating - 556500488
+Text Label 11200 2550 0    50   ~ 0
+E_CTRL_SS
+Text Label 11200 2450 0    50   ~ 0
+E_CTRL_SCK
+Text Label 11200 2350 0    50   ~ 0
+E_CTRL_SO
+Text Label 11200 2250 0    50   ~ 0
+E_CTRL_SI
+Wire Wire Line
+	12200 2750 11200 2750
+Wire Wire Line
+	12150 2650 12150 3450
+Connection ~ 12150 2650
+Wire Wire Line
+	12200 2650 12150 2650
+Wire Wire Line
+	12200 2550 11200 2550
+Wire Wire Line
+	12200 2450 11200 2450
+Wire Wire Line
+	12200 2350 11200 2350
+Wire Wire Line
+	12200 2250 11200 2250
+Wire Wire Line
+	12200 2150 11200 2150
+Wire Wire Line
+	12200 2050 12150 2050
+Wire Wire Line
+	12200 1950 11200 1950
+Wire Wire Line
+	12150 2050 12150 2650
+$Comp
+L zglue-gem1-adapter:543630489 J2
+U 1 1 5DD17377
+P 12300 1300
+F 0 "J2" H 12200 1450 50  0000 C CNN
+F 1 "543630489" H 12400 1350 50  0000 C CNN
+F 2 "zglue-dragon-adapter-footprints:543630489" H 12050 -1050 50  0001 C CNN
+F 3 "https://www.molex.com/pdm_docs/sd/543630489_sd.pdf" H 12550 -1000 50  0001 C CNN
+F 4 "543630489" H 350 0   50  0001 C CNN "MPN"
+F 5 "Molex" H 350 0   50  0001 C CNN "Manufacturer"
+	1    12300 1300
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR022
+U 1 1 5E378B12
+P 12150 3550
+F 0 "#PWR022" H 12150 3300 50  0001 C CNN
+F 1 "GND" H 12155 3377 50  0000 C CNN
+F 2 "" H 12150 3550 50  0001 C CNN
+F 3 "" H 12150 3550 50  0001 C CNN
+	1    12150 3550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	12200 1850 11200 1850
+Wire Wire Line
+	12200 1750 11200 1750
+Wire Wire Line
+	12200 1650 11200 1650
+Wire Wire Line
+	12200 1550 11200 1550
+Wire Wire Line
+	12650 3450 13550 3450
+Wire Wire Line
+	12650 3350 13550 3350
+Wire Wire Line
+	12650 3250 13550 3250
+Wire Wire Line
+	12650 3150 13550 3150
+Wire Wire Line
+	12700 3050 12700 2750
+Connection ~ 12700 3050
+Wire Wire Line
+	12650 3050 12700 3050
+Wire Wire Line
+	12700 2750 12700 2450
+Connection ~ 12700 2750
+Wire Wire Line
+	12650 2750 12700 2750
+Wire Wire Line
+	12700 2450 12700 2150
+Connection ~ 12700 2450
+Wire Wire Line
+	12650 2450 12700 2450
+Wire Wire Line
+	12700 2150 12700 1850
+Connection ~ 12700 2150
+Wire Wire Line
+	12650 2150 12700 2150
+Wire Wire Line
+	12700 1850 12700 1550
+Connection ~ 12700 1850
+Wire Wire Line
+	12650 1850 12700 1850
+Wire Wire Line
+	12700 1550 12650 1550
+Wire Wire Line
+	12700 3550 12700 3050
+Wire Wire Line
+	9600 1850 10400 1850
+Wire Wire Line
+	9150 3450 8250 3450
+Wire Wire Line
+	9150 3350 8250 3350
+Wire Wire Line
+	9150 3250 8250 3250
+Wire Wire Line
+	9150 3150 8250 3150
+Wire Wire Line
+	13550 2950 12650 2950
+Wire Wire Line
+	13550 2850 12650 2850
+Wire Wire Line
+	13550 2650 12650 2650
+Wire Wire Line
+	13550 2550 12650 2550
+Wire Wire Line
+	13550 2350 12650 2350
+Wire Wire Line
+	13550 2250 12650 2250
+Wire Wire Line
+	13550 2050 12650 2050
+Wire Wire Line
+	13550 1950 12650 1950
+Wire Wire Line
+	13550 1750 12650 1750
+$Comp
+L zglue-gem1-adapter:GND #PWR023
+U 1 1 5E03411C
+P 12700 3550
+F 0 "#PWR023" H 12700 3300 50  0001 C CNN
+F 1 "GND" H 12705 3377 50  0000 C CNN
+F 2 "" H 12700 3550 50  0001 C CNN
+F 3 "" H 12700 3550 50  0001 C CNN
+	1    12700 3550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	13550 1650 12650 1650
+Text Notes 8250 800  0    79   ~ 16
+Baseboard connectors
+Wire Wire Line
+	9600 3450 10400 3450
+Wire Wire Line
+	9600 3350 10400 3350
+Wire Wire Line
+	9600 3250 10400 3250
+Wire Wire Line
+	9600 3150 10400 3150
+Wire Wire Line
+	9600 3050 10400 3050
+Wire Wire Line
+	9600 2950 10400 2950
+Wire Wire Line
+	9600 2850 10400 2850
+Wire Wire Line
+	9600 2750 10400 2750
+Wire Wire Line
+	9650 2650 9650 3650
+Connection ~ 9650 2650
+Wire Wire Line
+	9600 2650 9650 2650
+Wire Wire Line
+	9600 2550 10400 2550
+Wire Wire Line
+	9600 2450 10400 2450
+Wire Wire Line
+	9600 1550 10400 1550
+Wire Wire Line
+	9600 2350 10400 2350
+Wire Wire Line
+	9600 2250 10400 2250
+Wire Wire Line
+	9600 2050 10400 2050
+Wire Wire Line
+	9600 1950 10400 1950
+Text Label 8250 3350 0    50   ~ 0
+VUSB
+Wire Wire Line
+	9600 1750 10400 1750
+Wire Wire Line
+	9600 1650 10400 1650
+Wire Wire Line
+	9650 2150 9650 2650
+Wire Wire Line
+	9600 2150 9650 2150
+Wire Wire Line
+	9100 3050 9100 3650
+Connection ~ 9100 3050
+Wire Wire Line
+	9150 3050 9100 3050
+Wire Wire Line
+	9150 2950 8250 2950
+Wire Wire Line
+	9150 2850 8250 2850
+Wire Wire Line
+	9100 2750 9100 3050
+Connection ~ 9100 2750
+Wire Wire Line
+	9150 2750 9100 2750
+Wire Wire Line
+	9150 2650 8250 2650
+Wire Wire Line
+	9150 2550 8250 2550
+Wire Wire Line
+	9100 2450 9100 2750
+Connection ~ 9100 2450
+Wire Wire Line
+	9150 2450 9100 2450
+Wire Wire Line
+	9150 2350 8250 2350
+Wire Wire Line
+	9150 2250 8250 2250
+Wire Wire Line
+	9100 2150 9100 2450
+Connection ~ 9100 2150
+Wire Wire Line
+	9150 2150 9100 2150
+Wire Wire Line
+	9150 2050 8250 2050
+Wire Wire Line
+	9150 1950 8250 1950
+Wire Wire Line
+	9100 1850 9100 2150
+Connection ~ 9100 1850
+Wire Wire Line
+	9150 1850 9100 1850
+Wire Wire Line
+	9150 1750 8250 1750
+Wire Wire Line
+	9150 1650 8250 1650
+$Comp
+L zglue-gem1-adapter:GND #PWR021
+U 1 1 5DD4C734
+P 9650 3650
+F 0 "#PWR021" H 9650 3400 50  0001 C CNN
+F 1 "GND" H 9655 3477 50  0000 C CNN
+F 2 "" H 9650 3650 50  0001 C CNN
+F 3 "" H 9650 3650 50  0001 C CNN
+	1    9650 3650
+	1    0    0    -1  
+$EndComp
+$Comp
+L zglue-gem1-adapter:GND #PWR020
+U 1 1 5DD41DEC
+P 9100 3650
+F 0 "#PWR020" H 9100 3400 50  0001 C CNN
+F 1 "GND" H 9105 3477 50  0000 C CNN
+F 2 "" H 9100 3650 50  0001 C CNN
+F 3 "" H 9100 3650 50  0001 C CNN
+	1    9100 3650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9100 1550 9100 1850
+Wire Wire Line
+	9150 1550 9100 1550
+$Comp
+L zglue-gem1-adapter:543630489 J1
+U 1 1 5DD17041
+P 9250 1300
+F 0 "J1" H 9250 1450 50  0000 C CNN
+F 1 "543630489" H 9400 1350 50  0000 C CNN
+F 2 "zglue-dragon-adapter-footprints:543630489" H 9000 -1050 50  0001 C CNN
+F 3 "https://www.molex.com/pdm_docs/sd/543630489_sd.pdf" H 9500 -1000 50  0001 C CNN
+F 4 "543630489" H 350 0   50  0001 C CNN "MPN"
+F 5 "Molex" H 350 0   50  0001 C CNN "Manufacturer"
+	1    9250 1300
+	1    0    0    -1  
+$EndComp
+Text Notes 9150 1400 0    50   ~ 0
+Mating - 556500488
+Text Label 9850 3150 0    50   ~ 0
+1V2_SYS
+Text Label 9850 3350 0    50   ~ 0
+2V5_SYS
+Text Label 9850 3250 0    50   ~ 0
+1V8_SYS
+Text Label 9850 3450 0    50   ~ 0
+3V3_SYS
+Text Label 8250 3450 0    50   ~ 0
+VUSB
+Text Label 9850 3050 0    50   ~ 0
+I2C_1_SDA
+Text Label 9850 2950 0    50   ~ 0
+I2C_1_SCL
+Text Label 9850 2850 0    50   ~ 0
+I2C_0_SDA
+Text Label 9850 2750 0    50   ~ 0
+I2C_0_SCL
+Text Label 8250 3150 0    50   ~ 0
+USB_D_P
+Text Label 8250 3250 0    50   ~ 0
+USB_D_N
+Text Label 11200 2750 0    50   ~ 0
+DONE
+Text Label 13000 3150 0    50   ~ 0
+CTRL_OUT
+Text Label 9850 1950 0    50   ~ 0
+DBG_TX
+Text Label 9850 2050 0    50   ~ 0
+DBG_RX
+Text Label 11200 2150 0    50   ~ 0
+CTRL_RST_FLASH_SOC_CS
+Text Label 11200 1950 0    50   ~ 0
+E_PROC_SS
+Text Label 11200 1850 0    50   ~ 0
+E_PROC_SCK
+Text Label 11200 1750 0    50   ~ 0
+E_PROC_SO
+Text Label 11200 1650 0    50   ~ 0
+E_PROC_SI
+Text Label 11200 1550 0    50   ~ 0
+E_PROC_RST
+Text Label 13000 3450 0    50   ~ 0
+PROC_OUT_2
+Text Label 13000 3350 0    50   ~ 0
+PROC_OUT_1
+Text Label 13000 3250 0    50   ~ 0
+PROC_OUT_0
+Text Label 9850 2250 0    50   ~ 0
+PWR_BTN
+Text Label 9850 1850 0    50   ~ 0
+TCK
+Text Label 9850 1750 0    50   ~ 0
+TMS
+Text Label 9850 1650 0    50   ~ 0
+TDO
+Text Label 9850 1550 0    50   ~ 0
+TDI
+Text Label 8250 2950 0    50   ~ 0
+CSI_D4_IN_N
+Text Label 8250 2850 0    50   ~ 0
+CSI_D4_IN_P
+Text Label 8250 2650 0    50   ~ 0
+CSI_D3_IN_N
+Text Label 8250 2550 0    50   ~ 0
+CSI_D3_IN_P
+Text Label 8250 2350 0    50   ~ 0
+CSI_D2_IN_N
+Text Label 8250 2250 0    50   ~ 0
+CSI_D2_IN_P
+Text Label 8250 2050 0    50   ~ 0
+CSI_D1_IN_N
+Text Label 8250 1950 0    50   ~ 0
+CSI_D1_IN_P
+Text Label 8250 1750 0    50   ~ 0
+CSI_CLK_IN_N
+Text Label 8250 1650 0    50   ~ 0
+CSI_CLK_IN_P
+Text Label 13000 2950 0    50   ~ 0
+CSI_D4_OUT_N
+Text Label 13000 2850 0    50   ~ 0
+CSI_D4_OUT_P
+Text Label 13000 2650 0    50   ~ 0
+CSI_D3_OUT_N
+Text Label 13000 2550 0    50   ~ 0
+CSI_D3_OUT_P
+Text Label 13000 2350 0    50   ~ 0
+CSI_D2_OUT_N
+Text Label 13000 2250 0    50   ~ 0
+CSI_D2_OUT_P
+Text Label 13000 2050 0    50   ~ 0
+CSI_D1_OUT_N
+Text Label 13000 1950 0    50   ~ 0
+CSI_D1_OUT_P
+Text Label 13000 1750 0    50   ~ 0
+CSI_CLK_OUT_N
+Text Label 13000 1650 0    50   ~ 0
+CSI_CLK_OUT_P
+Wire Notes Line
+	7750 650  7750 11200
+Wire Notes Line
+	7750 9500 15950 9500
+Wire Notes Line
+	15950 9500 15950 9550
+Wire Notes Line
+	15950 9550 16050 9550
+$EndSCHEMATC

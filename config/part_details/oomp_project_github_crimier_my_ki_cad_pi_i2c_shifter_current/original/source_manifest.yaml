@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Raspberry Pi stuff/pi_i2c_shifter/pi_i2c_shifter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/pi_i2c_shifter/pi_i2c_shifter.kicad_pcb
+  sha256: a9c3585b611af3c2d25e764b3c966091d2217810cf49cc29b9af2c6e28e46c7f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/pi_i2c_shifter/pi_i2c_shifter.sch
+  sha256: 03d12b082e0e11eb303598c52dd44855d7ce19a25111b11301339ef48178e876
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/pi_i2c_shifter/pi_i2c_shifter.pro
+  sha256: d57bde8ef74aee7eddd8cb62ed987a0c8d7e3108a81e9f4a79e4602337424197
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/pi_i2c_shifter/pi_i2c_shifter-cache.lib
+  sha256: 8e43de02503aae6e7147572f82bc00102054ddecb9777ecda30cced387c25afa
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/pi_i2c_shifter/README.md
+  sha256: 3eee4cfd9337d2aa6492d7700ce8fb822f552d61120a962efc806207aeab9c45
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

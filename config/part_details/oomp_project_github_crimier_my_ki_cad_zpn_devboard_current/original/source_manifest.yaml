@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Raspberry Pi stuff/zpn_devboard/zpn_devboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/zpn_devboard/zpn_devboard.kicad_pcb
+  sha256: 8f41bdd83c4b5446b35e30036a3dc7d831fa966dab0b02d4099225d7cdc3001e
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/zpn_devboard/zpn_devboard.kicad_sch
+  sha256: 92afd4d3e039d79ea78bc74f495922e8488f220a0a13db1ce4b6d6a9e495f91a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/zpn_devboard/zpn_devboard.kicad_pro
+  sha256: ab965dddaa66cbcbc07daf7d9317014079acfa86587c58dd484d2a753626d52f
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/zpn_devboard/fp-lib-table
+  sha256: bb63809228c8a97717226b8b82e654fb05bf6103b0f3b6daadfc9f8756b7872e
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Raspberry%20Pi%20stuff/zpn_devboard/README.md
+  sha256: 44d8162a72d9963ea4879ccf83baff32b50b7757bb803005ed3fcb157df8036d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

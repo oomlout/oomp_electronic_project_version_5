@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Fluff/camera-fpc/camera-fpc
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Fluff/camera-fpc/camera-fpc.kicad_pcb
+  sha256: 80d9f4556fe97a145e0e9eb3b3f47d12a63fb6611cb3718a0df28b753cd1241e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Fluff/camera-fpc/camera-fpc.sch
+  sha256: e553c1cb260ad955e14f230f9e644bfe9887528e730d935b2334f9bfd3dee34a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Fluff/camera-fpc/camera-fpc.pro
+  sha256: bdb78b4392c7fe6185c85f19c066593ae501b6d4a3c4d866203998afac194700
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Fluff/camera-fpc/camera-fpc-cache.lib
+  sha256: bd731fcef0ea50ed8358025f6ca80ab2c0fd1fc40316cdd3b340d0303b8d0b4d
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Fluff/README.md
+  sha256: b47d1fd9758958c72cc070fa85205cb3ee335a3a65d3a318fb7eff3015ad4e48
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

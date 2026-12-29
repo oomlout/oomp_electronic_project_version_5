@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/CatSat.git
+upstream_commit: fad75007304b271cecf7428c48812e015e39a7cc
+upstream_ref: fad75007304b271cecf7428c48812e015e39a7cc
+upstream_design: SensorBoard/SensorBoard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/SensorBoard/SensorBoard.kicad_pcb
+  sha256: a84f4d60f5fcdbc1960b36dd763f84efa9ddeb4f40bdd82c2c28497f2d9b11d6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/SensorBoard/SensorBoard.sch
+  sha256: 1ca439bef78110990c984f53c7e9ad51b80c9bbfee1c02313bc38c2a10da4eda
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/SensorBoard/SensorBoard.pro
+  sha256: f9f05b2d412123e093ec777eedd583fa4a0e90d9a1728aa58425aaacaed9e552
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/SensorBoard/SensorBoard-cache.lib
+  sha256: 1f10b028ac08d8b4a5aedad7404d0beae9e2d30466a956c21a4ce19a7d437548
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/LICENSE
+  sha256: c00d6e73abe8346ecabddb59b143aff4ce7f6d73eceda08edf00b3b7110f228b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/README.md
+  sha256: 800be9ac9842aacaf3fc5c4d98b82772078ce5f038e3df54149318785933f71f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,9750 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "fcab69a5-408d-4d34-8e4e-dcdb5518ae2c")
+	(paper "A3")
+	(title_block
+		(title "DC-SCM Server Integration DC-SCM Debug Interposer")
+		(date "2026-07-24")
+		(rev "1.0.0")
+		(company "Antmicro Ltd")
+		(comment 1 "www.antmicro.com")
+	)
+	(lib_symbols
+		(symbol "antmicroGenericPinHeaders:PinHeader_2x5_P2.54mm_SMD"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 25.4 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "PinHeader_2x5_P2.54mm_SMD"
+				(at 25.4 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "antmicro-footprints:PinHeader_2x5_P2.54mm_SMD"
+				(at 25.4 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Datasheet" "https://eu.mouser.com/datasheet/2/527/tsm-2854655.pdf"
+				(at 25.4 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Description" "Pin Header, 2.54 mm, 2 Rows, 10 Contacts, Surface Mount"
+				(at 25.4 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "MPN" "TSM-105-01-L-DV-A"
+				(at 25.4 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Manufacturer" "Samtec"
+				(at 25.4 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Author" "Antmicro"
+				(at 25.4 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "License" "Apache-2.0"
+				(at 25.4 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "ki_keywords" "CONNECTOR, HEADER, SMT, RoHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PinHeader_2x5_P2.54mm_SMD_1_1"
+				(rectangle
+					(start 2.54 1.27)
+					(end 7.62 -11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start 3.556 0.254)
+					(end 4.064 -0.254)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start 3.556 -2.286)
+					(end 4.064 -2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start 3.556 -4.826)
+					(end 4.064 -5.334)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start 3.556 -7.366)
+					(end 4.064 -7.874)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start 3.556 -9.906)
+					(end 4.064 -10.414)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start 6.096 0.254)
+					(end 6.604 -0.254)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start 6.096 -2.286)
+					(end 6.604 -2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start 6.096 -4.826)
+					(end 6.604 -5.334)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start 6.096 -7.366)
+					(end 6.604 -7.874)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start 6.096 -9.906)
+					(end 6.604 -10.414)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -5.08 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -7.62 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -10.16 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "antmicropower:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 15.24 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "+3V3"
+				(at -3.175 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" ""
+				(at 15.24 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Datasheet" ""
+				(at 15.24 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Description" ""
+				(at 15.24 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Author" "Antmicro"
+				(at 15.24 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "License" "Apache-2.0"
+				(at 15.24 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy 0 2.54) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "+3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "antmicropower:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 8.89 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "GND"
+				(at 8.89 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" ""
+				(at 8.89 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Datasheet" ""
+				(at 8.89 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Description" ""
+				(at 8.89 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Author" "Antmicro"
+				(at 8.89 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "License" "Apache-2.0"
+				(at 8.89 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.15)
+					)
+					(justify left bottom)
+				)
+			)
+			(symbol "GND_1_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "I2C"
+		(exclude_from_sim no)
+		(at 111.76 31.75 0)
+		(effects
+			(font
+				(size 4 4)
+				(thickness 0.8)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "092fc2f6-4089-4040-b1ca-728e3781bd1f")
+	)
+	(text "SPI\n"
+		(exclude_from_sim no)
+		(at 298.45 33.02 0)
+		(effects
+			(font
+				(size 4 4)
+				(thickness 0.8)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "26a4f211-c430-457f-99f2-1e65c25cea86")
+	)
+	(text "NC-SI"
+		(exclude_from_sim no)
+		(at 303.53 173.99 0)
+		(effects
+			(font
+				(size 4 4)
+				(thickness 0.8)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "28935dcf-47f7-4c56-bf5d-272b186447f6")
+	)
+	(text "Misc + UART + JTAG"
+		(exclude_from_sim no)
+		(at 142.24 227.33 0)
+		(effects
+			(font
+				(size 4 4)
+				(thickness 0.8)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "2b7e7cdc-e1b3-4f92-ad4c-8aa56f0971fa")
+	)
+	(text "Miscellaneous"
+		(exclude_from_sim no)
+		(at 129.54 175.26 0)
+		(effects
+			(font
+				(size 4 4)
+				(thickness 0.8)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "30bdddfa-0d31-4469-b5cb-65dc8303d460")
+	)
+	(text "eSPI\n"
+		(exclude_from_sim no)
+		(at 299.72 81.28 0)
+		(effects
+			(font
+				(size 4 4)
+				(thickness 0.8)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "8f893e7c-b727-4f51-8cf0-873a336e70a4")
+	)
+	(text "QSPI"
+		(exclude_from_sim no)
+		(at 299.72 121.92 0)
+		(effects
+			(font
+				(size 4 4)
+				(thickness 0.8)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "b25da196-5daa-4f3b-abb4-a61d69cd84a4")
+	)
+	(junction
+		(at 101.6 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "050c2425-13ea-4726-b23b-1c4d09bb495b")
+	)
+	(junction
+		(at 101.6 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c8250c7-6828-4702-aed4-8e7a22e61f8b")
+	)
+	(junction
+		(at 101.6 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f380502-b1eb-465f-8c43-c87891312913")
+	)
+	(junction
+		(at 299.72 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e046dfc5-f641-470c-a41a-ff2e59792754")
+	)
+	(bus_entry
+		(at 255.27 49.53)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0144e81b-d99f-4f65-b2dc-e425bcbf21aa")
+	)
+	(bus_entry
+		(at 254 92.71)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "023e5699-e0c6-423b-93c0-30da1036bc60")
+	)
+	(bus_entry
+		(at 76.2 111.76)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04eaf8ab-ffc4-4ec8-be45-270ad24927ab")
+	)
+	(bus_entry
+		(at 76.2 87.63)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09fcbe1b-284c-46ac-9863-d85671309d20")
+	)
+	(bus_entry
+		(at 325.12 190.5)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ea07642-44b2-424d-8a01-c073fa62851e")
+	)
+	(bus_entry
+		(at 330.2 140.97)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ede77be-669c-4585-9f71-801235cc40f3")
+	)
+	(bus_entry
+		(at 139.7 41.91)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1537d6b5-96f4-4123-9709-cd53e1e8794a")
+	)
+	(bus_entry
+		(at 76.2 46.99)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18a2b255-fbe5-43d3-8297-243dc6506155")
+	)
+	(bus_entry
+		(at 334.01 92.71)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20338a68-2240-40ea-a097-ba8a5382b6de")
+	)
+	(bus_entry
+		(at 264.16 190.5)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24dbbd90-72e4-4f08-ba1f-eb6b9600c6f5")
+	)
+	(bus_entry
+		(at 76.2 116.84)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27390b80-e7a1-4fbd-8b2f-33502a815ae5")
+	)
+	(bus_entry
+		(at 139.7 143.51)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2918038a-dc52-42fe-a030-7b6e0d0bbbf7")
+	)
+	(bus_entry
+		(at 139.7 46.99)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d84cd99-0c67-4e0d-875e-37ba6fc11bd1")
+	)
+	(bus_entry
+		(at 76.2 72.39)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "300eeabe-7cad-4b20-b127-7f1eb0153f3b")
+	)
+	(bus_entry
+		(at 255.27 52.07)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30801203-10fe-4cb5-a58a-efb91a73fa9a")
+	)
+	(bus_entry
+		(at 139.7 72.39)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30fb9f4e-ab17-4544-b803-d6103bcfedd3")
+	)
+	(bus_entry
+		(at 139.7 87.63)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37a22e88-0ebc-45d0-b048-795f7e43e858")
+	)
+	(bus_entry
+		(at 254 97.79)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e591202-1347-4896-a6ba-9dd542faa172")
+	)
+	(bus_entry
+		(at 264.16 187.96)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ea26628-2565-4a7f-85bc-170dba0508bc")
+	)
+	(bus_entry
+		(at 325.12 193.04)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "426d5a76-c392-4870-8a43-c164e478e5ea")
+	)
+	(bus_entry
+		(at 331.47 54.61)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44484272-2a9a-4289-9d89-840aae46d7f1")
+	)
+	(bus_entry
+		(at 256.54 138.43)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44a46887-5089-4f12-94d9-c08e1bf75783")
+	)
+	(bus_entry
+		(at 255.27 44.45)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "453542d1-c5e1-4ad3-b674-ff7afbf8de07")
+	)
+	(bus_entry
+		(at 78.74 241.3)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "455911cc-6977-4148-90e3-89596677d7f7")
+	)
+	(bus_entry
+		(at 139.7 138.43)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49d6e728-3c63-48eb-acf0-8ae6ed928025")
+	)
+	(bus_entry
+		(at 76.2 92.71)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a760f6c-cf22-4672-9202-a5f69c60f163")
+	)
+	(bus_entry
+		(at 78.74 248.92)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c4ad313-ba25-4c17-81c3-aa085bc2d6fb")
+	)
+	(bus_entry
+		(at 76.2 62.23)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50c7c41c-b6e7-4c07-81fc-9d12b63e323e")
+	)
+	(bus_entry
+		(at 78.74 246.38)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "511e5855-9878-4a1f-9ccb-87225cd4cd14")
+	)
+	(bus_entry
+		(at 139.7 111.76)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54820b69-0856-42f1-a4d4-069abaae6b49")
+	)
+	(bus_entry
+		(at 146.05 241.3)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55153c2d-d7e4-4741-96e9-b8b44b3e0847")
+	)
+	(bus_entry
+		(at 76.2 109.22)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56650ce2-2b35-4497-a296-ca334c738c51")
+	)
+	(bus_entry
+		(at 331.47 49.53)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58bd3038-5092-438b-aeb0-0f70bd945abb")
+	)
+	(bus_entry
+		(at 139.7 64.77)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58ed60f2-1ca0-4cb3-aa67-c5828613efb7")
+	)
+	(bus_entry
+		(at 330.2 143.51)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67f6692d-bf15-4ece-897d-7573d017c01c")
+	)
+	(bus_entry
+		(at 139.7 140.97)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c7f34c8-1ff4-45f0-bc42-ab3052e36658")
+	)
+	(bus_entry
+		(at 76.2 64.77)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e530dbd-54ee-4d31-b642-624968b97c88")
+	)
+	(bus_entry
+		(at 78.74 243.84)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fd8b0c4-34dd-48b6-83b1-0a455e311d98")
+	)
+	(bus_entry
+		(at 76.2 69.85)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71ced75a-fce4-4892-b8ec-50cc94bc0914")
+	)
+	(bus_entry
+		(at 331.47 46.99)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "747e70e4-b530-4c7f-aaf7-2b995db14217")
+	)
+	(bus_entry
+		(at 139.7 92.71)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "752cefbe-f0f3-404f-a6c9-9d0aaea26b5e")
+	)
+	(bus_entry
+		(at 76.2 39.37)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76875977-3272-43d6-bbfc-e1c358f2c856")
+	)
+	(bus_entry
+		(at 331.47 52.07)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b335909-7feb-44bd-989c-a2c891086f44")
+	)
+	(bus_entry
+		(at 139.7 135.89)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e51d347-9d19-4a92-aecb-ae8a8d3c9617")
+	)
+	(bus_entry
+		(at 255.27 46.99)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "844a4f5d-5bd0-4268-9b2f-614e5a9dfccc")
+	)
+	(bus_entry
+		(at 139.7 119.38)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87744b96-4fe3-4b69-831e-1a06aec83e92")
+	)
+	(bus_entry
+		(at 334.01 90.17)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87ba6795-5e2c-47d8-8dd8-2fff8e343518")
+	)
+	(bus_entry
+		(at 76.2 41.91)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92088c76-c589-4a22-9691-1451be7119de")
+	)
+	(bus_entry
+		(at 139.7 95.25)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99682c9f-356d-4f74-a8a1-042f7f71ef99")
+	)
+	(bus_entry
+		(at 256.54 140.97)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99d7fb99-b286-4cfe-942e-91dd875e7643")
+	)
+	(bus_entry
+		(at 256.54 146.05)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99e458da-322c-4673-86e8-37d08bf574e5")
+	)
+	(bus_entry
+		(at 139.7 109.22)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f17c4ae-1e82-4390-be88-fa367a553df3")
+	)
+	(bus_entry
+		(at 334.01 95.25)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a306c507-9289-469f-9b5c-ccfb04e2e28b")
+	)
+	(bus_entry
+		(at 330.2 138.43)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a344ddc9-06f9-4a10-8d3e-3f0ccef80fd1")
+	)
+	(bus_entry
+		(at 334.01 97.79)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a71e7e8d-4f53-44d6-83c7-76e4322d5608")
+	)
+	(bus_entry
+		(at 139.7 62.23)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acdc768a-467a-495c-ae3b-ce5a33bbd079")
+	)
+	(bus_entry
+		(at 264.16 193.04)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b22e7e1c-6436-4912-b5c8-b88dbcfe8ebb")
+	)
+	(bus_entry
+		(at 76.2 119.38)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b34104de-db9c-4f7a-98f4-79133f43e6ef")
+	)
+	(bus_entry
+		(at 139.7 85.09)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b345d2b4-ad46-44dc-a50b-9e0adcb7c2f3")
+	)
+	(bus_entry
+		(at 146.05 243.84)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8ee7430-96da-4717-945a-5f96c78d6c57")
+	)
+	(bus_entry
+		(at 331.47 44.45)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9994697-e25c-4700-bcd5-3b696d240759")
+	)
+	(bus_entry
+		(at 139.7 133.35)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfb45a8a-6198-46e1-8caf-86dd90ac8a64")
+	)
+	(bus_entry
+		(at 139.7 69.85)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c271c814-3cc3-4760-910a-803283cedf0b")
+	)
+	(bus_entry
+		(at 76.2 95.25)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3b79ac5-f741-42d4-911a-4bf95d722f73")
+	)
+	(bus_entry
+		(at 76.2 133.35)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c595beaa-71e4-4f8d-b41a-b2b9eabde163")
+	)
+	(bus_entry
+		(at 76.2 85.09)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce5a40b6-78a0-437b-ab6c-da25de2d8ee9")
+	)
+	(bus_entry
+		(at 78.74 251.46)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d24a2911-76c4-4756-9f5c-88830996ebfa")
+	)
+	(bus_entry
+		(at 256.54 143.51)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d870fdb9-a1ac-4988-b24f-e3dc1c3c77d9")
+	)
+	(bus_entry
+		(at 139.7 39.37)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6af809d-6151-4bc9-8808-8bb6f23bda6a")
+	)
+	(bus_entry
+		(at 254 90.17)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e75e50b2-4b3f-4e8d-80e8-b883f7a12c54")
+	)
+	(bus_entry
+		(at 264.16 195.58)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8c69ea7-8143-4bb4-8100-cd7d2e035643")
+	)
+	(bus_entry
+		(at 139.7 116.84)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efd4c6b7-6c0e-4d4c-9040-1c1ecafd6508")
+	)
+	(bus_entry
+		(at 254 95.25)
+		(size 1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f879bcc9-d258-4f80-b6b0-7649b18633ff")
+	)
+	(bus_entry
+		(at 325.12 187.96)
+		(size -1.27 1.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbc8d723-ae7a-4115-8354-e0b0b73f5987")
+	)
+	(wire
+		(pts
+			(xy 298.45 55.88) (xy 330.2 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "003f12eb-2153-4395-a5e1-56668bb24ff4")
+	)
+	(bus
+		(pts
+			(xy 336.55 41.91) (xy 332.74 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00f01c3d-669c-4bfa-aed1-a48534474efe")
+	)
+	(bus
+		(pts
+			(xy 140.97 39.37) (xy 139.7 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01114674-849d-4f3a-8ce0-5c76df3b3e06")
+	)
+	(wire
+		(pts
+			(xy 102.87 242.57) (xy 80.01 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "015a2d1d-dfa8-4e56-a825-9f9116fd2e88")
+	)
+	(wire
+		(pts
+			(xy 298.45 93.98) (xy 332.74 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "024c41f1-9004-4efc-8819-fdfe1c3bc719")
+	)
+	(bus
+		(pts
+			(xy 325.12 190.5) (xy 325.12 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "029b5645-f429-4032-b109-e4fd2e67d223")
+	)
+	(bus
+		(pts
+			(xy 74.93 67.31) (xy 76.2 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02a319da-9f4e-4c2f-bc5d-a4e2f4f54831")
+	)
+	(bus
+		(pts
+			(xy 140.97 36.83) (xy 139.7 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02e8e95a-5078-4fde-9fe1-d4b0d2e20848")
+	)
+	(wire
+		(pts
+			(xy 100.33 198.12) (xy 102.87 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "039b8333-f723-4b90-9f0f-49c3494d9b0a")
+	)
+	(wire
+		(pts
+			(xy 100.33 193.04) (xy 102.87 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04289f3c-5cd4-4f2d-86cc-5ae7f1f6bb7e")
+	)
+	(wire
+		(pts
+			(xy 115.57 195.58) (xy 113.03 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "046293dd-12ef-4fa2-8a8d-ddc5a027ca62")
+	)
+	(wire
+		(pts
+			(xy 77.47 73.66) (xy 102.87 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06805720-5524-4b23-8f06-979320868354")
+	)
+	(wire
+		(pts
+			(xy 298.45 99.06) (xy 332.74 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06a8c2bc-2ff1-4952-a4a9-957ac79d0655")
+	)
+	(wire
+		(pts
+			(xy 77.47 71.12) (xy 102.87 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0759c791-2387-4756-9f17-9503a9e56387")
+	)
+	(bus
+		(pts
+			(xy 139.7 140.97) (xy 139.7 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0955d16a-2502-4db1-921c-e3bd8a720156")
+	)
+	(wire
+		(pts
+			(xy 299.72 189.23) (xy 323.85 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09c7d98d-3acc-402a-952a-42e8c208c34d")
+	)
+	(bus
+		(pts
+			(xy 139.7 40.64) (xy 139.7 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09df391c-1193-4057-b9f7-41f126ab1c65")
+	)
+	(bus
+		(pts
+			(xy 144.78 82.55) (xy 140.97 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a24030f-4a36-4327-8934-503fef4b96c6")
+	)
+	(bus
+		(pts
+			(xy 76.2 115.57) (xy 76.2 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a332680-351b-43a5-844e-047de657a08c")
+	)
+	(bus
+		(pts
+			(xy 76.2 110.49) (xy 76.2 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a82e325-fc61-4025-9dce-39b56d75ba45")
+	)
+	(bus
+		(pts
+			(xy 71.12 106.68) (xy 74.93 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b9ecd74-b094-40c4-89cb-d94391008598")
+	)
+	(bus
+		(pts
+			(xy 334.01 88.9) (xy 334.01 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0df37604-aa48-41aa-831d-b2156438c8d7")
+	)
+	(bus
+		(pts
+			(xy 325.12 187.96) (xy 325.12 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f4d5a90-f291-441e-85a8-f66461dc6df8")
+	)
+	(wire
+		(pts
+			(xy 101.6 91.44) (xy 102.87 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1010133a-251c-4d3c-97ab-5f80a5ea9dee")
+	)
+	(bus
+		(pts
+			(xy 140.97 62.23) (xy 139.7 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13a52101-96e6-405e-8cc0-71b59a491758")
+	)
+	(wire
+		(pts
+			(xy 299.72 149.86) (xy 303.53 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13a54bc1-f6ea-4f6c-9f59-1bad2bacf7fe")
+	)
+	(bus
+		(pts
+			(xy 74.93 106.68) (xy 76.2 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "147231e8-af59-49eb-a4a8-c5edc3eeaa89")
+	)
+	(wire
+		(pts
+			(xy 138.43 120.65) (xy 113.03 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1495fe21-476f-4802-9490-e6049b5b88dc")
+	)
+	(bus
+		(pts
+			(xy 139.7 83.82) (xy 139.7 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14c177c3-9414-45fd-a9cd-9abd2615512d")
+	)
+	(wire
+		(pts
+			(xy 287.02 101.6) (xy 288.29 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "150d065f-0f26-4a68-80b9-a9b94b9d93a6")
+	)
+	(wire
+		(pts
+			(xy 257.81 142.24) (xy 288.29 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1531f9cc-d4bd-49cc-ae86-73a074061083")
+	)
+	(bus
+		(pts
+			(xy 255.27 43.18) (xy 255.27 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16f32a9f-1e54-4a03-95ad-2fa76bcb67eb")
+	)
+	(wire
+		(pts
+			(xy 102.87 45.72) (xy 101.6 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17228904-7f59-4694-988d-98cc742e23d4")
+	)
+	(bus
+		(pts
+			(xy 140.97 138.43) (xy 139.7 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17bba4ef-1676-4ce4-a5ae-1490cec8c05b")
+	)
+	(wire
+		(pts
+			(xy 77.47 93.98) (xy 102.87 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "182769d6-c3cf-4b51-8d85-6d103a822bfa")
+	)
+	(bus
+		(pts
+			(xy 325.12 186.69) (xy 325.12 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "190d8dbf-e59e-4723-a5f8-d05dd395bc52")
+	)
+	(wire
+		(pts
+			(xy 298.45 53.34) (xy 330.2 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a0f8c61-361e-4401-99fd-35d83da7e16c")
+	)
+	(wire
+		(pts
+			(xy 113.03 50.8) (xy 114.3 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c9191d8-3481-4fcd-947a-005f14ca672b")
+	)
+	(wire
+		(pts
+			(xy 113.03 242.57) (xy 144.78 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fe5ddce-9c63-4651-9462-4f6bf5a96ca7")
+	)
+	(bus
+		(pts
+			(xy 254 90.17) (xy 254 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2099b477-3186-4c36-b050-23535ece52ea")
+	)
+	(bus
+		(pts
+			(xy 139.7 115.57) (xy 139.7 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2130523c-1664-49fb-abca-9ede0a44ba7d")
+	)
+	(bus
+		(pts
+			(xy 144.78 67.31) (xy 140.97 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2252977d-a21f-4cfd-bcdb-42162ddb94a1")
+	)
+	(bus
+		(pts
+			(xy 326.39 185.42) (xy 325.12 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22cece41-a7e8-4afa-b73a-494b0c51f801")
+	)
+	(bus
+		(pts
+			(xy 139.7 38.1) (xy 139.7 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24681188-bf4c-47ec-b40e-ca9b1e391945")
+	)
+	(bus
+		(pts
+			(xy 76.2 118.11) (xy 76.2 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24e17cfc-12cb-4f53-b7a6-dde3fa36eca3")
+	)
+	(wire
+		(pts
+			(xy 289.56 191.77) (xy 265.43 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26f0fc04-5a6a-4a7a-bcd4-a9d2905ab035")
+	)
+	(bus
+		(pts
+			(xy 76.2 91.44) (xy 76.2 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27c715d3-21a3-49e6-b4c2-daee9715177f")
+	)
+	(bus
+		(pts
+			(xy 74.93 114.3) (xy 76.2 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27d2f620-aea6-48d2-bb19-fbfa9aa90ed6")
+	)
+	(bus
+		(pts
+			(xy 339.09 87.63) (xy 335.28 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2993f3f3-4c4b-4e40-b347-cffae516a58f")
+	)
+	(bus
+		(pts
+			(xy 71.12 92.71) (xy 74.93 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a58e60c-9b02-4967-b589-d1c54a52413b")
+	)
+	(wire
+		(pts
+			(xy 77.47 86.36) (xy 102.87 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b0fb298-9634-43fc-a0e6-999d413f8bd3")
+	)
+	(wire
+		(pts
+			(xy 101.6 146.05) (xy 101.6 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b518c73-a8c2-438a-9b06-4dddb43f9b85")
+	)
+	(bus
+		(pts
+			(xy 331.47 44.45) (xy 331.47 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ca15785-ec35-4a13-a440-6a08d10d1f5c")
+	)
+	(bus
+		(pts
+			(xy 139.7 45.72) (xy 139.7 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cbc03d0-a4d0-49ae-80df-93f24f5adb72")
+	)
+	(bus
+		(pts
+			(xy 73.66 238.76) (xy 77.47 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d51ba29-4bde-412b-96c0-40abf790dccf")
+	)
+	(bus
+		(pts
+			(xy 71.12 90.17) (xy 74.93 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dd55a16-f34a-4027-9075-0b45066874b1")
+	)
+	(wire
+		(pts
+			(xy 113.03 187.96) (xy 123.19 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e809d1e-8a5e-4837-824e-7762d3ae51d3")
+	)
+	(wire
+		(pts
+			(xy 102.87 245.11) (xy 80.01 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3013f5e1-0ac5-4c48-a3ca-600782f099e6")
+	)
+	(bus
+		(pts
+			(xy 140.97 116.84) (xy 139.7 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "318c4e3f-04d5-481c-8633-776530c5e86f")
+	)
+	(wire
+		(pts
+			(xy 77.47 110.49) (xy 102.87 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31f64a9a-0f63-4984-aa7a-daa7cb377527")
+	)
+	(bus
+		(pts
+			(xy 139.7 139.7) (xy 139.7 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "334b3d02-db52-433f-bc07-62d460cd7b68")
+	)
+	(bus
+		(pts
+			(xy 255.27 44.45) (xy 255.27 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33e7369c-74a5-4fec-9d0b-9847460c9736")
+	)
+	(bus
+		(pts
+			(xy 144.78 114.3) (xy 140.97 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "349e483c-f8a4-4051-ab5b-639b50ca7734")
+	)
+	(bus
+		(pts
+			(xy 140.97 67.31) (xy 139.7 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34ffa4db-4f83-4c47-98f3-fc0acbd5fd6d")
+	)
+	(bus
+		(pts
+			(xy 74.93 44.45) (xy 76.2 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "361bd1fe-8646-4dde-808c-cd921026d1b1")
+	)
+	(bus
+		(pts
+			(xy 330.2 140.97) (xy 330.2 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37b8ac13-149b-4ac0-94a6-3b3984ab423d")
+	)
+	(wire
+		(pts
+			(xy 256.54 45.72) (xy 288.29 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "388560df-e87a-4f0d-b8ca-e02b18dac7d9")
+	)
+	(bus
+		(pts
+			(xy 140.97 92.71) (xy 139.7 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "395dc0cf-701f-4ef4-a2a4-f2fe83aab743")
+	)
+	(bus
+		(pts
+			(xy 254 92.71) (xy 254 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39a69e0b-808c-4c0c-a8d3-2496504d0418")
+	)
+	(bus
+		(pts
+			(xy 140.97 85.09) (xy 139.7 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b789a86-e6ff-40d4-8276-710253733739")
+	)
+	(bus
+		(pts
+			(xy 144.78 44.45) (xy 140.97 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3be46686-dd3c-4695-906f-8b94171389ee")
+	)
+	(bus
+		(pts
+			(xy 250.19 41.91) (xy 254 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d261d6e-b20b-4c08-9237-b05440147368")
+	)
+	(wire
+		(pts
+			(xy 138.43 134.62) (xy 113.03 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dff62c4-7c51-4018-96b7-d72dc923456d")
+	)
+	(bus
+		(pts
+			(xy 139.7 93.98) (xy 139.7 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e4dad0f-86a5-41b4-b539-8d52e979ff3d")
+	)
+	(wire
+		(pts
+			(xy 101.6 137.16) (xy 102.87 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4059aefe-5389-4a1e-aab9-90e0705a6c9f")
+	)
+	(bus
+		(pts
+			(xy 74.93 69.85) (xy 76.2 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "419a866b-d075-4e44-8bac-a575a9cc8db6")
+	)
+	(bus
+		(pts
+			(xy 139.7 110.49) (xy 139.7 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42e39886-8992-4705-b0ba-18459b29d6f1")
+	)
+	(bus
+		(pts
+			(xy 255.27 46.99) (xy 255.27 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4363709a-3c8b-4fac-bd79-4f4bac26a3cc")
+	)
+	(wire
+		(pts
+			(xy 298.45 91.44) (xy 332.74 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43b4e082-d254-46b8-8083-e6467110146f")
+	)
+	(bus
+		(pts
+			(xy 139.7 132.08) (xy 139.7 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "441e30d0-e49f-4092-ab07-7b8930592b0d")
+	)
+	(bus
+		(pts
+			(xy 335.28 135.89) (xy 331.47 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44433f0c-b33f-450e-8427-870b60248677")
+	)
+	(bus
+		(pts
+			(xy 259.08 185.42) (xy 262.89 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44da737d-45d2-4331-abdc-5444c640c230")
+	)
+	(wire
+		(pts
+			(xy 299.72 147.32) (xy 299.72 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4669e936-a15d-47e1-b1c2-bafb8603bb56")
+	)
+	(bus
+		(pts
+			(xy 76.2 132.08) (xy 76.2 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46e9834d-7622-4bd4-a2e1-5be673fa3b3a")
+	)
+	(bus
+		(pts
+			(xy 255.27 49.53) (xy 255.27 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "475a642e-da4d-42b2-9b65-e37297fd3795")
+	)
+	(bus
+		(pts
+			(xy 140.97 82.55) (xy 139.7 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b6347b2-8e93-43ae-a1f8-d288039a2c79")
+	)
+	(bus
+		(pts
+			(xy 71.12 82.55) (xy 74.93 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ef98f02-df8e-423f-b9c5-ca8409d08e6f")
+	)
+	(wire
+		(pts
+			(xy 288.29 149.86) (xy 287.02 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f1c8168-a410-471b-8d3b-9c53fa0973c3")
+	)
+	(wire
+		(pts
+			(xy 289.56 196.85) (xy 265.43 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f685b7a-3347-4d28-a9ff-83ae5b4d86d8")
+	)
+	(bus
+		(pts
+			(xy 331.47 43.18) (xy 331.47 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fc82d9d-7f70-481c-b311-ebef91c84821")
+	)
+	(bus
+		(pts
+			(xy 76.2 68.58) (xy 76.2 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "500e9b42-0e51-42a0-8b9d-675429f859f8")
+	)
+	(bus
+		(pts
+			(xy 139.7 134.62) (xy 139.7 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "503269dc-4d5f-400a-b452-5693c8ff06a5")
+	)
+	(wire
+		(pts
+			(xy 289.56 199.39) (xy 288.29 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50891b30-1936-4b36-becf-68aaf7fb1920")
+	)
+	(wire
+		(pts
+			(xy 328.93 139.7) (xy 298.45 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "519eaa6f-f841-45ac-bb27-0c00c7873511")
+	)
+	(wire
+		(pts
+			(xy 77.47 40.64) (xy 102.87 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51a3d8e7-a809-4f52-9df2-0304b4c9296b")
+	)
+	(bus
+		(pts
+			(xy 71.12 67.31) (xy 74.93 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51a45c3d-8b2e-4911-a786-6bdf357f54f7")
+	)
+	(wire
+		(pts
+			(xy 300.99 196.85) (xy 300.99 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "530e606c-1532-4511-b0e4-9f560cb480c2")
+	)
+	(bus
+		(pts
+			(xy 146.05 241.3) (xy 146.05 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "542023ec-1007-4b67-a402-27036ba75173")
+	)
+	(wire
+		(pts
+			(xy 298.45 147.32) (xy 299.72 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5479f2a7-a383-4fb4-811a-8dbfa153003b")
+	)
+	(wire
+		(pts
+			(xy 299.72 196.85) (xy 300.99 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54f5a62f-5f83-4088-8dbc-dc75167d227b")
+	)
+	(bus
+		(pts
+			(xy 147.32 238.76) (xy 146.05 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5507fa04-20b7-4882-93f2-144d50affbf3")
+	)
+	(wire
+		(pts
+			(xy 287.02 149.86) (xy 287.02 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55955bc9-00ba-4995-896e-078ded4bc94a")
+	)
+	(bus
+		(pts
+			(xy 139.7 71.12) (xy 139.7 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56f0b7d8-c3cb-43ae-8265-c97db57752f0")
+	)
+	(wire
+		(pts
+			(xy 138.43 63.5) (xy 113.03 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57db840b-c2bb-4f59-be2d-3fa85f014700")
+	)
+	(bus
+		(pts
+			(xy 71.12 59.69) (xy 74.93 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5945b910-0e3e-45be-9345-12458231a050")
+	)
+	(bus
+		(pts
+			(xy 140.97 59.69) (xy 139.7 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a1b21ac-eb24-4eb1-9381-10537e7a6b25")
+	)
+	(wire
+		(pts
+			(xy 77.47 118.11) (xy 102.87 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bf1c8ae-2ee8-45cc-a667-84ed3a25205e")
+	)
+	(wire
+		(pts
+			(xy 101.6 142.24) (xy 101.6 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c600319-f452-495d-a186-ece2ba310348")
+	)
+	(bus
+		(pts
+			(xy 251.46 135.89) (xy 255.27 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d8d2262-5955-4eb4-b4dc-ca62823d5832")
+	)
+	(wire
+		(pts
+			(xy 289.56 194.31) (xy 265.43 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "600111cf-8edf-4bfc-989f-fa77ac2e4bd9")
+	)
+	(bus
+		(pts
+			(xy 76.2 45.72) (xy 76.2 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "614bef89-1a33-4328-8817-c5f708ab5b04")
+	)
+	(wire
+		(pts
+			(xy 298.45 45.72) (xy 330.2 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "614dd01b-ab31-4e86-894e-19544570b5c3")
+	)
+	(bus
+		(pts
+			(xy 151.13 238.76) (xy 147.32 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61659214-58ca-4f47-a295-506dc2b2efb3")
+	)
+	(wire
+		(pts
+			(xy 77.47 63.5) (xy 102.87 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61acc427-b281-4826-b1eb-3f2529fd1444")
+	)
+	(bus
+		(pts
+			(xy 140.97 130.81) (xy 139.7 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62161a30-5e0a-4f31-8ec6-59d4815735a5")
+	)
+	(wire
+		(pts
+			(xy 138.43 110.49) (xy 113.03 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "622cceb6-4368-475e-bf21-29a77023ec84")
+	)
+	(bus
+		(pts
+			(xy 262.89 185.42) (xy 264.16 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "643fdb5a-5168-485c-bbff-f5cccd2bd40c")
+	)
+	(bus
+		(pts
+			(xy 139.7 107.95) (xy 139.7 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64863fcd-ff73-48a3-9c7b-3a6791df0277")
+	)
+	(wire
+		(pts
+			(xy 299.72 101.6) (xy 299.72 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64940650-54d5-43af-a491-454d8f08fb60")
+	)
+	(wire
+		(pts
+			(xy 138.43 73.66) (xy 113.03 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "659a5849-d08b-446c-a92f-ed1c3d8bf3d3")
+	)
+	(bus
+		(pts
+			(xy 144.78 116.84) (xy 140.97 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65f4aec9-58cf-47bc-b380-1ae1284e8389")
+	)
+	(bus
+		(pts
+			(xy 74.93 36.83) (xy 76.2 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "672deb9a-86ff-451f-9e12-71ac77219577")
+	)
+	(wire
+		(pts
+			(xy 113.03 193.04) (xy 115.57 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6772030c-7b7a-41ca-a930-ccef86bbc7dc")
+	)
+	(wire
+		(pts
+			(xy 113.03 68.58) (xy 114.3 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a3fb088-8a1a-4f05-9100-feef3ae8b57d")
+	)
+	(wire
+		(pts
+			(xy 102.87 247.65) (xy 80.01 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a4d0fa3-d7d4-4d00-a5c0-088293be5154")
+	)
+	(bus
+		(pts
+			(xy 334.01 90.17) (xy 334.01 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ae92074-c40c-4ffb-80f5-13769aeae342")
+	)
+	(wire
+		(pts
+			(xy 255.27 99.06) (xy 288.29 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bead14f-ad78-4b46-ba90-3e2f86562e9b")
+	)
+	(bus
+		(pts
+			(xy 74.93 62.23) (xy 76.2 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d073fbb-b834-4f80-8aea-00baa90dc731")
+	)
+	(bus
+		(pts
+			(xy 74.93 59.69) (xy 76.2 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d7476f7-10fe-4918-9d9b-5dc84f8e558e")
+	)
+	(wire
+		(pts
+			(xy 77.47 66.04) (xy 102.87 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7033e84d-d06b-4a79-8913-b4a10eb4606c")
+	)
+	(wire
+		(pts
+			(xy 298.45 96.52) (xy 332.74 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7100c6a2-a9a1-4d0c-8c31-ea18bdcb08f3")
+	)
+	(wire
+		(pts
+			(xy 101.6 144.78) (xy 101.6 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "724febfe-8c8a-4c2a-b4dd-420d25c40045")
+	)
+	(wire
+		(pts
+			(xy 101.6 187.96) (xy 102.87 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7367e3fb-a4d6-4ea7-9149-7227449bddc7")
+	)
+	(bus
+		(pts
+			(xy 71.12 39.37) (xy 74.93 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75afba43-9788-46d5-bf73-4f9165286590")
+	)
+	(bus
+		(pts
+			(xy 140.97 69.85) (xy 139.7 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76c1605e-98f7-4eb5-a938-b45690c6a869")
+	)
+	(wire
+		(pts
+			(xy 77.47 134.62) (xy 102.87 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7714de01-2be8-44c1-81eb-b1e1c2da8a00")
+	)
+	(bus
+		(pts
+			(xy 71.12 62.23) (xy 74.93 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "771b8f78-d47d-4015-82f2-85620b791ffa")
+	)
+	(wire
+		(pts
+			(xy 138.43 66.04) (xy 113.03 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "772e20a9-e6e6-40c7-bc4f-e9fe13672467")
+	)
+	(wire
+		(pts
+			(xy 255.27 91.44) (xy 288.29 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77b71f10-152f-4a64-a692-dc06281d4134")
+	)
+	(wire
+		(pts
+			(xy 255.27 93.98) (xy 288.29 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "783419db-379d-41eb-bbaf-1300ec6f0e4c")
+	)
+	(wire
+		(pts
+			(xy 101.6 50.8) (xy 102.87 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "784e60c7-ff82-447b-8016-36449bbec540")
+	)
+	(wire
+		(pts
+			(xy 77.47 88.9) (xy 102.87 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "787e11a5-ca54-4ca3-bad6-264ec9a410d7")
+	)
+	(bus
+		(pts
+			(xy 254 41.91) (xy 255.27 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78bd1a5b-bcb4-4a3b-9762-e9bbaae4cce5")
+	)
+	(bus
+		(pts
+			(xy 74.93 39.37) (xy 76.2 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79d0e661-4a09-46cb-841b-771a8f272117")
+	)
+	(wire
+		(pts
+			(xy 138.43 43.18) (xy 113.03 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a9e1b01-01b6-404e-9d7c-205f153dde99")
+	)
+	(bus
+		(pts
+			(xy 74.93 130.81) (xy 76.2 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ba7eef3-e3de-43e6-9c22-7b9392ef84a0")
+	)
+	(wire
+		(pts
+			(xy 113.03 115.57) (xy 114.3 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bc2a4e5-bafb-4590-b154-98b11ac822ff")
+	)
+	(bus
+		(pts
+			(xy 144.78 109.22) (xy 140.97 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c3bae48-caac-4caa-bb2d-716b65dfa489")
+	)
+	(wire
+		(pts
+			(xy 298.45 48.26) (xy 330.2 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c812c00-0179-4979-be8b-af5434c4c6d1")
+	)
+	(wire
+		(pts
+			(xy 328.93 142.24) (xy 298.45 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cb415cd-9c26-48df-aa2a-1f2bab996f22")
+	)
+	(bus
+		(pts
+			(xy 74.93 82.55) (xy 76.2 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ccffb79-bed9-434d-9896-f604f3fd6e67")
+	)
+	(wire
+		(pts
+			(xy 298.45 149.86) (xy 299.72 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d1667d1-1c6e-4a83-a14b-24597be0d357")
+	)
+	(wire
+		(pts
+			(xy 113.03 190.5) (xy 115.57 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e16c60b-bfbc-4f61-9174-ddb8048c01af")
+	)
+	(bus
+		(pts
+			(xy 76.2 38.1) (xy 76.2 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82caafd2-75dc-456b-95e1-25b72a0b60ac")
+	)
+	(bus
+		(pts
+			(xy 78.74 240.03) (xy 78.74 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84a66370-40d1-4efb-9959-b5c5fcc5f7ea")
+	)
+	(bus
+		(pts
+			(xy 252.73 87.63) (xy 254 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84ad8b5a-c015-4da4-afd2-49cf2fc8efa2")
+	)
+	(wire
+		(pts
+			(xy 256.54 50.8) (xy 288.29 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "853ca65b-50b7-4a84-9ed5-0b84beb0ad71")
+	)
+	(wire
+		(pts
+			(xy 115.57 198.12) (xy 113.03 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "874b6963-939d-4b20-b616-65452e4da427")
+	)
+	(bus
+		(pts
+			(xy 140.97 90.17) (xy 139.7 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "885a313e-850c-4a37-8cf7-b9d3c91762a5")
+	)
+	(bus
+		(pts
+			(xy 78.74 241.3) (xy 78.74 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89bda1ea-27c7-4a34-92b4-148ae0637723")
+	)
+	(bus
+		(pts
+			(xy 74.93 90.17) (xy 76.2 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89c2ad2d-a434-45f4-ac98-02cc709cd1ba")
+	)
+	(bus
+		(pts
+			(xy 71.12 130.81) (xy 74.93 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a18939d-52ba-4b23-96f0-8e845a76e3bc")
+	)
+	(bus
+		(pts
+			(xy 78.74 248.92) (xy 78.74 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bf8c19c-9eed-4317-bc6b-e93371b0bedf")
+	)
+	(bus
+		(pts
+			(xy 74.93 109.22) (xy 76.2 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8caa437c-89f8-4301-ab49-b77163b40665")
+	)
+	(bus
+		(pts
+			(xy 78.74 246.38) (xy 78.74 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8df7ade9-9967-4dba-8b93-b6efc578a1cc")
+	)
+	(wire
+		(pts
+			(xy 119.38 252.73) (xy 113.03 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f2bebf8-46d9-46ed-9f3a-64905d9f7bbc")
+	)
+	(bus
+		(pts
+			(xy 144.78 62.23) (xy 140.97 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f83ffb6-f383-4770-a0fa-46a8bded1155")
+	)
+	(bus
+		(pts
+			(xy 71.12 85.09) (xy 74.93 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "904f8f7f-5716-4ba2-a0c0-eed2ed14fee0")
+	)
+	(wire
+		(pts
+			(xy 138.43 40.64) (xy 113.03 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "908725a0-172e-4912-a777-d32e9efcdcb9")
+	)
+	(wire
+		(pts
+			(xy 298.45 50.8) (xy 330.2 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90f780c0-7fb7-4ad5-bf53-3f7b0fc4b6de")
+	)
+	(bus
+		(pts
+			(xy 144.78 138.43) (xy 140.97 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91e75ac1-0570-4a7e-93f1-496888ac1094")
+	)
+	(bus
+		(pts
+			(xy 256.54 143.51) (xy 256.54 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94e6b9e1-551b-4a26-ae38-4e213ed7d9bc")
+	)
+	(wire
+		(pts
+			(xy 138.43 86.36) (xy 113.03 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "953556d7-3ac9-4089-ba09-cb4bc1945f45")
+	)
+	(bus
+		(pts
+			(xy 74.93 85.09) (xy 76.2 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "953dbea5-b1d3-4c9c-a9d8-bced8668bb31")
+	)
+	(bus
+		(pts
+			(xy 140.97 133.35) (xy 139.7 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97267be0-e3de-4e2c-ba32-eb573cc77910")
+	)
+	(bus
+		(pts
+			(xy 331.47 135.89) (xy 330.2 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99427183-653b-45b8-9c6b-f988a5db12a3")
+	)
+	(bus
+		(pts
+			(xy 76.2 40.64) (xy 76.2 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a46a1d5-0a1a-4e3c-88b6-2cbf5e74c184")
+	)
+	(wire
+		(pts
+			(xy 288.29 199.39) (xy 288.29 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f3c0ad0-0a9e-416c-b8b2-3ff80e095d93")
+	)
+	(wire
+		(pts
+			(xy 113.03 45.72) (xy 114.3 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1b98029-7fcf-4e6b-bb84-32c965208ea0")
+	)
+	(bus
+		(pts
+			(xy 330.2 185.42) (xy 326.39 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2c505ea-fd98-4d26-8b09-8b1fed8f6daa")
+	)
+	(bus
+		(pts
+			(xy 71.12 36.83) (xy 74.93 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4670c0b-998f-4ad3-aa7a-715bc8e59a61")
+	)
+	(bus
+		(pts
+			(xy 76.2 86.36) (xy 76.2 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4802658-4f31-4116-bad9-0fba1fdd6d5b")
+	)
+	(wire
+		(pts
+			(xy 101.6 142.24) (xy 102.87 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5c67baa-532e-432a-848f-6c4b54f45892")
+	)
+	(wire
+		(pts
+			(xy 77.47 120.65) (xy 102.87 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a688ae8d-ce79-4f51-b1f1-52a87ce2078d")
+	)
+	(wire
+		(pts
+			(xy 138.43 142.24) (xy 113.03 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7ae79c5-6aca-460c-90ee-d1450adcd134")
+	)
+	(bus
+		(pts
+			(xy 334.01 92.71) (xy 334.01 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8a1ed1f-c25a-4c2a-8ad9-86535ccdef47")
+	)
+	(wire
+		(pts
+			(xy 113.03 139.7) (xy 138.43 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a98af164-92ca-4629-89d3-d334d55cd1e9")
+	)
+	(bus
+		(pts
+			(xy 144.78 130.81) (xy 140.97 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa27ec9b-9669-4fdb-8b8b-f7a947eb46ab")
+	)
+	(bus
+		(pts
+			(xy 256.54 140.97) (xy 256.54 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abda74c7-5983-439f-a583-1de15cbf75d9")
+	)
+	(bus
+		(pts
+			(xy 76.2 83.82) (xy 76.2 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac32d11a-6be1-4804-b5f3-07700c109038")
+	)
+	(wire
+		(pts
+			(xy 101.6 115.57) (xy 102.87 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "accb544d-b17d-47b0-9953-682a17f8154c")
+	)
+	(wire
+		(pts
+			(xy 77.47 48.26) (xy 102.87 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad1846f6-3e96-44e8-b834-0f1476e35bec")
+	)
+	(bus
+		(pts
+			(xy 144.78 69.85) (xy 140.97 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adade9b4-9f27-4b18-a3e0-5c19ed576789")
+	)
+	(wire
+		(pts
+			(xy 77.47 113.03) (xy 102.87 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b042e919-e045-4d10-a485-d24b91e0c927")
+	)
+	(wire
+		(pts
+			(xy 257.81 147.32) (xy 288.29 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b25a13e7-1c71-4e28-b2e1-fbd83fdb503f")
+	)
+	(wire
+		(pts
+			(xy 102.87 252.73) (xy 80.01 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2a4751f-8fbc-43ca-8b8f-f874747be209")
+	)
+	(bus
+		(pts
+			(xy 74.93 92.71) (xy 76.2 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3d06bca-cc3e-4d41-a89c-124213a70e67")
+	)
+	(bus
+		(pts
+			(xy 144.78 85.09) (xy 140.97 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3da2fd2-61ef-4352-851c-798eb78ceb7d")
+	)
+	(wire
+		(pts
+			(xy 138.43 48.26) (xy 113.03 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7200e33-0da6-4267-a6d7-9b7cb80939e5")
+	)
+	(bus
+		(pts
+			(xy 78.74 243.84) (xy 78.74 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b78e7833-bb3e-4009-af1b-c1d958ff607d")
+	)
+	(bus
+		(pts
+			(xy 331.47 49.53) (xy 331.47 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b80ea6c8-bc99-403a-97f8-4f4c14612347")
+	)
+	(bus
+		(pts
+			(xy 144.78 90.17) (xy 140.97 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb313e94-1ebd-4d31-99ee-9b8ef94440f2")
+	)
+	(bus
+		(pts
+			(xy 331.47 52.07) (xy 331.47 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb70ee23-5ce4-4985-bd56-423fcaad0cc2")
+	)
+	(bus
+		(pts
+			(xy 144.78 36.83) (xy 140.97 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbf89b46-3ccd-4d95-8577-374a5433e6c7")
+	)
+	(wire
+		(pts
+			(xy 256.54 53.34) (xy 288.29 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc37abcb-4c42-4730-aa8b-bd95679b10e7")
+	)
+	(wire
+		(pts
+			(xy 101.6 139.7) (xy 101.6 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc5b6753-9082-4c22-a89e-34de57abd1ff")
+	)
+	(bus
+		(pts
+			(xy 248.92 87.63) (xy 252.73 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bccfe396-2fd3-490d-b88c-46679dd52443")
+	)
+	(wire
+		(pts
+			(xy 100.33 190.5) (xy 102.87 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd2ae513-ca24-464d-8239-c191cecb4d08")
+	)
+	(wire
+		(pts
+			(xy 299.72 199.39) (xy 304.8 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdaff256-3e33-43d6-b66e-5dee454c5e6b")
+	)
+	(bus
+		(pts
+			(xy 139.7 118.11) (xy 139.7 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdb875ec-069b-4b80-9c98-85f1bc2dbf7d")
+	)
+	(bus
+		(pts
+			(xy 140.97 109.22) (xy 139.7 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0bf6a12-244a-4e7a-8e6a-724c535f129f")
+	)
+	(wire
+		(pts
+			(xy 299.72 194.31) (xy 323.85 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1dd8ef4-d3ad-480d-bc67-b44412b85220")
+	)
+	(bus
+		(pts
+			(xy 332.74 41.91) (xy 331.47 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1e4c9a9-171e-4b2d-8b7b-91bcd43109ea")
+	)
+	(wire
+		(pts
+			(xy 138.43 137.16) (xy 113.03 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c279cf74-c7d2-4fa3-bcf0-48f86385366c")
+	)
+	(bus
+		(pts
+			(xy 76.2 71.12) (xy 76.2 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c27ac356-d71e-4997-93ff-f66e6d5a4bab")
+	)
+	(wire
+		(pts
+			(xy 113.03 91.44) (xy 114.3 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c292dae8-8faa-41d0-b6f9-499c09ee8830")
+	)
+	(bus
+		(pts
+			(xy 140.97 44.45) (xy 139.7 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2aad821-460a-414e-8b6d-877d88cb7785")
+	)
+	(bus
+		(pts
+			(xy 139.7 91.44) (xy 139.7 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3755613-c668-4013-9e34-77fa8eb4f8ab")
+	)
+	(bus
+		(pts
+			(xy 71.12 69.85) (xy 74.93 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4952111-537d-4e74-a405-34a12932c4e3")
+	)
+	(wire
+		(pts
+			(xy 299.72 101.6) (xy 298.45 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c501ebb0-d9c4-4725-bf50-5645008abe47")
+	)
+	(bus
+		(pts
+			(xy 335.28 87.63) (xy 334.01 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8e8d8ac-e07d-4622-a624-227bfed62597")
+	)
+	(wire
+		(pts
+			(xy 299.72 191.77) (xy 323.85 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8ff63ff-90e3-429c-ac01-e57d81316ee5")
+	)
+	(wire
+		(pts
+			(xy 101.6 139.7) (xy 102.87 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca9cbcf7-dae6-4364-bd83-47526689910e")
+	)
+	(bus
+		(pts
+			(xy 330.2 137.16) (xy 330.2 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc57fc7a-6fdf-48de-96f6-b56da340d5f1")
+	)
+	(wire
+		(pts
+			(xy 287.02 101.6) (xy 287.02 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cca1ab04-4743-4667-8648-cae0a20b1b7f")
+	)
+	(wire
+		(pts
+			(xy 77.47 43.18) (xy 102.87 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd8a9300-6ad8-4401-abbb-876e54e90c8f")
+	)
+	(wire
+		(pts
+			(xy 328.93 144.78) (xy 298.45 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce48d1b8-735f-4f7b-8459-d3cee735ab2a")
+	)
+	(wire
+		(pts
+			(xy 288.29 55.88) (xy 285.75 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce536faf-780a-4a96-8975-892f8a397647")
+	)
+	(bus
+		(pts
+			(xy 71.12 116.84) (xy 74.93 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d02db10d-92c6-4429-9290-b8df26f485dd")
+	)
+	(bus
+		(pts
+			(xy 139.7 86.36) (xy 139.7 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d134ea80-b2f0-4775-b887-8f1fcfcde902")
+	)
+	(bus
+		(pts
+			(xy 139.7 68.58) (xy 139.7 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d16e3d5f-cf18-4360-872b-e283408c03ec")
+	)
+	(bus
+		(pts
+			(xy 76.2 60.96) (xy 76.2 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1c18b04-8c69-43a6-a84a-bf57bcfa0c95")
+	)
+	(bus
+		(pts
+			(xy 76.2 63.5) (xy 76.2 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5322df3-9152-4bb9-acfa-676c1cdc5129")
+	)
+	(wire
+		(pts
+			(xy 138.43 93.98) (xy 113.03 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d53d6d00-6e76-4f3a-9a74-cf39a64198ab")
+	)
+	(wire
+		(pts
+			(xy 257.81 144.78) (xy 288.29 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5509b8d-16dc-4f4c-a4cc-6202bd83b628")
+	)
+	(bus
+		(pts
+			(xy 139.7 60.96) (xy 139.7 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5b38d73-4ed4-4bad-983a-63fdff6c5dad")
+	)
+	(wire
+		(pts
+			(xy 77.47 96.52) (xy 102.87 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5c1f5c3-1e75-4dcd-a983-f694c1514068")
+	)
+	(bus
+		(pts
+			(xy 256.54 137.16) (xy 256.54 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7370743-6ff8-405b-add4-5157500c2c0c")
+	)
+	(bus
+		(pts
+			(xy 76.2 107.95) (xy 76.2 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d96ffc39-7a3a-4a3d-adc1-8ad61296d09a")
+	)
+	(wire
+		(pts
+			(xy 100.33 195.58) (xy 102.87 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9a7403b-b53b-4aeb-9ef3-47f4f44073a7")
+	)
+	(bus
+		(pts
+			(xy 144.78 133.35) (xy 140.97 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da01c6b1-96a8-478a-af7e-4849d26ef2f3")
+	)
+	(wire
+		(pts
+			(xy 119.38 250.19) (xy 113.03 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da080cc2-f797-48b8-ac50-16341c065cf0")
+	)
+	(wire
+		(pts
+			(xy 119.38 247.65) (xy 113.03 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daeb33db-b871-4d74-bff8-2e5d094c21f3")
+	)
+	(bus
+		(pts
+			(xy 139.7 63.5) (xy 139.7 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db9368e7-65fb-495c-9019-8376d3cab6d8")
+	)
+	(wire
+		(pts
+			(xy 289.56 189.23) (xy 265.43 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcdc7118-c2f4-4efb-b013-45b38fefdcb4")
+	)
+	(bus
+		(pts
+			(xy 71.12 109.22) (xy 74.93 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd37f6f2-1dc3-4d4a-ba94-115242857334")
+	)
+	(bus
+		(pts
+			(xy 144.78 39.37) (xy 140.97 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd67f2d3-e759-459d-9746-04fd6b89b527")
+	)
+	(bus
+		(pts
+			(xy 74.93 116.84) (xy 76.2 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e29cb3c6-2121-424d-973d-241843106faa")
+	)
+	(wire
+		(pts
+			(xy 101.6 144.78) (xy 102.87 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2e1a354-618c-43a1-a49c-d55aa8051f40")
+	)
+	(wire
+		(pts
+			(xy 102.87 68.58) (xy 101.6 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e47309fd-2361-415c-b855-fe7b46a1ef40")
+	)
+	(bus
+		(pts
+			(xy 255.27 135.89) (xy 256.54 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e47f8c91-ed4c-4e6e-a1f6-23c8f39e0690")
+	)
+	(wire
+		(pts
+			(xy 138.43 71.12) (xy 113.03 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4f841dc-e6d6-4654-9941-ccac1fcdb8e5")
+	)
+	(bus
+		(pts
+			(xy 331.47 46.99) (xy 331.47 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6cc5df0-8677-4c3a-b74a-b46fa0d8930c")
+	)
+	(wire
+		(pts
+			(xy 257.81 139.7) (xy 288.29 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8a3b501-a3f6-49e4-8a0d-98eee52dc9c3")
+	)
+	(bus
+		(pts
+			(xy 144.78 92.71) (xy 140.97 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9bd7434-046b-4737-abf3-c3e8d5c64d83")
+	)
+	(wire
+		(pts
+			(xy 138.43 88.9) (xy 113.03 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb56d328-9567-41cc-90ec-b923ecc16a26")
+	)
+	(bus
+		(pts
+			(xy 146.05 240.03) (xy 146.05 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed55a54c-937d-4d80-b655-6cd19de33fab")
+	)
+	(bus
+		(pts
+			(xy 144.78 106.68) (xy 140.97 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed886c01-ef0b-45a4-9c54-dcd001ebe20b")
+	)
+	(wire
+		(pts
+			(xy 138.43 96.52) (xy 113.03 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee8a3dc8-32d3-40d6-aee2-519ee6ca10d7")
+	)
+	(bus
+		(pts
+			(xy 254 88.9) (xy 254 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef1860fc-652f-48ce-9510-adcf05d527a4")
+	)
+	(bus
+		(pts
+			(xy 140.97 114.3) (xy 139.7 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef3d8c01-cc1f-4e9e-8147-e2bea51042ce")
+	)
+	(bus
+		(pts
+			(xy 71.12 44.45) (xy 74.93 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efebdb90-bf0d-404c-b60c-84b11b12d64a")
+	)
+	(wire
+		(pts
+			(xy 102.87 250.19) (xy 80.01 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f240b8ba-df16-4c01-a0ca-c4991e33ca3f")
+	)
+	(wire
+		(pts
+			(xy 255.27 96.52) (xy 288.29 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f28124fa-9518-4227-af76-7a353e7a685f")
+	)
+	(wire
+		(pts
+			(xy 138.43 113.03) (xy 113.03 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3f44e64-564e-409d-afab-58f517bb87bd")
+	)
+	(bus
+		(pts
+			(xy 139.7 135.89) (xy 139.7 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4009bb7-fa1a-4bd8-b030-a1bcc1799ddb")
+	)
+	(wire
+		(pts
+			(xy 113.03 144.78) (xy 138.43 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5a9bd46-1ebb-4348-bc16-1a0c416cc403")
+	)
+	(bus
+		(pts
+			(xy 76.2 93.98) (xy 76.2 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f64698cd-e99a-4516-a39e-549906a8db7e")
+	)
+	(bus
+		(pts
+			(xy 264.16 186.69) (xy 264.16 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6ef7a60-0dd3-4717-ab06-2527ce771fa9")
+	)
+	(bus
+		(pts
+			(xy 71.12 114.3) (xy 74.93 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7c487de-7225-4224-be01-ea45252b0cf2")
+	)
+	(bus
+		(pts
+			(xy 77.47 238.76) (xy 78.74 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8c4bd29-b8f2-441d-93ac-320dc4060b65")
+	)
+	(wire
+		(pts
+			(xy 138.43 118.11) (xy 113.03 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8d95e82-7dbd-45b3-845f-035aca1ae41f")
+	)
+	(wire
+		(pts
+			(xy 256.54 48.26) (xy 288.29 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9b9d895-1d88-4833-a942-7d922e7b180a")
+	)
+	(bus
+		(pts
+			(xy 144.78 59.69) (xy 140.97 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc44488e-2927-48d6-b75f-d5a9901c4c2f")
+	)
+	(bus
+		(pts
+			(xy 140.97 106.68) (xy 139.7 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff0b0d2c-f315-45a4-b346-588674c59a58")
+	)
+	(wire
+		(pts
+			(xy 113.03 245.11) (xy 144.78 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffea95a9-0ce0-4a4b-a999-72ebc6e4f0f6")
+	)
+	(label "DC_SCM_ESPI.IO3"
+		(at 309.88 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0481870c-e6d0-4176-9135-cce4b69d2ae4")
+	)
+	(label "DC_SCM_NC-SI.REF_CLK"
+		(at 288.29 189.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "098f5d21-ae91-45d3-9904-ca9d65d24594")
+	)
+	(label "DC_SCM_UART.RX"
+		(at 115.57 242.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0a3fe20d-6680-4ace-b7bd-34bd4842e8bf")
+	)
+	(label "DC_SCM_UART.TX"
+		(at 115.57 245.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f52968a-6c3b-493e-9261-f06c2ab245ff")
+	)
+	(label "DC_SCM_I2C5.SCL"
+		(at 80.01 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "132cb086-63fa-42bc-ab9a-ffcef4af0ffb")
+	)
+	(label "DC_SCM_I2C_I3C16.SCL"
+		(at 80.01 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1447962f-20b0-46d6-be83-a45080779b84")
+	)
+	(label "DC_SCM_I2C1.SCL"
+		(at 80.01 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1453c58a-2bda-4fcf-ab9a-2c4df1d60f72")
+	)
+	(label "DC_SCM_I2C2.SCL"
+		(at 80.01 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "15635bd8-a839-4809-ad9a-e6ef61129362")
+	)
+	(label "DC_SCM_I2C8.SCL"
+		(at 80.01 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "15daa231-7f06-4c6a-abe9-788b4e3eaabf")
+	)
+	(label "DC_SCM_SPI_SCMCNTRL.SCK"
+		(at 303.53 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "17d4e6cf-6743-4e3f-8f8a-6cedf44c6325")
+	)
+	(label "DC_SCM_JTAG.TDI"
+		(at 81.28 250.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1c8f5b16-9533-4e4e-9860-e6ed7bb7b07b")
+	)
+	(label "DC_SCM_I2C6.SDA"
+		(at 135.89 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1d0ff9ee-1d07-4cd2-8ee8-f464c5d9aab2")
+	)
+	(label "DC_SCM_SPI_SCMCNTRL.~{CS1}"
+		(at 303.53 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1eb74285-90be-4c7c-8caa-4c45aac91300")
+	)
+	(label "DC_SCM_ESPI.IO2"
+		(at 309.88 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "212ce89c-cb4b-40af-800c-37ee20e3e725")
+	)
+	(label "DC_SCM_ESPI.~{CS0}"
+		(at 278.13 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "22c33c83-10db-41ae-ab72-e0bcb9c97e85")
+	)
+	(label "DC_SCM_I2C8.SDA"
+		(at 135.89 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "24f1be4a-d5e0-412c-8acb-1834fa004869")
+	)
+	(label "DC_SCM_I2C0.SDA"
+		(at 135.89 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "27ac4772-a831-4020-a5f1-a201f4dda859")
+	)
+	(label "DC_SCM_I2C_I3C15.SCL"
+		(at 80.01 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "28942175-a86d-47d3-9654-4d2382990adf")
+	)
+	(label "DC_SCM_JTAG.TDO"
+		(at 81.28 247.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "29918c37-f450-43be-a19f-0378824ceb8b")
+	)
+	(label "DC_SCM_TPM_SPI.DO"
+		(at 257.81 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2bbc9c87-77f1-40b6-bdc4-c2ae733ac832")
+	)
+	(label "DC_SCM_I2C2.SDA"
+		(at 135.89 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2c1e5046-a96c-4696-b924-7d1172ba8188")
+	)
+	(label "DC_SCM_QSPI.~{CS0}"
+		(at 300.99 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "31fc55dd-a808-48f5-acc2-1fc2d22b56c0")
+	)
+	(label "DC_SCM_I2C_I3C12.SDA"
+		(at 135.89 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "35d2e672-4a1f-44b3-aff7-74e20bbd89dd")
+	)
+	(label "DC_SCM_I2C1.SDA"
+		(at 135.89 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3a7d72c8-62ee-4f7e-a8e1-35ed6ac54ab0")
+	)
+	(label "DC_SCM_ESPI.IO1"
+		(at 309.88 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3c506ff4-8289-4326-97ee-276d97d58efe")
+	)
+	(label "DC_SCM_I2C7.SCL"
+		(at 80.01 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "417b63ea-515c-4aa2-94d1-258e77763d37")
+	)
+	(label "DC_SCM_JTAG.TMS"
+		(at 81.28 242.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "46baff96-543d-4c8d-b147-449fe7f6c436")
+	)
+	(label "DC_SCM_I2C4.SCL"
+		(at 80.01 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c78efd4-4e39-4cfd-9c47-ac8df8d464ec")
+	)
+	(label "DC_SCM_SPI_SCMCNTRL.DI"
+		(at 303.53 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "60cb21b7-6b95-47f9-b030-8b6fbcb18807")
+	)
+	(label "DC_SCM_NC-SI.RXD0"
+		(at 288.29 194.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "631ac974-55cf-4b1b-8837-5158e547b6a8")
+	)
+	(label "DC_SCM_QSPI.IO1"
+		(at 285.75 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "687c1aea-02a5-4cc7-814a-137014533233")
+	)
+	(label "DC_SCM_I2C_I3C14.SCL"
+		(at 80.01 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6ae5e3b3-c9c4-4c26-b104-6714ee1f3f23")
+	)
+	(label "DC_SCM_I2C7.SDA"
+		(at 135.89 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "74acd961-66c3-4e69-9ad6-0a42b6a53016")
+	)
+	(label "DC_SCM_QSPI.IO3"
+		(at 285.75 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7a6d97b7-19bc-44c1-8e83-ef6f7c3f8db9")
+	)
+	(label "DC_SCM_I2C_I3C13.SCL"
+		(at 80.01 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7c78591f-ddc7-43d0-bb62-73f557b20977")
+	)
+	(label "DC_SCM_I2C3.SDA"
+		(at 135.89 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7c919ccc-d44c-4e6d-bc68-97055d1a8df5")
+	)
+	(label "DC_SCM_I2C_I3C17.SCL"
+		(at 80.01 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7cfc8c1d-1f47-4082-9204-baac3d6c0a83")
+	)
+	(label "DC_SCM_I2C_I3C13.SDA"
+		(at 135.89 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7e34dd7e-714c-468d-9080-5664a516b491")
+	)
+	(label "DC_SCM_QSPI.~{CS1}"
+		(at 300.99 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "812f6ce7-99c4-4781-b3ea-d493079345ca")
+	)
+	(label "DC_SCM_I2C_I3C17.SDA"
+		(at 135.89 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "81c2f032-ff3c-4926-93e9-456b569cb8ea")
+	)
+	(label "DC_SCM_QSPI.IO2"
+		(at 285.75 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "83446c20-66a5-4a86-8051-1015e28705f9")
+	)
+	(label "DC_SCM_I2C5.SDA"
+		(at 135.89 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "839ddab3-5cb1-435f-b5c7-44bc9024843c")
+	)
+	(label "DC_SCM_I2C9.SDA"
+		(at 135.89 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "902d06fc-1ae7-48e3-b85f-8f4c729a0fd0")
+	)
+	(label "DC_SCM_I2C_I3C12.SCL"
+		(at 80.01 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "922acf0a-4907-4cde-b379-75230cdfed34")
+	)
+	(label "DC_SCM_I2C_I3C18.SCL"
+		(at 135.89 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9649a1e7-c4c1-4e2e-82c7-04b338c55997")
+	)
+	(label "DC_SCM_I2C_I3C14.SDA"
+		(at 135.89 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "96ec9d0b-d5c4-4fc7-9f1c-2ef4635279d2")
+	)
+	(label "DC_SCM_I2C9.SCL"
+		(at 80.01 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "acfe8960-f13e-48fb-8201-0f09e3e71cef")
+	)
+	(label "DC_SCM_I2C_I3C18.SDA"
+		(at 135.89 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b1421ed9-5ecb-48b8-b0bf-c786168c8762")
+	)
+	(label "DC_SCM_I2C_I3C19.SCL"
+		(at 135.89 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ba96a6f0-28f7-497f-b232-c148eab3cda1")
+	)
+	(label "DC_SCM_NC-SI.TX_EN"
+		(at 300.99 189.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf32bfbc-8e25-4a31-904c-ff10afdc43d5")
+	)
+	(label "DC_SCM_NC-SI.TXD1"
+		(at 300.99 194.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c078889b-364b-44e6-820a-ceb7a81d506b")
+	)
+	(label "DC_SCM_I2C4.SDA"
+		(at 135.89 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c449a744-d81c-42f0-8b10-8986701e1170")
+	)
+	(label "DC_SCM_ESPI.IO0"
+		(at 278.13 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c891d7e5-d037-4948-8e57-accece14c392")
+	)
+	(label "DC_SCM_NC-SI.RXD1"
+		(at 288.29 196.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cb2b0f02-2e3a-4d1e-9745-ac56cc28e7a2")
+	)
+	(label "DC_SCM_QSPI.IO0"
+		(at 285.75 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cf4c2577-9399-4988-80fe-f9415b58291d")
+	)
+	(label "DC_SCM_JTAG.TCK"
+		(at 81.28 245.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d387e614-69dc-44f6-bfe9-d4aad69c1233")
+	)
+	(label "DC_SCM_I2C3.SCL"
+		(at 80.01 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d6775085-1517-46f6-9a8e-3c20c7cf007f")
+	)
+	(label "DC_SCM_I2C0.SCL"
+		(at 80.01 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d835d56b-4308-471d-b857-ebb4c13f50f9")
+	)
+	(label "DC_SCM_I2C_I3C16.SDA"
+		(at 135.89 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "daa99d4c-c371-4f34-bafc-30ba6ee4ab2b")
+	)
+	(label "DC_SCM_I2C_I3C19.SDA"
+		(at 135.89 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dc46c4db-433f-4b1b-b4ac-e7a659ebcd1c")
+	)
+	(label "DC_SCM_SPI_SCMCNTRL.~{CS0}"
+		(at 303.53 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dda0c2df-4382-431f-9c24-5279d833f41f")
+	)
+	(label "DC_SCM_TPM_SPI.DI"
+		(at 257.81 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "de1219a7-83aa-4b00-a53e-0863febb29f3")
+	)
+	(label "DC_SCM_NC-SI.CRS_DV"
+		(at 288.29 191.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e2fc5ade-5bb1-4699-94fb-8563b8ccd04c")
+	)
+	(label "DC_SCM_JTAG.TRST"
+		(at 97.79 252.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e4035ea0-3ca2-41b6-816e-a7e0d369727b")
+	)
+	(label "DC_SCM_ESPI.~{RESET}"
+		(at 278.13 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e575e53e-3433-4b15-b59b-379972994732")
+	)
+	(label "DC_SCM_I2C_I3C15.SDA"
+		(at 135.89 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e6092b46-5b76-4e6b-bf3d-acfc7d4532fa")
+	)
+	(label "DC_SCM_ESPI.~{ALERT0}"
+		(at 309.88 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e6f4a8e7-97c0-4b40-8545-07ccd2d264c2")
+	)
+	(label "DC_SCM_ESPI.SCK"
+		(at 278.13 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e8a918ba-2501-4905-848c-1321b76b670c")
+	)
+	(label "DC_SCM_QSPI.SCK"
+		(at 300.99 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eb5e2ee3-c033-4394-8bf7-8cb1c1f78cdc")
+	)
+	(label "DC_SCM_TPM_SPI.~{CS0}"
+		(at 257.81 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "edc528e1-3230-4ffe-b169-b9f2161f1aaa")
+	)
+	(label "DC_SCM_I2C6.SCL"
+		(at 80.01 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eee1cb41-9936-4915-8995-2fc594bc218a")
+	)
+	(label "DC_SCM_TPM_SPI.SCK"
+		(at 257.81 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f3d27992-62d8-4497-ae9a-ffa104edccf0")
+	)
+	(label "DC_SCM_SPI_SCMCNTRL.DO"
+		(at 303.53 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f503c0f5-5b97-4f89-a177-702c6461f3d1")
+	)
+	(label "DC_SCM_NC-SI.TXD0"
+		(at 300.99 191.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f97eb3f6-1af5-4dd6-b925-a892748052a7")
+	)
+	(hierarchical_label "DC_SCM_I2C6{I2C}"
+		(shape bidirectional)
+		(at 144.78 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0367c386-c276-4c94-8de8-11ccfbf0da42")
+	)
+	(hierarchical_label "DC_SCM_I2C6{I2C}"
+		(shape bidirectional)
+		(at 71.12 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0c9e7a66-e492-43ee-8dce-35b44a511651")
+	)
+	(hierarchical_label "DC_SCM_I2C0{I2C}"
+		(shape bidirectional)
+		(at 71.12 36.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "142a9cc9-337d-4024-98b4-419ffb108abc")
+	)
+	(hierarchical_label "DC_SCM_I2C_I3C12{I2C}"
+		(shape bidirectional)
+		(at 144.78 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "186a916b-4614-4c4f-84fc-a3126b81d834")
+	)
+	(hierarchical_label "DC_SCM_I2C2{I2C}"
+		(shape bidirectional)
+		(at 71.12 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "194d82a3-4bc6-4295-af99-aa907ad8ddf7")
+	)
+	(hierarchical_label "DC_SCM_ESPI{eSPI}"
+		(shape bidirectional)
+		(at 248.92 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1f97c922-deac-459c-80e2-02a0f2185936")
+	)
+	(hierarchical_label "DC_SCM_I2C1{I2C}"
+		(shape bidirectional)
+		(at 71.12 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "207ac268-8724-4780-8ff5-6c8e9ea2c61c")
+	)
+	(hierarchical_label "DC_SCM_I2C5{I2C}"
+		(shape bidirectional)
+		(at 144.78 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "21a05de3-c80d-48e3-ad0c-0f40d5db4346")
+	)
+	(hierarchical_label "DC_SCM_I2C_I3C18{I2C}"
+		(shape bidirectional)
+		(at 144.78 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "22874f5d-63f7-4bd3-b45c-48e865a7f1ac")
+	)
+	(hierarchical_label "DC_SCM_I2C9{I2C}"
+		(shape bidirectional)
+		(at 144.78 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2d88a93f-c82d-446a-8c69-fdc8668549a3")
+	)
+	(hierarchical_label "DC_SCM_I2C_I3C17{I2C}"
+		(shape bidirectional)
+		(at 71.12 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2e2301cc-6441-4914-90d1-89f9a4a78657")
+	)
+	(hierarchical_label "DC_SCM_I2C_I3C14{I2C}"
+		(shape bidirectional)
+		(at 71.12 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2f1e7276-c630-4747-892e-a3c73b505de3")
+	)
+	(hierarchical_label "DC_SCM_I2C7{I2C}"
+		(shape bidirectional)
+		(at 144.78 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3201bdc6-835b-4414-89fc-cf75c7932936")
+	)
+	(hierarchical_label "DC_SCM_STBY_RDY"
+		(shape output)
+		(at 100.33 195.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "32328c5c-1a87-47cc-b6dd-c55aa64a9abf")
+	)
+	(hierarchical_label "DC_SCM_QSPI{QSPI}"
+		(shape bidirectional)
+		(at 251.46 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "32430004-d883-4bd0-84e3-4323476a8c05")
+	)
+	(hierarchical_label "DC_SCM_I2C_I3C19{I2C}"
+		(shape bidirectional)
+		(at 144.78 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "36381ecf-1dcf-4002-a2b6-7998e24b890d")
+	)
+	(hierarchical_label "DC_SCM_PRSNT1_N"
+		(shape output)
+		(at 119.38 250.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "36943a17-29d9-4f87-97eb-6a13f3ee66f0")
+	)
+	(hierarchical_label "DC_SCM_I2C_I3C17{I2C}"
+		(shape bidirectional)
+		(at 144.78 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3e75162c-d59e-4090-a682-9f573fde06f5")
+	)
+	(hierarchical_label "DC_SCM_QSPI{QSPI}"
+		(shape bidirectional)
+		(at 335.28 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "432921e4-12f2-4e3c-9c9a-c2417de34e92")
+	)
+	(hierarchical_label "DC_SCM_STBY_EN"
+		(shape input)
+		(at 115.57 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "469a2a47-a829-4701-b8b9-f07bf0a59f15")
+	)
+	(hierarchical_label "DC_SCM_PECI"
+		(shape bidirectional)
+		(at 115.57 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "48cec0e8-883a-4e89-948a-fcf39e873385")
+	)
+	(hierarchical_label "DC_SCM_I2C5{I2C}"
+		(shape bidirectional)
+		(at 71.12 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4b12f34f-9abb-40c3-9f0d-387e550f7cd6")
+	)
+	(hierarchical_label "DC_SCM_ESPI{eSPI}"
+		(shape bidirectional)
+		(at 339.09 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "50b68fd3-2e4c-47aa-924c-3a5555b36573")
+	)
+	(hierarchical_label "DC_SCM_I2C9{I2C}"
+		(shape bidirectional)
+		(at 71.12 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "57a7de04-fc39-4a34-b885-f0622deadb37")
+	)
+	(hierarchical_label "DC_SCM_I2C_I3C16{I2C}"
+		(shape bidirectional)
+		(at 71.12 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5836d2c5-2a76-4a9c-a99b-c9c434427e61")
+	)
+	(hierarchical_label "DC_SCM_I2C8{I2C}"
+		(shape bidirectional)
+		(at 71.12 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5dc8bc83-7dac-4d1d-851c-5d0408731d31")
+	)
+	(hierarchical_label "DC_SCM_I2C1{I2C}"
+		(shape bidirectional)
+		(at 144.78 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5f013033-06b6-4e4b-85af-4ab0d9a94f60")
+	)
+	(hierarchical_label "DC_SCM_I2C_I3C15{I2C}"
+		(shape bidirectional)
+		(at 71.12 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "61de7dd6-18ad-4bd8-815c-8c9a76843b1a")
+	)
+	(hierarchical_label "DC_SCM_I2C7{I2C}"
+		(shape bidirectional)
+		(at 71.12 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "69bc900f-3f7c-496c-8e6e-edf423a301ca")
+	)
+	(hierarchical_label "DC_SCM_HPM_FRU"
+		(shape output)
+		(at 115.57 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6f3096e6-5bb9-4df8-8993-3b44acd9c1ec")
+	)
+	(hierarchical_label "DC_SCM_I2C_I3C12{I2C}"
+		(shape bidirectional)
+		(at 71.12 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "73210c1c-1766-4b3c-82f3-409c3907df7c")
+	)
+	(hierarchical_label "DC_SCM_12V_AUX"
+		(shape input)
+		(at 100.33 193.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7fff0981-1412-47a1-aac7-fe3f74bbc6b7")
+	)
+	(hierarchical_label "DC_SCM_NC-SI{NC-SI}"
+		(shape bidirectional)
+		(at 259.08 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "851f29e6-cf5c-4391-839c-5c738c5f1065")
+	)
+	(hierarchical_label "DC_SCM_SPI_SCMCNTRL{SPI}"
+		(shape bidirectional)
+		(at 336.55 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8c749f90-a93d-449a-bafc-f8b434637a0a")
+	)
+	(hierarchical_label "DC_SCM_I2C_I3C16{I2C}"
+		(shape bidirectional)
+		(at 144.78 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "923b0e19-e7fb-40ed-82fd-3a3911d9c372")
+	)
+	(hierarchical_label "~{DC_SCM_INTRUSION}"
+		(shape input)
+		(at 119.38 252.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "97088dae-5db5-4fe9-be08-e5d09f545533")
+	)
+	(hierarchical_label "DC_SCM_I2C3{I2C}"
+		(shape bidirectional)
+		(at 71.12 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "99707b21-64b9-4362-8a23-fd9d77f93143")
+	)
+	(hierarchical_label "DC_SCM_NC-SI{NC-SI}"
+		(shape bidirectional)
+		(at 330.2 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9ad77fa9-4af8-4825-8e59-fdf2fa1d4549")
+	)
+	(hierarchical_label "DC_SCM_I2C_I3C13{I2C}"
+		(shape bidirectional)
+		(at 144.78 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9cdbe24f-01b2-4551-91c2-055bc22376d6")
+	)
+	(hierarchical_label "~{DC_SCM_STBY_RST}"
+		(shape input)
+		(at 100.33 198.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a0edc858-0685-437a-a2e0-4bd09e5b74b8")
+	)
+	(hierarchical_label "DC_SCM_TPM_SPI{SPI}"
+		(shape bidirectional)
+		(at 250.19 41.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a1ab6d8a-cee6-461e-9bca-525d526fff5a")
+	)
+	(hierarchical_label "DC_SCM_P3V0"
+		(shape input)
+		(at 100.33 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a4f22679-760b-4228-8f9e-bef0921ccbc7")
+	)
+	(hierarchical_label "DC_SCM_I2C8{I2C}"
+		(shape bidirectional)
+		(at 144.78 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a5c174d7-2851-4d5d-be6a-3a2c628b5a61")
+	)
+	(hierarchical_label "DC_SCM_JTAG{JTAG}"
+		(shape bidirectional)
+		(at 73.66 238.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bbe3e08a-bb22-4b16-838d-87e3973c104b")
+	)
+	(hierarchical_label "DC_SCM_I2C0{I2C}"
+		(shape bidirectional)
+		(at 144.78 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c16193a7-8957-4f43-9876-d47fd182896f")
+	)
+	(hierarchical_label "DC_SCM_I2C_I3C13{I2C}"
+		(shape bidirectional)
+		(at 71.12 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c3c5b337-43ed-4174-83eb-86b6ec4d9532")
+	)
+	(hierarchical_label "DC_SCM_I2C_I3C15{I2C}"
+		(shape bidirectional)
+		(at 144.78 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c661e897-64d0-4cd6-8724-a76c561352bd")
+	)
+	(hierarchical_label "DC_SCM_I2C_I3C14{I2C}"
+		(shape bidirectional)
+		(at 144.78 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c843709f-7030-42a4-a6c1-4372fc1b9951")
+	)
+	(hierarchical_label "DC_SCM_I2C3{I2C}"
+		(shape bidirectional)
+		(at 144.78 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c9c2c261-c806-4d2c-b86f-7e71d7ab1d0d")
+	)
+	(hierarchical_label "DC_SCM_I2C4{I2C}"
+		(shape bidirectional)
+		(at 144.78 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ca500733-868c-4a22-9a22-2c990da51e74")
+	)
+	(hierarchical_label "DC_SCM_I2C2{I2C}"
+		(shape bidirectional)
+		(at 144.78 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cad6833a-b938-4231-aaac-b71756447dea")
+	)
+	(hierarchical_label "~{DC_SCM_SPI_SCMCNTRL_IRQ0}"
+		(shape output)
+		(at 285.75 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cb68cb52-fb5e-40de-95be-e68b3a9eb373")
+	)
+	(hierarchical_label "DC_SCM_UART{UART}"
+		(shape bidirectional)
+		(at 151.13 238.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "de4c67b7-6e29-46be-b534-7000fe48d3ce")
+	)
+	(hierarchical_label "DC_SCM_PRSNT0_N"
+		(shape input)
+		(at 119.38 247.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e05ab5e7-e3ba-4f4e-a958-6d47a2f87aba")
+	)
+	(hierarchical_label "DC_SCM_I2C4{I2C}"
+		(shape bidirectional)
+		(at 71.12 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e42f3e39-2d81-4932-b95f-22bd32166d13")
+	)
+	(hierarchical_label "PECI_VREF_HPM_SCM"
+		(shape output)
+		(at 115.57 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fe2c11ba-42cc-42e2-a69a-f9f7ca5bfd07")
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 330.2 139.7 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "aefea66c-a895-4999-8173-3f425270ae93")
+		(property "Netclass" "50Ohm-se"
+			(at 334.01 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 529.59 262.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 256.54 139.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f56afb93-624a-46c7-b6e0-4ee45dcc0204")
+		(property "Netclass" "50Ohm-se"
+			(at 252.73 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Component Class" ""
+			(at 57.15 262.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 287.02 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "014e819d-5a1c-45c7-b11e-4c25bca71522")
+		(property "Reference" "#PWR023"
+			(at 295.91 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 287.02 105.664 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" ""
+			(at 295.91 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 295.91 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 295.91 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 295.91 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 295.91 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "ec46934b-fae1-4976-a5c4-d53334dc5518")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 114.3 115.57 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07218189-8c87-4120-a476-94a93a27e502")
+		(property "Reference" "#PWR016"
+			(at 116.84 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 117.348 115.57 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 121.92 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 124.46 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "23350eeb-f22f-490d-9541-29c946f98ad1")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 114.3 45.72 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07b8a109-b1a5-488a-af6c-8c80e53042de")
+		(property "Reference" "#PWR012"
+			(at 116.84 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 117.348 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 121.92 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 124.46 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "7be1f27d-d7ee-45b3-8aaf-ebc32c147219")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicroGenericPinHeaders:PinHeader_2x5_P2.54mm_SMD")
+		(at 102.87 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "083f3782-eb7b-42e3-b932-ddacc47900ec")
+		(property "Reference" "J4"
+			(at 107.95 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "PinHeader_2x5_P2.54mm_SMD"
+			(at 128.27 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "antmicro-footprints:PinHeader_2x5_P2.54mm_SMD"
+			(at 128.27 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "https://eu.mouser.com/datasheet/2/527/tsm-2854655.pdf"
+			(at 128.27 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "Pin Header, 2.54 mm, 2 Rows, 10 Contacts, Surface Mount"
+			(at 128.27 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "TSM-105-01-L-DV-A"
+			(at 107.95 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
+			(at 128.27 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 128.27 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 128.27 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "6"
+			(uuid "1a07206d-48df-44c5-ba31-4eddcbf50eb8")
+		)
+		(pin "7"
+			(uuid "d4dfbf9d-7ab0-4ad9-a3f7-370702bb56f2")
+		)
+		(pin "8"
+			(uuid "15355034-c2d6-42f3-a21a-58701b21f0a8")
+		)
+		(pin "10"
+			(uuid "8012a22a-6feb-403c-a883-e9a923c4c5fb")
+		)
+		(pin "4"
+			(uuid "0c4da229-199d-43df-8ccf-5703a9df9302")
+		)
+		(pin "5"
+			(uuid "959d10db-8923-4e8c-84c4-e528b1f8bebc")
+		)
+		(pin "3"
+			(uuid "98d57689-79a1-4f51-b94e-9d7bade287c3")
+		)
+		(pin "1"
+			(uuid "4fab652a-401f-4a3b-909c-dd45e44a978f")
+		)
+		(pin "2"
+			(uuid "14952e66-fc7d-4f61-aca9-37e2a471d0b0")
+		)
+		(pin "9"
+			(uuid "585f4939-f64b-44ea-9dc0-6d3fda7f81df")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 101.6 45.72 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "106ddbf9-a725-411b-a23d-1f014055247b")
+		(property "Reference" "#PWR05"
+			(at 99.06 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 98.806 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 86.36 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 93.98 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 91.44 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "c9f3cdd4-ef35-44b5-a8ed-af3ed54d61cd")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 300.99 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "270b6900-be9f-4f7a-a20a-f70565f3db56")
+		(property "Reference" "#PWR045"
+			(at 309.88 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 300.99 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 309.88 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 309.88 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 309.88 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 309.88 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "1dd8b59a-6235-4c64-a7ee-b190af6930cf")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:+3V3")
+		(at 303.53 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "33405cc2-3e56-4ca4-87e9-dcf8eb522358")
+		(property "Reference" "#PWR027"
+			(at 318.77 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "+1V8"
+			(at 300.99 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 318.77 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 318.77 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 318.77 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 318.77 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "af4c64a2-0597-4f36-a274-1f05ff3e6028")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 101.6 91.44 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e2e6a0f-3f3d-4058-b0d1-e0273e2b4dc8")
+		(property "Reference" "#PWR08"
+			(at 99.06 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 98.806 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 86.36 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 93.98 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 91.44 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "e9aa324a-8665-413f-83f1-fbb7a26d86e9")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 114.3 50.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4afa575f-736b-4bbb-a4f3-9020a17b3845")
+		(property "Reference" "#PWR013"
+			(at 116.84 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 117.348 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 121.92 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 124.46 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "021f171c-f545-43ce-b447-fbb34f823b1f")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:+3V3")
+		(at 304.8 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "51a11fec-e961-45aa-bf5f-19302db3be76")
+		(property "Reference" "#PWR028"
+			(at 320.04 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "+1V8"
+			(at 302.26 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 320.04 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 320.04 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 320.04 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 320.04 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 320.04 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "fdbf3c14-4276-48a1-9f7d-de5efea7405d")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicroGenericPinHeaders:PinHeader_2x5_P2.54mm_SMD")
+		(at 102.87 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "54bb5ad9-c560-4046-af48-a1d733a7d03e")
+		(property "Reference" "J5"
+			(at 107.95 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "PinHeader_2x5_P2.54mm_SMD"
+			(at 128.27 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "antmicro-footprints:PinHeader_2x5_P2.54mm_SMD"
+			(at 128.27 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "https://eu.mouser.com/datasheet/2/527/tsm-2854655.pdf"
+			(at 128.27 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "Pin Header, 2.54 mm, 2 Rows, 10 Contacts, Surface Mount"
+			(at 128.27 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "TSM-105-01-L-DV-A"
+			(at 107.95 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
+			(at 128.27 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 128.27 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 128.27 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "6"
+			(uuid "d955c299-dd97-4ed2-9a38-d514bbfe63d6")
+		)
+		(pin "7"
+			(uuid "bfa904c9-5f2b-4040-911f-9cf679e68441")
+		)
+		(pin "8"
+			(uuid "c2aba2c0-a028-49b3-9160-4d6bff42ecbd")
+		)
+		(pin "10"
+			(uuid "376f6f9d-7beb-4ff3-a6b7-b7d9f55c3919")
+		)
+		(pin "4"
+			(uuid "4a28f436-c38f-4c1a-ba94-84d6e7bd2bc4")
+		)
+		(pin "5"
+			(uuid "70dc81ec-b593-4cc5-8492-e1500962d278")
+		)
+		(pin "3"
+			(uuid "a615d04d-2efd-4acb-96a1-804b9db4a89e")
+		)
+		(pin "1"
+			(uuid "16f70153-199c-4b6c-aca6-dc501c62927d")
+		)
+		(pin "2"
+			(uuid "5642ed03-17b0-4932-ba19-51f12f092e32")
+		)
+		(pin "9"
+			(uuid "2f2b7943-18bc-4a24-9f5b-56cb3424d8a2")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 114.3 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5fe7dfb3-c7b7-483f-9984-ffc9a526449b")
+		(property "Reference" "#PWR015"
+			(at 116.84 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 117.348 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 121.92 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 124.46 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "90574a80-2482-4003-bdc1-df2cd7180156")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicroGenericPinHeaders:PinHeader_2x5_P2.54mm_SMD")
+		(at 102.87 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "643878da-5f13-44df-a5db-5c5c8088cba6")
+		(property "Reference" "J7"
+			(at 107.95 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "PinHeader_2x5_P2.54mm_SMD"
+			(at 128.27 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "antmicro-footprints:PinHeader_2x5_P2.54mm_SMD"
+			(at 128.27 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "https://eu.mouser.com/datasheet/2/527/tsm-2854655.pdf"
+			(at 128.27 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "Pin Header, 2.54 mm, 2 Rows, 10 Contacts, Surface Mount"
+			(at 128.27 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "TSM-105-01-L-DV-A"
+			(at 107.95 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
+			(at 128.27 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 128.27 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 128.27 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "6"
+			(uuid "15aa0aac-f842-4731-8f2a-e1c6fc89979c")
+		)
+		(pin "7"
+			(uuid "0c735db6-265c-4b85-9fd7-ab5d41456d21")
+		)
+		(pin "8"
+			(uuid "4f58d5ed-3e7f-49d8-95f9-df7459c5be73")
+		)
+		(pin "10"
+			(uuid "acd268b9-61c7-42a3-9a65-7d7e874d444d")
+		)
+		(pin "4"
+			(uuid "d022f264-59e8-4e79-886c-b8af0477326b")
+		)
+		(pin "5"
+			(uuid "eee0b543-d988-4186-8e45-1a0153a566ff")
+		)
+		(pin "3"
+			(uuid "43cfe6e8-5b05-4517-a791-26185ed10e57")
+		)
+		(pin "1"
+			(uuid "effb3eae-3ac5-4fba-a48a-a5f59af3f680")
+		)
+		(pin "2"
+			(uuid "a5fa669c-38fa-4f5a-8b52-8a73dedb02f5")
+		)
+		(pin "9"
+			(uuid "d8578285-006f-4e6a-861e-924b30f32a88")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 299.72 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6aaecc36-2bfa-4c72-866b-ad3e9f8f6bfc")
+		(property "Reference" "#PWR026"
+			(at 308.61 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 299.72 105.664 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify top)
+			)
+		)
+		(property "Footprint" ""
+			(at 308.61 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 308.61 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 308.61 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 308.61 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 308.61 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "1851c766-1095-4b2b-80ab-ab518777c493")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicroGenericPinHeaders:PinHeader_2x5_P2.54mm_SMD")
+		(at 102.87 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6c088a2e-4093-4a5d-acac-590654bf9005")
+		(property "Reference" "J6"
+			(at 107.95 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "PinHeader_2x5_P2.54mm_SMD"
+			(at 128.27 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "antmicro-footprints:PinHeader_2x5_P2.54mm_SMD"
+			(at 128.27 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "https://eu.mouser.com/datasheet/2/527/tsm-2854655.pdf"
+			(at 128.27 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "Pin Header, 2.54 mm, 2 Rows, 10 Contacts, Surface Mount"
+			(at 128.27 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "TSM-105-01-L-DV-A"
+			(at 107.95 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
+			(at 128.27 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 128.27 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 128.27 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "6"
+			(uuid "cc470f01-e0bc-4a0e-a9ee-fbd7c4e48225")
+		)
+		(pin "7"
+			(uuid "129f4660-9f49-4d91-9def-c295afaf386c")
+		)
+		(pin "8"
+			(uuid "bab3786f-159a-4576-a2ce-5930fd201291")
+		)
+		(pin "10"
+			(uuid "8ba6b0ee-2073-4636-a1de-c3aab953677c")
+		)
+		(pin "4"
+			(uuid "7f9d930d-f8d5-44d4-96a8-66089727d8ce")
+		)
+		(pin "5"
+			(uuid "d8bf9cc2-fe36-462c-9cc7-f1388778535f")
+		)
+		(pin "3"
+			(uuid "39056a38-c3b6-4c66-a99d-ec24f4a09adf")
+		)
+		(pin "1"
+			(uuid "f96bae1a-ae79-412a-af58-d45afee8184e")
+		)
+		(pin "2"
+			(uuid "21221f8d-6ec2-4cb0-bfab-e6f8bb393b1f")
+		)
+		(pin "9"
+			(uuid "4cbc3a2a-6c1b-4e85-a765-323a48a63f39")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 101.6 115.57 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7a9f8302-465c-4973-a58d-8b19c16e229e")
+		(property "Reference" "#PWR09"
+			(at 99.06 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 98.806 115.57 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 86.36 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 93.98 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 91.44 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "a52f1347-e6f6-409f-b40b-057b67df06c6")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicroGenericPinHeaders:PinHeader_2x5_P2.54mm_SMD")
+		(at 288.29 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7e68fc7d-d121-4a40-ae3f-17e7a855358e")
+		(property "Reference" "J11"
+			(at 293.37 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "PinHeader_2x5_P2.54mm_SMD"
+			(at 313.69 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "antmicro-footprints:PinHeader_2x5_P2.54mm_SMD"
+			(at 313.69 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "https://eu.mouser.com/datasheet/2/527/tsm-2854655.pdf"
+			(at 313.69 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "Pin Header, 2.54 mm, 2 Rows, 10 Contacts, Surface Mount"
+			(at 313.69 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "TSM-105-01-L-DV-A"
+			(at 293.37 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
+			(at 313.69 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 313.69 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 313.69 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "6"
+			(uuid "226197e8-c1e2-407e-8b86-1d0749eafd8a")
+		)
+		(pin "7"
+			(uuid "7df53860-5471-480a-b48d-3f19154dfba8")
+		)
+		(pin "8"
+			(uuid "34f657ff-8244-4a1e-b532-aebfedee3696")
+		)
+		(pin "10"
+			(uuid "9fd77c81-3291-4fb9-ba87-b0342c1a291e")
+		)
+		(pin "4"
+			(uuid "bcc79a2b-5256-4a3f-bf58-5f2c5e5fedd1")
+		)
+		(pin "5"
+			(uuid "26c4aa39-d76b-4625-bca7-36341c11eead")
+		)
+		(pin "3"
+			(uuid "7a5b655d-a1b5-4b58-9f56-0a0a3376a698")
+		)
+		(pin "1"
+			(uuid "6b076faf-305c-457a-8860-6b9435c516f4")
+		)
+		(pin "2"
+			(uuid "236d95ea-a05d-47c1-b5ac-6ca04c1c6960")
+		)
+		(pin "9"
+			(uuid "ae0e9bf9-35ff-46dd-ad2c-391832b4d9d6")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicroGenericPinHeaders:PinHeader_2x5_P2.54mm_SMD")
+		(at 288.29 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8095b3bf-1893-4d21-8cdd-774bc936b523")
+		(property "Reference" "J9"
+			(at 293.37 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "PinHeader_2x5_P2.54mm_SMD"
+			(at 313.69 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "antmicro-footprints:PinHeader_2x5_P2.54mm_SMD"
+			(at 313.69 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "https://eu.mouser.com/datasheet/2/527/tsm-2854655.pdf"
+			(at 313.69 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "Pin Header, 2.54 mm, 2 Rows, 10 Contacts, Surface Mount"
+			(at 313.69 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "TSM-105-01-L-DV-A"
+			(at 293.37 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
+			(at 313.69 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 313.69 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 313.69 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "6"
+			(uuid "32e2cdf2-d467-4a1b-a949-9450286e37cb")
+		)
+		(pin "7"
+			(uuid "7c15ccf4-ddce-40f8-bc5d-889c5822b1de")
+		)
+		(pin "8"
+			(uuid "ba08615d-d297-40e8-8019-6c8d005323f2")
+		)
+		(pin "10"
+			(uuid "238f68e4-c294-49c3-8454-00cca623efb0")
+		)
+		(pin "4"
+			(uuid "0c9fc52d-a3e8-4801-a173-5e40261f86b0")
+		)
+		(pin "5"
+			(uuid "d4ea3e84-e8b7-453d-b79e-d2b605b1bd78")
+		)
+		(pin "3"
+			(uuid "b673dee4-98aa-4e48-a6e0-8f5a5c857d87")
+		)
+		(pin "1"
+			(uuid "70885b9b-b5c4-4308-941f-1b617da9c91e")
+		)
+		(pin "2"
+			(uuid "3fe5a047-e67e-4a35-8885-1dcbbd865ce3")
+		)
+		(pin "9"
+			(uuid "ed9c709b-0bca-4b5c-807f-f006b859dd61")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 101.6 187.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "88549b0a-6a13-446d-bc13-485766a289f5")
+		(property "Reference" "#PWR022"
+			(at 99.06 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 98.806 187.96 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 86.36 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 93.98 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 91.44 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "a256e331-7ef5-4956-a84f-6358cae7af5f")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicroGenericPinHeaders:PinHeader_2x5_P2.54mm_SMD")
+		(at 289.56 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "900d9d96-cf00-4630-accf-e3af99d6863a")
+		(property "Reference" "J12"
+			(at 294.64 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "PinHeader_2x5_P2.54mm_SMD"
+			(at 314.96 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "antmicro-footprints:PinHeader_2x5_P2.54mm_SMD"
+			(at 314.96 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "https://eu.mouser.com/datasheet/2/527/tsm-2854655.pdf"
+			(at 314.96 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "Pin Header, 2.54 mm, 2 Rows, 10 Contacts, Surface Mount"
+			(at 314.96 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "TSM-105-01-L-DV-A"
+			(at 294.64 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
+			(at 314.96 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 314.96 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 314.96 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "6"
+			(uuid "1cdbf75c-adae-4f39-8bb8-9ca7e363a565")
+		)
+		(pin "7"
+			(uuid "575db3fc-3666-44a5-9849-9ca1e47af326")
+		)
+		(pin "8"
+			(uuid "c3c183b0-3518-4765-b5e0-9e45a97a9133")
+		)
+		(pin "10"
+			(uuid "97194e72-cd17-4b7e-bcf3-81ae92ddc22d")
+		)
+		(pin "4"
+			(uuid "1ad9d1e8-5fec-40b6-9871-e1e84fb2a38c")
+		)
+		(pin "5"
+			(uuid "6ac19a34-3ac5-4abe-a75d-ed5f8c9a7cf4")
+		)
+		(pin "3"
+			(uuid "ebfd816e-5ec7-461d-bb86-15471a1f8e1d")
+		)
+		(pin "1"
+			(uuid "a4881b4b-f27c-411a-9909-227f1fa084ca")
+		)
+		(pin "2"
+			(uuid "2ea417ec-715e-4d29-882e-df94964e471c")
+		)
+		(pin "9"
+			(uuid "c14dd617-728e-48c8-a1f9-c0926ab5f7e9")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicroGenericPinHeaders:PinHeader_2x5_P2.54mm_SMD")
+		(at 288.29 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92d817a5-0fc1-4aff-bcbd-f1164e1c76ca")
+		(property "Reference" "J10"
+			(at 293.37 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "PinHeader_2x5_P2.54mm_SMD"
+			(at 313.69 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "antmicro-footprints:PinHeader_2x5_P2.54mm_SMD"
+			(at 313.69 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "https://eu.mouser.com/datasheet/2/527/tsm-2854655.pdf"
+			(at 313.69 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "Pin Header, 2.54 mm, 2 Rows, 10 Contacts, Surface Mount"
+			(at 313.69 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "TSM-105-01-L-DV-A"
+			(at 293.37 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
+			(at 313.69 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 313.69 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 313.69 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "6"
+			(uuid "c3825835-3681-4a7a-b3f3-58a7ba74c77e")
+		)
+		(pin "7"
+			(uuid "35b663dd-d09c-4807-84f3-cf59e5ae1f06")
+		)
+		(pin "8"
+			(uuid "6cbced34-41d3-45a1-9f41-7eeb17899efc")
+		)
+		(pin "10"
+			(uuid "a0662c3a-ce6b-4c81-b3f4-7eb1d8263c72")
+		)
+		(pin "4"
+			(uuid "4a5eb1eb-e70e-4de4-9ab6-d267ec546a3c")
+		)
+		(pin "5"
+			(uuid "4757067e-493e-4325-a8ba-a75c1c142e96")
+		)
+		(pin "3"
+			(uuid "d0767208-fa71-4e77-9f78-8993fac1de8e")
+		)
+		(pin "1"
+			(uuid "2c9c712f-7ab9-40a3-8374-62b2cd8815d2")
+		)
+		(pin "2"
+			(uuid "1472b12a-b4b9-46ff-9626-23a509f3ae21")
+		)
+		(pin "9"
+			(uuid "fb0cc02b-d4d2-45aa-ba3b-b4e81426c6f1")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 114.3 68.58 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "961440e0-828a-4199-88d2-28aa9b171e42")
+		(property "Reference" "#PWR014"
+			(at 116.84 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 117.348 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 121.92 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 124.46 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "8b446868-e5c6-4a3f-90f6-83ff825504d1")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicroGenericPinHeaders:PinHeader_2x5_P2.54mm_SMD")
+		(at 102.87 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9f45b0d8-72de-46db-bc9a-3bc794d10074")
+		(property "Reference" "J3"
+			(at 107.95 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "PinHeader_2x5_P2.54mm_SMD"
+			(at 128.27 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "antmicro-footprints:PinHeader_2x5_P2.54mm_SMD"
+			(at 128.27 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "https://eu.mouser.com/datasheet/2/527/tsm-2854655.pdf"
+			(at 128.27 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "Pin Header, 2.54 mm, 2 Rows, 10 Contacts, Surface Mount"
+			(at 128.27 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "TSM-105-01-L-DV-A"
+			(at 107.95 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
+			(at 128.27 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 128.27 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 128.27 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "6"
+			(uuid "501fd743-9f07-4e2e-97d3-291a6af912bb")
+		)
+		(pin "7"
+			(uuid "8559b3c8-26b8-4569-be78-d875e212dfeb")
+		)
+		(pin "8"
+			(uuid "82ddd121-3cd2-4e45-a712-00c4d667f6d5")
+		)
+		(pin "10"
+			(uuid "5d85231a-1ab5-4957-b58c-8500d8709562")
+		)
+		(pin "4"
+			(uuid "517252b0-3781-40ac-a7d6-b756e01c34df")
+		)
+		(pin "5"
+			(uuid "84d28b96-61bc-492a-95a5-7e7bfd45883b")
+		)
+		(pin "3"
+			(uuid "21aa0fa0-3eac-4ffe-9761-b33a22e2a462")
+		)
+		(pin "1"
+			(uuid "4d05a651-80fc-4d54-ada6-d45446cc5b02")
+		)
+		(pin "2"
+			(uuid "36084871-2042-4441-82dd-32d89a78b7d0")
+		)
+		(pin "9"
+			(uuid "80ba9615-e417-4aea-9216-f5ed068d572b")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 101.6 50.8 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "adbd8a7b-1972-472d-b782-0b130582650a")
+		(property "Reference" "#PWR06"
+			(at 99.06 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 98.806 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 86.36 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 93.98 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 91.44 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "e935a62f-c875-4244-93e0-88e242837b2f")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 288.29 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bca57fe9-6556-4b60-b864-866c5bbade2b")
+		(property "Reference" "#PWR025"
+			(at 297.18 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 288.29 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 297.18 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 297.18 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 297.18 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 297.18 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 297.18 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "616e7106-71c6-45c4-aa8e-7fafd86525b5")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicroGenericPinHeaders:PinHeader_2x5_P2.54mm_SMD")
+		(at 102.87 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c5f7aa18-83e8-4d63-a9a9-1a7b432515c1")
+		(property "Reference" "J17"
+			(at 107.95 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "PinHeader_2x5_P2.54mm_SMD"
+			(at 128.27 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "antmicro-footprints:PinHeader_2x5_P2.54mm_SMD"
+			(at 128.27 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "https://eu.mouser.com/datasheet/2/527/tsm-2854655.pdf"
+			(at 128.27 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "Pin Header, 2.54 mm, 2 Rows, 10 Contacts, Surface Mount"
+			(at 128.27 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "TSM-105-01-L-DV-A"
+			(at 107.95 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
+			(at 128.27 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 128.27 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 128.27 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "6"
+			(uuid "08a5aabb-5002-4db2-9811-ef0ee4d39bf4")
+		)
+		(pin "7"
+			(uuid "ba89da7d-240b-4b61-a941-3b3a45068524")
+		)
+		(pin "8"
+			(uuid "62ed5240-7bf3-4bc8-8a83-2dc68626b98b")
+		)
+		(pin "10"
+			(uuid "5ffe0346-b7ad-4a92-bf66-22f08102f34e")
+		)
+		(pin "4"
+			(uuid "d7d9c70e-d990-42d9-b9b8-45d1caeeb519")
+		)
+		(pin "5"
+			(uuid "33b4d512-2941-4e83-a397-71f4b9394baf")
+		)
+		(pin "3"
+			(uuid "b8144518-6eda-470a-b1f7-8bbeab124ac8")
+		)
+		(pin "1"
+			(uuid "f57343e6-40dd-43f5-a63a-3600f4d651d7")
+		)
+		(pin "2"
+			(uuid "92eca8ec-b1fa-471b-93ea-d211676b1ea6")
+		)
+		(pin "9"
+			(uuid "b5b5fece-45e3-45c2-ae2b-5fc4f3ef531b")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "J17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 101.6 68.58 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "de3e2f8e-0890-43b5-b6de-fb556db75485")
+		(property "Reference" "#PWR07"
+			(at 99.06 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 98.806 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 86.36 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 93.98 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 91.44 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "413845f7-0c56-4703-a12e-d7e3b069bf22")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicroGenericPinHeaders:PinHeader_2x5_P2.54mm_SMD")
+		(at 102.87 242.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f07ddd6a-a0ac-4b56-8ec4-538d214a65b3")
+		(property "Reference" "J13"
+			(at 107.95 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "PinHeader_2x5_P2.54mm_SMD"
+			(at 128.27 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "antmicro-footprints:PinHeader_2x5_P2.54mm_SMD"
+			(at 128.27 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" "https://eu.mouser.com/datasheet/2/527/tsm-2854655.pdf"
+			(at 128.27 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "Pin Header, 2.54 mm, 2 Rows, 10 Contacts, Surface Mount"
+			(at 128.27 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "TSM-105-01-L-DV-A"
+			(at 107.95 238.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samtec"
+			(at 128.27 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 128.27 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 128.27 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "6"
+			(uuid "d713585e-3561-4663-82e6-3124cc944829")
+		)
+		(pin "7"
+			(uuid "bee8e2c5-a4b9-454b-a2d6-bc3909c93f6c")
+		)
+		(pin "8"
+			(uuid "e682d6d3-1765-433b-bf9c-e7ffd14bb72f")
+		)
+		(pin "10"
+			(uuid "7b42ee55-1880-4414-970e-d649fa785b38")
+		)
+		(pin "4"
+			(uuid "7e396ae6-74cb-4010-934d-ccf0415458a5")
+		)
+		(pin "5"
+			(uuid "665cd80e-47e0-45a6-a418-e65a42f797b4")
+		)
+		(pin "3"
+			(uuid "3e7ecc44-45d9-4e4a-8152-a543b2edc794")
+		)
+		(pin "1"
+			(uuid "a4460f17-0802-4d66-aaf8-7bbac4960ef6")
+		)
+		(pin "2"
+			(uuid "d4326249-23e3-4cc3-b4b8-0ba4df04dc4a")
+		)
+		(pin "9"
+			(uuid "794c5178-5ea0-4766-a827-770621352839")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 101.6 146.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f2fe0ec8-32b8-40d5-ac5b-a54297f7b0a8")
+		(property "Reference" "#PWR010"
+			(at 110.49 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 101.6 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 110.49 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 110.49 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "f70ff64f-14f0-4e19-9aef-5a334d19da61")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:GND")
+		(at 287.02 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f6a759d8-9595-4039-b0ea-4eacc184abbd")
+		(property "Reference" "#PWR024"
+			(at 295.91 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GND"
+			(at 287.02 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 295.91 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 295.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 295.91 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 295.91 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 295.91 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "4bee3f90-9e08-44d3-a6a9-5df5624ee7d9")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:+3V3")
+		(at 123.19 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fcea252d-2202-405a-9e7e-52b6fc799c34")
+		(property "Reference" "#PWR043"
+			(at 138.43 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "+1V8"
+			(at 120.65 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 138.43 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" ""
+			(at 138.43 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Author" "Antmicro"
+			(at 138.43 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "License" "Apache-2.0"
+			(at 138.43 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "e6c7356b-3963-47da-87b5-00a9d8ec67d6")
+		)
+		(instances
+			(project "dc-sci-debug-interposer"
+				(path "/4e753ac4-580e-447a-b828-7025703de482/9f13f810-90a8-48dc-abdf-4cc7eee419b8"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

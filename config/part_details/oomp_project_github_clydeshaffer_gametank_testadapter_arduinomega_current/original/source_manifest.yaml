@@ -1,0 +1,17 @@
+format: eagle
+upstream_repository: https://github.com/clydeshaffer/gametank.git
+upstream_commit: 4cc312f710121f0eeefe4d9f987e111ff3c2c484
+upstream_ref: 4cc312f710121f0eeefe4d9f987e111ff3c2c484
+upstream_design: Hardware/Tools/testadapter-arduinomega
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/clydeshaffer/gametank/4cc312f710121f0eeefe4d9f987e111ff3c2c484/Hardware/Tools/testadapter-arduinomega.brd
+  sha256: 48ee7dfdaa8af267e73486c4c2ecb73c41ee6c57546dc75682fc7fbd59cce534
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/clydeshaffer/gametank/4cc312f710121f0eeefe4d9f987e111ff3c2c484/Hardware/Tools/testadapter-arduinomega.sch
+  sha256: 4449487b3f50cee5522ee519d6deefd72f8ff9b84003d37a9bd81f1664882e20
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/clydeshaffer/gametank/4cc312f710121f0eeefe4d9f987e111ff3c2c484/Hardware/README.md
+  sha256: 27864c95af533e38b37afbd83dc5716536241917941093a10864ec5eba23c0ef
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -1,0 +1,35 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/jetson-agx-csi-adapter.git
+upstream_commit: c13f1ff8c8bd168d2ed7c2ac934024fc8acc939e
+upstream_ref: c13f1ff8c8bd168d2ed7c2ac934024fc8acc939e
+upstream_design: jetson-agx-csi-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-agx-csi-adapter/c13f1ff8c8bd168d2ed7c2ac934024fc8acc939e/jetson-agx-csi-adapter.kicad_pcb
+  sha256: 28f465749777e96f1c639e1ef5619bb0f63e372debff158f124f08363bd2a653
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-agx-csi-adapter/c13f1ff8c8bd168d2ed7c2ac934024fc8acc939e/jetson-agx-csi-adapter.kicad_sch
+  sha256: 143acf5496ddf8caf289918ede9e2d0011a6e81f62b9914f517f66e07edd4b29
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-agx-csi-adapter/c13f1ff8c8bd168d2ed7c2ac934024fc8acc939e/jetson-agx-csi-adapter.kicad_pro
+  sha256: 1a38abf502cf02d85da4a3b2c42e1b1bfb3d384957e1dc7cced72143f81f1de2
+- path: interface.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-agx-csi-adapter/c13f1ff8c8bd168d2ed7c2ac934024fc8acc939e/interface.kicad_sch
+  sha256: 3e0daaea9992bb13057f886b65beba57661bc22ece0bc6176c5226aef921f105
+- path: auxiliary.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-agx-csi-adapter/c13f1ff8c8bd168d2ed7c2ac934024fc8acc939e/auxiliary.kicad_sch
+  sha256: 00f19c61bc17ecaddbdc23ec3dbaeacf952516166d65381a78ac6d6a61633eda
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-agx-csi-adapter/c13f1ff8c8bd168d2ed7c2ac934024fc8acc939e/fp-lib-table
+  sha256: 93bb42ae331e0c5ee2444d4d1a44c00b53dd3e4f40801be17f0765428c4ebcbb
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-agx-csi-adapter/c13f1ff8c8bd168d2ed7c2ac934024fc8acc939e/sym-lib-table
+  sha256: 57ff7f78e1526c4afa0207f9c5b80c69b996eae2eb1e7f38134f2810eec2ddb7
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-agx-csi-adapter/c13f1ff8c8bd168d2ed7c2ac934024fc8acc939e/LICENSE
+  sha256: c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/jetson-agx-csi-adapter/c13f1ff8c8bd168d2ed7c2ac934024fc8acc939e/README.md
+  sha256: d48a9cd8cef74f220c0ab1049c5b7c9e83665ac5746357d43fe857e42393d365
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/alexdrymonitis/3dPd.git
+upstream_commit: acfd77d94836d7ea53f7aefd77385ce99df3b09e
+upstream_ref: acfd77d94836d7ea53f7aefd77385ce99df3b09e
+upstream_design: circuits/teensy_mother_board/teensy_mother_board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/circuits/teensy_mother_board/teensy_mother_board.kicad_pcb
+  sha256: 1ba951d0915f8a77f8c7c08f440189f3a676386ea77fa08844736e957693049f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/circuits/teensy_mother_board/teensy_mother_board.sch
+  sha256: 793330be5c3336fcb386317091296c0471a3ca07ddd64c97d6d5be64c10e1442
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/circuits/teensy_mother_board/teensy_mother_board.pro
+  sha256: a31acebe6b1645b9ece83ab969cb29aeca0eb440f55ac57ca953e1d85e2f3a0a
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/README.md
+  sha256: 5d421c5c1e94feae99cb366ca03ab2181e14295669551df7c3105277dc38b67c
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/circuits/README.md
+  sha256: 5a3296e496341552e47bfed6c4396ce9eaa2b5142034f1de1a5a6286f87e2a56
+- path: upstream/4-README.txt
+  source_url: https://raw.githubusercontent.com/alexdrymonitis/3dPd/acfd77d94836d7ea53f7aefd77385ce99df3b09e/circuits/teensy_mother_board/README.txt
+  sha256: 8d6df15dfc078b7421a3116ae135678804fdccb599cf00b0a459085e3a9f9bc9
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 78c7bac418ed
+  cache_sha256: 27ea02596e93b5a965b5508e5ca12f3f1e4fd3f4aa2e9eaa210abbfa469dda9d
+  evidence_sha256: 2fe817f7b4802429843750d55ec3ef76defbfd1b8c3de2dd2db85b024a91eb5e
+  nets: 20
+  connectivity: be5824fa440c86bb27420336daa5262bc00ec684bdb8213a71cfda9662219c00
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 2

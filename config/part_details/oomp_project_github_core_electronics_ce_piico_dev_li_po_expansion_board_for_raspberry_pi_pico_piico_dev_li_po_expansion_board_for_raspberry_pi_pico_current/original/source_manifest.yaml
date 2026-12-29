@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/CoreElectronics/CE-PiicoDev-LiPo-Expansion-Board-for-Raspberry-Pi-Pico.git
+upstream_commit: 0aa9678e5189bf3fb3997926cea4a43fd2beabf4
+upstream_ref: 0aa9678e5189bf3fb3997926cea4a43fd2beabf4
+upstream_design: PCB/PiicoDev-LiPo-Expansion-Board-for-Raspberry-Pi-Pico
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-LiPo-Expansion-Board-for-Raspberry-Pi-Pico/0aa9678e5189bf3fb3997926cea4a43fd2beabf4/PCB/PiicoDev-LiPo-Expansion-Board-for-Raspberry-Pi-Pico.kicad_pcb
+  sha256: 28f1a179c67cbaf065b09b1dfa45ed19e9565aee5ab9b50b5ea8c02945077087
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-LiPo-Expansion-Board-for-Raspberry-Pi-Pico/0aa9678e5189bf3fb3997926cea4a43fd2beabf4/PCB/PiicoDev-LiPo-Expansion-Board-for-Raspberry-Pi-Pico.kicad_sch
+  sha256: ecc485d2bd077aa88e41d65508e839ae9402c8aa96e06159ebc730a68fc78a0a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-LiPo-Expansion-Board-for-Raspberry-Pi-Pico/0aa9678e5189bf3fb3997926cea4a43fd2beabf4/PCB/PiicoDev-LiPo-Expansion-Board-for-Raspberry-Pi-Pico.kicad_pro
+  sha256: ebecfe87878d5c5895276398fc6017b9760c563a0a49d2191293dc537017a122
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-LiPo-Expansion-Board-for-Raspberry-Pi-Pico/0aa9678e5189bf3fb3997926cea4a43fd2beabf4/PCB/sym-lib-table
+  sha256: dd97589c78d00bcc2aed54a6c17a70993015e772f139b96db4ff2d492f5e1ab5
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-LiPo-Expansion-Board-for-Raspberry-Pi-Pico/0aa9678e5189bf3fb3997926cea4a43fd2beabf4/LICENSE.md
+  sha256: bcfef27ea2201d896509bb069f787c4deb07265e1e79e040287c97498c823aed
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-LiPo-Expansion-Board-for-Raspberry-Pi-Pico/0aa9678e5189bf3fb3997926cea4a43fd2beabf4/README.md
+  sha256: 3c904dbcfebc87e88c17ab0497b3bb302d4483acd92cdab57dc2c53719b33853
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PCB/sym-lib-table
+  footprints: 33
+  symbols: 44
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

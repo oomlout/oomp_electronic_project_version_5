@@ -1,0 +1,46 @@
+format: kicad
+upstream_repository: https://github.com/computergeek1507/PB_16.git
+upstream_commit: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_ref: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_design: Multi_Expansion/Multi_Expansion
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Multi_Expansion/Multi_Expansion.kicad_pcb
+  sha256: 6ace56be6adc51470c414c4568292275ce6b56489afc4312d285d7a508e65ed5
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Multi_Expansion/Multi_Expansion.kicad_sch
+  sha256: cf1de8047ffd9fb2198cf5a264db18fa750ce64c0121ebfcdbc7dc896c04a0ac
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Multi_Expansion/Multi_Expansion.kicad_pro
+  sha256: 2b1b93708192815fecf91a9e2fe53ab64c4e6a4fb8b2d51072727f1336e5af09
+- path: Output1_8.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Multi_Expansion/Output1_8.kicad_sch
+  sha256: 2a0b31b0d06cf5ac720a77aa044d73c2f2dd8dfd943dd7dfa88f1cdbcd081eda
+- path: Differential.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Multi_Expansion/Differential.kicad_sch
+  sha256: 066a9a7f8c1ebf6c951683e1a0d61e30ea6a7ac2454bda6ee2d95b7c928c77f0
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Multi_Expansion/fp-lib-table
+  sha256: 6597d604bcecab8fc948684b2b2901138e4e62eca8ced76b61eefdfbcbcae820
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Multi_Expansion/sym-lib-table
+  sha256: da041c3cb354e13b15c0c3d923ab334c6ad8a4831b2169528f99b7698139410e
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Multi_Expansion/README.md
+  sha256: 4373c3f87053559f320b1024ce79ae6b672b83862c097dc626127997f20699f2
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/README.md
+  sha256: 880ad14401f1151bfe9037cd34cc5063bfa005185bbdd6e89fd7b1a94944f925
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - Multi_Expansion/fp-lib-table
+  - Multi_Expansion/sym-lib-table
+  footprints: 44
+  symbols: 73
+  sheets: 3
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

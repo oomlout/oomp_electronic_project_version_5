@@ -1,6 +1,8 @@
 # Working on electronic projects
 
-When Terra is ingesting the remaining GitHub projects, follow [the ingestion runbook](boards/ingestion/README.md) and [the queue review procedure](kicad_agents/PROJECT_IMPORT_AGENT.md). Check live ownership before claiming work. An ADDED repository has definitions only. Count a board as complete only after verifying its source, normalized CAD, presentation, documentation and applicable MCP assets.
+For board ingestion, follow [source intake](boards/ingestion/source_check/README.md) first. Check live ownership, reuse pinned inputs, install each new source definition, run the quick offline check and move on. Record problems for later repair. Stop before conversion and matching unless production was explicitly requested. Leave paused build workers and their stop flags alone.
+
+An ADDED repository has definitions only. An ingested board has verified original sources and a live definition. Reserve complete for a later pass that verifies normalized CAD, matches, presentation, documentation and applicable MCP assets. See [the ingestion runbook](boards/ingestion/README.md) and [queue procedure](kicad_agents/PROJECT_IMPORT_AGENT.md) for the corresponding phases.
 
 Read [README_AI.md](README_AI.md) for the module map, evidence rules and local commands. Use one folder per board under [config/part_details](config/part_details/README.md). Read the board's `working.yaml` and source manifest before editing it. Keep authored YAML above the generated CAD marker.
 

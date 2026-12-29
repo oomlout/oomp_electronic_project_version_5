@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/andreika-git/hellen-one.git
+upstream_commit: 5076e80f26c6b55b28050d13bea6c6bae1ff14c4
+upstream_ref: 5076e80f26c6b55b28050d13bea6c6bae1ff14c4
+upstream_design: kicad/modules/hellen1-uaefi/hellen1-uaefi
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-uaefi/hellen1-uaefi.kicad_pcb
+  sha256: 168e1bd308b1706ebcc37e7e5b9697a1f2d1d7fb70379d3efa3558f8df3ce658
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-uaefi/hellen1-uaefi.kicad_sch
+  sha256: e0cb186629c53dbe52abbc261a7cd5fe74649649baf470d48d0e31bb048e86b9
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-uaefi/hellen1-uaefi.kicad_pro
+  sha256: 4923292d3a4df0f23c4b2f0126f3f74f0102d65e435de14bd09f51145b1e256d
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-uaefi/fp-lib-table
+  sha256: bc61968089b56de62db86a88b5e177800ce004afd6f7afd07a1a4c03d868545f
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-uaefi/sym-lib-table
+  sha256: 83d8ac4df62052651b57dbc75187430a925fa832e3dd506eb6f661077e0ade34
+- path: upstream/1-readme.md
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/readme.md
+  sha256: 739473fa4b06462bf0e037a5b033b58d1ee2efe1af4a50f69f9bbf6902372c7d
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/readme.md
+  sha256: 64e5d126094b44c617bca08cf522d9803e564834a2009d8e7f81efe789407e33
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - kicad/modules/hellen1-uaefi/fp-lib-table
+  - kicad/modules/hellen1-uaefi/sym-lib-table
+  footprints: 90
+  symbols: 90
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -1,0 +1,41 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/thunderbolt-pcie-adapter.git
+upstream_commit: 0ae5bbe967dff2b973bcf84522a081cee28a156c
+upstream_ref: 0ae5bbe967dff2b973bcf84522a081cee28a156c
+upstream_design: thunderbolt-pcie-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/thunderbolt-pcie-adapter/0ae5bbe967dff2b973bcf84522a081cee28a156c/thunderbolt-pcie-adapter.kicad_pcb
+  sha256: 547136e29d3159e1601139e48ee33c31974cf621d3c3135da898d60227600bd2
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/thunderbolt-pcie-adapter/0ae5bbe967dff2b973bcf84522a081cee28a156c/thunderbolt-pcie-adapter.kicad_sch
+  sha256: f8d7a64dd408ef67eb8fe9ec050a6864688078f99bb735496a40b7f86e10ed31
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/thunderbolt-pcie-adapter/0ae5bbe967dff2b973bcf84522a081cee28a156c/thunderbolt-pcie-adapter.kicad_pro
+  sha256: ec527fd8c91b31568ca27ba05d994bebcf71e97b2c750745f5e22080a13e2c53
+- path: connectors.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/thunderbolt-pcie-adapter/0ae5bbe967dff2b973bcf84522a081cee28a156c/connectors.kicad_sch
+  sha256: adf302ee203f5fa22548b2215fbc10f48ade39bee6077fdc730235b6fd808680
+- path: tb.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/thunderbolt-pcie-adapter/0ae5bbe967dff2b973bcf84522a081cee28a156c/tb.kicad_sch
+  sha256: 64565db8f2a26172058d748982a7ea23a320ee1b7d33e81fb1b3fd01364236d3
+- path: power.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/thunderbolt-pcie-adapter/0ae5bbe967dff2b973bcf84522a081cee28a156c/power.kicad_sch
+  sha256: 16691e9a2236c8523d0b9957bb449027c77d0671b7a16a5acacfe6a768baea21
+- path: tb-power.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/thunderbolt-pcie-adapter/0ae5bbe967dff2b973bcf84522a081cee28a156c/tb-power.kicad_sch
+  sha256: 2a73f59712b3a7afa00b8a11b73b25a53dbf44e65c458c6ed114e33981ff2e4d
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/antmicro/thunderbolt-pcie-adapter/0ae5bbe967dff2b973bcf84522a081cee28a156c/fp-lib-table
+  sha256: f9da4663de81d81a7cc5c2725e21b7159218012aebf01867d5339ecca78d1217
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/antmicro/thunderbolt-pcie-adapter/0ae5bbe967dff2b973bcf84522a081cee28a156c/sym-lib-table
+  sha256: 2a1efc4ebfe0099500e0b00444101581b26bc4a3352f24cb09381b9f12311701
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/thunderbolt-pcie-adapter/0ae5bbe967dff2b973bcf84522a081cee28a156c/LICENSE
+  sha256: c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/thunderbolt-pcie-adapter/0ae5bbe967dff2b973bcf84522a081cee28a156c/README.md
+  sha256: 28bce11218480a3bd853b55a28c9bbf199ba6ee5f62526035415d8dbcf7f78a3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

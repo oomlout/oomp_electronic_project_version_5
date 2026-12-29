@@ -1,0 +1,203 @@
+title: GenericSensor_v1
+family: radio_lora
+pattern:
+- board_pattern
+- radio
+- lora
+note: Proposed from the project description and CAD evidence including RFM95W. Preliminary roles from component
+  identifiers, pad groups and placement.
+check: Confirm functional roles, device identity and assembly options from the source.
+nodes:
+- - indicator/activity
+  - Indicator
+  - - D1
+    - R3
+  - Series branch, assembly unknown
+- - controller/microcontroller/stm32l041k6tx
+  - STM32L041K6Tx
+  - - U1
+    - C6
+    - C9
+  - Local bypass inferred
+- - analog/capacitor
+  - Capacitors · VDDA
+  - - C8
+    - C7
+  - 2 positions share GND and VDDA. Both the sheet and copper agree on the grouping.
+- - analog/capacitor
+  - Capacitor
+  - - C1
+  - 10 pF
+- - analog/capacitor
+  - Capacitor
+  - - C2
+  - 10 pF
+- - analog/capacitor
+  - Capacitor
+  - - C4
+  - 100 nF
+- - analog/rail_bias
+  - Rail bias
+  - - R7
+  - 12K
+- - clock/crystal
+  - Crystal
+  - - Y1
+  - 32KHz
+- - communication/radio
+  - Radio
+  - - U2
+  - RFM95W-868S2
+- - connector/contact
+  - Contact
+  - - J2
+  - Conn_01x09_Male
+- - connector/header
+  - Header
+  - - J3
+  - Conn_01x04_Male
+- - connector/header
+  - Header
+  - - J1
+  - Conn_01x06_Male
+- - input/switch
+  - Switch
+  - - BOOT
+  - BOOT
+- - power_supply/bypass
+  - Bypass · +3V3
+  - - C10
+    - C5
+  - 2 positions share +3V3 and GND. Both the sheet and copper agree on the grouping.
+- - power_supply/ferrite
+  - Ferrite
+  - - FB1
+  - Ferrite_Bead_Small
+- - programming/reset
+  - Reset
+  - - RESET
+  - RESET
+- - unresolved/device
+  - Device
+  - - AE1
+  - Antenna_Chip
+- - unresolved/device
+  - Device
+  - - BT1
+  - Battery_Cell
+edges:
+- - 1
+  - 10
+  - 4 nets
+  - A0
+  - A1
+  - A8
+  - A9
+- - 1
+  - 9
+  - 6 nets
+  - A15
+  - B3
+  - B4
+  - B5
+  - B6
+  - B7
+- - 1
+  - 8
+  - 8 nets
+  - DIO0
+  - DIO1
+  - DIO2
+  - MISO
+  - MOSI
+  - NSS
+  - RESET
+  - SCK
+- - 8
+  - 16
+  - Net-(AE1-A)
+  - Net-(AE1-A)
+- - 1
+  - 6
+  - Net-(U1-BOOT0)
+  - Net-(U1-BOOT0)
+- - 1
+  - 12
+  - Net-(U1-BOOT0)
+  - Net-(U1-BOOT0)
+- - 1
+  - 5
+  - Net-(U1-NRST)
+  - Net-(U1-NRST)
+- - 1
+  - 15
+  - Net-(U1-NRST)
+  - Net-(U1-NRST)
+- - 0
+  - 1
+  - Net-(U1-PB1)
+  - Net-(U1-PB1)
+- - 1
+  - 4
+  - Net-(U1-PC14)
+  - Net-(U1-PC14)
+- - 1
+  - 7
+  - 2 nets
+  - Net-(U1-PC14)
+  - Net-(U1-PC15)
+- - 1
+  - 3
+  - Net-(U1-PC15)
+  - Net-(U1-PC15)
+- - 1
+  - 11
+  - 4 nets
+  - RX
+  - SWCLK
+  - SWDIO
+  - TX
+- - 1
+  - 2
+  - VDDA
+  - VDDA
+- - 1
+  - 14
+  - VDDA
+  - VDDA
+nested:
+  B1:
+  - module: indicator_status
+    label: D1
+    refs:
+    - D1
+    note: GND · Net-(D1-A)
+  - module: analog_resistor
+    label: R3
+    refs:
+    - R3
+    note: Net-(D1-A) · Net-(U1-PB1)
+  B2:
+  - module: controller_microcontroller_stm32l041k6tx
+    label: U1
+    refs:
+    - U1
+    note: +3V3 · A0 · A1 · A15 · A8 · A9 · B3 · B4 · B5 · B6 · B7 · DIO0 · DIO1 · DIO2 · GND · MISO · MOSI · NSS
+      · Net-(U1-BOOT0) · Net-(U1-NRST) · Net-(U1-PB1) · Net-(U1-PC14) · Net-(U1-PC15) · RESET · RX · SCK · SWCLK
+      · SWDIO · TX · VDDA
+  - module: power_supply_bypass
+    label: C6
+    refs:
+    - C6
+    note: +3V3 · GND
+  - module: power_supply_bypass
+    label: C9
+    refs:
+    - C9
+    note: +3V3 · GND
+units: {}
+derivation:
+  method: terminal evidence
+  source_key: 8b3bd239a5d5
+  pattern_signal: RFM95W
+  parallel_groups: 2

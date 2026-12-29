@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/AllAboutCircuits/C-BISCUIT.git
+upstream_commit: 9bb205924191c4365fbfb83973f3b0fd6a7e5aa6
+upstream_ref: 9bb205924191c4365fbfb83973f3b0fd6a7e5aa6
+upstream_design: core/power/crowbar/crowbar
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/core/power/crowbar/crowbar.kicad_pcb
+  sha256: 53dd034474adb42611c9b733a2bab0030cc8693a6730e1d62a3a6732fa036964
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/core/power/crowbar/crowbar.sch
+  sha256: d94df2af8ecd85056ceae4c6e108f55cf501999294032d54247727c871c80fde
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/core/power/crowbar/crowbar.pro
+  sha256: d4c669a83d1dcd521773e446564ca1b6869cb0b326f4df46f5180232097f6aff
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/core/power/crowbar/crowbar-cache.lib
+  sha256: 01bd4dfa0273e341abace34a6420cf1a4fab419360539ef09c482d94ae17d234
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/LICENSE
+  sha256: c03cea027b4b40e4402fabd08557736727ec3d5bc54ad64ab6472de432198cad
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/README.md
+  sha256: e8cbea2f5c3135531cd4b272069a42a9fdaefe2632baefcb1f7f13dd1f446a6f
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/core/README.md
+  sha256: 5ff0ca55adeb24ba3791fb7db921d512c9b6feb82fb63da816f6e25b6d1b1092
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/core/power/README.md
+  sha256: e2d59cdf8bce8ea4509f1d7f0662a0d2fcf6968d038fbf77421a94ba772ccbf9
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

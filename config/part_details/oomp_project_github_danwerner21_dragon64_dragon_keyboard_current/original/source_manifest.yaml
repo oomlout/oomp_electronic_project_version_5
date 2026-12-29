@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/danwerner21/Dragon64.git
+upstream_commit: d312dc23c1d13db2967c1869577c60a0c050bb9c
+upstream_ref: d312dc23c1d13db2967c1869577c60a0c050bb9c
+upstream_design: Dragon64Keyboard/DragonKeyboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/danwerner21/Dragon64/d312dc23c1d13db2967c1869577c60a0c050bb9c/Dragon64Keyboard/DragonKeyboard.kicad_pcb
+  sha256: 5b9aa1729d315c1075cef7c33a6820f7e7ebf5ecf9c6ec19d8cc6c47f91d5031
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/danwerner21/Dragon64/d312dc23c1d13db2967c1869577c60a0c050bb9c/Dragon64Keyboard/DragonKeyboard.sch
+  sha256: 200604391e9d134045bf300acd6cb0601aafe937a331b7cbd3e5e7787a1c3620
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/danwerner21/Dragon64/d312dc23c1d13db2967c1869577c60a0c050bb9c/Dragon64Keyboard/DragonKeyboard.pro
+  sha256: e20f2f536f0f5b77ea161e4d10fbef7a9c3f9ef979a4a7794aee37297267cc35
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/danwerner21/Dragon64/d312dc23c1d13db2967c1869577c60a0c050bb9c/Dragon64Keyboard/DragonKeyboard-cache.lib
+  sha256: 9742bd7f3466f266fe52c6ae2016973a78280c6c2aeb74bc858afe5f749ee62a
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/danwerner21/Dragon64/d312dc23c1d13db2967c1869577c60a0c050bb9c/README.md
+  sha256: fc9b6988e8b366150ba48078ae37c5399b9567ff4279e57093e23ca285380882
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

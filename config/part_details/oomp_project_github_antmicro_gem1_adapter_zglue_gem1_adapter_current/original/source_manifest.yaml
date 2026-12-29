@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/gem1-adapter.git
+upstream_commit: 8ad3fbd891b2957791dde75a8a1e3214da2e1492
+upstream_ref: 8ad3fbd891b2957791dde75a8a1e3214da2e1492
+upstream_design: zglue-gem1-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/gem1-adapter/8ad3fbd891b2957791dde75a8a1e3214da2e1492/zglue-gem1-adapter.kicad_pcb
+  sha256: 8228f872feb40725c486d9c58e5d62cc2a65da30d904cff2a7bea2900bba3981
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/antmicro/gem1-adapter/8ad3fbd891b2957791dde75a8a1e3214da2e1492/zglue-gem1-adapter.sch
+  sha256: f04ce034bc5a46cbdcfe20e9d248917336ca54968e5abce38ee14b47dcfbb22b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/antmicro/gem1-adapter/8ad3fbd891b2957791dde75a8a1e3214da2e1492/zglue-gem1-adapter.pro
+  sha256: 282b05b7a0f12669f753498da3ea0c281c9c815066901e68a84732bd4ed773ee
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/gem1-adapter/8ad3fbd891b2957791dde75a8a1e3214da2e1492/LICENSE
+  sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- path: upstream/2-README.rst
+  source_url: https://raw.githubusercontent.com/antmicro/gem1-adapter/8ad3fbd891b2957791dde75a8a1e3214da2e1492/README.rst
+  sha256: 0860b9000c74ef64253660f844008e7395690e0b2a42abbd56c63705f5c58f50
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 2637e63f3223
+  cache_sha256: fd1712e12482d383f0b5eb6e4372c9c0bd9400e886c64796fef0888c6d25d3f4
+  evidence_sha256: faa1047c22ad662368a46740806865022c766f0ca876d0312f29a00054520af0
+  nets: 97
+  connectivity: 5f78bc9505e80909da1afbe27b704541113af90d69454d847c95b0242d516275
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

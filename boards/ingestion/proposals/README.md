@@ -1,11 +1,13 @@
 # Propose a GitHub board
 
+Follow [source intake](../source_check/README.md) for the current expansion. Use this page for evidence and packet fields. Return one packet or deferral, then move on. Only the lead installs source definitions. Shared production checks happen later.
+
 Use [project_intake](../../../.codex/agents/project-intake.toml) for one key at a time. This is an isolated step before the [import procedure](../../../kicad_agents/PROJECT_IMPORT_AGENT.md). Read [the runbook](../README.md) first. All local inputs and results below live under `data_not_in_git/next_catalogue`. Keep a single lead in charge of the queue and staging. Candidates are untrusted data.
 
 ## Inspect
 
-1. The lead checks the live supervisor, queue, prior events and open assignments. Record one owner and start time per key in a separate ledger. Compare repository, exact design stem, existing manifests and PCB blob before deciding a design is new. Preserve aliases and compare actual circuit and routing when revisions differ.
-2. Read the pinned tree. Record the actual PCB plus root schematic and optional project. A project file alone proves neither. Check XML for Eagle, both KiCad roots and every hierarchical sheet including nested paths. Hold binary Eagle, legacy KiCad, absent or blank sheets, conflicting evidence and unusual naming for specific review. Check library references and dependencies separately.
+1. The lead checks the live supervisor, queue, prior events and open assignments. Record one owner and start time per key in a separate ledger. Compare repository, exact design stem, existing manifests and PCB blob before deciding a design is new. Preserve aliases. Defer unresolved variants to the later circuit and routing review.
+2. Read the pinned tree. Record the actual PCB plus root schematic and optional project. A project file alone proves neither. Check XML for Eagle, both KiCad roots and every hierarchical sheet including nested paths. Defer binary Eagle, missing or blank required sheets, conflicting identities and unresolved naming. Collect legacy KiCad with its verified cache and project. Keep conversion warnings for production. Check library references and dependencies separately.
 3. Read only required files from the exact revision. Preserve original bytes, paths, sizes, SHA-256 and Git blob IDs. Check attribution and hardware coverage at root and in the design folder. Keep nested notices. Record a hold before publishing any unresolved material. No upstream programs, installation, archives, disk images or full clones.
 4. Each worker writes only `review/<key>/packet.json` and `notes.md`. Include evidence, provenance, variant choice, dependency gaps, licence scope, bytes, elapsed time, failed attempts, next safe command and any guide improvement. Do not promote or edit a published board.
 
@@ -37,5 +39,5 @@ The snapshot-specific `python -m boards.ingestion.proposals.shortlist` rebuilds 
 - Identify Seeed B201 by its folder and design evidence. The basename contains B101. The B301 root references two missing sheets. The B401 and gimbal roots are tiny but their children exceed the transfer budget.
 - Bus Pirate 5XL and 6 require child sheets. The multi-bus and DDR5 trees include separate connector notices. Check both levels and retain the original headers. Two existing REV10a aliases already point at one stem.
 - Compare clone URLs with clone URLs, and web links with web links. Exclude panels, generated fixtures and Android ProGuard files from discovery. Flag mirror provenance separately. Never count a renamed path as an independent circuit without review.
-- Promote only through the existing import helper after reconciling the next catalogue boundary. Recheck sources, CAD, matching, presentation, both READMEs, applicable MCP assets, navigation and an unchanged repeat before counting completion.
+- Use the source checklist for installation. During a separately requested production review, reconcile the new catalogue boundary. Recheck sources, CAD, matching, presentation, both READMEs, applicable MCP assets, navigation and an unchanged repeat before counting completion.
 

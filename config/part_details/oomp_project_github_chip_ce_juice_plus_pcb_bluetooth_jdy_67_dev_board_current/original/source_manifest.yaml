@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ChipCE/juice-plus-pcb.git
+upstream_commit: a638b20197b43b7a7d0f0bab76df47310941f46d
+upstream_ref: a638b20197b43b7a7d0f0bab76df47310941f46d
+upstream_design: bluetooth_JDY-67_dev_board/bluetooth_JDY-67_dev_board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/bluetooth_JDY-67_dev_board/bluetooth_JDY-67_dev_board.kicad_pcb
+  sha256: 54bdb4bfe210f56a5c5e88589799bc43f08099df383f636fd06a6a74a637716c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/bluetooth_JDY-67_dev_board/bluetooth_JDY-67_dev_board.sch
+  sha256: d40ee1de7d715e9a7ee0fcb790b60f3e8c1124ed785b015985e2888d52e9feb9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/bluetooth_JDY-67_dev_board/bluetooth_JDY-67_dev_board.pro
+  sha256: d678f7c52fc532db5570dcb293ac6e80b8edd7e91b32e2c48efeb1c01971d275
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/bluetooth_JDY-67_dev_board/bluetooth_JDY-67_dev_board-cache.lib
+  sha256: b59a62d94763e645d85a0969227df16b4cc12a1805a05bb0612ab517ef7230a2
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/README.md
+  sha256: 4ac99288191359a4b90229ddbb9b0c5661bbaf146a539df4307bbc62dd8819b4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

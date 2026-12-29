@@ -135,8 +135,15 @@ def floating_legacy_contact(pin,ref,nets,signals,sheet_counts,original,converted
     """Prove physical isolation separately from an explicit no-connect instruction."""
     number=pin['pin']
     label=pin['net']
-    if not label or sheet_counts.get(label)!=1 or not label.startswith('unconnected-('+ref+'-'):
+    if not label or sheet_counts.get(label)!=1:
         return None
+    if not label.startswith('unconnected-('+ref+'-'):
+        # KiCad can append a unit letter to the schematic reference only.
+        # Require the extracted unit and pin name as well as both PCB proofs below.
+        unit=pin.get('unit')
+        if (not isinstance(unit,str) or not re.fullmatch('[A-Z]',unit) or not pin.get('name')
+                or label!=f"unconnected-({ref}{unit}-{pin['name']}-Pad{number})"):
+            return None
     if not label.endswith('-Pad'+number+')') or nets!=[f'Net-({ref}-Pad{number})']:return None
     term=(ref,number)
     net=nets[0]

@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Fluff/Fiducial PCBs/fiducial_small_round/fiducial_small
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Fluff/Fiducial%20PCBs/fiducial_small_round/fiducial_small.kicad_pcb
+  sha256: 2d811da95bf54d07bb13e0a0c46723349d38faa82667b5ac20d503d102f08a9e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Fluff/Fiducial%20PCBs/fiducial_small_round/fiducial_small.sch
+  sha256: 7bb80f786d5ba4a637ac085951d238685a14970c17edebaa4d8a929ddfe55acb
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Fluff/Fiducial%20PCBs/fiducial_small_round/fiducial_small.pro
+  sha256: bc5554afcdbc97aab2d20834b7d9fd0e1d65c8d0c5f0dbe6eb9bfb9dbbb906f3
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Fluff/Fiducial%20PCBs/fiducial_small_round/fiducial_small-cache.lib
+  sha256: fbbccc150cb309d8ce1bac0591ddb8d4252371c1485de0b34f0546f353778ab2
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Fluff/README.md
+  sha256: b47d1fd9758958c72cc070fa85205cb3ee335a3a65d3a318fb7eff3015ad4e48
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

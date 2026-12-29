@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/computergeek1507/PB_16.git
+upstream_commit: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_ref: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_design: PB16_2_PI/PB16_2_PI
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/PB16_2_PI/PB16_2_PI.kicad_pcb
+  sha256: ae667d6064222686d4c2f21ec4957645833e426648ca666360c141e22d517029
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/PB16_2_PI/PB16_2_PI.kicad_sch
+  sha256: 043784671f857938f6261b4de48bee77c3dd395d68ed33b87968bdf17a0f276e
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/PB16_2_PI/PB16_2_PI.kicad_pro
+  sha256: acb70749ed11b665acd768111a07eeb5c200e9c564c436caccbc1625df45551e
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/PB16_2_PI/fp-lib-table
+  sha256: 0b0034b8e5886cabde750ab95735487a1468a6eac27eac815e57e442b8d0e169
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/PB16_2_PI/sym-lib-table
+  sha256: 0b908f1765c8728a153c6e0eb9bdf9de7ed373ef18d2b940eb8c244cd2cff5a6
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/PB16_2_PI/README.md
+  sha256: f6e3dcc99a75c3c0b1cb516a765ad6c7d925ce4e29da90313a9b2728fba027e6
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/README.md
+  sha256: 880ad14401f1151bfe9037cd34cc5063bfa005185bbdd6e89fd7b1a94944f925
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PB16_2_PI/fp-lib-table
+  - PB16_2_PI/sym-lib-table
+  footprints: 4
+  symbols: 15
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

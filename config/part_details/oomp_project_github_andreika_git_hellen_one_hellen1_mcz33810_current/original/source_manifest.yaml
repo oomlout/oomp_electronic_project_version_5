@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/andreika-git/hellen-one.git
+upstream_commit: 5076e80f26c6b55b28050d13bea6c6bae1ff14c4
+upstream_ref: 5076e80f26c6b55b28050d13bea6c6bae1ff14c4
+upstream_design: kicad/modules/hellen1-mcz33810/hellen1-mcz33810
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-mcz33810/hellen1-mcz33810.kicad_pcb
+  sha256: e1e355d2499bb72470ac55bfeb038a68df83fd5e6b4c2b467724c87215ddabc8
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-mcz33810/hellen1-mcz33810.kicad_sch
+  sha256: fb366ba2bd7e61f70a66f5f86b3bc7e7470a6efea0d233bfd5ffae81030cfb88
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-mcz33810/hellen1-mcz33810.kicad_pro
+  sha256: a4684cd78cefb084f6d5eb2636a8cd7cb90acf5c20299ff84f83e129d36f3f65
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-mcz33810/fp-lib-table
+  sha256: e6c4777f22f0e69ce3869724b6df9b5a8087dd7a3e585afc78ef5ef30e93c79d
+- path: hellen1-mcz33810.kicad_dru
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-mcz33810/hellen1-mcz33810.kicad_dru
+  sha256: ddc7da4d66f8d00c9a5230f9c3b22e1116a6aad378114a40a9278546fbad7213
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/modules/hellen1-mcz33810/sym-lib-table
+  sha256: 3e854fc2b5fe888227a5616451b2c1dfcdc1eab28b96cd44ccb149f852ce1dc8
+- path: upstream/1-readme.md
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/kicad/readme.md
+  sha256: 739473fa4b06462bf0e037a5b033b58d1ee2efe1af4a50f69f9bbf6902372c7d
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/andreika-git/hellen-one/5076e80f26c6b55b28050d13bea6c6bae1ff14c4/readme.md
+  sha256: 64e5d126094b44c617bca08cf522d9803e564834a2009d8e7f81efe789407e33
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - kicad/modules/hellen1-mcz33810/fp-lib-table
+  - kicad/modules/hellen1-mcz33810/sym-lib-table
+  footprints: 32
+  symbols: 44
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

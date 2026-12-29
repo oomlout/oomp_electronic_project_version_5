@@ -11,6 +11,9 @@ from boards.definitions.sources.working import checksum
 from kicad_agents.work_queue import queue_lock
 
 
+from .notice_review import reviewed_notice
+
+
 def inspect(v):
     key=v['key']
     k=v['proposed_id']
@@ -34,7 +37,7 @@ def inspect(v):
     source=read(cfg/'original/source_manifest.yaml')
     from .checks import reviewed_credit
     credit=reviewed_credit(source,cfg/'original')
-    if credit.startswith('Review required.') or credit and credit not in (board/'README.md').read_text('utf8'):
+    if not reviewed_notice(key,source,credit,(board/'README.md').read_text('utf8')):
         raise ValueError('Conflicting or missing design credit '+key)
     if (identifier(meta)!=k or published['id']!=k or any(published.get(name)!=item for name,item in meta.items())
         or meta['catalogue_expansion']['key']!=key or source['upstream_commit']!=v['revision_sha']):

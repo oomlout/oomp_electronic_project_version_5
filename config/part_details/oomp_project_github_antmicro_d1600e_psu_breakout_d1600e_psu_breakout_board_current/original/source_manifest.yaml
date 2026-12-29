@@ -1,0 +1,41 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/d1600e-psu-breakout.git
+upstream_commit: 3802831dcd6c9c6e278216771e92ca7fe3f9ae41
+upstream_ref: 3802831dcd6c9c6e278216771e92ca7fe3f9ae41
+upstream_design: d1600e-psu-breakout-board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/d1600e-psu-breakout/3802831dcd6c9c6e278216771e92ca7fe3f9ae41/d1600e-psu-breakout-board.kicad_pcb
+  sha256: 9574ed95559f68a3dcc5518e070fcc632e53607d157ff8fe610cd6ddf6c03ab0
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/d1600e-psu-breakout/3802831dcd6c9c6e278216771e92ca7fe3f9ae41/d1600e-psu-breakout-board.kicad_sch
+  sha256: 781a553fc1fd5211d41418e54d781139a840624ab93ac38cc8292b7dd2dddf52
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/d1600e-psu-breakout/3802831dcd6c9c6e278216771e92ca7fe3f9ae41/d1600e-psu-breakout-board.kicad_pro
+  sha256: eff22e7d69d22a981c1e6b7b9e46642716f831d6d043dcd3bb7630756438c673
+- path: ftdi-module.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/d1600e-psu-breakout/3802831dcd6c9c6e278216771e92ca7fe3f9ae41/ftdi-module.kicad_sch
+  sha256: 76008ca78e2e10456516569b7ce08e8a8e2aa80b835851e8ed1ba4d62ab62198
+- path: pow-cycl-curr-meas.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/d1600e-psu-breakout/3802831dcd6c9c6e278216771e92ca7fe3f9ae41/pow-cycl-curr-meas.kicad_sch
+  sha256: 3f1702d94003b271c713f1e6ce81476375cfd5be54eb40e7f325c814c0065e3e
+- path: daughterboard-supply.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/d1600e-psu-breakout/3802831dcd6c9c6e278216771e92ca7fe3f9ae41/daughterboard-supply.kicad_sch
+  sha256: 4db9ed0b6f7cf7a5c814b2113a493bb261eb86000fb0ed56fb5632994d1d852b
+- path: power-switch.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/d1600e-psu-breakout/3802831dcd6c9c6e278216771e92ca7fe3f9ae41/power-switch.kicad_sch
+  sha256: b5192d7b148f91487d3e50adb51be8cb7fa24ee879a798748657f530f09faa45
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/antmicro/d1600e-psu-breakout/3802831dcd6c9c6e278216771e92ca7fe3f9ae41/fp-lib-table
+  sha256: f150a9602163fb0c9b1ee4d7cec65d7471d107af3222534dfab18e8e429bb6c3
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/antmicro/d1600e-psu-breakout/3802831dcd6c9c6e278216771e92ca7fe3f9ae41/sym-lib-table
+  sha256: 2a1efc4ebfe0099500e0b00444101581b26bc4a3352f24cb09381b9f12311701
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/d1600e-psu-breakout/3802831dcd6c9c6e278216771e92ca7fe3f9ae41/LICENSE
+  sha256: c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/d1600e-psu-breakout/3802831dcd6c9c6e278216771e92ca7fe3f9ae41/README.md
+  sha256: 6a6b0d55790af5bd4b671ce9452baa62877de86dca348ccd4be83270035470fb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

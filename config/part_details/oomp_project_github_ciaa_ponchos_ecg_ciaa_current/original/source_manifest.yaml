@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ciaa/Ponchos.git
+upstream_commit: 92e067c23c31273b9d5906778861d23fa7c6a0ec
+upstream_ref: 92e067c23c31273b9d5906778861d23fa7c6a0ec
+upstream_design: ECG/ECG_CIAA
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/ECG/ECG_CIAA.kicad_pcb
+  sha256: 44015e28467840a1fcc82749f4a553f7fded4488f1d5e2d8d19d09b05f2a7ca4
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/ECG/ECG_CIAA.sch
+  sha256: ea430080eb4b3f4b5c424ff99ae0535cbbbc07f43d153e16aab93797e061a8a3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/ECG/ECG_CIAA.pro
+  sha256: 7d3fa52dc1d3695e8d5d4a73ca6c8325eaa0c7cb42088c6e70e1653d048a37f7
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/ECG/ECG_CIAA-cache.lib
+  sha256: 5e9818c12dd6cc781a1f729061a2447c4e12a44d80fa8f94d34c050b30313448
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/ECG/README.md
+  sha256: bb68c281c4eac9f82676049ab1ba1fab9c5df97f75baab4932b7a7d0a20300cf
+- path: upstream/2-Readme.md
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Readme.md
+  sha256: d72bf00099dbac6c7970b4ae86fa56ef1bd4021ed58556c5166534f2e81bbb47
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

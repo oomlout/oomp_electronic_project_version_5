@@ -1,0 +1,55 @@
+format: kicad
+upstream_repository: https://github.com/computergeek1507/PB_16.git
+upstream_commit: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_ref: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_design: BBB_16_SMD/BBB_16
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/BBB_16_SMD/BBB_16.kicad_pcb
+  sha256: eb58dc66e4a2ce94342e238ddc350a3a3bbddc95426ee22c3ef6c00bd2317a09
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/BBB_16_SMD/BBB_16.kicad_sch
+  sha256: d9e245189aa9abab3db15d1d3874226556909215dfd3239709fb661e75ececd5
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/BBB_16_SMD/BBB_16.kicad_pro
+  sha256: d15055e82339ac60b339d90c690c5b0535ae6e03a03569aa88495ede6ef899d7
+- path: BeagleBone.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/BBB_16_SMD/BeagleBone.kicad_sch
+  sha256: febddfc87ecbcfc174a8797e87dcc43182d30b04c17e633d7f7f5e5efe69544f
+- path: Output1_8.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/BBB_16_SMD/Output1_8.kicad_sch
+  sha256: 5d3038eed982f08170ad0147cde80a55bd3a5bd19a6ef65ece466bd4195da409
+- path: Output9_16.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/BBB_16_SMD/Output9_16.kicad_sch
+  sha256: f6e5c03627eec8da6f9093f7854326c880ba6089d25181cf056cb9d6c0cb8c09
+- path: Serial.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/BBB_16_SMD/Serial.kicad_sch
+  sha256: d375182050d1b398e8ec785e05a29682e975efb4a7866049e703ac485c7683b7
+- path: Diff.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/BBB_16_SMD/Diff.kicad_sch
+  sha256: bfec7e554a5e7b583f1b7813e61d316acd6cf879c11dd8002123d4b96dc6757f
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/BBB_16_SMD/fp-lib-table
+  sha256: 9deef24b7cf1c44f567f3e8f913ebedda33a6496899502286a28ff6e671de3ae
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/BBB_16_SMD/sym-lib-table
+  sha256: 3124267b185793f1b435a8f46c0a41e5d29f89463c1fda9c93f72606cf45d005
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/BBB_16_SMD/README.md
+  sha256: cc0963b9f92afb7c1dcf2cdff590c4e65a118939e268b2d2f78d82a04ba16faa
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/README.md
+  sha256: 880ad14401f1151bfe9037cd34cc5063bfa005185bbdd6e89fd7b1a94944f925
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - BBB_16_SMD/fp-lib-table
+  - BBB_16_SMD/sym-lib-table
+  footprints: 116
+  symbols: 205
+  sheets: 6
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

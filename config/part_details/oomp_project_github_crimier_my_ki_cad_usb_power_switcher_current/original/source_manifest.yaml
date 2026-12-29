@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Power stuff/usb_power_switcher/usb_power_switcher
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Power%20stuff/usb_power_switcher/usb_power_switcher.kicad_pcb
+  sha256: 7d8b33cbee3a4c1ffad2ff352d12c61ba2182c7af852fa9646d28425c2155edb
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Power%20stuff/usb_power_switcher/usb_power_switcher.sch
+  sha256: 96f928b5f9ceac2ce6360f87ea4c424f7e831822e477d6bdcf766516b0158d5a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Power%20stuff/usb_power_switcher/usb_power_switcher.pro
+  sha256: 4cd5fa2699aa4812f82f12b5375f544bcd0cb2c8bc7440f2e902bd8faa6e05c5
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Power%20stuff/usb_power_switcher/usb_power_switcher-cache.lib
+  sha256: cb52506f6666cdfa084abf16a5b7dc10aabbf5d9b2ea3c38dae2a999aedcc8be
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Power%20stuff/usb_power_switcher/README.md
+  sha256: e56cd362ece778a679d2e3b7d2ed33efe1a69b7987b1c00081d8e1114df48b7e
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

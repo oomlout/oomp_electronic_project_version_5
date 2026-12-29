@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/dennisss/dacha.git
+upstream_commit: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_ref: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_design: pkg/cnc/machines/voron_0/boards/umbilical/latest/board-latest
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/machines/voron_0/boards/umbilical/latest/board-latest.kicad_pcb
+  sha256: d133f3b593796dec7cc12ff276dc8f16af05c5e4e914b01a2aa8b1031a836e9b
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/machines/voron_0/boards/umbilical/latest/board-latest.kicad_sch
+  sha256: 7424e87fa2f9f5f76b0e3f4a7aa88e2b6b8f728561ac82922916852fb44c555e
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/machines/voron_0/boards/umbilical/latest/board-latest.kicad_pro
+  sha256: 5cdaf8619e80b44ee9604d85cbac49b2286bf919dc96d1b423242e31a0e8d519
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/LICENSE
+  sha256: 94a2255a530799344edcd0bf45b1fea24c9ab8a2f1b77d127a024f5d37cd32f3
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/README.md
+  sha256: ffa97fe5f7c49e4cd2044d6b1c048f47f2ccb9ef192bce822066e408e71976be
+- path: upstream/3-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/machines/LICENSE
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

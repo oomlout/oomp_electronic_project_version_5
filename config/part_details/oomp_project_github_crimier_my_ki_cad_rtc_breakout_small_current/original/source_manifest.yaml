@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Peripherals/rtc_breakouts/rtc_breakout_small/rtc_breakout_small
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Peripherals/rtc_breakouts/rtc_breakout_small/rtc_breakout_small.kicad_pcb
+  sha256: 516e436ec5a9ed4ba601a7ca96d37998af9463e18e39e8c55ca0c06c971ded19
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Peripherals/rtc_breakouts/rtc_breakout_small/rtc_breakout_small.sch
+  sha256: c6b3bbea944e177e86db8d508429d3872541a59de82f259d7bb55df6e7e7cac0
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Peripherals/rtc_breakouts/rtc_breakout_small/rtc_breakout_small.pro
+  sha256: 96c2530cbd4c7cc461399fdd6e3f2bedad574b4208609de81a1995a64b7030e4
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Peripherals/rtc_breakouts/rtc_breakout_small/rtc_breakout_small-cache.lib
+  sha256: 1096ad67570270e9ce2c80e9f7ef58d7e3dbd2270e4ba3d4b0510a28e7ca6a7a
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

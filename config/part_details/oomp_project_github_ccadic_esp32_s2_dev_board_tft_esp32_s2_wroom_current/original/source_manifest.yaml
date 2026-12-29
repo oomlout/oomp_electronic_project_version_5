@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/ccadic/ESP32-S2-DevBoardTFT.git
+upstream_commit: 4e5384be753e09bfdd47865cc0a0df48bc3e1615
+upstream_ref: 4e5384be753e09bfdd47865cc0a0df48bc3e1615
+upstream_design: esp32-addons/devshield/ESP32-S2-WROOM
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ccadic/ESP32-S2-DevBoardTFT/4e5384be753e09bfdd47865cc0a0df48bc3e1615/esp32-addons/devshield/ESP32-S2-WROOM.kicad_pcb
+  sha256: 055858543d002eb2bb6d21e8d91a6054d003890a5259b09cf370cc15811ba31d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ccadic/ESP32-S2-DevBoardTFT/4e5384be753e09bfdd47865cc0a0df48bc3e1615/esp32-addons/devshield/ESP32-S2-WROOM.sch
+  sha256: fb4560353c50813acd294ae051972d0cb1f5f721e6e0e6931f558843c970c16b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ccadic/ESP32-S2-DevBoardTFT/4e5384be753e09bfdd47865cc0a0df48bc3e1615/esp32-addons/devshield/ESP32-S2-WROOM.pro
+  sha256: 9e8dff26909d9646aefb2695f115b9f1c3ced5c96aa044ce8147fd2c1109bb87
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ccadic/ESP32-S2-DevBoardTFT/4e5384be753e09bfdd47865cc0a0df48bc3e1615/esp32-addons/devshield/ESP32-S2-WROOM-cache.lib
+  sha256: 45ccc2adfc7031888497f3175778a674e0652b2de40ba8fdb04e2c242efe2054
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/ccadic/ESP32-S2-DevBoardTFT/4e5384be753e09bfdd47865cc0a0df48bc3e1615/README.md
+  sha256: d1bef965bd356f8693a98c553a298b8be69273ef37535ee0838c5296849caf2d
+- path: upstream/2-README
+  source_url: https://raw.githubusercontent.com/ccadic/ESP32-S2-DevBoardTFT/4e5384be753e09bfdd47865cc0a0df48bc3e1615/esp32-addons/README
+  sha256: 8bc3e1acc48141a5ebcffecf72e07bb7f7e79dcc8c77e72e3eb9190ba07f671a
+- path: upstream/3-README.txt
+  source_url: https://raw.githubusercontent.com/ccadic/ESP32-S2-DevBoardTFT/4e5384be753e09bfdd47865cc0a0df48bc3e1615/esp32-addons/devshield/README.txt
+  sha256: 093ffaf12d4d7e0525ecbe43f11ef45f9e6462d6483c39bf65b7d32d0df11c96
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

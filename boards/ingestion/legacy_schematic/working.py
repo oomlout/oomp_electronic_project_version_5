@@ -349,7 +349,7 @@ def validate_netlist(path,refs,board):
     return dict(references=len(comp),nets=len(sheet),connected_pins=sum(map(len,sheet)),
                 membership_sha256=hashlib.sha256(json.dumps(sheet).encode()).hexdigest())
 
-def upgrade(folder,cli,source=None):
+def upgrade(folder,cli,source=None,*,recovery=None):
     if folder.name!='original_converted' or folder.parent.name!='publish':
         raise ValueError('Only in unpublished conversion workspace')
     def execute(*args):
@@ -360,8 +360,12 @@ def upgrade(folder,cli,source=None):
         work=Path(temp)
         path=work/'working.kicad_sch'
         lib=work/'cache.kicad_sym'
-        execute('sym','upgrade','-o',lib,folder/'working-cache.lib')
-        translated,refs=convert(folder/'working.sch',lib)
+        if recovery:
+            from boards.ingestion.legacy_recovery.production.library import translate,confirm
+            translated,refs=translate(recovery,folder,work)
+        else:
+            execute('sym','upgrade','-o',lib,folder/'working-cache.lib')
+            translated,refs=convert(folder/'working.sch',lib)
         path.write_text(translated,encoding='utf8')
         pro=work/'working.kicad_pro'
         native=folder/'working.kicad_pro'
@@ -382,6 +386,8 @@ def upgrade(folder,cli,source=None):
         listing=work/'connections.xml'
         execute('sch','export','netlist','--format','kicadxml','-o',listing,path)
         record=validate_netlist(listing,refs,folder/'working.kicad_pcb')
+        if recovery:
+            record['symbol_recovery']=confirm(recovery,source,listing,refs)
         record['project_source']='working.kicad_pro' if native.is_file() else 'working.pro'
         record['source_format']=(folder/'working.sch').read_bytes().splitlines()[0].decode('ascii')
         record['review']='Cache-based schematic translation. Review legacy project settings and text positioning.'

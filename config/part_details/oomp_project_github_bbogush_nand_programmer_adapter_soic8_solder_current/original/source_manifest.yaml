@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/bbogush/nand_programmer.git
+upstream_commit: 4d840b7afff7c1a1c02eacce3a72761cd0f58c93
+upstream_ref: 4d840b7afff7c1a1c02eacce3a72761cd0f58c93
+upstream_design: kicad/adapter_soic8_solder/adapter_soic8_solder
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/bbogush/nand_programmer/4d840b7afff7c1a1c02eacce3a72761cd0f58c93/kicad/adapter_soic8_solder/adapter_soic8_solder.kicad_pcb
+  sha256: 2559d9be19608ef399d80742f629d63320d30861e2b1af1fe8b0a9cc57d9f2da
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/bbogush/nand_programmer/4d840b7afff7c1a1c02eacce3a72761cd0f58c93/kicad/adapter_soic8_solder/adapter_soic8_solder.sch
+  sha256: 9e17078211b09ec92d22c56596960017a7d4fa5d16698fc08f92c3ceb82de3a5
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/bbogush/nand_programmer/4d840b7afff7c1a1c02eacce3a72761cd0f58c93/kicad/adapter_soic8_solder/adapter_soic8_solder.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/bbogush/nand_programmer/4d840b7afff7c1a1c02eacce3a72761cd0f58c93/kicad/adapter_soic8_solder/adapter_soic8_solder-cache.lib
+  sha256: 305a4eabd64db49983232042728ff4e6ada92160b950852dd6570c5a4ad80ac0
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/bbogush/nand_programmer/4d840b7afff7c1a1c02eacce3a72761cd0f58c93/LICENSE.txt
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/bbogush/nand_programmer/4d840b7afff7c1a1c02eacce3a72761cd0f58c93/README.md
+  sha256: f39c256c83c45da3f45f9712d4f3603044d53cf745d724cc4c8a5dd8384d6e66
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

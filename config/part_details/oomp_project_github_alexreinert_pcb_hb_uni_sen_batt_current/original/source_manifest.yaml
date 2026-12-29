@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/alexreinert/PCB.git
+upstream_commit: c09a3fe4a9a20234d9cb20a755c9593bd721ffed
+upstream_ref: c09a3fe4a9a20234d9cb20a755c9593bd721ffed
+upstream_design: HB-UNI-SEN-BATT/HB-UNI-SEN-BATT
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-UNI-SEN-BATT/HB-UNI-SEN-BATT.kicad_pcb
+  sha256: db8cab4b65d57659d63f0396083fe9a5a74744e3b4d805732897b04c7ffba211
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-UNI-SEN-BATT/HB-UNI-SEN-BATT.sch
+  sha256: 9d0bbde98bd531c96c2f20aff752f853dd7c9983fa216d4f6c06e4e29c6d2889
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-UNI-SEN-BATT/HB-UNI-SEN-BATT.pro
+  sha256: c1e4bbb43eb11c8525415850ebc1f18b1e2db00f54e1bd6e64a825b6e3777d96
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-UNI-SEN-BATT/HB-UNI-SEN-BATT-cache.lib
+  sha256: 4a4a678cfda9fbc602663bcab818240faa62604c01bf090826cfa3b481a07c23
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/LICENSE.md
+  sha256: 66eea18fe8cb99e0d178d838a4932be0d3af8a6f844e933a8bbb0054e22f2592
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/README.md
+  sha256: d3d7a9e4bbe155da8a83598d39132e3df863b8f69f7de0394ad7965913ad5282
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

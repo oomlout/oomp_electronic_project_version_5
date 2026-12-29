@@ -1,0 +1,32 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/hdmi-mipi-bridge.git
+upstream_commit: 6c683289a3191ee6c92cf4f9065ca9b6cb2c0784
+upstream_ref: 6c683289a3191ee6c92cf4f9065ca9b6cb2c0784
+upstream_design: antmicro-hdmi-mipi-bridge-hw
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/hdmi-mipi-bridge/6c683289a3191ee6c92cf4f9065ca9b6cb2c0784/antmicro-hdmi-mipi-bridge-hw.kicad_pcb
+  sha256: 565fee5d249c0389b434458f0e5d21a97d377ae6d861dedfbdf5b4e5d5cd86a8
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/hdmi-mipi-bridge/6c683289a3191ee6c92cf4f9065ca9b6cb2c0784/antmicro-hdmi-mipi-bridge-hw.kicad_sch
+  sha256: e7924adac9c6b91e5960bbdd6c0534153db1b3bb3a243e3b98bbc64681072641
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/hdmi-mipi-bridge/6c683289a3191ee6c92cf4f9065ca9b6cb2c0784/antmicro-hdmi-mipi-bridge-hw.kicad_pro
+  sha256: 3cdcb503d115a2a62c005b430b5a0774baf2668527f404c673d19084f9d1a91c
+- path: channel1.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/hdmi-mipi-bridge/6c683289a3191ee6c92cf4f9065ca9b6cb2c0784/channel1.kicad_sch
+  sha256: 7d9552306643a98c6dff3a7ec94aab1059f3a4369c94955cb66783c519699a36
+- path: csi.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/hdmi-mipi-bridge/6c683289a3191ee6c92cf4f9065ca9b6cb2c0784/csi.kicad_sch
+  sha256: 075ac2ed2dab80169172c992a110c0548ccc120d7ddde0ab97df4757c9c2725c
+- path: channel2.kicad_sch
+  source_url: https://raw.githubusercontent.com/antmicro/hdmi-mipi-bridge/6c683289a3191ee6c92cf4f9065ca9b6cb2c0784/channel2.kicad_sch
+  sha256: 99e53ce36a8d04e2c4fef72a5dc27ad30e4222462dbe8b2a37d5d5cff3ea7b78
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/hdmi-mipi-bridge/6c683289a3191ee6c92cf4f9065ca9b6cb2c0784/LICENSE
+  sha256: cdb2e9532e241552fad41c02f460b24cb7004d32a817e75bcb98614fad929aca
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/hdmi-mipi-bridge/6c683289a3191ee6c92cf4f9065ca9b6cb2c0784/README.md
+  sha256: fbed0ef8c02c7e425e712c44eea406f4da2fa8ac9f501b22d73a5cce38f2e9f4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

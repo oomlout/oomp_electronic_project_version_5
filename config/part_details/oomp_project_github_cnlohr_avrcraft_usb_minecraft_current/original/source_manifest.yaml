@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/cnlohr/avrcraft.git
+upstream_commit: 02c165c836b2ee390eb64d9f9d978a8bc2505cf8
+upstream_ref: 02c165c836b2ee390eb64d9f9d978a8bc2505cf8
+upstream_design: usb_minecraft/hw/usb_minecraft
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/cnlohr/avrcraft/02c165c836b2ee390eb64d9f9d978a8bc2505cf8/usb_minecraft/hw/usb_minecraft.kicad_pcb
+  sha256: fa72a2aa63100b6643a16a2ef27a58e63b5cf76178b1d7caf4b27752a79a3740
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/cnlohr/avrcraft/02c165c836b2ee390eb64d9f9d978a8bc2505cf8/usb_minecraft/hw/usb_minecraft.sch
+  sha256: 68898a0a0e005d9e220a4f14df19d7d428152d1e516ed59e8e1e488c29c92c96
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/cnlohr/avrcraft/02c165c836b2ee390eb64d9f9d978a8bc2505cf8/usb_minecraft/hw/usb_minecraft.pro
+  sha256: 137d80c84330a27be6c1d0f1fb9f61f87c853c99e5969808e62685b4c1cebe5b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/cnlohr/avrcraft/02c165c836b2ee390eb64d9f9d978a8bc2505cf8/usb_minecraft/hw/usb_minecraft-cache.lib
+  sha256: 024e754d4edf7cd047dc666c98087072d5b134ce7219b4b7e5429b5c83d47224
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/cnlohr/avrcraft/02c165c836b2ee390eb64d9f9d978a8bc2505cf8/README.md
+  sha256: 2bee6eabb25d75bc54df766a92e6c3f4fc209149faf08122b58847918b5f1d84
+- path: upstream/2-README.txt
+  source_url: https://raw.githubusercontent.com/cnlohr/avrcraft/02c165c836b2ee390eb64d9f9d978a8bc2505cf8/README.txt
+  sha256: 3116e7a47faf7f36045bcc95665e0c5a4943adf3593209d6f7962c01e018f38a
+- path: upstream/3-README.txt
+  source_url: https://raw.githubusercontent.com/cnlohr/avrcraft/02c165c836b2ee390eb64d9f9d978a8bc2505cf8/usb_minecraft/README.txt
+  sha256: 26b40d3dcadeeb2c9280ec3e5d05ed290fce58e15fef8af88c4a17b94005917e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

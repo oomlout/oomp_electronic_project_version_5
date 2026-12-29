@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/andete/ym2413.git
+upstream_commit: 4893d1c09faa0450b5d3355f19b7682d72822501
+upstream_ref: 4893d1c09faa0450b5d3355f19b7682d72822501
+upstream_design: tool/kicad/main/main
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/andete/ym2413/4893d1c09faa0450b5d3355f19b7682d72822501/tool/kicad/main/main.kicad_pcb
+  sha256: 87e2d431694aeff7a69094ea5de6f373f367202c4415fd8a9d9a1f87a1f74437
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/andete/ym2413/4893d1c09faa0450b5d3355f19b7682d72822501/tool/kicad/main/main.sch
+  sha256: ae299d6b9971e16fe170a8a9a3bfa18533aa57151573bdcca1e4bbd1666a3e16
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/andete/ym2413/4893d1c09faa0450b5d3355f19b7682d72822501/tool/kicad/main/main.pro
+  sha256: 31fb16723bdb3dcc6cbd4efe7213d397a3c8ea423e3f6697c0d9afb0f183b505
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/andete/ym2413/4893d1c09faa0450b5d3355f19b7682d72822501/tool/kicad/main/main-cache.lib
+  sha256: 0237b700122739ca7441cbae197c1b84b6627bafe43aa176d7824d9071256917
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/andete/ym2413/4893d1c09faa0450b5d3355f19b7682d72822501/README.md
+  sha256: ea51ea28dfb73bd0770e52a536fb0909da3125a354a5d5e26eb4847cc60323a4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/andete/ym2413/4893d1c09faa0450b5d3355f19b7682d72822501/tool/README.md
+  sha256: 6e73fe84c0a0ec74be1c9d0e65a0568b82a1b03cc911aad05f581e8e94844836
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

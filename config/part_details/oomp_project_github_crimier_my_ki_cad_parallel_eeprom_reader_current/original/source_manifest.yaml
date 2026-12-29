@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Reverse-engineering/parallel_eeprom_reader/parallel_eeprom_reader
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Reverse-engineering/parallel_eeprom_reader/parallel_eeprom_reader.kicad_pcb
+  sha256: 2238663e0b70d42aab848ee6f6f52e1b2d138fa669f45ac0bdd87c2000f4671d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Reverse-engineering/parallel_eeprom_reader/parallel_eeprom_reader.sch
+  sha256: 1fce9b8163ac30bb19918459232a06ea815a0b508ad06772453a00cc8ba865d3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Reverse-engineering/parallel_eeprom_reader/parallel_eeprom_reader.pro
+  sha256: 72de1cbada44e907cd79992c666469843b8836dca7e4cbc454a661f343f96852
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Reverse-engineering/parallel_eeprom_reader/parallel_eeprom_reader-cache.lib
+  sha256: 86835e9bb45112765b3f59fb98c434858332bafe55b55b0f7ee8778a1ac831ab
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

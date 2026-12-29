@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/alexreinert/PCB.git
+upstream_commit: c09a3fe4a9a20234d9cb20a755c9593bd721ffed
+upstream_ref: c09a3fe4a9a20234d9cb20a755c9593bd721ffed
+upstream_design: HB-UNI-SEN-WEA/HB-UNI-SEN-WEA
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-UNI-SEN-WEA/HB-UNI-SEN-WEA.kicad_pcb
+  sha256: bbfcde74e1c5272b8cffa8e0ed886b8b6545817b2b972258581c0b109c5c896b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-UNI-SEN-WEA/HB-UNI-SEN-WEA.sch
+  sha256: c2cc42f43415959fe75eb268f5c911ab2d73e70368f0179798e3a696e517cce9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-UNI-SEN-WEA/HB-UNI-SEN-WEA.pro
+  sha256: 1705fc08e87670e481968732ddc79b22b9a3df6da27d06c635c2c174d8cae988
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-UNI-SEN-WEA/HB-UNI-SEN-WEA-cache.lib
+  sha256: c2b9c7568e4fe90ae30b9a39a1e975d9abb0935905cef825a86c3f9ada5e72ed
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/LICENSE.md
+  sha256: 66eea18fe8cb99e0d178d838a4932be0d3af8a6f844e933a8bbb0054e22f2592
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/README.md
+  sha256: d3d7a9e4bbe155da8a83598d39132e3df863b8f69f7de0394ad7965913ad5282
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

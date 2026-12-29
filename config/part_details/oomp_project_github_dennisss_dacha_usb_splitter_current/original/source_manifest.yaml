@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/dennisss/dacha.git
+upstream_commit: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_ref: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_design: doc/usb_splitter/usb_splitter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/usb_splitter/usb_splitter.kicad_pcb
+  sha256: 6021563a7c79ffba25341063f6930245cf4efb35baa3ce273f9e456488ab97ac
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/usb_splitter/usb_splitter.sch
+  sha256: 62fd5d55159db2d83093308fd53ea409a0d5203acf924d673532cf7eceebd1bb
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/usb_splitter/usb_splitter.pro
+  sha256: 539c0843d96c0ba40d7398a1f29d82475cca34cc6b670662fd8c5c141b9fa636
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/usb_splitter/usb_splitter.kicad_pro
+  sha256: 96184abcc1e1cfb610fd1a2092f81d70e6da84498a2bd1ba2e39f5558166435c
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/LICENSE
+  sha256: 94a2255a530799344edcd0bf45b1fea24c9ab8a2f1b77d127a024f5d37cd32f3
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/README.md
+  sha256: ffa97fe5f7c49e4cd2044d6b1c048f47f2ccb9ef192bce822066e408e71976be
+- path: upstream/3-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/usb_splitter/LICENSE
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: b618901a4318
+  cache_sha256: ee7005276804ec481e54f9dc409f2a8a6463241eb0814927a8c2ed847c59917a
+  evidence_sha256: 51db47d398d4b2db121061326c73477f28cc944f6ba6aea2c480a85307ef095f
+  nets: 11
+  connectivity: 7dfad68d7de6773c94223f3224a695488dede3b172e1f462056c6df26536e116
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

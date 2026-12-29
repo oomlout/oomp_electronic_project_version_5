@@ -1,0 +1,293 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: dennisss
+taxonomy_5: dacha
+project_github_user: dennisss
+project_github_repository: dacha
+project_github_url: https://github.com/dennisss/dacha
+project_git_url: https://github.com/dennisss/dacha.git
+project_git_ref: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+project_sparse_checkout: true
+project_version: current
+project_file_folder: doc/gpu_power
+project_file_basename: gpu_power
+project_file_path: doc/gpu_power/gpu_power
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: gpu_power
+taxonomy_7: current
+project_board: gpu_power
+project_board_name: gpu_power
+project_board_url: https://github.com/dennisss/dacha/blob/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/gpu_power/gpu_power.kicad_pcb
+project_legacy_kicad_sources:
+- doc/gpu_power/gpu_power.pro
+- doc/gpu_power/gpu_power.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  - upstream/3-LICENSE
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 6912e3b18483
+  batch: 7
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+  files:
+    working.kicad_pcb: 8d5fb9ea5c36ac8322cc7d6ed29aaa45447c181be3d6c42651ecfdb27f5e5538
+    working.sch: a28f958d87b63e277b33f474fa85a439c6915dba90ce813ebe98c44c00b252f7
+  restriction_flags:
+  - upstream/3-LICENSE
+  notices: 3
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: fbdaf006ce42c8bf98d7fee7a8e11b8ee83510862cc0bc18c7bf57d49f0a5ad2
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f1bc0823649a533eb635362df48a0a959c11c7459bed43578c8e86ede3afc9ac
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: TO_GPU
+    footprint: Connector_Molex:Molex_Mini-Fit_Jr_5566-08A_2x04_P4.20mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: TO_PSU
+    footprint: Connector_Molex:Molex_Mini-Fit_Jr_5569-08A2_2x04_P4.20mm_Horizontal
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 26.65
+  height: 64.0
+  thickness: 1.6
+  origin:
+  - 85.85
+  - 51.8
+  outline:
+  - - - 0.0
+      - 5.9
+    - - 5.7
+      - 27.2
+  - - - 5.7
+      - 27.2
+    - - 7.9
+      - 27.2
+  - - - 7.9
+      - 27.2
+    - - 10.15
+      - 27.2
+  - - - 11.4
+      - 45.0
+    - - 11.4
+      - 64.0
+  - - - 11.4
+      - 64.0
+    - - 26.65
+      - 64.0
+  - - - 15.15
+      - 31.2
+    - - 10.15
+      - 27.2
+  - - - 15.15
+      - 40.0
+    - - 11.4
+      - 45.0
+  - - - 15.15
+      - 40.0
+    - - 15.15
+      - 31.2
+  - - - 21.7
+      - 0.0
+    - - 0.0
+      - 5.9
+  - - - 26.65
+      - 18.6
+    - - 21.7
+      - 0.0
+  - - - 26.65
+      - 20.6
+    - - 26.65
+      - 18.6
+  - - - 26.65
+      - 20.6
+    - - 26.65
+      - 23.2
+  - - - 26.65
+      - 64.0
+    - - 26.65
+      - 23.2
+  holes:
+  - reference: J1
+    role: locating
+    x: 18.8513
+    y: 17.3106
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 15.5901
+    y: 5.14
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 14.15
+    y: 48.2
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 14.15
+    y: 52.4
+  - reference: J2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 14.15
+    y: 56.6
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 14.15
+    y: 60.8
+  - reference: J2
+    pin: '5'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 19.65
+    y: 48.2
+  - reference: J2
+    pin: '6'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 19.65
+    y: 52.4
+  - reference: J2
+    pin: '7'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 19.65
+    y: 56.6
+  - reference: J2
+    pin: '8'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 19.65
+    y: 60.8
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 11.8
+    y: 19.2
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 10.713
+    y: 15.1431
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 9.6259
+    y: 11.0862
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 8.5389
+    y: 7.0293
+  - reference: J1
+    pin: '5'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 6.4874
+    y: 20.6235
+  - reference: J1
+    pin: '6'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 5.4004
+    y: 16.5666
+  - reference: J1
+    pin: '7'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 4.3133
+    y: 12.5097
+  - reference: J1
+    pin: '8'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 3.2263
+    y: 8.4528
+# END generated CAD

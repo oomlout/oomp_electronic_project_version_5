@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Logic stuff/logic_probe_led_adapter/logic_probe_led_adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Logic%20stuff/logic_probe_led_adapter/logic_probe_led_adapter.kicad_pcb
+  sha256: 027c1151ec065d43e1fa3faedfd9623490c71d6435dbdc4efbd00cd282fe74cc
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Logic%20stuff/logic_probe_led_adapter/logic_probe_led_adapter.sch
+  sha256: 1a85b718f9b49d34c838d25225f1c26ee690604ae56c73e7d9aa8158b78e85b0
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Logic%20stuff/logic_probe_led_adapter/logic_probe_led_adapter.pro
+  sha256: ce0a4686dc2d66c622a2c8bef3969bc64da78904a64e7a517333007fefa69128
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Logic%20stuff/logic_probe_led_adapter/logic_probe_led_adapter-cache.lib
+  sha256: dd8850dc1a1f8e6e655aeb186ce9204c9a0276443e1c07f84860a6618c73bf77
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

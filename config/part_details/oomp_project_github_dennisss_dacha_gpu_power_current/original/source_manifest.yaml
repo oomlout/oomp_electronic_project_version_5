@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/dennisss/dacha.git
+upstream_commit: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_ref: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_design: doc/gpu_power/gpu_power
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/gpu_power/gpu_power.kicad_pcb
+  sha256: 8d5fb9ea5c36ac8322cc7d6ed29aaa45447c181be3d6c42651ecfdb27f5e5538
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/gpu_power/gpu_power.sch
+  sha256: a28f958d87b63e277b33f474fa85a439c6915dba90ce813ebe98c44c00b252f7
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/gpu_power/gpu_power.pro
+  sha256: 7f5f7765c9adc99087ce3150ad6bdf1f4115a8f96c4513b71e91f5c2f007e9c8
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/LICENSE
+  sha256: 94a2255a530799344edcd0bf45b1fea24c9ab8a2f1b77d127a024f5d37cd32f3
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/README.md
+  sha256: ffa97fe5f7c49e4cd2044d6b1c048f47f2ccb9ef192bce822066e408e71976be
+- path: upstream/3-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/gpu_power/LICENSE
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 6912e3b18483
+  cache_sha256: 51122f6f0d1c26c460146f9aff72a000c0c635e2471a4ff4b5d6b6ba0023b9ba
+  evidence_sha256: e80232cc0dfcf16789aa5c311371ac6cf5fe5a0e0ec3a7e361d053d6d3af3992
+  nets: 2
+  connectivity: 497cdc474a82c3c7568a704fc43f293427775174fd11e3b893173e3277b538ae
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

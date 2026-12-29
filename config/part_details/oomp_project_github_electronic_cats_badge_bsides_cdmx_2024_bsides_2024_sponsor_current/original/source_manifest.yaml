@@ -1,0 +1,39 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/badge-bsides-cdmx-2024.git
+upstream_commit: 7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9
+upstream_ref: 7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9
+upstream_design: hardware/Bsides_2024_Sponsor/Bsides_2024_Sponsor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Sponsor/Bsides_2024_Sponsor.kicad_pcb
+  sha256: f5addb82a909370f5a70cf2939b24f422a940258c040cf41f9266004b2dfc7f0
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Sponsor/Bsides_2024_Sponsor.kicad_sch
+  sha256: e793204b8c08ee7d77cccca938f2fc6487c57a1bc92a0ed490be9cb753b0ed8b
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Sponsor/Bsides_2024_Sponsor.kicad_pro
+  sha256: c26e74abf70aca7cba3387445bf5f2f5ce19e6ddc2cbafca2edf9032a846395b
+- path: Sponsor.pretty/Badge_Sponsor_Bsides_2024_CDMX.kicad_mod
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Sponsor/Sponsor.pretty/Badge_Sponsor_Bsides_2024_CDMX.kicad_mod
+  sha256: 1697304c69d3a73f325408dec453c574acde4e86e4446a827d395cd69abea415
+- path: Sponsor.pretty/Sponsor.kicad_mod
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Sponsor/Sponsor.pretty/Sponsor.kicad_mod
+  sha256: 7ae18371089f1fd38b1f236c62638f12977b41208a226fd292fb86c5a29c0618
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Sponsor/fp-lib-table
+  sha256: 1d1de0d86ea2f8a01ef6c57d891f1772f9d9f2b7d88c653c847e86eddb9a0871
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/README.md
+  sha256: ff1b6d92862029ac6c09149f91b12613e17534a74b7f5a938a6f0bd2491d50f8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/Bsides_2024_Sponsor/fp-lib-table
+  footprints: 69
+  symbols: 76
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

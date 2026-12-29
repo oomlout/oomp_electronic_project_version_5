@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/bondus/KlipperToolboard.git
+upstream_commit: 56c97f0f4dc59ec77bf3df63bd031cea49c12c7d
+upstream_ref: 56c97f0f4dc59ec77bf3df63bd031cea49c12c7d
+upstream_design: PCB/CanHatFd/CanHat
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/PCB/CanHatFd/CanHat.kicad_pcb
+  sha256: fc5fc3326b804320dfb201647da76c5f0a73ce3aa7926f90375f23d8a35a8e52
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/PCB/CanHatFd/CanHat.sch
+  sha256: 6a35eb8d472264d9bf9b6ecac7708dc9ae82e3e6ac18cf1411eb63b13812037f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/PCB/CanHatFd/CanHat.pro
+  sha256: ebc1804366bdae2756fbdb024e1b78c531c972e189b38db3b1cd9199bd3cfbe1
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/README.md
+  sha256: 98f6c67ba02d05d284b0c506762cba002195f8c5b3470e92fde7376c87e8a1dd
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 1b6d96a139ca
+  cache_sha256: 8791d5b610d368e3c886a99a7a8f3dc678ef7f4972687a800ccf32a8530dd7ac
+  evidence_sha256: 258d096754fb572b18c3794a16480da19830bc13683c415ed40847ae1e49a096
+  nets: 23
+  connectivity: 90f4ace08df785e9d26c4905c81b109a2232a4dbcaeea16ef402161dd0c2177f
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

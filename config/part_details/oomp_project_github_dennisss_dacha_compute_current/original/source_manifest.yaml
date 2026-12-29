@@ -1,0 +1,53 @@
+format: kicad
+upstream_repository: https://github.com/dennisss/dacha.git
+upstream_commit: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_ref: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_design: pkg/vision/mocap/boards/compute/r10/board-latest
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/vision/mocap/boards/compute/r10/board-latest.kicad_pcb
+  sha256: 8d4707a523d3a9be753ad733afd4a351b0660d8bb6729aa32dc5c16a8b7685a8
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/vision/mocap/boards/compute/r10/board-latest.kicad_sch
+  sha256: 9cd75c8dc1526f5a5b2885162a35f661b514c1c49d73002f7969ba7e630f7a78
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/vision/mocap/boards/compute/r10/board-latest.kicad_pro
+  sha256: f354ca9228a6c5c38c2afcc23c3b6f76bf9ffb167a5288833afb11c047f0697b
+- path: camera.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/vision/mocap/boards/compute/r10/camera.kicad_sch
+  sha256: a14a5ab34779ec907ac538a07b55afc651f7aeb4c8d00a54ab697b07abeb88da
+- path: solenoid.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/vision/mocap/boards/compute/r10/solenoid.kicad_sch
+  sha256: 3cde3b22e46cfb0c0fa367914dd217710b621d1d81f3389ed7fe157af505b59c
+- path: ethernet.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/vision/mocap/boards/compute/r10/ethernet.kicad_sch
+  sha256: b4d56ad3be8394c7dda1f855d5306d949466d25a438dc15333ddb7b34b20eaa9
+- path: strobe.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/vision/mocap/boards/compute/r10/strobe.kicad_sch
+  sha256: 506b677ef92b1b1f301d642abb05d609b0e963b2e419761bd69f486014726038
+- path: accelerometer.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/vision/mocap/boards/compute/r10/accelerometer.kicad_sch
+  sha256: 5b8431c8c6b1ca08a300ce9615dfc458ea4eff83005bd76807f5fe023c863dda
+- path: mcu.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/vision/mocap/boards/compute/r10/mcu.kicad_sch
+  sha256: a21fc9f84d5a1c967bdd57665e25c9d84bd2a770d8ee85a1d2bca1a6075a687d
+- path: 5v_buck.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/vision/mocap/boards/compute/r10/5v_buck.kicad_sch
+  sha256: dd8e7c56e97b35e675fdd73365cdf1d4b898b3d1252e7281fec8706a72f5cacc
+- path: cm5.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/vision/mocap/boards/compute/r10/cm5.kicad_sch
+  sha256: e57df1dbb885674c24daa5be89b7a83430a9a3a0b31c63fca199ec75465d9565
+- path: sdcard.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/vision/mocap/boards/compute/r10/sdcard.kicad_sch
+  sha256: d672991e0723fbc33269b19cc727d575327ab9bb340c2aa2051cfdb163b45598
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/LICENSE
+  sha256: 94a2255a530799344edcd0bf45b1fea24c9ab8a2f1b77d127a024f5d37cd32f3
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/README.md
+  sha256: ffa97fe5f7c49e4cd2044d6b1c048f47f2ccb9ef192bce822066e408e71976be
+- path: upstream/3-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/vision/mocap/boards/LICENSE
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

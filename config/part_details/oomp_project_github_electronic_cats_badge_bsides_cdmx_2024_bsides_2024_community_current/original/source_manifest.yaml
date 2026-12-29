@@ -1,0 +1,42 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/badge-bsides-cdmx-2024.git
+upstream_commit: 7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9
+upstream_ref: 7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9
+upstream_design: hardware/Bsides_2024_Community/Bsides_2024_Community
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Community/Bsides_2024_Community.kicad_pcb
+  sha256: a6a3210326fb1cb7e5b00bbedd08508aaa33b7ce7fd36e2b74593d1f90e0617a
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Community/Bsides_2024_Community.kicad_sch
+  sha256: e16f8b4e00decec55b0a6a6316ba76218a24b827c7a4af920c699ca1aaa8ea6a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Community/Bsides_2024_Community.kicad_pro
+  sha256: 6fdf45b632946f84a84a460887fcca94e7f6d43b6808d14b97a5fa0bd381b0b9
+- path: Community.pretty/BATT_8BH-AA-A1AJ020_MYG.kicad_mod
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Community/Community.pretty/BATT_8BH-AA-A1AJ020_MYG.kicad_mod
+  sha256: add953931a2dcef9a32a4b0151dc326d6352f1eb858f6192b7abb82f90ea6b47
+- path: Community.pretty/Badge Community.kicad_mod
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Community/Community.pretty/Badge%20Community.kicad_mod
+  sha256: 03149f6df100d21982a8b637d7e93413035e322291b8808c7f7979a8fb05d212
+- path: Community.pretty/Badge Community_Bsides 2024 CDMX.kicad_mod
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Community/Community.pretty/Badge%20Community_Bsides%202024%20CDMX.kicad_mod
+  sha256: 7643c887b2bcae22829547aacebee2acdc49bf9ed3192f2824a60c21d012b3b8
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Community/fp-lib-table
+  sha256: 403a1c87404026750a603162086faaf5f1fd41e03c5846f516dd06de93d4364e
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/README.md
+  sha256: ff1b6d92862029ac6c09149f91b12613e17534a74b7f5a938a6f0bd2491d50f8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/Bsides_2024_Community/fp-lib-table
+  footprints: 71
+  symbols: 77
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

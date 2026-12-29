@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/Minino.git
+upstream_commit: 417184287c0690f6ffc7c1d057be507045470739
+upstream_ref: 417184287c0690f6ffc7c1d057be507045470739
+upstream_design: hardware/minino
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Minino/417184287c0690f6ffc7c1d057be507045470739/hardware/minino.kicad_pcb
+  sha256: fc2727b385f25fdb57a91574419dbf15c606aac9e6b3833ec2aa905c8bdeb849
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Minino/417184287c0690f6ffc7c1d057be507045470739/hardware/minino.kicad_sch
+  sha256: bf3cc5155f654f828a698cc42bb8083a5310534d61aeb4a0fe2655d46fa21550
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Minino/417184287c0690f6ffc7c1d057be507045470739/hardware/minino.kicad_pro
+  sha256: 515a6a10b2994d6b3ad6337d29fcf13edc3f10aa77185badea8b3eaf026c50f5
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Minino/417184287c0690f6ffc7c1d057be507045470739/hardware/fp-lib-table
+  sha256: 901cadb412bfc7725d922f313aeedff2ee629f21f0de7e9bebd7139503916ae5
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Minino/417184287c0690f6ffc7c1d057be507045470739/hardware/sym-lib-table
+  sha256: f777706b78966de7c00d9ecc5ae84fed91c9e3f5b34ec8ea51bd6e26186df38d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Minino/417184287c0690f6ffc7c1d057be507045470739/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Minino/417184287c0690f6ffc7c1d057be507045470739/README.md
+  sha256: 82430456c7332f6381fb59b55b519e84d4d59c2872388f16abe38481be0b4a46
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/fp-lib-table
+  - hardware/sym-lib-table
+  footprints: 79
+  symbols: 105
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

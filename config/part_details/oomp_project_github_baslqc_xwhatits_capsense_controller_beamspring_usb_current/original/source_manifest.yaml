@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/BASLQC/xwhatits-capsense-controller.git
+upstream_commit: 115a5b8784a7cec06940153b103a289916364fb5
+upstream_ref: 115a5b8784a7cec06940153b103a289916364fb5
+upstream_design: schem/beamspring-usb
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/schem/beamspring-usb.kicad_pcb
+  sha256: 7658fbe598b32973e60c2067b6c979b002f51fb60b7216f2a45b0a29df27e2f5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/schem/beamspring-usb.sch
+  sha256: b7706d1b7bfff300a584ff61e3cb482f4fc940eea9aa798f513000527514d9f3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/schem/beamspring-usb.pro
+  sha256: 31ed48861adadcf1d2f0fad232d17d8a12bf6cc265a352c0eb5fe9c9478353be
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/schem/beamspring-usb-cache.lib
+  sha256: c8aef72399e23953f233cce2e0178d9612b176acf07252888731d390a7ca9aaa
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/README.md
+  sha256: 8cab748792f39e2db966c8bbc0cca110cf4f5cd98b08194bbda3af32a2455a8a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

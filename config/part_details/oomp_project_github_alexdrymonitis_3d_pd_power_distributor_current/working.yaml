@@ -1,0 +1,297 @@
+taxonomy_1: oomp
+taxonomy_2: project
+taxonomy_3: github
+taxonomy_4: alexdrymonitis
+taxonomy_5: 3d_pd
+project_github_user: alexdrymonitis
+project_github_repository: 3dPd
+project_github_url: https://github.com/alexdrymonitis/3dPd
+project_git_url: https://github.com/alexdrymonitis/3dPd.git
+project_git_ref: acfd77d94836d7ea53f7aefd77385ce99df3b09e
+project_sparse_checkout: true
+project_version: current
+project_file_folder: circuits/power_distributor
+project_file_basename: power_distributor
+project_file_path: circuits/power_distributor/power_distributor
+project_file_path_original: ''
+project_file_extensions:
+- .kicad_pcb
+project_match_overrides: {}
+project_match_blocked: {}
+project_review_notes: []
+production_board_source: ''
+production_oomp_metadata_board: ''
+production_exclude_references: []
+production_lcsc_overrides: {}
+production_rotation_offsets: {}
+production_position_offsets_mm: {}
+taxonomy_6: power_distributor
+taxonomy_7: current
+project_board: power_distributor
+project_board_name: power_distributor
+project_board_url: https://github.com/alexdrymonitis/3dPd/blob/acfd77d94836d7ea53f7aefd77385ce99df3b09e/circuits/power_distributor/power_distributor.kicad_pcb
+project_legacy_kicad_sources:
+- circuits/power_distributor/power_distributor.pro
+- circuits/power_distributor/power_distributor.sch
+source:
+  format: kicad
+  folder: original
+  files:
+  - working.kicad_pcb
+  - working.sch
+  - working.pro
+  - upstream/1-LICENSE
+  - upstream/2-README.md
+  - upstream/3-README.md
+  warnings:
+  - Proposed intake only. Review hardware licensing and CAD before promotion.
+  - Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+    original edition and pin types before reuse. See recovery/evidence.json in the definition.
+  - Review translated schematic and project settings against working.sch and working.pro.
+catalogue_expansion:
+  key: 9d3d1f501b0b
+  batch: 49
+  linked_cad: true
+hardware_intake:
+  basis: public GitHub CAD
+  commit: acfd77d94836d7ea53f7aefd77385ce99df3b09e
+  files:
+    working.kicad_pcb: 899d770bc4b2b3984317d1a5511b69b9ade80477cbf60b205b5aa3b21cd031ad
+    working.sch: 2b68399c07822f295bdce658f7685de40bedc64f2ba8aedd89eeba0f27ea4fbc
+  restriction_flags:
+  - upstream/1-LICENSE
+  notices: 3
+  licence_inferred: false
+
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 878c0037ff8f1b8629e227c9b6fe191ba84a73ce82a878cf7cd525c231c5db08
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 45c7a1e77d3fdf7f3a2749c8bb0426c3655965a0f929a9b7ff0d93602a6026c4
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: Capacitors_ThroughHole:C_Rect_L4_W2.5_P2.5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: Capacitors_ThroughHole:C_Radial_D5_L6_P2.5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: CONN_01X02
+    footprint: Connect:bornier2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: CONN_01X02
+    footprint: Connect:bornier2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P3
+    value: CONN_01X02
+    footprint: Connect:bornier2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P4
+    value: CONN_01X02
+    footprint: Connect:bornier2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P5
+    value: CONN_01X02
+    footprint: Connect:bornier2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: LD1117S33TR
+    footprint: TO_SOT_Packages_THT:TO-220_Neutral123_Vertical_LargePads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P6
+    value: CONN_01X01
+    footprint: mydrillhole:hole
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P7
+    value: CONN_01X01
+    footprint: mydrillhole:hole
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P8
+    value: CONN_01X01
+    footprint: mydrillhole:hole
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P9
+    value: CONN_01X01
+    footprint: mydrillhole:hole
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 73.66
+  height: 39.37
+  thickness: 1.6
+  origin:
+  - 114.3
+  - 85.09
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 39.37
+  - - - 0.0
+      - 39.37
+    - - 73.66
+      - 39.37
+  - - - 73.66
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 73.66
+      - 39.37
+    - - 73.66
+      - 0.0
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.02
+    y: 25.4
+  - reference: P1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 38.1
+    y: 25.4
+  - reference: P2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 31.75
+    y: 5.08
+  - reference: P2
+    pin: '2'
+    name: /VO
+    net: /VO
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 5.08
+  - reference: P3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 5.08
+  - reference: P3
+    pin: '2'
+    name: /VO
+    net: /VO
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 5.08
+  - reference: P4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 59.69
+    y: 5.08
+  - reference: P4
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 54.61
+    y: 5.08
+  - reference: P5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 45.72
+    y: 5.08
+  - reference: P5
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 40.64
+    y: 5.08
+  - reference: P6
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 69.85
+    y: 5.08
+  - reference: P7
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 5.08
+  - reference: P8
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 35.56
+  - reference: P9
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 69.85
+    y: 35.56
+# END generated CAD

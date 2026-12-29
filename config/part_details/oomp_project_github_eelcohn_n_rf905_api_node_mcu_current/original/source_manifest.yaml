@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/eelcohn/nRF905-API.git
+upstream_commit: 228f9d6da316d60b5c31782bf4ee621c6bac2fdf
+upstream_ref: 228f9d6da316d60b5c31782bf4ee621c6bac2fdf
+upstream_design: hardware/NodeMCU/NodeMCU
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/NodeMCU/NodeMCU.kicad_pcb
+  sha256: 85d456407108910fce475f75b3a790711b56d4cfc707f10befb03f2ba762688a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/NodeMCU/NodeMCU.sch
+  sha256: d031e68841466170a654093bc40627b0362bf822259d5ddb7eabad63650db10b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/NodeMCU/NodeMCU.pro
+  sha256: 9f1c73a628bf58ef4080f23e869e0a76e14e2bf49602fb94510c72d5347be19b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/NodeMCU/NodeMCU-cache.lib
+  sha256: c07256690db825b5af22d46ca1d17bbb9888dcee25f1497a9417e3e9fe45da8e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

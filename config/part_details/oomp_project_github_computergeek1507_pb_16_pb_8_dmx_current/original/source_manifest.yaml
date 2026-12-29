@@ -1,0 +1,46 @@
+format: kicad
+upstream_repository: https://github.com/computergeek1507/PB_16.git
+upstream_commit: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_ref: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_design: PB_8_DMX/PB_8_DMX
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/PB_8_DMX/PB_8_DMX.kicad_pcb
+  sha256: e16ec96628cf74e7531328a5044f64590a2f5ed3771a43af63051007c1a0c67d
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/PB_8_DMX/PB_8_DMX.kicad_sch
+  sha256: 18e482e5277562c7bae82776e871c98f6769a8f4b13862fb7fe1686690be726a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/PB_8_DMX/PB_8_DMX.kicad_pro
+  sha256: cf8a9bdb94d15c71b7ae4fe0bc9b920666b25c841e3bf932a6756e01ab09ac32
+- path: PocketBeagle.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/PB_8_DMX/PocketBeagle.kicad_sch
+  sha256: 0607a04773f0d3eaec906b2f994e5d29568f206aa3f21b35e1c9821bec0b5921
+- path: Output1_8.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/PB_8_DMX/Output1_8.kicad_sch
+  sha256: e1dc5903e54a318146b9e2b8a27ba00995fa8f6ff654842684c9e68f89bed249
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/PB_8_DMX/fp-lib-table
+  sha256: ee79240797ab5c5f9b8399912d54a0a845c904ef76bee5aede07bff5d916a43b
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/PB_8_DMX/sym-lib-table
+  sha256: 1162c4542a1ef19a643f9eb64cce0c87c52d219a0d685e382f5f0b951d277eaf
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/PB_8_DMX/README.md
+  sha256: f73b9f7a6f4a434dbf6bbb854af234b32ee7f0e9e9005d1ba6e40f4545f7ea55
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/README.md
+  sha256: 880ad14401f1151bfe9037cd34cc5063bfa005185bbdd6e89fd7b1a94944f925
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PB_8_DMX/fp-lib-table
+  - PB_8_DMX/sym-lib-table
+  footprints: 51
+  symbols: 110
+  sheets: 3
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/dennisss/dacha.git
+upstream_commit: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_ref: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_design: pkg/peripherals/boards/tc2030_adapter/board/board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/peripherals/boards/tc2030_adapter/board/board.kicad_pcb
+  sha256: f7304e3fe6ad7107fa24526f3f4361b24f8634df3633db82cc9c76408faf00e3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/peripherals/boards/tc2030_adapter/board/board.sch
+  sha256: 6d1bc00fbf00335bbc4d6127f6ad7f829a8f0f766ae13800d49e46be02f04f7a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/peripherals/boards/tc2030_adapter/board/board.pro
+  sha256: 7719f5191cbe460b05bb12dcfd3b7d5a938e3a6a8ddf6c79f86dfc296beaf30c
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/peripherals/boards/tc2030_adapter/board/board.kicad_pro
+  sha256: f3ef814b81baeb202fb673f923e17d6422a7c4498cb1339d3bd45ad77f7441b2
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/LICENSE
+  sha256: 94a2255a530799344edcd0bf45b1fea24c9ab8a2f1b77d127a024f5d37cd32f3
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/README.md
+  sha256: ffa97fe5f7c49e4cd2044d6b1c048f47f2ccb9ef192bce822066e408e71976be
+- path: upstream/3-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/peripherals/boards/LICENSE
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 9c2fe4abee59
+  cache_sha256: f42e0fdee4b0b4fa091488b90895e6a54bba99e9ce95c6587ccd087e96c6943b
+  evidence_sha256: 9b45fcfb219c5e078cf34de29689a5aba6734d72319b689e3e61583901e7a273
+  nets: 6
+  connectivity: 7f813a7c0dd4832c7b17885af343041b3bf85579a8f535448de870d1dbb41f65
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

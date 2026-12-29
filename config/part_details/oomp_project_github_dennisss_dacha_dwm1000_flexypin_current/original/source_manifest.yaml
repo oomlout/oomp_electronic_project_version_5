@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/dennisss/dacha.git
+upstream_commit: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_ref: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_design: doc/dwm1000_flexypin/board/board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/dwm1000_flexypin/board/board.kicad_pcb
+  sha256: a054d38661a6147ce6a049a5f77d596898df6cafdb91b34131ba1e2f3d27fdc8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/dwm1000_flexypin/board/board.sch
+  sha256: 04bdb84141d3ebd02229b389bf23346b20f6c4e11f8ac5de88b12efa53a23fa6
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/dwm1000_flexypin/board/board.pro
+  sha256: c3819f6ab63160471a664b14a137c5566de7b228ca2b05a2148e52e7748b4007
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/LICENSE
+  sha256: 94a2255a530799344edcd0bf45b1fea24c9ab8a2f1b77d127a024f5d37cd32f3
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/README.md
+  sha256: ffa97fe5f7c49e4cd2044d6b1c048f47f2ccb9ef192bce822066e408e71976be
+- path: upstream/3-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/dwm1000_flexypin/LICENSE
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Missing upstream cache. Symbols recovered from existing definitions and checked against PCB connectivity. Verify
+  original edition and pin types before reuse. See recovery/evidence.json in the definition.
+- Review translated schematic and project settings against working.sch and working.pro.
+symbol_recovery:
+  key: 1de1bb13a8c0
+  cache_sha256: 2a004ba28c1d09c0b2e054c5de5ed095f274025f3d83e0ac0070ed4e2f9c5f93
+  evidence_sha256: b181a8ff857749d296f703510a3a88b3269a5f834b7b78fa396c7c9209574f3e
+  nets: 17
+  connectivity: 5c367b24dd2b1ae5e40922a9bb8dbff41d234dfbb826294d8d3ae8f9ed289b5b
+  unconnected_fiducials: 0
+legacy_sheet: Eeschema 4

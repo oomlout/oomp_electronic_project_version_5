@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/db4ple/MMDVM_HS_PCB_Single.git
+upstream_commit: b6045733aea1404725d50fb7fe1c89b666071514
+upstream_ref: b6045733aea1404725d50fb7fe1c89b666071514
+upstream_design: stm32duino
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/db4ple/MMDVM_HS_PCB_Single/b6045733aea1404725d50fb7fe1c89b666071514/stm32duino.kicad_pcb
+  sha256: 8e113ba66d3ef423bab0e705226956c500f0a6818e41c0304505e5b5a62cf296
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/db4ple/MMDVM_HS_PCB_Single/b6045733aea1404725d50fb7fe1c89b666071514/stm32duino.sch
+  sha256: 106da07ad7aa61558839fdf231144c5a0033120756db9643ad29835b70772bb1
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/db4ple/MMDVM_HS_PCB_Single/b6045733aea1404725d50fb7fe1c89b666071514/stm32duino.pro
+  sha256: e817e99f2a71f29e03da8b1814359b509bd14081519ec5a176b0f5d4e645b52b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/db4ple/MMDVM_HS_PCB_Single/b6045733aea1404725d50fb7fe1c89b666071514/stm32duino-cache.lib
+  sha256: e9db2b9afccbe1c989e0c697e691c3221db26573fff4252286f2bcd24ca7802f
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/db4ple/MMDVM_HS_PCB_Single/b6045733aea1404725d50fb7fe1c89b666071514/README.md
+  sha256: cd4b8597b363a0b14e9788aeb0ca59e8e1999d4b12b4016ccdade84226a461d5
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2
