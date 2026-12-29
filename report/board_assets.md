@@ -4,18 +4,18 @@
 
 | Checked | Count |
 | --- | ---: |
-| Definitions | 1,883 |
-| Original files verified | 5,607 |
-| Complete reference packages | 1,879 |
+| Definitions | 1,947 |
+| Original files verified | 6,043 |
+| Complete reference packages | 1,943 |
 | PCB without usable outline | 4 |
 | Missing CAD | 0 |
 | Verification errors | 0 |
-| CAD records using saved match results | 1,883 |
-| Component rows | 44,407 |
-| Connector pad rows | 67,315 |
-| Outlined PCBs with no inferred connector pads | 43 |
-| Published reference files | 35,806 |
-| Reference files, MiB | 1,950.4 |
+| CAD records using saved match results | 1,947 |
+| Component rows | 45,993 |
+| Connector pad rows | 69,057 |
+| Outlined PCBs with no inferred connector pads | 45 |
+| Published reference files | 37,022 |
+| Reference files, MiB | 1,991.9 |
 
 A complete package includes a printable overview, dimension sheet, connector guide, CSV data, previews and combined PDF. Counts cover the generated reference package. Existing renders, interactive pages and optional KiCad exports have separate coverage.
 
@@ -29,7 +29,7 @@ The audit compares input and output hashes, CSV rows, A4 page counts and README 
 - [oomp_project_github_adafruit_mcume_mcume3_current](../parts/oomp_project_github_adafruit_mcume_mcume3_current/README.md) · No supported Edge.Cuts graphics in PCB
 
 <details>
-<summary>Review 43 boards without detected connectors</summary>
+<summary>Review 45 boards without detected connectors</summary>
 
 This includes designs that may have no connectors. Check edge contacts, solder pads and custom footprints before assigning pin functions. See the [override example](../config/part_details/README.md#review-a-connector).
 
@@ -68,6 +68,7 @@ This includes designs that may have no connectors. Check edge contacts, solder p
 - [oomp_project_github_adafruit_mcume_mcumevall_current](../parts/oomp_project_github_adafruit_mcume_mcumevall_current/README.md)
 - [oomp_project_github_adafruit_mcume_pcb_wrover_mcume_current](../parts/oomp_project_github_adafruit_mcume_pcb_wrover_mcume_current/README.md)
 - [oomp_project_github_adafruit_mcume_teensyextenderv2_current](../parts/oomp_project_github_adafruit_mcume_teensyextenderv2_current/README.md)
+- [oomp_project_github_byrantech_laptop_protector_current](../parts/oomp_project_github_byrantech_laptop_protector_current/README.md)
 - [oomp_project_github_sparkfun_blackberry_trackballer_breakout_spark_fun_blackberry_trackballer_mounting_pcb_current](../parts/oomp_project_github_sparkfun_blackberry_trackballer_breakout_spark_fun_blackberry_trackballer_mounting_pcb_current/README.md)
 - [oomp_project_github_sparkfun_proto_board_wombat_pth_spark_fun_protoboard_pth_current](../parts/oomp_project_github_sparkfun_proto_board_wombat_pth_spark_fun_protoboard_pth_current/README.md)
 - [oomp_project_github_sparkfun_solder_able_breadboard_sik_dip_board_current](../parts/oomp_project_github_sparkfun_solder_able_breadboard_sik_dip_board_current/README.md)
@@ -76,5 +77,6 @@ This includes designs that may have no connectors. Check edge contacts, solder p
 - [oomp_project_github_sparkfun_spark_fun_rtk_reference_station_sticker_alignment_jig_sticker_current](../parts/oomp_project_github_sparkfun_spark_fun_rtk_reference_station_sticker_alignment_jig_sticker_current/README.md)
 - [oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_ground_plate_current](../parts/oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_ground_plate_current/README.md)
 - [oomp_project_github_sparkfun_sparkfun_big_red_box_proto_board_big_red_box_proto_board_current](../parts/oomp_project_github_sparkfun_sparkfun_big_red_box_proto_board_big_red_box_proto_board_current/README.md)
+- [oomp_project_github_technobly_vectrex_cartridge_vectrex_led_current](../parts/oomp_project_github_technobly_vectrex_cartridge_vectrex_led_current/README.md)
 
 </details>

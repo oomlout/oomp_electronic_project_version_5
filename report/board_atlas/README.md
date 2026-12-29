@@ -2,31 +2,31 @@
 
 [Browse boards](catalogue.md) · [CSV](boards.csv) · [Full evidence](boards.json) · [Counts](summary.json) · [Pilot contact sheet](contact.png)
 
-1,883 boards. Verification is limited to the stated document or identity check. The survey cannot establish circuit correctness, manufacturability or human approval.
+1,947 boards. Verification is limited to the stated document or identity check. The survey cannot establish circuit correctness, manufacturability or human approval.
 
 | Area | missing | partial | inferred | verified | not applicable |
 |---|---:|---:|---:|---:|---:|
-| identification | 0 | 0 | 0 | 1,883 | 0 |
-| mechanical | 4 | 0 | 0 | 1,879 | 0 |
-| electrical | 22 | 794 | 1,067 | 0 | 0 |
-| explanation | 0 | 0 | 1,883 | 0 | 0 |
-| illustrations | 0 | 1,878 | 5 | 0 | 0 |
-| review | 1,883 | 0 | 0 | 0 | 0 |
+| identification | 0 | 0 | 0 | 1,947 | 0 |
+| mechanical | 4 | 0 | 0 | 1,943 | 0 |
+| electrical | 22 | 819 | 1,106 | 0 | 0 |
+| explanation | 0 | 0 | 1,947 | 0 | 0 |
+| illustrations | 0 | 1,942 | 5 | 0 | 0 |
+| review | 1,947 | 0 | 0 | 0 | 0 |
 
 Applicability is recorded separately for drawings that depend on a sheet or outline. A pending block pair can leave explanation missing or partial.
 
 ## Evidence coverage
 
-- Matching original source sets — 1,883 boards
-- Nonempty BOM — 1,847 boards
-- Connector rows — 1,836 boards
-- Schematic sheets — 1,832 boards
-- Nonempty layer plots — 1,883 boards
-- Consistent CAD, routing and layer hash fields — 1,883 boards
-- Functional block pair available — 1,883 boards
+- Matching original source sets — 1,947 boards
+- Nonempty BOM — 1,911 boards
+- Connector rows — 1,898 boards
+- Schematic sheets — 1,896 boards
+- Nonempty layer plots — 1,947 boards
+- Consistent CAD, routing and layer hash fields — 1,947 boards
+- Functional block pair available — 1,947 boards
 - Pilot guides — 5 boards
 - Authored MCP functions — 3 boards
-- Original files checked — 5,607
+- Original files checked — 6,043
 - Sheet annotations not applicable — 60 boards
 - Outline overlays not applicable — 4 boards
 
@@ -84,6 +84,7 @@ Applicability is recorded separately for drawings that depend on a sheet or outl
 - [pico dev](../../parts/oomp_project_github_adafruit_u2if_pico_dev_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
 - [pico dev](../../parts/oomp_project_github_adafruit_u2if_pico_dev_pico_dev_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
 - [pico hub75](../../parts/oomp_project_github_adafruit_u2if_pico_hub75_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
+- [protector](../../parts/oomp_project_github_byrantech_laptop_protector_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.
 - [NAND Cat](../../parts/oomp_project_github_electrolama_nandcat_nand_cat_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
 - [Spark Fun APDS 9960 RGB and Gesture Sensor 2](../../parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_2_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
 - [Spark Fun APDS 9960 RGB and Gesture Sensor](../../parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
@@ -105,3 +106,4 @@ Applicability is recorded separately for drawings that depend on a sheet or outl
 - [Big Red Box Proto Board](../../parts/oomp_project_github_sparkfun_sparkfun_big_red_box_proto_board_big_red_box_proto_board_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export. Inspect both faces for edge contacts and custom connectors. Check the component list against PCB footprints.
 - [Micro ATX](../../parts/oomp_project_github_sparkfun_stupid_arduinos_micro_atx_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export.
 - [Shield Card](../../parts/oomp_project_github_sparkfun_stupid_arduinos_shield_card_current/oomp_normalized/analysis/documentation_status.yaml) — Locate the parent schematic and check the terminal export. Resolve blank pin nets against the schematic.
+- [vectrex-led](../../parts/oomp_project_github_technobly_vectrex_cartridge_vectrex_led_current/oomp_normalized/analysis/documentation_status.yaml) — Inspect both faces for edge contacts and custom connectors.

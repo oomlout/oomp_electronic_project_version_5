@@ -26,14 +26,14 @@ Follow the Adafruit BME680 from a family of sensor boards down to one voltage re
 <!-- atlas-overview:start -->
 ## [Explore the board catalogue](navigation/README.md)
 
-Browse 1,883 projects. The CAD and project records support at least one of these classifications for 1,623 boards. One board can appear in several groups.
+Browse 1,947 projects. The CAD and project records support at least one of these classifications for 1,673 boards. One board can appear in several groups.
 
 | Browse by | Boards | Design question | Example |
 |---|---:|---|---|
-| [Interface](parts/interface/README.md) | 1,368 | Which signals carry the data? | [I²C](parts/interface_digital_i2c/example/example_0844/README.md) |
-| [Connector standard](parts/connector_standard/README.md) | 662 | How are power and data arranged? | [Qwiic](parts/connector_standard_i2c_qwiic/example/example_0158/README.md) |
+| [Interface](parts/interface/README.md) | 1,400 | Which signals carry the data? | [I²C](parts/interface_digital_i2c/example/example_0844/README.md) |
+| [Connector standard](parts/connector_standard/README.md) | 674 | How are power and data arranged? | [Qwiic](parts/connector_standard_i2c_qwiic/example/example_0158/README.md) |
 | [Form factor](parts/form_factor/README.md) | 174 | Which mechanical layout should I check? | [Uno header banks](parts/form_factor_arduino_uno/example/example_0020/README.md) |
-| [Component role](parts/component_role/README.md) | 1,536 | What does this component do? | [Regulator input capacitor](parts/component_role_power_supply_input_bypass_capacitor/example/example_0474/README.md) |
+| [Component role](parts/component_role/README.md) | 1,577 | What does this component do? | [Regulator input capacitor](parts/component_role_power_supply_input_bypass_capacitor/example/example_0474/README.md) |
 
 [![Board outlines, named contacts and component roles](report/board_atlas/categories.png)](report/board_atlas/categories.png)
 

@@ -1,6 +1,6 @@
 # OOMP board atlas
 
-[Search and compare 1,883 boards offline](index.html) · [Documentation coverage](README.md) · [Terra guide](../../boards/board_atlas/README.md)
+[Search and compare 1,947 boards offline](index.html) · [Documentation coverage](README.md) · [Terra guide](../../boards/board_atlas/README.md)
 
 Open index.html in a local checkout. Search includes component IDs and board revisions. Manufacturer uses the source owner. Function tags retain MCP provenance. Interfaces, complexity and form factors are inferred.
 
@@ -19,14 +19,14 @@ Open index.html in a local checkout. Search includes component IDs and board rev
 
 ## Board lists and filters
 
-- [Source owner](manufacturer/README.md) · 8 groups
+- [Source owner](manufacturer/README.md) · 44 groups
 - [Board pattern](board_pattern/README.md) · 294 groups
-- [Functional block](block_part_id/README.md) · 1,351 groups
+- [Functional block](block_part_id/README.md) · 1,427 groups
 - [Interface](interface/README.md) · 13 groups
-- [Connector standard](connector_standard/README.md) · 8 groups
+- [Connector standard](connector_standard/README.md) · 9 groups
 - [Form factor](form_factor/README.md) · 9 groups
 - [Component role](component_role/README.md) · 14 groups
-- [Component](component/README.md) · 3,958 groups
+- [Component](component/README.md) · 4,342 groups
 - [MCP function hint](function/README.md) · 22 groups
 - [Orientation](orientation/README.md) · 4 groups
 - [Complexity](complexity/README.md) · 4 groups

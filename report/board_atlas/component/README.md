@@ -4,1294 +4,1420 @@
 
 Function provenance follows MCP. Interface, form and complexity are inferred. Manufacturer uses repository ownership. Component groups prefer matched IDs, then values or footprints.
 
-- [ ](001.md#group-1) · 1–8 of 8
+- [ ](001.md#group-1) · 1–10 of 10
 - [  NSR0320](001.md#group-2) · 1–8 of 8
 - [ DMG2305](001.md#group-3) · 1–1 of 1
 - [ MAX3485CSA](001.md#group-4) · 1–1 of 1
 - [ MX25L1606](001.md#group-5) · 1–3 of 3
 - [ TCA9548APWR](001.md#group-6) · 1–1 of 1
 - [!RESET](001.md#group-7) · 1–3 of 3
-- [+12v](001.md#group-8) · 1–1 of 1
-- [+3.3V](001.md#group-9) · 1–2 of 2
-- [+5V](001.md#group-10) · 1–2 of 2
-- [.11](001.md#group-11) · 1–1 of 1
-- [.1uf](001.md#group-12) · 1–2 of 2
-- [.22F-SUPERCAP](001.md#group-13) · 1–1 of 1
-- [.47uf](001.md#group-14) · 1–1 of 1
-- [.75](001.md#group-15) · 1–1 of 1
-- [0](001.md#group-16) · 1–7 of 7
-- [0 ohm](001.md#group-17) · 1–5 of 5
-- [0.0](001.md#group-18) · 1–1 of 1
-- [0.01uF](001.md#group-19) · 1–1 of 1
-- [0.01uf](001.md#group-20) · 1–1 of 1
-- [0.18uF](001.md#group-21) · 1–1 of 1
-- [0.1u](001.md#group-22) · 1–1 of 1
-- [0.1uF](001.md#group-23) · 1–25 of 25
-- [0.1uf](001.md#group-24) · 1–1 of 1
-- [0.2F/3.3V](001.md#group-25) · 1–1 of 1
-- [0.39uF](001.md#group-26) · 1–1 of 1
-- [0.5A/40V/420mV](001.md#group-27) · 1–24 of 24
-- [0.5Ω/1W](001.md#group-28) · 1–1 of 1
-- [0.75](001.md#group-29) · 1–2 of 2
-- [0.75A](001.md#group-30) · 1–1 of 1
-- [0.75pF](001.md#group-31) · 1–1 of 1
-- [0.8pF](001.md#group-32) · 1–1 of 1
-- [03587](001.md#group-33) · 1–1 of 1
-- [0472720001](001.md#group-34) · 1–1 of 1
-- [05241](001.md#group-35) · 1–1 of 1
-- [0532610371](001.md#group-36) · 1–1 of 1
-- [06564](001.md#group-37) · 1–1 of 1
-- [1.0 K](001.md#group-38) · 1–3 of 3
-- [1.0k](001.md#group-39) · 1–1 of 1
-- [1.0K](001.md#group-40) · 1–1 of 1
-- [1.0uF](001.md#group-41) · 1–1 of 1
-- [1.0uH](001.md#group-42) · 1–3 of 3
-- [1.125M](001.md#group-43) · 1–1 of 1
-- [1.1A/600mΩ](001.md#group-44) · 1–1 of 1
-- [1.1A/60V/600mΩ](001.md#group-45) · 1–6 of 6
-- [1.2V](001.md#group-46) · 1–1 of 1
-- [1.5u](001.md#group-47) · 1–1 of 1
-- [1.5uH](001.md#group-48) · 1–2 of 2
-- [1.75o](001.md#group-49) · 1–1 of 1
-- [1.8](001.md#group-50) · 1–2 of 2
-- [1.8-5V](001.md#group-51) · 1–3 of 3
-- [1.8V](001.md#group-52) · 1–4 of 4
-- [1.8V Reg](001.md#group-53) · 1–1 of 1
-- [1.8V/100mA](001.md#group-54) · 1–9 of 9
-- [10](001.md#group-55) · 1–3 of 3
-- [100](001.md#group-56) · 1–5 of 5
-- [100 Pack](001.md#group-57) · 1–1 of 1
-- [100 uF](001.md#group-58) · 1–1 of 1
-- [100/6VuF](001.md#group-59) · 1–2 of 2
-- [1000uF+ 6.3V](001.md#group-60) · 1–1 of 1
-- [1000uf/25V](001.md#group-61) · 1–1 of 1
-- [100A/100V](001.md#group-62) · 1–1 of 1
-- [100K](001.md#group-63) · 1–9 of 9
-- [100k](001.md#group-64) · 1–5 of 5
-- [100mA/20V/3.8Ω](001.md#group-65) · 1–1 of 1
-- [100n](001.md#group-66) · 1–1 of 1
-- [100nF](001.md#group-67) · 1–1 of 1
-- [100pf](001.md#group-68) · 1–1 of 1
-- [100uF](001.md#group-69) · 1–35 of 35
-- [100uF-25V](001.md#group-70) · 1–1 of 1
-- [100uF/16V](001.md#group-71) · 1–2 of 2
-- [100uF/6.3V](001.md#group-72) · 1–3 of 3
-- [100uF/6V](001.md#group-73) · 1–8 of 8
-- [100uH](001.md#group-74) · 1–2 of 2
-- [10\0uF 6.3V](001.md#group-75) · 1–1 of 1
-- [10k](001.md#group-76) · 1–25 of 25
-- [10K](001.md#group-77) · 1–50 of 50
-- [10K (opt)](001.md#group-78) · 1–1 of 1
-- [10K Pack](001.md#group-79) · 1–5 of 5
-- [10K trim](001.md#group-80) · 1–9 of 9
-- [10K Trim](001.md#group-81) · 1–1 of 1
-- [10K Trimmer](001.md#group-82) · 1–1 of 1
-- [10K Trimpot](001.md#group-83) · 1–1 of 1
-- [10K-100K](001.md#group-84) · 1–1 of 1
-- [10K_LINEAR_POT_SMD](001.md#group-85) · 1–1 of 1
-- [10K_LINEAR_SLIDE_POT_SMALL](001.md#group-86) · 1–1 of 1
-- [10KPack](001.md#group-87) · 1–1 of 1
-- [10Ktrimmer](001.md#group-88) · 1–1 of 1
-- [10KΩ](001.md#group-89) · 1–1 of 1
-- [10M](001.md#group-90) · 1–1 of 1
-- [10pF](001.md#group-91) · 1–5 of 5
-- [10uF](001.md#group-92) · 1–30 of 30
-- [10uf](001.md#group-93) · 1–6 of 6
-- [10uf , 20V](001.md#group-94) · 1–1 of 1
-- [10uf NP](001.md#group-95) · 1–1 of 1
-- [10UF-TANT](001.md#group-96) · 1–1 of 1
-- [10uF/10V](001.md#group-97) · 1–1 of 1
-- [10uF/20V](001.md#group-98) · 1–1 of 1
-- [10uF/25V](001.md#group-99) · 1–1 of 1
-- [10uf/25V](001.md#group-100) · 1–1 of 1
-- [10uH](001.md#group-101) · 1–38 of 38
-- [10uH 1007](001.md#group-102) · 1–1 of 1
-- [10uH inductor](001.md#group-103) · 1–2 of 2
-- [10µ](001.md#group-104) · 1–1 of 1
-- [10μH](001.md#group-105) · 1–1 of 1
-- [11.2896 MHz](001.md#group-106) · 1–2 of 2
-- [110DEG](001.md#group-107) · 1–1 of 1
-- [110pF](001.md#group-108) · 1–1 of 1
-- [12 M](001.md#group-109) · 1–2 of 2
-- [12 MHz](001.md#group-110) · 1–1 of 1
-- [12-PINSOIC-NW](001.md#group-111) · 1–1 of 1
-- [12-PINTSSOP-NW](001.md#group-112) · 1–1 of 1
-- [12-STRIP](001.md#group-113) · 1–1 of 1
-- [12.0mhZ](001.md#group-114) · 1–1 of 1
-- [12.288MHz](001.md#group-115) · 1–6 of 6
-- [120](002.md#group-1) · 1–1 of 1
-- [120-OHM](002.md#group-2) · 1–1 of 1
-- [120mA/40V/370mV](002.md#group-3) · 1–6 of 6
-- [120nH](002.md#group-4) · 1–2 of 2
-- [120NH](002.md#group-5) · 1–2 of 2
-- [120o](002.md#group-6) · 1–1 of 1
-- [120Ω](002.md#group-7) · 1–7 of 7
-- [12MHz](002.md#group-8) · 1–30 of 30
-- [12MHZ](002.md#group-9) · 1–6 of 6
-- [12mhz](002.md#group-10) · 1–1 of 1
-- [12MHz/10pF/50ohm](002.md#group-11) · 1–1 of 1
-- [12MHz/12pF](002.md#group-12) · 1–11 of 11
-- [12MHz_10pF_50ohm](002.md#group-13) · 1–2 of 2
-- [12MHz_12pF](002.md#group-14) · 1–1 of 1
-- [12mm](002.md#group-15) · 1–1 of 1
-- [12mm Button](002.md#group-16) · 1–1 of 1
-- [12mm coincell](002.md#group-17) · 1–1 of 1
-- [12mm SMT](002.md#group-18) · 1–1 of 1
-- [12mm Tact](002.md#group-19) · 1–1 of 1
-- [12V](002.md#group-20) · 1–1 of 1
-- [14-PINSOIC-NW](002.md#group-21) · 1–1 of 1
-- [14-PINTSSOP-NW](002.md#group-22) · 1–1 of 1
-- [14.7456MHz](002.md#group-23) · 1–1 of 1
-- [150nH](002.md#group-24) · 1–1 of 1
-- [15K](002.md#group-25) · 1–1 of 1
-- [15k](002.md#group-26) · 1–2 of 2
-- [15M](002.md#group-27) · 1–1 of 1
-- [15nH](002.md#group-28) · 1–2 of 2
-- [15p](002.md#group-29) · 1–1 of 1
-- [15p BOTTOM 1mm FPC](002.md#group-30) · 1–1 of 1
-- [15uH](002.md#group-31) · 1–3 of 3
-- [15V](002.md#group-32) · 1–4 of 4
-- [16 MHz](002.md#group-33) · 1–1 of 1
-- [16-PINSOIC-NW](002.md#group-34) · 1–1 of 1
-- [16-PINTSSOP-NW](002.md#group-35) · 1–1 of 1
-- [16.00MHz](002.md#group-36) · 1–1 of 1
-- [16MHz](002.md#group-37) · 1–34 of 34
-- [16MHZ](002.md#group-38) · 1–8 of 8
-- [16Mhz](002.md#group-39) · 1–1 of 1
-- [16mhz](002.md#group-40) · 1–1 of 1
-- [16MHz 12pF](002.md#group-41) · 1–2 of 2
-- [16MHz 3.3V Oscillator](002.md#group-42) · 1–1 of 1
-- [16MHz 9pF](002.md#group-43) · 1–2 of 2
-- [16V/1.1A(2.2A TRIP)](002.md#group-44) · 1–1 of 1
-- [16V/2.5A(5A TRIP)](002.md#group-45) · 1–3 of 3
-- [16V/2.5A/5.0A](002.md#group-46) · 1–2 of 2
-- [16x2 LCD](002.md#group-47) · 1–1 of 1
-- [19269](002.md#group-48) · 1–2 of 2
-- [19621](002.md#group-49) · 1–2 of 2
-- [1A/15V/220mV](002.md#group-50) · 1–3 of 3
-- [1A/23V/620mV](002.md#group-51) · 1–42 of 42
-- [1A/40V/500mV](002.md#group-52) · 1–10 of 10
-- [1A/60V/500mΩ](002.md#group-53) · 1–2 of 2
-- [1A/620mV](002.md#group-54) · 1–1 of 1
-- [1F 2.7V](002.md#group-55) · 1–1 of 1
-- [1K](002.md#group-56) · 1–6 of 6
-- [1k](002.md#group-57) · 1–8 of 8
-- [1KΩ](002.md#group-58) · 1–2 of 2
-- [1M](002.md#group-59) · 1–8 of 8
-- [1Meg](002.md#group-60) · 1–2 of 2
-- [1N4001](002.md#group-61) · 1–5 of 5
-- [1N4004](002.md#group-62) · 1–2 of 2
-- [1N4007](002.md#group-63) · 1–1 of 1
-- [1N400x/SM4002](002.md#group-64) · 1–1 of 1
-- [1N4148](002.md#group-65) · 1–1 of 1
-- [1n4148](002.md#group-66) · 1–2 of 2
-- [1N5817](002.md#group-67) · 1–3 of 3
-- [1N5819](002.md#group-68) · 1–7 of 7
-- [1n5819](002.md#group-69) · 1–1 of 1
-- [1nF](002.md#group-70) · 1–1 of 1
-- [1nf](002.md#group-71) · 1–1 of 1
-- [1OHM-AXIAL-2.0-10W-5%](002.md#group-72) · 1–1 of 1
-- [1uf](002.md#group-73) · 1–4 of 4
-- [1uH](002.md#group-74) · 1–6 of 6
-- [1X02_POKEHOME](002.md#group-75) · 1–1 of 1
-- [1X04_SMD_STRAIGHT_COMBO](002.md#group-76) · 1–3 of 3
-- [1X08](002.md#group-77) · 1–1 of 1
-- [1x09](002.md#group-78) · 1–1 of 1
-- [1x10](002.md#group-79) · 1–3 of 3
-- [1x2](002.md#group-80) · 1–1 of 1
-- [1x2 3.5mm](002.md#group-81) · 1–1 of 1
-- [1X2-3.5MM](002.md#group-82) · 1–1 of 1
-- [1x2-DIP](002.md#group-83) · 1–1 of 1
-- [1x3 3.5mm](002.md#group-84) · 1–1 of 1
-- [1x3 RA Female .1&quot;](002.md#group-85) · 1–4 of 4
-- [1X4-3.5MM](002.md#group-86) · 1–2 of 2
-- [1X4FPC0.5](002.md#group-87) · 1–1 of 1
-- [1X4SMT](002.md#group-88) · 1–2 of 2
-- [1X5](002.md#group-89) · 1–1 of 1
-- [2-POS-DIPCTS-THRU-HOLE](002.md#group-90) · 1–1 of 1
-- [2.1mm](002.md#group-91) · 1–14 of 14
-- [2.1mm 5A](002.md#group-92) · 1–1 of 1
-- [2.1mm DC](002.md#group-93) · 1–7 of 7
-- [2.1mm Jack](002.md#group-94) · 1–1 of 1
-- [2.1mm SMT](002.md#group-95) · 1–1 of 1
-- [2.1MMJACK](002.md#group-96) · 1–1 of 1
-- [2.1MMJACKSMT](002.md#group-97) · 1–1 of 1
-- [2.23_INCH_OLEDBOTTOM_CONTACT_24_PIN_OLED](002.md#group-98) · 1–1 of 1
-- [2.2K](002.md#group-99) · 1–5 of 5
-- [2.2k](002.md#group-100) · 1–4 of 4
-- [2.2nH](002.md#group-101) · 1–2 of 2
-- [2.2TFT](002.md#group-102) · 1–1 of 1
-- [2.2uH](002.md#group-103) · 1–10 of 10
-- [2.2uH/NRH2412T2R2MNGH](002.md#group-104) · 1–2 of 2
-- [2.2UH3A](002.md#group-105) · 1–1 of 1
-- [2.2μH](002.md#group-106) · 1–5 of 5
-- [2.2µH](002.md#group-107) · 1–1 of 1
-- [2.2µH/±20%/1.5A](002.md#group-108) · 1–2 of 2
-- [2.4 GHz Antenna](002.md#group-109) · 1–1 of 1
-- [2.4&quot; TFT](002.md#group-110) · 1–2 of 2
-- [2.4GHz](002.md#group-111) · 1–2 of 2
-- [2.4GHZ-3.2X1.6MM](002.md#group-112) · 1–1 of 1
-- [2.5K](002.md#group-113) · 1–3 of 3
-- [2.5M](002.md#group-114) · 1–1 of 1
-- [2.5mm](002.md#group-115) · 1–1 of 1
-- [2.66Ω](002.md#group-116) · 1–7 of 7
-- [2.7nH/?%/900mA/70mOhm](002.md#group-117) · 1–1 of 1
-- [2.8](002.md#group-118) · 1–2 of 2
-- [2.8&quot; CTP ILI9341](002.md#group-119) · 1–1 of 1
-- [2.8&quot; TFT + CTP](002.md#group-120) · 1–1 of 1
-- [20-PINSOIC-NW](002.md#group-121) · 1–1 of 1
-- [20-PINTSSOP-NW](002.md#group-122) · 1–1 of 1
-- [200k](002.md#group-123) · 1–3 of 3
-- [200mA/50V](002.md#group-124) · 1–4 of 4
-- [20317](002.md#group-125) · 1–3 of 3
-- [2060-402/998-404](002.md#group-126) · 1–2 of 2
-- [2060-403/998-404](002.md#group-127) · 1–1 of 1
-- [20K](002.md#group-128) · 1–1 of 1
-- [20k](002.md#group-129) · 1–1 of 1
-- [20MHz](002.md#group-130) · 1–1 of 1
-- [20mm coincell](002.md#group-131) · 1–6 of 6
-- [20V/0.1A](002.md#group-132) · 1–1 of 1
-- [20V/0.2A/8MHz/1.2Ω/1Vth](002.md#group-133) · 1–14 of 14
-- [20V/4.2A/52mΩ/1.4W](003.md#group-1) · 1–36 of 36
-- [22](003.md#group-2) · 1–2 of 2
-- [220](003.md#group-3) · 1–7 of 7
-- [220 Pack](003.md#group-4) · 1–1 of 1
-- [220K](003.md#group-5) · 1–1 of 1
-- [220mA/50V/3.5Ω](003.md#group-6) · 1–10 of 10
-- [220uF](003.md#group-7) · 1–7 of 7
-- [220uf](003.md#group-8) · 1–1 of 1
-- [220uF+](003.md#group-9) · 1–1 of 1
-- [220uF/6.3V](003.md#group-10) · 1–1 of 1
-- [220uH](003.md#group-11) · 1–1 of 1
-- [220Ω](003.md#group-12) · 1–2 of 2
-- [2222](003.md#group-13) · 1–2 of 2
-- [22k](003.md#group-14) · 1–3 of 3
-- [22K Pack](003.md#group-15) · 1–1 of 1
-- [22p BOTTOM 0.5mm FPC](003.md#group-16) · 1–4 of 4
-- [22p TOPCONTACT 0.5mm FPC](003.md#group-17) · 1–1 of 1
-- [22pF](003.md#group-18) · 1–2 of 2
-- [22pf](003.md#group-19) · 1–1 of 1
-- [22uF](003.md#group-20) · 1–2 of 2
-- [22uF-35v](003.md#group-21) · 1–1 of 1
-- [22uF/35V](003.md#group-22) · 1–1 of 1
-- [22uF/50V](003.md#group-23) · 1–2 of 2
-- [22uF/63V](003.md#group-24) · 1–1 of 1
-- [22uH](003.md#group-25) · 1–2 of 2
-- [24 MHz](003.md#group-26) · 1–2 of 2
-- [24.000MHz](003.md#group-27) · 1–1 of 1
-- [24.576MHz OSCILLATOR](003.md#group-28) · 1–1 of 1
-- [240](003.md#group-29) · 1–1 of 1
-- [2450AT18B100](003.md#group-30) · 1–2 of 2
-- [24C04](003.md#group-31) · 1–1 of 1
-- [24MHz](003.md#group-32) · 1–7 of 7
-- [24MHz 10pF](003.md#group-33) · 1–2 of 2
-- [24MHz 3.3V Oscillator](003.md#group-34) · 1–1 of 1
-- [24V](003.md#group-35) · 1–5 of 5
-- [2500AT44M0400](003.md#group-36) · 1–1 of 1
-- [2500AT44M0400E](003.md#group-37) · 1–1 of 1
-- [250mA/100V](003.md#group-38) · 1–10 of 10
-- [252012CDMCDDS-2R2MC](003.md#group-39) · 1–1 of 1
-- [25A Solid State Relay](003.md#group-40) · 1–1 of 1
-- [25MHz](003.md#group-41) · 1–6 of 6
-- [25MHz 8pF](003.md#group-42) · 1–1 of 1
-- [25Q16](003.md#group-43) · 1–1 of 1
-- [26MHz](003.md#group-44) · 1–7 of 7
-- [270](003.md#group-45) · 1–1 of 1
-- [270k](003.md#group-46) · 1–1 of 1
-- [270nH](003.md#group-47) · 1–2 of 2
-- [27MHz](003.md#group-48) · 1–1 of 1
-- [27uH](003.md#group-49) · 1–2 of 2
-- [28-PINSOIC-NW](003.md#group-50) · 1–1 of 1
-- [28-PINTSSOP-NW](003.md#group-51) · 1–1 of 1
-- [28-SOIC](003.md#group-52) · 1–6 of 6
-- [2908-05WB-M6](003.md#group-53) · 1–4 of 4
-- [2920L500/30GR](003.md#group-54) · 1–1 of 1
-- [292303-1](003.md#group-55) · 1–1 of 1
-- [2A/20V](003.md#group-56) · 1–1 of 1
-- [2K2](003.md#group-57) · 1–1 of 1
-- [2M](003.md#group-58) · 1–1 of 1
-- [2MB Flash](003.md#group-59) · 1–5 of 5
-- [2N2222](003.md#group-60) · 1–3 of 3
-- [2n2222](003.md#group-61) · 1–1 of 1
-- [2N3904](003.md#group-62) · 1–7 of 7
-- [2N4148](003.md#group-63) · 1–1 of 1
-- [2N7002D](003.md#group-64) · 1–8 of 8
-- [2nH](003.md#group-65) · 1–4 of 4
-- [2nH/?%/200mA/300mOhm](003.md#group-66) · 1–1 of 1
-- [2p 3.5mm Terminal](003.md#group-67) · 1–1 of 1
-- [2x10_SMT_F](003.md#group-68) · 1–1 of 1
-- [2x16 SOCKET](003.md#group-69) · 1–1 of 1
-- [2x3 SMT](003.md#group-70) · 1–1 of 1
-- [2x30 RA FEMALE HEADER](003.md#group-71) · 1–1 of 1
-- [2x3M](003.md#group-72) · 1–2 of 2
-- [2x5 0.05&quot;](003.md#group-73) · 1–1 of 1
-- [2x5 0.05&quot; SWD](003.md#group-74) · 1–12 of 12
-- [2x5 0.05in](003.md#group-75) · 1–1 of 1
-- [2x5 SWD](003.md#group-76) · 1–1 of 1
-- [2x5_0.5IN](003.md#group-77) · 1–1 of 1
-- [2X5_NOSILK](003.md#group-78) · 1–1 of 1
-- [2X6 FEMALE](003.md#group-79) · 1–2 of 2
-- [2x7 RA](003.md#group-80) · 1–1 of 1
-- [2x8 IDC](003.md#group-81) · 1–1 of 1
-- [2x8_SMT_IDC](003.md#group-82) · 1–1 of 1
-- [3 ohm](003.md#group-83) · 1–1 of 1
-- [3-6VDC](003.md#group-84) · 1–3 of 3
-- [3-9VDC](003.md#group-85) · 1–2 of 2
-- [3-PIN SMD](003.md#group-86) · 1–2 of 2
-- [3-STRIP](003.md#group-87) · 1–1 of 1
-- [3.0nF](003.md#group-88) · 1–1 of 1
-- [3.0V Supervisor](003.md#group-89) · 1–1 of 1
-- [3.3k](003.md#group-90) · 1–2 of 2
-- [3.3uH](003.md#group-91) · 1–5 of 5
-- [3.3uH  MLF1608A3R3JT000](003.md#group-92) · 1–1 of 1
-- [3.3uH 5A 20mOhm](003.md#group-93) · 1–1 of 1
-- [3.3V](003.md#group-94) · 1–37 of 37
-- [3.3V MIC5205](003.md#group-95) · 1–3 of 3
-- [3.3V/150mA](003.md#group-96) · 1–7 of 7
-- [3.3V/600mA](003.md#group-97) · 1–2 of 2
-- [3.3V_REG](003.md#group-98) · 1–2 of 2
-- [3.3V_REG_LDOSMD](003.md#group-99) · 1–1 of 1
-- [3.5&quot; TFT](003.md#group-100) · 1–3 of 3
-- [3.5mm](003.md#group-101) · 1–34 of 34
-- [3.5mm 2p](003.md#group-102) · 1–2 of 2
-- [3.5MM 2P](003.md#group-103) · 1–1 of 1
-- [3.5mm Audio Jack](003.md#group-104) · 1–1 of 1
-- [3.5mm Jack](003.md#group-105) · 1–1 of 1
-- [3.5mm SMD Audio Jack](003.md#group-106) · 1–1 of 1
-- [3.5mm stereo](003.md#group-107) · 1–1 of 1
-- [3.5mm term](003.md#group-108) · 1–5 of 5
-- [3.5mm Term](003.md#group-109) · 1–1 of 1
-- [3.5mm terminal](003.md#group-110) · 1–1 of 1
-- [3.5mm Terminal](003.md#group-111) · 1–2 of 2
-- [3.5mm Terminal Block](003.md#group-112) · 1–3 of 3
-- [3.5mm-2P](003.md#group-113) · 1–1 of 1
-- [3.5mm-3P](003.md#group-114) · 1–1 of 1
-- [3.6V](003.md#group-115) · 1–32 of 32
-- [3.6v](003.md#group-116) · 1–1 of 1
-- [3.9nH](003.md#group-117) · 1–1 of 1
-- [3.9UH](003.md#group-118) · 1–4 of 4
-- [30102](003.md#group-119) · 1–1 of 1
-- [30Ohm,1.8A](003.md#group-120) · 1–1 of 1
-- [30Ω](003.md#group-121) · 1–1 of 1
-- [30Ω/1.8A](003.md#group-122) · 1–2 of 2
-- [310mA/60V/1.6Ω](003.md#group-123) · 1–9 of 9
-- [32-PINQFN](003.md#group-124) · 1–1 of 1
-- [32-PINTQFP](003.md#group-125) · 1–1 of 1
-- [32.768](003.md#group-126) · 1–25 of 25
-- [32.768 KHz](003.md#group-127) · 1–2 of 2
-- [32.768 khz](003.md#group-128) · 1–1 of 1
-- [32.768kHz](004.md#group-1) · 1–13 of 13
-- [32.768KHz](004.md#group-2) · 1–4 of 4
-- [32.768Khz](004.md#group-3) · 1–1 of 1
-- [32.768KHZ](004.md#group-4) · 1–2 of 2
-- [32.768kHz (535-9166-2-ND)](004.md#group-5) · 1–3 of 3
-- [32.768KHz / 6pF](004.md#group-6) · 1–1 of 1
-- [32KB NRF51822](004.md#group-7) · 1–1 of 1
-- [32khz](004.md#group-8) · 1–1 of 1
-- [32kHz](004.md#group-9) · 1–2 of 2
-- [32MBit](004.md#group-10) · 1–2 of 2
-- [32MHz](004.md#group-11) · 1–3 of 3
-- [32U4](004.md#group-12) · 1–3 of 3
-- [32x128 OLED](004.md#group-13) · 1–1 of 1
-- [33](004.md#group-14) · 1–11 of 11
-- [330](004.md#group-15) · 1–14 of 14
-- [330R](004.md#group-16) · 1–2 of 2
-- [330µF](004.md#group-17) · 1–1 of 1
-- [3314J-1-104E](004.md#group-18) · 1–1 of 1
-- [3314J-1-201E](004.md#group-19) · 1–1 of 1
-- [3314J-1-503E 50K](004.md#group-20) · 1–1 of 1
-- [33k](004.md#group-21) · 1–1 of 1
-- [33mhz](004.md#group-22) · 1–2 of 2
-- [33nH](004.md#group-23) · 1–5 of 5
-- [33nH/±5%/500mA](004.md#group-24) · 1–1 of 1
-- [33pF](004.md#group-25) · 1–5 of 5
-- [33µH/±20%/1.4A](004.md#group-26) · 1–2 of 2
-- [36](004.md#group-27) · 1–1 of 1
-- [370K](004.md#group-28) · 1–1 of 1
-- [38kHz](004.md#group-29) · 1–1 of 1
-- [390](004.md#group-30) · 1–1 of 1
-- [39n](004.md#group-31) · 1–1 of 1
-- [39nH](004.md#group-32) · 1–1 of 1
-- [3A/10V/280mV](004.md#group-33) · 1–3 of 3
-- [3A/40V/500mV](004.md#group-34) · 1–1 of 1
-- [3o](004.md#group-35) · 1–1 of 1
-- [3V](004.md#group-36) · 1–3 of 3
-- [3v jumper](004.md#group-37) · 1–1 of 1
-- [3V6](004.md#group-38) · 1–1 of 1
-- [3x2 M](004.md#group-39) · 1–11 of 11
-- [3x4 Male](004.md#group-40) · 1–4 of 4
-- [3x8 FEMALE](004.md#group-41) · 1–4 of 4
-- [4 JST-PH](004.md#group-42) · 1–2 of 2
-- [4.2 ohm](004.md#group-43) · 1–1 of 1
-- [4.7K](004.md#group-44) · 1–1 of 1
-- [4.7K Pack](004.md#group-45) · 1–1 of 1
-- [4.7uF](004.md#group-46) · 1–1 of 1
-- [4.7uH](004.md#group-47) · 1–3 of 3
-- [4.7uH (445-6526-1-ND)](004.md#group-48) · 1–1 of 1
-- [4.7uH 2A / YSMC0420V-4R7M](004.md#group-49) · 1–1 of 1
-- [4.7uH, 1.2A](004.md#group-50) · 1–2 of 2
-- [4.7μH](004.md#group-51) · 1–6 of 6
-- [4.7µH](004.md#group-52) · 1–1 of 1
-- [4050](004.md#group-53) · 1–5 of 5
-- [4050D](004.md#group-54) · 1–4 of 4
-- [4066](004.md#group-55) · 1–1 of 1
-- [4093DT](004.md#group-56) · 1–1 of 1
-- [40MHz](004.md#group-57) · 1–7 of 7
-- [40MHz(+-10 ppm) C501798](004.md#group-58) · 1–1 of 1
-- [40P_FPC_BOTCON](004.md#group-59) · 1–1 of 1
-- [40PINFPC_GENERIC](004.md#group-60) · 1–1 of 1
-- [40PINFPCM4-1734839-0](004.md#group-61) · 1–2 of 2
-- [430Ω / 4300Ω 0.1%](004.md#group-62) · 1–1 of 1
-- [44-PINQFN](004.md#group-63) · 1–1 of 1
-- [44-PINTQFP](004.md#group-64) · 1–1 of 1
-- [45-21/LK2C-B38452C4CB2/2T](004.md#group-65) · 1–3 of 3
-- [450K](004.md#group-66) · 1–4 of 4
-- [47](004.md#group-67) · 1–3 of 3
-- [470](004.md#group-68) · 1–6 of 6
-- [4700uF/10V](004.md#group-69) · 1–2 of 2
-- [470OHM](004.md#group-70) · 1–1 of 1
-- [47151-0001](004.md#group-71) · 1–11 of 11
-- [47K](004.md#group-72) · 1–1 of 1
-- [47k](004.md#group-73) · 1–1 of 1
-- [47nH](004.md#group-74) · 1–1 of 1
-- [47ohm](004.md#group-75) · 1–1 of 1
-- [47R](004.md#group-76) · 1–1 of 1
-- [47uF](004.md#group-77) · 1–37 of 37
-- [47uf](004.md#group-78) · 1–1 of 1
-- [47UF](004.md#group-79) · 1–1 of 1
-- [47uF 25V](004.md#group-80) · 1–1 of 1
-- [47uF+/16v](004.md#group-81) · 1–8 of 8
-- [47uF+/6.3V+](004.md#group-82) · 1–8 of 8
-- [47UF-35V](004.md#group-83) · 1–1 of 1
-- [47uF/16v](004.md#group-84) · 1–8 of 8
-- [47uF/16V](004.md#group-85) · 1–1 of 1
-- [47uF/25V](004.md#group-86) · 1–13 of 13
-- [47uH](004.md#group-87) · 1–6 of 6
-- [49.9K](004.md#group-88) · 1–2 of 2
-- [49k](004.md#group-89) · 1–1 of 1
-- [4DIP 1.27mm](004.md#group-90) · 1–1 of 1
-- [4MB Flash](004.md#group-91) · 1–4 of 4
-- [4Mb Flash](004.md#group-92) · 1–1 of 1
-- [4MHz](004.md#group-93) · 1–1 of 1
-- [4P_button_sw](004.md#group-94) · 1–2 of 2
-- [4U#20329](004.md#group-95) · 1–1 of 1
-- [4u20317](004.md#group-96) · 1–2 of 2
-- [4UCON 20217](004.md#group-97) · 1–1 of 1
-- [4UCONN_18510](004.md#group-98) · 1–5 of 5
-- [5](004.md#group-99) · 1–1 of 1
-- [5-STRIP](004.md#group-100) · 1–1 of 1
-- [5-WAY-TACTILE-SWITCH](004.md#group-101) · 1–1 of 1
-- [5.08mm](004.md#group-102) · 1–1 of 1
-- [5.08mm Term](004.md#group-103) · 1–1 of 1
-- [5.0v](004.md#group-104) · 1–1 of 1
-- [5.1K](004.md#group-105) · 1–1 of 1
-- [5.5x2.1mm Barrel](004.md#group-106) · 1–9 of 9
-- [5.6nH](004.md#group-107) · 1–1 of 1
-- [5.6V](004.md#group-108) · 1–1 of 1
-- [5.8A/30V/35mΩ](004.md#group-109) · 1–2 of 2
-- [50](004.md#group-110) · 1–2 of 2
-- [50.0m](004.md#group-111) · 1–1 of 1
-- [500mA](004.md#group-112) · 1–27 of 27
-- [500mA Fuse](004.md#group-113) · 1–1 of 1
-- [500mA-PTC](004.md#group-114) · 1–3 of 3
-- [502250-5191](004.md#group-115) · 1–1 of 1
-- [510 0.5W](004.md#group-116) · 1–1 of 1
-- [510R](004.md#group-117) · 1–2 of 2
-- [56nH](004.md#group-118) · 1–1 of 1
-- [56p](004.md#group-119) · 1–1 of 1
-- [5700k](004.md#group-120) · 1–1 of 1
-- [580K](004.md#group-121) · 1–1 of 1
-- [5LN01SP](004.md#group-122) · 1–1 of 1
-- [5mm](004.md#group-123) · 1–1 of 1
-- [5ohm](004.md#group-124) · 1–2 of 2
-- [5pin 3.5mm](004.md#group-125) · 1–4 of 4
-- [5V](004.md#group-126) · 1–3 of 3
-- [5V Reg.](004.md#group-127) · 1–1 of 1
-- [5V/1A](004.md#group-128) · 1–2 of 2
-- [5V/2A](004.md#group-129) · 1–2 of 2
-- [5V_REG](004.md#group-130) · 1–1 of 1
-- [6](004.md#group-131) · 1–1 of 1
-- [6.8MM_COIN_CELL](004.md#group-132) · 1–4 of 4
-- [6.8uH](004.md#group-133) · 1–7 of 7
-- [6.8UH](004.md#group-134) · 1–3 of 3
-- [6.8uH inductor](004.md#group-135) · 1–1 of 1
-- [6.8uH large inductor](004.md#group-136) · 1–1 of 1
-- [6.8uH power L CID 2276](004.md#group-137) · 1–2 of 2
-- [6.8~10uH/2A](004.md#group-138) · 1–1 of 1
-- [60 ohm](004.md#group-139) · 1–2 of 2
-- [600](004.md#group-140) · 1–4 of 4
-- [600K](004.md#group-141) · 1–2 of 2
-- [600mA/40V](004.md#group-142) · 1–17 of 17
-- [600Ω](004.md#group-143) · 1–4 of 4
-- [60V zener](004.md#group-144) · 1–1 of 1
-- [60V/32A/35mΩ](004.md#group-145) · 1–2 of 2
-- [629722000214](004.md#group-146) · 1–2 of 2
-- [68n](004.md#group-147) · 1–1 of 1
-- [68uF](004.md#group-148) · 1–5 of 5
-- [68uH](004.md#group-149) · 1–1 of 1
-- [6K](004.md#group-150) · 1–2 of 2
-- [6mm](005.md#group-1) · 1–4 of 4
-- [6mm SMT](005.md#group-2) · 1–1 of 1
-- [6mm tact](005.md#group-3) · 1–1 of 1
-- [6N137S](005.md#group-4) · 1–1 of 1
-- [6N138M](005.md#group-5) · 1–3 of 3
-- [6V 0.5A](005.md#group-6) · 1–8 of 8
-- [6V 2A](005.md#group-7) · 1–1 of 1
-- [6V 5A](005.md#group-8) · 1–1 of 1
-- [6V+ 500mA](005.md#group-9) · 1–1 of 1
-- [6V/0.5A](005.md#group-10) · 1–5 of 5
-- [6V/0.75A](005.md#group-11) · 1–1 of 1
-- [6V/0.75A/1.5A](005.md#group-12) · 1–1 of 1
-- [6V/2A](005.md#group-13) · 1–26 of 26
-- [6x6mm](005.md#group-14) · 1–1 of 1
-- [6Ω](005.md#group-15) · 1–2 of 2
-- [7-SEGMENT-4DIGIT-COUNTERPTH](005.md#group-16) · 1–2 of 2
-- [7-SEGMENT-4DIGIT-YOUNGSUN](005.md#group-17) · 1–1 of 1
-- [7-SEGMENT-4DIGIT-YOUNGSUNKIT](005.md#group-18) · 1–1 of 1
-- [7-SEGMENT-DISPLAY-1&quot;-RED](005.md#group-19) · 1–1 of 1
-- [7-SEGMENT-DISPLAY-1&quot;-REDEZ](005.md#group-20) · 1–1 of 1
-- [7.5mm SPK](005.md#group-21) · 1–9 of 9
-- [72V/0.25A](005.md#group-22) · 1–1 of 1
-- [7406N](005.md#group-23) · 1–1 of 1
-- [7408SE](005.md#group-24) · 1–3 of 3
-- [74125N-LARDO](005.md#group-25) · 1–1 of 1
-- [74165TSSOP](005.md#group-26) · 1–2 of 2
-- [7432SE](005.md#group-27) · 1–2 of 2
-- [748421245](005.md#group-28) · 1–1 of 1
-- [74ACT125D](005.md#group-29) · 1–1 of 1
-- [74ACT245DW](005.md#group-30) · 1–2 of 2
-- [74AHC125-SOIC14](005.md#group-31) · 1–1 of 1
-- [74AHC1G07DBV](005.md#group-32) · 1–1 of 1
-- [74AHC1G125DBV](005.md#group-33) · 1–2 of 2
-- [74AHC1G125W5-7](005.md#group-34) · 1–1 of 1
-- [74AHC4050](005.md#group-35) · 1–2 of 2
-- [74AHCT1G08DCK](005.md#group-36) · 1–1 of 1
-- [74AHCT1G125DCK](005.md#group-37) · 1–1 of 1
-- [74AHCT1G125DCKR](005.md#group-38) · 1–1 of 1
-- [74HC165D](005.md#group-39) · 1–1 of 1
-- [74HC1G04 SC-70](005.md#group-40) · 1–1 of 1
-- [74HC4050 LVL CONVERTER](005.md#group-41) · 1–2 of 2
-- [74HC4050D](005.md#group-42) · 1–6 of 6
-- [74HC4050PWR](005.md#group-43) · 1–8 of 8
-- [74HC4052D](005.md#group-44) · 1–4 of 4
-- [74HC4052SO](005.md#group-45) · 1–1 of 1
-- [74HC4066_QUAD_BILATERAL_SWITCH_QFN](005.md#group-46) · 1–3 of 3
-- [74HC595D](005.md#group-47) · 1–1 of 1
-- [74HC7014D](005.md#group-48) · 1–1 of 1
-- [74HCT1G125](005.md#group-49) · 1–1 of 1
-- [74HCT1G125DBV](005.md#group-50) · 1–6 of 6
-- [74HCT245](005.md#group-51) · 1–1 of 1
-- [74HCT245DW](005.md#group-52) · 1–3 of 3
-- [74HCT2G34](005.md#group-53) · 1–3 of 3
-- [74HCT595N](005.md#group-54) · 1–2 of 2
-- [74LS595D](005.md#group-55) · 1–5 of 5
-- [74LS595N](005.md#group-56) · 1–2 of 2
-- [74LVC1G04](005.md#group-57) · 1–3 of 3
-- [74LVC1G04SE](005.md#group-58) · 1–1 of 1
-- [74LVC1G08SE](005.md#group-59) · 1–1 of 1
-- [74LVC1G08W5-7](005.md#group-60) · 1–1 of 1
-- [74LVC1G125D](005.md#group-61) · 1–4 of 4
-- [74LVC245](005.md#group-62) · 1–10 of 10
-- [74LVC245PW](005.md#group-63) · 1–1 of 1
-- [74LVC2T45DC](005.md#group-64) · 1–1 of 1
-- [74LVC3G14](005.md#group-65) · 1–1 of 1
-- [74LVC541A](005.md#group-66) · 1–1 of 1
-- [74VHCT125](005.md#group-67) · 1–2 of 2
-- [7555](005.md#group-68) · 1–1 of 1
-- [7556](005.md#group-69) · 1–1 of 1
-- [75K](005.md#group-70) · 1–2 of 2
-- [7805T](005.md#group-71) · 1–3 of 3
-- [78L05Z](005.md#group-72) · 1–1 of 1
-- [7V](005.md#group-73) · 1–1 of 1
-- [8-PINSOIC-NW](005.md#group-74) · 1–1 of 1
-- [8-PINTSSOP](005.md#group-75) · 1–1 of 1
-- [8.0MHz](005.md#group-76) · 1–1 of 1
-- [8.2uH / 2A / 150mOhm](005.md#group-77) · 1–1 of 1
-- [8/16/20MHz](005.md#group-78) · 1–3 of 3
-- [800mA/220mV](005.md#group-79) · 1–1 of 1
-- [82nF](005.md#group-80) · 1–1 of 1
-- [847](005.md#group-81) · 1–1 of 1
-- [87.6k](005.md#group-82) · 1–1 of 1
-- [875K](005.md#group-83) · 1–1 of 1
-- [87K](005.md#group-84) · 1–1 of 1
-- [8MB](005.md#group-85) · 1–1 of 1
-- [8MB QSPI](005.md#group-86) · 1–9 of 9
-- [8MB QSPI Flash](005.md#group-87) · 1–2 of 2
-- [8MHz](005.md#group-88) · 1–27 of 27
-- [8MHZ](005.md#group-89) · 1–4 of 4
-- [8MM](005.md#group-90) · 1–1 of 1
-- [9.0pF](005.md#group-91) · 1–1 of 1
-- [9.1pF](005.md#group-92) · 1–1 of 1
-- [920K](005.md#group-93) · 1–1 of 1
-- [93LC56B](005.md#group-94) · 1–2 of 2
-- [9A/30V/15mΩ](005.md#group-95) · 1–1 of 1
-- [9DoF IMU](005.md#group-96) · 1–5 of 5
-- [9V](005.md#group-97) · 1–2 of 2
-- [9VBattery](005.md#group-98) · 1–1 of 1
-- [&gt;VALUE](005.md#group-99) · 1–1 of 1
-- [A](005.md#group-100) · 1–2 of 2
-- [A111](005.md#group-101) · 1–1 of 1
-- [A3967SLB](005.md#group-102) · 1–1 of 1
-- [A4983ALT1](005.md#group-103) · 1–1 of 1
-- [A4988ALT1](005.md#group-104) · 1–1 of 1
-- [A4988QFN](005.md#group-105) · 1–1 of 1
-- [A6282-LP](005.md#group-106) · 1–1 of 1
-- [AA](005.md#group-107) · 1–3 of 3
-- [AA Battery](005.md#group-108) · 1–1 of 1
-- [AAA](005.md#group-109) · 1–1 of 1
-- [AB MICRO USB](005.md#group-110) · 1–1 of 1
-- [ABM8G-12.288MHZ-4Y-T3](005.md#group-111) · 1–4 of 4
-- [AC-INPUT](005.md#group-112) · 1–1 of 1
-- [ACS723](005.md#group-113) · 1–2 of 2
-- [AD](005.md#group-114) · 1–2 of 2
-- [AD5330](005.md#group-115) · 1–1 of 1
-- [AD5693R_10PIN_RMZ](005.md#group-116) · 1–1 of 1
-- [AD7680](005.md#group-117) · 1–1 of 1
-- [AD8232](005.md#group-118) · 1–1 of 1
-- [AD9837](005.md#group-119) · 1–1 of 1
-- [ADAFRUIT_FEATHER](005.md#group-120) · 1–2 of 2
-- [ADAU1328](005.md#group-121) · 1–1 of 1
-- [ADC_ADS122C04RTE](005.md#group-122) · 1–1 of 1
-- [ADC_ADS7830](005.md#group-123) · 1–1 of 1
-- [ADCH](005.md#group-124) · 1–1 of 1
-- [ADCL](005.md#group-125) · 1–1 of 1
-- [ADG728](005.md#group-126) · 1–1 of 1
-- [ADG729](005.md#group-127) · 1–1 of 1
-- [ADIN1110](005.md#group-128) · 1–1 of 1
-- [ADJ REG 1.5A](005.md#group-129) · 1–1 of 1
-- [ADM4210_1TSOT6](005.md#group-130) · 1–1 of 1
-- [ADMP401](005.md#group-131) · 1–2 of 2
-- [ADP122](005.md#group-132) · 1–1 of 1
-- [ADP160](005.md#group-133) · 1–2 of 2
-- [ADP160-3.3](005.md#group-134) · 1–1 of 1
-- [ADS1015IDGST](005.md#group-135) · 1–4 of 4
-- [ADS1115IDGST](005.md#group-136) · 1–1 of 1
-- [ADS7128](005.md#group-137) · 1–1 of 1
-- [ADT7410](005.md#group-138) · 1–5 of 5
-- [ADuM4160](005.md#group-139) · 1–1 of 1
-- [ADuM5000](005.md#group-140) · 1–1 of 1
-- [ADXL313](005.md#group-141) · 1–1 of 1
-- [ADXL335-PATRICK&quot;&quot;](005.md#group-142) · 1–1 of 1
-- [ADXL337](005.md#group-143) · 1–1 of 1
-- [ADXL33X](005.md#group-144) · 1–2 of 2
-- [ADXL362](005.md#group-145) · 1–1 of 1
-- [ADXL377](005.md#group-146) · 1–2 of 2
-- [Ag9905M](005.md#group-147) · 1–1 of 1
-- [AHT20](005.md#group-148) · 1–2 of 2
-- [AHT20-F](005.md#group-149) · 1–1 of 1
-- [AK4618VQ](005.md#group-150) · 1–1 of 1
-- [AK4618VQSFE-PACKAGE](005.md#group-151) · 1–1 of 1
-- [AK9753](005.md#group-152) · 1–1 of 1
-- [ALARM](005.md#group-153) · 1–1 of 1
-- [ALLIGATORCLIP_MICRO](005.md#group-154) · 1–3 of 3
-- [ALPHABET](005.md#group-155) · 1–1 of 1
-- [Alphanumeric Display](005.md#group-156) · 1–1 of 1
-- [ALS-PT21](005.md#group-157) · 1–8 of 8
-- [ALS-PT26-21C](005.md#group-158) · 1–1 of 1
-- [AMBIQ-APOLLO3KBR](005.md#group-159) · 1–1 of 1
-- [AMG8833](005.md#group-160) · 1–3 of 3
-- [AMP FCI 10103594-0001LF](005.md#group-161) · 1–7 of 7
-- [AN0_GP26](005.md#group-162) · 1–1 of 1
-- [AN1_GP27](005.md#group-163) · 1–1 of 1
-- [ANALOG](005.md#group-164) · 1–1 of 1
-- [ANT_2450AT18B100](005.md#group-165) · 1–1 of 1
-- [ANTENNA-GROUNDEDEDGE_SMA](005.md#group-166) · 1–1 of 1
-- [ANTENNA-GROUNDEDEDGE_SMA_SMD](005.md#group-167) · 1–1 of 1
-- [ANTENNA-SMA-GROUNDEDEDGE_RPSMA](005.md#group-168) · 1–2 of 2
-- [ANTENNA-SMA-GROUNDEDEDGE_SMA](005.md#group-169) · 1–8 of 8
-- [ANTENNA-SMA-GROUNDEDEDGE_SMA_SMD](005.md#group-170) · 1–2 of 2
-- [ANTENNA22500AT44M0400](005.md#group-171) · 1–2 of 2
-- [ANTENNA2SMD5](005.md#group-172) · 1–3 of 3
-- [AO3400](005.md#group-173) · 1–1 of 1
-- [AO3401](005.md#group-174) · 1–5 of 5
-- [AO3401 (generic)](005.md#group-175) · 1–1 of 1
-- [AO3401A](005.md#group-176) · 1–2 of 2
-- [AO3406](005.md#group-177) · 1–5 of 5
-- [AOD514](005.md#group-178) · 1–1 of 1
-- [AON3414](005.md#group-179) · 1–1 of 1
-- [AON7401](005.md#group-180) · 1–9 of 9
-- [AONR21307](005.md#group-181) · 1–3 of 3
-- [AP102-2020](005.md#group-182) · 1–9 of 9
-- [AP2112](005.md#group-183) · 1–5 of 5
-- [ap2112](005.md#group-184) · 1–1 of 1
-- [AP2112-3.3](005.md#group-185) · 1–5 of 5
-- [AP2112-3.3K](005.md#group-186) · 1–7 of 7
-- [AP2112-3.3V](005.md#group-187) · 1–2 of 2
-- [AP2112/RT9080-3.3](005.md#group-188) · 1–3 of 3
-- [AP2112K](005.md#group-189) · 1–2 of 2
-- [AP2112K-3.3TRG-1](005.md#group-190) · 1–2 of 2
-- [AP2112K-3.3V](006.md#group-1) · 1–13 of 13
-- [AP2127K-1.8](006.md#group-2) · 1–3 of 3
-- [AP2151](006.md#group-3) · 1–1 of 1
-- [AP2202-ADJ](006.md#group-4) · 1–1 of 1
-- [AP3602/RT9361](006.md#group-5) · 1–4 of 4
-- [AP63357](006.md#group-6) · 1–4 of 4
-- [AP63357DV-7](006.md#group-7) · 1–2 of 2
-- [AP6404](006.md#group-8) · 1–1 of 1
-- [AP7311-1.8](006.md#group-9) · 1–1 of 1
-- [AP7311-33](006.md#group-10) · 1–1 of 1
-- [AP7312-1833](006.md#group-11) · 1–2 of 2
-- [AP7312-1833W6-7](006.md#group-12) · 1–4 of 4
-- [AP7312-3.3/1.8](006.md#group-13) · 1–4 of 4
-- [AP7347DQ-33W5-7K-3.3V](006.md#group-14) · 1–2 of 2
-- [AP7361C-33](006.md#group-15) · 1–7 of 7
-- [AP7361C-33FGEUDFN-8](006.md#group-16) · 1–4 of 4
-- [APA102](006.md#group-17) · 1–5 of 5
-- [APA102-2020](006.md#group-18) · 1–5 of 5
-- [APA102-5050](006.md#group-19) · 1–2 of 2
-- [APA102C](006.md#group-20) · 1–1 of 1
-- [APA2112-3.3](006.md#group-21) · 1–1 of 1
-- [APDS-9301](006.md#group-22) · 1–2 of 2
-- [APDS9999](006.md#group-23) · 1–1 of 1
-- [APK2112-3.3V](006.md#group-24) · 1–1 of 1
-- [APS6404L-3SQR-ZR](006.md#group-25) · 1–3 of 3
-- [APX803](006.md#group-26) · 1–17 of 17
-- [APX803-SAG](006.md#group-27) · 1–17 of 17
-- [APX803S-29SA](006.md#group-28) · 1–1 of 1
-- [APX80X_SA](006.md#group-29) · 1–2 of 2
-- [ARDUINO](006.md#group-30) · 1–3 of 3
-- [ARDUINO UNO](006.md#group-31) · 1–1 of 1
-- [ARDUINO-BPLACE](006.md#group-32) · 1–1 of 1
-- [ARDUINO-NOHOLE](006.md#group-33) · 1–3 of 3
-- [ARDUINO_MINI](006.md#group-34) · 1–1 of 1
-- [Arduino_Nano_v3.x](006.md#group-35) · 1–1 of 1
-- [ARDUINO_R3_ICSP](006.md#group-36) · 1–8 of 8
-- [ARDUINO_R3_ICSP_NODIM](006.md#group-37) · 1–9 of 9
-- [ARDUINO_R3_ICSPSMT](006.md#group-38) · 1–3 of 3
-- [ARDUINO_R3_NOISPLOCKING](006.md#group-39) · 1–1 of 1
-- [ARDUINO_R3_SHIELD](006.md#group-40) · 1–10 of 10
-- [ARDUINO_R3_SHIELDNOLABELS](006.md#group-41) · 1–3 of 3
-- [ARDUINO_R3_SHIELDR3_PROTO_SHIELD](006.md#group-42) · 1–1 of 1
-- [ARDUINO_R3_SHIELDUNO_R3_SHIELD_HOLES](006.md#group-43) · 1–1 of 1
-- [ARDUINO_R3NO_HOLES](006.md#group-44) · 1–1 of 1
-- [ARDUINO_SHIELD](006.md#group-45) · 1–10 of 10
-- [ARDUINO_SHIELDLABEL](006.md#group-46) · 1–3 of 3
-- [ARDUINO_SHIELDNOLABELS](006.md#group-47) · 1–1 of 1
-- [Arduino_UNO_Connects](006.md#group-48) · 1–1 of 1
-- [ARDUINO_UNO_R3](006.md#group-49) · 1–1 of 1
-- [ARDUINO_UNO_R3_SHIELD](006.md#group-50) · 1–1 of 1
-- [Arduino_Uno_R3_Shield](006.md#group-51) · 1–1 of 1
-- [ARDUINO_UNO_R3_SHIELDNOLABELS](006.md#group-52) · 1–3 of 3
-- [ARDUINO_UNO_R3_SHIELDUNO_R3_SHIELD_NOLABELS_LOCK](006.md#group-53) · 1–3 of 3
-- [ARDUINO_UNO_R3LOCK_HOLES](006.md#group-54) · 1–1 of 1
-- [ARDUINO_UNO_SHIELD](006.md#group-55) · 1–1 of 1
-- [ARDUINODUEMILANOVE-NOHOLES](006.md#group-56) · 1–1 of 1
-- [ARDUINOR3-BPLACE](006.md#group-57) · 1–1 of 1
-- [ARDUINOR3-DIMENSION](006.md#group-58) · 1–2 of 2
-- [ARDUINOR3-NOIOREF-NOTEXT](006.md#group-59) · 1–2 of 2
-- [ARDUINOR3-NOSILK](006.md#group-60) · 1–1 of 1
-- [ARDUINOUNO](006.md#group-61) · 1–1 of 1
-- [ARTEMIS_MODULE](006.md#group-62) · 1–1 of 1
-- [ARTEMIS_MODULESMD](006.md#group-63) · 1–11 of 11
-- [AS179-92LF](006.md#group-64) · 1–1 of 1
-- [AS3935](006.md#group-65) · 1–2 of 2
-- [AS5600](006.md#group-66) · 1–1 of 1
-- [AS6212](006.md#group-67) · 1–1 of 1
-- [AS7262-BLGT](006.md#group-68) · 1–1 of 1
-- [AS72651](006.md#group-69) · 1–1 of 1
-- [AS72652](006.md#group-70) · 1–1 of 1
-- [AS72653](006.md#group-71) · 1–1 of 1
-- [AS7331-AQFT](006.md#group-72) · 1–1 of 1
-- [AS7341](006.md#group-73) · 1–1 of 1
-- [AS7343](006.md#group-74) · 1–2 of 2
-- [AT25SF041-SOIC8](006.md#group-75) · 1–5 of 5
-- [AT25SF041-SSHD-B](006.md#group-76) · 1–1 of 1
-- [AT42QT1010](006.md#group-77) · 1–1 of 1
-- [AT42QT1010 - UDFN](006.md#group-78) · 1–2 of 2
-- [AT42QT1012](006.md#group-79) · 1–1 of 1
-- [AT42QT1070-SSU](006.md#group-80) · 1–1 of 1
-- [AT90USB162](006.md#group-81) · 1–1 of 1
-- [AT97SC3204T](006.md#group-82) · 1–2 of 2
-- [ATAES132](006.md#group-83) · 1–2 of 2
-- [ATECC108](006.md#group-84) · 1–5 of 5
-- [ATECC508A](006.md#group-85) · 1–1 of 1
-- [ATECC608](006.md#group-86) · 1–1 of 1
-- [ATECC608A](006.md#group-87) · 1–2 of 2
-- [ATECCx08](006.md#group-88) · 1–1 of 1
-- [ATECCX08](006.md#group-89) · 1–3 of 3
-- [ATMEGA128RFA1](006.md#group-90) · 1–1 of 1
-- [ATMEGA168](006.md#group-91) · 1–3 of 3
-- [ATMEGA168-20P](006.md#group-92) · 1–1 of 1
-- [ATMEGA168P](006.md#group-93) · 1–2 of 2
-- [ATMEGA168PROUND](006.md#group-94) · 1–1 of 1
-- [ATMEGA168V](006.md#group-95) · 1–1 of 1
-- [ATMEGA2560AU](006.md#group-96) · 1–2 of 2
-- [ATMEGA328](006.md#group-97) · 1–17 of 17
-- [ATmega328](006.md#group-98) · 1–1 of 1
-- [ATmega328-DIP-Prgrammed](006.md#group-99) · 1–1 of 1
-- [ATMEGA328P](006.md#group-100) · 1–10 of 10
-- [ATmega328P](006.md#group-101) · 1–2 of 2
-- [ATMEGA328P-AU](006.md#group-102) · 1–4 of 4
-- [ATMEGA328P_PDIP](006.md#group-103) · 1–1 of 1
-- [ATMEGA328P_PDIP_EZ](006.md#group-104) · 1–2 of 2
-- [ATMEGA328P_TQFP](006.md#group-105) · 1–10 of 10
-- [ATMEGA32U4](006.md#group-106) · 1–3 of 3
-- [ATmega32U4](006.md#group-107) · 1–1 of 1
-- [ATMEGA32U4-AU](006.md#group-108) · 1–4 of 4
-- [ATMEGA32U41:1-LESS_PASTE](006.md#group-109) · 1–3 of 3
-- [ATMEGA32U4TQFP](006.md#group-110) · 1–1 of 1
-- [ATMEGA32U4TQFP-44](006.md#group-111) · 1–1 of 1
-- [ATMEGA48-10PI](006.md#group-112) · 1–1 of 1
-- [ATmega8/88/168/168P/328P](006.md#group-113) · 1–1 of 1
-- [ATSAMD09D14A-MU](006.md#group-114) · 1–7 of 7
-- [ATSAMD10D14A](006.md#group-115) · 1–1 of 1
-- [ATSAMD21E](006.md#group-116) · 1–15 of 15
-- [ATSAMD21E18A-U](006.md#group-117) · 1–1 of 1
-- [ATSAMD21G](006.md#group-118) · 1–2 of 2
-- [ATSAMD21G-A](006.md#group-119) · 1–10 of 10
-- [ATSAMD21G18MU](006.md#group-120) · 1–1 of 1
-- [ATSAMD21G_QFN](006.md#group-121) · 1–3 of 3
-- [ATSAMD51G_TQFN48](006.md#group-122) · 1–3 of 3
-- [ATSAMD51J](006.md#group-123) · 1–3 of 3
-- [ATSAMD51J19](006.md#group-124) · 1–5 of 5
-- [ATSAMD51J20](006.md#group-125) · 1–3 of 3
-- [ATSAMD51J20A-A](006.md#group-126) · 1–2 of 2
-- [ATSAMS70N20A-AN](006.md#group-127) · 1–1 of 1
-- [ATSAMS70NXXA-AN](006.md#group-128) · 1–2 of 2
-- [ATSHA204](006.md#group-129) · 1–1 of 1
-- [ATSHA204-TSU](006.md#group-130) · 1–2 of 2
-- [ATSHA204_SOIC8](006.md#group-131) · 1–1 of 1
-- [ATTINY10-MAHR](006.md#group-132) · 1–1 of 1
-- [ATTINY13DIP](006.md#group-133) · 1–1 of 1
-- [ATTINY1616_QFN](006.md#group-134) · 1–1 of 1
-- [ATTINY2313-20S](006.md#group-135) · 1–1 of 1
-- [ATTINY25-20P](006.md#group-136) · 1–1 of 1
-- [ATTINY45](006.md#group-137) · 1–1 of 1
-- [ATTINY84](006.md#group-138) · 1–5 of 5
-- [ATTINY84-ARDUINO](006.md#group-139) · 1–9 of 9
-- [ATTINY841-ARDUINO_QFN20M1](006.md#group-140) · 1–1 of 1
-- [ATTINY84A](006.md#group-141) · 1–1 of 1
-- [ATTINY85](006.md#group-142) · 1–5 of 5
-- [ATTINY85-20S](006.md#group-143) · 1–3 of 3
-- [ATtiny85-MU](006.md#group-144) · 1–1 of 1
-- [ATTINY85V-10P](006.md#group-145) · 1–1 of 1
-- [ATTINY85V-10S](006.md#group-146) · 1–1 of 1
-- [ATTINY8X6_QFN](006.md#group-147) · 1–5 of 5
-- [ATTINY8X7-MU](006.md#group-148) · 1–4 of 4
-- [ATWINC1500_MR210PA](006.md#group-149) · 1–1 of 1
-- [ATWINC1500_MR210PB](006.md#group-150) · 1–2 of 2
-- [ATX24RH](006.md#group-151) · 1–2 of 2
-- [AUDIO I/O](006.md#group-152) · 1–3 of 3
-- [Audio Jack](006.md#group-153) · 1–2 of 2
-- [AUDIO-JACK](006.md#group-154) · 1–2 of 2
-- [AUDIO-JACK2KIT](006.md#group-155) · 1–1 of 1
-- [AUDIO-JACK2SMD](006.md#group-156) · 1–3 of 3
-- [AUDIO-JACK3](006.md#group-157) · 1–1 of 1
-- [AUDIO-JACK4-.25-HORIZ-TRS](006.md#group-158) · 1–1 of 1
-- [AUDIO_DUAL_RCA](006.md#group-159) · 1–1 of 1
-- [AUDIO_JACK_3.5MM_SMD](006.md#group-160) · 1–2 of 2
-- [AVR 3X2 TARGET](006.md#group-161) · 1–1 of 1
-- [AVR ISP](006.md#group-162) · 1–2 of 2
-- [AVR Prog.](007.md#group-1) · 1–1 of 1
-- [AVR-ISP-6](007.md#group-2) · 1–1 of 1
-- [AVR-MEGA-PZIF_SOCKET](007.md#group-3) · 1–1 of 1
-- [AVR-MEGA8-AI](007.md#group-4) · 1–2 of 2
-- [AVR-MEGA8-P](007.md#group-5) · 1–1 of 1
-- [AVR-MEGA8-P-KEYED-14](007.md#group-6) · 1–2 of 2
-- [AVR_PRG](007.md#group-7) · 1–1 of 1
-- [AVR_SPI](007.md#group-8) · 1–2 of 2
-- [AVR_SPI_PRG](007.md#group-9) · 1–1 of 1
-- [AVR_SPI_PRG_6NS](007.md#group-10) · 1–4 of 4
-- [AVR_SPI_PRG_6PTH](007.md#group-11) · 1–23 of 23
-- [AVR_SPI_PROG](007.md#group-12) · 1–2 of 2
-- [AVR_SPI_PROG2SHROUDED_SMD](007.md#group-13) · 1–1 of 1
-- [AVRISP-6](007.md#group-14) · 1–2 of 2
-- [AVRISP-BOX](007.md#group-15) · 1–1 of 1
-- [AW-CU488](007.md#group-16) · 1–1 of 1
-- [AXP803](007.md#group-17) · 1–9 of 9
-- [B](007.md#group-18) · 1–2 of 2
-- [B10601S](007.md#group-19) · 1–1 of 1
-- [B340A-13-F](007.md#group-20) · 1–1 of 1
-- [B3DQ3BRG](007.md#group-21) · 1–1 of 1
-- [BA340A](007.md#group-22) · 1–2 of 2
-- [Barrel_Jack_PTH_Slot](007.md#group-23) · 1–1 of 1
-- [Barrel_Jack_SMD](007.md#group-24) · 1–3 of 3
-- [BAS16](007.md#group-25) · 1–3 of 3
-- [BAS70-05](007.md#group-26) · 1–4 of 4
-- [BAT20JFILM](007.md#group-27) · 1–1 of 1
-- [BAT54T1G](007.md#group-28) · 1–3 of 3
-- [BATT](007.md#group-29) · 1–1 of 1
-- [BATT_IN_JST](007.md#group-30) · 1–2 of 2
-- [BATTCON_245MM_PTH](007.md#group-31) · 1–1 of 1
-- [Battery](007.md#group-32) · 1–3 of 3
-- [BATTERYHOLDER_2XAAA](007.md#group-33) · 1–1 of 1
-- [BAV99](007.md#group-34) · 1–3 of 3
-- [BC127](007.md#group-35) · 1–1 of 1
-- [BC847B](007.md#group-36) · 1–1 of 1
-- [BCM857BS-7-F](007.md#group-37) · 1–1 of 1
-- [BEAGLE_BONE_BLACK_CAPE](007.md#group-38) · 1–2 of 2
-- [BEAGLEBONE_OUTLINE](007.md#group-39) · 1–1 of 1
-- [BH1750](007.md#group-40) · 1–1 of 1
-- [BINDING_POST](007.md#group-41) · 1–1 of 1
-- [BL-M07C881UR](007.md#group-42) · 1–2 of 2
-- [BL-M15881B](007.md#group-43) · 1–1 of 1
-- [BL-Q120X-41](007.md#group-44) · 1–1 of 1
-- [Blue](007.md#group-45) · 1–1 of 1
-- [BlueFruit](007.md#group-46) · 1–3 of 3
-- [BLUETOOTH-RN-52](007.md#group-47) · 1–1 of 1
-- [BLUETOOTH-RN41](007.md#group-48) · 1–3 of 3
-- [BLUETOOTH-RN41&quot;](007.md#group-49) · 1–1 of 1
-- [BM04B-SRSS-TB](007.md#group-50) · 1–1 of 1
-- [BMA456](007.md#group-51) · 1–1 of 1
-- [BME280](007.md#group-52) · 1–1 of 1
-- [BME680](007.md#group-53) · 1–4 of 4
-- [BME680 Air Quality Sensor](007.md#group-54) · 1–1 of 1
-- [BME688LGA](007.md#group-55) · 1–1 of 1
-- [BMI330](007.md#group-56) · 1–1 of 1
-- [BMP085](007.md#group-57) · 1–2 of 2
-- [BMP180](007.md#group-58) · 1–3 of 3
-- [BMP183](007.md#group-59) · 1–1 of 1
-- [BMP580](007.md#group-60) · 1–1 of 1
-- [BMP581](007.md#group-61) · 1–1 of 1
-- [BMP585](007.md#group-62) · 1–1 of 1
-- [BNO055](007.md#group-63) · 1–2 of 2
-- [BNO080](007.md#group-64) · 1–2 of 2
-- [BNO086](007.md#group-65) · 1–1 of 1
-- [BOOT](007.md#group-66) · 1–19 of 19
-- [Boot](007.md#group-67) · 1–3 of 3
-- [BOOT0](007.md#group-68) · 1–1 of 1
-- [BOOTLOAD](007.md#group-69) · 1–1 of 1
-- [BP2G1+_POWER_SPLITTER](007.md#group-70) · 1–2 of 2
-- [BQ24074](007.md#group-71) · 1–1 of 1
-- [BQ24075](007.md#group-72) · 1–1 of 1
-- [BQ27441-G1](007.md#group-73) · 1–1 of 1
-- [BREAKOUTS_48-PINQFN](007.md#group-74) · 1–1 of 1
-- [BREAKOUTS_48-PINTQFP](007.md#group-75) · 1–1 of 1
-- [BRL3225T150K](007.md#group-76) · 1–1 of 1
-- [BRM-2A18VERT](007.md#group-77) · 1–1 of 1
-- [BRT](007.md#group-78) · 1–1 of 1
-- [BS138](007.md#group-79) · 1–1 of 1
-- [BSS138 Dual](007.md#group-80) · 1–1 of 1
-- [BSS138 DUAL](007.md#group-81) · 1–1 of 1
-- [BSS138, 200mA/50V](007.md#group-82) · 1–1 of 1
-- [BSS138BKS](007.md#group-83) · 1–1 of 1
-- [BTA](007.md#group-84) · 1–1 of 1
-- [BTD](007.md#group-85) · 1–1 of 1
-- [BTN-0](007.md#group-86) · 1–1 of 1
-- [BTN-N.C.](007.md#group-87) · 1–1 of 1
-- [BTN2](007.md#group-88) · 1–2 of 2
-- [BTN_BOOT](007.md#group-89) · 1–2 of 2
-- [BTN_RST](007.md#group-90) · 1–2 of 2
-- [BUSY](007.md#group-91) · 1–1 of 1
-- [BUTTON](007.md#group-92) · 1–1 of 1
-- [Button](007.md#group-93) · 1–1 of 1
-- [Button 1](007.md#group-94) · 1–1 of 1
-- [Button 2](007.md#group-95) · 1–1 of 1
-- [Button 3](007.md#group-96) · 1–1 of 1
-- [Button 4](007.md#group-97) · 1–1 of 1
-- [Button A](007.md#group-98) · 1–1 of 1
-- [Button B](007.md#group-99) · 1–1 of 1
-- [Button1](007.md#group-100) · 1–1 of 1
-- [Button2](007.md#group-101) · 1–1 of 1
-- [Button3](007.md#group-102) · 1–1 of 1
-- [BUTTONPAD-2X2SINGLEKIT](007.md#group-103) · 1–1 of 1
-- [BUZZER](007.md#group-104) · 1–6 of 6
-- [Buzzer](007.md#group-105) · 1–8 of 8
-- [BUZZER-SMD](007.md#group-106) · 1–4 of 4
-- [BUZZERPTH](007.md#group-107) · 1–1 of 1
-- [BUZZERSMD2](007.md#group-108) · 1–1 of 1
-- [C](007.md#group-109) · 1–2 of 2
-- [C in](007.md#group-110) · 1–1 of 1
-- [C out](007.md#group-111) · 1–1 of 1
-- [C13124](007.md#group-112) · 1–1 of 1
-- [C20917](007.md#group-113) · 1–1 of 1
-- [C2424](007.md#group-114) · 1–1 of 1
-- [C5392](007.md#group-115) · 1–1 of 1
-- [CABLE](007.md#group-116) · 1–1 of 1
-- [CAMERA-HIMAX](007.md#group-117) · 1–1 of 1
-- [CAMERA-HIMAXBOTTOM-CONTACT](007.md#group-118) · 1–1 of 1
-- [CAMERA-HIMAXFACEUP](007.md#group-119) · 1–1 of 1
-- [CAMERA_OV2640](007.md#group-120) · 1–2 of 2
-- [CAMERA_OV2640_SLIM](007.md#group-121) · 1–1 of 1
-- [CAP1203](007.md#group-122) · 1–1 of 1
-- [CAT24C51](007.md#group-123) · 1–1 of 1
-- [CC3000](007.md#group-124) · 1–2 of 2
-- [CC3000MOD](007.md#group-125) · 1–2 of 2
-- [CCS811](007.md#group-126) · 1–6 of 6
-- [CD](007.md#group-127) · 1–1 of 1
-- [CD4013B](007.md#group-128) · 1–2 of 2
-- [CD4017](007.md#group-129) · 1–1 of 1
-- [CD74HC4067](007.md#group-130) · 1–1 of 1
-- [CdS](007.md#group-131) · 1–1 of 1
-- [CH32V203G6U6_](007.md#group-132) · 1–1 of 1
-- [CH334F](007.md#group-133) · 1–3 of 3
-- [CH340GSMD](007.md#group-134) · 1–1 of 1
-- [CH343P](007.md#group-135) · 1–3 of 3
-- [CH443K](007.md#group-136) · 1–1 of 1
-- [CH549G](007.md#group-137) · 1–1 of 1
-- [CH552PP](007.md#group-138) · 1–1 of 1
-- [CH9102F](007.md#group-139) · 1–2 of 2
-- [CH9328_SKINNY](007.md#group-140) · 1–1 of 1
-- [CHERRY-MX-LED](007.md#group-141) · 1–1 of 1
-- [CHIP](007.md#group-142) · 1–1 of 1
-- [CID:2608](007.md#group-143) · 1–1 of 1
-- [CLK-N.C.](007.md#group-144) · 1–1 of 1
-- [CM1213](007.md#group-145) · 1–1 of 1
-- [CMA-4544PF-W](007.md#group-146) · 1–2 of 2
-- [CoinCell](007.md#group-147) · 1–1 of 1
-- [COMM](007.md#group-148) · 1–1 of 1
-- [COMPUTER_PERIPHERAL_POWERRA-VT](007.md#group-149) · 1–1 of 1
-- [CON-1909763-1](007.md#group-150) · 1–1 of 1
-- [CON-FTSH-105-XX-X-DV](007.md#group-151) · 1–1 of 1
-- [CON-HEADER-1X12-MALE-PIN](007.md#group-152) · 1–1 of 1
-- [CON-HEADER-1X16-MALE-PIN](007.md#group-153) · 1–1 of 1
-- [CON-SIM-104224-0820](007.md#group-154) · 1–1 of 1
-- [CON_JST_PH_2PIN_MT_BATT](007.md#group-155) · 1–1 of 1
-- [CON_JST_PH_2PIN_MTPH2](007.md#group-156) · 1–4 of 4
-- [CON_JST_XH_2PIN-SM4](007.md#group-157) · 1–1 of 1
-- [CON_JST_XH_2PIN-VERT](007.md#group-158) · 1–1 of 1
-- [CON_MOLEX_2P](007.md#group-159) · 1–16 of 16
-- [CONN-09042](007.md#group-160) · 1–1 of 1
-- [CONN_01](007.md#group-161) · 1–1 of 1
-- [CONN_01X02](007.md#group-162) · 1–2 of 2
-- [Conn_01x04](007.md#group-163) · 1–1 of 1
-- [Conn_01x04_SolderPads](007.md#group-164) · 1–1 of 1
-- [CONN_01X05](007.md#group-165) · 1–1 of 1
-- [Conn_01x06](007.md#group-166) · 1–3 of 3
-- [CONN_01X06](007.md#group-167) · 1–1 of 1
-- [Conn_01x06_FPC_1.0mm](007.md#group-168) · 1–1 of 1
-- [Conn_01x06_SMD_Combined](007.md#group-169) · 1–1 of 1
-- [Conn_01x08](007.md#group-170) · 1–2 of 2
-- [Conn_01x08_SMD_Combined](007.md#group-171) · 1–1 of 1
-- [Conn_01x10](007.md#group-172) · 1–2 of 2
-- [Conn_01x10_SMD_Combined](007.md#group-173) · 1–1 of 1
-- [Conn_01x12_FPC_0.5mm](007.md#group-174) · 1–2 of 2
-- [Conn_01x22_FPC_0.5mm_HSTX_Vertical](007.md#group-175) · 1–1 of 1
-- [Conn_01x22_FPC_0.5mm_RA](007.md#group-176) · 1–2 of 2
-- [Conn_01x22_FPC_0.5mm_Vertical](007.md#group-177) · 1–2 of 2
-- [Conn_01x24_FPC](007.md#group-178) · 1–1 of 1
-- [CONN_025MM](007.md#group-179) · 1–1 of 1
-- [CONN_02X03](007.md#group-180) · 1–1 of 1
-- [Conn_02x03_2.0mm_SMD](007.md#group-181) · 1–1 of 1
-- [CONN_02X04](007.md#group-182) · 1–1 of 1
-- [CONN_02X05](007.md#group-183) · 1–2 of 2
-- [Conn_02x08_Odd_Even](007.md#group-184) · 1–1 of 1
-- [CONN_03X2SMT](007.md#group-185) · 1–1 of 1
-- [CONN_04](007.md#group-186) · 1–1 of 1
-- [CONN_041X04_NO_SILK](007.md#group-187) · 1–3 of 3
-- [CONNECT4](007.md#group-188) · 1–1 of 1
-- [COPERNICUS](007.md#group-189) · 1–1 of 1
-- [CORTEX_DEBUG](007.md#group-190) · 1–11 of 11
-- [CORTEX_DEBUG_PTH](007.md#group-191) · 1–1 of 1
-- [CORTEX_DEBUGPTH](007.md#group-192) · 1–10 of 10
-- [CORTEX_JTAG](007.md#group-193) · 1–1 of 1
-- [CORTEX_JTAG_DEBUG](007.md#group-194) · 1–3 of 3
-- [CORTEX_JTAG_DEBUG_MINIMUM_PTH](007.md#group-195) · 1–4 of 4
-- [CORTEX_JTAG_DEBUG_PTH](007.md#group-196) · 1–4 of 4
-- [CORTEX_JTAG_DEBUG_PTH_NS](007.md#group-197) · 1–4 of 4
-- [COS4561](007.md#group-198) · 1–1 of 1
-- [CP](007.md#group-199) · 1–3 of 3
-- [CP2102](007.md#group-200) · 1–1 of 1
-- [CP2102N-24](007.md#group-201) · 1–3 of 3
-- [CP2102N-Axx-xQFN28](007.md#group-202) · 1–1 of 1
-- [CP2103](007.md#group-203) · 1–1 of 1
-- [CP2105](007.md#group-204) · 1–1 of 1
-- [CP210x](007.md#group-205) · 1–2 of 2
-- [CP210X](007.md#group-206) · 1–8 of 8
-- [CPX_CRICKIT](007.md#group-207) · 1–1 of 1
-- [CR1220](007.md#group-208) · 1–27 of 27
-- [cr1220](007.md#group-209) · 1–1 of 1
-- [CR1220_HOLDER](007.md#group-210) · 1–2 of 2
-- [CR2032](007.md#group-211) · 1–6 of 6
-- [CRYSTAL-16MHZSMD-5X3.2](007.md#group-212) · 1–1 of 1
-- [CRYSTAL-26MHZSMD-3.2X2.5](007.md#group-213) · 1–2 of 2
-- [CRYSTAL-48MHZ-SMD-2.0X1.6MM](007.md#group-214) · 1–1 of 1
-- [Crystal_GND24_Small](007.md#group-215) · 1–1 of 1
-- [CSTCE16M0V53-R0 16MHZ](007.md#group-216) · 1–4 of 4
-- [CSTCR 12MHz](007.md#group-217) · 1–1 of 1
-- [CSTNE8M00xx 8MHZ](007.md#group-218) · 1–1 of 1
-- [CUBE](007.md#group-219) · 1–1 of 1
-- [CUS520](008.md#group-1) · 1–3 of 3
-- [CUS530](008.md#group-2) · 1–1 of 1
-- [CUSTOM](008.md#group-3) · 1–1 of 1
-- [CVS-1508](008.md#group-4) · 1–1 of 1
-- [CY7C65213](008.md#group-5) · 1–1 of 1
-- [CY8C29466](008.md#group-6) · 1–1 of 1
-- [CY8C29466-24SOIC](008.md#group-7) · 1–1 of 1
-- [CY8C4146LQI-S422](008.md#group-8) · 1–4 of 4
-- [CY8C4245LQI-483](008.md#group-9) · 1–5 of 5
-- [CY8C5868LTI-LP039](008.md#group-10) · 1–2 of 2
-- [CY8C5888AXI-LP096](008.md#group-11) · 1–1 of 1
-- [D](008.md#group-12) · 1–2 of 2
-- [D12](008.md#group-13) · 1–1 of 1
-- [D2523T_](008.md#group-14) · 1–1 of 1
-- [D_Schottky](008.md#group-15) · 1–1 of 1
-- [D_Small](008.md#group-16) · 1–1 of 1
-- [DA14531MOD](008.md#group-17) · 1–1 of 1
-- [DA16200MOD](008.md#group-18) · 1–3 of 3
-- [DAC7578PW](008.md#group-19) · 1–1 of 1
-- [DAPLINK_KL26Z128VFM4](008.md#group-20) · 1–1 of 1
-- [DB15](008.md#group-21) · 1–1 of 1
-- [DB9](008.md#group-22) · 1–2 of 2
-- [DB9 Plug](008.md#group-23) · 1–1 of 1
-- [DC-DC_CONVERTER](008.md#group-24) · 1–1 of 1
-- [DC-OUTPUT](008.md#group-25) · 1–1 of 1
-- [DCIN](008.md#group-26) · 1–2 of 2
-- [DCMOTOR](008.md#group-27) · 1–1 of 1
-- [DE-15 Female](008.md#group-28) · 1–1 of 1
-- [DE-9](008.md#group-29) · 1–1 of 1
-- [DE9 Female](008.md#group-30) · 1–1 of 1
-- [DE9 Header](008.md#group-31) · 1–1 of 1
-- [DE9-F](008.md#group-32) · 1–1 of 1
-- [DFE252012F-3R3M=P2](008.md#group-33) · 1–3 of 3
-- [DIN_5](008.md#group-34) · 1–1 of 1
-- [DIODE-ZENER3.3V](008.md#group-35) · 1–1 of 1
-- [DIODE-ZENERSMB](008.md#group-36) · 1–1 of 1
-- [DIP-06](008.md#group-37) · 1–2 of 2
-- [DIP2](008.md#group-38) · 1–2 of 2
-- [DIPSW 4P 1.27mm](008.md#group-39) · 1–1 of 1
-- [DIPSWITCH_2PIN](008.md#group-40) · 1–1 of 1
-- [DIPSWITCH_6PIN](008.md#group-41) · 1–1 of 1
-- [DISP_LCD_0.9IN_160X80](008.md#group-42) · 1–2 of 2
-- [DISP_LCD_1.28IN_240X320_50PIN](008.md#group-43) · 1–3 of 3
-- [DISP_LCD_240X320_50PIN-2.4IN](008.md#group-44) · 1–4 of 4
-- [DISP_LCD_240X320_50PIN_2.8IN](008.md#group-45) · 1–2 of 2
-- [DISP_LCD_3.5IN_320X480CTP_50PIN](008.md#group-46) · 1–1 of 1
-- [DISP_LCD_6LED_240X320_50PIN](008.md#group-47) · 1–3 of 3
-- [DISP_LCD_FPC1441609](008.md#group-48) · 1–1 of 1
-- [DISP_LCD_GENERIC_SPI_1.14IN_13P](008.md#group-49) · 1–1 of 1
-- [DISP_LCD_GENERIC_SPI_1.14IN_240X135_WRAPUNDER](008.md#group-50) · 1–5 of 5
-- [DISP_LCD_GENERIC_SPI_1.28_240X240_ROUND](008.md#group-51) · 1–1 of 1
-- [DISP_LCD_GENERIC_SPI_1.47IN_172X320_12P_WRAPUNDER](008.md#group-52) · 1–1 of 1
-- [DISP_LCD_GENERIC_SPI_1.69_WRAPUNDER](008.md#group-53) · 1–1 of 1
-- [DISP_LCD_GENERIC_SPI_2.0IN_240X320](008.md#group-54) · 1–2 of 2
-- [DISP_LCD_GENERIC_SPI_NOLEDA_1.14_240X135_FPC](008.md#group-55) · 1–1 of 1
-- [DISP_LCD_GENERIC_SPITFT_VDDIO_1.54_240X240_HANDSOLDER](008.md#group-56) · 1–1 of 1
-- [DISP_LCD_JDT1800](008.md#group-57) · 1–2 of 2
-- [DISP_LCD_ST7735_1.44IN](008.md#group-58) · 1–2 of 2
-- [DISP_LCD_ST7789_1.3IN](008.md#group-59) · 1–5 of 5
-- [DISP_LCD_ST7789_1.9IN](008.md#group-60) · 1–1 of 1
-- [DISP_LCD_ST7789_1.9IN_SS](008.md#group-61) · 1–1 of 1
-- [DISP_TFT_1.54IN_240X240_22P](008.md#group-62) · 1–7 of 7
-- [DMG2305](008.md#group-63) · 1–4 of 4
-- [DMG2305UX](008.md#group-64) · 1–3 of 3
-- [DMG3405](008.md#group-65) · 1–4 of 4
-- [DMG3406](008.md#group-66) · 1–1 of 1
-- [DMG341](008.md#group-67) · 1–6 of 6
-- [DMG3415](008.md#group-68) · 1–5 of 5
-- [DMG3415U](008.md#group-69) · 1–14 of 14
-- [DMG3415U-7](008.md#group-70) · 1–7 of 7
-- [DMG3415U-7 ](008.md#group-71) · 1–2 of 2
-- [DMG34x5](008.md#group-72) · 1–1 of 1
-- [DMP21D0UT-7](008.md#group-73) · 1–1 of 1
-- [DMP3098L](008.md#group-74) · 1–4 of 4
-- [DMP3098L-7](008.md#group-75) · 1–6 of 6
-- [DNC](008.md#group-76) · 1–2 of 2
-- [DNC_10pF](008.md#group-77) · 1–2 of 2
-- [DNP-330](008.md#group-78) · 1–1 of 1
-- [DNS](008.md#group-79) · 1–2 of 2
-- [DP83825](008.md#group-80) · 1–1 of 1
-- [DPDT](008.md#group-81) · 1–4 of 4
-- [DPDT SLIDE](008.md#group-82) · 1–1 of 1
-- [DPDT Switch](008.md#group-83) · 1–1 of 1
-- [DPDT_Slide_SMD_7.2x3.5mm](008.md#group-84) · 1–1 of 1
-- [DPS3](008.md#group-85) · 1–1 of 1
-- [DPX202700DT-4162A1](008.md#group-86) · 1–1 of 1
-- [DRV2605L](008.md#group-87) · 1–1 of 1
-- [DRV2605LDGS](008.md#group-88) · 1–2 of 2
-- [DRV5053](008.md#group-89) · 1–1 of 1
-- [DRV8411A](008.md#group-90) · 1–1 of 1
-- [DRV8811](008.md#group-91) · 1–1 of 1
-- [DRV8830](008.md#group-92) · 1–1 of 1
-- [DRV8835](008.md#group-93) · 1–5 of 5
-- [DRV8871](008.md#group-94) · 1–1 of 1
-- [DS1077](008.md#group-95) · 1–1 of 1
-- [DS1337](008.md#group-96) · 1–1 of 1
-- [DS1841](008.md#group-97) · 1–1 of 1
-- [DS2413](008.md#group-98) · 1–1 of 1
-- [DS2482-800](008.md#group-99) · 1–1 of 1
-- [DS248XR](008.md#group-100) · 1–1 of 1
-- [DS3231M](008.md#group-101) · 1–2 of 2
-- [DS3234](008.md#group-102) · 1–1 of 1
-- [DS3502](008.md#group-103) · 1–1 of 1
-- [DS_TOUCH_CONNECTOR](008.md#group-104) · 1–1 of 1
-- [DSPIC33FJ256GP710_](008.md#group-105) · 1–1 of 1
-- [DT1042-04SO-7](008.md#group-106) · 1–4 of 4
-- [DTC143ZUAT106](008.md#group-107) · 1–4 of 4
-- [DUAL NPN](008.md#group-108) · 1–6 of 6
-- [DUAL-OPTO_HCPL-073LSOIC-8](008.md#group-109) · 1–4 of 4
-- [DUAL-OPTOISOLATOR_SOIC8](008.md#group-110) · 1–1 of 1
-- [DZ2J160M0L](008.md#group-111) · 1–1 of 1
-- [E19-915M30S](008.md#group-112) · 1–4 of 4
-- [E310-G000](008.md#group-113) · 1–1 of 1
-- [EAHC2835WD6](008.md#group-114) · 1–2 of 2
-- [EAHC2835WD6  ](008.md#group-115) · 1–1 of 1
-- [EC12PLRGBSDVBF-D](008.md#group-116) · 1–1 of 1
-- [ECS-3225MV](008.md#group-117) · 1–2 of 2
-- [EDGE-80PTH-RA](008.md#group-118) · 1–1 of 1
-- [EDISON_CONNECTOR_FULLMOUNTING_HOLES](008.md#group-119) · 1–15 of 15
-- [EEPROM](008.md#group-120) · 1–10 of 10
-- [EEPROM-I2CEIAJ](008.md#group-121) · 1–2 of 2
-- [EEPROM-I2CSMD](008.md#group-122) · 1–3 of 3
-- [EFM32GG12B410F1024GL120](008.md#group-123) · 1–1 of 1
-- [EG11](008.md#group-124) · 1–1 of 1
-- [EG1213](008.md#group-125) · 1–1 of 1
-- [EG1218](008.md#group-126) · 1–2 of 2
-- [EG13](008.md#group-127) · 1–1 of 1
-- [EG1319](008.md#group-128) · 1–2 of 2
-- [EG1390](008.md#group-129) · 1–3 of 3
-- [EINK_24PIN_154IN](008.md#group-130) · 1–2 of 2
-- [EINK_24PIN_213IN](008.md#group-131) · 1–2 of 2
-- [EINK_24PIN_270IN_V2](008.md#group-132) · 1–1 of 1
-- [EINK_24PIN_290IN](008.md#group-133) · 1–3 of 3
-- [EINK_24PIN_CONNECTOR](008.md#group-134) · 1–4 of 4
-- [EINK_EPD0231](008.md#group-135) · 1–2 of 2
-- [EINK_EPD0231EINK_154IN_200X200](008.md#group-136) · 1–1 of 1
-- [EINK_EPD0231EINK_270IN](008.md#group-137) · 1–1 of 1
-- [EKMC4607112k](008.md#group-138) · 1–2 of 2
-- [ELECTRIC_IMP](008.md#group-139) · 1–2 of 2
-- [electronic_antenna_3216_surface_mount_ceramic_yageo_ant3216ll00r2400a](008.md#group-140) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_antenna_3216_surface_mount_ceramic_yageo_ant3216ll00r2400a)
-- [electronic_battery_coin_cell_6_8_mm_maxell_ml414h](008.md#group-141) · 1–26 of 26 · [OOMP part](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h)
-- [electronic_buzzer_surface_mount_hydz_hyg9605b](008.md#group-142) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_buzzer_surface_mount_hydz_hyg9605b)
-- [electronic_buzzer_surface_mount_mu_rata_mlt_8530](008.md#group-143) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_buzzer_surface_mount_mu_rata_mlt_8530)
-- [electronic_capacitor_0402_0_5_pico_farad](008.md#group-144) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0402_0_5_pico_farad)
-- [electronic_capacitor_0402_100_nano_farad](009.md#group-1) · 1–204 of 204 · [OOMP part](https://oom.lt/electronic_capacitor_0402_100_nano_farad)
-- [electronic_capacitor_0402_100_pico_farad](009.md#group-2) · 1–10 of 10 · [OOMP part](https://oom.lt/electronic_capacitor_0402_100_pico_farad)
-- [electronic_capacitor_0402_10_micro_farad](009.md#group-3) · 1–29 of 29 · [OOMP part](https://oom.lt/electronic_capacitor_0402_10_micro_farad)
-- [electronic_capacitor_0402_10_nano_farad](009.md#group-4) · 1–33 of 33 · [OOMP part](https://oom.lt/electronic_capacitor_0402_10_nano_farad)
-- [electronic_capacitor_0402_10_pico_farad](009.md#group-5) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_capacitor_0402_10_pico_farad)
-- [electronic_capacitor_0402_11_pico_farad](009.md#group-6) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0402_11_pico_farad)
-- [electronic_capacitor_0402_120_pico_farad](009.md#group-7) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0402_120_pico_farad)
-- [electronic_capacitor_0402_12_pico_farad](009.md#group-8) · 1–11 of 11 · [OOMP part](https://oom.lt/electronic_capacitor_0402_12_pico_farad)
-- [electronic_capacitor_0402_15_pico_farad](009.md#group-9) · 1–24 of 24 · [OOMP part](https://oom.lt/electronic_capacitor_0402_15_pico_farad)
-- [electronic_capacitor_0402_16_pico_farad](009.md#group-10) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_capacitor_0402_16_pico_farad)
-- [electronic_capacitor_0402_18_pico_farad](009.md#group-11) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_capacitor_0402_18_pico_farad)
-- [electronic_capacitor_0402_1_2_pico_farad](009.md#group-12) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_capacitor_0402_1_2_pico_farad)
-- [electronic_capacitor_0402_1_5_pico_farad](009.md#group-13) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_capacitor_0402_1_5_pico_farad)
-- [electronic_capacitor_0402_1_8_pico_farad](009.md#group-14) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0402_1_8_pico_farad)
-- [electronic_capacitor_0402_1_micro_farad](010.md#group-1) · 1–117 of 117 · [OOMP part](https://oom.lt/electronic_capacitor_0402_1_micro_farad)
-- [electronic_capacitor_0402_1_nano_farad](010.md#group-2) · 1–17 of 17 · [OOMP part](https://oom.lt/electronic_capacitor_0402_1_nano_farad)
+- [(not Mount)](001.md#group-8) · 1–1 of 1
+- [+12v](001.md#group-9) · 1–1 of 1
+- [+3.3V](001.md#group-10) · 1–2 of 2
+- [+5V](001.md#group-11) · 1–2 of 2
+- [.11](001.md#group-12) · 1–1 of 1
+- [.1uf](001.md#group-13) · 1–2 of 2
+- [.22F-SUPERCAP](001.md#group-14) · 1–1 of 1
+- [.47uf](001.md#group-15) · 1–1 of 1
+- [.75](001.md#group-16) · 1–1 of 1
+- [0](001.md#group-17) · 1–7 of 7
+- [0 ohm](001.md#group-18) · 1–5 of 5
+- [0.0](001.md#group-19) · 1–1 of 1
+- [0.01uF](001.md#group-20) · 1–1 of 1
+- [0.01uf](001.md#group-21) · 1–1 of 1
+- [0.18uF](001.md#group-22) · 1–1 of 1
+- [0.1u](001.md#group-23) · 1–2 of 2
+- [0.1uF](001.md#group-24) · 1–25 of 25
+- [0.1uf](001.md#group-25) · 1–1 of 1
+- [0.2F/3.3V](001.md#group-26) · 1–1 of 1
+- [0.39uF](001.md#group-27) · 1–1 of 1
+- [0.5A/40V/420mV](001.md#group-28) · 1–24 of 24
+- [0.5Ω/1W](001.md#group-29) · 1–1 of 1
+- [0.75](001.md#group-30) · 1–2 of 2
+- [0.75A](001.md#group-31) · 1–1 of 1
+- [0.75pF](001.md#group-32) · 1–1 of 1
+- [0.8pF](001.md#group-33) · 1–1 of 1
+- [03587](001.md#group-34) · 1–1 of 1
+- [0472720001](001.md#group-35) · 1–1 of 1
+- [05241](001.md#group-36) · 1–1 of 1
+- [0532610371](001.md#group-37) · 1–1 of 1
+- [06564](001.md#group-38) · 1–1 of 1
+- [1.0 K](001.md#group-39) · 1–3 of 3
+- [1.0k](001.md#group-40) · 1–1 of 1
+- [1.0K](001.md#group-41) · 1–1 of 1
+- [1.0uF](001.md#group-42) · 1–1 of 1
+- [1.0uH](001.md#group-43) · 1–3 of 3
+- [1.125M](001.md#group-44) · 1–1 of 1
+- [1.1A/600mΩ](001.md#group-45) · 1–1 of 1
+- [1.1A/60V/600mΩ](001.md#group-46) · 1–6 of 6
+- [1.25-2A-WT](001.md#group-47) · 1–2 of 2
+- [1.25-5A-WT](001.md#group-48) · 1–1 of 1
+- [1.2V](001.md#group-49) · 1–1 of 1
+- [1.5u](001.md#group-50) · 1–1 of 1
+- [1.5uH](001.md#group-51) · 1–2 of 2
+- [1.75o](001.md#group-52) · 1–1 of 1
+- [1.8](001.md#group-53) · 1–2 of 2
+- [1.8-5V](001.md#group-54) · 1–3 of 3
+- [1.8V](001.md#group-55) · 1–4 of 4
+- [1.8V Reg](001.md#group-56) · 1–1 of 1
+- [1.8V/100mA](001.md#group-57) · 1–9 of 9
+- [10](001.md#group-58) · 1–3 of 3
+- [100](001.md#group-59) · 1–5 of 5
+- [100 Pack](001.md#group-60) · 1–1 of 1
+- [100 uF](001.md#group-61) · 1–1 of 1
+- [100/6VuF](001.md#group-62) · 1–2 of 2
+- [1000uF+ 6.3V](001.md#group-63) · 1–1 of 1
+- [1000uf/25V](001.md#group-64) · 1–1 of 1
+- [100A/100V](001.md#group-65) · 1–1 of 1
+- [100K](001.md#group-66) · 1–9 of 9
+- [100k](001.md#group-67) · 1–6 of 6
+- [100mA/20V/3.8Ω](001.md#group-68) · 1–1 of 1
+- [100n](001.md#group-69) · 1–2 of 2
+- [100nF](001.md#group-70) · 1–4 of 4
+- [100pf](001.md#group-71) · 1–1 of 1
+- [100pF](001.md#group-72) · 1–2 of 2
+- [100u](001.md#group-73) · 1–1 of 1
+- [100uF](001.md#group-74) · 1–36 of 36
+- [100uF-25V](001.md#group-75) · 1–1 of 1
+- [100uF/16V](001.md#group-76) · 1–2 of 2
+- [100uF/6.3V](001.md#group-77) · 1–3 of 3
+- [100uF/6V](001.md#group-78) · 1–8 of 8
+- [100uH](001.md#group-79) · 1–2 of 2
+- [10\0uF 6.3V](001.md#group-80) · 1–1 of 1
+- [10k](001.md#group-81) · 1–25 of 25
+- [10K](001.md#group-82) · 1–51 of 51
+- [10K (opt)](001.md#group-83) · 1–1 of 1
+- [10K Pack](001.md#group-84) · 1–5 of 5
+- [10K trim](001.md#group-85) · 1–9 of 9
+- [10K Trim](001.md#group-86) · 1–1 of 1
+- [10K Trimmer](001.md#group-87) · 1–1 of 1
+- [10K Trimpot](001.md#group-88) · 1–1 of 1
+- [10K-100K](001.md#group-89) · 1–1 of 1
+- [10K_LINEAR_POT_SMD](001.md#group-90) · 1–1 of 1
+- [10K_LINEAR_SLIDE_POT_SMALL](001.md#group-91) · 1–1 of 1
+- [10KPack](001.md#group-92) · 1–1 of 1
+- [10Ktrimmer](001.md#group-93) · 1–1 of 1
+- [10KΩ](001.md#group-94) · 1–1 of 1
+- [10M](001.md#group-95) · 1–1 of 1
+- [10pF](001.md#group-96) · 1–5 of 5
+- [10u](001.md#group-97) · 1–1 of 1
+- [10u@500mA](001.md#group-98) · 1–1 of 1
+- [10uF](001.md#group-99) · 1–31 of 31
+- [10uf](001.md#group-100) · 1–6 of 6
+- [10uf , 20V](001.md#group-101) · 1–1 of 1
+- [10uf NP](001.md#group-102) · 1–1 of 1
+- [10UF-TANT](001.md#group-103) · 1–1 of 1
+- [10uF/10V](001.md#group-104) · 1–1 of 1
+- [10uF/20V](001.md#group-105) · 1–1 of 1
+- [10uF/25V](001.md#group-106) · 1–1 of 1
+- [10uf/25V](001.md#group-107) · 1–1 of 1
+- [10uH](001.md#group-108) · 1–38 of 38
+- [10uH 1007](001.md#group-109) · 1–1 of 1
+- [10uH inductor](002.md#group-1) · 1–2 of 2
+- [10V/1A](002.md#group-2) · 1–1 of 1
+- [10µ](002.md#group-3) · 1–1 of 1
+- [10μH](002.md#group-4) · 1–1 of 1
+- [11.2896 MHz](002.md#group-5) · 1–2 of 2
+- [110DEG](002.md#group-6) · 1–1 of 1
+- [110pF](002.md#group-7) · 1–1 of 1
+- [12 M](002.md#group-8) · 1–2 of 2
+- [12 MHz](002.md#group-9) · 1–2 of 2
+- [12-PINSOIC-NW](002.md#group-10) · 1–1 of 1
+- [12-PINTSSOP-NW](002.md#group-11) · 1–1 of 1
+- [12-STRIP](002.md#group-12) · 1–1 of 1
+- [12.0mhZ](002.md#group-13) · 1–1 of 1
+- [12.288MHz](002.md#group-14) · 1–6 of 6
+- [120](002.md#group-15) · 1–1 of 1
+- [120-OHM](002.md#group-16) · 1–1 of 1
+- [120mA/40V/370mV](002.md#group-17) · 1–6 of 6
+- [120nH](002.md#group-18) · 1–2 of 2
+- [120NH](002.md#group-19) · 1–2 of 2
+- [120o](002.md#group-20) · 1–1 of 1
+- [120Ω](002.md#group-21) · 1–7 of 7
+- [12MHz](002.md#group-22) · 1–30 of 30
+- [12MHZ](002.md#group-23) · 1–6 of 6
+- [12mhz](002.md#group-24) · 1–1 of 1
+- [12MHz/10pF/50ohm](002.md#group-25) · 1–1 of 1
+- [12MHz/12pF](002.md#group-26) · 1–11 of 11
+- [12MHz_10pF_50ohm](002.md#group-27) · 1–2 of 2
+- [12MHz_12pF](002.md#group-28) · 1–1 of 1
+- [12mm](002.md#group-29) · 1–1 of 1
+- [12mm Button](002.md#group-30) · 1–1 of 1
+- [12mm coincell](002.md#group-31) · 1–1 of 1
+- [12mm SMT](002.md#group-32) · 1–1 of 1
+- [12mm Tact](002.md#group-33) · 1–1 of 1
+- [12V](002.md#group-34) · 1–1 of 1
+- [14-PINSOIC-NW](002.md#group-35) · 1–1 of 1
+- [14-PINTSSOP-NW](002.md#group-36) · 1–1 of 1
+- [14.7456MHz](002.md#group-37) · 1–1 of 1
+- [150nH](002.md#group-38) · 1–1 of 1
+- [15K](002.md#group-39) · 1–1 of 1
+- [15k](002.md#group-40) · 1–2 of 2
+- [15M](002.md#group-41) · 1–1 of 1
+- [15nH](002.md#group-42) · 1–2 of 2
+- [15p](002.md#group-43) · 1–1 of 1
+- [15p BOTTOM 1mm FPC](002.md#group-44) · 1–1 of 1
+- [15uH](002.md#group-45) · 1–3 of 3
+- [15V](002.md#group-46) · 1–4 of 4
+- [16 MHz](002.md#group-47) · 1–1 of 1
+- [16-PINSOIC-NW](002.md#group-48) · 1–1 of 1
+- [16-PINTSSOP-NW](002.md#group-49) · 1–1 of 1
+- [16.00MHz](002.md#group-50) · 1–1 of 1
+- [16MHz](002.md#group-51) · 1–35 of 35
+- [16MHZ](002.md#group-52) · 1–8 of 8
+- [16Mhz](002.md#group-53) · 1–1 of 1
+- [16mhz](002.md#group-54) · 1–1 of 1
+- [16MHz 12pF](002.md#group-55) · 1–2 of 2
+- [16MHz 3.3V Oscillator](002.md#group-56) · 1–1 of 1
+- [16MHz 9pF](002.md#group-57) · 1–2 of 2
+- [16MHz HC49S](002.md#group-58) · 1–1 of 1
+- [16PIN](002.md#group-59) · 1–1 of 1
+- [16V/1.1A(2.2A TRIP)](002.md#group-60) · 1–1 of 1
+- [16V/2.5A(5A TRIP)](002.md#group-61) · 1–3 of 3
+- [16V/2.5A/5.0A](002.md#group-62) · 1–2 of 2
+- [16x2 LCD](002.md#group-63) · 1–1 of 1
+- [19269](002.md#group-64) · 1–2 of 2
+- [19621](002.md#group-65) · 1–2 of 2
+- [1A/15V/220mV](002.md#group-66) · 1–3 of 3
+- [1A/23V/620mV](002.md#group-67) · 1–42 of 42
+- [1A/40V/500mV](002.md#group-68) · 1–10 of 10
+- [1A/60V/500mΩ](002.md#group-69) · 1–2 of 2
+- [1A/620mV](002.md#group-70) · 1–1 of 1
+- [1F 2.7V](002.md#group-71) · 1–1 of 1
+- [1K](002.md#group-72) · 1–7 of 7
+- [1k](002.md#group-73) · 1–8 of 8
+- [1KΩ](002.md#group-74) · 1–2 of 2
+- [1M](002.md#group-75) · 1–8 of 8
+- [1Meg](002.md#group-76) · 1–2 of 2
+- [1N4001](002.md#group-77) · 1–6 of 6
+- [1N4004](002.md#group-78) · 1–2 of 2
+- [1N4007](002.md#group-79) · 1–1 of 1
+- [1N400x/SM4002](002.md#group-80) · 1–1 of 1
+- [1N4148](002.md#group-81) · 1–2 of 2
+- [1n4148](002.md#group-82) · 1–2 of 2
+- [1N4148WS](002.md#group-83) · 1–1 of 1
+- [1N5817](002.md#group-84) · 1–3 of 3
+- [1N5819](002.md#group-85) · 1–7 of 7
+- [1n5819](002.md#group-86) · 1–1 of 1
+- [1N5819HW-7-F](002.md#group-87) · 1–1 of 1
+- [1nF](002.md#group-88) · 1–1 of 1
+- [1nf](002.md#group-89) · 1–1 of 1
+- [1OHM-AXIAL-2.0-10W-5%](002.md#group-90) · 1–1 of 1
+- [1R2](002.md#group-91) · 1–1 of 1
+- [1u](002.md#group-92) · 1–1 of 1
+- [1uf](002.md#group-93) · 1–4 of 4
+- [1uF](002.md#group-94) · 1–2 of 2
+- [1uH](002.md#group-95) · 1–6 of 6
+- [1X02_POKEHOME](002.md#group-96) · 1–1 of 1
+- [1X04_SMD_STRAIGHT_COMBO](002.md#group-97) · 1–3 of 3
+- [1X08](002.md#group-98) · 1–1 of 1
+- [1x09](002.md#group-99) · 1–1 of 1
+- [1x10](002.md#group-100) · 1–3 of 3
+- [1x2](002.md#group-101) · 1–1 of 1
+- [1x2 3.5mm](002.md#group-102) · 1–1 of 1
+- [1X2-3.5MM](002.md#group-103) · 1–1 of 1
+- [1x2-DIP](002.md#group-104) · 1–1 of 1
+- [1x3 3.5mm](002.md#group-105) · 1–1 of 1
+- [1x3 RA Female .1&quot;](002.md#group-106) · 1–4 of 4
+- [1X4-3.5MM](002.md#group-107) · 1–2 of 2
+- [1X4FPC0.5](002.md#group-108) · 1–1 of 1
+- [1X4SMT](002.md#group-109) · 1–2 of 2
+- [1X5](002.md#group-110) · 1–1 of 1
+- [2-POS-DIPCTS-THRU-HOLE](002.md#group-111) · 1–1 of 1
+- [2.1mm](002.md#group-112) · 1–14 of 14
+- [2.1mm 5A](002.md#group-113) · 1–1 of 1
+- [2.1mm DC](002.md#group-114) · 1–7 of 7
+- [2.1mm Jack](002.md#group-115) · 1–1 of 1
+- [2.1mm SMT](002.md#group-116) · 1–1 of 1
+- [2.1MMJACK](002.md#group-117) · 1–1 of 1
+- [2.1MMJACKSMT](002.md#group-118) · 1–1 of 1
+- [2.23_INCH_OLEDBOTTOM_CONTACT_24_PIN_OLED](002.md#group-119) · 1–1 of 1
+- [2.2K](002.md#group-120) · 1–5 of 5
+- [2.2k](002.md#group-121) · 1–4 of 4
+- [2.2nH](002.md#group-122) · 1–2 of 2
+- [2.2R](002.md#group-123) · 1–2 of 2
+- [2.2TFT](002.md#group-124) · 1–1 of 1
+- [2.2uH](002.md#group-125) · 1–10 of 10
+- [2.2uH/NRH2412T2R2MNGH](002.md#group-126) · 1–2 of 2
+- [2.2UH3A](002.md#group-127) · 1–1 of 1
+- [2.2μH](002.md#group-128) · 1–5 of 5
+- [2.2µH](002.md#group-129) · 1–1 of 1
+- [2.2µH/±20%/1.5A](002.md#group-130) · 1–2 of 2
+- [2.4 GHz Antenna](002.md#group-131) · 1–1 of 1
+- [2.4&quot; TFT](002.md#group-132) · 1–2 of 2
+- [2.4GHz](002.md#group-133) · 1–2 of 2
+- [2.4GHZ-3.2X1.6MM](002.md#group-134) · 1–1 of 1
+- [2.5K](002.md#group-135) · 1–3 of 3
+- [2.5M](002.md#group-136) · 1–1 of 1
+- [2.5mm](002.md#group-137) · 1–1 of 1
+- [2.66Ω](002.md#group-138) · 1–7 of 7
+- [2.7nH/?%/900mA/70mOhm](002.md#group-139) · 1–1 of 1
+- [2.8](002.md#group-140) · 1–2 of 2
+- [2.8&quot; CTP ILI9341](002.md#group-141) · 1–1 of 1
+- [2.8&quot; TFT + CTP](002.md#group-142) · 1–1 of 1
+- [20-PINSOIC-NW](002.md#group-143) · 1–1 of 1
+- [20-PINTSSOP-NW](002.md#group-144) · 1–1 of 1
+- [200k](002.md#group-145) · 1–3 of 3
+- [200mA/50V](002.md#group-146) · 1–4 of 4
+- [20317](002.md#group-147) · 1–3 of 3
+- [2060-402/998-404](002.md#group-148) · 1–2 of 2
+- [2060-403/998-404](002.md#group-149) · 1–1 of 1
+- [20K](002.md#group-150) · 1–1 of 1
+- [20k](002.md#group-151) · 1–1 of 1
+- [20MHz](002.md#group-152) · 1–2 of 2
+- [20mm coincell](003.md#group-1) · 1–6 of 6
+- [20P_Slot_Power](003.md#group-2) · 1–1 of 1
+- [20PIN](003.md#group-3) · 1–1 of 1
+- [20V/0.1A](003.md#group-4) · 1–1 of 1
+- [20V/0.2A/8MHz/1.2Ω/1Vth](003.md#group-5) · 1–14 of 14
+- [20V/4.2A/52mΩ/1.4W](003.md#group-6) · 1–36 of 36
+- [22](003.md#group-7) · 1–2 of 2
+- [22.1k](003.md#group-8) · 1–1 of 1
+- [220](003.md#group-9) · 1–7 of 7
+- [220 Pack](003.md#group-10) · 1–1 of 1
+- [220K](003.md#group-11) · 1–1 of 1
+- [220mA/50V/3.5Ω](003.md#group-12) · 1–10 of 10
+- [220uF](003.md#group-13) · 1–7 of 7
+- [220uf](003.md#group-14) · 1–1 of 1
+- [220uF+](003.md#group-15) · 1–1 of 1
+- [220uF/6.3V](003.md#group-16) · 1–1 of 1
+- [220uH](003.md#group-17) · 1–1 of 1
+- [220Ω](003.md#group-18) · 1–2 of 2
+- [2222](003.md#group-19) · 1–2 of 2
+- [22k](003.md#group-20) · 1–3 of 3
+- [22K Pack](003.md#group-21) · 1–1 of 1
+- [22p BOTTOM 0.5mm FPC](003.md#group-22) · 1–4 of 4
+- [22p TOPCONTACT 0.5mm FPC](003.md#group-23) · 1–1 of 1
+- [22pF](003.md#group-24) · 1–3 of 3
+- [22pf](003.md#group-25) · 1–1 of 1
+- [22uF](003.md#group-26) · 1–2 of 2
+- [22uF-35v](003.md#group-27) · 1–1 of 1
+- [22uF/35V](003.md#group-28) · 1–1 of 1
+- [22uF/50V](003.md#group-29) · 1–2 of 2
+- [22uF/63V](003.md#group-30) · 1–1 of 1
+- [22uH](003.md#group-31) · 1–2 of 2
+- [24 MHz](003.md#group-32) · 1–2 of 2
+- [24.000MHz](003.md#group-33) · 1–1 of 1
+- [24.576MHz OSCILLATOR](003.md#group-34) · 1–1 of 1
+- [240](003.md#group-35) · 1–1 of 1
+- [2450AT18B100](003.md#group-36) · 1–2 of 2
+- [24C04](003.md#group-37) · 1–1 of 1
+- [24LC02B](003.md#group-38) · 1–1 of 1
+- [24LC32A](003.md#group-39) · 1–1 of 1
+- [24MHz](003.md#group-40) · 1–8 of 8
+- [24MHz 10pF](003.md#group-41) · 1–2 of 2
+- [24MHz 3.3V Oscillator](003.md#group-42) · 1–1 of 1
+- [24V](003.md#group-43) · 1–5 of 5
+- [2500AT44M0400](003.md#group-44) · 1–1 of 1
+- [2500AT44M0400E](003.md#group-45) · 1–1 of 1
+- [250mA/100V](003.md#group-46) · 1–10 of 10
+- [252012CDMCDDS-2R2MC](003.md#group-47) · 1–1 of 1
+- [25A Solid State Relay](003.md#group-48) · 1–1 of 1
+- [25LCxxx](003.md#group-49) · 1–1 of 1
+- [25MHz](003.md#group-50) · 1–6 of 6
+- [25MHz 8pF](003.md#group-51) · 1–1 of 1
+- [25Q16](003.md#group-52) · 1–1 of 1
+- [26MHz](003.md#group-53) · 1–7 of 7
+- [270](003.md#group-54) · 1–1 of 1
+- [270k](003.md#group-55) · 1–1 of 1
+- [270nH](003.md#group-56) · 1–2 of 2
+- [27MHz](003.md#group-57) · 1–1 of 1
+- [27uH](003.md#group-58) · 1–2 of 2
+- [28-PINSOIC-NW](003.md#group-59) · 1–1 of 1
+- [28-PINTSSOP-NW](003.md#group-60) · 1–1 of 1
+- [28-SOIC](003.md#group-61) · 1–6 of 6
+- [2908-05WB-M6](003.md#group-62) · 1–4 of 4
+- [2920L500/30GR](003.md#group-63) · 1–1 of 1
+- [292303-1](003.md#group-64) · 1–1 of 1
+- [2A/20V](003.md#group-65) · 1–1 of 1
+- [2K2](003.md#group-66) · 1–2 of 2
+- [2M](003.md#group-67) · 1–1 of 1
+- [2MB Flash](003.md#group-68) · 1–5 of 5
+- [2N2222](003.md#group-69) · 1–3 of 3
+- [2n2222](003.md#group-70) · 1–1 of 1
+- [2N3904](003.md#group-71) · 1–8 of 8
+- [2N4148](003.md#group-72) · 1–1 of 1
+- [2N7000](003.md#group-73) · 1–1 of 1
+- [2N7002](003.md#group-74) · 1–1 of 1
+- [2N7002D](003.md#group-75) · 1–8 of 8
+- [2nH](003.md#group-76) · 1–4 of 4
+- [2nH/?%/200mA/300mOhm](003.md#group-77) · 1–1 of 1
+- [2p 3.5mm Terminal](003.md#group-78) · 1–1 of 1
+- [2u](003.md#group-79) · 1–3 of 3
+- [2uF](003.md#group-80) · 1–3 of 3
+- [2x10_SMT_F](003.md#group-81) · 1–1 of 1
+- [2x16 SOCKET](003.md#group-82) · 1–1 of 1
+- [2x3 SMT](003.md#group-83) · 1–1 of 1
+- [2x30 RA FEMALE HEADER](003.md#group-84) · 1–1 of 1
+- [2x3M](003.md#group-85) · 1–2 of 2
+- [2x5 0.05&quot;](003.md#group-86) · 1–1 of 1
+- [2x5 0.05&quot; SWD](003.md#group-87) · 1–12 of 12
+- [2x5 0.05in](003.md#group-88) · 1–1 of 1
+- [2x5 SWD](003.md#group-89) · 1–1 of 1
+- [2x5_0.5IN](003.md#group-90) · 1–1 of 1
+- [2X5_NOSILK](003.md#group-91) · 1–1 of 1
+- [2X6 FEMALE](003.md#group-92) · 1–2 of 2
+- [2x7 RA](003.md#group-93) · 1–1 of 1
+- [2x8 IDC](003.md#group-94) · 1–1 of 1
+- [2x8_SMT_IDC](003.md#group-95) · 1–1 of 1
+- [3 ohm](003.md#group-96) · 1–1 of 1
+- [3-6VDC](003.md#group-97) · 1–3 of 3
+- [3-9VDC](003.md#group-98) · 1–2 of 2
+- [3-PIN SMD](003.md#group-99) · 1–2 of 2
+- [3-STRIP](003.md#group-100) · 1–1 of 1
+- [3.0nF](003.md#group-101) · 1–1 of 1
+- [3.0V Supervisor](003.md#group-102) · 1–1 of 1
+- [3.3k](003.md#group-103) · 1–2 of 2
+- [3.3uH](003.md#group-104) · 1–5 of 5
+- [3.3uH  MLF1608A3R3JT000](003.md#group-105) · 1–1 of 1
+- [3.3uH 5A 20mOhm](003.md#group-106) · 1–1 of 1
+- [3.3V](003.md#group-107) · 1–37 of 37
+- [3.3V MIC5205](003.md#group-108) · 1–3 of 3
+- [3.3V/150mA](003.md#group-109) · 1–7 of 7
+- [3.3V/600mA](003.md#group-110) · 1–2 of 2
+- [3.3V_REG](003.md#group-111) · 1–2 of 2
+- [3.3V_REG_LDOSMD](003.md#group-112) · 1–1 of 1
+- [3.5&quot; TFT](003.md#group-113) · 1–3 of 3
+- [3.5mm](003.md#group-114) · 1–34 of 34
+- [3.5mm 2p](003.md#group-115) · 1–2 of 2
+- [3.5MM 2P](003.md#group-116) · 1–1 of 1
+- [3.5mm Audio Jack](003.md#group-117) · 1–1 of 1
+- [3.5mm Jack](003.md#group-118) · 1–1 of 1
+- [3.5mm SMD Audio Jack](003.md#group-119) · 1–1 of 1
+- [3.5mm stereo](003.md#group-120) · 1–1 of 1
+- [3.5mm term](003.md#group-121) · 1–5 of 5
+- [3.5mm Term](003.md#group-122) · 1–1 of 1
+- [3.5mm terminal](003.md#group-123) · 1–1 of 1
+- [3.5mm Terminal](003.md#group-124) · 1–2 of 2
+- [3.5mm Terminal Block](003.md#group-125) · 1–3 of 3
+- [3.5mm-2P](003.md#group-126) · 1–1 of 1
+- [3.5mm-3P](003.md#group-127) · 1–1 of 1
+- [3.6V](003.md#group-128) · 1–32 of 32
+- [3.6v](003.md#group-129) · 1–1 of 1
+- [3.9nH](003.md#group-130) · 1–1 of 1
+- [3.9UH](003.md#group-131) · 1–4 of 4
+- [30102](003.md#group-132) · 1–1 of 1
+- [30K](003.md#group-133) · 1–2 of 2
+- [30Ohm,1.8A](003.md#group-134) · 1–1 of 1
+- [30Ω](003.md#group-135) · 1–1 of 1
+- [30Ω/1.8A](003.md#group-136) · 1–2 of 2
+- [310mA/60V/1.6Ω](004.md#group-1) · 1–9 of 9
+- [32-PINQFN](004.md#group-2) · 1–1 of 1
+- [32-PINTQFP](004.md#group-3) · 1–1 of 1
+- [32.768](004.md#group-4) · 1–25 of 25
+- [32.768 KHz](004.md#group-5) · 1–2 of 2
+- [32.768 khz](004.md#group-6) · 1–1 of 1
+- [32.768kHz](004.md#group-7) · 1–13 of 13
+- [32.768KHz](004.md#group-8) · 1–4 of 4
+- [32.768Khz](004.md#group-9) · 1–1 of 1
+- [32.768KHZ](004.md#group-10) · 1–2 of 2
+- [32.768kHz (535-9166-2-ND)](004.md#group-11) · 1–3 of 3
+- [32.768KHz / 6pF](004.md#group-12) · 1–1 of 1
+- [32KB NRF51822](004.md#group-13) · 1–1 of 1
+- [32khz](004.md#group-14) · 1–1 of 1
+- [32kHz](004.md#group-15) · 1–2 of 2
+- [32MBit](004.md#group-16) · 1–2 of 2
+- [32MHz](004.md#group-17) · 1–3 of 3
+- [32U4](004.md#group-18) · 1–3 of 3
+- [32x128 OLED](004.md#group-19) · 1–1 of 1
+- [33](004.md#group-20) · 1–11 of 11
+- [330](004.md#group-21) · 1–16 of 16
+- [330R](004.md#group-22) · 1–2 of 2
+- [330µF](004.md#group-23) · 1–1 of 1
+- [3314J-1-104E](004.md#group-24) · 1–1 of 1
+- [3314J-1-201E](004.md#group-25) · 1–1 of 1
+- [3314J-1-503E 50K](004.md#group-26) · 1–1 of 1
+- [33k](004.md#group-27) · 1–1 of 1
+- [33mhz](004.md#group-28) · 1–2 of 2
+- [33nH](004.md#group-29) · 1–5 of 5
+- [33nH/±5%/500mA](004.md#group-30) · 1–1 of 1
+- [33pF](004.md#group-31) · 1–5 of 5
+- [33µH/±20%/1.4A](004.md#group-32) · 1–2 of 2
+- [36](004.md#group-33) · 1–1 of 1
+- [370K](004.md#group-34) · 1–1 of 1
+- [38kHz](004.md#group-35) · 1–1 of 1
+- [390](004.md#group-36) · 1–1 of 1
+- [39n](004.md#group-37) · 1–1 of 1
+- [39nH](004.md#group-38) · 1–1 of 1
+- [3A/10V/280mV](004.md#group-39) · 1–3 of 3
+- [3A/40V/500mV](004.md#group-40) · 1–1 of 1
+- [3o](004.md#group-41) · 1–1 of 1
+- [3R0](004.md#group-42) · 1–1 of 1
+- [3V](004.md#group-43) · 1–3 of 3
+- [3v jumper](004.md#group-44) · 1–1 of 1
+- [3V6](004.md#group-45) · 1–1 of 1
+- [3x2 M](004.md#group-46) · 1–11 of 11
+- [3x4 Male](004.md#group-47) · 1–4 of 4
+- [3x8 FEMALE](004.md#group-48) · 1–4 of 4
+- [4](004.md#group-49) · 1–1 of 1
+- [4 JST-PH](004.md#group-50) · 1–2 of 2
+- [4.2 ohm](004.md#group-51) · 1–1 of 1
+- [4.7K](004.md#group-52) · 1–1 of 1
+- [4.7K Pack](004.md#group-53) · 1–1 of 1
+- [4.7uF](004.md#group-54) · 1–1 of 1
+- [4.7uH](004.md#group-55) · 1–3 of 3
+- [4.7uH (445-6526-1-ND)](004.md#group-56) · 1–1 of 1
+- [4.7uH 2A / YSMC0420V-4R7M](004.md#group-57) · 1–1 of 1
+- [4.7uH, 1.2A](004.md#group-58) · 1–2 of 2
+- [4.7μH](004.md#group-59) · 1–6 of 6
+- [4.7µH](004.md#group-60) · 1–1 of 1
+- [4050](004.md#group-61) · 1–5 of 5
+- [4050D](004.md#group-62) · 1–4 of 4
+- [4066](004.md#group-63) · 1–1 of 1
+- [4093DT](004.md#group-64) · 1–1 of 1
+- [40MHz](004.md#group-65) · 1–7 of 7
+- [40MHz(+-10 ppm) C501798](004.md#group-66) · 1–1 of 1
+- [40P_FPC_BOTCON](004.md#group-67) · 1–1 of 1
+- [40PINFPC_GENERIC](004.md#group-68) · 1–1 of 1
+- [40PINFPCM4-1734839-0](004.md#group-69) · 1–2 of 2
+- [430Ω / 4300Ω 0.1%](004.md#group-70) · 1–1 of 1
+- [44-PINQFN](004.md#group-71) · 1–1 of 1
+- [44-PINTQFP](004.md#group-72) · 1–1 of 1
+- [45-21/LK2C-B38452C4CB2/2T](004.md#group-73) · 1–3 of 3
+- [450K](004.md#group-74) · 1–4 of 4
+- [47](004.md#group-75) · 1–3 of 3
+- [470](004.md#group-76) · 1–6 of 6
+- [4700uF/10V](004.md#group-77) · 1–2 of 2
+- [470OHM](004.md#group-78) · 1–1 of 1
+- [470uF](004.md#group-79) · 1–1 of 1
+- [47151-0001](004.md#group-80) · 1–11 of 11
+- [47K](004.md#group-81) · 1–1 of 1
+- [47k](004.md#group-82) · 1–1 of 1
+- [47nH](004.md#group-83) · 1–1 of 1
+- [47ohm](004.md#group-84) · 1–1 of 1
+- [47R](004.md#group-85) · 1–1 of 1
+- [47u](004.md#group-86) · 1–1 of 1
+- [47uF](004.md#group-87) · 1–37 of 37
+- [47uf](004.md#group-88) · 1–1 of 1
+- [47UF](004.md#group-89) · 1–1 of 1
+- [47uF 25V](004.md#group-90) · 1–2 of 2
+- [47uF+/16v](004.md#group-91) · 1–8 of 8
+- [47uF+/6.3V+](004.md#group-92) · 1–8 of 8
+- [47UF-35V](004.md#group-93) · 1–1 of 1
+- [47uF/16v](004.md#group-94) · 1–8 of 8
+- [47uF/16V](004.md#group-95) · 1–1 of 1
+- [47uF/25V](004.md#group-96) · 1–13 of 13
+- [47uH](004.md#group-97) · 1–6 of 6
+- [49.9K](004.md#group-98) · 1–2 of 2
+- [49k](004.md#group-99) · 1–1 of 1
+- [4DIP 1.27mm](004.md#group-100) · 1–1 of 1
+- [4k7](004.md#group-101) · 1–1 of 1
+- [4MB Flash](004.md#group-102) · 1–4 of 4
+- [4Mb Flash](004.md#group-103) · 1–1 of 1
+- [4MHz](004.md#group-104) · 1–1 of 1
+- [4P_button_sw](004.md#group-105) · 1–2 of 2
+- [4U#20329](004.md#group-106) · 1–1 of 1
+- [4u20317](004.md#group-107) · 1–2 of 2
+- [4UCON 20217](004.md#group-108) · 1–1 of 1
+- [4UCONN_18510](004.md#group-109) · 1–5 of 5
+- [5](004.md#group-110) · 1–1 of 1
+- [5-STRIP](004.md#group-111) · 1–1 of 1
+- [5-WAY-TACTILE-SWITCH](004.md#group-112) · 1–1 of 1
+- [5.08mm](004.md#group-113) · 1–1 of 1
+- [5.08mm Term](004.md#group-114) · 1–1 of 1
+- [5.0v](004.md#group-115) · 1–1 of 1
+- [5.1K](004.md#group-116) · 1–1 of 1
+- [5.5x2.1mm Barrel](004.md#group-117) · 1–9 of 9
+- [5.6nH](004.md#group-118) · 1–1 of 1
+- [5.6V](004.md#group-119) · 1–1 of 1
+- [5.8A/30V/35mΩ](004.md#group-120) · 1–2 of 2
+- [50](004.md#group-121) · 1–2 of 2
+- [50.0m](004.md#group-122) · 1–1 of 1
+- [500mA](004.md#group-123) · 1–27 of 27
+- [500mA Fuse](004.md#group-124) · 1–1 of 1
+- [500mA-PTC](004.md#group-125) · 1–3 of 3
+- [502250-5191](004.md#group-126) · 1–1 of 1
+- [5077CR-16SMC2-BK-TR](004.md#group-127) · 1–1 of 1
+- [50K](004.md#group-128) · 1–1 of 1
+- [510 0.5W](004.md#group-129) · 1–1 of 1
+- [510R](004.md#group-130) · 1–2 of 2
+- [5145300-3](004.md#group-131) · 1–1 of 1
+- [560](004.md#group-132) · 1–1 of 1
+- [56nH](004.md#group-133) · 1–1 of 1
+- [56p](004.md#group-134) · 1–1 of 1
+- [5700k](004.md#group-135) · 1–1 of 1
+- [580K](004.md#group-136) · 1–1 of 1
+- [5LN01SP](004.md#group-137) · 1–1 of 1
+- [5mm](004.md#group-138) · 1–1 of 1
+- [5ohm](004.md#group-139) · 1–2 of 2
+- [5pin 3.5mm](004.md#group-140) · 1–4 of 4
+- [5V](004.md#group-141) · 1–3 of 3
+- [5V Reg.](004.md#group-142) · 1–1 of 1
+- [5V/1A](004.md#group-143) · 1–2 of 2
+- [5V/2A](004.md#group-144) · 1–2 of 2
+- [5V_IN](004.md#group-145) · 1–1 of 1
+- [5V_REG](004.md#group-146) · 1–1 of 1
+- [6](004.md#group-147) · 1–1 of 1
+- [6.8MM_COIN_CELL](004.md#group-148) · 1–4 of 4
+- [6.8uH](004.md#group-149) · 1–7 of 7
+- [6.8UH](005.md#group-1) · 1–3 of 3
+- [6.8uH inductor](005.md#group-2) · 1–1 of 1
+- [6.8uH large inductor](005.md#group-3) · 1–1 of 1
+- [6.8uH power L CID 2276](005.md#group-4) · 1–2 of 2
+- [6.8~10uH/2A](005.md#group-5) · 1–1 of 1
+- [60 ohm](005.md#group-6) · 1–2 of 2
+- [600](005.md#group-7) · 1–4 of 4
+- [600K](005.md#group-8) · 1–2 of 2
+- [600mA/40V](005.md#group-9) · 1–17 of 17
+- [600Ω](005.md#group-10) · 1–4 of 4
+- [60V zener](005.md#group-11) · 1–1 of 1
+- [60V/32A/35mΩ](005.md#group-12) · 1–2 of 2
+- [629722000214](005.md#group-13) · 1–2 of 2
+- [68n](005.md#group-14) · 1–1 of 1
+- [68uF](005.md#group-15) · 1–5 of 5
+- [68uH](005.md#group-16) · 1–1 of 1
+- [6K](005.md#group-17) · 1–2 of 2
+- [6mm](005.md#group-18) · 1–4 of 4
+- [6mm SMT](005.md#group-19) · 1–1 of 1
+- [6mm tact](005.md#group-20) · 1–1 of 1
+- [6N137S](005.md#group-21) · 1–1 of 1
+- [6N138M](005.md#group-22) · 1–3 of 3
+- [6V 0.5A](005.md#group-23) · 1–8 of 8
+- [6V 2A](005.md#group-24) · 1–1 of 1
+- [6V 5A](005.md#group-25) · 1–1 of 1
+- [6V+ 500mA](005.md#group-26) · 1–1 of 1
+- [6V/0.5A](005.md#group-27) · 1–5 of 5
+- [6V/0.75A](005.md#group-28) · 1–1 of 1
+- [6V/0.75A/1.5A](005.md#group-29) · 1–1 of 1
+- [6V/2A](005.md#group-30) · 1–26 of 26
+- [6x6mm](005.md#group-31) · 1–1 of 1
+- [6Ω](005.md#group-32) · 1–2 of 2
+- [7-SEGMENT-4DIGIT-COUNTERPTH](005.md#group-33) · 1–2 of 2
+- [7-SEGMENT-4DIGIT-YOUNGSUN](005.md#group-34) · 1–1 of 1
+- [7-SEGMENT-4DIGIT-YOUNGSUNKIT](005.md#group-35) · 1–1 of 1
+- [7-SEGMENT-DISPLAY-1&quot;-RED](005.md#group-36) · 1–1 of 1
+- [7-SEGMENT-DISPLAY-1&quot;-REDEZ](005.md#group-37) · 1–1 of 1
+- [7.5mm SPK](005.md#group-38) · 1–9 of 9
+- [72V/0.25A](005.md#group-39) · 1–1 of 1
+- [7406N](005.md#group-40) · 1–1 of 1
+- [7408SE](005.md#group-41) · 1–3 of 3
+- [74125N-LARDO](005.md#group-42) · 1–1 of 1
+- [74165TSSOP](005.md#group-43) · 1–2 of 2
+- [7432SE](005.md#group-44) · 1–2 of 2
+- [748421245](005.md#group-45) · 1–1 of 1
+- [74ACT125D](005.md#group-46) · 1–1 of 1
+- [74ACT245DW](005.md#group-47) · 1–2 of 2
+- [74AHC125-SOIC14](005.md#group-48) · 1–1 of 1
+- [74AHC1G07DBV](005.md#group-49) · 1–1 of 1
+- [74AHC1G125DBV](005.md#group-50) · 1–2 of 2
+- [74AHC1G125W5-7](005.md#group-51) · 1–1 of 1
+- [74AHC4050](005.md#group-52) · 1–2 of 2
+- [74AHCT1G08DCK](005.md#group-53) · 1–1 of 1
+- [74AHCT1G125DCK](005.md#group-54) · 1–1 of 1
+- [74AHCT1G125DCKR](005.md#group-55) · 1–1 of 1
+- [74CBTLV3257_VQFN](005.md#group-56) · 1–1 of 1
+- [74HC04](005.md#group-57) · 1–1 of 1
+- [74HC165D](005.md#group-58) · 1–1 of 1
+- [74HC1G04 SC-70](005.md#group-59) · 1–1 of 1
+- [74HC4050 LVL CONVERTER](005.md#group-60) · 1–2 of 2
+- [74HC4050D](005.md#group-61) · 1–6 of 6
+- [74HC4050PWR](005.md#group-62) · 1–8 of 8
+- [74HC4052D](005.md#group-63) · 1–4 of 4
+- [74HC4052SO](005.md#group-64) · 1–1 of 1
+- [74HC4066_QUAD_BILATERAL_SWITCH_QFN](005.md#group-65) · 1–3 of 3
+- [74HC595D](005.md#group-66) · 1–1 of 1
+- [74HC7014D](005.md#group-67) · 1–1 of 1
+- [74HCT1G125](005.md#group-68) · 1–1 of 1
+- [74HCT1G125DBV](005.md#group-69) · 1–6 of 6
+- [74HCT245](005.md#group-70) · 1–1 of 1
+- [74HCT245DW](005.md#group-71) · 1–3 of 3
+- [74HCT2G34](005.md#group-72) · 1–3 of 3
+- [74HCT595N](005.md#group-73) · 1–2 of 2
+- [74LS595D](005.md#group-74) · 1–5 of 5
+- [74LS595N](005.md#group-75) · 1–2 of 2
+- [74LVC06ABQ](005.md#group-76) · 1–1 of 1
+- [74LVC1G04](005.md#group-77) · 1–3 of 3
+- [74LVC1G04SE](005.md#group-78) · 1–1 of 1
+- [74LVC1G08SE](005.md#group-79) · 1–1 of 1
+- [74LVC1G08W5-7](005.md#group-80) · 1–1 of 1
+- [74LVC1G125D](005.md#group-81) · 1–4 of 4
+- [74LVC244](005.md#group-82) · 1–2 of 2
+- [74LVC245](005.md#group-83) · 1–10 of 10
+- [74LVC245PW](005.md#group-84) · 1–1 of 1
+- [74LVC2T45DC](005.md#group-85) · 1–1 of 1
+- [74LVC3G14](005.md#group-86) · 1–1 of 1
+- [74LVC541A](005.md#group-87) · 1–1 of 1
+- [74VHCT125](005.md#group-88) · 1–2 of 2
+- [7555](005.md#group-89) · 1–1 of 1
+- [7556](005.md#group-90) · 1–1 of 1
+- [75K](005.md#group-91) · 1–2 of 2
+- [7805](005.md#group-92) · 1–1 of 1
+- [7805T](005.md#group-93) · 1–3 of 3
+- [78L05Z](005.md#group-94) · 1–1 of 1
+- [78L33](005.md#group-95) · 1–1 of 1
+- [7V](005.md#group-96) · 1–1 of 1
+- [8-PINSOIC-NW](005.md#group-97) · 1–1 of 1
+- [8-PINTSSOP](005.md#group-98) · 1–1 of 1
+- [8.0MHz](005.md#group-99) · 1–1 of 1
+- [8.2uH / 2A / 150mOhm](005.md#group-100) · 1–1 of 1
+- [8/16/20MHz](005.md#group-101) · 1–3 of 3
+- [800mA/220mV](005.md#group-102) · 1–1 of 1
+- [82nF](005.md#group-103) · 1–1 of 1
+- [847](005.md#group-104) · 1–1 of 1
+- [87.6k](005.md#group-105) · 1–1 of 1
+- [8730](005.md#group-106) · 1–1 of 1
+- [875K](005.md#group-107) · 1–1 of 1
+- [87K](005.md#group-108) · 1–1 of 1
+- [8MB](005.md#group-109) · 1–1 of 1
+- [8MB QSPI](005.md#group-110) · 1–9 of 9
+- [8MB QSPI Flash](005.md#group-111) · 1–2 of 2
+- [8MHz](005.md#group-112) · 1–27 of 27
+- [8MHZ](005.md#group-113) · 1–4 of 4
+- [8MM](005.md#group-114) · 1–1 of 1
+- [9.0pF](005.md#group-115) · 1–1 of 1
+- [9.1pF](005.md#group-116) · 1–1 of 1
+- [90nF](005.md#group-117) · 1–1 of 1
+- [920K](005.md#group-118) · 1–1 of 1
+- [93LC56B](005.md#group-119) · 1–2 of 2
+- [9A/30V/15mΩ](005.md#group-120) · 1–1 of 1
+- [9C24000004](005.md#group-121) · 1–1 of 1
+- [9DoF IMU](005.md#group-122) · 1–5 of 5
+- [9V](005.md#group-123) · 1–2 of 2
+- [9VBattery](005.md#group-124) · 1–1 of 1
+- [&gt;VALUE](005.md#group-125) · 1–1 of 1
+- [A](005.md#group-126) · 1–2 of 2
+- [A111](005.md#group-127) · 1–1 of 1
+- [A3967SLB](005.md#group-128) · 1–1 of 1
+- [A4983ALT1](005.md#group-129) · 1–1 of 1
+- [A4988ALT1](005.md#group-130) · 1–1 of 1
+- [A4988QFN](005.md#group-131) · 1–1 of 1
+- [A6282-LP](005.md#group-132) · 1–1 of 1
+- [AA](005.md#group-133) · 1–3 of 3
+- [AA Battery](005.md#group-134) · 1–1 of 1
+- [AAA](005.md#group-135) · 1–1 of 1
+- [AB MICRO USB](005.md#group-136) · 1–1 of 1
+- [ABM8G-12.288MHZ-4Y-T3](005.md#group-137) · 1–4 of 4
+- [AC-INPUT](005.md#group-138) · 1–1 of 1
+- [ACPL-217-500E](005.md#group-139) · 1–1 of 1
+- [ACS723](005.md#group-140) · 1–2 of 2
+- [ACS724LLCTR](005.md#group-141) · 1–1 of 1
+- [AD](005.md#group-142) · 1–2 of 2
+- [AD5330](005.md#group-143) · 1–1 of 1
+- [AD5693R_10PIN_RMZ](005.md#group-144) · 1–1 of 1
+- [AD7680](005.md#group-145) · 1–1 of 1
+- [AD8232](005.md#group-146) · 1–1 of 1
+- [AD9837](005.md#group-147) · 1–1 of 1
+- [ADAFRUIT_FEATHER](005.md#group-148) · 1–2 of 2
+- [ADAU1328](005.md#group-149) · 1–1 of 1
+- [ADC](005.md#group-150) · 1–1 of 1
+- [ADC_ADS122C04RTE](005.md#group-151) · 1–1 of 1
+- [ADC_ADS7830](005.md#group-152) · 1–1 of 1
+- [ADCH](005.md#group-153) · 1–1 of 1
+- [ADCL](005.md#group-154) · 1–1 of 1
+- [ADG728](005.md#group-155) · 1–1 of 1
+- [ADG729](005.md#group-156) · 1–1 of 1
+- [ADIN1110](005.md#group-157) · 1–1 of 1
+- [ADJ REG 1.5A](005.md#group-158) · 1–1 of 1
+- [ADM4210_1TSOT6](005.md#group-159) · 1–1 of 1
+- [ADMP401](005.md#group-160) · 1–2 of 2
+- [ADP122](005.md#group-161) · 1–1 of 1
+- [ADP160](005.md#group-162) · 1–2 of 2
+- [ADP160-3.3](005.md#group-163) · 1–1 of 1
+- [ADS1015IDGST](005.md#group-164) · 1–4 of 4
+- [ADS1115IDGST](005.md#group-165) · 1–1 of 1
+- [ADS7128](005.md#group-166) · 1–1 of 1
+- [ADS7846](005.md#group-167) · 1–2 of 2
+- [ADT7410](005.md#group-168) · 1–5 of 5
+- [ADuM4160](005.md#group-169) · 1–1 of 1
+- [ADuM5000](005.md#group-170) · 1–1 of 1
+- [ADXL313](005.md#group-171) · 1–1 of 1
+- [ADXL335-PATRICK&quot;&quot;](005.md#group-172) · 1–1 of 1
+- [ADXL337](005.md#group-173) · 1–1 of 1
+- [ADXL33X](005.md#group-174) · 1–2 of 2
+- [ADXL362](005.md#group-175) · 1–1 of 1
+- [ADXL377](005.md#group-176) · 1–2 of 2
+- [Ag9905M](005.md#group-177) · 1–1 of 1
+- [AHT20](005.md#group-178) · 1–2 of 2
+- [AHT20-F](005.md#group-179) · 1–1 of 1
+- [AK4618VQ](005.md#group-180) · 1–1 of 1
+- [AK4618VQSFE-PACKAGE](005.md#group-181) · 1–1 of 1
+- [AK9753](005.md#group-182) · 1–1 of 1
+- [ALARM](005.md#group-183) · 1–1 of 1
+- [ALLIGATORCLIP_MICRO](005.md#group-184) · 1–3 of 3
+- [ALPHABET](005.md#group-185) · 1–1 of 1
+- [Alphanumeric Display](005.md#group-186) · 1–1 of 1
+- [ALS-PT21](005.md#group-187) · 1–8 of 8
+- [ALS-PT26-21C](005.md#group-188) · 1–1 of 1
+- [AMBIQ-APOLLO3KBR](005.md#group-189) · 1–1 of 1
+- [AMG8833](005.md#group-190) · 1–3 of 3
+- [AMP FCI 10103594-0001LF](005.md#group-191) · 1–7 of 7
+- [AMP_HT8693](005.md#group-192) · 1–1 of 1
+- [AMS1117-5.0](005.md#group-193) · 1–1 of 1
+- [AN0_GP26](005.md#group-194) · 1–1 of 1
+- [AN1_GP27](005.md#group-195) · 1–1 of 1
+- [ANALOG](005.md#group-196) · 1–1 of 1
+- [ANT_2450AT18B100](005.md#group-197) · 1–1 of 1
+- [ANTENNA-GROUNDEDEDGE_SMA](005.md#group-198) · 1–1 of 1
+- [ANTENNA-GROUNDEDEDGE_SMA_SMD](005.md#group-199) · 1–1 of 1
+- [ANTENNA-SMA-GROUNDEDEDGE_RPSMA](005.md#group-200) · 1–2 of 2
+- [ANTENNA-SMA-GROUNDEDEDGE_SMA](005.md#group-201) · 1–8 of 8
+- [ANTENNA-SMA-GROUNDEDEDGE_SMA_SMD](005.md#group-202) · 1–2 of 2
+- [ANTENNA22500AT44M0400](005.md#group-203) · 1–2 of 2
+- [ANTENNA2SMD5](005.md#group-204) · 1–3 of 3
+- [AO3400](005.md#group-205) · 1–1 of 1
+- [AO3400A](005.md#group-206) · 1–1 of 1
+- [AO3401](006.md#group-1) · 1–5 of 5
+- [AO3401 (generic)](006.md#group-2) · 1–1 of 1
+- [AO3401A](006.md#group-3) · 1–2 of 2
+- [AO3406](006.md#group-4) · 1–5 of 5
+- [AOD514](006.md#group-5) · 1–1 of 1
+- [AON3414](006.md#group-6) · 1–1 of 1
+- [AON7401](006.md#group-7) · 1–9 of 9
+- [AONR21307](006.md#group-8) · 1–3 of 3
+- [AP102-2020](006.md#group-9) · 1–9 of 9
+- [AP2112](006.md#group-10) · 1–5 of 5
+- [ap2112](006.md#group-11) · 1–1 of 1
+- [AP2112-3.3](006.md#group-12) · 1–5 of 5
+- [AP2112-3.3K](006.md#group-13) · 1–7 of 7
+- [AP2112-3.3V](006.md#group-14) · 1–2 of 2
+- [AP2112/RT9080-3.3](006.md#group-15) · 1–3 of 3
+- [AP2112K](006.md#group-16) · 1–2 of 2
+- [AP2112K-3.3TRG-1](006.md#group-17) · 1–2 of 2
+- [AP2112K-3.3V](006.md#group-18) · 1–13 of 13
+- [AP2127K-1.8](006.md#group-19) · 1–3 of 3
+- [AP2151](006.md#group-20) · 1–1 of 1
+- [AP2202-ADJ](006.md#group-21) · 1–1 of 1
+- [AP2204R-3.3](006.md#group-22) · 1–1 of 1
+- [AP3602/RT9361](006.md#group-23) · 1–4 of 4
+- [AP62301Z6-7](006.md#group-24) · 1–1 of 1
+- [AP63357](006.md#group-25) · 1–4 of 4
+- [AP63357DV-7](006.md#group-26) · 1–2 of 2
+- [AP6404](006.md#group-27) · 1–1 of 1
+- [AP7311-1.8](006.md#group-28) · 1–1 of 1
+- [AP7311-33](006.md#group-29) · 1–1 of 1
+- [AP7312-1833](006.md#group-30) · 1–2 of 2
+- [AP7312-1833W6-7](006.md#group-31) · 1–4 of 4
+- [AP7312-3.3/1.8](006.md#group-32) · 1–4 of 4
+- [AP7347DQ-33W5-7K-3.3V](006.md#group-33) · 1–2 of 2
+- [AP7361C-33](006.md#group-34) · 1–7 of 7
+- [AP7361C-33FGEUDFN-8](006.md#group-35) · 1–4 of 4
+- [AP7366-33W5-7](006.md#group-36) · 1–1 of 1
+- [APA102](006.md#group-37) · 1–5 of 5
+- [APA102-2020](006.md#group-38) · 1–5 of 5
+- [APA102-5050](006.md#group-39) · 1–2 of 2
+- [APA102C](006.md#group-40) · 1–1 of 1
+- [APA2112-3.3](006.md#group-41) · 1–1 of 1
+- [APDS-9301](006.md#group-42) · 1–2 of 2
+- [APDS9999](006.md#group-43) · 1–1 of 1
+- [APK2112-3.3V](006.md#group-44) · 1–1 of 1
+- [APS6404L-3SQR-ZR](006.md#group-45) · 1–3 of 3
+- [APX803](006.md#group-46) · 1–17 of 17
+- [APX803-SAG](006.md#group-47) · 1–17 of 17
+- [APX803S-29SA](006.md#group-48) · 1–1 of 1
+- [APX80X_SA](006.md#group-49) · 1–2 of 2
+- [ARDUINO](006.md#group-50) · 1–3 of 3
+- [ARDUINO UNO](006.md#group-51) · 1–1 of 1
+- [ARDUINO-BPLACE](006.md#group-52) · 1–1 of 1
+- [ARDUINO-NOHOLE](006.md#group-53) · 1–3 of 3
+- [ARDUINO_MINI](006.md#group-54) · 1–1 of 1
+- [Arduino_Nano_v3.x](006.md#group-55) · 1–1 of 1
+- [ARDUINO_R3_ICSP](006.md#group-56) · 1–8 of 8
+- [ARDUINO_R3_ICSP_NODIM](006.md#group-57) · 1–9 of 9
+- [ARDUINO_R3_ICSPSMT](006.md#group-58) · 1–3 of 3
+- [ARDUINO_R3_NOISPLOCKING](006.md#group-59) · 1–1 of 1
+- [ARDUINO_R3_SHIELD](006.md#group-60) · 1–10 of 10
+- [ARDUINO_R3_SHIELDNOLABELS](006.md#group-61) · 1–3 of 3
+- [ARDUINO_R3_SHIELDR3_PROTO_SHIELD](006.md#group-62) · 1–1 of 1
+- [ARDUINO_R3_SHIELDUNO_R3_SHIELD_HOLES](006.md#group-63) · 1–1 of 1
+- [ARDUINO_R3NO_HOLES](006.md#group-64) · 1–1 of 1
+- [ARDUINO_SHIELD](006.md#group-65) · 1–10 of 10
+- [ARDUINO_SHIELDLABEL](006.md#group-66) · 1–3 of 3
+- [ARDUINO_SHIELDNOLABELS](006.md#group-67) · 1–1 of 1
+- [Arduino_UNO_Connects](006.md#group-68) · 1–1 of 1
+- [ARDUINO_UNO_R3](006.md#group-69) · 1–1 of 1
+- [ARDUINO_UNO_R3_SHIELD](006.md#group-70) · 1–1 of 1
+- [Arduino_Uno_R3_Shield](006.md#group-71) · 1–1 of 1
+- [ARDUINO_UNO_R3_SHIELDNOLABELS](006.md#group-72) · 1–3 of 3
+- [ARDUINO_UNO_R3_SHIELDUNO_R3_SHIELD_NOLABELS_LOCK](006.md#group-73) · 1–3 of 3
+- [ARDUINO_UNO_R3LOCK_HOLES](006.md#group-74) · 1–1 of 1
+- [ARDUINO_UNO_SHIELD](006.md#group-75) · 1–1 of 1
+- [ARDUINODUEMILANOVE-NOHOLES](006.md#group-76) · 1–1 of 1
+- [ARDUINOR3-BPLACE](006.md#group-77) · 1–1 of 1
+- [ARDUINOR3-DIMENSION](006.md#group-78) · 1–2 of 2
+- [ARDUINOR3-NOIOREF-NOTEXT](006.md#group-79) · 1–2 of 2
+- [ARDUINOR3-NOSILK](006.md#group-80) · 1–1 of 1
+- [ARDUINOUNO](006.md#group-81) · 1–1 of 1
+- [ARTEMIS_MODULE](006.md#group-82) · 1–1 of 1
+- [ARTEMIS_MODULESMD](006.md#group-83) · 1–11 of 11
+- [AS179-92LF](006.md#group-84) · 1–1 of 1
+- [AS3935](006.md#group-85) · 1–2 of 2
+- [AS5600](006.md#group-86) · 1–1 of 1
+- [AS6212](006.md#group-87) · 1–1 of 1
+- [AS7262-BLGT](006.md#group-88) · 1–1 of 1
+- [AS72651](006.md#group-89) · 1–1 of 1
+- [AS72652](006.md#group-90) · 1–1 of 1
+- [AS72653](006.md#group-91) · 1–1 of 1
+- [AS7331-AQFT](006.md#group-92) · 1–1 of 1
+- [AS7341](006.md#group-93) · 1–1 of 1
+- [AS7343](006.md#group-94) · 1–2 of 2
+- [ASMB-MTB0-0A3A2](006.md#group-95) · 1–1 of 1
+- [AT25SF041-SOIC8](006.md#group-96) · 1–5 of 5
+- [AT25SF041-SSHD-B](006.md#group-97) · 1–1 of 1
+- [AT42QT1010](006.md#group-98) · 1–1 of 1
+- [AT42QT1010 - UDFN](006.md#group-99) · 1–2 of 2
+- [AT42QT1012](006.md#group-100) · 1–1 of 1
+- [AT42QT1070-SSU](006.md#group-101) · 1–1 of 1
+- [AT90USB162](006.md#group-102) · 1–1 of 1
+- [AT97SC3204T](006.md#group-103) · 1–2 of 2
+- [ATAES132](006.md#group-104) · 1–2 of 2
+- [ATECC108](006.md#group-105) · 1–5 of 5
+- [ATECC508A](006.md#group-106) · 1–1 of 1
+- [ATECC608](006.md#group-107) · 1–1 of 1
+- [ATECC608A](006.md#group-108) · 1–2 of 2
+- [ATECC608A-MAHDA](006.md#group-109) · 1–1 of 1
+- [ATECCx08](006.md#group-110) · 1–1 of 1
+- [ATECCX08](006.md#group-111) · 1–3 of 3
+- [ATMEGA128RFA1](006.md#group-112) · 1–1 of 1
+- [ATMEGA168](006.md#group-113) · 1–3 of 3
+- [ATMEGA168-20P](006.md#group-114) · 1–1 of 1
+- [ATMEGA168P](006.md#group-115) · 1–2 of 2
+- [ATMEGA168PROUND](006.md#group-116) · 1–1 of 1
+- [ATMEGA168V](006.md#group-117) · 1–1 of 1
+- [ATMEGA2560AU](006.md#group-118) · 1–2 of 2
+- [ATMEGA328](006.md#group-119) · 1–17 of 17
+- [ATmega328](006.md#group-120) · 1–1 of 1
+- [ATmega328-DIP-Prgrammed](006.md#group-121) · 1–1 of 1
+- [ATMEGA328P](006.md#group-122) · 1–11 of 11
+- [ATmega328P](006.md#group-123) · 1–2 of 2
+- [ATMEGA328P-AU](006.md#group-124) · 1–4 of 4
+- [ATMEGA328P_PDIP](006.md#group-125) · 1–1 of 1
+- [ATMEGA328P_PDIP_EZ](006.md#group-126) · 1–2 of 2
+- [ATMEGA328P_TQFP](006.md#group-127) · 1–10 of 10
+- [ATMEGA32U4](006.md#group-128) · 1–3 of 3
+- [ATmega32U4](006.md#group-129) · 1–1 of 1
+- [ATMEGA32U4-AU](006.md#group-130) · 1–4 of 4
+- [ATMEGA32U4-MU](006.md#group-131) · 1–1 of 1
+- [ATMEGA32U41:1-LESS_PASTE](006.md#group-132) · 1–3 of 3
+- [ATMEGA32U4TQFP](006.md#group-133) · 1–1 of 1
+- [ATMEGA32U4TQFP-44](006.md#group-134) · 1–1 of 1
+- [ATMEGA48-10PI](006.md#group-135) · 1–1 of 1
+- [ATmega8/88/168/168P/328P](006.md#group-136) · 1–1 of 1
+- [ATSAMD09D14A-MU](006.md#group-137) · 1–7 of 7
+- [ATSAMD10D14A](006.md#group-138) · 1–1 of 1
+- [ATSAMD21E](006.md#group-139) · 1–15 of 15
+- [ATSAMD21E18A-U](006.md#group-140) · 1–1 of 1
+- [ATSAMD21G](006.md#group-141) · 1–2 of 2
+- [ATSAMD21G-A](006.md#group-142) · 1–10 of 10
+- [ATSAMD21G18A-MU](006.md#group-143) · 1–1 of 1
+- [ATSAMD21G18MU](006.md#group-144) · 1–1 of 1
+- [ATSAMD21G_QFN](006.md#group-145) · 1–3 of 3
+- [ATSAMD51G_TQFN48](006.md#group-146) · 1–3 of 3
+- [ATSAMD51J](006.md#group-147) · 1–3 of 3
+- [ATSAMD51J19](006.md#group-148) · 1–5 of 5
+- [ATSAMD51J20](006.md#group-149) · 1–3 of 3
+- [ATSAMD51J20A-A](006.md#group-150) · 1–2 of 2
+- [ATSAMS70N20A-AN](006.md#group-151) · 1–1 of 1
+- [ATSAMS70NXXA-AN](007.md#group-1) · 1–2 of 2
+- [ATSHA204](007.md#group-2) · 1–1 of 1
+- [ATSHA204-TSU](007.md#group-3) · 1–2 of 2
+- [ATSHA204_SOIC8](007.md#group-4) · 1–1 of 1
+- [ATTINY10-MAHR](007.md#group-5) · 1–1 of 1
+- [ATTINY13DIP](007.md#group-6) · 1–1 of 1
+- [ATTINY1616_QFN](007.md#group-7) · 1–1 of 1
+- [ATTINY2313-20S](007.md#group-8) · 1–1 of 1
+- [ATTINY25-20P](007.md#group-9) · 1–1 of 1
+- [ATTINY45](007.md#group-10) · 1–1 of 1
+- [ATTINY84](007.md#group-11) · 1–5 of 5
+- [ATTINY84-ARDUINO](007.md#group-12) · 1–9 of 9
+- [ATTINY841-ARDUINO_QFN20M1](007.md#group-13) · 1–1 of 1
+- [ATTINY84A](007.md#group-14) · 1–1 of 1
+- [ATTINY85](007.md#group-15) · 1–5 of 5
+- [ATTINY85-20S](007.md#group-16) · 1–3 of 3
+- [ATtiny85-MU](007.md#group-17) · 1–1 of 1
+- [ATTINY85V-10P](007.md#group-18) · 1–1 of 1
+- [ATTINY85V-10S](007.md#group-19) · 1–1 of 1
+- [ATTINY8X6_QFN](007.md#group-20) · 1–5 of 5
+- [ATTINY8X7-MU](007.md#group-21) · 1–4 of 4
+- [ATWINC1500-MR210PB](007.md#group-22) · 1–1 of 1
+- [ATWINC1500_MR210PA](007.md#group-23) · 1–1 of 1
+- [ATWINC1500_MR210PB](007.md#group-24) · 1–2 of 2
+- [ATX24RH](007.md#group-25) · 1–2 of 2
+- [AUDIO I/O](007.md#group-26) · 1–3 of 3
+- [Audio Jack](007.md#group-27) · 1–2 of 2
+- [AUDIO-JACK](007.md#group-28) · 1–2 of 2
+- [AUDIO-JACK2KIT](007.md#group-29) · 1–1 of 1
+- [AUDIO-JACK2SMD](007.md#group-30) · 1–3 of 3
+- [AUDIO-JACK3](007.md#group-31) · 1–1 of 1
+- [AUDIO-JACK4-.25-HORIZ-TRS](007.md#group-32) · 1–1 of 1
+- [AUDIO_DUAL_RCA](007.md#group-33) · 1–1 of 1
+- [AUDIO_JACK_3.5MM_SMD](007.md#group-34) · 1–2 of 2
+- [AudioJack2_Ground_Switch](007.md#group-35) · 1–1 of 1
+- [AVR 3X2 TARGET](007.md#group-36) · 1–1 of 1
+- [AVR ISP](007.md#group-37) · 1–2 of 2
+- [AVR Prog.](007.md#group-38) · 1–1 of 1
+- [AVR-ISP-6](007.md#group-39) · 1–1 of 1
+- [AVR-MEGA-PZIF_SOCKET](007.md#group-40) · 1–1 of 1
+- [AVR-MEGA8-AI](007.md#group-41) · 1–2 of 2
+- [AVR-MEGA8-P](007.md#group-42) · 1–1 of 1
+- [AVR-MEGA8-P-KEYED-14](007.md#group-43) · 1–2 of 2
+- [AVR_PRG](007.md#group-44) · 1–1 of 1
+- [AVR_SPI](007.md#group-45) · 1–2 of 2
+- [AVR_SPI_PRG](007.md#group-46) · 1–1 of 1
+- [AVR_SPI_PRG_6NS](007.md#group-47) · 1–4 of 4
+- [AVR_SPI_PRG_6PTH](007.md#group-48) · 1–23 of 23
+- [AVR_SPI_PROG](007.md#group-49) · 1–2 of 2
+- [AVR_SPI_PROG2SHROUDED_SMD](007.md#group-50) · 1–1 of 1
+- [AVRISP-6](007.md#group-51) · 1–2 of 2
+- [AVRISP-BOX](007.md#group-52) · 1–1 of 1
+- [AW-CU488](007.md#group-53) · 1–1 of 1
+- [AXGD10402KR](007.md#group-54) · 1–1 of 1
+- [AXP803](007.md#group-55) · 1–9 of 9
+- [B](007.md#group-56) · 1–2 of 2
+- [B10601S](007.md#group-57) · 1–1 of 1
+- [B340A-13-F](007.md#group-58) · 1–1 of 1
+- [B3DQ3BRG](007.md#group-59) · 1–1 of 1
+- [B4013AM422-42](007.md#group-60) · 1–1 of 1
+- [BA340A](007.md#group-61) · 1–2 of 2
+- [Barrel_Jack_PTH_Slot](007.md#group-62) · 1–1 of 1
+- [Barrel_Jack_SMD](007.md#group-63) · 1–3 of 3
+- [Barrel_Jack_Switch](007.md#group-64) · 1–1 of 1
+- [BAS16](007.md#group-65) · 1–3 of 3
+- [BAS3010](007.md#group-66) · 1–1 of 1
+- [BAS70-05](007.md#group-67) · 1–4 of 4
+- [BAT20JFILM](007.md#group-68) · 1–1 of 1
+- [BAT54T1G](007.md#group-69) · 1–3 of 3
+- [BATT](007.md#group-70) · 1–1 of 1
+- [BATT_IN_JST](007.md#group-71) · 1–2 of 2
+- [BATTCON_245MM_PTH](007.md#group-72) · 1–1 of 1
+- [Battery](007.md#group-73) · 1–3 of 3
+- [BATTERYHOLDER_2XAAA](007.md#group-74) · 1–1 of 1
+- [BAV99](007.md#group-75) · 1–3 of 3
+- [BC127](007.md#group-76) · 1–1 of 1
+- [BC547](007.md#group-77) · 1–1 of 1
+- [BC817-25W](007.md#group-78) · 1–1 of 1
+- [BC847B](007.md#group-79) · 1–1 of 1
+- [BCM857BS-7-F](007.md#group-80) · 1–1 of 1
+- [BEAGLE_BONE_BLACK_CAPE](007.md#group-81) · 1–2 of 2
+- [BEAGLEBONE_OUTLINE](007.md#group-82) · 1–1 of 1
+- [BH1750](007.md#group-83) · 1–1 of 1
+- [BINDING_POST](007.md#group-84) · 1–1 of 1
+- [BL-M07C881UR](007.md#group-85) · 1–2 of 2
+- [BL-M15881B](007.md#group-86) · 1–1 of 1
+- [BL-Q120X-41](007.md#group-87) · 1–1 of 1
+- [BLM18PG221SH1D](007.md#group-88) · 1–2 of 2
+- [Blue](007.md#group-89) · 1–1 of 1
+- [BlueFruit](007.md#group-90) · 1–3 of 3
+- [BLUETOOTH-RN-52](007.md#group-91) · 1–1 of 1
+- [BLUETOOTH-RN41](007.md#group-92) · 1–3 of 3
+- [BLUETOOTH-RN41&quot;](007.md#group-93) · 1–1 of 1
+- [BM04B-SRSS-TB](007.md#group-94) · 1–1 of 1
+- [BMA456](007.md#group-95) · 1–1 of 1
+- [BME280](007.md#group-96) · 1–2 of 2
+- [BME680](007.md#group-97) · 1–5 of 5
+- [BME680 Air Quality Sensor](007.md#group-98) · 1–1 of 1
+- [BME688LGA](007.md#group-99) · 1–1 of 1
+- [BMI330](007.md#group-100) · 1–1 of 1
+- [BMP085](007.md#group-101) · 1–2 of 2
+- [BMP180](007.md#group-102) · 1–3 of 3
+- [BMP183](007.md#group-103) · 1–1 of 1
+- [BMP280](007.md#group-104) · 1–2 of 2
+- [BMP580](007.md#group-105) · 1–1 of 1
+- [BMP581](007.md#group-106) · 1–1 of 1
+- [BMP585](007.md#group-107) · 1–1 of 1
+- [BNO055](007.md#group-108) · 1–2 of 2
+- [BNO080](007.md#group-109) · 1–2 of 2
+- [BNO086](007.md#group-110) · 1–1 of 1
+- [BOOT](007.md#group-111) · 1–19 of 19
+- [Boot](007.md#group-112) · 1–3 of 3
+- [BOOT0](007.md#group-113) · 1–1 of 1
+- [BOOTLOAD](007.md#group-114) · 1–1 of 1
+- [BP2G1+_POWER_SPLITTER](007.md#group-115) · 1–2 of 2
+- [BQ24074](007.md#group-116) · 1–1 of 1
+- [BQ24075](007.md#group-117) · 1–1 of 1
+- [BQ27441-G1](007.md#group-118) · 1–1 of 1
+- [BQ29707](007.md#group-119) · 1–1 of 1
+- [BREAKOUT-20X20](007.md#group-120) · 1–2 of 2
+- [BREAKOUTS_48-PINQFN](007.md#group-121) · 1–1 of 1
+- [BREAKOUTS_48-PINTQFP](007.md#group-122) · 1–1 of 1
+- [BRL3225T150K](007.md#group-123) · 1–1 of 1
+- [BRM-2A18VERT](007.md#group-124) · 1–1 of 1
+- [BRT](007.md#group-125) · 1–1 of 1
+- [BS138](007.md#group-126) · 1–1 of 1
+- [BSS123](007.md#group-127) · 1–1 of 1
+- [BSS138 Dual](007.md#group-128) · 1–1 of 1
+- [BSS138 DUAL](007.md#group-129) · 1–1 of 1
+- [BSS138, 200mA/50V](007.md#group-130) · 1–1 of 1
+- [BSS138BKS](007.md#group-131) · 1–1 of 1
+- [BSS138PS](007.md#group-132) · 1–7 of 7
+- [BTA](007.md#group-133) · 1–1 of 1
+- [BTD](007.md#group-134) · 1–1 of 1
+- [BTN-0](007.md#group-135) · 1–1 of 1
+- [BTN-N.C.](007.md#group-136) · 1–1 of 1
+- [BTN2](007.md#group-137) · 1–2 of 2
+- [BTN_BOOT](007.md#group-138) · 1–2 of 2
+- [BTN_RST](007.md#group-139) · 1–2 of 2
+- [Bus_RJ45_5-2337992-8](007.md#group-140) · 1–1 of 1
+- [Bus_RJ45_7499111121A](007.md#group-141) · 1–1 of 1
+- [BUSY](007.md#group-142) · 1–1 of 1
+- [BUTTON](007.md#group-143) · 1–1 of 1
+- [Button](007.md#group-144) · 1–1 of 1
+- [Button 1](007.md#group-145) · 1–1 of 1
+- [Button 2](007.md#group-146) · 1–1 of 1
+- [Button 3](007.md#group-147) · 1–1 of 1
+- [Button 4](007.md#group-148) · 1–1 of 1
+- [Button A](007.md#group-149) · 1–1 of 1
+- [Button B](007.md#group-150) · 1–1 of 1
+- [Button1](007.md#group-151) · 1–1 of 1
+- [Button2](007.md#group-152) · 1–1 of 1
+- [Button3](007.md#group-153) · 1–1 of 1
+- [BUTTONPAD-2X2SINGLEKIT](007.md#group-154) · 1–1 of 1
+- [BUZZER](007.md#group-155) · 1–6 of 6
+- [Buzzer](007.md#group-156) · 1–8 of 8
+- [BUZZER-SMD](007.md#group-157) · 1–4 of 4
+- [BUZZERPTH](007.md#group-158) · 1–1 of 1
+- [BUZZERSMD2](007.md#group-159) · 1–1 of 1
+- [C](007.md#group-160) · 1–2 of 2
+- [C in](007.md#group-161) · 1–1 of 1
+- [C out](007.md#group-162) · 1–1 of 1
+- [C13124](007.md#group-163) · 1–1 of 1
+- [C20917](007.md#group-164) · 1–1 of 1
+- [C2424](007.md#group-165) · 1–1 of 1
+- [C5392](007.md#group-166) · 1–1 of 1
+- [C_100n_0402](007.md#group-167) · 1–1 of 1
+- [C_100n_100V_0805](007.md#group-168) · 1–1 of 1
+- [C_100n_50V_X8L_0402](007.md#group-169) · 1–1 of 1
+- [C_10n_50V_X7R_0402](007.md#group-170) · 1–1 of 1
+- [C_10u_0805_35V](007.md#group-171) · 1–1 of 1
+- [C_10u_10V_0402](007.md#group-172) · 1–1 of 1
+- [C_10u_25V_0603](007.md#group-173) · 1–1 of 1
+- [C_18p_0402](007.md#group-174) · 1–1 of 1
+- [C_1u_25V_0402](007.md#group-175) · 1–2 of 2
+- [C_22u_100V_2220](007.md#group-176) · 1–1 of 1
+- [C_22u_25V_0805](007.md#group-177) · 1–1 of 1
+- [C_33n_0402](007.md#group-178) · 1–1 of 1
+- [C_390p_50V_0402](007.md#group-179) · 1–1 of 1
+- [C_47u_25V_1206](007.md#group-180) · 1–2 of 2
+- [C_4u7_1210_100V](007.md#group-181) · 1–1 of 1
+- [C_4u7_25V_0402](007.md#group-182) · 1–2 of 2
+- [C_Pol_150u_30V_Vishay-T59-EE](007.md#group-183) · 1–1 of 1
+- [CABLE](007.md#group-184) · 1–1 of 1
+- [CAM-M8Q](007.md#group-185) · 1–1 of 1
+- [CAMERA-HIMAX](007.md#group-186) · 1–1 of 1
+- [CAMERA-HIMAXBOTTOM-CONTACT](007.md#group-187) · 1–1 of 1
+- [CAMERA-HIMAXFACEUP](007.md#group-188) · 1–1 of 1
+- [CAMERA_OV2640](007.md#group-189) · 1–2 of 2
+- [CAMERA_OV2640_SLIM](007.md#group-190) · 1–1 of 1
+- [CAP1203](007.md#group-191) · 1–1 of 1
+- [CAS-120TA](007.md#group-192) · 1–1 of 1
+- [CAT24C51](007.md#group-193) · 1–1 of 1
+- [CC3000](007.md#group-194) · 1–2 of 2
+- [CC3000MOD](007.md#group-195) · 1–2 of 2
+- [CCS811](007.md#group-196) · 1–6 of 6
+- [CD](007.md#group-197) · 1–1 of 1
+- [CD-MMBL110S](007.md#group-198) · 1–1 of 1
+- [CD4013B](007.md#group-199) · 1–2 of 2
+- [CD4017](007.md#group-200) · 1–1 of 1
+- [CD74HC4067](007.md#group-201) · 1–1 of 1
+- [CdS](007.md#group-202) · 1–1 of 1
+- [CH32V203G6U6_](007.md#group-203) · 1–1 of 1
+- [CH334F](007.md#group-204) · 1–3 of 3
+- [CH340GSMD](007.md#group-205) · 1–1 of 1
+- [CH343P](007.md#group-206) · 1–3 of 3
+- [CH443K](007.md#group-207) · 1–1 of 1
+- [CH549G](007.md#group-208) · 1–1 of 1
+- [CH552PP](007.md#group-209) · 1–1 of 1
+- [CH9102F](007.md#group-210) · 1–2 of 2
+- [CH9328_SKINNY](007.md#group-211) · 1–1 of 1
+- [CHERRY-MX-LED](007.md#group-212) · 1–1 of 1
+- [CHIP](007.md#group-213) · 1–1 of 1
+- [CHQ0038L-56kHz](007.md#group-214) · 1–1 of 1
+- [CID:2608](007.md#group-215) · 1–1 of 1
+- [CJ2101](007.md#group-216) · 1–3 of 3
+- [CLK-N.C.](007.md#group-217) · 1–1 of 1
+- [CM1213](007.md#group-218) · 1–1 of 1
+- [CMA-4544PF](007.md#group-219) · 1–1 of 1
+- [CMA-4544PF-W](007.md#group-220) · 1–2 of 2
+- [CoinCell](007.md#group-221) · 1–1 of 1
+- [COM1](007.md#group-222) · 1–1 of 1
+- [COM2](007.md#group-223) · 1–1 of 1
+- [COMM](007.md#group-224) · 1–1 of 1
+- [COMPUTER_PERIPHERAL_POWERRA-VT](007.md#group-225) · 1–1 of 1
+- [CON-1909763-1](007.md#group-226) · 1–1 of 1
+- [CON-FTSH-105-XX-X-DV](007.md#group-227) · 1–1 of 1
+- [CON-HEADER-1X12-MALE-PIN](007.md#group-228) · 1–1 of 1
+- [CON-HEADER-1X16-MALE-PIN](007.md#group-229) · 1–1 of 1
+- [CON-SIM-104224-0820](007.md#group-230) · 1–1 of 1
+- [CON_GROVE](007.md#group-231) · 1–1 of 1
+- [CON_JST_PH_2PIN_MT_BATT](007.md#group-232) · 1–1 of 1
+- [CON_JST_PH_2PIN_MTPH2](007.md#group-233) · 1–4 of 4
+- [CON_JST_XH_2PIN-SM4](007.md#group-234) · 1–1 of 1
+- [CON_JST_XH_2PIN-VERT](007.md#group-235) · 1–1 of 1
+- [CON_MOLEX_2P](007.md#group-236) · 1–16 of 16
+- [CONN-09042](007.md#group-237) · 1–1 of 1
+- [CONN_01](007.md#group-238) · 1–1 of 1
+- [Conn_01x02](007.md#group-239) · 1–3 of 3
+- [CONN_01X02](007.md#group-240) · 1–2 of 2
+- [Conn_01x04](007.md#group-241) · 1–2 of 2
+- [Conn_01x04_Socket](007.md#group-242) · 1–1 of 1
+- [Conn_01x04_SolderPads](007.md#group-243) · 1–1 of 1
+- [CONN_01X05](007.md#group-244) · 1–1 of 1
+- [Conn_01x05](007.md#group-245) · 1–1 of 1
+- [Conn_01x06](007.md#group-246) · 1–4 of 4
+- [CONN_01X06](007.md#group-247) · 1–1 of 1
+- [Conn_01x06_FPC_1.0mm](007.md#group-248) · 1–1 of 1
+- [Conn_01x06_Pin](007.md#group-249) · 1–1 of 1
+- [Conn_01x06_SMD_Combined](008.md#group-1) · 1–1 of 1
+- [Conn_01x08](008.md#group-2) · 1–2 of 2
+- [Conn_01x08_SMD_Combined](008.md#group-3) · 1–1 of 1
+- [Conn_01x08_Socket](008.md#group-4) · 1–1 of 1
+- [Conn_01x09_Pin](008.md#group-5) · 1–1 of 1
+- [Conn_01x10](008.md#group-6) · 1–11 of 11
+- [Conn_01x10_SMD_Combined](008.md#group-7) · 1–1 of 1
+- [Conn_01x12](008.md#group-8) · 1–1 of 1
+- [Conn_01x12_FPC_0.5mm](008.md#group-9) · 1–2 of 2
+- [Conn_01x16](008.md#group-10) · 1–1 of 1
+- [Conn_01x22_FPC_0.5mm_HSTX_Vertical](008.md#group-11) · 1–1 of 1
+- [Conn_01x22_FPC_0.5mm_RA](008.md#group-12) · 1–2 of 2
+- [Conn_01x22_FPC_0.5mm_Vertical](008.md#group-13) · 1–2 of 2
+- [Conn_01x24_FPC](008.md#group-14) · 1–1 of 1
+- [CONN_025MM](008.md#group-15) · 1–1 of 1
+- [CONN_02X03](008.md#group-16) · 1–1 of 1
+- [Conn_02x03_1.27mm](008.md#group-17) · 1–1 of 1
+- [Conn_02x03_2.0mm_SMD](008.md#group-18) · 1–1 of 1
+- [CONN_02X04](008.md#group-19) · 1–1 of 1
+- [CONN_02X05](008.md#group-20) · 1–2 of 2
+- [Conn_02x06_Top_Bottom](008.md#group-21) · 1–1 of 1
+- [Conn_02x08_Odd_Even](008.md#group-22) · 1–2 of 2
+- [CONN_03X2SMT](008.md#group-23) · 1–1 of 1
+- [CONN_04](008.md#group-24) · 1–1 of 1
+- [CONN_041X04_NO_SILK](008.md#group-25) · 1–3 of 3
+- [Conn_PiicoDev_header_01x04_Male](008.md#group-26) · 1–1 of 1
+- [CONNECT4](008.md#group-27) · 1–1 of 1
+- [COPERNICUS](008.md#group-28) · 1–1 of 1
+- [CORTEX_DEBUG](008.md#group-29) · 1–11 of 11
+- [CORTEX_DEBUG_PTH](008.md#group-30) · 1–1 of 1
+- [CORTEX_DEBUGPTH](008.md#group-31) · 1–10 of 10
+- [CORTEX_JTAG](008.md#group-32) · 1–1 of 1
+- [CORTEX_JTAG_DEBUG](008.md#group-33) · 1–3 of 3
+- [CORTEX_JTAG_DEBUG_MINIMUM_PTH](008.md#group-34) · 1–4 of 4
+- [CORTEX_JTAG_DEBUG_PTH](008.md#group-35) · 1–4 of 4
+- [CORTEX_JTAG_DEBUG_PTH_NS](008.md#group-36) · 1–4 of 4
+- [COS4561](008.md#group-37) · 1–1 of 1
+- [CP](008.md#group-38) · 1–3 of 3
+- [CP2102](008.md#group-39) · 1–1 of 1
+- [CP2102N-24](008.md#group-40) · 1–3 of 3
+- [CP2102N-Axx-xQFN28](008.md#group-41) · 1–1 of 1
+- [CP2102N-QFN24](008.md#group-42) · 1–2 of 2
+- [CP2103](008.md#group-43) · 1–1 of 1
+- [CP2105](008.md#group-44) · 1–1 of 1
+- [CP210x](008.md#group-45) · 1–2 of 2
+- [CP210X](008.md#group-46) · 1–8 of 8
+- [CPX_CRICKIT](008.md#group-47) · 1–1 of 1
+- [CR1220](008.md#group-48) · 1–27 of 27
+- [cr1220](008.md#group-49) · 1–1 of 1
+- [CR1220_HOLDER](008.md#group-50) · 1–2 of 2
+- [CR2032](008.md#group-51) · 1–6 of 6
+- [CRYSTAL-16MHZSMD-5X3.2](008.md#group-52) · 1–1 of 1
+- [CRYSTAL-26MHZSMD-3.2X2.5](008.md#group-53) · 1–2 of 2
+- [CRYSTAL-48MHZ-SMD-2.0X1.6MM](008.md#group-54) · 1–1 of 1
+- [Crystal_GND24_Small](008.md#group-55) · 1–1 of 1
+- [CSD16301Q2](008.md#group-56) · 1–1 of 1
+- [CSTCE16M0V53-R0 16MHZ](008.md#group-57) · 1–4 of 4
+- [CSTCR 12MHz](008.md#group-58) · 1–1 of 1
+- [CSTNE8M00xx 8MHZ](008.md#group-59) · 1–1 of 1
+- [CUBE](008.md#group-60) · 1–1 of 1
+- [CUHS20S30](008.md#group-61) · 1–1 of 1
+- [CUS520](008.md#group-62) · 1–3 of 3
+- [CUS530](008.md#group-63) · 1–1 of 1
+- [CUSTOM](008.md#group-64) · 1–1 of 1
+- [CVS-1508](008.md#group-65) · 1–1 of 1
+- [CY7C65213](008.md#group-66) · 1–1 of 1
+- [CY8C29466](008.md#group-67) · 1–1 of 1
+- [CY8C29466-24SOIC](008.md#group-68) · 1–1 of 1
+- [CY8C4146LQI-S422](008.md#group-69) · 1–4 of 4
+- [CY8C4245LQI-483](008.md#group-70) · 1–5 of 5
+- [CY8C5868LTI-LP039](008.md#group-71) · 1–2 of 2
+- [CY8C5888AXI-LP096](008.md#group-72) · 1–1 of 1
+- [D](008.md#group-73) · 1–2 of 2
+- [D12](008.md#group-74) · 1–1 of 1
+- [D13](008.md#group-75) · 1–1 of 1
+- [D2523T_](008.md#group-76) · 1–1 of 1
+- [D_ESD5V3U2U-03F](008.md#group-77) · 1–4 of 4
+- [D_Schottky](008.md#group-78) · 1–1 of 1
+- [D_Small](008.md#group-79) · 1–1 of 1
+- [DA14531MOD](008.md#group-80) · 1–1 of 1
+- [DA16200MOD](008.md#group-81) · 1–3 of 3
+- [DAC7578PW](008.md#group-82) · 1–1 of 1
+- [DAPLINK_KL26Z128VFM4](008.md#group-83) · 1–1 of 1
+- [DB15](008.md#group-84) · 1–1 of 1
+- [DB19_Plug](008.md#group-85) · 1–1 of 1
+- [DB9](008.md#group-86) · 1–2 of 2
+- [DB9 Plug](008.md#group-87) · 1–1 of 1
+- [DC-DC_CONVERTER](008.md#group-88) · 1–1 of 1
+- [DC-OUTPUT](008.md#group-89) · 1–1 of 1
+- [DC_2_1MM](008.md#group-90) · 1–1 of 1
+- [DCIN](008.md#group-91) · 1–2 of 2
+- [DCMOTOR](008.md#group-92) · 1–1 of 1
+- [DE-15 Female](008.md#group-93) · 1–1 of 1
+- [DE-9](008.md#group-94) · 1–1 of 1
+- [DE9 Female](008.md#group-95) · 1–1 of 1
+- [DE9 Header](008.md#group-96) · 1–1 of 1
+- [DE9-F](008.md#group-97) · 1–1 of 1
+- [DF2S30FS_SOD](008.md#group-98) · 1–1 of 1
+- [DF30FC-24DS-0.4V](008.md#group-99) · 1–2 of 2
+- [DFE252012F-3R3M=P2](008.md#group-100) · 1–3 of 3
+- [DIN_5](008.md#group-101) · 1–1 of 1
+- [DIODE-SOD106](008.md#group-102) · 1–1 of 1
+- [DIODE-ZENER3.3V](008.md#group-103) · 1–1 of 1
+- [DIODE-ZENERSMB](008.md#group-104) · 1–1 of 1
+- [DIP-06](008.md#group-105) · 1–2 of 2
+- [DIP2](008.md#group-106) · 1–2 of 2
+- [DIPSW 4P 1.27mm](008.md#group-107) · 1–1 of 1
+- [DIPSWITCH_2PIN](008.md#group-108) · 1–1 of 1
+- [DIPSWITCH_6PIN](008.md#group-109) · 1–1 of 1
+- [DISP_LCD_0.9IN_160X80](008.md#group-110) · 1–2 of 2
+- [DISP_LCD_1.28IN_240X320_50PIN](008.md#group-111) · 1–3 of 3
+- [DISP_LCD_240X320_50PIN-2.4IN](008.md#group-112) · 1–4 of 4
+- [DISP_LCD_240X320_50PIN_2.8IN](008.md#group-113) · 1–2 of 2
+- [DISP_LCD_3.5IN_320X480CTP_50PIN](008.md#group-114) · 1–1 of 1
+- [DISP_LCD_6LED_240X320_50PIN](008.md#group-115) · 1–3 of 3
+- [DISP_LCD_FPC1441609](008.md#group-116) · 1–1 of 1
+- [DISP_LCD_GENERIC_SPI_1.14IN_13P](008.md#group-117) · 1–1 of 1
+- [DISP_LCD_GENERIC_SPI_1.14IN_240X135_WRAPUNDER](008.md#group-118) · 1–5 of 5
+- [DISP_LCD_GENERIC_SPI_1.28_240X240_ROUND](008.md#group-119) · 1–1 of 1
+- [DISP_LCD_GENERIC_SPI_1.47IN_172X320_12P_WRAPUNDER](008.md#group-120) · 1–1 of 1
+- [DISP_LCD_GENERIC_SPI_1.69_WRAPUNDER](008.md#group-121) · 1–1 of 1
+- [DISP_LCD_GENERIC_SPI_2.0IN_240X320](008.md#group-122) · 1–2 of 2
+- [DISP_LCD_GENERIC_SPI_NOLEDA_1.14_240X135_FPC](008.md#group-123) · 1–1 of 1
+- [DISP_LCD_GENERIC_SPITFT_VDDIO_1.54_240X240_HANDSOLDER](008.md#group-124) · 1–1 of 1
+- [DISP_LCD_JDT1800](008.md#group-125) · 1–2 of 2
+- [DISP_LCD_ST7735_1.44IN](008.md#group-126) · 1–2 of 2
+- [DISP_LCD_ST7789_1.3IN](008.md#group-127) · 1–5 of 5
+- [DISP_LCD_ST7789_1.9IN](008.md#group-128) · 1–1 of 1
+- [DISP_LCD_ST7789_1.9IN_SS](008.md#group-129) · 1–1 of 1
+- [DISP_TFT_1.54IN_240X240_22P](008.md#group-130) · 1–7 of 7
+- [DMG2305](008.md#group-131) · 1–4 of 4
+- [DMG2305UX](008.md#group-132) · 1–3 of 3
+- [DMG3405](008.md#group-133) · 1–4 of 4
+- [DMG3406](008.md#group-134) · 1–1 of 1
+- [DMG341](008.md#group-135) · 1–6 of 6
+- [DMG3415](008.md#group-136) · 1–5 of 5
+- [DMG3415U](008.md#group-137) · 1–14 of 14
+- [DMG3415U-7](008.md#group-138) · 1–7 of 7
+- [DMG3415U-7 ](008.md#group-139) · 1–2 of 2
+- [DMG34x5](008.md#group-140) · 1–1 of 1
+- [DMP21D0UT-7](008.md#group-141) · 1–1 of 1
+- [DMP3098L](008.md#group-142) · 1–4 of 4
+- [DMP3098L-7](008.md#group-143) · 1–6 of 6
+- [DNC](008.md#group-144) · 1–2 of 2
+- [DNC_10pF](008.md#group-145) · 1–2 of 2
+- [DNP-330](008.md#group-146) · 1–1 of 1
+- [DNS](008.md#group-147) · 1–2 of 2
+- [DP83825](008.md#group-148) · 1–1 of 1
+- [DPDT](008.md#group-149) · 1–4 of 4
+- [DPDT SLIDE](008.md#group-150) · 1–1 of 1
+- [DPDT Switch](008.md#group-151) · 1–1 of 1
+- [DPDT_Slide_SMD_7.2x3.5mm](008.md#group-152) · 1–1 of 1
+- [DPS3](008.md#group-153) · 1–1 of 1
+- [DPX202700DT-4162A1](008.md#group-154) · 1–1 of 1
+- [DRV2605L](008.md#group-155) · 1–1 of 1
+- [DRV2605LDGS](008.md#group-156) · 1–2 of 2
+- [DRV5053](008.md#group-157) · 1–1 of 1
+- [DRV8411A](008.md#group-158) · 1–1 of 1
+- [DRV8811](008.md#group-159) · 1–1 of 1
+- [DRV8830](008.md#group-160) · 1–1 of 1
+- [DRV8835](008.md#group-161) · 1–5 of 5
+- [DRV8871](008.md#group-162) · 1–1 of 1
+- [DS1077](008.md#group-163) · 1–1 of 1
+- [DS1337](008.md#group-164) · 1–1 of 1
+- [DS1841](008.md#group-165) · 1–1 of 1
+- [DS2413](008.md#group-166) · 1–1 of 1
+- [DS2482-800](008.md#group-167) · 1–1 of 1
+- [DS248XR](008.md#group-168) · 1–1 of 1
+- [DS3231M](008.md#group-169) · 1–2 of 2
+- [DS3234](008.md#group-170) · 1–1 of 1
+- [DS3502](008.md#group-171) · 1–1 of 1
+- [DS_TOUCH_CONNECTOR](008.md#group-172) · 1–1 of 1
+- [DSPIC33FJ256GP710_](008.md#group-173) · 1–1 of 1
+- [DT1042-04SO-7](008.md#group-174) · 1–4 of 4
+- [DTC143ZUAT106](008.md#group-175) · 1–4 of 4
+- [DUAL NPN](008.md#group-176) · 1–6 of 6
+- [DUAL-OPTO_HCPL-073LSOIC-8](008.md#group-177) · 1–4 of 4
+- [DUAL-OPTOISOLATOR_SOIC8](008.md#group-178) · 1–1 of 1
+- [DZ2J160M0L](008.md#group-179) · 1–1 of 1
+- [E19-915M30S](008.md#group-180) · 1–4 of 4
+- [E310-G000](008.md#group-181) · 1–1 of 1
+- [EAHC2835WD6](008.md#group-182) · 1–2 of 2
+- [EAHC2835WD6  ](008.md#group-183) · 1–1 of 1
+- [EC12PLRGBSDVBF-D](008.md#group-184) · 1–1 of 1
+- [ECS-3225MV](008.md#group-185) · 1–2 of 2
+- [ED10BGFBK](008.md#group-186) · 1–1 of 1
+- [EDGE-80PTH-RA](008.md#group-187) · 1–1 of 1
+- [EDISON_CONNECTOR_FULLMOUNTING_HOLES](008.md#group-188) · 1–15 of 15
+- [EDM_RDS](008.md#group-189) · 1–1 of 1
+- [EEPROM](008.md#group-190) · 1–10 of 10
+- [EEPROM-I2CEIAJ](008.md#group-191) · 1–2 of 2
+- [EEPROM-I2CSMD](008.md#group-192) · 1–3 of 3
+- [EFM32GG12B410F1024GL120](008.md#group-193) · 1–1 of 1
+- [EG11](008.md#group-194) · 1–1 of 1
+- [EG1213](008.md#group-195) · 1–1 of 1
+- [EG1218](008.md#group-196) · 1–3 of 3
+- [EG13](008.md#group-197) · 1–1 of 1
+- [EG1319](008.md#group-198) · 1–2 of 2
+- [EG1390](009.md#group-1) · 1–3 of 3
+- [EINK_24PIN_154IN](009.md#group-2) · 1–2 of 2
+- [EINK_24PIN_213IN](009.md#group-3) · 1–2 of 2
+- [EINK_24PIN_270IN_V2](009.md#group-4) · 1–1 of 1
+- [EINK_24PIN_290IN](009.md#group-5) · 1–3 of 3
+- [EINK_24PIN_CONNECTOR](009.md#group-6) · 1–4 of 4
+- [EINK_EPD0231](009.md#group-7) · 1–2 of 2
+- [EINK_EPD0231EINK_154IN_200X200](009.md#group-8) · 1–1 of 1
+- [EINK_EPD0231EINK_270IN](009.md#group-9) · 1–1 of 1
+- [EKMC4607112k](009.md#group-10) · 1–2 of 2
+- [ELECTRIC_IMP](009.md#group-11) · 1–2 of 2
+- [electronic_antenna_3216_surface_mount_ceramic_yageo_ant3216ll00r2400a](009.md#group-12) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_antenna_3216_surface_mount_ceramic_yageo_ant3216ll00r2400a)
+- [electronic_battery_coin_cell_6_8_mm_maxell_ml414h](009.md#group-13) · 1–26 of 26 · [OOMP part](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h)
+- [electronic_buzzer_surface_mount_hydz_hyg9605b](009.md#group-14) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_buzzer_surface_mount_hydz_hyg9605b)
+- [electronic_buzzer_surface_mount_mu_rata_mlt_8530](009.md#group-15) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_buzzer_surface_mount_mu_rata_mlt_8530)
+- [electronic_capacitor_0402_0_5_pico_farad](009.md#group-16) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0402_0_5_pico_farad)
+- [electronic_capacitor_0402_100_nano_farad](009.md#group-17) · 1–223 of 223 · [OOMP part](https://oom.lt/electronic_capacitor_0402_100_nano_farad)
+- [electronic_capacitor_0402_100_pico_farad](009.md#group-18) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_capacitor_0402_100_pico_farad)
+- [electronic_capacitor_0402_10_micro_farad](009.md#group-19) · 1–30 of 30 · [OOMP part](https://oom.lt/electronic_capacitor_0402_10_micro_farad)
+- [electronic_capacitor_0402_10_nano_farad](009.md#group-20) · 1–36 of 36 · [OOMP part](https://oom.lt/electronic_capacitor_0402_10_nano_farad)
+- [electronic_capacitor_0402_10_pico_farad](009.md#group-21) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_capacitor_0402_10_pico_farad)
+- [electronic_capacitor_0402_11_pico_farad](009.md#group-22) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0402_11_pico_farad)
+- [electronic_capacitor_0402_120_pico_farad](009.md#group-23) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0402_120_pico_farad)
+- [electronic_capacitor_0402_12_pico_farad](009.md#group-24) · 1–11 of 11 · [OOMP part](https://oom.lt/electronic_capacitor_0402_12_pico_farad)
+- [electronic_capacitor_0402_15_pico_farad](009.md#group-25) · 1–24 of 24 · [OOMP part](https://oom.lt/electronic_capacitor_0402_15_pico_farad)
+- [electronic_capacitor_0402_16_pico_farad](009.md#group-26) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_capacitor_0402_16_pico_farad)
+- [electronic_capacitor_0402_18_pico_farad](009.md#group-27) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_capacitor_0402_18_pico_farad)
+- [electronic_capacitor_0402_1_2_pico_farad](009.md#group-28) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_capacitor_0402_1_2_pico_farad)
+- [electronic_capacitor_0402_1_5_pico_farad](009.md#group-29) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_capacitor_0402_1_5_pico_farad)
+- [electronic_capacitor_0402_1_8_pico_farad](009.md#group-30) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0402_1_8_pico_farad)
+- [electronic_capacitor_0402_1_micro_farad](010.md#group-1) · 1–123 of 123 · [OOMP part](https://oom.lt/electronic_capacitor_0402_1_micro_farad)
+- [electronic_capacitor_0402_1_nano_farad](010.md#group-2) · 1–18 of 18 · [OOMP part](https://oom.lt/electronic_capacitor_0402_1_nano_farad)
 - [electronic_capacitor_0402_1_pico_farad](010.md#group-3) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_capacitor_0402_1_pico_farad)
 - [electronic_capacitor_0402_20_pico_farad](010.md#group-4) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0402_20_pico_farad)
-- [electronic_capacitor_0402_220_nano_farad](010.md#group-5) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_capacitor_0402_220_nano_farad)
-- [electronic_capacitor_0402_220_pico_farad](010.md#group-6) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0402_220_pico_farad)
-- [electronic_capacitor_0402_22_nano_farad](010.md#group-7) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_capacitor_0402_22_nano_farad)
+- [electronic_capacitor_0402_220_nano_farad](010.md#group-5) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_capacitor_0402_220_nano_farad)
+- [electronic_capacitor_0402_220_pico_farad](010.md#group-6) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_capacitor_0402_220_pico_farad)
+- [electronic_capacitor_0402_22_nano_farad](010.md#group-7) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_capacitor_0402_22_nano_farad)
 - [electronic_capacitor_0402_22_pico_farad](010.md#group-8) · 1–36 of 36 · [OOMP part](https://oom.lt/electronic_capacitor_0402_22_pico_farad)
 - [electronic_capacitor_0402_270_pico_farad](010.md#group-9) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0402_270_pico_farad)
 - [electronic_capacitor_0402_27_pico_farad](010.md#group-10) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_capacitor_0402_27_pico_farad)
-- [electronic_capacitor_0402_2_2_micro_farad](010.md#group-11) · 1–34 of 34 · [OOMP part](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad)
+- [electronic_capacitor_0402_2_2_micro_farad](010.md#group-11) · 1–42 of 42 · [OOMP part](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad)
 - [electronic_capacitor_0402_2_2_nano_farad](010.md#group-12) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_capacitor_0402_2_2_nano_farad)
 - [electronic_capacitor_0402_2_2_pico_farad](010.md#group-13) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0402_2_2_pico_farad)
 - [electronic_capacitor_0402_33_nano_farad](010.md#group-14) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_capacitor_0402_33_nano_farad)
 - [electronic_capacitor_0402_33_pico_farad](010.md#group-15) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_capacitor_0402_33_pico_farad)
-- [electronic_capacitor_0402_470_nano_farad](010.md#group-16) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_capacitor_0402_470_nano_farad)
-- [electronic_capacitor_0402_470_pico_farad](010.md#group-17) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_capacitor_0402_470_pico_farad)
-- [electronic_capacitor_0402_47_nano_farad](010.md#group-18) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_capacitor_0402_47_nano_farad)
-- [electronic_capacitor_0402_47_pico_farad](010.md#group-19) · 1–22 of 22 · [OOMP part](https://oom.lt/electronic_capacitor_0402_47_pico_farad)
-- [electronic_capacitor_0402_4_7_micro_farad](010.md#group-20) · 1–43 of 43 · [OOMP part](https://oom.lt/electronic_capacitor_0402_4_7_micro_farad)
-- [electronic_capacitor_0402_4_7_nano_farad](010.md#group-21) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0402_4_7_nano_farad)
-- [electronic_capacitor_0402_4_7_pico_farad](010.md#group-22) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_capacitor_0402_4_7_pico_farad)
-- [electronic_capacitor_0402_560_pico_farad](010.md#group-23) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0402_560_pico_farad)
-- [electronic_capacitor_0402_6_8_nano_farad](010.md#group-24) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0402_6_8_nano_farad)
-- [electronic_capacitor_0402_6_pico_farad](010.md#group-25) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0402_6_pico_farad)
-- [electronic_capacitor_0402_820_pico_farad](010.md#group-26) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0402_820_pico_farad)
-- [electronic_capacitor_0402_8_pico_farad](010.md#group-27) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0402_8_pico_farad)
-- [electronic_capacitor_0402_9_pico_farad](010.md#group-28) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0402_9_pico_farad)
-- [electronic_capacitor_0603_100_nano_farad](011.md#group-1) · 1–400 of 823 · [OOMP part](https://oom.lt/electronic_capacitor_0603_100_nano_farad)
-- [electronic_capacitor_0603_100_nano_farad](012.md#group-1) · 401–800 of 823 · [OOMP part](https://oom.lt/electronic_capacitor_0603_100_nano_farad)
-- [electronic_capacitor_0603_100_nano_farad](012.md#group-2) · 801–823 of 823 · [OOMP part](https://oom.lt/electronic_capacitor_0603_100_nano_farad)
+- [electronic_capacitor_0402_3_3_nano_farad](010.md#group-16) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0402_3_3_nano_farad)
+- [electronic_capacitor_0402_470_nano_farad](010.md#group-17) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_capacitor_0402_470_nano_farad)
+- [electronic_capacitor_0402_470_pico_farad](010.md#group-18) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_capacitor_0402_470_pico_farad)
+- [electronic_capacitor_0402_47_nano_farad](010.md#group-19) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_capacitor_0402_47_nano_farad)
+- [electronic_capacitor_0402_47_pico_farad](010.md#group-20) · 1–23 of 23 · [OOMP part](https://oom.lt/electronic_capacitor_0402_47_pico_farad)
+- [electronic_capacitor_0402_4_7_micro_farad](010.md#group-21) · 1–49 of 49 · [OOMP part](https://oom.lt/electronic_capacitor_0402_4_7_micro_farad)
+- [electronic_capacitor_0402_4_7_nano_farad](010.md#group-22) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0402_4_7_nano_farad)
+- [electronic_capacitor_0402_4_7_pico_farad](010.md#group-23) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_capacitor_0402_4_7_pico_farad)
+- [electronic_capacitor_0402_560_pico_farad](010.md#group-24) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0402_560_pico_farad)
+- [electronic_capacitor_0402_6_8_nano_farad](010.md#group-25) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0402_6_8_nano_farad)
+- [electronic_capacitor_0402_6_pico_farad](010.md#group-26) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0402_6_pico_farad)
+- [electronic_capacitor_0402_820_pico_farad](010.md#group-27) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0402_820_pico_farad)
+- [electronic_capacitor_0402_8_pico_farad](010.md#group-28) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0402_8_pico_farad)
+- [electronic_capacitor_0402_9_pico_farad](010.md#group-29) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0402_9_pico_farad)
+- [electronic_capacitor_0603_100_nano_farad](011.md#group-1) · 1–400 of 830 · [OOMP part](https://oom.lt/electronic_capacitor_0603_100_nano_farad)
+- [electronic_capacitor_0603_100_nano_farad](012.md#group-1) · 401–800 of 830 · [OOMP part](https://oom.lt/electronic_capacitor_0603_100_nano_farad)
+- [electronic_capacitor_0603_100_nano_farad](012.md#group-2) · 801–830 of 830 · [OOMP part](https://oom.lt/electronic_capacitor_0603_100_nano_farad)
 - [electronic_capacitor_0603_100_pico_farad](012.md#group-3) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_capacitor_0603_100_pico_farad)
-- [electronic_capacitor_0603_10_micro_farad](013.md#group-1) · 1–124 of 124 · [OOMP part](https://oom.lt/electronic_capacitor_0603_10_micro_farad)
+- [electronic_capacitor_0603_10_micro_farad](013.md#group-1) · 1–128 of 128 · [OOMP part](https://oom.lt/electronic_capacitor_0603_10_micro_farad)
 - [electronic_capacitor_0603_10_nano_farad](013.md#group-2) · 1–90 of 90 · [OOMP part](https://oom.lt/electronic_capacitor_0603_10_nano_farad)
 - [electronic_capacitor_0603_10_pico_farad](013.md#group-3) · 1–26 of 26 · [OOMP part](https://oom.lt/electronic_capacitor_0603_10_pico_farad)
 - [electronic_capacitor_0603_110_pico_farad](013.md#group-4) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0603_110_pico_farad)
@@ -1302,11 +1428,12 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_capacitor_0603_180_pico_farad](013.md#group-9) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0603_180_pico_farad)
 - [electronic_capacitor_0603_18_pico_farad](013.md#group-10) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_capacitor_0603_18_pico_farad)
 - [electronic_capacitor_0603_1_5_nano_farad](013.md#group-11) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0603_1_5_nano_farad)
-- [electronic_capacitor_0603_1_micro_farad](014.md#group-1) · 1–399 of 399 · [OOMP part](https://oom.lt/electronic_capacitor_0603_1_micro_farad)
-- [electronic_capacitor_0603_1_nano_farad](014.md#group-2) · 1–28 of 28 · [OOMP part](https://oom.lt/electronic_capacitor_0603_1_nano_farad)
+- [electronic_capacitor_0603_1_micro_farad](014.md#group-1) · 1–400 of 401 · [OOMP part](https://oom.lt/electronic_capacitor_0603_1_micro_farad)
+- [electronic_capacitor_0603_1_micro_farad](014.md#group-2) · 401–401 of 401 · [OOMP part](https://oom.lt/electronic_capacitor_0603_1_micro_farad)
+- [electronic_capacitor_0603_1_nano_farad](014.md#group-3) · 1–28 of 28 · [OOMP part](https://oom.lt/electronic_capacitor_0603_1_nano_farad)
 - [electronic_capacitor_0603_220_nano_farad](015.md#group-1) · 1–37 of 37 · [OOMP part](https://oom.lt/electronic_capacitor_0603_220_nano_farad)
 - [electronic_capacitor_0603_220_pico_farad](015.md#group-2) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_capacitor_0603_220_pico_farad)
-- [electronic_capacitor_0603_22_micro_farad](015.md#group-3) · 1–40 of 40 · [OOMP part](https://oom.lt/electronic_capacitor_0603_22_micro_farad)
+- [electronic_capacitor_0603_22_micro_farad](015.md#group-3) · 1–42 of 42 · [OOMP part](https://oom.lt/electronic_capacitor_0603_22_micro_farad)
 - [electronic_capacitor_0603_22_nano_farad](015.md#group-4) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_capacitor_0603_22_nano_farad)
 - [electronic_capacitor_0603_22_pico_farad](015.md#group-5) · 1–50 of 50 · [OOMP part](https://oom.lt/electronic_capacitor_0603_22_pico_farad)
 - [electronic_capacitor_0603_270_pico_farad](015.md#group-6) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0603_270_pico_farad)
@@ -1325,52 +1452,52 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_capacitor_0603_470_pico_farad](015.md#group-19) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_capacitor_0603_470_pico_farad)
 - [electronic_capacitor_0603_47_nano_farad](015.md#group-20) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_capacitor_0603_47_nano_farad)
 - [electronic_capacitor_0603_47_pico_farad](015.md#group-21) · 1–39 of 39 · [OOMP part](https://oom.lt/electronic_capacitor_0603_47_pico_farad)
-- [electronic_capacitor_0603_4_7_micro_farad](015.md#group-22) · 1–142 of 142 · [OOMP part](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad)
-- [electronic_capacitor_0603_4_7_nano_farad](015.md#group-23) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0603_4_7_nano_farad)
-- [electronic_capacitor_0603_4_7_pico_farad](016.md#group-1) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0603_4_7_pico_farad)
-- [electronic_capacitor_0603_560_pico_farad](016.md#group-2) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0603_560_pico_farad)
-- [electronic_capacitor_0603_56_pico_farad](016.md#group-3) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0603_56_pico_farad)
-- [electronic_capacitor_0603_5_6_nano_farad](016.md#group-4) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0603_5_6_nano_farad)
-- [electronic_capacitor_0603_5_6_pico_farad](016.md#group-5) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_capacitor_0603_5_6_pico_farad)
-- [electronic_capacitor_0603_680_nano_farad](016.md#group-6) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0603_680_nano_farad)
-- [electronic_capacitor_0603_680_pico_farad](016.md#group-7) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0603_680_pico_farad)
-- [electronic_capacitor_0603_68_pico_farad](016.md#group-8) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_capacitor_0603_68_pico_farad)
-- [electronic_capacitor_0603_6_8_nano_farad](016.md#group-9) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_capacitor_0603_6_8_nano_farad)
-- [electronic_capacitor_0603_8_2_pico_farad](016.md#group-10) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0603_8_2_pico_farad)
-- [electronic_capacitor_0805_100_nano_farad](016.md#group-11) · 1–153 of 153 · [OOMP part](https://oom.lt/electronic_capacitor_0805_100_nano_farad)
-- [electronic_capacitor_0805_100_pico_farad](016.md#group-12) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0805_100_pico_farad)
-- [electronic_capacitor_0805_10_micro_farad](017.md#group-1) · 1–400 of 695 · [OOMP part](https://oom.lt/electronic_capacitor_0805_10_micro_farad)
-- [electronic_capacitor_0805_10_micro_farad](018.md#group-1) · 401–695 of 695 · [OOMP part](https://oom.lt/electronic_capacitor_0805_10_micro_farad)
+- [electronic_capacitor_0603_4_7_micro_farad](016.md#group-1) · 1–144 of 144 · [OOMP part](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad)
+- [electronic_capacitor_0603_4_7_nano_farad](016.md#group-2) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0603_4_7_nano_farad)
+- [electronic_capacitor_0603_4_7_pico_farad](016.md#group-3) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0603_4_7_pico_farad)
+- [electronic_capacitor_0603_560_pico_farad](016.md#group-4) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0603_560_pico_farad)
+- [electronic_capacitor_0603_56_pico_farad](016.md#group-5) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0603_56_pico_farad)
+- [electronic_capacitor_0603_5_6_nano_farad](016.md#group-6) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0603_5_6_nano_farad)
+- [electronic_capacitor_0603_5_6_pico_farad](016.md#group-7) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_capacitor_0603_5_6_pico_farad)
+- [electronic_capacitor_0603_680_nano_farad](016.md#group-8) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0603_680_nano_farad)
+- [electronic_capacitor_0603_680_pico_farad](016.md#group-9) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0603_680_pico_farad)
+- [electronic_capacitor_0603_68_pico_farad](016.md#group-10) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_capacitor_0603_68_pico_farad)
+- [electronic_capacitor_0603_6_8_nano_farad](016.md#group-11) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_capacitor_0603_6_8_nano_farad)
+- [electronic_capacitor_0603_8_2_pico_farad](016.md#group-12) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0603_8_2_pico_farad)
+- [electronic_capacitor_0805_100_nano_farad](016.md#group-13) · 1–160 of 160 · [OOMP part](https://oom.lt/electronic_capacitor_0805_100_nano_farad)
+- [electronic_capacitor_0805_100_pico_farad](016.md#group-14) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0805_100_pico_farad)
+- [electronic_capacitor_0805_10_micro_farad](017.md#group-1) · 1–400 of 697 · [OOMP part](https://oom.lt/electronic_capacitor_0805_10_micro_farad)
+- [electronic_capacitor_0805_10_micro_farad](018.md#group-1) · 401–697 of 697 · [OOMP part](https://oom.lt/electronic_capacitor_0805_10_micro_farad)
 - [electronic_capacitor_0805_10_nano_farad](018.md#group-2) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_capacitor_0805_10_nano_farad)
 - [electronic_capacitor_0805_10_pico_farad](018.md#group-3) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_capacitor_0805_10_pico_farad)
 - [electronic_capacitor_0805_15_pico_farad](018.md#group-4) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_capacitor_0805_15_pico_farad)
 - [electronic_capacitor_0805_18_pico_farad](018.md#group-5) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_capacitor_0805_18_pico_farad)
-- [electronic_capacitor_0805_1_micro_farad](018.md#group-6) · 1–121 of 121 · [OOMP part](https://oom.lt/electronic_capacitor_0805_1_micro_farad)
+- [electronic_capacitor_0805_1_micro_farad](018.md#group-6) · 1–122 of 122 · [OOMP part](https://oom.lt/electronic_capacitor_0805_1_micro_farad)
 - [electronic_capacitor_0805_20_pico_farad](018.md#group-7) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0805_20_pico_farad)
 - [electronic_capacitor_0805_220_nano_farad](019.md#group-1) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_capacitor_0805_220_nano_farad)
 - [electronic_capacitor_0805_220_pico_farad](019.md#group-2) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_capacitor_0805_220_pico_farad)
-- [electronic_capacitor_0805_22_micro_farad](019.md#group-3) · 1–57 of 57 · [OOMP part](https://oom.lt/electronic_capacitor_0805_22_micro_farad)
+- [electronic_capacitor_0805_22_micro_farad](019.md#group-3) · 1–60 of 60 · [OOMP part](https://oom.lt/electronic_capacitor_0805_22_micro_farad)
 - [electronic_capacitor_0805_22_nano_farad](019.md#group-4) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_capacitor_0805_22_nano_farad)
 - [electronic_capacitor_0805_22_pico_farad](019.md#group-5) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_0805_22_pico_farad)
 - [electronic_capacitor_0805_2_2_micro_farad](019.md#group-6) · 1–33 of 33 · [OOMP part](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad)
 - [electronic_capacitor_0805_330_nano_farad](019.md#group-7) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0805_330_nano_farad)
 - [electronic_capacitor_0805_33_nano_farad](019.md#group-8) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0805_33_nano_farad)
-- [electronic_capacitor_0805_33_pico_farad](019.md#group-9) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_capacitor_0805_33_pico_farad)
-- [electronic_capacitor_0805_470_nano_farad](019.md#group-10) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_capacitor_0805_470_nano_farad)
+- [electronic_capacitor_0805_33_pico_farad](019.md#group-9) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_capacitor_0805_33_pico_farad)
+- [electronic_capacitor_0805_470_nano_farad](019.md#group-10) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_capacitor_0805_470_nano_farad)
 - [electronic_capacitor_0805_470_pico_farad](019.md#group-11) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0805_470_pico_farad)
 - [electronic_capacitor_0805_47_micro_farad](019.md#group-12) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_capacitor_0805_47_micro_farad)
 - [electronic_capacitor_0805_47_nano_farad](019.md#group-13) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0805_47_nano_farad)
-- [electronic_capacitor_0805_4_7_micro_farad](019.md#group-14) · 1–19 of 19 · [OOMP part](https://oom.lt/electronic_capacitor_0805_4_7_micro_farad)
+- [electronic_capacitor_0805_4_7_micro_farad](019.md#group-14) · 1–20 of 20 · [OOMP part](https://oom.lt/electronic_capacitor_0805_4_7_micro_farad)
 - [electronic_capacitor_0805_4_7_nano_farad](019.md#group-15) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_capacitor_0805_4_7_nano_farad)
 - [electronic_capacitor_0805_6_8_nano_farad](019.md#group-16) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_capacitor_0805_6_8_nano_farad)
-- [electronic_capacitor_1206_10_micro_farad](019.md#group-17) · 1–99 of 99 · [OOMP part](https://oom.lt/electronic_capacitor_1206_10_micro_farad)
+- [electronic_capacitor_1206_10_micro_farad](019.md#group-17) · 1–100 of 100 · [OOMP part](https://oom.lt/electronic_capacitor_1206_10_micro_farad)
 - [electronic_capacitor_1206_1_micro_farad](019.md#group-18) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_capacitor_1206_1_micro_farad)
-- [electronic_capacitor_1206_1_nano_farad](019.md#group-19) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_capacitor_1206_1_nano_farad)
+- [electronic_capacitor_1206_1_nano_farad](019.md#group-19) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_capacitor_1206_1_nano_farad)
 - [electronic_capacitor_1206_2_2_micro_farad](019.md#group-20) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_capacitor_1206_2_2_micro_farad)
-- [electronic_capacitor_1206_47_micro_farad](019.md#group-21) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_1206_47_micro_farad)
-- [electronic_capacitor_1206_4_7_micro_farad](019.md#group-22) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_capacitor_1206_4_7_micro_farad)
+- [electronic_capacitor_1206_47_micro_farad](019.md#group-21) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_capacitor_1206_47_micro_farad)
+- [electronic_capacitor_1206_4_7_micro_farad](019.md#group-22) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_capacitor_1206_4_7_micro_farad)
 - [electronic_capacitor_1210_100_micro_farad](019.md#group-23) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_capacitor_1210_100_micro_farad)
-- [electronic_capacitor_1210_10_micro_farad](019.md#group-24) · 1–18 of 18 · [OOMP part](https://oom.lt/electronic_capacitor_1210_10_micro_farad)
+- [electronic_capacitor_1210_10_micro_farad](019.md#group-24) · 1–19 of 19 · [OOMP part](https://oom.lt/electronic_capacitor_1210_10_micro_farad)
 - [electronic_capacitor_1210_68_micro_farad](019.md#group-25) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_capacitor_1210_68_micro_farad)
 - [electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj](019.md#group-26) · 1–68 of 68 · [OOMP part](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj)
 - [electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt](019.md#group-27) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt)
@@ -1381,7 +1508,7 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header](020.md#group-2) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header)
 - [electronic_connector_header_1_27_mm_pitch_surface_mount_10_pin_socket_header_female_5x2_1_27_mm_smd](020.md#group-3) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_connector_header_1_27_mm_pitch_surface_mount_10_pin_socket_header_female_5x2_1_27_mm_smd)
 - [electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_wurth_electronics_61030621121](020.md#group-4) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_surface_mount_dual_row_6_pin_wurth_electronics_61030621121)
-- [electronic_connector_header_2_54_mm_pitch_through_hole_10_pin](020.md#group-5) · 1–119 of 119 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin)
+- [electronic_connector_header_2_54_mm_pitch_through_hole_10_pin](020.md#group-5) · 1–125 of 125 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_11_pin](020.md#group-6) · 1–54 of 54 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_12_pin](020.md#group-7) · 1–120 of 120 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_13_pin](020.md#group-8) · 1–25 of 25 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_13_pin)
@@ -1392,21 +1519,21 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_connector_header_2_54_mm_pitch_through_hole_18_pin](021.md#group-3) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_18_pin)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_19_pin](021.md#group-4) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_19_pin)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_1_pin](021.md#group-5) · 1–222 of 222 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin)
-- [electronic_connector_header_2_54_mm_pitch_through_hole_20_pin](021.md#group-6) · 1–27 of 27 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_20_pin)
+- [electronic_connector_header_2_54_mm_pitch_through_hole_20_pin](021.md#group-6) · 1–28 of 28 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_20_pin)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_21_pin](021.md#group-7) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_21_pin)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_22_pin](021.md#group-8) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_22_pin)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_23_pin](021.md#group-9) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_23_pin)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_25_pin](021.md#group-10) · 1–19 of 19 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_25_pin)
-- [electronic_connector_header_2_54_mm_pitch_through_hole_2_pin](022.md#group-1) · 1–283 of 283 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin)
+- [electronic_connector_header_2_54_mm_pitch_through_hole_2_pin](022.md#group-1) · 1–284 of 284 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_30_pin](022.md#group-2) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_30_pin)
-- [electronic_connector_header_2_54_mm_pitch_through_hole_3_pin](023.md#group-1) · 1–214 of 214 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin)
+- [electronic_connector_header_2_54_mm_pitch_through_hole_3_pin](023.md#group-1) · 1–216 of 216 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_3_pin_socket_kinghelm_kh_2_54fh_1x3p_h8_5](023.md#group-2) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin_socket_kinghelm_kh_2_54fh_1x3p_h8_5)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_40_pin](023.md#group-3) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_40_pin)
-- [electronic_connector_header_2_54_mm_pitch_through_hole_4_pin](024.md#group-1) · 1–344 of 344 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin)
-- [electronic_connector_header_2_54_mm_pitch_through_hole_5_pin](025.md#group-1) · 1–184 of 184 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin)
-- [electronic_connector_header_2_54_mm_pitch_through_hole_6_pin](026.md#group-1) · 1–390 of 390 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin)
+- [electronic_connector_header_2_54_mm_pitch_through_hole_4_pin](024.md#group-1) · 1–346 of 346 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin)
+- [electronic_connector_header_2_54_mm_pitch_through_hole_5_pin](025.md#group-1) · 1–185 of 185 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin)
+- [electronic_connector_header_2_54_mm_pitch_through_hole_6_pin](026.md#group-1) · 1–393 of 393 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_7_pin](027.md#group-1) · 1–125 of 125 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin)
-- [electronic_connector_header_2_54_mm_pitch_through_hole_8_pin](027.md#group-2) · 1–188 of 188 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin)
+- [electronic_connector_header_2_54_mm_pitch_through_hole_8_pin](027.md#group-2) · 1–189 of 189 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_9_pin](027.md#group-3) · 1–66 of 66 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin](027.md#group-4) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin)
 - [electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_14_pin](027.md#group-5) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_14_pin)
@@ -1438,7 +1565,7 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd](029.md#group-15) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_crystal_2016_surface_mount_4_pin_26_mhz_20_pf_txc_nx3225gd)
 - [electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf](029.md#group-16) · 1–43 of 43 · [OOMP part](https://oom.lt/electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf)
 - [electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf](029.md#group-17) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf)
-- [electronic_crystal_3225_surface_mount_4_pin_16_mhz_20_pf](029.md#group-18) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_crystal_3225_surface_mount_4_pin_16_mhz_20_pf)
+- [electronic_crystal_3225_surface_mount_4_pin_16_mhz_20_pf](029.md#group-18) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_crystal_3225_surface_mount_4_pin_16_mhz_20_pf)
 - [electronic_crystal_3225_surface_mount_4_pin_3_579545_mhz_20_pf](029.md#group-19) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_crystal_3225_surface_mount_4_pin_3_579545_mhz_20_pf)
 - [electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf](029.md#group-20) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf)
 - [electronic_diode_esd_0402_littelfuse_pesd0402](029.md#group-21) · 1–31 of 31 · [OOMP part](https://oom.lt/electronic_diode_esd_0402_littelfuse_pesd0402)
@@ -1458,7 +1585,7 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_diode_schottky_sod_323_infineon_bat60a](030.md#group-1) · 1–43 of 43 · [OOMP part](https://oom.lt/electronic_diode_schottky_sod_323_infineon_bat60a)
 - [electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g](030.md#group-2) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g)
 - [electronic_diode_switching_sod_123_onsemi_1n4148w](030.md#group-3) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_diode_switching_sod_123_onsemi_1n4148w)
-- [electronic_diode_switching_sod_323_onsemi_1n4148ws](030.md#group-4) · 1–157 of 157 · [OOMP part](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws)
+- [electronic_diode_switching_sod_323_onsemi_1n4148ws](030.md#group-4) · 1–158 of 158 · [OOMP part](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws)
 - [electronic_diode_switching_sod_323_vishay_bas16ws_e3_08](030.md#group-5) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_diode_switching_sod_323_vishay_bas16ws_e3_08)
 - [electronic_diode_switching_sod_523f_onsemi_1n4148wt](030.md#group-6) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_diode_switching_sod_523f_onsemi_1n4148wt)
 - [electronic_diode_tvs_array_sot_143_littelfuse_sp0503bahtg](030.md#group-7) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_diode_tvs_array_sot_143_littelfuse_sp0503bahtg)
@@ -1470,14 +1597,14 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_diode_zener_sod_123_onsemi_mmsz5231bt1g](030.md#group-13) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_diode_zener_sod_123_onsemi_mmsz5231bt1g)
 - [electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201](030.md#group-14) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_display_tft_2_inch_240_x_320_pixel_ips_spi_12_pin_szhtc_qt200h1201)
 - [electronic_ferrite_bead_0603_220_ohm_2_2_amp_murata_blm18kg221sn1d](030.md#group-15) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ferrite_bead_0603_220_ohm_2_2_amp_murata_blm18kg221sn1d)
-- [electronic_ferrite_bead_0603_600_ohm_500_milliamp](030.md#group-16) · 1–36 of 36 · [OOMP part](https://oom.lt/electronic_ferrite_bead_0603_600_ohm_500_milliamp)
+- [electronic_ferrite_bead_0603_600_ohm_500_milliamp](030.md#group-16) · 1–39 of 39 · [OOMP part](https://oom.lt/electronic_ferrite_bead_0603_600_ohm_500_milliamp)
 - [electronic_ferrite_bead_0805_15_ohm_1_5_amp_tdk_mmz2012r150at000](030.md#group-17) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ferrite_bead_0805_15_ohm_1_5_amp_tdk_mmz2012r150at000)
 - [electronic_ferrite_bead_0805_220_ohm_2_amp_murata_blm21pg221sn1d](030.md#group-18) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ferrite_bead_0805_220_ohm_2_amp_murata_blm21pg221sn1d)
 - [electronic_fuse_0402_resettable](030.md#group-19) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_fuse_0402_resettable)
 - [electronic_fuse_0603_resettable_bourns_mf_fsmf](030.md#group-20) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_fuse_0603_resettable_bourns_mf_fsmf)
-- [electronic_fuse_0805_resettable](030.md#group-21) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_fuse_0805_resettable)
-- [electronic_fuse_1206_resettable](030.md#group-22) · 1–23 of 23 · [OOMP part](https://oom.lt/electronic_fuse_1206_resettable)
-- [electronic_fuse_1210_resettable](030.md#group-23) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_fuse_1210_resettable)
+- [electronic_fuse_0805_resettable](030.md#group-21) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_fuse_0805_resettable)
+- [electronic_fuse_1206_resettable](030.md#group-22) · 1–24 of 24 · [OOMP part](https://oom.lt/electronic_fuse_1206_resettable)
+- [electronic_fuse_1210_resettable](030.md#group-23) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_fuse_1210_resettable)
 - [electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t](030.md#group-24) · 1–11 of 11 · [OOMP part](https://oom.lt/electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t)
 - [electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr](030.md#group-25) · 1–11 of 11 · [OOMP part](https://oom.lt/electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr)
 - [electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt](030.md#group-26) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt)
@@ -1503,112 +1630,112 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_ic_converter_analog_to_digital_12_bit_vssop_10_texas_instruments_ads1015idgsr](030.md#group-46) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_converter_analog_to_digital_12_bit_vssop_10_texas_instruments_ads1015idgsr)
 - [electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_instruments_ads1219ipw](030.md#group-47) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_converter_analog_to_digital_converter_tssop_16_texas_instruments_ads1219ipw)
 - [electronic_ic_converter_analog_to_digital_converter_vssop_8_texas_instruments_adc101c021cimm_nopb](030.md#group-48) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_ic_converter_analog_to_digital_converter_vssop_8_texas_instruments_adc101c021cimm_nopb)
-- [electronic_ic_converter_load_cell_amplifier_sop_16_avia_semiconductor_hx711](030.md#group-49) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_ic_converter_load_cell_amplifier_sop_16_avia_semiconductor_hx711)
-- [electronic_ic_converter_thermocouple_to_digital_converter_tssop_14_maxim_max31856](030.md#group-50) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_converter_thermocouple_to_digital_converter_tssop_14_maxim_max31856)
-- [electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e](031.md#group-1) · 1–16 of 16 · [OOMP part](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e)
-- [electronic_ic_converter_usb_to_serial_converter_qfn_16_3_mm_x_3_mm_wch_ch343p](031.md#group-2) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_qfn_16_3_mm_x_3_mm_wch_ch343p)
-- [electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f](031.md#group-3) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f)
-- [electronic_ic_converter_usb_to_serial_converter_qfn_28_5_mm_x_5_mm_silicon_labs_cp2102n_a01_gqfn28r](031.md#group-4) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_qfn_28_5_mm_x_5_mm_silicon_labs_cp2102n_a01_gqfn28r)
-- [electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c](031.md#group-5) · 1–28 of 28 · [OOMP part](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c)
-- [electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g](031.md#group-6) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g)
-- [electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch343g](031.md#group-7) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch343g)
-- [electronic_ic_driver_boost_led_driver_sot_23_5_onsemi_fan5333bsx](031.md#group-8) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_ic_driver_boost_led_driver_sot_23_5_onsemi_fan5333bsx)
-- [electronic_ic_driver_boost_white_led_sc_70_5_texas_instruments_tps61169dckr](031.md#group-9) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_driver_boost_white_led_sc_70_5_texas_instruments_tps61169dckr)
-- [electronic_ic_driver_buck_led_tsot_25_diodes_incorporated_al8860wt_7](031.md#group-10) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_driver_buck_led_tsot_25_diodes_incorporated_al8860wt_7)
-- [electronic_ic_driver_dual_h_bridge_motor_htssop_16_texas_instruments_drv8833pwpr](031.md#group-11) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_driver_dual_h_bridge_motor_htssop_16_texas_instruments_drv8833pwpr)
-- [electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el](031.md#group-12) · 1–10 of 10 · [OOMP part](https://oom.lt/electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el)
-- [electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118](031.md#group-13) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118)
-- [electronic_ic_interface_bidirectional_i2c_level_translator_vssop_8_texas_instruments_pca9306dcur](031.md#group-14) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_ic_interface_bidirectional_i2c_level_translator_vssop_8_texas_instruments_pca9306dcur)
-- [electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d](031.md#group-15) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d)
-- [electronic_ic_interface_bidirectional_level_translator_4_bit_tssop_14_texas_instruments_txb0104pwr](031.md#group-16) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_tssop_14_texas_instruments_txb0104pwr)
-- [electronic_ic_interface_differential_i2c_buffer_tssop_10_nxp_pca9615dpz](031.md#group-17) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_interface_differential_i2c_buffer_tssop_10_nxp_pca9615dpz)
-- [electronic_ic_interface_ethernet_controller_lqfp_48_wiznet_w5500](031.md#group-18) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_interface_ethernet_controller_lqfp_48_wiznet_w5500)
-- [electronic_ic_interface_gpio_expander_led_driver_tqfn_24_awinic_aw9523btqr](031.md#group-19) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_interface_gpio_expander_led_driver_tqfn_24_awinic_aw9523btqr)
-- [electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2104_f03_gmr](031.md#group-20) · 1–10 of 10 · [OOMP part](https://oom.lt/electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2104_f03_gmr)
-- [electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel](031.md#group-21) · 1–14 of 14 · [OOMP part](https://oom.lt/electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel)
-- [electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r](031.md#group-22) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r)
-- [electronic_ic_logic_16_channel_analog_multiplexer_tssop_24_nexperia_74hct4067pw118](031.md#group-23) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_logic_16_channel_analog_multiplexer_tssop_24_nexperia_74hct4067pw118)
-- [electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq](031.md#group-24) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq)
-- [electronic_ic_logic_comparator_soic_8_lm393](031.md#group-25) · 1–18 of 18 · [OOMP part](https://oom.lt/electronic_ic_logic_comparator_soic_8_lm393)
-- [electronic_ic_logic_configurable_multi_function_gate_sot_23_6_texas_instruments_sn74lvc1g57dbvr](031.md#group-26) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_logic_configurable_multi_function_gate_sot_23_6_texas_instruments_sn74lvc1g57dbvr)
-- [electronic_ic_logic_dual_buffer_sot_23_6_texas_instruments_sn74lvc2g34dbvr](031.md#group-27) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_ic_logic_dual_buffer_sot_23_6_texas_instruments_sn74lvc2g34dbvr)
-- [electronic_ic_logic_dual_buffer_tssop_6_nexperia_74lvc2g34gw_125](031.md#group-28) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_logic_dual_buffer_tssop_6_nexperia_74lvc2g34gw_125)
-- [electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653](031.md#group-29) · 1–24 of 24 · [OOMP part](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653)
-- [electronic_ic_logic_hex_buffer_level_shifter_tssop_16_nexperia_74hc4050pw_118](031.md#group-30) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_tssop_16_nexperia_74hc4050pw_118)
-- [electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw](031.md#group-31) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw)
-- [electronic_ic_logic_octal_bus_transceiver_tri_state_dhvqfn_20_nexperia_74ahct245bq_115](031.md#group-32) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_dhvqfn_20_nexperia_74ahct245bq_115)
-- [electronic_ic_logic_octal_bus_transceiver_tri_state_ssop_20_texas_instruments_sn74ahct245dbr](031.md#group-33) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_ssop_20_texas_instruments_sn74ahct245dbr)
-- [electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118](031.md#group-34) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118)
-- [electronic_ic_logic_octal_bus_transceiver_tssop_20_wuxi_i_core_elec_aip74hct245ta20_tr](031.md#group-35) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tssop_20_wuxi_i_core_elec_aip74hct245ta20_tr)
-- [electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112](031.md#group-36) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112)
-- [electronic_ic_logic_quad_buffer_three_state_tssop_14_nexperia_74vhct125pw_118](031.md#group-37) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_logic_quad_buffer_three_state_tssop_14_nexperia_74vhct125pw_118)
-- [electronic_ic_logic_quad_bus_transceiver_level_shifter_tssop_16_texas_instruments_sn74avc4t774pw](031.md#group-38) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_ic_logic_quad_bus_transceiver_level_shifter_tssop_16_texas_instruments_sn74avc4t774pw)
-- [electronic_ic_logic_serial_in_parallel_out_shift_register_tssop_16_wuxi_i_core_elec_aip74hc595ta16_tr](031.md#group-39) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_logic_serial_in_parallel_out_shift_register_tssop_16_wuxi_i_core_elec_aip74hc595ta16_tr)
-- [electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr](031.md#group-40) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr)
-- [electronic_ic_logic_single_bit_dual_supply_transceiver_sot_363_6_wuxi_i_core_elec_aip74lvc1t45gc363_tr](031.md#group-41) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_logic_single_bit_dual_supply_transceiver_sot_363_6_wuxi_i_core_elec_aip74lvc1t45gc363_tr)
-- [electronic_ic_logic_single_buffer_tri_state_sot_23_5_diodes_incorporated_74ahct1g125w5_7](031.md#group-42) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_diodes_incorporated_74ahct1g125w5_7)
-- [electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125](031.md#group-43) · 1–20 of 20 · [OOMP part](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125)
-- [electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125](031.md#group-44) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125)
-- [electronic_ic_memory_serial_eeprom_2_kilobit_sot_23_5_microchip_24lc02bt_i_ot](031.md#group-45) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_eeprom_2_kilobit_sot_23_5_microchip_24lc02bt_i_ot)
-- [electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3](031.md#group-46) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3)
-- [electronic_ic_memory_serial_flash_128_megabit_wson_8_winbond_w25q128jvpim](031.md#group-47) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_flash_128_megabit_wson_8_winbond_w25q128jvpim)
-- [electronic_ic_memory_serial_nor_flash_16_megabit_soic_8_150_mil_gigadevice_gd25q16ctig](031.md#group-48) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_nor_flash_16_megabit_soic_8_150_mil_gigadevice_gd25q16ctig)
-- [electronic_ic_memory_serial_nor_flash_16_megabit_soic_8_208_mil_gigadevice_gd25q16csigr](031.md#group-49) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_nor_flash_16_megabit_soic_8_208_mil_gigadevice_gd25q16csigr)
-- [electronic_ic_memory_serial_nor_flash_64_megabit_soic_8_208_mil_gigadevice_gd25q64csigr](031.md#group-50) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_nor_flash_64_megabit_soic_8_208_mil_gigadevice_gd25q64csigr)
-- [electronic_ic_memory_serial_sram_256_kilobit_soic_8_microchip_23k256_i_sn](031.md#group-51) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_sram_256_kilobit_soic_8_microchip_23k256_i_sn)
-- [electronic_ic_memory_serial_sram_64_kilobit_soic_8_microchip_23k640_i_sn](031.md#group-52) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_sram_64_kilobit_soic_8_microchip_23k640_i_sn)
-- [electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb](031.md#group-53) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb)
-- [electronic_ic_memory_spi_nor_flash_128_mbit_sop_8_5_28_mm_x_5_23_mm_winbond_w25q128jvsiq](031.md#group-54) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_memory_spi_nor_flash_128_mbit_sop_8_5_28_mm_x_5_23_mm_winbond_w25q128jvsiq)
-- [electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq](031.md#group-55) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq)
-- [electronic_ic_microcontroller_8_bit_avr_qfn_32_5_mm_x_5_mm_microchip_atmega328p_mu](031.md#group-56) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_qfn_32_5_mm_x_5_mm_microchip_atmega328p_mu)
-- [electronic_ic_microcontroller_8_bit_avr_qfn_44_7_mm_x_7_mm_microchip_atmega32u4_mu](031.md#group-57) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_qfn_44_7_mm_x_7_mm_microchip_atmega32u4_mu)
-- [electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny1604_ssnr](031.md#group-58) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny1604_ssnr)
-- [electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny404_ssnr](031.md#group-59) · 1–43 of 43 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny404_ssnr)
-- [electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au](031.md#group-60) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au)
-- [electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_48_microchip_atsamd21g18a_mf](031.md#group-61) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_48_microchip_atsamd21g18a_mf)
-- [electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040](031.md#group-62) · 1–25 of 25 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040)
-- [electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g](031.md#group-63) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g)
-- [electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx](031.md#group-64) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx)
-- [electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8](031.md#group-65) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8)
-- [electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_wroom_32e_espressif_esp32_wroom_32e_n8](031.md#group-66) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_wroom_32e_espressif_esp32_wroom_32e_n8)
-- [electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s](031.md#group-67) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s)
-- [electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16](031.md#group-68) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16)
-- [electronic_ic_power_management_adjustable_buck_converter_tsot_23_5_diodes_incorporated_ap3429akttr_g1](031.md#group-69) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_power_management_adjustable_buck_converter_tsot_23_5_diodes_incorporated_ap3429akttr_g1)
-- [electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot](032.md#group-1) · 1–69 of 69 · [OOMP part](https://oom.lt/electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot)
-- [electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10](032.md#group-2) · 1–31 of 31 · [OOMP part](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10)
-- [electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1](032.md#group-3) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1)
-- [electronic_ic_power_management_boost_converter_adjustable_sot_23_5_onsemi_fan5331sx](032.md#group-4) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_onsemi_fan5331sx)
-- [electronic_ic_power_management_boost_converter_adjustable_sot_563_texas_instruments_tps61023drlr](032.md#group-5) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_563_texas_instruments_tps61023drlr)
-- [electronic_ic_power_management_boost_converter_msop_8_diodes_incorporated_pam2401scadj](032.md#group-6) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_power_management_boost_converter_msop_8_diodes_incorporated_pam2401scadj)
-- [electronic_ic_power_management_boost_converter_sot_23_5_texas_instruments_tps613222a](032.md#group-7) · 1–28 of 28 · [OOMP part](https://oom.lt/electronic_ic_power_management_boost_converter_sot_23_5_texas_instruments_tps613222a)
-- [electronic_ic_power_management_buck_converter_3_3_volt_tsot_23_6_diodes_incorporated_ap63203wu_7](032.md#group-8) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_power_management_buck_converter_3_3_volt_tsot_23_6_diodes_incorporated_ap63203wu_7)
-- [electronic_ic_power_management_buck_converter_3_3_volt_wson_8_texas_instruments_tps62172dsgr](032.md#group-9) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_power_management_buck_converter_3_3_volt_wson_8_texas_instruments_tps62172dsgr)
-- [electronic_ic_power_management_buck_converter_adjustable_sot_23_5_texas_instruments_tlv62569dbvr](032.md#group-10) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_power_management_buck_converter_adjustable_sot_23_5_texas_instruments_tlv62569dbvr)
-- [electronic_ic_power_management_buck_converter_adjustable_wson_8_2x2_mm_texas_instruments_tps62065dsgt](032.md#group-11) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_power_management_buck_converter_adjustable_wson_8_2x2_mm_texas_instruments_tps62065dsgt)
-- [electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1](032.md#group-12) · 1–17 of 17 · [OOMP part](https://oom.lt/electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1)
-- [electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr](032.md#group-13) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr)
-- [electronic_ic_power_management_high_side_current_monitor_sot_23_5_texas_instruments_ina169na_3k](032.md#group-14) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_power_management_high_side_current_monitor_sot_23_5_texas_instruments_ina169na_3k)
-- [electronic_ic_power_management_high_side_power_switch_with_flag_tsot_23_5_richtek_rt9742cgj5](032.md#group-15) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_power_management_high_side_power_switch_with_flag_tsot_23_5_richtek_rt9742cgj5)
-- [electronic_ic_power_management_linear_voltage_regulator_0_8_volt_tsot_23_5_richtek_rt9080n_08gj5](032.md#group-16) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_0_8_volt_tsot_23_5_richtek_rt9080n_08gj5)
-- [electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1](032.md#group-17) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1)
-- [electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_microchip_mic5225_1_8ym5_tr](032.md#group-18) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_microchip_mic5225_1_8ym5_tr)
-- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_advanced_monolithic_systems_ams1117_3_3](032.md#group-19) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_advanced_monolithic_systems_ams1117_3_3)
-- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_4_st_ld1117_3_3](032.md#group-20) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_4_st_ld1117_3_3)
-- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_3_microchip_mcp1700t_3302e_tt](032.md#group-21) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_3_microchip_mcp1700t_3302e_tt)
-- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1](032.md#group-22) · 1–52 of 52 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1)
-- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_maxlinear_spx3819m5_l_3_3_tr](032.md#group-23) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_maxlinear_spx3819m5_l_3_3_tr)
-- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr](032.md#group-24) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr)
-- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr](032.md#group-25) · 1–77 of 77 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr)
-- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33](032.md#group-26) · 1–28 of 28 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33)
-- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g](032.md#group-27) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g)
-- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_torex_xc6206p332mr](032.md#group-28) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_torex_xc6206p332mr)
-- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_microne_me6211a33pg_n](032.md#group-29) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_microne_me6211a33pg_n)
-- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_u_dfn_8_diodes_incorporated_ap7361c_33fge_7](032.md#group-30) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_u_dfn_8_diodes_incorporated_ap7361c_33fge_7)
-- [electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_advanced_monolithic_systems_ams1117_5](032.md#group-31) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_advanced_monolithic_systems_ams1117_5)
-- [electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr](032.md#group-32) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr)
-- [electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_torex_xc6206p502mr](032.md#group-33) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_torex_xc6206p502mr)
-- [electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb](032.md#group-34) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb)
-- [electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v](032.md#group-35) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v)
+- [electronic_ic_converter_load_cell_amplifier_sop_16_avia_semiconductor_hx711](031.md#group-1) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_ic_converter_load_cell_amplifier_sop_16_avia_semiconductor_hx711)
+- [electronic_ic_converter_thermocouple_to_digital_converter_tssop_14_maxim_max31856](031.md#group-2) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_converter_thermocouple_to_digital_converter_tssop_14_maxim_max31856)
+- [electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e](031.md#group-3) · 1–16 of 16 · [OOMP part](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e)
+- [electronic_ic_converter_usb_to_serial_converter_qfn_16_3_mm_x_3_mm_wch_ch343p](031.md#group-4) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_qfn_16_3_mm_x_3_mm_wch_ch343p)
+- [electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f](031.md#group-5) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_qfn_24_wch_ch342f)
+- [electronic_ic_converter_usb_to_serial_converter_qfn_28_5_mm_x_5_mm_silicon_labs_cp2102n_a01_gqfn28r](031.md#group-6) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_qfn_28_5_mm_x_5_mm_silicon_labs_cp2102n_a01_gqfn28r)
+- [electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c](031.md#group-7) · 1–28 of 28 · [OOMP part](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c)
+- [electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g](031.md#group-8) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g)
+- [electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch343g](031.md#group-9) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch343g)
+- [electronic_ic_driver_boost_led_driver_sot_23_5_onsemi_fan5333bsx](031.md#group-10) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_ic_driver_boost_led_driver_sot_23_5_onsemi_fan5333bsx)
+- [electronic_ic_driver_boost_white_led_sc_70_5_texas_instruments_tps61169dckr](031.md#group-11) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_driver_boost_white_led_sc_70_5_texas_instruments_tps61169dckr)
+- [electronic_ic_driver_buck_led_tsot_25_diodes_incorporated_al8860wt_7](031.md#group-12) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_driver_buck_led_tsot_25_diodes_incorporated_al8860wt_7)
+- [electronic_ic_driver_dual_h_bridge_motor_htssop_16_texas_instruments_drv8833pwpr](031.md#group-13) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_driver_dual_h_bridge_motor_htssop_16_texas_instruments_drv8833pwpr)
+- [electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el](031.md#group-14) · 1–10 of 10 · [OOMP part](https://oom.lt/electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el)
+- [electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118](031.md#group-15) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118)
+- [electronic_ic_interface_bidirectional_i2c_level_translator_vssop_8_texas_instruments_pca9306dcur](031.md#group-16) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_ic_interface_bidirectional_i2c_level_translator_vssop_8_texas_instruments_pca9306dcur)
+- [electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d](031.md#group-17) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d)
+- [electronic_ic_interface_bidirectional_level_translator_4_bit_tssop_14_texas_instruments_txb0104pwr](031.md#group-18) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_tssop_14_texas_instruments_txb0104pwr)
+- [electronic_ic_interface_differential_i2c_buffer_tssop_10_nxp_pca9615dpz](031.md#group-19) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_interface_differential_i2c_buffer_tssop_10_nxp_pca9615dpz)
+- [electronic_ic_interface_ethernet_controller_lqfp_48_wiznet_w5500](031.md#group-20) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_interface_ethernet_controller_lqfp_48_wiznet_w5500)
+- [electronic_ic_interface_gpio_expander_led_driver_tqfn_24_awinic_aw9523btqr](031.md#group-21) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_interface_gpio_expander_led_driver_tqfn_24_awinic_aw9523btqr)
+- [electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2104_f03_gmr](031.md#group-22) · 1–10 of 10 · [OOMP part](https://oom.lt/electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2104_f03_gmr)
+- [electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel](031.md#group-23) · 1–14 of 14 · [OOMP part](https://oom.lt/electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel)
+- [electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r](031.md#group-24) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r)
+- [electronic_ic_logic_16_channel_analog_multiplexer_tssop_24_nexperia_74hct4067pw118](031.md#group-25) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_logic_16_channel_analog_multiplexer_tssop_24_nexperia_74hct4067pw118)
+- [electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq](031.md#group-26) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_logic_analog_switch_qfn_14_nexperia_74hc4066bq)
+- [electronic_ic_logic_comparator_soic_8_lm393](031.md#group-27) · 1–18 of 18 · [OOMP part](https://oom.lt/electronic_ic_logic_comparator_soic_8_lm393)
+- [electronic_ic_logic_configurable_multi_function_gate_sot_23_6_texas_instruments_sn74lvc1g57dbvr](031.md#group-28) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_logic_configurable_multi_function_gate_sot_23_6_texas_instruments_sn74lvc1g57dbvr)
+- [electronic_ic_logic_dual_buffer_sot_23_6_texas_instruments_sn74lvc2g34dbvr](031.md#group-29) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_ic_logic_dual_buffer_sot_23_6_texas_instruments_sn74lvc2g34dbvr)
+- [electronic_ic_logic_dual_buffer_tssop_6_nexperia_74lvc2g34gw_125](031.md#group-30) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_logic_dual_buffer_tssop_6_nexperia_74lvc2g34gw_125)
+- [electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653](031.md#group-31) · 1–24 of 24 · [OOMP part](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653)
+- [electronic_ic_logic_hex_buffer_level_shifter_tssop_16_nexperia_74hc4050pw_118](031.md#group-32) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_tssop_16_nexperia_74hc4050pw_118)
+- [electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw](031.md#group-33) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw)
+- [electronic_ic_logic_octal_bus_transceiver_tri_state_dhvqfn_20_nexperia_74ahct245bq_115](031.md#group-34) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_dhvqfn_20_nexperia_74ahct245bq_115)
+- [electronic_ic_logic_octal_bus_transceiver_tri_state_ssop_20_texas_instruments_sn74ahct245dbr](031.md#group-35) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_ssop_20_texas_instruments_sn74ahct245dbr)
+- [electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118](031.md#group-36) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118)
+- [electronic_ic_logic_octal_bus_transceiver_tssop_20_wuxi_i_core_elec_aip74hct245ta20_tr](031.md#group-37) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tssop_20_wuxi_i_core_elec_aip74hct245ta20_tr)
+- [electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112](031.md#group-38) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112)
+- [electronic_ic_logic_quad_buffer_three_state_tssop_14_nexperia_74vhct125pw_118](031.md#group-39) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_logic_quad_buffer_three_state_tssop_14_nexperia_74vhct125pw_118)
+- [electronic_ic_logic_quad_bus_transceiver_level_shifter_tssop_16_texas_instruments_sn74avc4t774pw](031.md#group-40) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_ic_logic_quad_bus_transceiver_level_shifter_tssop_16_texas_instruments_sn74avc4t774pw)
+- [electronic_ic_logic_serial_in_parallel_out_shift_register_tssop_16_wuxi_i_core_elec_aip74hc595ta16_tr](031.md#group-41) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_logic_serial_in_parallel_out_shift_register_tssop_16_wuxi_i_core_elec_aip74hc595ta16_tr)
+- [electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr](031.md#group-42) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_logic_single_bilateral_switch_sot_23_5_texas_instruments_sn74lvc1g66dbvr)
+- [electronic_ic_logic_single_bit_dual_supply_transceiver_sot_363_6_wuxi_i_core_elec_aip74lvc1t45gc363_tr](031.md#group-43) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_logic_single_bit_dual_supply_transceiver_sot_363_6_wuxi_i_core_elec_aip74lvc1t45gc363_tr)
+- [electronic_ic_logic_single_buffer_tri_state_sot_23_5_diodes_incorporated_74ahct1g125w5_7](031.md#group-44) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_diodes_incorporated_74ahct1g125w5_7)
+- [electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125](031.md#group-45) · 1–20 of 20 · [OOMP part](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125)
+- [electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125](031.md#group-46) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125)
+- [electronic_ic_memory_serial_eeprom_2_kilobit_sot_23_5_microchip_24lc02bt_i_ot](031.md#group-47) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_eeprom_2_kilobit_sot_23_5_microchip_24lc02bt_i_ot)
+- [electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3](031.md#group-48) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3)
+- [electronic_ic_memory_serial_flash_128_megabit_wson_8_winbond_w25q128jvpim](031.md#group-49) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_flash_128_megabit_wson_8_winbond_w25q128jvpim)
+- [electronic_ic_memory_serial_nor_flash_16_megabit_soic_8_150_mil_gigadevice_gd25q16ctig](031.md#group-50) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_nor_flash_16_megabit_soic_8_150_mil_gigadevice_gd25q16ctig)
+- [electronic_ic_memory_serial_nor_flash_16_megabit_soic_8_208_mil_gigadevice_gd25q16csigr](031.md#group-51) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_nor_flash_16_megabit_soic_8_208_mil_gigadevice_gd25q16csigr)
+- [electronic_ic_memory_serial_nor_flash_64_megabit_soic_8_208_mil_gigadevice_gd25q64csigr](031.md#group-52) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_nor_flash_64_megabit_soic_8_208_mil_gigadevice_gd25q64csigr)
+- [electronic_ic_memory_serial_sram_256_kilobit_soic_8_microchip_23k256_i_sn](031.md#group-53) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_sram_256_kilobit_soic_8_microchip_23k256_i_sn)
+- [electronic_ic_memory_serial_sram_64_kilobit_soic_8_microchip_23k640_i_sn](031.md#group-54) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_memory_serial_sram_64_kilobit_soic_8_microchip_23k640_i_sn)
+- [electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb](031.md#group-55) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_memory_spi_nand_flash_1_gbit_updfn_8_micron_mt29f1g01abafdwb)
+- [electronic_ic_memory_spi_nor_flash_128_mbit_sop_8_5_28_mm_x_5_23_mm_winbond_w25q128jvsiq](031.md#group-56) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_memory_spi_nor_flash_128_mbit_sop_8_5_28_mm_x_5_23_mm_winbond_w25q128jvsiq)
+- [electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq](031.md#group-57) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_memory_spi_nor_flash_uson_8_winbond_w25q16jvuxiq)
+- [electronic_ic_microcontroller_8_bit_avr_qfn_32_5_mm_x_5_mm_microchip_atmega328p_mu](031.md#group-58) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_qfn_32_5_mm_x_5_mm_microchip_atmega328p_mu)
+- [electronic_ic_microcontroller_8_bit_avr_qfn_44_7_mm_x_7_mm_microchip_atmega32u4_mu](031.md#group-59) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_qfn_44_7_mm_x_7_mm_microchip_atmega32u4_mu)
+- [electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny1604_ssnr](031.md#group-60) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny1604_ssnr)
+- [electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny404_ssnr](031.md#group-61) · 1–43 of 43 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_soic_14_microchip_attiny404_ssnr)
+- [electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au](031.md#group-62) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au)
+- [electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_48_microchip_atsamd21g18a_mf](031.md#group-63) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_48_microchip_atsamd21g18a_mf)
+- [electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040](031.md#group-64) · 1–26 of 26 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040)
+- [electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g](031.md#group-65) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g)
+- [electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx](031.md#group-66) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_stm32_lqfp_48_st_stm32f103c8tx)
+- [electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8](031.md#group-67) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8)
+- [electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_wroom_32e_espressif_esp32_wroom_32e_n8](031.md#group-68) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_wroom_32e_espressif_esp32_wroom_32e_n8)
+- [electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s](031.md#group-69) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_wifi_bluetooth_module_esp_12s_espressif_esp_12s)
+- [electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16](031.md#group-70) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_microcontroller_wifi_bluetooth_qfn_33_5_mm_x_5_mm_espressif_esp8285h16)
+- [electronic_ic_power_management_adjustable_buck_converter_tsot_23_5_diodes_incorporated_ap3429akttr_g1](032.md#group-1) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_power_management_adjustable_buck_converter_tsot_23_5_diodes_incorporated_ap3429akttr_g1)
+- [electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot](032.md#group-2) · 1–69 of 69 · [OOMP part](https://oom.lt/electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot)
+- [electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10](032.md#group-3) · 1–31 of 31 · [OOMP part](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10)
+- [electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1](032.md#group-4) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1)
+- [electronic_ic_power_management_boost_converter_adjustable_sot_23_5_onsemi_fan5331sx](032.md#group-5) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_onsemi_fan5331sx)
+- [electronic_ic_power_management_boost_converter_adjustable_sot_563_texas_instruments_tps61023drlr](032.md#group-6) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_563_texas_instruments_tps61023drlr)
+- [electronic_ic_power_management_boost_converter_msop_8_diodes_incorporated_pam2401scadj](032.md#group-7) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_power_management_boost_converter_msop_8_diodes_incorporated_pam2401scadj)
+- [electronic_ic_power_management_boost_converter_sot_23_5_texas_instruments_tps613222a](032.md#group-8) · 1–28 of 28 · [OOMP part](https://oom.lt/electronic_ic_power_management_boost_converter_sot_23_5_texas_instruments_tps613222a)
+- [electronic_ic_power_management_buck_converter_3_3_volt_tsot_23_6_diodes_incorporated_ap63203wu_7](032.md#group-9) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_power_management_buck_converter_3_3_volt_tsot_23_6_diodes_incorporated_ap63203wu_7)
+- [electronic_ic_power_management_buck_converter_3_3_volt_wson_8_texas_instruments_tps62172dsgr](032.md#group-10) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_power_management_buck_converter_3_3_volt_wson_8_texas_instruments_tps62172dsgr)
+- [electronic_ic_power_management_buck_converter_adjustable_sot_23_5_texas_instruments_tlv62569dbvr](032.md#group-11) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_power_management_buck_converter_adjustable_sot_23_5_texas_instruments_tlv62569dbvr)
+- [electronic_ic_power_management_buck_converter_adjustable_wson_8_2x2_mm_texas_instruments_tps62065dsgt](032.md#group-12) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_power_management_buck_converter_adjustable_wson_8_2x2_mm_texas_instruments_tps62065dsgt)
+- [electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1](032.md#group-13) · 1–17 of 17 · [OOMP part](https://oom.lt/electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1)
+- [electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr](032.md#group-14) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr)
+- [electronic_ic_power_management_high_side_current_monitor_sot_23_5_texas_instruments_ina169na_3k](032.md#group-15) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_ic_power_management_high_side_current_monitor_sot_23_5_texas_instruments_ina169na_3k)
+- [electronic_ic_power_management_high_side_power_switch_with_flag_tsot_23_5_richtek_rt9742cgj5](032.md#group-16) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_power_management_high_side_power_switch_with_flag_tsot_23_5_richtek_rt9742cgj5)
+- [electronic_ic_power_management_linear_voltage_regulator_0_8_volt_tsot_23_5_richtek_rt9080n_08gj5](032.md#group-17) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_0_8_volt_tsot_23_5_richtek_rt9080n_08gj5)
+- [electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1](032.md#group-18) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1)
+- [electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_microchip_mic5225_1_8ym5_tr](032.md#group-19) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_microchip_mic5225_1_8ym5_tr)
+- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_advanced_monolithic_systems_ams1117_3_3](032.md#group-20) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_advanced_monolithic_systems_ams1117_3_3)
+- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_4_st_ld1117_3_3](032.md#group-21) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_4_st_ld1117_3_3)
+- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_3_microchip_mcp1700t_3302e_tt](032.md#group-22) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_3_microchip_mcp1700t_3302e_tt)
+- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1](032.md#group-23) · 1–52 of 52 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1)
+- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_maxlinear_spx3819m5_l_3_3_tr](032.md#group-24) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_maxlinear_spx3819m5_l_3_3_tr)
+- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr](032.md#group-25) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr)
+- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr](032.md#group-26) · 1–77 of 77 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr)
+- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33](032.md#group-27) · 1–28 of 28 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33)
+- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g](032.md#group-28) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g)
+- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_torex_xc6206p332mr](032.md#group-29) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_torex_xc6206p332mr)
+- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_microne_me6211a33pg_n](032.md#group-30) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_89_3_microne_me6211a33pg_n)
+- [electronic_ic_power_management_linear_voltage_regulator_3_3_volt_u_dfn_8_diodes_incorporated_ap7361c_33fge_7](032.md#group-31) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_u_dfn_8_diodes_incorporated_ap7361c_33fge_7)
+- [electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_advanced_monolithic_systems_ams1117_5](032.md#group-32) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_advanced_monolithic_systems_ams1117_5)
+- [electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr](032.md#group-33) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr)
+- [electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_torex_xc6206p502mr](032.md#group-34) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_torex_xc6206p502mr)
+- [electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb](032.md#group-35) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb)
+- [electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v](032.md#group-36) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_dfn_8_diodes_ap7361c_3_3v)
 - [electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3](033.md#group-1) · 1–257 of 257 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3)
 - [electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218](033.md#group-2) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218)
 - [electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218alg](033.md#group-3) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_se5218alg)
@@ -1649,16 +1776,17 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_inductor_0805_2_2_micro_henry](033.md#group-38) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_inductor_0805_2_2_micro_henry)
 - [electronic_inductor_0806_2_2_micro_henry](033.md#group-39) · 1–28 of 28 · [OOMP part](https://oom.lt/electronic_inductor_0806_2_2_micro_henry)
 - [electronic_led_0402](033.md#group-40) · 1–53 of 53 · [OOMP part](https://oom.lt/electronic_led_0402)
-- [electronic_led_0402_blue](033.md#group-41) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_led_0402_blue)
-- [electronic_led_0402_red](034.md#group-1) · 1–11 of 11 · [OOMP part](https://oom.lt/electronic_led_0402_red)
-- [electronic_led_0603](034.md#group-2) · 1–52 of 52 · [OOMP part](https://oom.lt/electronic_led_0603)
-- [electronic_led_0603_blue](034.md#group-3) · 1–148 of 148 · [OOMP part](https://oom.lt/electronic_led_0603_blue)
-- [electronic_led_0603_green](035.md#group-1) · 1–366 of 366 · [OOMP part](https://oom.lt/electronic_led_0603_green)
-- [electronic_led_0603_red](036.md#group-1) · 1–400 of 451 · [OOMP part](https://oom.lt/electronic_led_0603_red)
-- [electronic_led_0603_red](037.md#group-1) · 401–451 of 451 · [OOMP part](https://oom.lt/electronic_led_0603_red)
+- [electronic_led_0402_blue](033.md#group-41) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_led_0402_blue)
+- [electronic_led_0402_green](034.md#group-1) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_led_0402_green)
+- [electronic_led_0402_red](034.md#group-2) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_led_0402_red)
+- [electronic_led_0603](034.md#group-3) · 1–61 of 61 · [OOMP part](https://oom.lt/electronic_led_0603)
+- [electronic_led_0603_blue](034.md#group-4) · 1–148 of 148 · [OOMP part](https://oom.lt/electronic_led_0603_blue)
+- [electronic_led_0603_green](035.md#group-1) · 1–370 of 370 · [OOMP part](https://oom.lt/electronic_led_0603_green)
+- [electronic_led_0603_red](036.md#group-1) · 1–400 of 457 · [OOMP part](https://oom.lt/electronic_led_0603_red)
+- [electronic_led_0603_red](037.md#group-1) · 401–457 of 457 · [OOMP part](https://oom.lt/electronic_led_0603_red)
 - [electronic_led_0603_white](037.md#group-2) · 1–15 of 15 · [OOMP part](https://oom.lt/electronic_led_0603_white)
 - [electronic_led_0603_yellow](037.md#group-3) · 1–141 of 141 · [OOMP part](https://oom.lt/electronic_led_0603_yellow)
-- [electronic_led_0805](037.md#group-4) · 1–56 of 56 · [OOMP part](https://oom.lt/electronic_led_0805)
+- [electronic_led_0805](037.md#group-4) · 1–65 of 65 · [OOMP part](https://oom.lt/electronic_led_0805)
 - [electronic_led_0805_blue](037.md#group-5) · 1–23 of 23 · [OOMP part](https://oom.lt/electronic_led_0805_blue)
 - [electronic_led_0805_green](037.md#group-6) · 1–97 of 97 · [OOMP part](https://oom.lt/electronic_led_0805_green)
 - [electronic_led_0805_red](038.md#group-1) · 1–131 of 131 · [OOMP part](https://oom.lt/electronic_led_0805_red)
@@ -1674,96 +1802,110 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_e](038.md#group-11) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_led_3535_rgb_sk6812_opsco_optoelectronics_sk6812mini_e)
 - [electronic_led_4020_side_view_rgb_sk6812_opsco_optoelectronics_sk6812side_a](038.md#group-12) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_led_4020_side_view_rgb_sk6812_opsco_optoelectronics_sk6812side_a)
 - [electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w](038.md#group-13) · 1–14 of 14 · [OOMP part](https://oom.lt/electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w)
-- [electronic_resistor_0402_0_27_ohm](038.md#group-14) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_0_27_ohm)
-- [electronic_resistor_0402_0_ohm](038.md#group-15) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_resistor_0402_0_ohm)
-- [electronic_resistor_0402_1000000_ohm](038.md#group-16) · 1–25 of 25 · [OOMP part](https://oom.lt/electronic_resistor_0402_1000000_ohm)
-- [electronic_resistor_0402_100000_ohm](038.md#group-17) · 1–57 of 57 · [OOMP part](https://oom.lt/electronic_resistor_0402_100000_ohm)
-- [electronic_resistor_0402_10000_ohm](039.md#group-1) · 1–136 of 136 · [OOMP part](https://oom.lt/electronic_resistor_0402_10000_ohm)
-- [electronic_resistor_0402_1000_ohm](039.md#group-2) · 1–92 of 92 · [OOMP part](https://oom.lt/electronic_resistor_0402_1000_ohm)
-- [electronic_resistor_0402_100_ohm](039.md#group-3) · 1–21 of 21 · [OOMP part](https://oom.lt/electronic_resistor_0402_100_ohm)
+- [electronic_resistor_0201_0_ohm](038.md#group-14) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0201_0_ohm)
+- [electronic_resistor_0201_100000_ohm](038.md#group-15) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0201_100000_ohm)
+- [electronic_resistor_0201_10000_ohm](038.md#group-16) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0201_10000_ohm)
+- [electronic_resistor_0201_1000_ohm](038.md#group-17) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0201_1000_ohm)
+- [electronic_resistor_0201_1200_ohm](038.md#group-18) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0201_1200_ohm)
+- [electronic_resistor_0201_2200_ohm](038.md#group-19) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0201_2200_ohm)
+- [electronic_resistor_0201_330_ohm](038.md#group-20) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0201_330_ohm)
+- [electronic_resistor_0201_47000_ohm](038.md#group-21) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0201_47000_ohm)
+- [electronic_resistor_0201_4700_ohm](038.md#group-22) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0201_4700_ohm)
+- [electronic_resistor_0201_680_ohm](038.md#group-23) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0201_680_ohm)
+- [electronic_resistor_0402_0_27_ohm](038.md#group-24) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_0_27_ohm)
+- [electronic_resistor_0402_0_ohm](038.md#group-25) · 1–18 of 18 · [OOMP part](https://oom.lt/electronic_resistor_0402_0_ohm)
+- [electronic_resistor_0402_1000000_ohm](038.md#group-26) · 1–26 of 26 · [OOMP part](https://oom.lt/electronic_resistor_0402_1000000_ohm)
+- [electronic_resistor_0402_100000_ohm](038.md#group-27) · 1–64 of 64 · [OOMP part](https://oom.lt/electronic_resistor_0402_100000_ohm)
+- [electronic_resistor_0402_10000_ohm](039.md#group-1) · 1–146 of 146 · [OOMP part](https://oom.lt/electronic_resistor_0402_10000_ohm)
+- [electronic_resistor_0402_1000_ohm](039.md#group-2) · 1–103 of 103 · [OOMP part](https://oom.lt/electronic_resistor_0402_1000_ohm)
+- [electronic_resistor_0402_100_ohm](039.md#group-3) · 1–24 of 24 · [OOMP part](https://oom.lt/electronic_resistor_0402_100_ohm)
 - [electronic_resistor_0402_102000_ohm](039.md#group-4) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_102000_ohm)
 - [electronic_resistor_0402_10200_ohm](039.md#group-5) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_10200_ohm)
-- [electronic_resistor_0402_10_ohm](039.md#group-6) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_resistor_0402_10_ohm)
-- [electronic_resistor_0402_12000_ohm](039.md#group-7) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_12000_ohm)
-- [electronic_resistor_0402_1200_ohm](039.md#group-8) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_1200_ohm)
-- [electronic_resistor_0402_120_ohm](039.md#group-9) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_120_ohm)
+- [electronic_resistor_0402_10_ohm](039.md#group-6) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_resistor_0402_10_ohm)
+- [electronic_resistor_0402_12000_ohm](039.md#group-7) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_12000_ohm)
+- [electronic_resistor_0402_1200_ohm](039.md#group-8) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_1200_ohm)
+- [electronic_resistor_0402_120_ohm](039.md#group-9) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0402_120_ohm)
 - [electronic_resistor_0402_12100_ohm](039.md#group-10) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_12100_ohm)
 - [electronic_resistor_0402_12400_ohm](039.md#group-11) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_12400_ohm)
 - [electronic_resistor_0402_13000_ohm](039.md#group-12) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_13000_ohm)
 - [electronic_resistor_0402_133000_ohm](039.md#group-13) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_133000_ohm)
 - [electronic_resistor_0402_14000_ohm](039.md#group-14) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_14000_ohm)
-- [electronic_resistor_0402_150000_ohm](039.md#group-15) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_150000_ohm)
-- [electronic_resistor_0402_15000_ohm](039.md#group-16) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0402_15000_ohm)
-- [electronic_resistor_0402_1500_ohm](039.md#group-17) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_resistor_0402_1500_ohm)
+- [electronic_resistor_0402_150000_ohm](039.md#group-15) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_150000_ohm)
+- [electronic_resistor_0402_15000_ohm](039.md#group-16) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0402_15000_ohm)
+- [electronic_resistor_0402_1500_ohm](039.md#group-17) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_resistor_0402_1500_ohm)
 - [electronic_resistor_0402_150_ohm](039.md#group-18) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_150_ohm)
-- [electronic_resistor_0402_180000_ohm](039.md#group-19) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_180000_ohm)
-- [electronic_resistor_0402_18000_ohm](039.md#group-20) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_18000_ohm)
-- [electronic_resistor_0402_1800_ohm](039.md#group-21) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_1800_ohm)
-- [electronic_resistor_0402_180_ohm](039.md#group-22) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_180_ohm)
-- [electronic_resistor_0402_18700_ohm](039.md#group-23) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_18700_ohm)
-- [electronic_resistor_0402_2000000_ohm](039.md#group-24) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_2000000_ohm)
-- [electronic_resistor_0402_20000_ohm](039.md#group-25) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0402_20000_ohm)
-- [electronic_resistor_0402_2000_ohm](039.md#group-26) · 1–15 of 15 · [OOMP part](https://oom.lt/electronic_resistor_0402_2000_ohm)
-- [electronic_resistor_0402_200_ohm](039.md#group-27) · 1–16 of 16 · [OOMP part](https://oom.lt/electronic_resistor_0402_200_ohm)
-- [electronic_resistor_0402_20_ohm](039.md#group-28) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0402_20_ohm)
-- [electronic_resistor_0402_2200000_ohm](039.md#group-29) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0402_2200000_ohm)
-- [electronic_resistor_0402_220000_ohm](039.md#group-30) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0402_220000_ohm)
-- [electronic_resistor_0402_22000_ohm](039.md#group-31) · 1–19 of 19 · [OOMP part](https://oom.lt/electronic_resistor_0402_22000_ohm)
-- [electronic_resistor_0402_2200_ohm](040.md#group-1) · 1–112 of 112 · [OOMP part](https://oom.lt/electronic_resistor_0402_2200_ohm)
-- [electronic_resistor_0402_220_ohm](040.md#group-2) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_resistor_0402_220_ohm)
-- [electronic_resistor_0402_22_ohm](040.md#group-3) · 1–20 of 20 · [OOMP part](https://oom.lt/electronic_resistor_0402_22_ohm)
+- [electronic_resistor_0402_15_ohm](039.md#group-19) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_15_ohm)
+- [electronic_resistor_0402_180000_ohm](039.md#group-20) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_180000_ohm)
+- [electronic_resistor_0402_18000_ohm](039.md#group-21) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_18000_ohm)
+- [electronic_resistor_0402_1800_ohm](039.md#group-22) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_1800_ohm)
+- [electronic_resistor_0402_180_ohm](039.md#group-23) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_180_ohm)
+- [electronic_resistor_0402_18700_ohm](039.md#group-24) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_18700_ohm)
+- [electronic_resistor_0402_2000000_ohm](039.md#group-25) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_2000000_ohm)
+- [electronic_resistor_0402_200000_ohm](039.md#group-26) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_200000_ohm)
+- [electronic_resistor_0402_20000_ohm](039.md#group-27) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_resistor_0402_20000_ohm)
+- [electronic_resistor_0402_2000_ohm](039.md#group-28) · 1–15 of 15 · [OOMP part](https://oom.lt/electronic_resistor_0402_2000_ohm)
+- [electronic_resistor_0402_200_ohm](039.md#group-29) · 1–16 of 16 · [OOMP part](https://oom.lt/electronic_resistor_0402_200_ohm)
+- [electronic_resistor_0402_20_ohm](039.md#group-30) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0402_20_ohm)
+- [electronic_resistor_0402_2200000_ohm](039.md#group-31) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0402_2200000_ohm)
+- [electronic_resistor_0402_220000_ohm](039.md#group-32) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0402_220000_ohm)
+- [electronic_resistor_0402_22000_ohm](039.md#group-33) · 1–19 of 19 · [OOMP part](https://oom.lt/electronic_resistor_0402_22000_ohm)
+- [electronic_resistor_0402_2200_ohm](040.md#group-1) · 1–116 of 116 · [OOMP part](https://oom.lt/electronic_resistor_0402_2200_ohm)
+- [electronic_resistor_0402_220_ohm](040.md#group-2) · 1–10 of 10 · [OOMP part](https://oom.lt/electronic_resistor_0402_220_ohm)
+- [electronic_resistor_0402_22_ohm](040.md#group-3) · 1–21 of 21 · [OOMP part](https://oom.lt/electronic_resistor_0402_22_ohm)
 - [electronic_resistor_0402_2400_ohm](040.md#group-4) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_2400_ohm)
 - [electronic_resistor_0402_240_ohm](040.md#group-5) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_resistor_0402_240_ohm)
-- [electronic_resistor_0402_270_ohm](040.md#group-6) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0402_270_ohm)
-- [electronic_resistor_0402_27_ohm](040.md#group-7) · 1–19 of 19 · [OOMP part](https://oom.lt/electronic_resistor_0402_27_ohm)
-- [electronic_resistor_0402_330000_ohm](040.md#group-8) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_330000_ohm)
-- [electronic_resistor_0402_33000_ohm](040.md#group-9) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_resistor_0402_33000_ohm)
-- [electronic_resistor_0402_3300_ohm](040.md#group-10) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0402_3300_ohm)
-- [electronic_resistor_0402_330_ohm](040.md#group-11) · 1–37 of 37 · [OOMP part](https://oom.lt/electronic_resistor_0402_330_ohm)
-- [electronic_resistor_0402_33_ohm](040.md#group-12) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_resistor_0402_33_ohm)
-- [electronic_resistor_0402_374_ohm](040.md#group-13) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_374_ohm)
-- [electronic_resistor_0402_390_ohm](040.md#group-14) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0402_390_ohm)
-- [electronic_resistor_0402_4020_ohm](040.md#group-15) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_4020_ohm)
-- [electronic_resistor_0402_41200_ohm](040.md#group-16) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0402_41200_ohm)
-- [electronic_resistor_0402_453000_ohm](040.md#group-17) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_453000_ohm)
-- [electronic_resistor_0402_470000_ohm](040.md#group-18) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_470000_ohm)
-- [electronic_resistor_0402_47000_ohm](040.md#group-19) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0402_47000_ohm)
-- [electronic_resistor_0402_4700_ohm](040.md#group-20) · 1–34 of 34 · [OOMP part](https://oom.lt/electronic_resistor_0402_4700_ohm)
-- [electronic_resistor_0402_470_ohm](040.md#group-21) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_resistor_0402_470_ohm)
-- [electronic_resistor_0402_47_ohm](040.md#group-22) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_47_ohm)
-- [electronic_resistor_0402_499000_ohm](040.md#group-23) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0402_499000_ohm)
-- [electronic_resistor_0402_49900_ohm](040.md#group-24) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_49900_ohm)
-- [electronic_resistor_0402_49_9_ohm](040.md#group-25) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_49_9_ohm)
-- [electronic_resistor_0402_4_7_ohm](040.md#group-26) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_4_7_ohm)
-- [electronic_resistor_0402_510000_ohm](040.md#group-27) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_510000_ohm)
-- [electronic_resistor_0402_51000_ohm](040.md#group-28) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_51000_ohm)
-- [electronic_resistor_0402_5100_ohm](040.md#group-29) · 1–68 of 68 · [OOMP part](https://oom.lt/electronic_resistor_0402_5100_ohm)
-- [electronic_resistor_0402_510_ohm](040.md#group-30) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_510_ohm)
-- [electronic_resistor_0402_560_ohm](040.md#group-31) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0402_560_ohm)
-- [electronic_resistor_0402_62000_ohm](040.md#group-32) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_62000_ohm)
-- [electronic_resistor_0402_6490_ohm](040.md#group-33) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_6490_ohm)
-- [electronic_resistor_0402_680_ohm](040.md#group-34) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_680_ohm)
-- [electronic_resistor_0402_68_ohm](040.md#group-35) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_68_ohm)
-- [electronic_resistor_0402_715_ohm](040.md#group-36) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0402_715_ohm)
-- [electronic_resistor_0402_732000_ohm](040.md#group-37) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_732000_ohm)
-- [electronic_resistor_0402_750_ohm](040.md#group-38) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_750_ohm)
-- [electronic_resistor_0402_75_ohm](040.md#group-39) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_75_ohm)
-- [electronic_resistor_0402_82_5_ohm](040.md#group-40) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_82_5_ohm)
-- [electronic_resistor_0402_866_ohm](040.md#group-41) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_866_ohm)
-- [electronic_resistor_0402_93100_ohm](040.md#group-42) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_93100_ohm)
-- [electronic_resistor_0603_0_012_ohm](040.md#group-43) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_0_012_ohm)
-- [electronic_resistor_0603_0_015_ohm](040.md#group-44) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_0_015_ohm)
-- [electronic_resistor_0603_0_05_ohm](040.md#group-45) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_0_05_ohm)
-- [electronic_resistor_0603_0_27_ohm](040.md#group-46) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_resistor_0603_0_27_ohm)
-- [electronic_resistor_0603_0_47_ohm](040.md#group-47) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_0_47_ohm)
-- [electronic_resistor_0603_0_ohm](040.md#group-48) · 1–20 of 20 · [OOMP part](https://oom.lt/electronic_resistor_0603_0_ohm)
-- [electronic_resistor_0603_10000000_ohm](040.md#group-49) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_10000000_ohm)
-- [electronic_resistor_0603_1000000_ohm](041.md#group-1) · 1–63 of 63 · [OOMP part](https://oom.lt/electronic_resistor_0603_1000000_ohm)
-- [electronic_resistor_0603_100000_ohm](041.md#group-2) · 1–234 of 234 · [OOMP part](https://oom.lt/electronic_resistor_0603_100000_ohm)
-- [electronic_resistor_0603_10000_ohm](042.md#group-1) · 1–400 of 707 · [OOMP part](https://oom.lt/electronic_resistor_0603_10000_ohm)
-- [electronic_resistor_0603_10000_ohm](043.md#group-1) · 401–707 of 707 · [OOMP part](https://oom.lt/electronic_resistor_0603_10000_ohm)
-- [electronic_resistor_0603_1000_ohm](044.md#group-1) · 1–390 of 390 · [OOMP part](https://oom.lt/electronic_resistor_0603_1000_ohm)
-- [electronic_resistor_0603_100_ohm](045.md#group-1) · 1–94 of 94 · [OOMP part](https://oom.lt/electronic_resistor_0603_100_ohm)
+- [electronic_resistor_0402_27000_ohm](040.md#group-6) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_27000_ohm)
+- [electronic_resistor_0402_270_ohm](040.md#group-7) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0402_270_ohm)
+- [electronic_resistor_0402_27_ohm](040.md#group-8) · 1–19 of 19 · [OOMP part](https://oom.lt/electronic_resistor_0402_27_ohm)
+- [electronic_resistor_0402_330000_ohm](040.md#group-9) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_330000_ohm)
+- [electronic_resistor_0402_33000_ohm](040.md#group-10) · 1–14 of 14 · [OOMP part](https://oom.lt/electronic_resistor_0402_33000_ohm)
+- [electronic_resistor_0402_3300_ohm](040.md#group-11) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_resistor_0402_3300_ohm)
+- [electronic_resistor_0402_330_ohm](040.md#group-12) · 1–39 of 39 · [OOMP part](https://oom.lt/electronic_resistor_0402_330_ohm)
+- [electronic_resistor_0402_33_ohm](040.md#group-13) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_resistor_0402_33_ohm)
+- [electronic_resistor_0402_374_ohm](040.md#group-14) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_374_ohm)
+- [electronic_resistor_0402_390_ohm](040.md#group-15) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0402_390_ohm)
+- [electronic_resistor_0402_4020_ohm](040.md#group-16) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_4020_ohm)
+- [electronic_resistor_0402_41200_ohm](040.md#group-17) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0402_41200_ohm)
+- [electronic_resistor_0402_453000_ohm](040.md#group-18) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_453000_ohm)
+- [electronic_resistor_0402_470000_ohm](040.md#group-19) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_470000_ohm)
+- [electronic_resistor_0402_47000_ohm](040.md#group-20) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_resistor_0402_47000_ohm)
+- [electronic_resistor_0402_4700_ohm](040.md#group-21) · 1–40 of 40 · [OOMP part](https://oom.lt/electronic_resistor_0402_4700_ohm)
+- [electronic_resistor_0402_470_ohm](040.md#group-22) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_resistor_0402_470_ohm)
+- [electronic_resistor_0402_47_ohm](040.md#group-23) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_47_ohm)
+- [electronic_resistor_0402_499000_ohm](040.md#group-24) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0402_499000_ohm)
+- [electronic_resistor_0402_49900_ohm](040.md#group-25) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_49900_ohm)
+- [electronic_resistor_0402_49_9_ohm](040.md#group-26) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_49_9_ohm)
+- [electronic_resistor_0402_4_7_ohm](040.md#group-27) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_4_7_ohm)
+- [electronic_resistor_0402_510000_ohm](040.md#group-28) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_510000_ohm)
+- [electronic_resistor_0402_51000_ohm](040.md#group-29) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_51000_ohm)
+- [electronic_resistor_0402_5100_ohm](040.md#group-30) · 1–71 of 71 · [OOMP part](https://oom.lt/electronic_resistor_0402_5100_ohm)
+- [electronic_resistor_0402_510_ohm](040.md#group-31) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_510_ohm)
+- [electronic_resistor_0402_5600_ohm](040.md#group-32) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_5600_ohm)
+- [electronic_resistor_0402_560_ohm](040.md#group-33) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0402_560_ohm)
+- [electronic_resistor_0402_62000_ohm](040.md#group-34) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_62000_ohm)
+- [electronic_resistor_0402_6490_ohm](040.md#group-35) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_6490_ohm)
+- [electronic_resistor_0402_680_ohm](040.md#group-36) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_680_ohm)
+- [electronic_resistor_0402_68_ohm](040.md#group-37) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_68_ohm)
+- [electronic_resistor_0402_715_ohm](040.md#group-38) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0402_715_ohm)
+- [electronic_resistor_0402_732000_ohm](040.md#group-39) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_732000_ohm)
+- [electronic_resistor_0402_750_ohm](040.md#group-40) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_750_ohm)
+- [electronic_resistor_0402_75_ohm](040.md#group-41) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_75_ohm)
+- [electronic_resistor_0402_82_5_ohm](040.md#group-42) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_82_5_ohm)
+- [electronic_resistor_0402_866_ohm](040.md#group-43) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0402_866_ohm)
+- [electronic_resistor_0402_93100_ohm](040.md#group-44) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0402_93100_ohm)
+- [electronic_resistor_0603_0_012_ohm](040.md#group-45) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_0_012_ohm)
+- [electronic_resistor_0603_0_015_ohm](040.md#group-46) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_0_015_ohm)
+- [electronic_resistor_0603_0_05_ohm](040.md#group-47) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_0_05_ohm)
+- [electronic_resistor_0603_0_27_ohm](040.md#group-48) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_resistor_0603_0_27_ohm)
+- [electronic_resistor_0603_0_47_ohm](040.md#group-49) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_0_47_ohm)
+- [electronic_resistor_0603_0_ohm](041.md#group-1) · 1–22 of 22 · [OOMP part](https://oom.lt/electronic_resistor_0603_0_ohm)
+- [electronic_resistor_0603_10000000_ohm](041.md#group-2) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_10000000_ohm)
+- [electronic_resistor_0603_1000000_ohm](041.md#group-3) · 1–63 of 63 · [OOMP part](https://oom.lt/electronic_resistor_0603_1000000_ohm)
+- [electronic_resistor_0603_100000_ohm](041.md#group-4) · 1–236 of 236 · [OOMP part](https://oom.lt/electronic_resistor_0603_100000_ohm)
+- [electronic_resistor_0603_10000_ohm](042.md#group-1) · 1–400 of 709 · [OOMP part](https://oom.lt/electronic_resistor_0603_10000_ohm)
+- [electronic_resistor_0603_10000_ohm](043.md#group-1) · 401–709 of 709 · [OOMP part](https://oom.lt/electronic_resistor_0603_10000_ohm)
+- [electronic_resistor_0603_1000_ohm](044.md#group-1) · 1–393 of 393 · [OOMP part](https://oom.lt/electronic_resistor_0603_1000_ohm)
+- [electronic_resistor_0603_100_ohm](045.md#group-1) · 1–95 of 95 · [OOMP part](https://oom.lt/electronic_resistor_0603_100_ohm)
 - [electronic_resistor_0603_10200_ohm](045.md#group-2) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_10200_ohm)
 - [electronic_resistor_0603_105_ohm](045.md#group-3) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_105_ohm)
 - [electronic_resistor_0603_10_ohm](045.md#group-4) · 1–57 of 57 · [OOMP part](https://oom.lt/electronic_resistor_0603_10_ohm)
@@ -1772,7 +1914,7 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_resistor_0603_120000_ohm](045.md#group-7) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_resistor_0603_120000_ohm)
 - [electronic_resistor_0603_12000_ohm](045.md#group-8) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_resistor_0603_12000_ohm)
 - [electronic_resistor_0603_1200_ohm](045.md#group-9) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_1200_ohm)
-- [electronic_resistor_0603_120_ohm](045.md#group-10) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_120_ohm)
+- [electronic_resistor_0603_120_ohm](045.md#group-10) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0603_120_ohm)
 - [electronic_resistor_0603_124000_ohm](045.md#group-11) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_124000_ohm)
 - [electronic_resistor_0603_12400_ohm](045.md#group-12) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_12400_ohm)
 - [electronic_resistor_0603_13000_ohm](045.md#group-13) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0603_13000_ohm)
@@ -1780,7 +1922,7 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_resistor_0603_1400000_ohm](045.md#group-15) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_1400000_ohm)
 - [electronic_resistor_0603_14000_ohm](045.md#group-16) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_14000_ohm)
 - [electronic_resistor_0603_150000_ohm](045.md#group-17) · 1–10 of 10 · [OOMP part](https://oom.lt/electronic_resistor_0603_150000_ohm)
-- [electronic_resistor_0603_15000_ohm](045.md#group-18) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_resistor_0603_15000_ohm)
+- [electronic_resistor_0603_15000_ohm](045.md#group-18) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_resistor_0603_15000_ohm)
 - [electronic_resistor_0603_1500_ohm](045.md#group-19) · 1–15 of 15 · [OOMP part](https://oom.lt/electronic_resistor_0603_1500_ohm)
 - [electronic_resistor_0603_150_ohm](045.md#group-20) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_resistor_0603_150_ohm)
 - [electronic_resistor_0603_15_ohm](045.md#group-21) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_15_ohm)
@@ -1795,7 +1937,7 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_resistor_0603_1_ohm](045.md#group-30) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_resistor_0603_1_ohm)
 - [electronic_resistor_0603_2000000_ohm](045.md#group-31) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_resistor_0603_2000000_ohm)
 - [electronic_resistor_0603_200000_ohm](045.md#group-32) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_resistor_0603_200000_ohm)
-- [electronic_resistor_0603_20000_ohm](045.md#group-33) · 1–40 of 40 · [OOMP part](https://oom.lt/electronic_resistor_0603_20000_ohm)
+- [electronic_resistor_0603_20000_ohm](045.md#group-33) · 1–41 of 41 · [OOMP part](https://oom.lt/electronic_resistor_0603_20000_ohm)
 - [electronic_resistor_0603_2000_ohm](045.md#group-34) · 1–47 of 47 · [OOMP part](https://oom.lt/electronic_resistor_0603_2000_ohm)
 - [electronic_resistor_0603_200_ohm](045.md#group-35) · 1–10 of 10 · [OOMP part](https://oom.lt/electronic_resistor_0603_200_ohm)
 - [electronic_resistor_0603_20_ohm](045.md#group-36) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_resistor_0603_20_ohm)
@@ -1807,8 +1949,8 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_resistor_0603_220000_ohm](045.md#group-42) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_resistor_0603_220000_ohm)
 - [electronic_resistor_0603_22000_ohm](045.md#group-43) · 1–22 of 22 · [OOMP part](https://oom.lt/electronic_resistor_0603_22000_ohm)
 - [electronic_resistor_0603_2200_ohm](046.md#group-1) · 1–219 of 219 · [OOMP part](https://oom.lt/electronic_resistor_0603_2200_ohm)
-- [electronic_resistor_0603_220_ohm](046.md#group-2) · 1–15 of 15 · [OOMP part](https://oom.lt/electronic_resistor_0603_220_ohm)
-- [electronic_resistor_0603_22_ohm](046.md#group-3) · 1–58 of 58 · [OOMP part](https://oom.lt/electronic_resistor_0603_22_ohm)
+- [electronic_resistor_0603_220_ohm](046.md#group-2) · 1–16 of 16 · [OOMP part](https://oom.lt/electronic_resistor_0603_220_ohm)
+- [electronic_resistor_0603_22_ohm](046.md#group-3) · 1–59 of 59 · [OOMP part](https://oom.lt/electronic_resistor_0603_22_ohm)
 - [electronic_resistor_0603_24000_ohm](046.md#group-4) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_24000_ohm)
 - [electronic_resistor_0603_240_ohm](046.md#group-5) · 1–37 of 37 · [OOMP part](https://oom.lt/electronic_resistor_0603_240_ohm)
 - [electronic_resistor_0603_24900_ohm](046.md#group-6) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_24900_ohm)
@@ -1817,93 +1959,95 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_resistor_0603_264000_ohm](046.md#group-9) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_264000_ohm)
 - [electronic_resistor_0603_26700_ohm](046.md#group-10) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_26700_ohm)
 - [electronic_resistor_0603_27000_ohm](046.md#group-11) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_27000_ohm)
-- [electronic_resistor_0603_27_ohm](046.md#group-12) · 1–39 of 39 · [OOMP part](https://oom.lt/electronic_resistor_0603_27_ohm)
-- [electronic_resistor_0603_280000_ohm](046.md#group-13) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_280000_ohm)
-- [electronic_resistor_0603_28000_ohm](046.md#group-14) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_28000_ohm)
-- [electronic_resistor_0603_2800_ohm](046.md#group-15) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_2800_ohm)
-- [electronic_resistor_0603_287_ohm](046.md#group-16) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_287_ohm)
-- [electronic_resistor_0603_2_1_ohm](046.md#group-17) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_2_1_ohm)
-- [electronic_resistor_0603_2_2_ohm](046.md#group-18) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_2_2_ohm)
-- [electronic_resistor_0603_2_7_ohm](046.md#group-19) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_2_7_ohm)
-- [electronic_resistor_0603_2_ohm](046.md#group-20) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_2_ohm)
-- [electronic_resistor_0603_300000_ohm](046.md#group-21) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_resistor_0603_300000_ohm)
-- [electronic_resistor_0603_30000_ohm](046.md#group-22) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_30000_ohm)
-- [electronic_resistor_0603_300_ohm](046.md#group-23) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_resistor_0603_300_ohm)
-- [electronic_resistor_0603_30100_ohm](046.md#group-24) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0603_30100_ohm)
-- [electronic_resistor_0603_3300000_ohm](046.md#group-25) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_3300000_ohm)
-- [electronic_resistor_0603_33000_ohm](046.md#group-26) · 1–17 of 17 · [OOMP part](https://oom.lt/electronic_resistor_0603_33000_ohm)
+- [electronic_resistor_0603_2700_ohm](046.md#group-12) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_2700_ohm)
+- [electronic_resistor_0603_270_ohm](046.md#group-13) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_270_ohm)
+- [electronic_resistor_0603_27_ohm](046.md#group-14) · 1–40 of 40 · [OOMP part](https://oom.lt/electronic_resistor_0603_27_ohm)
+- [electronic_resistor_0603_280000_ohm](046.md#group-15) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_280000_ohm)
+- [electronic_resistor_0603_28000_ohm](046.md#group-16) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_28000_ohm)
+- [electronic_resistor_0603_2800_ohm](046.md#group-17) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_2800_ohm)
+- [electronic_resistor_0603_287_ohm](046.md#group-18) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_287_ohm)
+- [electronic_resistor_0603_2_1_ohm](046.md#group-19) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_2_1_ohm)
+- [electronic_resistor_0603_2_2_ohm](046.md#group-20) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_2_2_ohm)
+- [electronic_resistor_0603_2_7_ohm](046.md#group-21) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_2_7_ohm)
+- [electronic_resistor_0603_2_ohm](046.md#group-22) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_2_ohm)
+- [electronic_resistor_0603_300000_ohm](046.md#group-23) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_resistor_0603_300000_ohm)
+- [electronic_resistor_0603_30000_ohm](046.md#group-24) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0603_30000_ohm)
+- [electronic_resistor_0603_300_ohm](046.md#group-25) · 1–10 of 10 · [OOMP part](https://oom.lt/electronic_resistor_0603_300_ohm)
+- [electronic_resistor_0603_30100_ohm](046.md#group-26) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0603_30100_ohm)
+- [electronic_resistor_0603_3300000_ohm](046.md#group-27) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_3300000_ohm)
+- [electronic_resistor_0603_33000_ohm](046.md#group-28) · 1–17 of 17 · [OOMP part](https://oom.lt/electronic_resistor_0603_33000_ohm)
 - [electronic_resistor_0603_3300_ohm](047.md#group-1) · 1–25 of 25 · [OOMP part](https://oom.lt/electronic_resistor_0603_3300_ohm)
 - [electronic_resistor_0603_330_ohm](047.md#group-2) · 1–100 of 100 · [OOMP part](https://oom.lt/electronic_resistor_0603_330_ohm)
 - [electronic_resistor_0603_33_ohm](047.md#group-3) · 1–32 of 32 · [OOMP part](https://oom.lt/electronic_resistor_0603_33_ohm)
 - [electronic_resistor_0603_348000_ohm](047.md#group-4) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_348000_ohm)
 - [electronic_resistor_0603_360000_ohm](047.md#group-5) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_360000_ohm)
 - [electronic_resistor_0603_365000_ohm](047.md#group-6) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_365000_ohm)
-- [electronic_resistor_0603_390000_ohm](047.md#group-7) · 1–15 of 15 · [OOMP part](https://oom.lt/electronic_resistor_0603_390000_ohm)
+- [electronic_resistor_0603_390000_ohm](047.md#group-7) · 1–16 of 16 · [OOMP part](https://oom.lt/electronic_resistor_0603_390000_ohm)
 - [electronic_resistor_0603_39000_ohm](047.md#group-8) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_39000_ohm)
-- [electronic_resistor_0603_3900_ohm](047.md#group-9) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_3900_ohm)
+- [electronic_resistor_0603_3900_ohm](047.md#group-9) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0603_3900_ohm)
 - [electronic_resistor_0603_390_ohm](047.md#group-10) · 1–19 of 19 · [OOMP part](https://oom.lt/electronic_resistor_0603_390_ohm)
 - [electronic_resistor_0603_43000_ohm](047.md#group-11) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_43000_ohm)
 - [electronic_resistor_0603_4300_ohm](047.md#group-12) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_4300_ohm)
 - [electronic_resistor_0603_453000_ohm](047.md#group-13) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0603_453000_ohm)
 - [electronic_resistor_0603_470000_ohm](047.md#group-14) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_470000_ohm)
-- [electronic_resistor_0603_47000_ohm](047.md#group-15) · 1–70 of 70 · [OOMP part](https://oom.lt/electronic_resistor_0603_47000_ohm)
-- [electronic_resistor_0603_4700_ohm](048.md#group-1) · 1–223 of 223 · [OOMP part](https://oom.lt/electronic_resistor_0603_4700_ohm)
+- [electronic_resistor_0603_47000_ohm](047.md#group-15) · 1–73 of 73 · [OOMP part](https://oom.lt/electronic_resistor_0603_47000_ohm)
+- [electronic_resistor_0603_4700_ohm](048.md#group-1) · 1–224 of 224 · [OOMP part](https://oom.lt/electronic_resistor_0603_4700_ohm)
 - [electronic_resistor_0603_470_ohm](048.md#group-2) · 1–59 of 59 · [OOMP part](https://oom.lt/electronic_resistor_0603_470_ohm)
-- [electronic_resistor_0603_47_ohm](048.md#group-3) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_47_ohm)
+- [electronic_resistor_0603_47_ohm](048.md#group-3) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_resistor_0603_47_ohm)
 - [electronic_resistor_0603_487000_ohm](048.md#group-4) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_487000_ohm)
 - [electronic_resistor_0603_49900_ohm](048.md#group-5) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_49900_ohm)
 - [electronic_resistor_0603_49_9_ohm](048.md#group-6) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_resistor_0603_49_9_ohm)
 - [electronic_resistor_0603_4_3_ohm](048.md#group-7) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_4_3_ohm)
 - [electronic_resistor_0603_4_7_ohm](048.md#group-8) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0603_4_7_ohm)
 - [electronic_resistor_0603_51000_ohm](048.md#group-9) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_51000_ohm)
-- [electronic_resistor_0603_5100_ohm](048.md#group-10) · 1–137 of 137 · [OOMP part](https://oom.lt/electronic_resistor_0603_5100_ohm)
+- [electronic_resistor_0603_5100_ohm](048.md#group-10) · 1–139 of 139 · [OOMP part](https://oom.lt/electronic_resistor_0603_5100_ohm)
 - [electronic_resistor_0603_510_ohm](048.md#group-11) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_510_ohm)
-- [electronic_resistor_0603_51_ohm](048.md#group-12) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0603_51_ohm)
-- [electronic_resistor_0603_523000_ohm](048.md#group-13) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_523000_ohm)
-- [electronic_resistor_0603_53600_ohm](048.md#group-14) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_53600_ohm)
-- [electronic_resistor_0603_549000_ohm](049.md#group-1) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_549000_ohm)
-- [electronic_resistor_0603_560000_ohm](049.md#group-2) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0603_560000_ohm)
-- [electronic_resistor_0603_56000_ohm](049.md#group-3) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0603_56000_ohm)
-- [electronic_resistor_0603_5600_ohm](049.md#group-4) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_5600_ohm)
-- [electronic_resistor_0603_560_ohm](049.md#group-5) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_560_ohm)
-- [electronic_resistor_0603_5620_ohm](049.md#group-6) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0603_5620_ohm)
-- [electronic_resistor_0603_59000_ohm](049.md#group-7) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_59000_ohm)
-- [electronic_resistor_0603_590_ohm](049.md#group-8) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_590_ohm)
-- [electronic_resistor_0603_5_6_ohm](049.md#group-9) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_5_6_ohm)
-- [electronic_resistor_0603_60000_ohm](049.md#group-10) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_60000_ohm)
-- [electronic_resistor_0603_62000_ohm](049.md#group-11) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_62000_ohm)
-- [electronic_resistor_0603_6490_ohm](049.md#group-12) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_6490_ohm)
-- [electronic_resistor_0603_680000_ohm](049.md#group-13) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_resistor_0603_680000_ohm)
-- [electronic_resistor_0603_6800_ohm](049.md#group-14) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_6800_ohm)
-- [electronic_resistor_0603_680_ohm](049.md#group-15) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_680_ohm)
-- [electronic_resistor_0603_68100_ohm](049.md#group-16) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0603_68100_ohm)
-- [electronic_resistor_0603_68_ohm](049.md#group-17) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_resistor_0603_68_ohm)
-- [electronic_resistor_0603_715_ohm](049.md#group-18) · 1–16 of 16 · [OOMP part](https://oom.lt/electronic_resistor_0603_715_ohm)
-- [electronic_resistor_0603_732000_ohm](049.md#group-19) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_732000_ohm)
-- [electronic_resistor_0603_750000_ohm](049.md#group-20) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0603_750000_ohm)
-- [electronic_resistor_0603_75000_ohm](049.md#group-21) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_resistor_0603_75000_ohm)
-- [electronic_resistor_0603_7500_ohm](049.md#group-22) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_7500_ohm)
-- [electronic_resistor_0603_750_ohm](049.md#group-23) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_750_ohm)
-- [electronic_resistor_0603_75_ohm](049.md#group-24) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_75_ohm)
-- [electronic_resistor_0603_787_ohm](049.md#group-25) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0603_787_ohm)
-- [electronic_resistor_0603_806000_ohm](049.md#group-26) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_806000_ohm)
-- [electronic_resistor_0603_820000_ohm](049.md#group-27) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_820000_ohm)
-- [electronic_resistor_0603_8200_ohm](049.md#group-28) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_resistor_0603_8200_ohm)
-- [electronic_resistor_0603_86600_ohm](049.md#group-29) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_86600_ohm)
-- [electronic_resistor_0603_8_2_ohm](049.md#group-30) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_8_2_ohm)
-- [electronic_resistor_0603_910_ohm](049.md#group-31) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_910_ohm)
-- [electronic_resistor_0603_93100_ohm](049.md#group-32) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_93100_ohm)
-- [electronic_resistor_0603_9760_ohm](049.md#group-33) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_9760_ohm)
-- [electronic_resistor_0805_0_1_ohm](049.md#group-34) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_0_1_ohm)
-- [electronic_resistor_0805_0_22_ohm](049.md#group-35) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0805_0_22_ohm)
-- [electronic_resistor_0805_0_3_ohm](049.md#group-36) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_0_3_ohm)
-- [electronic_resistor_0805_0_47_ohm](049.md#group-37) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_resistor_0805_0_47_ohm)
-- [electronic_resistor_0805_0_ohm](049.md#group-38) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0805_0_ohm)
-- [electronic_resistor_0805_1000000_ohm](049.md#group-39) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_resistor_0805_1000000_ohm)
-- [electronic_resistor_0805_100000_ohm](049.md#group-40) · 1–38 of 38 · [OOMP part](https://oom.lt/electronic_resistor_0805_100000_ohm)
-- [electronic_resistor_0805_10000_ohm](049.md#group-41) · 1–177 of 177 · [OOMP part](https://oom.lt/electronic_resistor_0805_10000_ohm)
-- [electronic_resistor_0805_1000_ohm](050.md#group-1) · 1–86 of 86 · [OOMP part](https://oom.lt/electronic_resistor_0805_1000_ohm)
-- [electronic_resistor_0805_100_ohm](050.md#group-2) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_resistor_0805_100_ohm)
+- [electronic_resistor_0603_51_ohm](049.md#group-1) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0603_51_ohm)
+- [electronic_resistor_0603_523000_ohm](049.md#group-2) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_523000_ohm)
+- [electronic_resistor_0603_53600_ohm](049.md#group-3) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_53600_ohm)
+- [electronic_resistor_0603_549000_ohm](049.md#group-4) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_549000_ohm)
+- [electronic_resistor_0603_560000_ohm](049.md#group-5) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0603_560000_ohm)
+- [electronic_resistor_0603_56000_ohm](049.md#group-6) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_56000_ohm)
+- [electronic_resistor_0603_5600_ohm](049.md#group-7) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_5600_ohm)
+- [electronic_resistor_0603_560_ohm](049.md#group-8) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_560_ohm)
+- [electronic_resistor_0603_5620_ohm](049.md#group-9) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0603_5620_ohm)
+- [electronic_resistor_0603_59000_ohm](049.md#group-10) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_59000_ohm)
+- [electronic_resistor_0603_590_ohm](049.md#group-11) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_590_ohm)
+- [electronic_resistor_0603_5_6_ohm](049.md#group-12) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_5_6_ohm)
+- [electronic_resistor_0603_60000_ohm](049.md#group-13) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_60000_ohm)
+- [electronic_resistor_0603_62000_ohm](049.md#group-14) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_62000_ohm)
+- [electronic_resistor_0603_6490_ohm](049.md#group-15) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_6490_ohm)
+- [electronic_resistor_0603_680000_ohm](049.md#group-16) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_resistor_0603_680000_ohm)
+- [electronic_resistor_0603_6800_ohm](049.md#group-17) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_6800_ohm)
+- [electronic_resistor_0603_680_ohm](049.md#group-18) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_680_ohm)
+- [electronic_resistor_0603_68100_ohm](049.md#group-19) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0603_68100_ohm)
+- [electronic_resistor_0603_68_ohm](049.md#group-20) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_resistor_0603_68_ohm)
+- [electronic_resistor_0603_715_ohm](049.md#group-21) · 1–16 of 16 · [OOMP part](https://oom.lt/electronic_resistor_0603_715_ohm)
+- [electronic_resistor_0603_732000_ohm](049.md#group-22) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_732000_ohm)
+- [electronic_resistor_0603_750000_ohm](049.md#group-23) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0603_750000_ohm)
+- [electronic_resistor_0603_75000_ohm](049.md#group-24) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_resistor_0603_75000_ohm)
+- [electronic_resistor_0603_7500_ohm](049.md#group-25) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_7500_ohm)
+- [electronic_resistor_0603_750_ohm](049.md#group-26) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_750_ohm)
+- [electronic_resistor_0603_75_ohm](049.md#group-27) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_75_ohm)
+- [electronic_resistor_0603_787_ohm](049.md#group-28) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0603_787_ohm)
+- [electronic_resistor_0603_806000_ohm](049.md#group-29) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_806000_ohm)
+- [electronic_resistor_0603_820000_ohm](049.md#group-30) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_820000_ohm)
+- [electronic_resistor_0603_8200_ohm](049.md#group-31) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_resistor_0603_8200_ohm)
+- [electronic_resistor_0603_86600_ohm](049.md#group-32) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_86600_ohm)
+- [electronic_resistor_0603_8_2_ohm](049.md#group-33) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_8_2_ohm)
+- [electronic_resistor_0603_910_ohm](049.md#group-34) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0603_910_ohm)
+- [electronic_resistor_0603_93100_ohm](049.md#group-35) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0603_93100_ohm)
+- [electronic_resistor_0603_9760_ohm](049.md#group-36) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0603_9760_ohm)
+- [electronic_resistor_0805_0_1_ohm](049.md#group-37) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_0_1_ohm)
+- [electronic_resistor_0805_0_22_ohm](049.md#group-38) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0805_0_22_ohm)
+- [electronic_resistor_0805_0_3_ohm](049.md#group-39) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_0_3_ohm)
+- [electronic_resistor_0805_0_47_ohm](049.md#group-40) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_resistor_0805_0_47_ohm)
+- [electronic_resistor_0805_0_ohm](049.md#group-41) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0805_0_ohm)
+- [electronic_resistor_0805_1000000_ohm](049.md#group-42) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_resistor_0805_1000000_ohm)
+- [electronic_resistor_0805_100000_ohm](049.md#group-43) · 1–39 of 39 · [OOMP part](https://oom.lt/electronic_resistor_0805_100000_ohm)
+- [electronic_resistor_0805_10000_ohm](049.md#group-44) · 1–179 of 179 · [OOMP part](https://oom.lt/electronic_resistor_0805_10000_ohm)
+- [electronic_resistor_0805_1000_ohm](050.md#group-1) · 1–87 of 87 · [OOMP part](https://oom.lt/electronic_resistor_0805_1000_ohm)
+- [electronic_resistor_0805_100_ohm](050.md#group-2) · 1–14 of 14 · [OOMP part](https://oom.lt/electronic_resistor_0805_100_ohm)
 - [electronic_resistor_0805_105000_ohm](050.md#group-3) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_105000_ohm)
 - [electronic_resistor_0805_10_ohm](050.md#group-4) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_resistor_0805_10_ohm)
 - [electronic_resistor_0805_12000_ohm](050.md#group-5) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_12000_ohm)
@@ -1911,61 +2055,72 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_resistor_0805_14700_ohm](050.md#group-7) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_14700_ohm)
 - [electronic_resistor_0805_150000_ohm](050.md#group-8) · 1–8 of 8 · [OOMP part](https://oom.lt/electronic_resistor_0805_150000_ohm)
 - [electronic_resistor_0805_15000_ohm](050.md#group-9) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_15000_ohm)
-- [electronic_resistor_0805_150_ohm](050.md#group-10) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_150_ohm)
+- [electronic_resistor_0805_150_ohm](050.md#group-10) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0805_150_ohm)
 - [electronic_resistor_0805_1870000_ohm](050.md#group-11) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0805_1870000_ohm)
 - [electronic_resistor_0805_200000_ohm](050.md#group-12) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0805_200000_ohm)
-- [electronic_resistor_0805_20000_ohm](050.md#group-13) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_resistor_0805_20000_ohm)
-- [electronic_resistor_0805_2000_ohm](050.md#group-14) · 1–14 of 14 · [OOMP part](https://oom.lt/electronic_resistor_0805_2000_ohm)
-- [electronic_resistor_0805_20_ohm](050.md#group-15) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_20_ohm)
-- [electronic_resistor_0805_220000_ohm](050.md#group-16) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_220000_ohm)
-- [electronic_resistor_0805_22000_ohm](050.md#group-17) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_22000_ohm)
-- [electronic_resistor_0805_2200_ohm](050.md#group-18) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_resistor_0805_2200_ohm)
-- [electronic_resistor_0805_220_ohm](050.md#group-19) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_resistor_0805_220_ohm)
-- [electronic_resistor_0805_22_ohm](050.md#group-20) · 1–18 of 18 · [OOMP part](https://oom.lt/electronic_resistor_0805_22_ohm)
-- [electronic_resistor_0805_24_ohm](050.md#group-21) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_24_ohm)
-- [electronic_resistor_0805_270000_ohm](050.md#group-22) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0805_270000_ohm)
-- [electronic_resistor_0805_27000_ohm](050.md#group-23) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_27000_ohm)
-- [electronic_resistor_0805_2_ohm](050.md#group-24) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_2_ohm)
-- [electronic_resistor_0805_30000_ohm](050.md#group-25) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_30000_ohm)
-- [electronic_resistor_0805_3300_ohm](050.md#group-26) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0805_3300_ohm)
-- [electronic_resistor_0805_330_ohm](050.md#group-27) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_330_ohm)
-- [electronic_resistor_0805_33_ohm](050.md#group-28) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_33_ohm)
-- [electronic_resistor_0805_340000_ohm](050.md#group-29) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0805_340000_ohm)
-- [electronic_resistor_0805_390000_ohm](050.md#group-30) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_resistor_0805_390000_ohm)
-- [electronic_resistor_0805_3900_ohm](050.md#group-31) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_resistor_0805_3900_ohm)
-- [electronic_resistor_0805_3_ohm](050.md#group-32) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_3_ohm)
-- [electronic_resistor_0805_43000_ohm](050.md#group-33) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_43000_ohm)
-- [electronic_resistor_0805_47000_ohm](050.md#group-34) · 1–11 of 11 · [OOMP part](https://oom.lt/electronic_resistor_0805_47000_ohm)
-- [electronic_resistor_0805_4700_ohm](050.md#group-35) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_resistor_0805_4700_ohm)
-- [electronic_resistor_0805_470_ohm](050.md#group-36) · 1–35 of 35 · [OOMP part](https://oom.lt/electronic_resistor_0805_470_ohm)
-- [electronic_resistor_0805_47_ohm](050.md#group-37) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_47_ohm)
-- [electronic_resistor_0805_49900_ohm](050.md#group-38) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0805_49900_ohm)
-- [electronic_resistor_0805_68000_ohm](050.md#group-39) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_68000_ohm)
-- [electronic_resistor_0805_68_ohm](050.md#group-40) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_68_ohm)
-- [electronic_resistor_0805_75000_ohm](050.md#group-41) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_resistor_0805_75000_ohm)
-- [electronic_resistor_0805_7500_ohm](050.md#group-42) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_7500_ohm)
-- [electronic_resistor_0805_750_ohm](050.md#group-43) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_750_ohm)
-- [electronic_resistor_0805_82_ohm](050.md#group-44) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_82_ohm)
-- [electronic_resistor_0805_8_2_ohm](050.md#group-45) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_8_2_ohm)
-- [electronic_resistor_0805_910000_ohm](050.md#group-46) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_910000_ohm)
-- [electronic_resistor_1206_0_01_ohm](050.md#group-47) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_1206_0_01_ohm)
-- [electronic_resistor_1206_0_05_ohm](050.md#group-48) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_1206_0_05_ohm)
-- [electronic_resistor_1206_0_12_ohm](050.md#group-49) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_1206_0_12_ohm)
-- [electronic_resistor_1206_0_2_ohm](050.md#group-50) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_1206_0_2_ohm)
-- [electronic_resistor_1206_10000_ohm](050.md#group-51) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_1206_10000_ohm)
-- [electronic_resistor_1206_10_ohm](050.md#group-52) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_1206_10_ohm)
-- [electronic_resistor_1206_1_74_ohm](050.md#group-53) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_1206_1_74_ohm)
-- [electronic_resistor_1206_470_ohm](050.md#group-54) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_1206_470_ohm)
-- [electronic_resistor_1206_49_9_ohm](050.md#group-55) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_1206_49_9_ohm)
-- [electronic_resistor_1210_0_1_ohm](050.md#group-56) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_1210_0_1_ohm)
-- [electronic_resistor_2512_0_015_ohm](050.md#group-57) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_2512_0_015_ohm)
-- [electronic_resistor_2512_0_058_ohm](050.md#group-58) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_2512_0_058_ohm)
-- [electronic_resistor_2512_0_05_ohm](050.md#group-59) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_2512_0_05_ohm)
-- [electronic_resistor_2512_0_1_ohm](050.md#group-60) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_2512_0_1_ohm)
-- [electronic_resistor_2512_0_2_ohm](050.md#group-61) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_2512_0_2_ohm)
-- [electronic_resistor_2512_13_3_ohm](050.md#group-62) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_2512_13_3_ohm)
-- [electronic_resistor_array_4_x_0603_convex_1000000_ohm_8_pin](050.md#group-63) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_array_4_x_0603_convex_1000000_ohm_8_pin)
-- [electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin](050.md#group-64) · 1–20 of 20 · [OOMP part](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin)
+- [electronic_resistor_0805_20000_ohm](050.md#group-13) · 1–14 of 14 · [OOMP part](https://oom.lt/electronic_resistor_0805_20000_ohm)
+- [electronic_resistor_0805_2000_ohm](050.md#group-14) · 1–21 of 21 · [OOMP part](https://oom.lt/electronic_resistor_0805_2000_ohm)
+- [electronic_resistor_0805_200_ohm](050.md#group-15) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_200_ohm)
+- [electronic_resistor_0805_20_ohm](050.md#group-16) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_20_ohm)
+- [electronic_resistor_0805_220000_ohm](050.md#group-17) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_220000_ohm)
+- [electronic_resistor_0805_22000_ohm](050.md#group-18) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_22000_ohm)
+- [electronic_resistor_0805_2200_ohm](050.md#group-19) · 1–13 of 13 · [OOMP part](https://oom.lt/electronic_resistor_0805_2200_ohm)
+- [electronic_resistor_0805_220_ohm](050.md#group-20) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_resistor_0805_220_ohm)
+- [electronic_resistor_0805_22_ohm](050.md#group-21) · 1–18 of 18 · [OOMP part](https://oom.lt/electronic_resistor_0805_22_ohm)
+- [electronic_resistor_0805_24_ohm](050.md#group-22) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_24_ohm)
+- [electronic_resistor_0805_270000_ohm](050.md#group-23) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_0805_270000_ohm)
+- [electronic_resistor_0805_27000_ohm](050.md#group-24) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_27000_ohm)
+- [electronic_resistor_0805_2_ohm](050.md#group-25) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_2_ohm)
+- [electronic_resistor_0805_30000_ohm](050.md#group-26) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_30000_ohm)
+- [electronic_resistor_0805_330000_ohm](050.md#group-27) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_330000_ohm)
+- [electronic_resistor_0805_3300_ohm](050.md#group-28) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_resistor_0805_3300_ohm)
+- [electronic_resistor_0805_330_ohm](050.md#group-29) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_330_ohm)
+- [electronic_resistor_0805_33_ohm](050.md#group-30) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_33_ohm)
+- [electronic_resistor_0805_340000_ohm](050.md#group-31) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0805_340000_ohm)
+- [electronic_resistor_0805_390000_ohm](050.md#group-32) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_resistor_0805_390000_ohm)
+- [electronic_resistor_0805_3900_ohm](050.md#group-33) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_resistor_0805_3900_ohm)
+- [electronic_resistor_0805_3_ohm](050.md#group-34) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_3_ohm)
+- [electronic_resistor_0805_43000_ohm](050.md#group-35) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_43000_ohm)
+- [electronic_resistor_0805_47000_ohm](050.md#group-36) · 1–11 of 11 · [OOMP part](https://oom.lt/electronic_resistor_0805_47000_ohm)
+- [electronic_resistor_0805_4700_ohm](050.md#group-37) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_resistor_0805_4700_ohm)
+- [electronic_resistor_0805_470_ohm](050.md#group-38) · 1–35 of 35 · [OOMP part](https://oom.lt/electronic_resistor_0805_470_ohm)
+- [electronic_resistor_0805_47_ohm](050.md#group-39) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_47_ohm)
+- [electronic_resistor_0805_49900_ohm](050.md#group-40) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_0805_49900_ohm)
+- [electronic_resistor_0805_5100_ohm](050.md#group-41) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_5100_ohm)
+- [electronic_resistor_0805_510_ohm](050.md#group-42) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_510_ohm)
+- [electronic_resistor_0805_68000_ohm](050.md#group-43) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_68000_ohm)
+- [electronic_resistor_0805_68_ohm](050.md#group-44) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_0805_68_ohm)
+- [electronic_resistor_0805_75000_ohm](050.md#group-45) · 1–9 of 9 · [OOMP part](https://oom.lt/electronic_resistor_0805_75000_ohm)
+- [electronic_resistor_0805_7500_ohm](050.md#group-46) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_7500_ohm)
+- [electronic_resistor_0805_750_ohm](050.md#group-47) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_750_ohm)
+- [electronic_resistor_0805_82_ohm](050.md#group-48) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_82_ohm)
+- [electronic_resistor_0805_8_2_ohm](050.md#group-49) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_8_2_ohm)
+- [electronic_resistor_0805_910000_ohm](050.md#group-50) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_0805_910000_ohm)
+- [electronic_resistor_1206_0_01_ohm](050.md#group-51) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_1206_0_01_ohm)
+- [electronic_resistor_1206_0_05_ohm](050.md#group-52) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_1206_0_05_ohm)
+- [electronic_resistor_1206_0_12_ohm](050.md#group-53) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_1206_0_12_ohm)
+- [electronic_resistor_1206_0_2_ohm](050.md#group-54) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_1206_0_2_ohm)
+- [electronic_resistor_1206_1000000_ohm](050.md#group-55) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_1206_1000000_ohm)
+- [electronic_resistor_1206_10000_ohm](050.md#group-56) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_1206_10000_ohm)
+- [electronic_resistor_1206_1000_ohm](050.md#group-57) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_1206_1000_ohm)
+- [electronic_resistor_1206_10_ohm](050.md#group-58) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_1206_10_ohm)
+- [electronic_resistor_1206_1500_ohm](050.md#group-59) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_1206_1500_ohm)
+- [electronic_resistor_1206_1_74_ohm](050.md#group-60) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_1206_1_74_ohm)
+- [electronic_resistor_1206_3300_ohm](050.md#group-61) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_1206_3300_ohm)
+- [electronic_resistor_1206_470_ohm](050.md#group-62) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_1206_470_ohm)
+- [electronic_resistor_1206_49_9_ohm](050.md#group-63) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_1206_49_9_ohm)
+- [electronic_resistor_1206_5100_ohm](050.md#group-64) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_1206_5100_ohm)
+- [electronic_resistor_1206_6800_ohm](050.md#group-65) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_1206_6800_ohm)
+- [electronic_resistor_1206_6_8_ohm](050.md#group-66) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_1206_6_8_ohm)
+- [electronic_resistor_1210_0_1_ohm](050.md#group-67) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_1210_0_1_ohm)
+- [electronic_resistor_2512_0_015_ohm](050.md#group-68) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_2512_0_015_ohm)
+- [electronic_resistor_2512_0_058_ohm](050.md#group-69) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_2512_0_058_ohm)
+- [electronic_resistor_2512_0_05_ohm](050.md#group-70) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_2512_0_05_ohm)
+- [electronic_resistor_2512_0_1_ohm](050.md#group-71) · 1–4 of 4 · [OOMP part](https://oom.lt/electronic_resistor_2512_0_1_ohm)
+- [electronic_resistor_2512_0_2_ohm](050.md#group-72) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_resistor_2512_0_2_ohm)
+- [electronic_resistor_2512_13_3_ohm](050.md#group-73) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_2512_13_3_ohm)
+- [electronic_resistor_array_4_x_0603_convex_1000000_ohm_8_pin](050.md#group-74) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_resistor_array_4_x_0603_convex_1000000_ohm_8_pin)
+- [electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin](050.md#group-75) · 1–20 of 20 · [OOMP part](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin)
 - [electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin](051.md#group-1) · 1–214 of 214 · [OOMP part](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin)
 - [electronic_resistor_array_4_x_0603_convex_1000_ohm_8_pin](051.md#group-2) · 1–7 of 7 · [OOMP part](https://oom.lt/electronic_resistor_array_4_x_0603_convex_1000_ohm_8_pin)
 - [electronic_resistor_array_4_x_0603_convex_100_ohm_8_pin](051.md#group-3) · 1–5 of 5 · [OOMP part](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100_ohm_8_pin)
@@ -2006,7 +2161,7 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [electronic_switch_tactile_surface_mount_ck_rkb2sjg250smtrlfs](052.md#group-5) · 1–12 of 12 · [OOMP part](https://oom.lt/electronic_switch_tactile_surface_mount_ck_rkb2sjg250smtrlfs)
 - [electronic_switch_tactile_surface_mount_omron_b3fs_100xp](052.md#group-6) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_switch_tactile_surface_mount_omron_b3fs_100xp)
 - [electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w](052.md#group-7) · 1–46 of 46 · [OOMP part](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w)
-- [electronic_switch_tactile_surface_mount_pts810](052.md#group-8) · 1–2 of 2 · [OOMP part](https://oom.lt/electronic_switch_tactile_surface_mount_pts810)
+- [electronic_switch_tactile_surface_mount_pts810](052.md#group-8) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_switch_tactile_surface_mount_pts810)
 - [electronic_switch_tactile_surface_mount_switronic_it_1109s](052.md#group-9) · 1–1 of 1 · [OOMP part](https://oom.lt/electronic_switch_tactile_surface_mount_switronic_it_1109s)
 - [electronic_switch_tactile_surface_mount_xunpu_ts_1088_ar02016](052.md#group-10) · 1–6 of 6 · [OOMP part](https://oom.lt/electronic_switch_tactile_surface_mount_xunpu_ts_1088_ar02016)
 - [electronic_transformer_surface_mount_usb_coilcraft_rfcmf1220100m4t](052.md#group-11) · 1–3 of 3 · [OOMP part](https://oom.lt/electronic_transformer_surface_mount_usb_coilcraft_rfcmf1220100m4t)
@@ -2037,1934 +2192,2164 @@ Function provenance follows MCP. Interface, form and complexity are inferred. Ma
 - [ENS-160](053.md#group-15) · 1–1 of 1
 - [ENS160](053.md#group-16) · 1–2 of 2
 - [ENS161](053.md#group-17) · 1–1 of 1
-- [ESD Diode](053.md#group-18) · 1–11 of 11
-- [ESLOV RA](053.md#group-19) · 1–1 of 1
-- [ESP-12](053.md#group-20) · 1–2 of 2
-- [ESP-32-PICO-V3-02](053.md#group-21) · 1–1 of 1
-- [ESP-WROOM-3232D](053.md#group-22) · 1–5 of 5
-- [ESP-WROOM-3232D-DFMP](053.md#group-23) · 1–2 of 2
-- [ESP-WROOM-3232D-NARROW](053.md#group-24) · 1–3 of 3
-- [ESP-WROOM-32E](053.md#group-25) · 1–3 of 3
-- [ESP-WROOM-32EU](053.md#group-26) · 1–1 of 1
-- [ESP-WROOM-32NARROW](053.md#group-27) · 1–2 of 2
-- [ESP32](053.md#group-28) · 1–1 of 1
-- [ESP32-C3FH4](053.md#group-29) · 1–1 of 1
-- [ESP32-C5-WROOM-1](053.md#group-30) · 1–2 of 2
-- [ESP32-C6-MINI-1](053.md#group-31) · 1–1 of 1
-- [ESP32-C6-MINI_MINI](053.md#group-32) · 1–2 of 2
-- [ESP32-C6-WROOM-1-NARROW](053.md#group-33) · 1–1 of 1
-- [ESP32-DevKitC](053.md#group-34) · 1–1 of 1
-- [ESP32-MINI-1](053.md#group-35) · 1–4 of 4
-- [ESP32-P4](053.md#group-36) · 1–2 of 2
-- [ESP32-PICO-MINI-02MINI](053.md#group-37) · 1–2 of 2
-- [ESP32-PICO-V3-02](053.md#group-38) · 1–2 of 2
-- [ESP32-S2-MODULE_MINI](053.md#group-39) · 1–3 of 3
-- [ESP32-S2-MODULE_WROVER](053.md#group-40) · 1–1 of 1
-- [ESP32-S2-WROOM](053.md#group-41) · 1–1 of 1
-- [ESP32-S2-WROVER](053.md#group-42) · 1–2 of 2
-- [ESP32-S2QFN54](053.md#group-43) · 1–2 of 2
-- [ESP32-S3-DevKitC](053.md#group-44) · 1–1 of 1
-- [ESP32-S3-MINI](053.md#group-45) · 1–1 of 1
-- [ESP32-S3-MINI-1](053.md#group-46) · 1–3 of 3
-- [ESP32-S3-MINI-1-N4R2](053.md#group-47) · 1–2 of 2
-- [ESP32-S3-WROOM](053.md#group-48) · 1–3 of 3
-- [ESP32-S3QFN54](053.md#group-49) · 1–1 of 1
-- [ESP32-WROVER-IE](053.md#group-50) · 1–1 of 1
-- [ESP3212](053.md#group-51) · 1–1 of 1
-- [ESP32_THING](053.md#group-52) · 1–1 of 1
-- [ESP32_THING_WO_ANT_KEEPOUT](053.md#group-53) · 1–2 of 2
-- [ESP32_WROOM32](053.md#group-54) · 1–8 of 8
-- [ESP32_WROOM32_SKINNY](053.md#group-55) · 1–1 of 1
-- [ESP8266](053.md#group-56) · 1–5 of 5
-- [EVQQ](053.md#group-57) · 1–4 of 4
-- [EVQQ2](053.md#group-58) · 1–2 of 2
-- [Ext.](053.md#group-59) · 1–1 of 1
-- [EYE_SPI_DISPLAY_FLIP](053.md#group-60) · 1–14 of 14
-- [EYE_SPI_DISPLAY_SLIM](053.md#group-61) · 1–2 of 2
-- [FACTORY_RESET](053.md#group-62) · 1–1 of 1
-- [FAN5331](053.md#group-63) · 1–1 of 1
-- [FB - 30 Ohm](053.md#group-64) · 1–1 of 1
-- [FB - 30Ohm](053.md#group-65) · 1–4 of 4
-- [FC-255 32.7680K-A3](053.md#group-66) · 1–1 of 1
-- [FDMA1024NZ](053.md#group-67) · 1–1 of 1
-- [FDS6630A](053.md#group-68) · 1–1 of 1
-- [FE310](053.md#group-69) · 1–2 of 2
-- [FeatherBottom](053.md#group-70) · 1–2 of 2
-- [FeatherTop](053.md#group-71) · 1–2 of 2
-- [FEATHERWING](053.md#group-72) · 1–26 of 26
-- [FEATHERWING_NODIM](053.md#group-73) · 1–20 of 20
-- [FEATHERWING_NOHOLES](053.md#group-74) · 1–2 of 2
-- [FEATHERWING_SMTDUAL](053.md#group-75) · 1–4 of 4
-- [FEATHERWING_SMTDUALNOHOLES](053.md#group-76) · 1–6 of 6
-- [female](053.md#group-77) · 1–1 of 1
-- [Female](053.md#group-78) · 1–1 of 1
-- [FERITE](053.md#group-79) · 1–1 of 1
-- [FERITTE](053.md#group-80) · 1–4 of 4
-- [FERRITE](053.md#group-81) · 1–18 of 18
+- [ER-TFT050-3](053.md#group-18) · 1–1 of 1
+- [ESD Diode](053.md#group-19) · 1–11 of 11
+- [ESDPSA0402V05](053.md#group-20) · 1–1 of 1
+- [ESLOV RA](053.md#group-21) · 1–1 of 1
+- [ESP-12](053.md#group-22) · 1–2 of 2
+- [ESP-12E/F](053.md#group-23) · 1–1 of 1
+- [ESP-32-PICO-V3-02](053.md#group-24) · 1–1 of 1
+- [ESP-WROOM-3232D](053.md#group-25) · 1–5 of 5
+- [ESP-WROOM-3232D-DFMP](053.md#group-26) · 1–2 of 2
+- [ESP-WROOM-3232D-NARROW](053.md#group-27) · 1–3 of 3
+- [ESP-WROOM-32E](053.md#group-28) · 1–3 of 3
+- [ESP-WROOM-32EU](053.md#group-29) · 1–1 of 1
+- [ESP-WROOM-32NARROW](053.md#group-30) · 1–2 of 2
+- [ESP-WROOM02](053.md#group-31) · 1–1 of 1
+- [ESP32](053.md#group-32) · 1–1 of 1
+- [ESP32-C3FH4](053.md#group-33) · 1–1 of 1
+- [ESP32-C5-WROOM-1](053.md#group-34) · 1–2 of 2
+- [ESP32-C6-MINI-1](053.md#group-35) · 1–1 of 1
+- [ESP32-C6-MINI_MINI](053.md#group-36) · 1–2 of 2
+- [ESP32-C6-WROOM-1-NARROW](053.md#group-37) · 1–1 of 1
+- [ESP32-DevKitC](053.md#group-38) · 1–1 of 1
+- [ESP32-MINI-1](053.md#group-39) · 1–4 of 4
+- [ESP32-P4](053.md#group-40) · 1–2 of 2
+- [ESP32-PICO-MINI-02MINI](053.md#group-41) · 1–2 of 2
+- [ESP32-PICO-V3-02](053.md#group-42) · 1–2 of 2
+- [ESP32-S2-MODULE_MINI](053.md#group-43) · 1–3 of 3
+- [ESP32-S2-MODULE_WROVER](053.md#group-44) · 1–1 of 1
+- [ESP32-S2-WROOM](053.md#group-45) · 1–1 of 1
+- [ESP32-S2-WROVER](053.md#group-46) · 1–2 of 2
+- [ESP32-S2QFN54](053.md#group-47) · 1–2 of 2
+- [ESP32-S3-DevKitC](053.md#group-48) · 1–1 of 1
+- [ESP32-S3-MINI](053.md#group-49) · 1–1 of 1
+- [ESP32-S3-MINI-1](053.md#group-50) · 1–3 of 3
+- [ESP32-S3-MINI-1-N4R2](053.md#group-51) · 1–2 of 2
+- [ESP32-S3-WROOM](053.md#group-52) · 1–3 of 3
+- [ESP32-S3QFN54](053.md#group-53) · 1–1 of 1
+- [esp32-wemos-d1-mini](053.md#group-54) · 1–1 of 1
+- [ESP32-WROVER-IE](053.md#group-55) · 1–1 of 1
+- [ESP3212](053.md#group-56) · 1–1 of 1
+- [ESP32_THING](053.md#group-57) · 1–1 of 1
+- [ESP32_THING_WO_ANT_KEEPOUT](053.md#group-58) · 1–2 of 2
+- [ESP32_WROOM32](053.md#group-59) · 1–8 of 8
+- [ESP32_WROOM32_SKINNY](053.md#group-60) · 1–1 of 1
+- [ESP8266](053.md#group-61) · 1–5 of 5
+- [EVQQ](053.md#group-62) · 1–4 of 4
+- [EVQQ2](053.md#group-63) · 1–2 of 2
+- [Ext.](053.md#group-64) · 1–1 of 1
+- [EYE_SPI_DISPLAY_FLIP](053.md#group-65) · 1–14 of 14
+- [EYE_SPI_DISPLAY_SLIM](053.md#group-66) · 1–2 of 2
+- [FACTORY_RESET](053.md#group-67) · 1–1 of 1
+- [FAN5331](053.md#group-68) · 1–1 of 1
+- [FB - 30 Ohm](053.md#group-69) · 1–1 of 1
+- [FB - 30Ohm](053.md#group-70) · 1–4 of 4
+- [FB_10Z_10A_WE-MPSB_1206](053.md#group-71) · 1–1 of 1
+- [FC-255 32.7680K-A3](053.md#group-72) · 1–1 of 1
+- [FDMA1024NZ](053.md#group-73) · 1–1 of 1
+- [FDS6630A](053.md#group-74) · 1–1 of 1
+- [FE310](053.md#group-75) · 1–2 of 2
+- [FE8.1](053.md#group-76) · 1–1 of 1
+- [FeatherBottom](053.md#group-77) · 1–2 of 2
+- [FeatherTop](053.md#group-78) · 1–2 of 2
+- [FEATHERWING](053.md#group-79) · 1–26 of 26
+- [FEATHERWING_NODIM](053.md#group-80) · 1–20 of 20
+- [FEATHERWING_NOHOLES](053.md#group-81) · 1–2 of 2
+- [FEATHERWING_SMTDUAL](053.md#group-82) · 1–4 of 4
+- [FEATHERWING_SMTDUALNOHOLES](053.md#group-83) · 1–6 of 6
+- [female](053.md#group-84) · 1–1 of 1
+- [Female](053.md#group-85) · 1–1 of 1
+- [FERITE](053.md#group-86) · 1–1 of 1
+- [FERITTE](053.md#group-87) · 1–4 of 4
+- [FERRITE](053.md#group-88) · 1–18 of 18
 - [Ferrite](054.md#group-1) · 1–38 of 38
 - [ferrite](054.md#group-2) · 1–9 of 9
 - [Ferrite 2.5k](054.md#group-3) · 1–1 of 1
 - [FERRITE_BEAD-120_OHM-0402](054.md#group-4) · 1–3 of 3
 - [FERRITE_BEAD-120_OHM-0402T](054.md#group-5) · 1–2 of 2
 - [FGPMMOPA6H](054.md#group-6) · 1–11 of 11
-- [FIN1017MX](054.md#group-7) · 1–1 of 1
-- [FKIT-RIBBON_CONNECTOR-2MM_L_REV2](054.md#group-8) · 1–1 of 1
-- [FKIT-RIBBON_CONNECTOR-2MM_R_REV2](054.md#group-9) · 1–1 of 1
-- [flash](054.md#group-10) · 1–1 of 1
-- [FLASH-WSON](054.md#group-11) · 1–1 of 1
-- [FLEX_SENSOR-4.5&quot;](054.md#group-12) · 1–1 of 1
-- [FLYING_JALAPENO](054.md#group-13) · 1–2 of 2
-- [FPC2354](054.md#group-14) · 1–1 of 1
-- [FPC_12_0.5MM_BACKFLIP](054.md#group-15) · 1–2 of 2
-- [FPC_4PIN_12969](054.md#group-16) · 1–3 of 3
-- [FPC_4PIN_MT](054.md#group-17) · 1–1 of 1
-- [FS3000](054.md#group-18) · 1–1 of 1
-- [FSM2JMTR](054.md#group-19) · 1–1 of 1
-- [FSUSB30MUX_MSOP10](054.md#group-20) · 1–1 of 1
-- [FSUSB42MUX](054.md#group-21) · 1–1 of 1
-- [FT230XQ](054.md#group-22) · 1–1 of 1
-- [FT231XQ-x ](054.md#group-23) · 1–2 of 2
-- [FT231XS-U](054.md#group-24) · 1–2 of 2
-- [FT232HQ](054.md#group-25) · 1–2 of 2
-- [FT232R](054.md#group-26) · 1–3 of 3
-- [FT232RL-BASICSSOP](054.md#group-27) · 1–4 of 4
-- [FT245RL](054.md#group-28) · 1–2 of 2
-- [FTDI](054.md#group-29) · 1–4 of 4
-- [FTDI Device](054.md#group-30) · 1–1 of 1
-- [FTDI_BASIC](054.md#group-31) · 1–2 of 2
-- [FTDI_BASICPTH](054.md#group-32) · 1–12 of 12
-- [FTDI_DEVICE](054.md#group-33) · 1–5 of 5
-- [FTS31XS-U](054.md#group-34) · 1–6 of 6
-- [FUSE](054.md#group-35) · 1–2 of 2
-- [FUSETE5](054.md#group-36) · 1–1 of 1
-- [FUSEX20MM](054.md#group-37) · 1–2 of 2
-- [FXAS21002C](054.md#group-38) · 1–1 of 1
-- [FXOS8700CQ](054.md#group-39) · 1–1 of 1
-- [G1040003D_LRA_CASTELLATED](054.md#group-40) · 1–1 of 1
-- [GA1A1S202WP](054.md#group-41) · 1–1 of 1
-- [GAIN](054.md#group-42) · 1–1 of 1
-- [GATOR_HOLE_PAIR](054.md#group-43) · 1–1 of 1
-- [GD25Q16](054.md#group-44) · 1–4 of 4
-- [GD25x16](054.md#group-45) · 1–5 of 5
-- [GEIGER_TUBELND712](054.md#group-46) · 1–1 of 1
-- [General](054.md#group-47) · 1–1 of 1
-- [Generic I2C EEPROM](054.md#group-48) · 1–1 of 1
-- [GENERIC QSPI](054.md#group-49) · 1–1 of 1
-- [Generic SPI Flash](054.md#group-50) · 1–2 of 2
-- [GENERIC-SOIC8](054.md#group-51) · 1–1 of 1
-- [GENERIC_IR_RECV_IRM-H6XXT](054.md#group-52) · 1–3 of 3
-- [GM-102B](054.md#group-53) · 1–1 of 1
-- [GM-202B](054.md#group-54) · 1–1 of 1
-- [GM-302B](054.md#group-55) · 1–1 of 1
-- [GM-402B](054.md#group-56) · 1–1 of 1
-- [GM-502B](054.md#group-57) · 1–1 of 1
-- [GM-512B](054.md#group-58) · 1–1 of 1
-- [GM-602](054.md#group-59) · 1–1 of 1
-- [GM-702B](054.md#group-60) · 1–1 of 1
-- [GM-802B](054.md#group-61) · 1–1 of 1
-- [GND](054.md#group-62) · 1–2 of 2
-- [GP-2106](054.md#group-63) · 1–2 of 2
-- [GP-735](054.md#group-64) · 1–1 of 1
-- [GP0](054.md#group-65) · 1–1 of 1
-- [GP1A57HR](054.md#group-66) · 1–1 of 1
-- [GP3906-TLP](054.md#group-67) · 1–1 of 1
-- [GP735](054.md#group-68) · 1–1 of 1
-- [GP8403](054.md#group-69) · 1–1 of 1
-- [GPIO](054.md#group-70) · 1–2 of 2
-- [GPIO0](054.md#group-71) · 1–2 of 2
-- [GPS](054.md#group-72) · 1–1 of 1
-- [GPS_CHIP_ANTENNAW3011](054.md#group-73) · 1–1 of 1
-- [GPS_PA1010D](054.md#group-74) · 1–1 of 1
-- [GREEN](054.md#group-75) · 1–1 of 1
-- [green](054.md#group-76) · 1–2 of 2
-- [Green](054.md#group-77) · 1–3 of 3
-- [GRIDEYE](054.md#group-78) · 1–1 of 1
-- [GROVE](054.md#group-79) · 1–1 of 1
-- [GUVA-S12SD](054.md#group-80) · 1–1 of 1
-- [H11L1MS](054.md#group-81) · 1–1 of 1
-- [H12VND5U](054.md#group-82) · 1–1 of 1
-- [H3LIS331DL](054.md#group-83) · 1–1 of 1
-- [HALL-EFFECTSMD](054.md#group-84) · 1–1 of 1
-- [HAPTIC_DRIVER_DA7280](054.md#group-85) · 1–1 of 1
-- [HD44780LCD_RGBLONGPINS](054.md#group-86) · 1–3 of 3
-- [HDC1008](054.md#group-87) · 1–1 of 1
-- [HDC302X](054.md#group-88) · 1–1 of 1
-- [HDMI](054.md#group-89) · 1–1 of 1
-- [HDMI_A](054.md#group-90) · 1–1 of 1
-- [HEADER-1X50_0.5MM](054.md#group-91) · 1–1 of 1
-- [HEADER-2X25_70MIL](054.md#group-92) · 1–1 of 1
-- [HEADPHONE](054.md#group-93) · 1–1 of 1
-- [HEX_CONVERTER](054.md#group-94) · 1–2 of 2
-- [HIH-4030SMD](054.md#group-95) · 1–1 of 1
-- [HIH6131](054.md#group-96) · 1–1 of 1
-- [HMC5883L-T](054.md#group-97) · 1–1 of 1
-- [HMC5883LSMD](054.md#group-98) · 1–1 of 1
-- [HMC6343A](054.md#group-99) · 1–1 of 1
-- [HoLLR2512-2W-15mR-1%](054.md#group-100) · 1–2 of 2
-- [HT16K33](054.md#group-101) · 1–3 of 3
-- [HT16K33 28SOP](054.md#group-102) · 1–1 of 1
-- [HTS221](054.md#group-103) · 1–1 of 1
-- [HTU21D](054.md#group-104) · 1–2 of 2
-- [HTU21D-F](054.md#group-105) · 1–1 of 1
-- [HTU21DF](054.md#group-106) · 1–1 of 1
-- [HTU31D_](054.md#group-107) · 1–1 of 1
-- [HUSB238](054.md#group-108) · 1–3 of 3
-- [I/O](054.md#group-109) · 1–1 of 1
-- [I2C0](054.md#group-110) · 1–2 of 2
-- [I2C1](054.md#group-111) · 1–1 of 1
-- [I2C_STANDARD](054.md#group-112) · 1–1 of 1
-- [I2S](054.md#group-113) · 1–1 of 1
-- [IC-BAV70S](054.md#group-114) · 1–1 of 1
-- [IC-CP2102N-A02-GQFN24R](054.md#group-115) · 1–1 of 1
-- [IC-LIS2DH12TR](054.md#group-116) · 1–1 of 1
-- [IC-PCF85063ATL/1](054.md#group-117) · 1–1 of 1
-- [IC-TPS63031DSKR](054.md#group-118) · 1–1 of 1
-- [IC1](054.md#group-119) · 1–1 of 1
-- [ICE40UP5K-SG48](054.md#group-120) · 1–1 of 1
-- [ICM-20649QFN3MM](054.md#group-121) · 1–1 of 1
-- [ICS-43434](054.md#group-122) · 1–5 of 5
-- [ICS40180](054.md#group-123) · 1–1 of 1
-- [ICSP](054.md#group-124) · 1–8 of 8
-- [ID-12/20SMD](054.md#group-125) · 1–3 of 3
-- [IDC2x8](054.md#group-126) · 1–1 of 1
-- [IDT_5P49V60_CLOCK_GENERATOR](054.md#group-127) · 1–1 of 1
-- [ILD213T-IDL213T](054.md#group-128) · 1–1 of 1
-- [ILI9325_28TFT](054.md#group-129) · 1–2 of 2
-- [ILIM](054.md#group-130) · 1–1 of 1
-- [IM19](054.md#group-131) · 1–1 of 1
-- [imp002](054.md#group-132) · 1–1 of 1
-- [IMU3000](054.md#group-133) · 1–1 of 1
-- [IMX_RT1010](054.md#group-134) · 1–2 of 2
-- [IMXRT1062DV10X10](054.md#group-135) · 1–2 of 2
-- [IN100](054.md#group-136) · 1–2 of 2
-- [IN4148](054.md#group-137) · 1–1 of 1
-- [INA219BIDCNT](054.md#group-138) · 1–3 of 3
-- [INA237](054.md#group-139) · 1–1 of 1
-- [INA240A1](054.md#group-140) · 1–1 of 1
-- [INA260](054.md#group-141) · 1–1 of 1
-- [INA3221](054.md#group-142) · 1–1 of 1
-- [Incandescent](054.md#group-143) · 1–1 of 1
-- [INPUT](054.md#group-144) · 1–5 of 5
-- [Input](054.md#group-145) · 1–1 of 1
-- [input](054.md#group-146) · 1–1 of 1
-- [INPUT JACK](054.md#group-147) · 1–1 of 1
-- [Internal](054.md#group-148) · 1–3 of 3
-- [INVERTER&quot;&quot;](054.md#group-149) · 1–1 of 1
-- [IOL](054.md#group-150) · 1–2 of 2
-- [IP20(RJ50)](054.md#group-151) · 1–1 of 1
-- [IPOD_CONNECTOR_FEMALE](054.md#group-152) · 1–1 of 1
-- [IR](054.md#group-153) · 1–1 of 1
-- [IR-LED](054.md#group-154) · 1–1 of 1
-- [IR-Receiver](054.md#group-155) · 1–1 of 1
-- [IRFD110](054.md#group-156) · 1–1 of 1
-- [IRIDIUM_9603N](054.md#group-157) · 1–1 of 1
-- [IRLB8721](054.md#group-158) · 1–1 of 1
-- [IRLML0100](054.md#group-159) · 1–16 of 16
-- [IRLML2060TRPBF](054.md#group-160) · 1–1 of 1
-- [IRLML2244](054.md#group-161) · 1–1 of 1
-- [IRLML2246](054.md#group-162) · 1–2 of 2
-- [IRLML6401](054.md#group-163) · 1–3 of 3
-- [IRLR024NTRPBF](054.md#group-164) · 1–1 of 1
-- [IRM-H6XXT](054.md#group-165) · 1–2 of 2
-- [IRM-V5](054.md#group-166) · 1–1 of 1
-- [IRRECEIVERSMD](054.md#group-167) · 1–1 of 1
-- [IS25LPXXX](054.md#group-168) · 1–2 of 2
-- [IS31FL3731-SALS2](054.md#group-169) · 1–4 of 4
-- [IS31FL3741](054.md#group-170) · 1–2 of 2
-- [ISD1900ISD1932](054.md#group-171) · 1–1 of 1
-- [ISET](054.md#group-172) · 1–1 of 1
-- [ISL29125](054.md#group-173) · 1–1 of 1
-- [ISM330DHCX](054.md#group-174) · 1–5 of 5
-- [ISO154X](054.md#group-175) · 1–1 of 1
-- [ISP](054.md#group-176) · 1–9 of 9
-- [ISP/SPI](054.md#group-177) · 1–1 of 1
-- [ITG-32001:1](054.md#group-178) · 1–2 of 2
-- [IV18](054.md#group-179) · 1–1 of 1
-- [JD-T1800](054.md#group-180) · 1–2 of 2
-- [JOYSTICK](054.md#group-181) · 1–1 of 1
-- [Joystick](054.md#group-182) · 1–2 of 2
-- [JOYSTICK_ANALOG_XY](054.md#group-183) · 1–5 of 5
-- [JOYSTICK_THUMB](054.md#group-184) · 1–1 of 1
-- [JOYSTICKPTH](054.md#group-185) · 1–2 of 2
-- [JP10](054.md#group-186) · 1–2 of 2
-- [JP11](054.md#group-187) · 1–6 of 6
-- [JQX-15F](054.md#group-188) · 1–1 of 1
-- [JST](054.md#group-189) · 1–8 of 8
-- [JST 2 PH](054.md#group-190) · 1–2 of 2
-- [JST 2-PH](054.md#group-191) · 1–2 of 2
-- [JST 2PH](054.md#group-192) · 1–2 of 2
-- [JST PH 2](054.md#group-193) · 1–1 of 1
-- [JST PH 3](054.md#group-194) · 1–40 of 40
-- [JST PH 3P](054.md#group-195) · 1–1 of 1
-- [JST PH 4](055.md#group-1) · 1–8 of 8
-- [JST SH](055.md#group-2) · 1–3 of 3
-- [JST-2](055.md#group-3) · 1–1 of 1
-- [JST-2-PTH](055.md#group-4) · 1–2 of 2
-- [JST-2PH](055.md#group-5) · 1–3 of 3
-- [JST-3](055.md#group-6) · 1–1 of 1
-- [JST-4](055.md#group-7) · 1–1 of 1
-- [JST-PH](055.md#group-8) · 1–5 of 5
-- [JST-PH-3](055.md#group-9) · 1–1 of 1
-- [JST-PH2](055.md#group-10) · 1–1 of 1
-- [JST-PTH](055.md#group-11) · 1–3 of 3
-- [JST-SH-4P-1.0](055.md#group-12) · 1–1 of 1
-- [JST-SMT](055.md#group-13) · 1–1 of 1
-- [JST2](055.md#group-14) · 1–1 of 1
-- [JST2PH](055.md#group-15) · 1–4 of 4
-- [JST_1mm_3_Vertical](055.md#group-16) · 1–1 of 1
-- [JST_2](055.md#group-17) · 1–1 of 1
-- [JST_2mm](055.md#group-18) · 1–1 of 1
-- [JST_2MM](055.md#group-19) · 1–1 of 1
-- [JST_2mm_LiPo](055.md#group-20) · 1–5 of 5
-- [JST_2PH](055.md#group-21) · 1–2 of 2
-- [JST_6_PIN_VERTICAL](055.md#group-22) · 1–1 of 1
-- [JST_Locking_4](055.md#group-23) · 1–5 of 5
-- [JST_PH_2](055.md#group-24) · 1–2 of 2
-- [JST_SH3](055.md#group-25) · 1–5 of 5
-- [JST_SH_V](055.md#group-26) · 1–1 of 1
-- [JST_SMD_1.0mm_Vertical](055.md#group-27) · 1–1 of 1
-- [JST_VERTICAL](055.md#group-28) · 1–2 of 2
-- [JSTPH](055.md#group-29) · 1–65 of 65
-- [JSTPH 2P](055.md#group-30) · 1–2 of 2
-- [JSTPH2](055.md#group-31) · 1–1 of 1
-- [JTAG](055.md#group-32) · 1–12 of 12
-- [JUMP](055.md#group-33) · 1–1 of 1
-- [Jumper](055.md#group-34) · 1–1 of 1
-- [JUMPER-COMBO_2_NO](055.md#group-35) · 1–2 of 2
-- [KAILH_SOCKET_TILE](055.md#group-36) · 1–1 of 1
-- [KAILH_SOCKET_TILE_REVERSE](055.md#group-37) · 1–1 of 1
-- [KEYSWITCH-SMDLED-MXHSPCB-1U-SMDLED](055.md#group-38) · 1–1 of 1
-- [KMR2](055.md#group-39) · 1–17 of 17
-- [KSSMINISWITCH](055.md#group-40) · 1–1 of 1
-- [KWL-R1230CDUGB](055.md#group-41) · 1–1 of 1
-- [KX134](055.md#group-42) · 1–1 of 1
-- [L](055.md#group-43) · 1–2 of 2
-- [L130-5780001400001](055.md#group-44) · 1–2 of 2
-- [L293D](055.md#group-45) · 1–2 of 2
-- [L298](055.md#group-46) · 1–1 of 1
-- [L298HEATSINK](055.md#group-47) · 1–1 of 1
-- [L3G4200D](055.md#group-48) · 1–1 of 1
-- [L3GD20](055.md#group-49) · 1–2 of 2
-- [L6470 ](055.md#group-50) · 1–1 of 1
-- [LARA-R6001D](055.md#group-51) · 1–1 of 1
-- [LATCH](055.md#group-52) · 1–1 of 1
-- [LC709203F](055.md#group-53) · 1–2 of 2
-- [LC709203F/MH](055.md#group-54) · 1–4 of 4
-- [LCD-16X2NOSILK](055.md#group-55) · 1–1 of 1
-- [LCD-8x2](055.md#group-56) · 1–1 of 1
-- [LCD37](055.md#group-57) · 1–1 of 1
-- [LCD_POWER](055.md#group-58) · 1–1 of 1
-- [LED](055.md#group-59) · 1–3 of 3
-- [led pins](055.md#group-60) · 1–1 of 1
-- [LED-BLUE](055.md#group-61) · 1–1 of 1
-- [LED-GREEN](055.md#group-62) · 1–1 of 1
-- [LED-IR](055.md#group-63) · 1–1 of 1
-- [LED-IR-THRUTSAL6100](055.md#group-64) · 1–1 of 1
-- [LED-RED](055.md#group-65) · 1–1 of 1
-- [LED-RGB-CA-PIRANHA](055.md#group-66) · 1–1 of 1
-- [LED-RGLTST-C195KGJRKT](055.md#group-67) · 1–1 of 1
-- [LED-RIGHT-ANGLE-PTH-GREEN](055.md#group-68) · 1–2 of 2
-- [LED-TRICOLOR](055.md#group-69) · 1–2 of 2
-- [LED-TRICOLOR-NO-COMPLCC-6-SMD](055.md#group-70) · 1–1 of 1
-- [LED-YELLOW](055.md#group-71) · 1–1 of 1
-- [LG580P](055.md#group-72) · 1–1 of 1
-- [LGD20H](055.md#group-73) · 1–1 of 1
-- [LIDAR](055.md#group-74) · 1–1 of 1
-- [LIGHT_SENSORTEMT6000](055.md#group-75) · 1–1 of 1
-- [LIGHTSENSORALS](055.md#group-76) · 1–1 of 1
-- [LiPo](055.md#group-77) · 1–21 of 21
-- [LiPo Battery](055.md#group-78) · 1–1 of 1
-- [LIS2DH12](055.md#group-79) · 1–5 of 5
-- [LIS2DH12NS](055.md#group-80) · 1–1 of 1
-- [LIS2MDL](055.md#group-81) · 1–1 of 1
-- [LIS331](055.md#group-82) · 1–1 of 1
-- [LIS3MDL](055.md#group-83) · 1–8 of 8
-- [LM1117](055.md#group-84) · 1–21 of 21
-- [LM117](055.md#group-85) · 1–1 of 1
-- [LM25011](055.md#group-86) · 1–1 of 1
-- [LM2931ADT-5.0](055.md#group-87) · 1–1 of 1
-- [LM2940CT-5.0](055.md#group-88) · 1–1 of 1
-- [LM317](055.md#group-89) · 1–3 of 3
-- [LM317L](055.md#group-90) · 1–1 of 1
-- [LM317MABDT](055.md#group-91) · 1–1 of 1
-- [LM339D](055.md#group-92) · 1–1 of 1
-- [LM339P](055.md#group-93) · 1–1 of 1
-- [LM339PWR](055.md#group-94) · 1–1 of 1
-- [LM358](055.md#group-95) · 1–5 of 5
-- [LM3671MF-3.3/NOPB](055.md#group-96) · 1–1 of 1
-- [LM386](055.md#group-97) · 1–1 of 1
-- [LM3880](055.md#group-98) · 1–1 of 1
-- [LM3914V](055.md#group-99) · 1–1 of 1
-- [LM4040AIM3-2.0/NOPB](055.md#group-100) · 1–1 of 1
-- [LM4040AIM3-4.1/NOPB](055.md#group-101) · 1–1 of 1
-- [LM4853](055.md#group-102) · 1–1 of 1
-- [LM4990](055.md#group-103) · 1–1 of 1
-- [LM73100RPWR](055.md#group-104) · 1–1 of 1
-- [LM7805](055.md#group-105) · 1–1 of 1
-- [lm7805](055.md#group-106) · 1–2 of 2
-- [LMD1820X](055.md#group-107) · 1–1 of 1
-- [LMR14010A](055.md#group-108) · 1–1 of 1
-- [LMR33630](055.md#group-109) · 1–1 of 1
-- [LMV324](055.md#group-110) · 1–3 of 3
-- [LMV358IDGKR](055.md#group-111) · 1–2 of 2
-- [LMV358MM](055.md#group-112) · 1–1 of 1
-- [LMV358SOIC](055.md#group-113) · 1–1 of 1
-- [LMV358SOICT](055.md#group-114) · 1–1 of 1
-- [LMV7219M5](055.md#group-115) · 1–1 of 1
-- [LOAD_JST](055.md#group-116) · 1–2 of 2
-- [LP2985-3.3v](055.md#group-117) · 1–1 of 1
-- [LP298XS](055.md#group-118) · 1–6 of 6
-- [LP55231WQFN](055.md#group-119) · 1–1 of 1
-- [LP5907-2.8](055.md#group-120) · 1–4 of 4
-- [LP5907-2.8V](055.md#group-121) · 1–1 of 1
-- [LPC213X](055.md#group-122) · 1–1 of 1
-- [LPS28](055.md#group-123) · 1–1 of 1
-- [LPS28DFW](055.md#group-124) · 1–2 of 2
-- [LPS2X_LPS22](055.md#group-125) · 1–1 of 1
-- [LPS2X_LPS25](055.md#group-126) · 1–1 of 1
-- [LPS33W](055.md#group-127) · 1–1 of 1
-- [LPS35HWLPS35HW](055.md#group-128) · 1–1 of 1
-- [LPY5XXX](055.md#group-129) · 1–1 of 1
-- [LS T77K-J1L2-1-0-2-R18-Z](055.md#group-130) · 1–2 of 2
-- [LS013B4DN04](055.md#group-131) · 1–2 of 2
-- [LS20126](055.md#group-132) · 1–1 of 1
-- [LSM303AGR](055.md#group-133) · 1–1 of 1
-- [LSM303C](055.md#group-134) · 1–1 of 1
-- [LSM303DLHC](055.md#group-135) · 1–4 of 4
-- [LSM303DLHSMD](055.md#group-136) · 1–1 of 1
-- [LSM6DS0](055.md#group-137) · 1–1 of 1
-- [LSM6DS3](055.md#group-138) · 1–3 of 3
-- [LSM6DS33](055.md#group-139) · 1–4 of 4
-- [LSM6DSOW](055.md#group-140) · 1–1 of 1
-- [LSM6DSOX](055.md#group-141) · 1–6 of 6
-- [LSM6DSV16X](055.md#group-142) · 1–2 of 2
-- [LSM9DS0](055.md#group-143) · 1–2 of 2
-- [LSM9DS0TR](055.md#group-144) · 1–2 of 2
-- [LSM9DS1](055.md#group-145) · 1–5 of 5
-- [LT1117(3V3)](055.md#group-146) · 1–3 of 3
-- [LT1117-3v](055.md#group-147) · 1–1 of 1
-- [LT1302](055.md#group-148) · 1–2 of 2
-- [LT3426](055.md#group-149) · 1–1 of 1
-- [LT3652](055.md#group-150) · 1–1 of 1
-- [LT3754](055.md#group-151) · 1–1 of 1
-- [LT4316_DD](055.md#group-152) · 1–1 of 1
-- [LTC3225EDDB](055.md#group-153) · 1–1 of 1
-- [LTC3588](055.md#group-154) · 1–1 of 1
-- [LTC4150](055.md#group-155) · 1–1 of 1
-- [LTC4311_SC70](055.md#group-156) · 1–1 of 1
-- [LTR-329](055.md#group-157) · 1–1 of 1
-- [LTR390](055.md#group-158) · 1–1 of 1
-- [LTR_303](055.md#group-159) · 1–1 of 1
-- [LY68L6400](055.md#group-160) · 1–1 of 1
-- [M01-SMTSO-256-ET](055.md#group-161) · 1–1 of 1
-- [M01PTH](055.md#group-162) · 1–1 of 1
-- [M01SMD-4.5X1.5](055.md#group-163) · 1–1 of 1
-- [M01SNAP-FEMALE_LARGE](055.md#group-164) · 1–1 of 1
-- [M01SNAP-MALE_LARGE](055.md#group-165) · 1–1 of 1
-- [M02-JST-2MM-SMT](055.md#group-166) · 1–4 of 4
-- [M023.5MM](055.md#group-167) · 1–2 of 2
-- [M025MM](055.md#group-168) · 1–1 of 1
-- [M04X2](055.md#group-169) · 1–2 of 2
-- [M05X2NO_SILK](055.md#group-170) · 1–2 of 2
-- [M05X2PTH](055.md#group-171) · 1–1 of 1
-- [M05X2SHD](055.md#group-172) · 1–1 of 1
-- [M06SIP](055.md#group-173) · 1–2 of 2
-- [M08X2](055.md#group-174) · 1–1 of 1
-- [M10SMD_COMBO](055.md#group-175) · 1–6 of 6
-- [M10X2SPECIAL](055.md#group-176) · 1–1 of 1
-- [M12SMD_COMBINED](055.md#group-177) · 1–1 of 1
-- [M13X22X13](055.md#group-178) · 1–1 of 1
-- [M24C02-FMC6TG](055.md#group-179) · 1–1 of 1
-- [M40](055.md#group-180) · 1–1 of 1
-- [MAG31101:1](055.md#group-181) · 1–1 of 1
-- [MAGJACK-NOLABELS](055.md#group-182) · 1–1 of 1
-- [MAGJACK-POE](055.md#group-183) · 1–3 of 3
-- [MagJack_PoE](055.md#group-184) · 1–1 of 1
-- [male](055.md#group-185) · 1–1 of 1
-- [Male](055.md#group-186) · 1–2 of 2
-- [Male DB9](055.md#group-187) · 1–1 of 1
-- [MANUAL](055.md#group-188) · 1–1 of 1
-- [MAX-M10S](055.md#group-189) · 1–1 of 1
-- [MAX17043G+U](055.md#group-190) · 1–1 of 1
-- [MAX1704X](055.md#group-191) · 1–3 of 3
-- [MAX232SOIC16](055.md#group-192) · 1–1 of 1
-- [MAX30101EFD](055.md#group-193) · 1–2 of 2
-- [MAX30105](055.md#group-194) · 1–1 of 1
-- [MAX31850](055.md#group-195) · 1–1 of 1
-- [MAX31855K](056.md#group-1) · 1–1 of 1
-- [MAX31865](056.md#group-2) · 1–1 of 1
-- [MAX3232](056.md#group-3) · 1–1 of 1
-- [MAX3232 TSSOP](056.md#group-4) · 1–1 of 1
-- [MAX3243CAI](056.md#group-5) · 1–1 of 1
-- [MAX32664GWEA](056.md#group-6) · 1–1 of 1
-- [MAX3421](056.md#group-7) · 1–1 of 1
-- [MAX3421E](056.md#group-8) · 1–2 of 2
-- [MAX44009EDT+](056.md#group-9) · 1–1 of 1
-- [MAX4466EXK+T](056.md#group-10) · 1–2 of 2
-- [MAX4544](056.md#group-11) · 1–1 of 1
-- [MAX4866T](056.md#group-12) · 1–2 of 2
-- [MAX6675](056.md#group-13) · 1–1 of 1
-- [MAX6921](056.md#group-14) · 1–1 of 1
-- [MAX7456](056.md#group-15) · 1–1 of 1
-- [MAX9744](056.md#group-16) · 1–1 of 1
-- [MAX9814TDFN14](056.md#group-17) · 1–1 of 1
-- [MAX98306ETD+T](056.md#group-18) · 1–1 of 1
-- [MB85RC256VPF-G-JNERE2](056.md#group-19) · 1–1 of 1
-- [MB85RS64VPNF-G-JNERE1](056.md#group-20) · 1–1 of 1
-- [MBA120](056.md#group-21) · 1–3 of 3
-- [MBR054](056.md#group-22) · 1–2 of 2
-- [MBR120](056.md#group-23) · 1–71 of 71
-- [MBR120VLSFT1G](056.md#group-24) · 1–2 of 2
-- [MBR540](056.md#group-25) · 1–14 of 14
-- [MBRA120](056.md#group-26) · 1–1 of 1
-- [MBRX120](056.md#group-27) · 1–2 of 2
-- [MBT2222](056.md#group-28) · 1–1 of 1
-- [MBT3904DW1](056.md#group-29) · 1–1 of 1
-- [MBT3906DW1](056.md#group-30) · 1–1 of 1
-- [MBT40](056.md#group-31) · 1–5 of 5
-- [MC33926](056.md#group-32) · 1–1 of 1
-- [MC34063SMD](056.md#group-33) · 1–1 of 1
-- [MCP-1.8V](056.md#group-34) · 1–1 of 1
-- [MCP16321T-330E/NG ](056.md#group-35) · 1–1 of 1
-- [MCP1700-330](056.md#group-36) · 1–1 of 1
-- [MCP1703CB](056.md#group-37) · 1–2 of 2
-- [MCP1824T-3302E/OT](056.md#group-38) · 1–1 of 1
-- [MCP2221_ML](056.md#group-39) · 1–1 of 1
-- [MCP2222-I/REB](056.md#group-40) · 1–1 of 1
-- [MCP23008/SO](056.md#group-41) · 1–1 of 1
-- [MCP2300X/SO](056.md#group-42) · 1–1 of 1
-- [MCP23017ML](056.md#group-43) · 1–3 of 3
-- [MCP23017SP2](056.md#group-44) · 1–1 of 1
-- [MCP23017SS](056.md#group-45) · 1–3 of 3
-- [MCP2515](056.md#group-46) · 1–1 of 1
-- [MCP2515/SO](056.md#group-47) · 1–1 of 1
-- [MCP2515/ST](056.md#group-48) · 1–1 of 1
-- [MCP2551](056.md#group-49) · 1–2 of 2
-- [MCP25625](056.md#group-50) · 1–2 of 2
-- [MCP3421](056.md#group-51) · 1–1 of 1
-- [MCP4725](056.md#group-52) · 1–2 of 2
-- [MCP4725A1T-E/CH](056.md#group-53) · 1–2 of 2
-- [MCP4728](056.md#group-54) · 1–1 of 1
-- [MCP6001](056.md#group-55) · 1–1 of 1
-- [MCP73811/2](056.md#group-56) · 1–1 of 1
-- [MCP73831](056.md#group-57) · 1–82 of 82
-- [MCP73833](056.md#group-58) · 1–4 of 4
-- [MCP73833MSOP](056.md#group-59) · 1–2 of 2
-- [MCP73833T-AMI/MF](056.md#group-60) · 1–2 of 2
-- [MCP73871](056.md#group-61) · 1–3 of 3
-- [MCP9600](056.md#group-62) · 1–1 of 1
-- [MCP9600-SMD](056.md#group-63) · 1–2 of 2
-- [MCP9601](056.md#group-64) · 1–1 of 1
-- [MCP9700TT](056.md#group-65) · 1–1 of 1
-- [MCP9808-E/MS](056.md#group-66) · 1–2 of 2
-- [MDBT40](056.md#group-67) · 1–1 of 1
-- [MDBT42](056.md#group-68) · 1–1 of 1
-- [MDBT50](056.md#group-69) · 1–5 of 5
-- [MDBT50Q](056.md#group-70) · 1–2 of 2
-- [MEAS](056.md#group-71) · 1–4 of 4
-- [METHANE_SENSOR](056.md#group-72) · 1–1 of 1
-- [MG2639V3](056.md#group-73) · 1–1 of 1
-- [MGM240P](056.md#group-74) · 1–1 of 1
-- [MIC2039](056.md#group-75) · 1–1 of 1
-- [MIC5202-3.3V](056.md#group-76) · 1–1 of 1
-- [MIC5205](056.md#group-77) · 1–6 of 6
-- [MIC5205 3V3](056.md#group-78) · 1–1 of 1
-- [MIC5205 5V0](056.md#group-79) · 1–1 of 1
-- [MIC5205(ADJ)](056.md#group-80) · 1–1 of 1
-- [MIC5205-3.3V (150mA)](056.md#group-81) · 1–1 of 1
-- [MIC5216](056.md#group-82) · 1–1 of 1
-- [MIC5219](056.md#group-83) · 1–3 of 3
-- [MIC5219 3.3V](056.md#group-84) · 1–11 of 11
-- [MIC5219 5V](056.md#group-85) · 1–3 of 3
-- [MIC5219-3.0](056.md#group-86) · 1–1 of 1
-- [MIC5219-3.3](056.md#group-87) · 1–4 of 4
-- [MIC5219-3.3YM5](056.md#group-88) · 1–1 of 1
-- [MIC5225](056.md#group-89) · 1–1 of 1
-- [MIC5225-3](056.md#group-90) · 1–1 of 1
-- [MIC5225-3.3](056.md#group-91) · 1–1 of 1
-- [MIC5225_2.8V](056.md#group-92) · 1–2 of 2
-- [MIC5323-3.3](056.md#group-93) · 1–1 of 1
-- [MIC5504-3.3YM5-TR](056.md#group-94) · 1–1 of 1
-- [MIC9.7MM](056.md#group-95) · 1–4 of 4
-- [MIC_I2S_SPH0645](056.md#group-96) · 1–1 of 1
-- [MIC_PDM](056.md#group-97) · 1–5 of 5
-- [MIC_PDM_SPK0415](056.md#group-98) · 1–1 of 1
-- [MICELECTRET_SMD](056.md#group-99) · 1–1 of 1
-- [MICRO-SD](056.md#group-100) · 1–5 of 5
-- [MICRO-SD-ATOM](056.md#group-101) · 1–1 of 1
-- [MICRO-SD-PUSH-PUSH-EXT-PIN](056.md#group-102) · 1–10 of 10
-- [MICRO-SD_CARD_SOCKET](056.md#group-103) · 1–2 of 2
-- [MICRO-SD_CARD_SOCKETTINY](056.md#group-104) · 1–1 of 1
-- [MICRO-SDCARD](056.md#group-105) · 1–1 of 1
-- [MICRO-SDFRICTION](056.md#group-106) · 1–5 of 5
-- [micro:bit](056.md#group-107) · 1–4 of 4
-- [MICRO:BIT_EDGE](056.md#group-108) · 1–1 of 1
-- [MICRO:BIT_RA](056.md#group-109) · 1–1 of 1
-- [MICRO:BIT_SIMPLE_V](056.md#group-110) · 1–1 of 1
-- [MICRO_AB_USB](056.md#group-111) · 1–1 of 1
-- [MicroB](056.md#group-112) · 1–2 of 2
-- [microB](056.md#group-113) · 1–1 of 1
-- [MICROB](056.md#group-114) · 1–1 of 1
-- [MicroB USB](056.md#group-115) · 1–1 of 1
-- [MICROBIT_5PIN](056.md#group-116) · 1–1 of 1
-- [MICROMOD-2222](056.md#group-117) · 1–11 of 11
-- [MICROMOD-2222-C](056.md#group-118) · 1–13 of 13
-- [MICROMOD_FUNCTION_MAIN](056.md#group-119) · 1–2 of 2
-- [MICROMOD_FUNCTION_STANDARD](056.md#group-120) · 1–9 of 9
-- [MICROMOD_STANDARD](056.md#group-121) · 1–1 of 1
-- [Microphone](056.md#group-122) · 1–1 of 1
-- [MICROSD](056.md#group-123) · 1–34 of 34
-- [microSD](057.md#group-1) · 1–16 of 16
-- [MicroSD](057.md#group-2) · 1–14 of 14
-- [microSd](057.md#group-3) · 1–2 of 2
-- [microsd](057.md#group-4) · 1–4 of 4
-- [microSD socket](057.md#group-5) · 1–1 of 1
-- [microSD Socket](057.md#group-6) · 1–3 of 3
-- [microSD_HC_Hirose_DM3D-SF](057.md#group-7) · 1–3 of 3
-- [MICROSD_TINY](057.md#group-8) · 1–1 of 1
-- [MICROSHIELD](057.md#group-9) · 1–2 of 2
-- [MICROSHIELD_NODIM](057.md#group-10) · 1–1 of 1
-- [MicroUSB](057.md#group-11) · 1–1 of 1
-- [MICROVIEW-16](057.md#group-12) · 1–1 of 1
-- [MICROVIEW-16ND](057.md#group-13) · 1–1 of 1
-- [MiCS-5524](057.md#group-14) · 1–1 of 1
-- [MIDI IN](057.md#group-15) · 1–1 of 1
-- [MIDI OUT](057.md#group-16) · 1–1 of 1
-- [MIKROBUS_SMD_BLACK1](057.md#group-17) · 1–2 of 2
-- [Mini RA Switch](057.md#group-18) · 1–1 of 1
-- [Mini RA Tact](057.md#group-19) · 1–1 of 1
-- [MiniB](057.md#group-20) · 1–2 of 2
-- [miniB](057.md#group-21) · 1–1 of 1
-- [MINIB](057.md#group-22) · 1–2 of 2
-- [MiniB USB](057.md#group-23) · 1–3 of 3
-- [MK22FN128VLH10](057.md#group-24) · 1–2 of 2
-- [MKL02Z32VFG4](057.md#group-25) · 1–2 of 2
-- [ML8511-UV-SENSOR](057.md#group-26) · 1–1 of 1
-- [MLX90393](057.md#group-27) · 1–2 of 2
-- [MLX90393_MAGNETOMETER](057.md#group-28) · 1–1 of 1
-- [MLX90614_](057.md#group-29) · 1–1 of 1
-- [MLX90632](057.md#group-30) · 1–1 of 1
-- [MLX90640](057.md#group-31) · 1–1 of 1
-- [MM3Z24VT1G](057.md#group-32) · 1–9 of 9
-- [MMA7455](057.md#group-33) · 1–1 of 1
-- [MMA8451](057.md#group-34) · 1–1 of 1
-- [MMA8452Q](057.md#group-35) · 1–2 of 2
-- [MMBT222](057.md#group-36) · 1–1 of 1
-- [MMBT2222](057.md#group-37) · 1–19 of 19
-- [mmbt2222](057.md#group-38) · 1–3 of 3
-- [MMBT2222A](057.md#group-39) · 1–12 of 12
-- [MMBT3904](057.md#group-40) · 1–1 of 1
-- [MMBT3906](057.md#group-41) · 1–1 of 1
-- [MMC56X3](057.md#group-42) · 1–1 of 1
-- [MMC5983MA_QFN16](057.md#group-43) · 1–3 of 3
-- [MMZ1608B121C](057.md#group-44) · 1–1 of 1
-- [MMZ2012Y152B](057.md#group-45) · 1–1 of 1
-- [MOC3063S](057.md#group-46) · 1–2 of 2
-- [MOD-NRF9160-SICA-R](057.md#group-47) · 1–1 of 1
-- [MODE](057.md#group-48) · 1–3 of 3
-- [MOLDED](057.md#group-49) · 1–1 of 1
-- [MOLEX-146200](057.md#group-50) · 1–1 of 1
-- [MOMENTARY-SWITCH](057.md#group-51) · 1–1 of 1
-- [MOMENTARY-SWITCH-SPST-PTH-6.0MM](057.md#group-52) · 1–1 of 1
-- [MOMENTARY-SWITCH-SPST-PTH-RIGHT-ANGLE-8-020](057.md#group-53) · 1–2 of 2
-- [MOMENTARY-SWITCH-SPST-SMD-12MM](057.md#group-54) · 1–1 of 1
-- [MOMENTARY-SWITCH-SPST-SMD-4.6X2.8MM](057.md#group-55) · 1–10 of 10
-- [MOMENTARY-SWITCH-SPST-SMD-5.2-REDUNDANT](057.md#group-56) · 1–1 of 1
-- [MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL](057.md#group-57) · 1–11 of 11
-- [MOMENTARY-SWITCH-SPST-SMD-6.2MM-TALL](057.md#group-58) · 1–7 of 7
-- [mosaic-G5 P3](057.md#group-59) · 1–1 of 1
-- [mosaic-T](057.md#group-60) · 1–1 of 1
-- [MOSFET-DUAL-COMP-SOT563](057.md#group-61) · 1–1 of 1
-- [MOSFET-N](057.md#group-62) · 1–1 of 1
-- [MOSFET-N-CH](057.md#group-63) · 1–1 of 1
-- [MOSFET-N-SC89](057.md#group-64) · 1–1 of 1
-- [MOSFET-NCHANNEL2N7002PW](057.md#group-65) · 1–4 of 4
-- [MOSFET-NCHANNELAO3404A](057.md#group-66) · 1–1 of 1
-- [MOSFET-NCHANNELBSS138](057.md#group-67) · 1–3 of 3
-- [MOSFET-NCHANNELSMD](057.md#group-68) · 1–7 of 7
-- [MOSFET-P](057.md#group-69) · 1–1 of 1
-- [MOSFET-P-20V-4.7A-SOT23](057.md#group-70) · 1–1 of 1
-- [MOSFET-P-SC89](057.md#group-71) · 1–1 of 1
-- [MOSFET-SI2309DS](057.md#group-72) · 1–1 of 1
-- [Motor Connections](057.md#group-73) · 1–1 of 1
-- [MOTORSMD](057.md#group-74) · 1–2 of 2
-- [MPL115A](057.md#group-75) · 1–1 of 1
-- [MPL115A2T1](057.md#group-76) · 1–1 of 1
-- [MPL2520S100MWT](057.md#group-77) · 1–2 of 2
-- [MPL3115A2LGA](057.md#group-78) · 1–1 of 1
-- [MPL3115A2LGA8](057.md#group-79) · 1–3 of 3
-- [MPM3610](057.md#group-80) · 1–2 of 2
-- [MPR Series](057.md#group-81) · 1–1 of 1
-- [MPR_SERIES_I2C_PRESSURE](057.md#group-82) · 1–1 of 1
-- [MPS2907A](057.md#group-83) · 1–1 of 1
-- [MPSA18](057.md#group-84) · 1–1 of 1
-- [MPSA42](057.md#group-85) · 1–1 of 1
-- [MPU-6000QFN-24](057.md#group-86) · 1–1 of 1
-- [MPU-6050](057.md#group-87) · 1–1 of 1
-- [MPU-6050-1](057.md#group-88) · 1–1 of 1
-- [MPU-9150](057.md#group-89) · 1–1 of 1
-- [MPU-9250](057.md#group-90) · 1–2 of 2
-- [MPU-9250_ICM20948](057.md#group-91) · 1–1 of 1
-- [MPZ2012S221A](057.md#group-92) · 1–1 of 1
-- [MS-22C01-G010](057.md#group-93) · 1–1 of 1
-- [MS5803-14BA](057.md#group-94) · 1–1 of 1
-- [MS8607](057.md#group-95) · 1–1 of 1
-- [MS8607-02BA01](057.md#group-96) · 1–1 of 1
-- [MSA301](057.md#group-97) · 1–3 of 3
-- [MSGEQ7SOIC](057.md#group-98) · 1–1 of 1
-- [MSS-22C01G2](057.md#group-99) · 1–4 of 4
-- [MSS12C02LS](057.md#group-100) · 1–2 of 2
-- [MT3608](057.md#group-101) · 1–1 of 1
-- [Must be &lt;1Kohm](057.md#group-102) · 1–1 of 1
-- [MUX-74HC4067](057.md#group-103) · 1–1 of 1
-- [MUX-74HC4067SMD](057.md#group-104) · 1–1 of 1
-- [MX](057.md#group-105) · 1–2 of 2
-- [MX SOCKET](057.md#group-106) · 1–2 of 2
-- [MX25L12833F 128Mb](057.md#group-107) · 1–1 of 1
-- [MX25R8035FZUIL0](057.md#group-108) · 1–1 of 1
-- [MY1690X](057.md#group-109) · 1–1 of 1
-- [MYDAQ](057.md#group-110) · 1–1 of 1
-- [Nano](057.md#group-111) · 1–1 of 1
-- [NANO_FOOTPRINT](057.md#group-112) · 1–1 of 1
-- [NANO_SIM](057.md#group-113) · 1–4 of 4
-- [NAU7802](057.md#group-114) · 1–2 of 2
-- [NAU7802SOIC](057.md#group-115) · 1–1 of 1
-- [NAV_SWITCH](057.md#group-116) · 1–1 of 1
-- [NAV_SWITCHSMD](057.md#group-117) · 1–1 of 1
-- [NAVSWITCHSKQUABAUE010](057.md#group-118) · 1–4 of 4
-- [NC7SZ14-D](057.md#group-119) · 1–1 of 1
-- [NCP1117ST50T3G](057.md#group-120) · 1–11 of 11
-- [NCP115ASN330](057.md#group-121) · 1–2 of 2
-- [NCP1400-5V](057.md#group-122) · 1–1 of 1
-- [NCP1402](057.md#group-123) · 1–3 of 3
-- [NCP1402-5V](057.md#group-124) · 1–1 of 1
-- [NCP718ASN500T1G](057.md#group-125) · 1–1 of 1
-- [NCS36000](057.md#group-126) · 1–1 of 1
-- [NDP6020P](057.md#group-127) · 1–1 of 1
-- [NEO-M8P](057.md#group-128) · 1–1 of 1
-- [Neopixel_THT](057.md#group-129) · 1–1 of 1
-- [NEWXIE_8.5MM](057.md#group-130) · 1–1 of 1
-- [NFC_ANTENNA_25X15](057.md#group-131) · 1–1 of 1
-- [NINA-W102](057.md#group-132) · 1–2 of 2
-- [NLAST4501DFT2G](057.md#group-133) · 1–1 of 1
-- [NM180100](057.md#group-134) · 1–1 of 1
-- [NO PASTE](057.md#group-135) · 1–1 of 1
-- [NOKIA6100_LCD](057.md#group-136) · 1–1 of 1
-- [NOT_HDMI_A](057.md#group-137) · 1–2 of 2
-- [NOTECARD](057.md#group-138) · 1–1 of 1
-- [NPN Transistors](057.md#group-139) · 1–1 of 1
-- [NRF2401A](057.md#group-140) · 1–1 of 1
-- [NRF2401ASMD](057.md#group-141) · 1–1 of 1
-- [NRF24L01ALT1](057.md#group-142) · 1–1 of 1
-- [NRF24L01SMD](057.md#group-143) · 1–1 of 1
-- [NRF24LU1](057.md#group-144) · 1–1 of 1
-- [nrf51822_32KB](057.md#group-145) · 1–1 of 1
-- [NRF52832](057.md#group-146) · 1–1 of 1
-- [NRF52840](057.md#group-147) · 1–1 of 1
-- [nRF8001](057.md#group-148) · 1–1 of 1
-- [NRS5030T1R0NMGJ ](057.md#group-149) · 1–1 of 1
-- [NSR0320](057.md#group-150) · 1–8 of 8
-- [NX3225GD](057.md#group-151) · 1–1 of 1
-- [OEL_1.8OEL_Y3B](057.md#group-152) · 1–1 of 1
-- [OLED 128x32](057.md#group-153) · 1–3 of 3
-- [OLED0.66](057.md#group-154) · 1–5 of 5
-- [OLED0.66-TRIMTRIM](057.md#group-155) · 1–1 of 1
-- [OLED_0.66&quot;](057.md#group-156) · 1–1 of 1
-- [OLED_1.12_128X128_MONO](057.md#group-157) · 1–1 of 1
-- [OLED_1.3&quot;](057.md#group-158) · 1–1 of 1
-- [OLED_1.5_128X128_MONO](057.md#group-159) · 1–1 of 1
-- [OLED_128X64_SH1107](057.md#group-160) · 1–1 of 1
-- [On/Off](057.md#group-161) · 1–2 of 2
-- [ONE-SHOT-N.O.](057.md#group-162) · 1–1 of 1
-- [OPAMP-DUALU](057.md#group-163) · 1–1 of 1
-- [OPT4048](057.md#group-164) · 1–3 of 3
-- [OS102011MA1Q](057.md#group-165) · 1–3 of 3
-- [OUT+](057.md#group-166) · 1–1 of 1
-- [OUT-](057.md#group-167) · 1–1 of 1
-- [OUTL](057.md#group-168) · 1–1 of 1
-- [OUTPUT](057.md#group-169) · 1–3 of 3
-- [Output](057.md#group-170) · 1–1 of 1
-- [OUTPUT JACK](057.md#group-171) · 1–1 of 1
-- [OUTR](057.md#group-172) · 1–1 of 1
-- [PAD.35X.35](057.md#group-173) · 1–1 of 1
-- [PAM8302](057.md#group-174) · 1–2 of 2
-- [PAM8904_EG](057.md#group-175) · 1–1 of 1
-- [PASCO2V01BUMA1](057.md#group-176) · 1–1 of 1
-- [PB86_STEPSWITCH](057.md#group-177) · 1–1 of 1
-- [PCA9546 TSSOP](057.md#group-178) · 1–1 of 1
-- [PCA9546A TSSOP](057.md#group-179) · 1–1 of 1
-- [PCA9548A](057.md#group-180) · 1–1 of 1
-- [PCB_4UH_INDUCTOR-1X0.5](057.md#group-181) · 1–1 of 1
-- [PCB_THERMOCOUPLE](057.md#group-182) · 1–2 of 2
-- [PCBUSB](057.md#group-183) · 1–1 of 1
-- [PCF8574RGY](057.md#group-184) · 1–1 of 1
-- [PCF8575](057.md#group-185) · 1–1 of 1
-- [PCF8575C](057.md#group-186) · 1–1 of 1
-- [PCF8591T](057.md#group-187) · 1–1 of 1
-- [PCM1803SMD](057.md#group-188) · 1–1 of 1
-- [PCM5100](057.md#group-189) · 1–1 of 1
-- [PCM510XA](057.md#group-190) · 1–1 of 1
-- [PCM5122](057.md#group-191) · 1–1 of 1
-- [PCT2075D](057.md#group-192) · 1–1 of 1
-- [PDS560-13](057.md#group-193) · 1–1 of 1
-- [PEC11](057.md#group-194) · 1–2 of 2
-- [PEC11+SWITCH](057.md#group-195) · 1–1 of 1
-- [PESD1CAN](057.md#group-196) · 1–11 of 11
-- [PESD1CAN_SOT23R](057.md#group-197) · 1–1 of 1
-- [PFETZVP3306](057.md#group-198) · 1–1 of 1
-- [PGB1010402](057.md#group-199) · 1–1 of 1
-- [PGB1010603](057.md#group-200) · 1–1 of 1
-- [PHOTOCELLPTH](057.md#group-201) · 1–2 of 2
-- [PHOTON](057.md#group-202) · 1–1 of 1
-- [PHOTON_TEMPLATE_WIDE_LOCKING](057.md#group-203) · 1–1 of 1
-- [PI](057.md#group-204) · 1–2 of 2
-- [PIC-ICSP-MINI](057.md#group-205) · 1–2 of 2
-- [PIC-ICSPPTH](057.md#group-206) · 1–1 of 1
-- [PIC12(L)F157X](057.md#group-207) · 1–1 of 1
-- [PIC16F1455-QFN16](057.md#group-208) · 1–1 of 1
-- [PIC16F1823-14PINTSSOP](057.md#group-209) · 1–2 of 2
-- [PIC16F88-SSOP](057.md#group-210) · 1–1 of 1
-- [PIC16F913](057.md#group-211) · 1–1 of 1
-- [PIC18F2455](057.md#group-212) · 1–1 of 1
-- [PIC18F2455SMD](057.md#group-213) · 1–1 of 1
-- [PIC18F46J50-I/PT](057.md#group-214) · 1–1 of 1
-- [PIC24FJ256GB206](057.md#group-215) · 1–1 of 1
-- [PIC24FJ64GA002](057.md#group-216) · 1–1 of 1
-- [PIC32MX460F512L TQFP100](057.md#group-217) · 1–2 of 2
-- [Pico](057.md#group-218) · 1–3 of 3
-- [PICOWBELL_DUALSMT](057.md#group-219) · 1–1 of 1
-- [PICOWBELL_DUALSMTTHM](057.md#group-220) · 1–3 of 3
-- [PICOWBELL_THM](057.md#group-221) · 1–7 of 7
-- [PINHD-1X40-0.5MM](057.md#group-222) · 1–1 of 1
-- [PINHD-1X40-0.6MM](057.md#group-223) · 1–1 of 1
-- [PINHD-1X40-0.7MM](057.md#group-224) · 1–1 of 1
-- [PINHD-1X40-0.8MM](057.md#group-225) · 1–1 of 1
-- [PINHD-1X40-1MM](057.md#group-226) · 1–1 of 1
-- [PINHD-2X3THM](057.md#group-227) · 1–3 of 3
-- [PINHEAD](057.md#group-228) · 1–4 of 4
-- [PINK](057.md#group-229) · 1–1 of 1
-- [PIR](057.md#group-230) · 1–1 of 1
-- [PIR_lens](057.md#group-231) · 1–3 of 3
-- [Play Button](057.md#group-232) · 1–1 of 1
-- [PMEG2020](058.md#group-1) · 1–2 of 2
-- [PMEG2020AEA](058.md#group-2) · 1–8 of 8
-- [PMEG3050](058.md#group-3) · 1–1 of 1
-- [PMEG4005EJ](058.md#group-4) · 1–9 of 9
-- [PMEG4010ER](058.md#group-5) · 1–1 of 1
-- [PN2222](058.md#group-6) · 1–1 of 1
-- [POE_PSU-DP990X](058.md#group-7) · 1–3 of 3
-- [Poke-Home](058.md#group-8) · 1–1 of 1
-- [Pokehome](058.md#group-9) · 1–1 of 1
-- [POWER](058.md#group-10) · 1–10 of 10
-- [Power](058.md#group-11) · 1–8 of 8
-- [Power In](058.md#group-12) · 1–1 of 1
-- [POWER PFET](058.md#group-13) · 1–1 of 1
-- [Power Select](058.md#group-14) · 1–1 of 1
-- [Power Switch](058.md#group-15) · 1–3 of 3
-- [POWER-DIVIDER](058.md#group-16) · 1–1 of 1
-- [POWER-SWITCH-MIC94092YC6](058.md#group-17) · 1–1 of 1
-- [POWER_JACK](058.md#group-18) · 1–3 of 3
-- [POWER_JACK DNS](058.md#group-19) · 1–1 of 1
-- [POWER_JACK_TIP_NEGATIVE](058.md#group-20) · 1–1 of 1
-- [POWER_JACKOVERPASTE_REDBOARD_0603](058.md#group-21) · 1–1 of 1
-- [POWER_JACKPOWER_JACK_SLOT](058.md#group-22) · 1–1 of 1
-- [POWER_JACKPOWER_JACK_SLOT_COMBO](058.md#group-23) · 1–2 of 2
-- [POWER_JACKPTH](058.md#group-24) · 1–6 of 6
-- [POWER_JACKPTH_LOCK](058.md#group-25) · 1–10 of 10
-- [POWER_JACKRCA_LOCK](058.md#group-26) · 1–2 of 2
-- [POWER_JACKSMD](058.md#group-27) · 1–4 of 4
-- [POWER_JACKSUPER_BOMB_DIGITY](058.md#group-28) · 1–4 of 4
-- [POWER_JACKTOE](058.md#group-29) · 1–5 of 5
-- [PRG](058.md#group-30) · 1–2 of 2
-- [PROD_ID_NO-PASTE_SILK](058.md#group-31) · 1–4 of 4
-- [PROG](058.md#group-32) · 1–7 of 7
-- [PROG_HDR](058.md#group-33) · 1–1 of 1
-- [Program](058.md#group-34) · 1–1 of 1
-- [PRTR5V0U2F](058.md#group-35) · 1–31 of 31
-- [PS1240](058.md#group-36) · 1–1 of 1
-- [PT17-21C-L41-TR8](058.md#group-37) · 1–1 of 1
-- [PTC](058.md#group-38) · 1–3 of 3
-- [PTC 5V/500mA](058.md#group-39) · 1–1 of 1
-- [PTCSMD](058.md#group-40) · 1–12 of 12
-- [PTCSMD-W](058.md#group-41) · 1–2 of 2
-- [PTCTHERMISTOR1206](058.md#group-42) · 1–1 of 1
-- [PTH](058.md#group-43) · 1–1 of 1
-- [PTH-LED](058.md#group-44) · 1–1 of 1
-- [PUCK](058.md#group-45) · 1–1 of 1
-- [PWMH](058.md#group-46) · 1–1 of 1
-- [PWML](058.md#group-47) · 1–1 of 1
-- [PWR_ON](058.md#group-48) · 1–2 of 2
-- [QMC5883P](058.md#group-49) · 1–1 of 1
-- [QRE1113](058.md#group-50) · 1–2 of 2
-- [QRE11131:1](058.md#group-51) · 1–1 of 1
-- [QRE1113SMD-W](058.md#group-52) · 1–1 of 1
-- [QTPY_SOCKET_DUAL_SMT](058.md#group-53) · 1–1 of 1
-- [Qwiic](058.md#group-54) · 1–7 of 7
-- [QWIIC](058.md#group-55) · 1–21 of 21
-- [Qwiic Right Angle](058.md#group-56) · 1–6 of 6
-- [QWIIC_CONNECTORJS-1MM](058.md#group-57) · 1–2 of 2
-- [Qwiic_RA](058.md#group-58) · 1–1 of 1
-- [QWIIC_RIGHT_ANGLE](058.md#group-59) · 1–3 of 3
-- [Qwiic_Vertical](058.md#group-60) · 1–2 of 2
-- [R-78E5.0-1.0](058.md#group-61) · 1–1 of 1
-- [R2](058.md#group-62) · 1–2 of 2
-- [R7FA6M5](058.md#group-63) · 1–1 of 1
-- [R_PROG](058.md#group-64) · 1–1 of 1
-- [RA SW](058.md#group-65) · 1–1 of 1
-- [RA TACT](058.md#group-66) · 1–2 of 2
-- [RA Tact](058.md#group-67) · 1–5 of 5
-- [RA8875](058.md#group-68) · 1–1 of 1
-- [RA_TACT](058.md#group-69) · 1–4 of 4
-- [Raspberry Pi Header](058.md#group-70) · 1–1 of 1
-- [RASPBERRYPI-26-PIN-GPIO](058.md#group-71) · 1–1 of 1
-- [RASPBERRYPI-40-PIN-GPIO](058.md#group-72) · 1–1 of 1
-- [RASPBERRYPI-40-PIN-GPIO-SMT](058.md#group-73) · 1–1 of 1
-- [RASPBERRYPI-40-PIN-GPIO_RIGHT_ANGLE](058.md#group-74) · 1–1 of 1
-- [RASPBERRYPI-40-PIN-GPIO_SMD_MALE](058.md#group-75) · 1–1 of 1
-- [RASPBERRYPI-40-PIN-GPIO_SMD_STACK_NOHOLES_NOREF](058.md#group-76) · 1–1 of 1
-- [RASPBERRYPI-40-PIN-GPIO_SMD_STACKABLE_NOHOLES](058.md#group-77) · 1–1 of 1
-- [RASPBERRYPI-B+-GPIO](058.md#group-78) · 1–2 of 2
-- [RASPBERRYPI-GPIOPTH](058.md#group-79) · 1–1 of 1
-- [RASPBERRYPI_2X12_SMT](058.md#group-80) · 1–1 of 1
-- [RASPBERRYPI_2X12_THMSMT](058.md#group-81) · 1–1 of 1
-- [RASPBERRYPI_2X3](058.md#group-82) · 1–3 of 3
-- [RASPBERRYPI_2X3_SMTTOP](058.md#group-83) · 1–1 of 1
-- [RASPBERRYPI_2X5](058.md#group-84) · 1–2 of 2
-- [RASPBERRYPI_B_MODELB_V2](058.md#group-85) · 1–1 of 1
-- [RASPBERRYPI_BB](058.md#group-86) · 1–2 of 2
-- [RASPBERRYPI_BPLUS-SMT+SLOTS](058.md#group-87) · 1–1 of 1
-- [RASPBERRYPI_BPLUS_2X20_THMSMT](058.md#group-88) · 1–2 of 2
-- [RASPBERRYPI_BPLUS_2X20_THMSMT_TOP](058.md#group-89) · 1–2 of 2
-- [RASPBERRYPI_BPLUS_BONNET_THMSMT](058.md#group-90) · 1–11 of 11
-- [RASPBERRYPI_BPLUS_BONNETNODIM](058.md#group-91) · 1–3 of 3
-- [RASPBERRYPI_BPLUS_BONNETSMT](058.md#group-92) · 1–3 of 3
-- [RASPBERRYPI_BPLUS_HAT_SMTTHM_SLOTS](058.md#group-93) · 1–2 of 2
-- [RASPBERRYPI_BPLUS_HATNODIM](058.md#group-94) · 1–1 of 1
-- [RASPBERRYPI_BPLUS_HATNOSLOTS](058.md#group-95) · 1–2 of 2
-- [RASPBERRYPI_BPLUS_HATSLOTS](058.md#group-96) · 1–6 of 6
-- [RASPBERRYPI_BPLUS_IDC](058.md#group-97) · 1–2 of 2
-- [RASPBERRYPI_BPLUS_PHAT](058.md#group-98) · 1–2 of 2
-- [RASPBERRYPI_BPLUS_SHIELD_NODIM](058.md#group-99) · 1–1 of 1
-- [RASPBERRYPI_BPLUS_SMT](058.md#group-100) · 1–2 of 2
-- [RASPBERRYPI_BPLUS_SMT_NODIM](058.md#group-101) · 1–1 of 1
-- [RB1-125BAG1A](058.md#group-102) · 1–2 of 2
-- [RB751](058.md#group-103) · 1–4 of 4
-- [RC01812](058.md#group-104) · 1–1 of 1
-- [RE1C001ZPTL](058.md#group-105) · 1–1 of 1
-- [RE1C002UNTCL](058.md#group-106) · 1–1 of 1
-- [RED](058.md#group-107) · 1–5 of 5
-- [Red](058.md#group-108) · 1–7 of 7
-- [red](058.md#group-109) · 1–1 of 1
-- [RedBoard](058.md#group-110) · 1–3 of 3
-- [REED](058.md#group-111) · 1–1 of 1
-- [REED_SWITCH-PTH-INSULATED](058.md#group-112) · 1–1 of 1
-- [RELAY-SPDT-JZC-11F](058.md#group-113) · 1–1 of 1
-- [RELAY_G5LE](058.md#group-114) · 1–1 of 1
-- [RELAY_LATCHINGEE2NUH](058.md#group-115) · 1–1 of 1
-- [RELAY_NONLATCHING-EE2NUH](058.md#group-116) · 1–2 of 2
-- [RELOWABLE_BATTERY_MS421R](058.md#group-117) · 1–5 of 5
-- [REMBRANDT-ELECTRONICS---JST-XH-CONNECTORS-V1-0_JST-XH-02-PIN-LONG-PAD](058.md#group-118) · 1–1 of 1
-- [RES-07859](058.md#group-119) · 1–1 of 1
-- [reset](058.md#group-120) · 1–3 of 3
-- [Reset](058.md#group-121) · 1–63 of 63
-- [RESET](058.md#group-122) · 1–44 of 44
-- [Reset Switch](058.md#group-123) · 1–1 of 1
-- [RESET_SUPERVISORAPX80X_SA](059.md#group-1) · 1–6 of 6
-- [RESONATOR-16MHZ](059.md#group-2) · 1–1 of 1
-- [RESONATORSMD](059.md#group-3) · 1–5 of 5
-- [RFB-0505S](059.md#group-4) · 1–1 of 1
-- [RFD77101](059.md#group-5) · 1–2 of 2
-- [RFD77402](059.md#group-6) · 1–1 of 1
-- [RFID](059.md#group-7) · 1–1 of 1
-- [RFM22](059.md#group-8) · 1–2 of 2
-- [RFM69/9x](059.md#group-9) · 1–2 of 2
-- [RFM69HCW](059.md#group-10) · 1–3 of 3
-- [RFM95W](059.md#group-11) · 1–2 of 2
-- [RFM9x](059.md#group-12) · 1–1 of 1
-- [RFM9XRFM95](059.md#group-13) · 1–1 of 1
-- [RFP30N6LE](059.md#group-14) · 1–1 of 1
-- [RG LED](059.md#group-15) · 1–1 of 1
-- [RGB](059.md#group-16) · 1–3 of 3
-- [RGB LED](059.md#group-17) · 1–1 of 1
-- [RGB PLCC](059.md#group-18) · 1–1 of 1
-- [RGBLED5050](059.md#group-19) · 1–1 of 1
-- [RGBLED_CA](059.md#group-20) · 1–1 of 1
-- [RGBLED_CA_2121](059.md#group-21) · 1–2 of 2
-- [RGBMATRIX_THMSMT](059.md#group-22) · 1–1 of 1
-- [RIGHT_ANGLE_SLIDE_SWITCH_SMD](059.md#group-23) · 1–1 of 1
-- [RING_END_CONN_X3](059.md#group-24) · 1–1 of 1
-- [RJ11](059.md#group-25) · 1–3 of 3
-- [RJ11 - RAIN](059.md#group-26) · 1–1 of 1
-- [RJ11 - WIND](059.md#group-27) · 1–1 of 1
-- [RJ11-6PTH](059.md#group-28) · 1–1 of 1
-- [RJ11-RAIN](059.md#group-29) · 1–1 of 1
-- [RJ11-WIND](059.md#group-30) · 1–1 of 1
-- [RJ45](059.md#group-31) · 1–5 of 5
-- [RJ45-8PTH](059.md#group-32) · 1–2 of 2
-- [RJ45_V_UNSH](059.md#group-33) · 1–3 of 3
-- [RK09K1130D62](059.md#group-34) · 1–1 of 1
-- [RKB](059.md#group-35) · 1–4 of 4
-- [RM2](059.md#group-36) · 1–3 of 3
-- [RMCM01](059.md#group-37) · 1–1 of 1
-- [RN-131G](059.md#group-38) · 1–1 of 1
-- [Rotary Encoder](059.md#group-39) · 1–1 of 1
-- [ROTARY_ENCODER](059.md#group-40) · 1–1 of 1
-- [RP-SMA](059.md#group-41) · 1–3 of 3
-- [RP2350A](059.md#group-42) · 1–1 of 1
-- [RP2350B](059.md#group-43) · 1–4 of 4
-- [RPI-1031](059.md#group-44) · 1–1 of 1
-- [RPI-Connector](059.md#group-45) · 1–1 of 1
-- [RPI_PICO_W_XRP](059.md#group-46) · 1–1 of 1
-- [RS232](059.md#group-47) · 1–1 of 1
-- [RS485](059.md#group-48) · 1–1 of 1
-- [RS485SOIC](059.md#group-49) · 1–1 of 1
-- [RST](059.md#group-50) · 1–1 of 1
-- [RT9080-1.8V](059.md#group-51) · 1–1 of 1
-- [RT9080-33GJ5](059.md#group-52) · 1–4 of 4
-- [RT9080/AP2112-3.3](059.md#group-53) · 1–3 of 3
-- [RT9080/AP2112K-3.3](059.md#group-54) · 1–1 of 1
-- [RT9193](059.md#group-55) · 1–5 of 5
-- [RT9193-33](059.md#group-56) · 1–1 of 1
-- [RT9193-33GB](059.md#group-57) · 1–2 of 2
-- [RTC_PCF8523/TK](059.md#group-58) · 1–1 of 1
-- [RUN-N.C.](059.md#group-59) · 1–1 of 1
-- [RUN/PROGRAM](059.md#group-60) · 1–1 of 1
-- [RV-1805](059.md#group-61) · 1–1 of 1
-- [RV-3028](059.md#group-62) · 1–1 of 1
-- [RV-8803](059.md#group-63) · 1–1 of 1
-- [RX](059.md#group-64) · 1–1 of 1
-- [S-35710](059.md#group-65) · 1–1 of 1
-- [S1](059.md#group-66) · 1–1 of 1
-- [S25FL216K](059.md#group-67) · 1–1 of 1
-- [S3](059.md#group-68) · 1–1 of 1
-- [S70KS128](059.md#group-69) · 1–1 of 1
-- [S8550](059.md#group-70) · 1–1 of 1
-- [SAMD11D14A-M](059.md#group-71) · 1–1 of 1
-- [SAMD21E](059.md#group-72) · 1–2 of 2
-- [SAMD51PXXA](059.md#group-73) · 1–1 of 1
-- [SARA-R410M-2B](059.md#group-74) · 1–1 of 1
-- [SARA-R510M8S](059.md#group-75) · 1–3 of 3
-- [SARA_PWR](059.md#group-76) · 1–2 of 2
-- [SC16IS750](059.md#group-77) · 1–1 of 1
-- [SCANTOOL](059.md#group-78) · 1–1 of 1
-- [SCD-41](059.md#group-79) · 1–1 of 1
-- [SCD-43](059.md#group-80) · 1–1 of 1
-- [SCD30](059.md#group-81) · 1–1 of 1
-- [SCD40/1](059.md#group-82) · 1–2 of 2
-- [SCHOTTKY](059.md#group-83) · 1–13 of 13
-- [SCHOTTKY (1A)](059.md#group-84) · 1–1 of 1
-- [Screw](059.md#group-85) · 1–1 of 1
-- [SCREW](059.md#group-86) · 1–2 of 2
-- [Screw Pin](059.md#group-87) · 1–1 of 1
-- [Screw Terminal](059.md#group-88) · 1–3 of 3
-- [Screw Terminals](059.md#group-89) · 1–1 of 1
-- [SCREWTERMINAL-3.5MM-2](059.md#group-90) · 1–2 of 2
-- [SCREWTERMINAL-3.5MM-4](059.md#group-91) · 1–1 of 1
-- [SD_CARD_SOCKET](059.md#group-92) · 1–2 of 2
-- [SD_MMC_CARDSD_PCB](059.md#group-93) · 1–1 of 1
-- [SDA04H1SBD](059.md#group-94) · 1–1 of 1
-- [SDCARD_PCBCARRIERTDOCU](059.md#group-95) · 1–1 of 1
-- [SDER041H-2R2MS](059.md#group-96) · 1–2 of 2
-- [SDFRICTION](059.md#group-97) · 1–1 of 1
-- [SDMMC06132](059.md#group-98) · 1–4 of 4
-- [Select](059.md#group-99) · 1–1 of 1
-- [Serial](059.md#group-100) · 1–1 of 1
-- [Serial Interface](059.md#group-101) · 1–1 of 1
-- [SFA40](059.md#group-102) · 1–1 of 1
-- [SFH4641SHORT2](059.md#group-103) · 1–2 of 2
-- [SGP30](059.md#group-104) · 1–2 of 2
-- [SGP40](059.md#group-105) · 1–3 of 3
-- [SGP41](059.md#group-106) · 1–1 of 1
-- [SHOTTKY_MBRA140](059.md#group-107) · 1–1 of 1
-- [Shrouded 2x8](059.md#group-108) · 1–3 of 3
-- [SHT1XSMD](059.md#group-109) · 1–1 of 1
-- [SHT30](059.md#group-110) · 1–2 of 2
-- [SHT31-DIS](059.md#group-111) · 1–1 of 1
-- [SHT40](059.md#group-112) · 1–1 of 1
-- [SHT41](059.md#group-113) · 1–2 of 2
-- [SHT4X_](059.md#group-114) · 1–3 of 3
-- [SHTC3](059.md#group-115) · 1–4 of 4
-- [SI1145](059.md#group-116) · 1–2 of 2
-- [SI4703](059.md#group-117) · 1–2 of 2
-- [Si471x](059.md#group-118) · 1–1 of 1
-- [SI4721](059.md#group-119) · 1–1 of 1
-- [Si5351A-B-GT](059.md#group-120) · 1–1 of 1
-- [SI7021](059.md#group-121) · 1–3 of 3
-- [Si7021-A20](059.md#group-122) · 1–2 of 2
-- [SIL2308](059.md#group-123) · 1–2 of 2
-- [SIL2308-TP](059.md#group-124) · 1–2 of 2
-- [SIM5320](059.md#group-125) · 1–1 of 1
-- [SIM800H/L](059.md#group-126) · 1–3 of 3
-- [SIM808](059.md#group-127) · 1–2 of 2
-- [SIM_LOCKAMPHENOL](059.md#group-128) · 1–5 of 5
-- [SIMHOLDER](059.md#group-129) · 1–2 of 2
-- [SJ_BUTTON](059.md#group-130) · 1–1 of 1
-- [SK34A](059.md#group-131) · 1–2 of 2
-- [SK6812-3535](059.md#group-132) · 1–1 of 1
-- [SK6822](059.md#group-133) · 1–2 of 2
-- [SLEEP-PTH](059.md#group-134) · 1–2 of 2
-- [SLIDE](059.md#group-135) · 1–1 of 1
-- [Slide Switch](059.md#group-136) · 1–2 of 2
-- [SLIDE_POT_35MM](059.md#group-137) · 1–1 of 1
-- [SLIDE_POT_75MM](059.md#group-138) · 1–1 of 1
-- [Slide_Vertical](059.md#group-139) · 1–1 of 1
-- [Slider1](059.md#group-140) · 1–1 of 1
-- [Slider2](059.md#group-141) · 1–1 of 1
-- [Slider3](059.md#group-142) · 1–1 of 1
-- [SLIDER_POT](059.md#group-143) · 1–2 of 2
-- [SM06B-GHS-TB](059.md#group-144) · 1–2 of 2
-- [SMA](059.md#group-145) · 1–6 of 6
-- [SMA-B500](059.md#group-146) · 1–1 of 1
-- [SMBJP6KE-DNP](059.md#group-147) · 1–1 of 1
-- [SMD](059.md#group-148) · 1–9 of 9
-- [SMD-14](059.md#group-149) · 1–1 of 1
-- [SMD-16SOIC](059.md#group-150) · 1–1 of 1
-- [SMD_4.6x2.8mm_h2.5mm](059.md#group-151) · 1–5 of 5
-- [SMD_5.2MM](059.md#group-152) · 1–2 of 2
-- [SMD_5.2x5.2mm_h2.5mm](059.md#group-153) · 1–4 of 4
-- [SMT_2DIP](059.md#group-154) · 1–1 of 1
-- [SN74AUP1T04](059.md#group-155) · 1–1 of 1
-- [SN74HC590A](059.md#group-156) · 1–1 of 1
-- [SN74LVC1G139](059.md#group-157) · 1–1 of 1
-- [SN74LVC1G32DCKR](059.md#group-158) · 1–1 of 1
-- [SO-8](059.md#group-159) · 1–1 of 1
-- [SOCKET](059.md#group-160) · 1–1 of 1
-- [SOFT_SWITCH](059.md#group-161) · 1–1 of 1
-- [SOIC_20](059.md#group-162) · 1–1 of 1
-- [Solid State Relay - 40A](059.md#group-163) · 1–1 of 1
-- [SOT223](059.md#group-164) · 1–1 of 1
-- [SOT23](059.md#group-165) · 1–1 of 1
-- [SOT363_PHILIPS](059.md#group-166) · 1–2 of 2
-- [SOT89](059.md#group-167) · 1–1 of 1
-- [SP6214 1.8V](059.md#group-168) · 1–1 of 1
-- [SPA06-003](059.md#group-169) · 1–1 of 1
-- [SPARK_PHOTONTEMPLATE_WIDE](059.md#group-170) · 1–4 of 4
-- [SPARKFUN-POWERIC_PAM2401](059.md#group-171) · 1–1 of 1
-- [SPDT](059.md#group-172) · 1–4 of 4
-- [SPDT_Slide_SMD_6.7x2.6mm](059.md#group-173) · 1–2 of 2
-- [SPDT_VERT](059.md#group-174) · 1–1 of 1
-- [SPEAKER/PS12](059.md#group-175) · 1–2 of 2
-- [SPEAKER_7.5MM](059.md#group-176) · 1–2 of 2
-- [SPEAKER_BUZZER5MM](059.md#group-177) · 1–1 of 1
-- [SPEAKERPCB_MOUNT](059.md#group-178) · 1–1 of 1
-- [SPEAKJETSMD_WIDE](059.md#group-179) · 1–1 of 1
-- [SPH0641LM4H](059.md#group-180) · 1–3 of 3
-- [SPH0641LM4H-1](059.md#group-181) · 1–8 of 8
-- [SPH8878LR5H-1](059.md#group-182) · 1–1 of 1
-- [SPI](059.md#group-183) · 1–1 of 1
-- [SPI FLASH](059.md#group-184) · 1–1 of 1
-- [SPI Flash](059.md#group-185) · 1–2 of 2
-- [SPI0](059.md#group-186) · 1–2 of 2
-- [SPI1/GPIO](059.md#group-187) · 1–2 of 2
-- [SPI_FLASH-X25XXSMD1](059.md#group-188) · 1–1 of 1
-- [SPKLEFT](059.md#group-189) · 1–1 of 1
-- [SPKRIGHT](059.md#group-190) · 1–1 of 1
-- [SPOT-CONNECT](059.md#group-191) · 1–1 of 1
-- [SPST-MOM](059.md#group-192) · 1–1 of 1
-- [SPST_RA](059.md#group-193) · 1–2 of 2
-- [SPST_TACT-EVQQ2](059.md#group-194) · 1–5 of 5
-- [SPST_TACT-KMR2](059.md#group-195) · 1–1 of 1
-- [SPW2430](059.md#group-196) · 1–1 of 1
-- [SPW2430HR5H-B](059.md#group-197) · 1–1 of 1
-- [SPX29302](059.md#group-198) · 1–1 of 1
-- [SPX3819](059.md#group-199) · 1–2 of 2
-- [SPX3819M5-L-1-2/TR](059.md#group-200) · 1–1 of 1
-- [SPX3819M5-L-1-8/TR](059.md#group-201) · 1–1 of 1
-- [SPX3819M5-L-3-3/TR](059.md#group-202) · 1–2 of 2
-- [SPX3819M5-L-5-0](059.md#group-203) · 1–1 of 1
-- [SPX3819M5_3_3](059.md#group-204) · 1–1 of 1
-- [SS12D07VG5](059.md#group-205) · 1–1 of 1
-- [SSD1306_I2C](059.md#group-206) · 1–2 of 2
-- [SSOP16](059.md#group-207) · 1–1 of 1
-- [SSOP20](059.md#group-208) · 1–1 of 1
-- [SSOP28](059.md#group-209) · 1–1 of 1
-- [SSOP8](059.md#group-210) · 1–1 of 1
-- [ST25DV64KC](059.md#group-211) · 1–1 of 1
-- [ST25DVXX_TSSOP](059.md#group-212) · 1–1 of 1
-- [STAND-OFF](059.md#group-213) · 1–1 of 1
-- [STAND-OFF-REFLOW-M2.0_6.0MM_TALL](059.md#group-214) · 1–1 of 1
-- [STAND-OFF-REFLOW-M2.5_1.5MM_TALL](059.md#group-215) · 1–1 of 1
-- [STAND-OFF-REFLOW-M2.5_2.5MM_TALL](059.md#group-216) · 1–5 of 5
-- [STAND-OFF-REFLOW2.5MM_TALL](059.md#group-217) · 1–8 of 8
-- [Start Base](059.md#group-218) · 1–1 of 1
-- [STC31](059.md#group-219) · 1–2 of 2
-- [STCC-4](059.md#group-220) · 1–1 of 1
-- [STCC4](059.md#group-221) · 1–1 of 1
-- [STEMMA_I2C_QTRA](059.md#group-222) · 1–21 of 21
-- [STEMMA_I2C_QTSKINNY](059.md#group-223) · 1–11 of 11
-- [STEMMA_I2C_RASMT](059.md#group-224) · 1–5 of 5
-- [STEREOJACK](059.md#group-225) · 1–1 of 1
-- [STG3856QTR](059.md#group-226) · 1–2 of 2
-- [STHS34PF80TR](059.md#group-227) · 1–1 of 1
-- [STLQ015](059.md#group-228) · 1–1 of 1
-- [STLQ015-3.3V](059.md#group-229) · 1–3 of 3
-- [STM32F405R](059.md#group-230) · 1–1 of 1
-- [STM32F405RG](059.md#group-231) · 1–1 of 1
-- [STM32F405RGT6](059.md#group-232) · 1–2 of 2
-- [STM32WB5MMG](059.md#group-233) · 1–1 of 1
-- [STM8L051](059.md#group-234) · 1–1 of 1
-- [STMPE610](059.md#group-235) · 1–6 of 6
-- [STMPE811](059.md#group-236) · 1–2 of 2
-- [Stop](060.md#group-1) · 1–1 of 1
-- [STOP-N.C.](060.md#group-2) · 1–1 of 1
-- [STSPIN220](060.md#group-3) · 1–1 of 1
-- [STTS22H](060.md#group-4) · 1–2 of 2
-- [STUSB4500](060.md#group-5) · 1–1 of 1
-- [SW1/RESET](060.md#group-6) · 1–1 of 1
-- [SW2/BOOT](060.md#group-7) · 1–1 of 1
-- [SW_DIP-2_SMD](060.md#group-8) · 1–1 of 1
-- [SW_GP8](060.md#group-9) · 1–2 of 2
-- [SW_GP9](060.md#group-10) · 1–2 of 2
-- [SW_Push](060.md#group-11) · 1–8 of 8
-- [SW_RA](060.md#group-12) · 1–2 of 2
-- [SW_RST](060.md#group-13) · 1–1 of 1
-- [SW_SPST](060.md#group-14) · 1–1 of 1
-- [SWARM_M138_TRANSCEIVER_MAIN](060.md#group-15) · 1–1 of 1
-- [SWD](060.md#group-16) · 1–4 of 4
-- [SWD (DNP)](060.md#group-17) · 1–1 of 1
-- [Switch](060.md#group-18) · 1–1 of 1
-- [SWITCH-3PDT](060.md#group-19) · 1–1 of 1
-- [SWITCH-DPDTGPI](060.md#group-20) · 1–1 of 1
-- [SWITCH-MOMENTARY-212MM](060.md#group-21) · 1–2 of 2
-- [SWITCH-MOMENTARY-2PTH](060.md#group-22) · 1–2 of 2
-- [SWITCH-MOMENTARY-2PTH_REED2](060.md#group-23) · 1–1 of 1
-- [SWITCH-MOMENTARY-2SMD](060.md#group-24) · 1–9 of 9
-- [SWITCH-MOMENTARY-2SMD-2](060.md#group-25) · 1–1 of 1
-- [SWITCH-MOMENTARY-2SMD-4](060.md#group-26) · 1–1 of 1
-- [SWITCH-MOMENTARY-2SMD-REDUNDANT](060.md#group-27) · 1–2 of 2
-- [SWITCH-MOMENTARY-LEDEZ](060.md#group-28) · 1–1 of 1
-- [SWITCH-SMD](060.md#group-29) · 1–1 of 1
-- [SWITCH-SPST-SMD-A](060.md#group-30) · 1–1 of 1
-- [SWITCH_ROTARY_1X10KIT](060.md#group-31) · 1–1 of 1
-- [SWITCH_SP3T_SMD_MSK13C01](060.md#group-32) · 1–1 of 1
-- [SWITCH_SPDT](060.md#group-33) · 1–2 of 2
-- [SWITCH_SPST_NOMNT_3X6](060.md#group-34) · 1–1 of 1
-- [SWITCH_TOGGLE](060.md#group-35) · 1–1 of 1
-- [SX1509](060.md#group-36) · 1–1 of 1
-- [System](060.md#group-37) · 1–1 of 1
-- [T5400](060.md#group-38) · 1–1 of 1
-- [TAC_SWITCHSMD](060.md#group-39) · 1–2 of 2
-- [tact](060.md#group-40) · 1–2 of 2
-- [TACT](060.md#group-41) · 1–1 of 1
-- [Tact RA](060.md#group-42) · 1–1 of 1
-- [TACT_RA](060.md#group-43) · 1–1 of 1
-- [TACTILE_SWITCH_SMD](060.md#group-44) · 1–1 of 1
-- [TACTILE_SWITCH_SMD_4_6X2_8MM](060.md#group-45) · 1–1 of 1
-- [TACTILE_SWITCH_SMD_5.2MM](060.md#group-46) · 1–1 of 1
-- [Tall Switch](060.md#group-47) · 1–2 of 2
-- [TB6612 SSOP](060.md#group-48) · 1–1 of 1
-- [TBD](060.md#group-49) · 1–8 of 8
-- [tc33x-2-103e](060.md#group-50) · 1–4 of 4
-- [TC33X-2-103E](060.md#group-51) · 1–15 of 15
-- [TC33X-2-104E (100K)](060.md#group-52) · 1–1 of 1
-- [TC33X-2-105E](060.md#group-53) · 1–1 of 1
-- [TC78H670FTG](060.md#group-54) · 1–1 of 1
-- [TC7USB40MU](060.md#group-55) · 1–1 of 1
-- [TCA4307](060.md#group-56) · 1–1 of 1
-- [TCA8418](060.md#group-57) · 1–1 of 1
-- [TCA9406DCU](060.md#group-58) · 1–1 of 1
-- [TCA9534](060.md#group-59) · 1–1 of 1
-- [TCAN1051HGV](060.md#group-60) · 1–1 of 1
-- [TCR2EF33](060.md#group-61) · 1–1 of 1
-- [TCRT1000_VERT](060.md#group-62) · 1–1 of 1
-- [TCS34303](060.md#group-63) · 1–1 of 1
-- [TCS3448](060.md#group-64) · 1–1 of 1
-- [TCS34725](060.md#group-65) · 1–3 of 3
-- [TCT40-16R](060.md#group-66) · 1–1 of 1
-- [TCT40-16T](060.md#group-67) · 1–1 of 1
-- [TEENSY](060.md#group-68) · 1–1 of 1
-- [TEENSY-3.1NOSILK](060.md#group-69) · 1–1 of 1
-- [TEENSY-3.1SILK](060.md#group-70) · 1–1 of 1
-- [TEENSY-PLACEHOLDER](060.md#group-71) · 1–1 of 1
-- [TEENSY_3.1_ALL_PINS](060.md#group-72) · 1–2 of 2
-- [TEENSY_EXTENDED](060.md#group-73) · 1–1 of 1
-- [TEMT6000](060.md#group-74) · 1–4 of 4
-- [TERM5](060.md#group-75) · 1–1 of 1
-- [TERMBLK](060.md#group-76) · 1–2 of 2
-- [TERMBLOCK_1X2-3.5MM](060.md#group-77) · 1–1 of 1
-- [TESTER_PROGCABLE_FLIP](060.md#group-78) · 1–1 of 1
-- [TF-001B](060.md#group-79) · 1–1 of 1
-- [TFP401](060.md#group-80) · 1–3 of 3
-- [TFTLCD-40PIN-TTL-KD070](060.md#group-81) · 1–1 of 1
-- [TFTLCD-KD50G21-40NT-A1](060.md#group-82) · 1–1 of 1
-- [TGT_RST](060.md#group-83) · 1–1 of 1
-- [THAT1206](060.md#group-84) · 1–1 of 1
-- [THAT1646](060.md#group-85) · 1–1 of 1
-- [THERM](060.md#group-86) · 1–3 of 3
-- [THING_PLUS](060.md#group-87) · 1–4 of 4
-- [THING_PLUS_LOGICAL](060.md#group-88) · 1–7 of 7
-- [ThingPlus](060.md#group-89) · 1–2 of 2
-- [TILT_SENSORV5](060.md#group-90) · 1–1 of 1
-- [TINY85-20-DIP](060.md#group-91) · 1–1 of 1
-- [Tiny85-20-SMT](060.md#group-92) · 1–1 of 1
-- [TINY85S](060.md#group-93) · 1–1 of 1
-- [Titan X1 GPS](060.md#group-94) · 1–1 of 1
-- [TJA1051T/3](060.md#group-95) · 1–3 of 3
-- [TL3330AF260QG](060.md#group-96) · 1–3 of 3
-- [TL431](060.md#group-97) · 1–1 of 1
-- [TL9210](060.md#group-98) · 1–1 of 1
-- [TLC555](060.md#group-99) · 1–1 of 1
-- [TLC5940-RHB](060.md#group-100) · 1–2 of 2
-- [TLC5947-DAP](060.md#group-101) · 1–1 of 1
-- [TLC59711](060.md#group-102) · 1–1 of 1
-- [TLV320DAC3100](060.md#group-103) · 1–2 of 2
-- [TLV493D](060.md#group-104) · 1–1 of 1
-- [TLV62569DBV](060.md#group-105) · 1–1 of 1
-- [TLV74315](060.md#group-106) · 1–3 of 3
-- [TLV74328](060.md#group-107) · 1–3 of 3
-- [TLVH431](060.md#group-108) · 1–1 of 1
-- [TMAG5273](060.md#group-109) · 1–1 of 1
-- [TMAG5273A1](060.md#group-110) · 1–1 of 1
-- [TMAG5273A2](060.md#group-111) · 1–1 of 1
-- [TMC2209_QFN](060.md#group-112) · 1–1 of 1
-- [TMC6300](060.md#group-113) · 1–2 of 2
-- [TMF8801](060.md#group-114) · 1–1 of 1
-- [TMF8806](060.md#group-115) · 1–1 of 1
-- [TMF882X_TMF8820](060.md#group-116) · 1–2 of 2
-- [TMF882X_TMF8821](060.md#group-117) · 1–2 of 2
-- [TMP006](060.md#group-118) · 1–1 of 1
-- [TMP006AIYZFR](060.md#group-119) · 1–1 of 1
-- [TMP1021:1](060.md#group-120) · 1–1 of 1
-- [TMP117](060.md#group-121) · 1–1 of 1
-- [TMP117_WSON](060.md#group-122) · 1–1 of 1
-- [TMP119](060.md#group-123) · 1–1 of 1
-- [TMP235_DCKR](060.md#group-124) · 1–1 of 1
-- [TMP36](060.md#group-125) · 1–1 of 1
-- [TMR](060.md#group-126) · 1–1 of 1
-- [TPA2005D1](060.md#group-127) · 1–1 of 1
-- [TPA2005D1DRB](060.md#group-128) · 1–1 of 1
-- [TPA2012](060.md#group-129) · 1–1 of 1
-- [TPA2016D2](060.md#group-130) · 1–1 of 1
-- [TPA2016D2QFN](060.md#group-131) · 1–1 of 1
-- [TPA2016D2RTJ](060.md#group-132) · 1–1 of 1
-- [TPA6111](060.md#group-133) · 1–2 of 2
-- [TPA6111A2DR](060.md#group-134) · 1–1 of 1
-- [TPA6138A2](060.md#group-135) · 1–1 of 1
-- [TPIC6C596](060.md#group-136) · 1–1 of 1
-- [TPL5110](060.md#group-137) · 1–2 of 2
-- [TPL5111DDC](060.md#group-138) · 1–1 of 1
-- [TPS259573](060.md#group-139) · 1–4 of 4
-- [TPS54202](060.md#group-140) · 1–1 of 1
-- [TPS563201](060.md#group-141) · 1–1 of 1
-- [TPS61030RSAR](060.md#group-142) · 1–2 of 2
-- [TPS61040](060.md#group-143) · 1–2 of 2
-- [TPS61090RSAR](060.md#group-144) · 1–3 of 3
-- [TPS61200](060.md#group-145) · 1–4 of 4
-- [TPS62133RGTT](060.md#group-146) · 1–1 of 1
-- [TPS6282X](060.md#group-147) · 1–1 of 1
-- [TPS63060](060.md#group-148) · 1–1 of 1
-- [TPS63070](060.md#group-149) · 1–2 of 2
-- [TPS65131](060.md#group-150) · 1–1 of 1
-- [Trace Antenna](060.md#group-151) · 1–1 of 1
-- [Train](060.md#group-152) · 1–3 of 3
-- [TRANSFORMERAUDIO](060.md#group-153) · 1–1 of 1
-- [TRANSISTOR_NPN_2PTH](060.md#group-154) · 1–1 of 1
-- [TRANSISTOR_PNPSMD](060.md#group-155) · 1–3 of 3
-- [TRICOLOR-5050](060.md#group-156) · 1–1 of 1
-- [TRIG+](060.md#group-157) · 1–1 of 1
-- [TRIG-](060.md#group-158) · 1–1 of 1
-- [TRIG1](060.md#group-159) · 1–2 of 2
-- [TRIG2](060.md#group-160) · 1–2 of 2
-- [TRIMPOT-2](060.md#group-161) · 1–1 of 1
-- [TRIMPOT-PTH-KNOB](060.md#group-162) · 1–2 of 2
-- [TRIMPOTSMD](060.md#group-163) · 1–3 of 3
-- [TRIMPOTSMD - 10K](060.md#group-164) · 1–1 of 1
-- [TRRS_2SWITCH_PJ332A](060.md#group-165) · 1–6 of 6
-- [TRS_INPUT](060.md#group-166) · 1–1 of 1
-- [TS](060.md#group-167) · 1–1 of 1
-- [TS12864A](060.md#group-168) · 1–1 of 1
-- [TS2012](060.md#group-169) · 1–3 of 3
-- [TS3USB221A](060.md#group-170) · 1–2 of 2
-- [TS3USB30RSWR](060.md#group-171) · 1–1 of 1
-- [TS53YL502MR10](060.md#group-172) · 1–1 of 1
-- [TS922](060.md#group-173) · 1–1 of 1
-- [TSC2046PW](060.md#group-174) · 1–1 of 1
-- [TSH82](060.md#group-175) · 1–1 of 1
-- [TSL2561](060.md#group-176) · 1–3 of 3
-- [TSL2561FN](060.md#group-177) · 1–1 of 1
-- [TSL2585](060.md#group-178) · 1–1 of 1
-- [TSL2591](060.md#group-179) · 1–2 of 2
-- [TSMP9600TT](060.md#group-180) · 1–1 of 1
-- [TSOP57238TT1](060.md#group-181) · 1–1 of 1
-- [TSOP75XYY](060.md#group-182) · 1–1 of 1
-- [TSSOP-8](060.md#group-183) · 1–1 of 1
-- [TSSP57038](060.md#group-184) · 1–1 of 1
-- [TSSP77038TR](060.md#group-185) · 1–1 of 1
-- [TSV524](060.md#group-186) · 1–1 of 1
-- [TVS](060.md#group-187) · 1–2 of 2
-- [TVS Diode](060.md#group-188) · 1–1 of 1
-- [TVS_DIODE](060.md#group-189) · 1–1 of 1
-- [TX](060.md#group-190) · 1–1 of 1
-- [TXB0108](060.md#group-191) · 1–6 of 6
-- [TXB0108DQSR](060.md#group-192) · 1–2 of 2
-- [TXB0108PWR](060.md#group-193) · 1–1 of 1
-- [TXS0108](060.md#group-194) · 1–1 of 1
-- [TYPE C](060.md#group-195) · 1–1 of 1
-- [u-blox USB](060.md#group-196) · 1–1 of 1
-- [U-BLOX_MEO-M8U](060.md#group-197) · 1–1 of 1
-- [U-BLOX_NEO-D9S-00B](060.md#group-198) · 1–4 of 4
-- [U-BLOX_NEO-M9N](060.md#group-199) · 1–4 of 4
-- [U-BLOX_NINA_B306](060.md#group-200) · 1–1 of 1
-- [U-BLOX_SAM_M10Q-00B_100_PASTE](060.md#group-201) · 1–1 of 1
-- [U-BLOX_ZED-F9P](060.md#group-202) · 1–9 of 9
-- [U-BLOX_ZED-F9R](060.md#group-203) · 1–3 of 3
-- [U-BLOX_ZED_F9K](060.md#group-204) · 1–1 of 1
-- [U-BLOX_ZED_F9R](060.md#group-205) · 1–1 of 1
-- [U-BLOX_ZED_F9T](060.md#group-206) · 1–1 of 1
-- [u-blox_ZOE_M8Q-0-10](060.md#group-207) · 1–1 of 1
-- [U-BLOX_ZOE_M8Q-0-10](060.md#group-208) · 1–1 of 1
-- [UART0](060.md#group-209) · 1–2 of 2
-- [UBLOX_NORA_W306](060.md#group-210) · 1–1 of 1
-- [UBLOX_SAM_M8Q-0-10](060.md#group-211) · 1–1 of 1
-- [UBW32_MX460_v262:1X02](060.md#group-212) · 1–1 of 1
-- [UBW32_MX460_v262:1X05](060.md#group-213) · 1–1 of 1
-- [UBW32_MX460_v262:1X08](060.md#group-214) · 1–1 of 1
-- [UBW32_MX460_v262:SMA-DIODE](060.md#group-215) · 1–1 of 1
-- [UBW32_MX460_v262:TACTILE_SWITCH_SMD](060.md#group-216) · 1–1 of 1
-- [UDA1334ATS](060.md#group-217) · 1–2 of 2
-- [uFL](060.md#group-218) · 1–10 of 10
-- [uFL/SMA](060.md#group-219) · 1–3 of 3
-- [UG-2828GDEDF11](060.md#group-220) · 1–2 of 2
-- [UG-2832HSWEG02_WRAPUNDER](060.md#group-221) · 1–1 of 1
-- [UG-2832HSWEG04](060.md#group-222) · 1–1 of 1
-- [UG-2856KLBAG01_4WSPI](060.md#group-223) · 1–1 of 1
-- [UG-2864HSWEG01](060.md#group-224) · 1–6 of 6
-- [UG-9664HDDAG01](060.md#group-225) · 1–1 of 1
-- [UHS_INVERTER_SCHMITT_TRIGGER_MPAK2](060.md#group-226) · 1–1 of 1
-- [UHS_INVERTER_SCHMITT_TRIGGERSIP6](060.md#group-227) · 1–3 of 3
-- [ULN2003AD](060.md#group-228) · 1–4 of 4
-- [uln2803](060.md#group-229) · 1–1 of 1
-- [UNO_R3_SHIELD](060.md#group-230) · 1–1 of 1
-- [Unresolved](060.md#group-231) · 1–36 of 36
-- [URB2405YMD](060.md#group-232) · 1–1 of 1
-- [USB](060.md#group-233) · 1–7 of 7
-- [USB A](060.md#group-234) · 1–6 of 6
-- [USB A Host](060.md#group-235) · 1–1 of 1
-- [USB C](061.md#group-1) · 1–18 of 18
-- [USB Female C](061.md#group-2) · 1–1 of 1
-- [USB Female Type C Connector](061.md#group-3) · 1–20 of 20
-- [USB Micro B](061.md#group-4) · 1–1 of 1
-- [USB Micro B Plug](061.md#group-5) · 1–1 of 1
-- [USB Plug](061.md#group-6) · 1–1 of 1
-- [USB Type A](061.md#group-7) · 1–1 of 1
-- [USB Type C](061.md#group-8) · 1–9 of 9
-- [USB TYPE C](061.md#group-9) · 1–8 of 8
-- [USB Type C Plug](061.md#group-10) · 1–2 of 2
-- [USB+SHIELDUSB-A-S-NOSILK-FEMALE](061.md#group-11) · 1–1 of 1
-- [USB-A](061.md#group-12) · 1–1 of 1
-- [USB-A-H](061.md#group-13) · 1–2 of 2
-- [USB-A-S](061.md#group-14) · 1–2 of 2
-- [USB-AB-MICRO-SMD_V03](061.md#group-15) · 1–1 of 1
-- [USB-B](061.md#group-16) · 1–3 of 3
-- [USB-C](061.md#group-17) · 1–12 of 12
-- [USB-C Connector](061.md#group-18) · 1–1 of 1
-- [USB-C-16P-2LAYER-PADS](061.md#group-19) · 1–2 of 2
-- [USB-C-16P_4LAYER-PADS](061.md#group-20) · 1–1 of 1
-- [USB-C_Prog](061.md#group-21) · 1–1 of 1
-- [USB-MICROB](061.md#group-22) · 1–3 of 3
-- [USB-MICROB&quot;](061.md#group-23) · 1–2 of 2
-- [USB-MINIB](061.md#group-24) · 1–2 of 2
-- [USB-MINIB-5PIN](061.md#group-25) · 1–3 of 3
-- [USB-MINIB_LARGER](061.md#group-26) · 1–1 of 1
-- [USB-SMD-NS](061.md#group-27) · 1–2 of 2
-- [USB224X_2241_V04](061.md#group-28) · 1–1 of 1
-- [USB251XB](061.md#group-29) · 1–2 of 2
-- [USB251XB_USB2514B](061.md#group-30) · 1–1 of 1
-- [USB_A](061.md#group-31) · 1–1 of 1
-- [USB_A-UGO4DD](061.md#group-32) · 1–2 of 2
-- [USB_A_SMT_FEMALE](061.md#group-33) · 1–2 of 2
-- [USB_A_SMT_MALE](061.md#group-34) · 1–1 of 1
-- [USB_B_PTH](061.md#group-35) · 1–1 of 1
-- [USB_MICRO-B](061.md#group-36) · 1–1 of 1
-- [USB_MICROB](061.md#group-37) · 1–3 of 3
-- [USB_MICROB_PLUG](061.md#group-38) · 1–1 of 1
-- [USB_MICROB_PLUGCONN-11752](061.md#group-39) · 1–4 of 4
-- [USB_OTG](061.md#group-40) · 1–3 of 3
-- [USB_TYPEA](061.md#group-41) · 1–1 of 1
-- [USBA-SMD-MALE](061.md#group-42) · 1–1 of 1
-- [USBA_FEMALE](061.md#group-43) · 1–5 of 5
-- [USBC](061.md#group-44) · 1–3 of 3
-- [USBPCB](061.md#group-45) · 1–5 of 5
-- [USBPCB_NOPASTE](061.md#group-46) · 1–1 of 1
-- [USBPTH](061.md#group-47) · 1–3 of 3
-- [USBSMD](061.md#group-48) · 1–24 of 24
-- [USD-SDIO-SOCKET](061.md#group-49) · 1–2 of 2
-- [USD-SOCKET](061.md#group-50) · 1–5 of 5
-- [USD-SOCKETNEW](061.md#group-51) · 1–7 of 7
-- [USD_CONNECTOR](061.md#group-52) · 1–4 of 4
-- [USER](061.md#group-53) · 1–6 of 6
-- [User](061.md#group-54) · 1–2 of 2
-- [USER LED](061.md#group-55) · 1–1 of 1
-- [UV](061.md#group-56) · 1–1 of 1
-- [V_REG_3.3V](061.md#group-57) · 1–1 of 1
-- [V_REG_317DPACK](061.md#group-58) · 1–1 of 1
-- [V_REG_317SINK](061.md#group-59) · 1–1 of 1
-- [V_REG_317SMD](061.md#group-60) · 1–5 of 5
-- [V_REG_LD1085D2](061.md#group-61) · 1–1 of 1
-- [V_REG_LDOSMD](061.md#group-62) · 1–11 of 11
-- [V_REG_LDOSMD2](061.md#group-63) · 1–1 of 1
-- [V_REG_MIC52053.3V](061.md#group-64) · 1–1 of 1
-- [V_REG_MIC52055V](061.md#group-65) · 1–1 of 1
-- [V_REG_NCP50X](061.md#group-66) · 1–1 of 1
-- [V_SUPERVISOR_BD48K24G_2.4V](061.md#group-67) · 1–1 of 1
-- [VCNL4000](061.md#group-68) · 1–1 of 1
-- [VCNL4000-GS08](061.md#group-69) · 1–1 of 1
-- [VCNL4010](061.md#group-70) · 1–1 of 1
-- [VCNL4020-GS08](061.md#group-71) · 1–1 of 1
-- [VCNL4030X01](061.md#group-72) · 1–1 of 1
-- [VCNL4040](061.md#group-73) · 1–1 of 1
-- [VCNL4040M3OE](061.md#group-74) · 1–1 of 1
-- [VCNL4200](061.md#group-75) · 1–1 of 1
-- [VEML6030](061.md#group-76) · 1–1 of 1
-- [VEML6070](061.md#group-77) · 1–2 of 2
-- [VEML6075](061.md#group-78) · 1–3 of 3
-- [VEML7700](061.md#group-79) · 1–2 of 2
-- [VEML7700-TT](061.md#group-80) · 1–1 of 1
-- [VENUS634SMD](061.md#group-81) · 1–1 of 1
-- [VENUS638FLPX-L](061.md#group-82) · 1–1 of 1
-- [VHF](061.md#group-83) · 1–1 of 1
-- [VL53L0X](061.md#group-84) · 1–5 of 5
-- [VL53L1X](061.md#group-85) · 1–1 of 1
-- [VL53L4CD](061.md#group-86) · 1–1 of 1
-- [VL53L5CX](061.md#group-87) · 1–2 of 2
-- [VL53L7CX](061.md#group-88) · 1–1 of 1
-- [VL53LC5](061.md#group-89) · 1–1 of 1
-- [VL6180](061.md#group-90) · 1–2 of 2
-- [VL6180X](061.md#group-91) · 1–2 of 2
-- [VLC5045-6.8uH](061.md#group-92) · 1–3 of 3
-- [VLC5045T-3R3N](061.md#group-93) · 1–1 of 1
-- [VM2020](061.md#group-94) · 1–1 of 1
-- [VMOTORIN](061.md#group-95) · 1–2 of 2
-- [Voltage](061.md#group-96) · 1–3 of 3
-- [VPDEV0](061.md#group-97) · 1–1 of 1
-- [VREG_BUCK_5PIN_AP3429/A](061.md#group-98) · 1–1 of 1
-- [VS1000](061.md#group-99) · 1–4 of 4
-- [VS1000D](061.md#group-100) · 1–2 of 2
-- [VS1053](061.md#group-101) · 1–5 of 5
-- [VS1053B](061.md#group-102) · 1–4 of 4
-- [VS1063](061.md#group-103) · 1–1 of 1
-- [VSH2](061.md#group-104) · 1–1 of 1
-- [VSOP383](061.md#group-105) · 1–1 of 1
-- [W25Q128](061.md#group-106) · 1–3 of 3
-- [W25Q128JVS](061.md#group-107) · 1–1 of 1
-- [W25Q16JV](061.md#group-108) · 1–2 of 2
-- [W25Q32FV](061.md#group-109) · 1–4 of 4
-- [W25Q32FVSS](061.md#group-110) · 1–2 of 2
-- [W25Q64JV](061.md#group-111) · 1–2 of 2
-- [W25Q64JVSSIQ](061.md#group-112) · 1–1 of 1
-- [W25QXX128MBIT](061.md#group-113) · 1–5 of 5
-- [W25QXX128MBIT-6X5](061.md#group-114) · 1–7 of 7
-- [W25QXX128MBIT-6X5-NO_CENTER](061.md#group-115) · 1–1 of 1
-- [W3011](061.md#group-116) · 1–1 of 1
-- [W3062A](061.md#group-117) · 1–1 of 1
-- [WE-STST](061.md#group-118) · 1–1 of 1
-- [WE-TVS](061.md#group-119) · 1–1 of 1
-- [WEATHER_METER-RAIN](061.md#group-120) · 1–1 of 1
-- [WEATHER_METER-WIND](061.md#group-121) · 1–1 of 1
-- [White](061.md#group-122) · 1–1 of 1
-- [White, 60mA](061.md#group-123) · 1–1 of 1
-- [WIFLY_GSX](061.md#group-124) · 1–1 of 1
-- [WIICHUCK](061.md#group-125) · 1–1 of 1
-- [WISECHIP_HUD_FPC](061.md#group-126) · 1–1 of 1
-- [WM-N-BM-14](061.md#group-127) · 1–1 of 1
-- [WM8960](061.md#group-128) · 1–4 of 4
-- [working-import-fps:0201](061.md#group-129) · 1–1 of 1
-- [working-import-fps:0207_10](061.md#group-130) · 1–3 of 3
-- [working-import-fps:0207_5V](061.md#group-131) · 1–1 of 1
-- [working-import-fps:0207_9](061.md#group-132) · 1–1 of 1
-- [working-import-fps:0402](061.md#group-133) · 1–1 of 1
-- [working-import-fps:0402-CAP](061.md#group-134) · 1–1 of 1
-- [working-import-fps:0402-RES](061.md#group-135) · 1–2 of 2
-- [working-import-fps:0603](061.md#group-136) · 1–2 of 2
-- [working-import-fps:0603-NO](061.md#group-137) · 1–3 of 3
-- [working-import-fps:0603-RES](061.md#group-138) · 1–2 of 2
-- [working-import-fps:0805](061.md#group-139) · 1–2 of 2
-- [working-import-fps:0805-NO](061.md#group-140) · 1–3 of 3
-- [working-import-fps:1206](061.md#group-141) · 1–2 of 2
-- [working-import-fps:1210](061.md#group-142) · 1–1 of 1
-- [working-import-fps:1X01](061.md#group-143) · 1–2 of 2
-- [working-import-fps:1X01-CLEANBIG](061.md#group-144) · 1–2 of 2
-- [working-import-fps:1X01_ALLIGATOR_3MM](061.md#group-145) · 1–1 of 1
-- [working-import-fps:1X01_ROUND](061.md#group-146) · 1–1 of 1
-- [working-import-fps:1X01_SMD_MASKHELD_2X2MM](061.md#group-147) · 1–2 of 2
-- [working-import-fps:1X02_POKEHOME](061.md#group-148) · 1–3 of 3
-- [working-import-fps:1X02_SMD](061.md#group-149) · 1–1 of 1
-- [working-import-fps:1X03-SMD-FEMALE](061.md#group-150) · 1–1 of 1
-- [working-import-fps:1X03_SMD_RA_MALE](061.md#group-151) · 1–1 of 1
-- [working-import-fps:1X03_SMD_RA_MALE_POST](061.md#group-152) · 1–3 of 3
-- [working-import-fps:1X03_SMD_RA_MALE_POST_SMALLER](061.md#group-153) · 1–1 of 1
-- [working-import-fps:1X04-SMD](061.md#group-154) · 1–1 of 1
-- [working-import-fps:1X04_1MM_RA](061.md#group-155) · 1–1 of 1
-- [working-import-fps:1X04_SMD_RA_FEMALE](061.md#group-156) · 1–2 of 2
-- [working-import-fps:1X04_SMD_RA_MALE](061.md#group-157) · 1–1 of 1
-- [working-import-fps:1X04_SMD_STRAIGHT_COMBO](061.md#group-158) · 1–2 of 2
-- [working-import-fps:1X04_SMD_VERTICAL_COMBO](061.md#group-159) · 1–1 of 1
-- [working-import-fps:1X05_SMD_VERTICAL_COMBO](061.md#group-160) · 1–2 of 2
-- [working-import-fps:1X06-SMD](061.md#group-161) · 1–11 of 11
-- [working-import-fps:1X06-SMD-FEMALE](061.md#group-162) · 1–1 of 1
-- [working-import-fps:1X06-SMD-FEMALE-V2](061.md#group-163) · 1–5 of 5
-- [working-import-fps:1X06-SMD_RA_MALE](061.md#group-164) · 1–1 of 1
-- [working-import-fps:1X06_SMD_STRAIGHT_COMBO](061.md#group-165) · 1–7 of 7
-- [working-import-fps:1X08-BIG](061.md#group-166) · 1–1 of 1
-- [working-import-fps:1X08_SMD_COMBINED](061.md#group-167) · 1–7 of 7
-- [working-import-fps:1X08_SMD_COMBINED@1](061.md#group-168) · 1–2 of 2
-- [working-import-fps:1X08_SMD_COMBINED_1](061.md#group-169) · 1–3 of 3
-- [working-import-fps:1X08_SMD_COMBINED_NC](061.md#group-170) · 1–2 of 2
-- [working-import-fps:1X10_SMD_COMBINED](061.md#group-171) · 1–4 of 4
-- [working-import-fps:1X12_SMD_COMBINED](061.md#group-172) · 1–3 of 3
-- [working-import-fps:1X5_SMT](061.md#group-173) · 1–1 of 1
-- [working-import-fps:2010](061.md#group-174) · 1–1 of 1
-- [working-import-fps:2X03](061.md#group-175) · 1–3 of 3
-- [working-import-fps:2X03_ROUND_70MIL](061.md#group-176) · 1–4 of 4
-- [working-import-fps:2X03_SMTTHM](061.md#group-177) · 1–1 of 1
-- [working-import-fps:2X04](061.md#group-178) · 1–1 of 1
-- [working-import-fps:2X05_1.27MM_BOX_POSTS](061.md#group-179) · 1–1 of 1
-- [working-import-fps:2X05_1.27MM_SMT](061.md#group-180) · 1–2 of 2
-- [working-import-fps:2X07_ROUND_70MIL](061.md#group-181) · 1–1 of 1
-- [working-import-fps:2X08](061.md#group-182) · 1–4 of 4
-- [working-import-fps:2X08_SHROUDED](062.md#group-1) · 1–2 of 2
-- [working-import-fps:2X09-BIG](062.md#group-2) · 1–1 of 1
-- [working-import-fps:2X10](062.md#group-3) · 1–1 of 1
-- [working-import-fps:2X10_ROUND_NOSILK](062.md#group-4) · 1–1 of 1
-- [working-import-fps:2X13](062.md#group-5) · 1–2 of 2
-- [working-import-fps:2X13_SMT_MALE](062.md#group-6) · 1–2 of 2
-- [working-import-fps:2X18_THICKWAVE](062.md#group-7) · 1–1 of 1
-- [working-import-fps:2X20](062.md#group-8) · 1–1 of 1
-- [working-import-fps:2X20-BIG](062.md#group-9) · 1–1 of 1
-- [working-import-fps:2X20_SMT_MALE](062.md#group-10) · 1–1 of 1
-- [working-import-fps:2X3](062.md#group-11) · 1–6 of 6
-- [working-import-fps:2X3-NS](062.md#group-12) · 1–2 of 2
-- [working-import-fps:2X3-SHROUDED](062.md#group-13) · 1–1 of 1
-- [working-import-fps:2X3_POGO](062.md#group-14) · 1–1 of 1
-- [working-import-fps:2X3_SMD](062.md#group-15) · 1–1 of 1
-- [working-import-fps:2X3_SMT_POSTS](062.md#group-16) · 1–4 of 4
-- [working-import-fps:2X4_SMT_NO_POSTS_NS](062.md#group-17) · 1–1 of 1
-- [working-import-fps:2X5-SHROUDED](062.md#group-18) · 1–1 of 1
-- [working-import-fps:2X5-SHROUDED_SMD](062.md#group-19) · 1–1 of 1
-- [working-import-fps:2X5_NOSILK](062.md#group-20) · 1–1 of 1
-- [working-import-fps:2X5_PTH_SILK_.05](062.md#group-21) · 1–2 of 2
-- [working-import-fps:3X04](062.md#group-22) · 1–5 of 5
-- [working-import-fps:3X08](062.md#group-23) · 1–1 of 1
-- [working-import-fps:4P-65_35MIL](062.md#group-24) · 1–1 of 1
-- [working-import-fps:4UCONN_18510](062.md#group-25) · 1–3 of 3
-- [working-import-fps:4UCONN_19269](062.md#group-26) · 1–1 of 1
-- [working-import-fps:5P_EDGECONNECT](062.md#group-27) · 1–2 of 2
-- [working-import-fps:6_PIN_SERIAL_TARGET_SIDE_W_SILK](062.md#group-28) · 1–2 of 2
-- [working-import-fps:6MM_SMT](062.md#group-29) · 1–1 of 1
-- [working-import-fps:6MM_SMT_1](062.md#group-30) · 1–1 of 1
-- [working-import-fps:6MM_SMT_6MMCAP](062.md#group-31) · 1–1 of 1
-- [working-import-fps:_0805](062.md#group-32) · 1–2 of 2
-- [working-import-fps:_0805MP](062.md#group-33) · 1–1 of 1
-- [working-import-fps:_0805NO](062.md#group-34) · 1–1 of 1
-- [working-import-fps:ACS37800_THROUGH_HOLE](062.md#group-35) · 1–1 of 1
-- [working-import-fps:ADXL362-1_1](062.md#group-36) · 1–1 of 1
-- [working-import-fps:ALS-PT19-315C](062.md#group-37) · 1–1 of 1
-- [working-import-fps:ANT-2.4GHZ-8.0X1.0MM](062.md#group-38) · 1–1 of 1
-- [working-import-fps:ANT_2450AT18B100](062.md#group-39) · 1–1 of 1
-- [working-import-fps:ANT_PCB_2.4GHZ_NRF8001_1.6MM_1OZ](062.md#group-40) · 1–1 of 1
-- [working-import-fps:APA102_2020](062.md#group-41) · 1–2 of 2
-- [working-import-fps:AUDIO-JACK-3.5MM-SMD](062.md#group-42) · 1–6 of 6
-- [working-import-fps:AXIAL-0.1EZ](062.md#group-43) · 1–2 of 2
-- [working-import-fps:AXIAL-0.3](062.md#group-44) · 1–2 of 2
-- [working-import-fps:AXIAL-0.4](062.md#group-45) · 1–2 of 2
-- [working-import-fps:AXIAL-0.8](062.md#group-46) · 1–1 of 1
-- [working-import-fps:AYZ0202](062.md#group-47) · 1–11 of 11
-- [working-import-fps:B2B-PH-K-S](062.md#group-48) · 1–1 of 1
-- [working-import-fps:B3F-10XX](062.md#group-49) · 1–7 of 7
-- [working-import-fps:B3F-31XX](062.md#group-50) · 1–2 of 2
-- [working-import-fps:B3F-31XX-SKINNIER](062.md#group-51) · 1–1 of 1
-- [working-import-fps:B3F-40XX-ROUND](062.md#group-52) · 1–1 of 1
-- [working-import-fps:BANANA-JACK](062.md#group-53) · 1–1 of 1
-- [working-import-fps:BATTCOM_20MM_PTH](062.md#group-54) · 1–1 of 1
-- [working-import-fps:BATTCOM_20MM_PTH_KIT](062.md#group-55) · 1–1 of 1
-- [working-import-fps:BATTCON_12MM](062.md#group-56) · 1–3 of 3
-- [working-import-fps:BATTCON_12MM_PTH](062.md#group-57) · 1–2 of 2
-- [working-import-fps:BATTCON_20MM_4LEGS](062.md#group-58) · 1–2 of 2
-- [working-import-fps:BATTCON_20MM_4LEGS_OVERPASTE_INNER](062.md#group-59) · 1–1 of 1
-- [working-import-fps:BATTCON_24.5MM_SMD](062.md#group-60) · 1–1 of 1
-- [working-import-fps:BATTERY-AA-KIT](062.md#group-61) · 1–1 of 1
-- [working-import-fps:BATTERY-AA-KIT_1](062.md#group-62) · 1–1 of 1
-- [working-import-fps:BATTERY_20MM_PTH_COMPACT](062.md#group-63) · 1–1 of 1
-- [working-import-fps:BC118](062.md#group-64) · 1–1 of 1
-- [working-import-fps:BC127_XTRA_PASTE](062.md#group-65) · 1–1 of 1
-- [working-import-fps:BLE_MODULE_RAYTAC_MDBT40](062.md#group-66) · 1–1 of 1
-- [working-import-fps:BMX280_COMBO](062.md#group-67) · 1–2 of 2
-- [working-import-fps:BREAKOUT_SOIC8](062.md#group-68) · 1–1 of 1
-- [working-import-fps:BREAKOUT_SOT23-6](062.md#group-69) · 1–1 of 1
-- [working-import-fps:C025-025X050](062.md#group-70) · 1–3 of 3
-- [working-import-fps:C0402](062.md#group-71) · 1–1 of 1
-- [working-import-fps:C0603](062.md#group-72) · 1–5 of 5
-- [working-import-fps:C0603K](062.md#group-73) · 1–2 of 2
-- [working-import-fps:C0805K](062.md#group-74) · 1–2 of 2
-- [working-import-fps:CAP-PTH-SMALL](062.md#group-75) · 1–2 of 2
-- [working-import-fps:CAP_SENSE_SLIDER](062.md#group-76) · 1–1 of 1
-- [working-import-fps:CR1220](062.md#group-77) · 1–2 of 2
-- [working-import-fps:CR1220-2](062.md#group-78) · 1–1 of 1
-- [working-import-fps:CR2032_SMT_BAT-HLD-001](062.md#group-79) · 1–2 of 2
-- [working-import-fps:CRYSTAL-SMD-2.5X2](062.md#group-80) · 1–1 of 1
-- [working-import-fps:CRYSTAL-SMD-3.2X2.5](062.md#group-81) · 1–1 of 1
-- [working-import-fps:CRYSTAL-SMD-5X3.2](062.md#group-82) · 1–1 of 1
-- [working-import-fps:DB9](062.md#group-83) · 1–1 of 1
-- [working-import-fps:DCJACK_2MM_PTH](062.md#group-84) · 1–3 of 3
-- [working-import-fps:DHVQFN-16-2.5X3.5MM](062.md#group-85) · 1–1 of 1
-- [working-import-fps:DIL16](062.md#group-86) · 1–1 of 1
-- [working-import-fps:DIL28-EZ-PB0](062.md#group-87) · 1–1 of 1
-- [working-import-fps:DO214AC](062.md#group-88) · 1–1 of 1
-- [working-import-fps:DO34Z7](062.md#group-89) · 1–1 of 1
-- [working-import-fps:E3,5-8](062.md#group-90) · 1–4 of 4
-- [working-import-fps:EG1390](062.md#group-91) · 1–2 of 2
-- [working-import-fps:ELAST_PAD_SQUARE_10MM_5.4MM_4X4GRID](062.md#group-92) · 1–1 of 1
-- [working-import-fps:ENCODER_LED_3_KIT](062.md#group-93) · 1–1 of 1
-- [working-import-fps:FPC05040-17204](062.md#group-94) · 1–1 of 1
-- [working-import-fps:FPC_12_0.5MM](062.md#group-95) · 1–1 of 1
-- [working-import-fps:FPC_12_DOUBLESIDED_BACKFLIP](062.md#group-96) · 1–2 of 2
-- [working-import-fps:FPC_15PIN_1.0MM](062.md#group-97) · 1–1 of 1
-- [working-import-fps:FPC_6_1MM-LIF](062.md#group-98) · 1–3 of 3
-- [working-import-fps:FPC_GENERIC_0.5MM_20PIN](062.md#group-99) · 1–1 of 1
-- [working-import-fps:FPC_GENERIC_1.0MM_20PIN](062.md#group-100) · 1–1 of 1
-- [working-import-fps:FTDI_BASIC](062.md#group-101) · 1–1 of 1
-- [working-import-fps:FTDI_DEVICE_SIDE](062.md#group-102) · 1–1 of 1
-- [working-import-fps:HC49U-V](062.md#group-103) · 1–1 of 1
-- [working-import-fps:HC49UP](062.md#group-104) · 1–1 of 1
-- [working-import-fps:HC49US](062.md#group-105) · 1–1 of 1
-- [working-import-fps:HEADER1X4](062.md#group-106) · 1–1 of 1
-- [working-import-fps:HEATSINK_PRT-9576](062.md#group-107) · 1–1 of 1
-- [working-import-fps:INDUCTOR-SRP4020](062.md#group-108) · 1–1 of 1
-- [working-import-fps:JOYSTICK_MINI](062.md#group-109) · 1–3 of 3
-- [working-import-fps:JP1](062.md#group-110) · 1–3 of 3
-- [working-import-fps:JST-2-PTH](062.md#group-111) · 1–6 of 6
-- [working-import-fps:JST-2-PTH-NS](062.md#group-112) · 1–3 of 3
-- [working-import-fps:JST-2-SMD](062.md#group-113) · 1–60 of 60
-- [working-import-fps:JST-3-PTH](062.md#group-114) · 1–1 of 1
-- [working-import-fps:JST-4-PTH-VERT-NS](062.md#group-115) · 1–1 of 1
-- [working-import-fps:JST-4-SMD-1.25MM-LOCKING](062.md#group-116) · 1–4 of 4
-- [working-import-fps:JST-6-SMD-1.25MM-LOCKING](062.md#group-117) · 1–3 of 3
-- [working-import-fps:JST-PH-2-SMT-RA](062.md#group-118) · 1–2 of 2
-- [working-import-fps:JST04_1MM_RA](062.md#group-119) · 1–5 of 5
-- [working-import-fps:JSTPH2](062.md#group-120) · 1–8 of 8
-- [working-import-fps:JSTPH3](062.md#group-121) · 1–1 of 1
-- [working-import-fps:KAILH_SOCKET](062.md#group-122) · 1–2 of 2
-- [working-import-fps:KPS-1290](062.md#group-123) · 1–1 of 1
-- [working-import-fps:LATCHTERMINAL-5MM-3](062.md#group-124) · 1–1 of 1
-- [working-import-fps:LATCHTERMINAL-5MM-4](062.md#group-125) · 1–1 of 1
-- [working-import-fps:LED-TRICOLOR-5050](062.md#group-126) · 1–1 of 1
-- [working-import-fps:LED3MM](062.md#group-127) · 1–5 of 5
-- [working-import-fps:LED3MM-NS](062.md#group-128) · 1–1 of 1
-- [working-import-fps:LED5MM](062.md#group-129) · 1–5 of 5
-- [working-import-fps:LED5MM-EZ](062.md#group-130) · 1–1 of 1
-- [working-import-fps:LED5MM-KIT](062.md#group-131) · 1–2 of 2
-- [working-import-fps:LED5MM-KIT_1](062.md#group-132) · 1–1 of 1
-- [working-import-fps:LED_3MM](062.md#group-133) · 1–1 of 1
-- [working-import-fps:LED_5MM](062.md#group-134) · 1–1 of 1
-- [working-import-fps:LED_5MM-KIT-NO-SILK](062.md#group-135) · 1–1 of 1
-- [working-import-fps:LED_5MM_NOSILK](062.md#group-136) · 1–1 of 1
-- [working-import-fps:LED_BARGAPH_10](062.md#group-137) · 1–2 of 2
-- [working-import-fps:LIPO-110-TABS](062.md#group-138) · 1–1 of 1
-- [working-import-fps:MICROMELF-R](062.md#group-139) · 1–1 of 1
-- [working-import-fps:MICROSD](062.md#group-140) · 1–11 of 11
-- [working-import-fps:MLF20_4X4MM_0.5MM_ATMEL](062.md#group-141) · 1–1 of 1
-- [working-import-fps:MOLEX-1X4](062.md#group-142) · 1–1 of 1
-- [working-import-fps:MOLEX-1X6](062.md#group-143) · 1–2 of 2
-- [working-import-fps:MSOP8](062.md#group-144) · 1–3 of 3
-- [working-import-fps:NANO_SIM_MOLEX_104224-0820](062.md#group-145) · 1–1 of 1
-- [working-import-fps:NANO_SIM_PP](062.md#group-146) · 1–1 of 1
-- [working-import-fps:NX5032](062.md#group-147) · 1–1 of 1
-- [working-import-fps:P-LCC-4-3](062.md#group-148) · 1–3 of 3
-- [working-import-fps:P8X32A-Q44](062.md#group-149) · 1–1 of 1
-- [working-import-fps:PADS-10](062.md#group-150) · 1–2 of 2
-- [working-import-fps:PADS-14](062.md#group-151) · 1–2 of 2
-- [working-import-fps:PADS-3](062.md#group-152) · 1–1 of 1
-- [working-import-fps:PADS-4](062.md#group-153) · 1–5 of 5
-- [working-import-fps:PADS-6](062.md#group-154) · 1–2 of 2
-- [working-import-fps:PADS-8](062.md#group-155) · 1–3 of 3
-- [working-import-fps:PEC11+SWITCH](062.md#group-156) · 1–2 of 2
-- [working-import-fps:PG-USON10-10-2](062.md#group-157) · 1–1 of 1
-- [working-import-fps:PN87520](062.md#group-158) · 1–2 of 2
-- [working-import-fps:POT_PTH_SWITCH](062.md#group-159) · 1–1 of 1
-- [working-import-fps:POWER_JACK_SMD_OVERPASTE_TOE](062.md#group-160) · 1–1 of 1
-- [working-import-fps:PTC-1206](062.md#group-161) · 1–4 of 4
-- [working-import-fps:PTH-JUMPER-2-NO_NO_SILK](062.md#group-162) · 1–1 of 1
-- [working-import-fps:QFN-24](062.md#group-163) · 1–1 of 1
-- [working-import-fps:QFN20_3MM_NOTHERMAL](062.md#group-164) · 1–1 of 1
-- [working-import-fps:QFN24_4MM_SMSC](062.md#group-165) · 1–1 of 1
-- [working-import-fps:R0603](062.md#group-166) · 1–1 of 1
-- [working-import-fps:R0805](062.md#group-167) · 1–1 of 1
-- [working-import-fps:RASBERRYPI_IDC](062.md#group-168) · 1–4 of 4
-- [working-import-fps:RASPBERRY_PI_SHIELD_BOTTOM_ENTRY_NOHOLES](062.md#group-169) · 1–1 of 1
-- [working-import-fps:RASPBERRYPI_B+_IDC](062.md#group-170) · 1–2 of 2
-- [working-import-fps:RFMHCW_SMT](062.md#group-171) · 1–1 of 1
-- [working-import-fps:RGBLED_3535_PLCC6](062.md#group-172) · 1–1 of 1
-- [working-import-fps:RN-10](062.md#group-173) · 1–1 of 1
-- [working-import-fps:SC70](062.md#group-174) · 1–1 of 1
-- [working-import-fps:SC70-6](062.md#group-175) · 1–7 of 7
-- [working-import-fps:SC79_INFINEON](062.md#group-176) · 1–1 of 1
-- [working-import-fps:SCHMALZHAUS_SCREWTERMINAL-3.5MM-4_LOCK](062.md#group-177) · 1–1 of 1
-- [working-import-fps:SCREWTERMINAL-3.5MM-2](062.md#group-178) · 1–8 of 8
-- [working-import-fps:SCREWTERMINAL-3.5MM-2-NS](062.md#group-179) · 1–6 of 6
-- [working-import-fps:SCREWTERMINAL-3.5MM-2_LOCK](062.md#group-180) · 1–5 of 5
-- [working-import-fps:SCREWTERMINAL-3.5MM-3](062.md#group-181) · 1–5 of 5
-- [working-import-fps:SCREWTERMINAL-3.5MM-3-NS](062.md#group-182) · 1–1 of 1
-- [working-import-fps:SCREWTERMINAL-3.5MM-3_LOCK.007S](062.md#group-183) · 1–3 of 3
-- [working-import-fps:SCREWTERMINAL-3.5MM-4](062.md#group-184) · 1–4 of 4
-- [working-import-fps:SCREWTERMINAL-3.5MM-4_LOCK](062.md#group-185) · 1–1 of 1
-- [working-import-fps:SCREWTERMINAL-3.5MM-6](062.md#group-186) · 1–2 of 2
-- [working-import-fps:SCREWTERMINAL-3.5MM-8](062.md#group-187) · 1–1 of 1
-- [working-import-fps:SCREWTERMINAL-5MM-2](062.md#group-188) · 1–2 of 2
-- [working-import-fps:SCREWTERMINAL-5MM-3](062.md#group-189) · 1–3 of 3
-- [working-import-fps:SEGMENT-BL-Q56C43](062.md#group-190) · 1–3 of 3
-- [working-import-fps:SEGMENT_BICOL_BL-M12A883XX](062.md#group-191) · 1–2 of 2
-- [working-import-fps:SEGMENT_BL-M07C881UR](062.md#group-192) · 1–1 of 1
-- [working-import-fps:SEGMENT_BL-M12A881UR](062.md#group-193) · 1–1 of 1
-- [working-import-fps:SEGMENT_STARTBUST_DUAL_KWA-541CBB](062.md#group-194) · 1–3 of 3
-- [working-import-fps:SHT3X](062.md#group-195) · 1–1 of 1
-- [working-import-fps:SI470X](062.md#group-196) · 1–1 of 1
-- [working-import-fps:SLIDER](062.md#group-197) · 1–1 of 1
-- [working-import-fps:SMA-DIODE](062.md#group-198) · 1–3 of 3
-- [working-import-fps:SMA_EDGELAUNCH](062.md#group-199) · 1–1 of 1
-- [working-import-fps:SMA_EDGELAUNCH_UFL](062.md#group-200) · 1–1 of 1
-- [working-import-fps:SMB-DIODE](062.md#group-201) · 1–1 of 1
-- [working-import-fps:SMC](062.md#group-202) · 1–1 of 1
-- [working-import-fps:SMLK34](062.md#group-203) · 1–1 of 1
-- [working-import-fps:SMTSO-256-ET](062.md#group-204) · 1–1 of 1
-- [working-import-fps:SMTSO-256-ET-0.165DIA](063.md#group-1) · 1–1 of 1
-- [working-import-fps:SO014](063.md#group-2) · 1–1 of 1
-- [working-import-fps:SO08](063.md#group-3) · 1–2 of 2
-- [working-import-fps:SO14](063.md#group-4) · 1–3 of 3
-- [working-import-fps:SO18L](063.md#group-5) · 1–1 of 1
-- [working-import-fps:SOD-123](063.md#group-6) · 1–1 of 1
-- [working-import-fps:SOD-123_MINI-SMA](063.md#group-7) · 1–1 of 1
-- [working-import-fps:SOD-128](063.md#group-8) · 1–1 of 1
-- [working-import-fps:SOD-323](063.md#group-9) · 1–7 of 7
-- [working-import-fps:SOD-523](063.md#group-10) · 1–1 of 1
-- [working-import-fps:SOD123](063.md#group-11) · 1–1 of 1
-- [working-import-fps:SOD80C](063.md#group-12) · 1–1 of 1
-- [working-import-fps:SOIC16](063.md#group-13) · 1–1 of 1
-- [working-import-fps:SOIC8_150MIL](063.md#group-14) · 1–1 of 1
-- [working-import-fps:SOP20W](063.md#group-15) · 1–1 of 1
-- [working-import-fps:SOP24_300MIL](063.md#group-16) · 1–1 of 1
-- [working-import-fps:SOP28_300MIL](063.md#group-17) · 1–3 of 3
-- [working-import-fps:SOP28_300MIL_SKINNY](063.md#group-18) · 1–2 of 2
-- [working-import-fps:SOT-23](063.md#group-19) · 1–1 of 1
-- [working-import-fps:SOT223](063.md#group-20) · 1–3 of 3
-- [working-import-fps:SOT223-R](063.md#group-21) · 1–1 of 1
-- [working-import-fps:SOT23](063.md#group-22) · 1–3 of 3
-- [working-import-fps:SOT23-3](063.md#group-23) · 1–1 of 1
-- [working-import-fps:SOT23-5](063.md#group-24) · 1–5 of 5
-- [working-import-fps:SOT23-BEC](063.md#group-25) · 1–1 of 1
-- [working-import-fps:SOT363_PHILIPS](063.md#group-26) · 1–9 of 9
-- [working-import-fps:SOT89](063.md#group-27) · 1–1 of 1
-- [working-import-fps:SPARKFUN-CONNECTORS_2X3-NS_PISHIM_LOCKING_SLOTS-4MILS](063.md#group-28) · 1–1 of 1
-- [working-import-fps:SPST_TACTILE_RA](063.md#group-29) · 1–4 of 4
-- [working-import-fps:SPW2430HR5H-B](063.md#group-30) · 1–2 of 2
-- [working-import-fps:SWITCH-SPDT_KIT](063.md#group-31) · 1–5 of 5
-- [working-import-fps:SWITCH-SPST-SMD-A](063.md#group-32) · 1–6 of 6
-- [working-import-fps:SWITCH_4WAY_TPA511GLFS](063.md#group-33) · 1–1 of 1
-- [working-import-fps:SWITCH_DPDT_SMD_AYZ0202](063.md#group-34) · 1–5 of 5
-- [working-import-fps:SWITCH_SP3T_SMD](063.md#group-35) · 1–2 of 2
-- [working-import-fps:SWITCH_SPDT_PTH_11.6X4.0MM](063.md#group-36) · 1–1 of 1
-- [working-import-fps:SWITCH_SPDT_PTH_11.6X4.0MM_KIT](063.md#group-37) · 1–1 of 1
-- [working-import-fps:SWITCH_SPDT_PTH_11.6X4.0MM_LOCK](063.md#group-38) · 1–1 of 1
-- [working-import-fps:SWITCH_SPST_SMD_A](063.md#group-39) · 1–7 of 7
-- [working-import-fps:TACT_PANA-EVQ](063.md#group-40) · 1–4 of 4
-- [working-import-fps:TACTILE-PTH](063.md#group-41) · 1–2 of 2
-- [working-import-fps:TACTILE-PTH-12MM](063.md#group-42) · 1–2 of 2
-- [working-import-fps:TACTILE-PTH-LED-12MM-EZ](063.md#group-43) · 1–1 of 1
-- [working-import-fps:TACTILE-PTH-SIDEEZ](063.md#group-44) · 1–1 of 1
-- [working-import-fps:TACTILE-SWITCH-SMD](063.md#group-45) · 1–4 of 4
-- [working-import-fps:TACTILE_3X6MM](063.md#group-46) · 1–2 of 2
-- [working-import-fps:TACTILE_SWITCH_SMD](063.md#group-47) · 1–14 of 14
-- [working-import-fps:TACTILE_SWITCH_SMD_4.6X2.8MM](063.md#group-48) · 1–11 of 11
-- [working-import-fps:TACTILE_SWITCH_SMD_5.2MM](063.md#group-49) · 1–12 of 12
-- [working-import-fps:TACTILE_SWITCH_SMD_RIGHT_ANGLE](063.md#group-50) · 1–1 of 1
-- [working-import-fps:TERMBLOCK_1X2-3.5MM](063.md#group-51) · 1–12 of 12
-- [working-import-fps:TERMBLOCK_1X3-3.5MM](063.md#group-52) · 1–2 of 2
-- [working-import-fps:TERMBLOCK_1X3_5.08MM](063.md#group-53) · 1–1 of 1
-- [working-import-fps:TERMBLOCK_508_1X2](063.md#group-54) · 1–1 of 1
-- [working-import-fps:TESTPOINT_SMT](063.md#group-55) · 1–5 of 5
-- [working-import-fps:TFT_3.5IN_320X480_50PIN](063.md#group-56) · 1–2 of 2
-- [working-import-fps:TO-92](063.md#group-57) · 1–1 of 1
-- [working-import-fps:TO-92-KIT](063.md#group-58) · 1–1 of 1
-- [working-import-fps:TO92-INLINE](063.md#group-59) · 1–1 of 1
-- [working-import-fps:TQFP32-08](063.md#group-60) · 1–1 of 1
-- [working-import-fps:TQFP32-5MM](063.md#group-61) · 1–1 of 1
-- [working-import-fps:TSL2561_FN](063.md#group-62) · 1–1 of 1
-- [working-import-fps:TSSOP16](063.md#group-63) · 1–1 of 1
-- [working-import-fps:TSSOP20](063.md#group-64) · 1–2 of 2
-- [working-import-fps:U.FL_REDUCED_FOOTPRINT](063.md#group-65) · 1–2 of 2
-- [working-import-fps:UBGA_169](063.md#group-66) · 1–1 of 1
-- [working-import-fps:UG-2832HSWEG02_WRAPUNDER](063.md#group-67) · 1–1 of 1
-- [working-import-fps:USB-AB-MICRO-SMD-V03-IN&amp;OUT](063.md#group-68) · 1–1 of 1
-- [working-import-fps:USB-AB-MICRO-SMD_V03](063.md#group-69) · 1–6 of 6
-- [working-import-fps:USB-B-MICRO-SMD](063.md#group-70) · 1–1 of 1
-- [working-import-fps:USB-B-MICRO-SMD_V03](063.md#group-71) · 1–8 of 8
-- [working-import-fps:USB-B-MICRO-SMD_VERT](063.md#group-72) · 1–1 of 1
-- [working-import-fps:USB-C-16P](063.md#group-73) · 1–9 of 9
-- [working-import-fps:USB-C-16P-2LAYER-PADS](063.md#group-74) · 1–27 of 27
-- [working-import-fps:USB-C-16P-5](063.md#group-75) · 1–1 of 1
-- [working-import-fps:USB-C-16P_4LAYER-PADS](063.md#group-76) · 1–9 of 9
-- [working-import-fps:USB-MICROB-PTH](063.md#group-77) · 1–1 of 1
-- [working-import-fps:USB-MICROB-PTH-MILL](063.md#group-78) · 1–9 of 9
-- [working-import-fps:USB-MINI_MEDIUM](063.md#group-79) · 1–1 of 1
-- [working-import-fps:USB-MINIB](063.md#group-80) · 1–5 of 5
-- [working-import-fps:USB-MINIB_LARGER](063.md#group-81) · 1–3 of 3
-- [working-import-fps:USB_A-THM](063.md#group-82) · 1–1 of 1
-- [working-import-fps:USB_C_CUSB31-CFM2AX-01-X](063.md#group-83) · 1–6 of 6
-- [working-import-fps:USB_HOST-PTH](063.md#group-84) · 1–1 of 1
-- [working-import-fps:USBA_PCB](063.md#group-85) · 1–6 of 6
-- [working-import-fps:USI_WM-N-BM-09](063.md#group-86) · 1–1 of 1
-- [working-import-fps:VK16K33](063.md#group-87) · 1–1 of 1
-- [working-import-fps:XBEE-SMD](063.md#group-88) · 1–1 of 1
-- [working-import-fps:XBEE3-SMD](063.md#group-89) · 1–3 of 3
-- [working-import-fps:XTAL-2X1.2](063.md#group-90) · 1–1 of 1
-- [WPS](063.md#group-91) · 1–1 of 1
-- [WS2811-SOP8](063.md#group-92) · 1–1 of 1
-- [WS28115050](063.md#group-93) · 1–4 of 4
-- [WS2811F](063.md#group-94) · 1–1 of 1
-- [WS2812](063.md#group-95) · 1–5 of 5
-- [WS2812-2020](063.md#group-96) · 1–2 of 2
-- [WS2812_2020](063.md#group-97) · 1–8 of 8
-- [WS2812B](063.md#group-98) · 1–11 of 11
-- [WS2812B3535](063.md#group-99) · 1–33 of 33
-- [WS2812B_3535FULL](063.md#group-100) · 1–12 of 12
-- [WS2812B_4020](063.md#group-101) · 1–3 of 3
-- [WS2812B_SK6805_1515](063.md#group-102) · 1–39 of 39
-- [WS2812B_SK6812E](063.md#group-103) · 1–11 of 11
-- [WT2003S](063.md#group-104) · 1–1 of 1
-- [WTV020SD-20S](063.md#group-105) · 1–1 of 1
-- [XBEE](063.md#group-106) · 1–2 of 2
-- [XBEE HEADER](063.md#group-107) · 1–1 of 1
-- [XBEE-1B3](063.md#group-108) · 1–9 of 9
-- [XBEE-1XBEE-1_LOCK](063.md#group-109) · 1–1 of 1
-- [XBEE-2B3](063.md#group-110) · 1–1 of 1
-- [XBEE3-SMD](063.md#group-111) · 1–1 of 1
-- [XBEE3_Micro](063.md#group-112) · 1–1 of 1
-- [XC9140](063.md#group-113) · 1–1 of 1
-- [XF2-40-RARBT](063.md#group-114) · 1–2 of 2
-- [XF2-50-REV](063.md#group-115) · 1–1 of 1
-- [XIOH1](063.md#group-116) · 1–1 of 1
-- [XIOH2](063.md#group-117) · 1–1 of 1
-- [XIOL1](063.md#group-118) · 1–1 of 1
-- [XIOL2](063.md#group-119) · 1–1 of 1
-- [XLR-3-FEMALE](063.md#group-120) · 1–1 of 1
-- [XLR-3-MALE](063.md#group-121) · 1–1 of 1
-- [XMEGA-100SMD](063.md#group-122) · 1–1 of 1
-- [XN04312](063.md#group-123) · 1–2 of 2
-- [XTAL-ABS07AIG-32.768KHZ-7-T](063.md#group-124) · 1–1 of 1
-- [XTSD](063.md#group-125) · 1–1 of 1
-- [XZM2CRKM2DGFBB45SCCB](064.md#group-1) · 1–4 of 4
-- [YELLOW](064.md#group-2) · 1–1 of 1
-- [Yellow](064.md#group-3) · 1–3 of 3
-- [yellow](064.md#group-4) · 1–1 of 1
-- [Z0103MN](064.md#group-5) · 1–2 of 2
-- [ZED-F9P](064.md#group-6) · 1–1 of 1
-- [ZED-X20P](064.md#group-7) · 1–1 of 1
-- [Zener](064.md#group-8) · 1–1 of 1
-- [ZJY130-2864KSWLG22](064.md#group-9) · 1–1 of 1
-- [ZLLS500](064.md#group-10) · 1–1 of 1
-- [ZMOD4450 Refrigeration Gas Sensor](064.md#group-11) · 1–1 of 1
-- [ZXMP6A13F](064.md#group-12) · 1–1 of 1
-- [ZXMP6A13FTA](064.md#group-13) · 1–3 of 3
-- [~](064.md#group-14) · 1–1 of 1
-- [~1000uF](064.md#group-15) · 1–1 of 1
-- [~2.2K](064.md#group-16) · 1–1 of 1
-- [~22 OHM](064.md#group-17) · 1–1 of 1
+- [FH12-40S-0.5SH](054.md#group-7) · 1–2 of 2
+- [FH34S-34S-0.5SH(50)](054.md#group-8) · 1–1 of 1
+- [FIN1017MX](054.md#group-9) · 1–1 of 1
+- [FKIT-RIBBON_CONNECTOR-2MM_L_REV2](054.md#group-10) · 1–1 of 1
+- [FKIT-RIBBON_CONNECTOR-2MM_R_REV2](054.md#group-11) · 1–1 of 1
+- [flash](054.md#group-12) · 1–1 of 1
+- [FLASH](054.md#group-13) · 1–1 of 1
+- [FLASH-WSON](054.md#group-14) · 1–1 of 1
+- [FLEX_SENSOR-4.5&quot;](054.md#group-15) · 1–1 of 1
+- [FLYING_JALAPENO](054.md#group-16) · 1–2 of 2
+- [FPC](054.md#group-17) · 1–1 of 1
+- [FPC04](054.md#group-18) · 1–1 of 1
+- [FPC2354](054.md#group-19) · 1–1 of 1
+- [FPC40](054.md#group-20) · 1–1 of 1
+- [FPC_12_0.5MM_BACKFLIP](054.md#group-21) · 1–2 of 2
+- [FPC_4PIN_12969](054.md#group-22) · 1–3 of 3
+- [FPC_4PIN_MT](054.md#group-23) · 1–1 of 1
+- [FS3000](054.md#group-24) · 1–1 of 1
+- [FSM2JMTR](054.md#group-25) · 1–1 of 1
+- [FSUSB30MUX_MSOP10](054.md#group-26) · 1–1 of 1
+- [FSUSB42MUX](054.md#group-27) · 1–1 of 1
+- [FT230XQ](054.md#group-28) · 1–1 of 1
+- [FT231XQ-x ](054.md#group-29) · 1–2 of 2
+- [FT231XS-U](054.md#group-30) · 1–2 of 2
+- [FT232HQ](054.md#group-31) · 1–2 of 2
+- [FT232R](054.md#group-32) · 1–3 of 3
+- [FT232RL-BASICSSOP](054.md#group-33) · 1–4 of 4
+- [FT245RL](054.md#group-34) · 1–2 of 2
+- [FT4232H_VQFN](054.md#group-35) · 1–1 of 1
+- [FTDI](054.md#group-36) · 1–5 of 5
+- [FTDI Device](054.md#group-37) · 1–1 of 1
+- [FTDI-3V3](054.md#group-38) · 1–1 of 1
+- [FTDI_BASIC](054.md#group-39) · 1–2 of 2
+- [FTDI_BASICPTH](054.md#group-40) · 1–12 of 12
+- [FTDI_DEVICE](054.md#group-41) · 1–5 of 5
+- [FTS31XS-U](054.md#group-42) · 1–6 of 6
+- [FUSE](054.md#group-43) · 1–2 of 2
+- [FUSETE5](054.md#group-44) · 1–1 of 1
+- [FUSEX20MM](054.md#group-45) · 1–2 of 2
+- [FXAS21002C](054.md#group-46) · 1–1 of 1
+- [FXOS8700CQ](054.md#group-47) · 1–1 of 1
+- [G1040003D_LRA_CASTELLATED](054.md#group-48) · 1–1 of 1
+- [GA1A1S202WP](054.md#group-49) · 1–1 of 1
+- [GAIN](054.md#group-50) · 1–1 of 1
+- [GATOR_HOLE_PAIR](054.md#group-51) · 1–1 of 1
+- [GD25Q16](054.md#group-52) · 1–4 of 4
+- [GD25x16](054.md#group-53) · 1–5 of 5
+- [GEIGER_TUBELND712](054.md#group-54) · 1–1 of 1
+- [General](054.md#group-55) · 1–1 of 1
+- [Generic I2C EEPROM](054.md#group-56) · 1–1 of 1
+- [GENERIC QSPI](054.md#group-57) · 1–1 of 1
+- [Generic SPI Flash](054.md#group-58) · 1–2 of 2
+- [GENERIC-SOIC8](054.md#group-59) · 1–1 of 1
+- [GENERIC_IR_RECV_IRM-H6XXT](054.md#group-60) · 1–3 of 3
+- [GM-102B](054.md#group-61) · 1–1 of 1
+- [GM-202B](054.md#group-62) · 1–1 of 1
+- [GM-302B](054.md#group-63) · 1–1 of 1
+- [GM-402B](054.md#group-64) · 1–1 of 1
+- [GM-502B](054.md#group-65) · 1–1 of 1
+- [GM-512B](054.md#group-66) · 1–1 of 1
+- [GM-602](054.md#group-67) · 1–1 of 1
+- [GM-702B](054.md#group-68) · 1–1 of 1
+- [GM-802B](054.md#group-69) · 1–1 of 1
+- [GND](054.md#group-70) · 1–3 of 3
+- [GP-2106](054.md#group-71) · 1–2 of 2
+- [GP-735](054.md#group-72) · 1–1 of 1
+- [GP0](054.md#group-73) · 1–1 of 1
+- [GP1A57HR](054.md#group-74) · 1–1 of 1
+- [GP3906-TLP](054.md#group-75) · 1–1 of 1
+- [GP735](054.md#group-76) · 1–1 of 1
+- [GP8403](054.md#group-77) · 1–1 of 1
+- [GPIO](054.md#group-78) · 1–2 of 2
+- [GPIO0](054.md#group-79) · 1–2 of 2
+- [GPS](054.md#group-80) · 1–1 of 1
+- [GPS_CHIP_ANTENNAW3011](054.md#group-81) · 1–1 of 1
+- [GPS_PA1010D](054.md#group-82) · 1–1 of 1
+- [GREEN](054.md#group-83) · 1–1 of 1
+- [green](054.md#group-84) · 1–2 of 2
+- [Green](054.md#group-85) · 1–3 of 3
+- [GRIDEYE](054.md#group-86) · 1–1 of 1
+- [GROVE](054.md#group-87) · 1–1 of 1
+- [GUVA-S12SD](054.md#group-88) · 1–1 of 1
+- [H11L1MS](054.md#group-89) · 1–1 of 1
+- [H12VND5U](054.md#group-90) · 1–1 of 1
+- [H3LIS331DL](054.md#group-91) · 1–1 of 1
+- [HALL-EFFECTSMD](054.md#group-92) · 1–1 of 1
+- [HAPTIC_DRIVER_DA7280](054.md#group-93) · 1–1 of 1
+- [HD44780LCD_RGBLONGPINS](054.md#group-94) · 1–3 of 3
+- [HDC1008](054.md#group-95) · 1–1 of 1
+- [HDC302X](054.md#group-96) · 1–1 of 1
+- [HDMI](054.md#group-97) · 1–1 of 1
+- [HDMI-A](054.md#group-98) · 1–1 of 1
+- [HDMI_A](054.md#group-99) · 1–1 of 1
+- [HEADER-1X50_0.5MM](054.md#group-100) · 1–1 of 1
+- [HEADER-2X25_70MIL](054.md#group-101) · 1–1 of 1
+- [HEADPHONE](054.md#group-102) · 1–1 of 1
+- [Heatsink_Fischer_FK250_08_LF_PAK_15x8mm](054.md#group-103) · 1–1 of 1
+- [HEX_CONVERTER](054.md#group-104) · 1–2 of 2
+- [HIH-4030SMD](054.md#group-105) · 1–1 of 1
+- [HIH6131](054.md#group-106) · 1–1 of 1
+- [HMC5883L-T](054.md#group-107) · 1–1 of 1
+- [HMC5883LSMD](054.md#group-108) · 1–1 of 1
+- [HMC6343A](054.md#group-109) · 1–1 of 1
+- [HMD-4013B423-CR1](054.md#group-110) · 1–1 of 1
+- [HoLLR2512-2W-15mR-1%](054.md#group-111) · 1–2 of 2
+- [HT16K33](054.md#group-112) · 1–3 of 3
+- [HT16K33 28SOP](054.md#group-113) · 1–1 of 1
+- [HTS221](054.md#group-114) · 1–1 of 1
+- [HTU21D](054.md#group-115) · 1–2 of 2
+- [HTU21D-F](054.md#group-116) · 1–1 of 1
+- [HTU21DF](054.md#group-117) · 1–1 of 1
+- [HTU31D_](054.md#group-118) · 1–1 of 1
+- [HUSB238](054.md#group-119) · 1–3 of 3
+- [HY-4P](054.md#group-120) · 1–1 of 1
+- [I/O](054.md#group-121) · 1–1 of 1
+- [I2C0](054.md#group-122) · 1–2 of 2
+- [I2C1](054.md#group-123) · 1–1 of 1
+- [I2C_STANDARD](054.md#group-124) · 1–1 of 1
+- [I2S](054.md#group-125) · 1–1 of 1
+- [IC-BAV70S](054.md#group-126) · 1–1 of 1
+- [IC-CP2102N-A02-GQFN24R](054.md#group-127) · 1–1 of 1
+- [IC-LIS2DH12TR](054.md#group-128) · 1–1 of 1
+- [IC-PCF85063ATL/1](054.md#group-129) · 1–1 of 1
+- [IC-TPS63031DSKR](054.md#group-130) · 1–1 of 1
+- [IC1](054.md#group-131) · 1–1 of 1
+- [ICE40UP5K-SG48](054.md#group-132) · 1–1 of 1
+- [ICM-20649QFN3MM](054.md#group-133) · 1–1 of 1
+- [ICS-43434](054.md#group-134) · 1–5 of 5
+- [ICS40180](054.md#group-135) · 1–1 of 1
+- [ICSP](054.md#group-136) · 1–10 of 10
+- [ID-12/20SMD](054.md#group-137) · 1–3 of 3
+- [IDC-20](054.md#group-138) · 1–1 of 1
+- [IDC2x8](054.md#group-139) · 1–1 of 1
+- [IDT_5P49V60_CLOCK_GENERATOR](054.md#group-140) · 1–1 of 1
+- [IEA48003A280V-001-R](054.md#group-141) · 1–1 of 1
+- [ILD213T-IDL213T](054.md#group-142) · 1–1 of 1
+- [ILI9325_28TFT](054.md#group-143) · 1–2 of 2
+- [ILIM](054.md#group-144) · 1–1 of 1
+- [IM19](054.md#group-145) · 1–1 of 1
+- [imp002](054.md#group-146) · 1–1 of 1
+- [IMU3000](054.md#group-147) · 1–1 of 1
+- [IMX_RT1010](054.md#group-148) · 1–2 of 2
+- [IMXRT1062DV10X10](054.md#group-149) · 1–2 of 2
+- [IN](054.md#group-150) · 1–1 of 1
+- [IN100](054.md#group-151) · 1–2 of 2
+- [IN4148](054.md#group-152) · 1–1 of 1
+- [INA219BIDCNT](054.md#group-153) · 1–3 of 3
+- [INA230AIRGTR](054.md#group-154) · 1–1 of 1
+- [INA237](054.md#group-155) · 1–1 of 1
+- [INA240A1](054.md#group-156) · 1–1 of 1
+- [INA260](054.md#group-157) · 1–1 of 1
+- [INA3221](054.md#group-158) · 1–1 of 1
+- [Incandescent](054.md#group-159) · 1–1 of 1
+- [INPUT](054.md#group-160) · 1–5 of 5
+- [Input](054.md#group-161) · 1–1 of 1
+- [input](054.md#group-162) · 1–1 of 1
+- [INPUT JACK](054.md#group-163) · 1–1 of 1
+- [Internal](054.md#group-164) · 1–3 of 3
+- [INVERTER&quot;&quot;](054.md#group-165) · 1–1 of 1
+- [IOL](054.md#group-166) · 1–2 of 2
+- [IP20(RJ50)](054.md#group-167) · 1–1 of 1
+- [IPOD_CONNECTOR_FEMALE](054.md#group-168) · 1–1 of 1
+- [IR](054.md#group-169) · 1–1 of 1
+- [IR-LED](054.md#group-170) · 1–1 of 1
+- [IR-Receiver](054.md#group-171) · 1–1 of 1
+- [IR928-6C-F](054.md#group-172) · 1–1 of 1
+- [IRFD110](054.md#group-173) · 1–1 of 1
+- [IRIDIUM_9603N](054.md#group-174) · 1–1 of 1
+- [IRLB8721](054.md#group-175) · 1–1 of 1
+- [IRLML0100](054.md#group-176) · 1–16 of 16
+- [IRLML2060TRPBF](054.md#group-177) · 1–1 of 1
+- [IRLML2244](054.md#group-178) · 1–1 of 1
+- [IRLML2246](054.md#group-179) · 1–2 of 2
+- [IRLML2502](054.md#group-180) · 1–1 of 1
+- [IRLML6401](054.md#group-181) · 1–3 of 3
+- [IRLR024NTRPBF](054.md#group-182) · 1–1 of 1
+- [IRM-3638J7](054.md#group-183) · 1–1 of 1
+- [IRM-3638T](054.md#group-184) · 1–1 of 1
+- [IRM-H6XXT](054.md#group-185) · 1–2 of 2
+- [IRM-V5](054.md#group-186) · 1–1 of 1
+- [IRRECEIVERSMD](054.md#group-187) · 1–1 of 1
+- [IS25LPXXX](054.md#group-188) · 1–2 of 2
+- [IS31BL3506A-TTLS2](054.md#group-189) · 1–1 of 1
+- [IS31FL3731-SALS2](054.md#group-190) · 1–4 of 4
+- [IS31FL3741](054.md#group-191) · 1–2 of 2
+- [ISD1900ISD1932](054.md#group-192) · 1–1 of 1
+- [ISET](054.md#group-193) · 1–1 of 1
+- [ISL29125](054.md#group-194) · 1–1 of 1
+- [ISM330DHCX](054.md#group-195) · 1–5 of 5
+- [ISO154X](054.md#group-196) · 1–1 of 1
+- [ISP](054.md#group-197) · 1–10 of 10
+- [ISP/SPI](054.md#group-198) · 1–1 of 1
+- [ITG-32001:1](054.md#group-199) · 1–2 of 2
+- [IV18](054.md#group-200) · 1–1 of 1
+- [JD-T1800](054.md#group-201) · 1–2 of 2
+- [JOYSTICK](054.md#group-202) · 1–1 of 1
+- [Joystick](054.md#group-203) · 1–2 of 2
+- [JOYSTICK_ANALOG_XY](054.md#group-204) · 1–5 of 5
+- [JOYSTICK_THUMB](054.md#group-205) · 1–1 of 1
+- [JOYSTICKPTH](054.md#group-206) · 1–2 of 2
+- [JP10](054.md#group-207) · 1–2 of 2
+- [JP11](054.md#group-208) · 1–6 of 6
+- [JQX-15F](054.md#group-209) · 1–1 of 1
+- [JST](054.md#group-210) · 1–8 of 8
+- [JST 2 PH](054.md#group-211) · 1–2 of 2
+- [JST 2-PH](054.md#group-212) · 1–2 of 2
+- [JST 2PH](054.md#group-213) · 1–2 of 2
+- [JST PH 2](054.md#group-214) · 1–1 of 1
+- [JST PH 3](055.md#group-1) · 1–40 of 40
+- [JST PH 3P](055.md#group-2) · 1–1 of 1
+- [JST PH 4](055.md#group-3) · 1–8 of 8
+- [JST SH](055.md#group-4) · 1–3 of 3
+- [JST-2](055.md#group-5) · 1–1 of 1
+- [JST-2-PTH](055.md#group-6) · 1–2 of 2
+- [JST-2PH](055.md#group-7) · 1–3 of 3
+- [JST-3](055.md#group-8) · 1–1 of 1
+- [JST-4](055.md#group-9) · 1–1 of 1
+- [JST-PH](055.md#group-10) · 1–5 of 5
+- [JST-PH-3](055.md#group-11) · 1–1 of 1
+- [JST-PH2](055.md#group-12) · 1–1 of 1
+- [JST-PTH](055.md#group-13) · 1–3 of 3
+- [JST-SH-4P-1.0](055.md#group-14) · 1–1 of 1
+- [JST-SMT](055.md#group-15) · 1–1 of 1
+- [JST2](055.md#group-16) · 1–1 of 1
+- [JST2PH](055.md#group-17) · 1–4 of 4
+- [JST_1mm_3_Vertical](055.md#group-18) · 1–1 of 1
+- [JST_2](055.md#group-19) · 1–1 of 1
+- [JST_2mm](055.md#group-20) · 1–1 of 1
+- [JST_2MM](055.md#group-21) · 1–1 of 1
+- [JST_2mm_LiPo](055.md#group-22) · 1–5 of 5
+- [JST_2PH](055.md#group-23) · 1–2 of 2
+- [JST_6_PIN_VERTICAL](055.md#group-24) · 1–1 of 1
+- [JST_Locking_4](055.md#group-25) · 1–5 of 5
+- [JST_PH_2](055.md#group-26) · 1–2 of 2
+- [JST_PH_3S3B-PH-SM4-TB](055.md#group-27) · 1–1 of 1
+- [JST_SH3](055.md#group-28) · 1–5 of 5
+- [JST_SH_1x4_SM04B-SRSS-TB-LF-SN](055.md#group-29) · 1–1 of 1
+- [JST_SH_V](055.md#group-30) · 1–1 of 1
+- [JST_SMD_1.0mm_Vertical](055.md#group-31) · 1–1 of 1
+- [JST_VERTICAL](055.md#group-32) · 1–2 of 2
+- [JST_XH_S3B-XH-A-1_01x03](055.md#group-33) · 1–1 of 1
+- [JSTPH](055.md#group-34) · 1–65 of 65
+- [JSTPH 2P](055.md#group-35) · 1–2 of 2
+- [JSTPH2](055.md#group-36) · 1–1 of 1
+- [JTAG](055.md#group-37) · 1–12 of 12
+- [JUMP](055.md#group-38) · 1–1 of 1
+- [Jumper](055.md#group-39) · 1–1 of 1
+- [JUMPER-COMBO_2_NO](055.md#group-40) · 1–2 of 2
+- [JUMPER2-NOCREAM](055.md#group-41) · 1–1 of 1
+- [JUMPER3-NOCREAM](055.md#group-42) · 1–1 of 1
+- [KAILH_SOCKET_TILE](055.md#group-43) · 1–1 of 1
+- [KAILH_SOCKET_TILE_REVERSE](055.md#group-44) · 1–1 of 1
+- [KEYSWITCH-SMDLED-MXHSPCB-1U-SMDLED](055.md#group-45) · 1–1 of 1
+- [KHX1631SR](055.md#group-46) · 1–1 of 1
+- [KMR2](055.md#group-47) · 1–17 of 17
+- [KSSMINISWITCH](055.md#group-48) · 1–1 of 1
+- [KUSBX-SMT-CS-6-BTR](055.md#group-49) · 1–1 of 1
+- [KWL-R1230CDUGB](055.md#group-50) · 1–1 of 1
+- [KX134](055.md#group-51) · 1–1 of 1
+- [L](055.md#group-52) · 1–2 of 2
+- [L130-5780001400001](055.md#group-53) · 1–2 of 2
+- [L293D](055.md#group-54) · 1–2 of 2
+- [L298](055.md#group-55) · 1–1 of 1
+- [L298HEATSINK](055.md#group-56) · 1–1 of 1
+- [L3G4200D](055.md#group-57) · 1–1 of 1
+- [L3GD20](055.md#group-58) · 1–2 of 2
+- [L6470 ](055.md#group-59) · 1–1 of 1
+- [L_3u3_2.5A_1008](055.md#group-60) · 1–1 of 1
+- [L_4u7_1.55A_Bourns-SRP2512A](055.md#group-61) · 1–1 of 1
+- [L_4u7_14.6A_Abracon-Q8080](055.md#group-62) · 1–1 of 1
+- [L_6u8_6.1A_MPS-MPL-AL5050](055.md#group-63) · 1–1 of 1
+- [LARA-R6001D](055.md#group-64) · 1–1 of 1
+- [LATCH](055.md#group-65) · 1–1 of 1
+- [LBSS138WT1G](055.md#group-66) · 1–2 of 2
+- [LC709203F](055.md#group-67) · 1–2 of 2
+- [LC709203F/MH](055.md#group-68) · 1–4 of 4
+- [LCD-16X2NOSILK](055.md#group-69) · 1–1 of 1
+- [LCD-8x2](055.md#group-70) · 1–1 of 1
+- [LCD37](055.md#group-71) · 1–1 of 1
+- [LCD_POWER](055.md#group-72) · 1–1 of 1
+- [LD1117ADT33TR](055.md#group-73) · 1–1 of 1
+- [LDO-TS1117CW-3V3](055.md#group-74) · 1–1 of 1
+- [LDO-TS9011-3V3](055.md#group-75) · 1–3 of 3
+- [LED](055.md#group-76) · 1–5 of 5
+- [led pins](055.md#group-77) · 1–1 of 1
+- [LED-Array-10-BGYR](055.md#group-78) · 1–1 of 1
+- [LED-Array-8-GYR](055.md#group-79) · 1–1 of 1
+- [LED-BLUE](055.md#group-80) · 1–1 of 1
+- [LED-GREEN](055.md#group-81) · 1–1 of 1
+- [LED-IR](055.md#group-82) · 1–1 of 1
+- [LED-IR-THRUTSAL6100](055.md#group-83) · 1–1 of 1
+- [LED-RED](055.md#group-84) · 1–1 of 1
+- [LED-RGB-CA-PIRANHA](055.md#group-85) · 1–1 of 1
+- [LED-RGLTST-C195KGJRKT](055.md#group-86) · 1–1 of 1
+- [LED-RIGHT-ANGLE-PTH-GREEN](055.md#group-87) · 1–2 of 2
+- [LED-TRICOLOR](055.md#group-88) · 1–2 of 2
+- [LED-TRICOLOR-NO-COMPLCC-6-SMD](055.md#group-89) · 1–1 of 1
+- [LED-YELLOW](055.md#group-90) · 1–1 of 1
+- [LED_Pad](055.md#group-91) · 1–1 of 1
+- [LG580P](055.md#group-92) · 1–1 of 1
+- [LGD20H](055.md#group-93) · 1–1 of 1
+- [LIDAR](055.md#group-94) · 1–1 of 1
+- [LIGHT_SENSORTEMT6000](055.md#group-95) · 1–1 of 1
+- [LIGHTSENSORALS](055.md#group-96) · 1–1 of 1
+- [LiPo](055.md#group-97) · 1–21 of 21
+- [LiPo Battery](055.md#group-98) · 1–1 of 1
+- [LIS2DH12](055.md#group-99) · 1–5 of 5
+- [LIS2DH12NS](055.md#group-100) · 1–1 of 1
+- [LIS2MDL](055.md#group-101) · 1–1 of 1
+- [LIS331](055.md#group-102) · 1–1 of 1
+- [LIS3MDL](055.md#group-103) · 1–8 of 8
+- [LM1117](055.md#group-104) · 1–21 of 21
+- [LM117](055.md#group-105) · 1–1 of 1
+- [LM25011](055.md#group-106) · 1–1 of 1
+- [LM2931ADT-5.0](055.md#group-107) · 1–1 of 1
+- [LM2940CT-5.0](055.md#group-108) · 1–1 of 1
+- [LM317](055.md#group-109) · 1–3 of 3
+- [LM317_TO-220](055.md#group-110) · 1–1 of 1
+- [LM317L](055.md#group-111) · 1–1 of 1
+- [LM317MABDT](055.md#group-112) · 1–1 of 1
+- [LM339D](055.md#group-113) · 1–1 of 1
+- [LM339P](055.md#group-114) · 1–1 of 1
+- [LM339PWR](055.md#group-115) · 1–1 of 1
+- [LM358](055.md#group-116) · 1–5 of 5
+- [LM3671MF-3.3/NOPB](055.md#group-117) · 1–1 of 1
+- [LM386](055.md#group-118) · 1–1 of 1
+- [LM3880](055.md#group-119) · 1–1 of 1
+- [LM3914V](055.md#group-120) · 1–1 of 1
+- [LM4040AIM3-2.0/NOPB](055.md#group-121) · 1–1 of 1
+- [LM4040AIM3-4.1/NOPB](055.md#group-122) · 1–1 of 1
+- [LM4853](055.md#group-123) · 1–1 of 1
+- [LM4990](055.md#group-124) · 1–1 of 1
+- [LM73100RPWR](055.md#group-125) · 1–1 of 1
+- [LM7805](055.md#group-126) · 1–1 of 1
+- [lm7805](055.md#group-127) · 1–2 of 2
+- [LM7805_TO220](055.md#group-128) · 1–1 of 1
+- [LMD1820X](055.md#group-129) · 1–1 of 1
+- [LMR14010A](055.md#group-130) · 1–1 of 1
+- [LMR33630](055.md#group-131) · 1–1 of 1
+- [LMV324](055.md#group-132) · 1–3 of 3
+- [LMV358IDGKR](055.md#group-133) · 1–2 of 2
+- [LMV358MM](055.md#group-134) · 1–1 of 1
+- [LMV358SOIC](055.md#group-135) · 1–1 of 1
+- [LMV358SOICT](055.md#group-136) · 1–1 of 1
+- [LMV393D](055.md#group-137) · 1–1 of 1
+- [LMV7219M5](055.md#group-138) · 1–1 of 1
+- [LOAD_JST](055.md#group-139) · 1–2 of 2
+- [LP2985-3.3v](055.md#group-140) · 1–1 of 1
+- [LP298XS](055.md#group-141) · 1–6 of 6
+- [LP55231WQFN](055.md#group-142) · 1–1 of 1
+- [LP5907-2.8](055.md#group-143) · 1–4 of 4
+- [LP5907-2.8V](055.md#group-144) · 1–1 of 1
+- [LPC213X](055.md#group-145) · 1–1 of 1
+- [LPS22HB](055.md#group-146) · 1–1 of 1
+- [LPS28](055.md#group-147) · 1–1 of 1
+- [LPS28DFW](055.md#group-148) · 1–2 of 2
+- [LPS2X_LPS22](055.md#group-149) · 1–1 of 1
+- [LPS2X_LPS25](055.md#group-150) · 1–1 of 1
+- [LPS33W](055.md#group-151) · 1–1 of 1
+- [LPS35HWLPS35HW](055.md#group-152) · 1–1 of 1
+- [LPY5XXX](055.md#group-153) · 1–1 of 1
+- [LS T77K-J1L2-1-0-2-R18-Z](055.md#group-154) · 1–2 of 2
+- [LS013B4DN04](055.md#group-155) · 1–2 of 2
+- [LS20126](055.md#group-156) · 1–1 of 1
+- [LSM303AGR](055.md#group-157) · 1–1 of 1
+- [LSM303C](055.md#group-158) · 1–1 of 1
+- [LSM303DLHC](055.md#group-159) · 1–4 of 4
+- [LSM303DLHSMD](055.md#group-160) · 1–1 of 1
+- [LSM6DS0](055.md#group-161) · 1–1 of 1
+- [LSM6DS3](055.md#group-162) · 1–3 of 3
+- [LSM6DS33](055.md#group-163) · 1–4 of 4
+- [LSM6DSOW](055.md#group-164) · 1–1 of 1
+- [LSM6DSOX](055.md#group-165) · 1–6 of 6
+- [LSM6DSV16X](055.md#group-166) · 1–2 of 2
+- [LSM9DS0](055.md#group-167) · 1–2 of 2
+- [LSM9DS0TR](055.md#group-168) · 1–2 of 2
+- [LSM9DS1](055.md#group-169) · 1–5 of 5
+- [LT1117(3V3)](055.md#group-170) · 1–3 of 3
+- [LT1117-3v](056.md#group-1) · 1–1 of 1
+- [LT1302](056.md#group-2) · 1–2 of 2
+- [LT3426](056.md#group-3) · 1–1 of 1
+- [LT3652](056.md#group-4) · 1–1 of 1
+- [LT3754](056.md#group-5) · 1–1 of 1
+- [LT4316_DD](056.md#group-6) · 1–1 of 1
+- [LTC3225EDDB](056.md#group-7) · 1–1 of 1
+- [LTC3588](056.md#group-8) · 1–1 of 1
+- [LTC4150](056.md#group-9) · 1–1 of 1
+- [LTC4311_SC70](056.md#group-10) · 1–1 of 1
+- [LTR-329](056.md#group-11) · 1–1 of 1
+- [LTR390](056.md#group-12) · 1–1 of 1
+- [LTR_303](056.md#group-13) · 1–1 of 1
+- [LV14540DDAR](056.md#group-14) · 1–1 of 1
+- [LY68L6400](056.md#group-15) · 1–1 of 1
+- [M01-SMTSO-256-ET](056.md#group-16) · 1–1 of 1
+- [M01PTH](056.md#group-17) · 1–1 of 1
+- [M01SMD-4.5X1.5](056.md#group-18) · 1–1 of 1
+- [M01SNAP-FEMALE_LARGE](056.md#group-19) · 1–1 of 1
+- [M01SNAP-MALE_LARGE](056.md#group-20) · 1–1 of 1
+- [M02-JST-2MM-SMT](056.md#group-21) · 1–4 of 4
+- [M023.5MM](056.md#group-22) · 1–2 of 2
+- [M025MM](056.md#group-23) · 1–1 of 1
+- [M04X2](056.md#group-24) · 1–2 of 2
+- [M05X2NO_SILK](056.md#group-25) · 1–2 of 2
+- [M05X2PTH](056.md#group-26) · 1–1 of 1
+- [M05X2SHD](056.md#group-27) · 1–1 of 1
+- [M06SIP](056.md#group-28) · 1–2 of 2
+- [M08X2](056.md#group-29) · 1–1 of 1
+- [M10SMD_COMBO](056.md#group-30) · 1–6 of 6
+- [M10X2SPECIAL](056.md#group-31) · 1–1 of 1
+- [M12SMD_COMBINED](056.md#group-32) · 1–1 of 1
+- [M13X22X13](056.md#group-33) · 1–1 of 1
+- [M2-E 2230](056.md#group-34) · 1–1 of 1
+- [M24C02-FMC6TG](056.md#group-35) · 1–1 of 1
+- [M40](056.md#group-36) · 1–1 of 1
+- [MA02-1](056.md#group-37) · 1–1 of 1
+- [MA03-1](056.md#group-38) · 1–4 of 4
+- [MA06-1](056.md#group-39) · 1–1 of 1
+- [MA07-1](056.md#group-40) · 1–1 of 1
+- [MA08-2](056.md#group-41) · 1–1 of 1
+- [MA10-1](056.md#group-42) · 1–1 of 1
+- [MAG31101:1](056.md#group-43) · 1–1 of 1
+- [MAGJACK-NOLABELS](056.md#group-44) · 1–1 of 1
+- [MAGJACK-POE](056.md#group-45) · 1–3 of 3
+- [MagJack_PoE](056.md#group-46) · 1–1 of 1
+- [male](056.md#group-47) · 1–1 of 1
+- [Male](056.md#group-48) · 1–2 of 2
+- [Male DB9](056.md#group-49) · 1–1 of 1
+- [MANUAL](056.md#group-50) · 1–1 of 1
+- [MAX-M10S](056.md#group-51) · 1–1 of 1
+- [MAX17043G+U](056.md#group-52) · 1–1 of 1
+- [MAX1704X](056.md#group-53) · 1–3 of 3
+- [MAX232SOIC16](056.md#group-54) · 1–1 of 1
+- [MAX30101EFD](056.md#group-55) · 1–2 of 2
+- [MAX30105](056.md#group-56) · 1–1 of 1
+- [MAX31740ATA+T](056.md#group-57) · 1–1 of 1
+- [MAX31850](056.md#group-58) · 1–1 of 1
+- [MAX31855K](056.md#group-59) · 1–1 of 1
+- [MAX31865](056.md#group-60) · 1–1 of 1
+- [MAX3232](056.md#group-61) · 1–2 of 2
+- [MAX3232 TSSOP](056.md#group-62) · 1–1 of 1
+- [MAX3243CAI](056.md#group-63) · 1–1 of 1
+- [MAX32664GWEA](056.md#group-64) · 1–1 of 1
+- [MAX3421](056.md#group-65) · 1–1 of 1
+- [MAX3421E](056.md#group-66) · 1–2 of 2
+- [MAX44009EDT+](056.md#group-67) · 1–1 of 1
+- [MAX4465](056.md#group-68) · 1–1 of 1
+- [MAX4466EXK+T](056.md#group-69) · 1–2 of 2
+- [MAX4544](056.md#group-70) · 1–1 of 1
+- [MAX4866T](056.md#group-71) · 1–2 of 2
+- [MAX6675](056.md#group-72) · 1–1 of 1
+- [MAX6921](056.md#group-73) · 1–1 of 1
+- [MAX7456](056.md#group-74) · 1–1 of 1
+- [MAX9744](056.md#group-75) · 1–1 of 1
+- [MAX9814TDFN14](056.md#group-76) · 1–1 of 1
+- [MAX98306ETD+T](056.md#group-77) · 1–1 of 1
+- [MB85RC256VPF-G-JNERE2](056.md#group-78) · 1–1 of 1
+- [MB85RS64VPNF-G-JNERE1](056.md#group-79) · 1–1 of 1
+- [MBA120](056.md#group-80) · 1–3 of 3
+- [MBR054](056.md#group-81) · 1–2 of 2
+- [MBR120](056.md#group-82) · 1–71 of 71
+- [MBR120VLSFT1G](056.md#group-83) · 1–2 of 2
+- [MBR540](056.md#group-84) · 1–14 of 14
+- [MBRA120](056.md#group-85) · 1–1 of 1
+- [MBRX120](056.md#group-86) · 1–2 of 2
+- [MBT2222](056.md#group-87) · 1–1 of 1
+- [MBT3904DW1](056.md#group-88) · 1–1 of 1
+- [MBT3906DW1](056.md#group-89) · 1–1 of 1
+- [MBT40](056.md#group-90) · 1–5 of 5
+- [MC33926](056.md#group-91) · 1–1 of 1
+- [MC34063SMD](056.md#group-92) · 1–1 of 1
+- [MCP-1.8V](056.md#group-93) · 1–1 of 1
+- [MCP16321T-330E/NG ](056.md#group-94) · 1–1 of 1
+- [MCP1700-330](056.md#group-95) · 1–1 of 1
+- [MCP1703CB](056.md#group-96) · 1–2 of 2
+- [MCP1824T-3302E/OT](056.md#group-97) · 1–1 of 1
+- [MCP2221_ML](056.md#group-98) · 1–1 of 1
+- [MCP2222-I/REB](056.md#group-99) · 1–1 of 1
+- [MCP23008/SO](056.md#group-100) · 1–1 of 1
+- [MCP2300X/SO](056.md#group-101) · 1–1 of 1
+- [MCP23017ML](056.md#group-102) · 1–3 of 3
+- [MCP23017SP2](056.md#group-103) · 1–1 of 1
+- [MCP23017SS](056.md#group-104) · 1–3 of 3
+- [MCP2515](056.md#group-105) · 1–1 of 1
+- [MCP2515/SO](056.md#group-106) · 1–1 of 1
+- [MCP2515/ST](056.md#group-107) · 1–1 of 1
+- [MCP2517FDT-H/SL](056.md#group-108) · 1–1 of 1
+- [MCP2551](056.md#group-109) · 1–2 of 2
+- [MCP25625](056.md#group-110) · 1–2 of 2
+- [MCP2562FDT-E/SN](056.md#group-111) · 1–1 of 1
+- [MCP3421](056.md#group-112) · 1–1 of 1
+- [MCP4725](056.md#group-113) · 1–2 of 2
+- [MCP4725A1T-E/CH](056.md#group-114) · 1–2 of 2
+- [MCP4728](056.md#group-115) · 1–1 of 1
+- [MCP6001](056.md#group-116) · 1–1 of 1
+- [MCP73811/2](056.md#group-117) · 1–1 of 1
+- [MCP73831](056.md#group-118) · 1–82 of 82
+- [MCP73833](056.md#group-119) · 1–4 of 4
+- [MCP73833MSOP](056.md#group-120) · 1–2 of 2
+- [MCP73833T-AMI/MF](056.md#group-121) · 1–2 of 2
+- [MCP73871](056.md#group-122) · 1–3 of 3
+- [MCP9600](056.md#group-123) · 1–1 of 1
+- [MCP9600-SMD](056.md#group-124) · 1–2 of 2
+- [MCP9601](056.md#group-125) · 1–1 of 1
+- [MCP9700TT](056.md#group-126) · 1–1 of 1
+- [MCP9808-E/MS](056.md#group-127) · 1–2 of 2
+- [MDBT40](056.md#group-128) · 1–1 of 1
+- [MDBT42](056.md#group-129) · 1–1 of 1
+- [MDBT50](056.md#group-130) · 1–5 of 5
+- [MDBT50Q](056.md#group-131) · 1–2 of 2
+- [MEAS](056.md#group-132) · 1–4 of 4
+- [METHANE_SENSOR](056.md#group-133) · 1–1 of 1
+- [MG2639V3](056.md#group-134) · 1–1 of 1
+- [MGM240P](056.md#group-135) · 1–1 of 1
+- [MI0283QT](056.md#group-136) · 1–1 of 1
+- [MI0283QT-11](056.md#group-137) · 1–1 of 1
+- [MIC2039](056.md#group-138) · 1–1 of 1
+- [MIC5202-3.3V](056.md#group-139) · 1–1 of 1
+- [MIC5205](056.md#group-140) · 1–6 of 6
+- [MIC5205 3V3](056.md#group-141) · 1–1 of 1
+- [MIC5205 5V0](056.md#group-142) · 1–1 of 1
+- [MIC5205(ADJ)](056.md#group-143) · 1–1 of 1
+- [MIC5205-3.3V (150mA)](056.md#group-144) · 1–1 of 1
+- [MIC5216](056.md#group-145) · 1–1 of 1
+- [MIC5219](056.md#group-146) · 1–3 of 3
+- [MIC5219 3.3V](056.md#group-147) · 1–11 of 11
+- [MIC5219 5V](056.md#group-148) · 1–3 of 3
+- [MIC5219-3.0](056.md#group-149) · 1–1 of 1
+- [MIC5219-3.3](056.md#group-150) · 1–4 of 4
+- [MIC5219-3.3YM5](056.md#group-151) · 1–1 of 1
+- [MIC5225](056.md#group-152) · 1–1 of 1
+- [MIC5225-3](056.md#group-153) · 1–1 of 1
+- [MIC5225-3.3](056.md#group-154) · 1–1 of 1
+- [MIC5225_2.8V](056.md#group-155) · 1–2 of 2
+- [MIC5323-3.3](056.md#group-156) · 1–1 of 1
+- [MIC5504-3.3YM5-TR](056.md#group-157) · 1–1 of 1
+- [MIC9.7MM](056.md#group-158) · 1–4 of 4
+- [MIC_I2S_SPH0645](056.md#group-159) · 1–1 of 1
+- [MIC_PDM](056.md#group-160) · 1–5 of 5
+- [MIC_PDM_SPK0415](056.md#group-161) · 1–1 of 1
+- [MICELECTRET_SMD](056.md#group-162) · 1–1 of 1
+- [MICRO-SD](056.md#group-163) · 1–5 of 5
+- [MICRO-SD-ATOM](056.md#group-164) · 1–1 of 1
+- [MICRO-SD-PUSH-PUSH-EXT-PIN](056.md#group-165) · 1–10 of 10
+- [MICRO-SD_CARD_SOCKET](056.md#group-166) · 1–2 of 2
+- [MICRO-SD_CARD_SOCKETTINY](056.md#group-167) · 1–1 of 1
+- [MICRO-SDCARD](056.md#group-168) · 1–1 of 1
+- [MICRO-SDFRICTION](056.md#group-169) · 1–5 of 5
+- [micro:bit](056.md#group-170) · 1–4 of 4
+- [MICRO:BIT_EDGE](056.md#group-171) · 1–1 of 1
+- [MICRO:BIT_RA](056.md#group-172) · 1–1 of 1
+- [MICRO:BIT_SIMPLE_V](056.md#group-173) · 1–1 of 1
+- [MICRO_AB_USB](056.md#group-174) · 1–1 of 1
+- [MicroB](057.md#group-1) · 1–2 of 2
+- [microB](057.md#group-2) · 1–1 of 1
+- [MICROB](057.md#group-3) · 1–1 of 1
+- [MicroB USB](057.md#group-4) · 1–1 of 1
+- [MICROBIT_5PIN](057.md#group-5) · 1–1 of 1
+- [MICROMOD-2222](057.md#group-6) · 1–11 of 11
+- [MICROMOD-2222-C](057.md#group-7) · 1–13 of 13
+- [MICROMOD_FUNCTION_MAIN](057.md#group-8) · 1–2 of 2
+- [MICROMOD_FUNCTION_STANDARD](057.md#group-9) · 1–9 of 9
+- [MICROMOD_STANDARD](057.md#group-10) · 1–1 of 1
+- [Microphone](057.md#group-11) · 1–1 of 1
+- [MICROSD](057.md#group-12) · 1–34 of 34
+- [microSD](057.md#group-13) · 1–16 of 16
+- [MicroSD](057.md#group-14) · 1–14 of 14
+- [microSd](057.md#group-15) · 1–2 of 2
+- [microsd](057.md#group-16) · 1–4 of 4
+- [microSD socket](057.md#group-17) · 1–1 of 1
+- [microSD Socket](057.md#group-18) · 1–3 of 3
+- [microSD_HC_Hirose_DM3D-SF](057.md#group-19) · 1–3 of 3
+- [MICROSD_TINY](057.md#group-20) · 1–1 of 1
+- [MICROSHIELD](057.md#group-21) · 1–2 of 2
+- [MICROSHIELD_NODIM](057.md#group-22) · 1–1 of 1
+- [MicroUSB](057.md#group-23) · 1–1 of 1
+- [MICROVIEW-16](057.md#group-24) · 1–1 of 1
+- [MICROVIEW-16ND](057.md#group-25) · 1–1 of 1
+- [MiCS-5524](057.md#group-26) · 1–1 of 1
+- [MIDI IN](057.md#group-27) · 1–1 of 1
+- [MIDI OUT](057.md#group-28) · 1–1 of 1
+- [MIKROBUS_SMD_BLACK1](057.md#group-29) · 1–2 of 2
+- [Mini RA Switch](057.md#group-30) · 1–1 of 1
+- [Mini RA Tact](057.md#group-31) · 1–1 of 1
+- [MiniB](057.md#group-32) · 1–2 of 2
+- [miniB](057.md#group-33) · 1–1 of 1
+- [MINIB](057.md#group-34) · 1–2 of 2
+- [MiniB USB](057.md#group-35) · 1–3 of 3
+- [MK22FN128VLH10](057.md#group-36) · 1–2 of 2
+- [MKL02Z32VFG4](057.md#group-37) · 1–2 of 2
+- [ML8511-UV-SENSOR](057.md#group-38) · 1–1 of 1
+- [MLX90393](057.md#group-39) · 1–2 of 2
+- [MLX90393_MAGNETOMETER](057.md#group-40) · 1–1 of 1
+- [MLX90614_](057.md#group-41) · 1–1 of 1
+- [MLX90632](057.md#group-42) · 1–1 of 1
+- [MLX90640](057.md#group-43) · 1–1 of 1
+- [MM3Z24VT1G](057.md#group-44) · 1–9 of 9
+- [MMA7455](057.md#group-45) · 1–1 of 1
+- [MMA8451](057.md#group-46) · 1–1 of 1
+- [MMA8452Q](057.md#group-47) · 1–2 of 2
+- [MMBT222](057.md#group-48) · 1–1 of 1
+- [MMBT2222](057.md#group-49) · 1–19 of 19
+- [mmbt2222](057.md#group-50) · 1–3 of 3
+- [MMBT2222A](057.md#group-51) · 1–12 of 12
+- [MMBT3904](057.md#group-52) · 1–1 of 1
+- [MMBT3906](057.md#group-53) · 1–1 of 1
+- [MMBT4401LT1G](057.md#group-54) · 1–1 of 1
+- [MMC5603](057.md#group-55) · 1–1 of 1
+- [MMC56X3](057.md#group-56) · 1–1 of 1
+- [MMC5983MA_QFN16](057.md#group-57) · 1–3 of 3
+- [MMZ1608B121C](057.md#group-58) · 1–1 of 1
+- [MMZ2012Y152B](057.md#group-59) · 1–1 of 1
+- [MOC3063S](057.md#group-60) · 1–2 of 2
+- [MOD-NRF9160-SICA-R](057.md#group-61) · 1–1 of 1
+- [MODE](057.md#group-62) · 1–3 of 3
+- [MOLDED](057.md#group-63) · 1–1 of 1
+- [MOLEX-146200](057.md#group-64) · 1–1 of 1
+- [Molex_KK_1x4_0470531000](057.md#group-65) · 1–1 of 1
+- [Molex_Nano-Fit_1x2_1053131202](057.md#group-66) · 1–1 of 1
+- [MOMENTARY-SWITCH](057.md#group-67) · 1–1 of 1
+- [MOMENTARY-SWITCH-SPST-PTH-6.0MM](057.md#group-68) · 1–1 of 1
+- [MOMENTARY-SWITCH-SPST-PTH-RIGHT-ANGLE-8-020](057.md#group-69) · 1–2 of 2
+- [MOMENTARY-SWITCH-SPST-SMD-12MM](057.md#group-70) · 1–1 of 1
+- [MOMENTARY-SWITCH-SPST-SMD-4.6X2.8MM](057.md#group-71) · 1–10 of 10
+- [MOMENTARY-SWITCH-SPST-SMD-5.2-REDUNDANT](057.md#group-72) · 1–1 of 1
+- [MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL](057.md#group-73) · 1–11 of 11
+- [MOMENTARY-SWITCH-SPST-SMD-6.2MM-TALL](057.md#group-74) · 1–7 of 7
+- [mosaic-G5 P3](057.md#group-75) · 1–1 of 1
+- [mosaic-T](057.md#group-76) · 1–1 of 1
+- [MOSFET-DUAL-COMP-SOT563](057.md#group-77) · 1–1 of 1
+- [MOSFET-N](057.md#group-78) · 1–1 of 1
+- [MOSFET-N-CH](057.md#group-79) · 1–1 of 1
+- [MOSFET-N-SC89](057.md#group-80) · 1–1 of 1
+- [MOSFET-NCHANNEL2N7002PW](057.md#group-81) · 1–4 of 4
+- [MOSFET-NCHANNELAO3404A](057.md#group-82) · 1–1 of 1
+- [MOSFET-NCHANNELBSS138](057.md#group-83) · 1–3 of 3
+- [MOSFET-NCHANNELSMD](057.md#group-84) · 1–7 of 7
+- [MOSFET-P](057.md#group-85) · 1–1 of 1
+- [MOSFET-P-20V-4.7A-SOT23](057.md#group-86) · 1–1 of 1
+- [MOSFET-P-SC89](057.md#group-87) · 1–1 of 1
+- [MOSFET-SI2309DS](057.md#group-88) · 1–1 of 1
+- [MOT](057.md#group-89) · 1–1 of 1
+- [Motor Connections](057.md#group-90) · 1–1 of 1
+- [MOTORSMD](057.md#group-91) · 1–2 of 2
+- [MP_Pad3.5mm_Drill2.2mm](057.md#group-92) · 1–1 of 1
+- [MP_Pad5.4mm_Drill2.7mm](057.md#group-93) · 1–1 of 1
+- [MPL115A](057.md#group-94) · 1–1 of 1
+- [MPL115A2T1](057.md#group-95) · 1–1 of 1
+- [MPL2520S100MWT](057.md#group-96) · 1–2 of 2
+- [MPL3115A2LGA](057.md#group-97) · 1–1 of 1
+- [MPL3115A2LGA8](057.md#group-98) · 1–3 of 3
+- [MPM3610](057.md#group-99) · 1–2 of 2
+- [MPR Series](057.md#group-100) · 1–1 of 1
+- [MPR_SERIES_I2C_PRESSURE](057.md#group-101) · 1–1 of 1
+- [MPS2907A](057.md#group-102) · 1–1 of 1
+- [MPSA18](057.md#group-103) · 1–1 of 1
+- [MPSA42](057.md#group-104) · 1–1 of 1
+- [MPU-6000QFN-24](057.md#group-105) · 1–1 of 1
+- [MPU-6050](057.md#group-106) · 1–1 of 1
+- [MPU-6050-1](057.md#group-107) · 1–1 of 1
+- [MPU-9150](057.md#group-108) · 1–1 of 1
+- [MPU-9250](057.md#group-109) · 1–2 of 2
+- [MPU-9250_ICM20948](057.md#group-110) · 1–1 of 1
+- [MPZ2012S221A](057.md#group-111) · 1–1 of 1
+- [MS-22C01-G010](057.md#group-112) · 1–1 of 1
+- [MS5803-14BA](057.md#group-113) · 1–1 of 1
+- [MS8607](057.md#group-114) · 1–1 of 1
+- [MS8607-02BA01](057.md#group-115) · 1–1 of 1
+- [MSA301](057.md#group-116) · 1–3 of 3
+- [MSGEQ7SOIC](057.md#group-117) · 1–1 of 1
+- [MSS-22C01G2](057.md#group-118) · 1–4 of 4
+- [MSS12C02LS](057.md#group-119) · 1–2 of 2
+- [MT3608](057.md#group-120) · 1–1 of 1
+- [Must be &lt;1Kohm](057.md#group-121) · 1–1 of 1
+- [MUX-74HC4067](057.md#group-122) · 1–1 of 1
+- [MUX-74HC4067SMD](057.md#group-123) · 1–1 of 1
+- [MX](057.md#group-124) · 1–2 of 2
+- [MX SOCKET](057.md#group-125) · 1–2 of 2
+- [MX25L12833F 128Mb](057.md#group-126) · 1–1 of 1
+- [MX25R8035FZUIL0](057.md#group-127) · 1–1 of 1
+- [MY1690X](057.md#group-128) · 1–1 of 1
+- [MYDAQ](057.md#group-129) · 1–1 of 1
+- [N-Chn](057.md#group-130) · 1–1 of 1
+- [N-CHN](057.md#group-131) · 1–2 of 2
+- [Nano](057.md#group-132) · 1–1 of 1
+- [NANO_FOOTPRINT](057.md#group-133) · 1–1 of 1
+- [NANO_SIM](057.md#group-134) · 1–4 of 4
+- [NAU7802](057.md#group-135) · 1–2 of 2
+- [NAU7802SOIC](057.md#group-136) · 1–1 of 1
+- [NAV_SWITCH](057.md#group-137) · 1–1 of 1
+- [NAV_SWITCHSMD](057.md#group-138) · 1–1 of 1
+- [NAVSWITCHSKQUABAUE010](057.md#group-139) · 1–4 of 4
+- [nb](057.md#group-140) · 1–1 of 1
+- [nc](057.md#group-141) · 1–3 of 3
+- [NC7SZ14-D](057.md#group-142) · 1–1 of 1
+- [NCP1117ST50T3G](057.md#group-143) · 1–11 of 11
+- [NCP115ASN330](057.md#group-144) · 1–2 of 2
+- [NCP1400-5V](057.md#group-145) · 1–1 of 1
+- [NCP1402](057.md#group-146) · 1–3 of 3
+- [NCP1402-5V](057.md#group-147) · 1–1 of 1
+- [NCP718ASN500T1G](057.md#group-148) · 1–1 of 1
+- [NCS36000](057.md#group-149) · 1–1 of 1
+- [NDP6020P](057.md#group-150) · 1–1 of 1
+- [NEO-M8P](057.md#group-151) · 1–1 of 1
+- [Neopixel_THT](057.md#group-152) · 1–1 of 1
+- [NEWXIE_8.5MM](057.md#group-153) · 1–1 of 1
+- [NFC_ANTENNA_25X15](057.md#group-154) · 1–1 of 1
+- [NINA-W102](057.md#group-155) · 1–2 of 2
+- [NLAST4501DFT2G](057.md#group-156) · 1–1 of 1
+- [NM](057.md#group-157) · 1–1 of 1
+- [NM180100](057.md#group-158) · 1–1 of 1
+- [NO PASTE](057.md#group-159) · 1–1 of 1
+- [NOKIA6100_LCD](057.md#group-160) · 1–1 of 1
+- [NOT_HDMI_A](057.md#group-161) · 1–2 of 2
+- [NOTECARD](057.md#group-162) · 1–1 of 1
+- [NPN Transistors](057.md#group-163) · 1–1 of 1
+- [NRF2401A](057.md#group-164) · 1–1 of 1
+- [NRF2401ASMD](057.md#group-165) · 1–1 of 1
+- [NRF24L01ALT1](057.md#group-166) · 1–1 of 1
+- [NRF24L01SMD](057.md#group-167) · 1–1 of 1
+- [NRF24LU1](057.md#group-168) · 1–1 of 1
+- [nrf51822_32KB](057.md#group-169) · 1–1 of 1
+- [NRF52832](057.md#group-170) · 1–1 of 1
+- [NRF52840](057.md#group-171) · 1–1 of 1
+- [nRF8001](057.md#group-172) · 1–1 of 1
+- [NRS5030T1R0NMGJ ](057.md#group-173) · 1–1 of 1
+- [NS4150B](057.md#group-174) · 1–2 of 2
+- [NSR0320](057.md#group-175) · 1–8 of 8
+- [NX3225GD](057.md#group-176) · 1–1 of 1
+- [OEL_1.8OEL_Y3B](057.md#group-177) · 1–1 of 1
+- [OLED](057.md#group-178) · 1–1 of 1
+- [OLED 128x32](057.md#group-179) · 1–3 of 3
+- [OLED0.66](057.md#group-180) · 1–5 of 5
+- [OLED0.66-TRIMTRIM](057.md#group-181) · 1–1 of 1
+- [OLED_0.66&quot;](057.md#group-182) · 1–1 of 1
+- [OLED_1.12_128X128_MONO](057.md#group-183) · 1–1 of 1
+- [OLED_1.3&quot;](057.md#group-184) · 1–1 of 1
+- [OLED_1.5_128X128_MONO](057.md#group-185) · 1–1 of 1
+- [OLED_128X64_SH1107](057.md#group-186) · 1–1 of 1
+- [On/Off](057.md#group-187) · 1–2 of 2
+- [ONE-SHOT-N.O.](057.md#group-188) · 1–1 of 1
+- [OPAMP-DUALU](057.md#group-189) · 1–1 of 1
+- [OPT4048](057.md#group-190) · 1–3 of 3
+- [OS102011MA1Q](057.md#group-191) · 1–3 of 3
+- [OS1200MW-A1](057.md#group-192) · 1–1 of 1
+- [OUT+](057.md#group-193) · 1–1 of 1
+- [OUT-](057.md#group-194) · 1–1 of 1
+- [OUTL](057.md#group-195) · 1–1 of 1
+- [OUTPUT](057.md#group-196) · 1–3 of 3
+- [Output](057.md#group-197) · 1–1 of 1
+- [OUTPUT JACK](057.md#group-198) · 1–1 of 1
+- [OUTR](058.md#group-1) · 1–1 of 1
+- [PAD-0.5_NC](058.md#group-2) · 1–1 of 1
+- [PAD-1.00-1.60](058.md#group-3) · 1–1 of 1
+- [PAD-1.27-NC](058.md#group-4) · 1–1 of 1
+- [PAD-1.27X2.54_NC](058.md#group-5) · 1–1 of 1
+- [PAD.35X.35](058.md#group-6) · 1–1 of 1
+- [PAM8302](058.md#group-7) · 1–2 of 2
+- [PAM8904_EG](058.md#group-8) · 1–1 of 1
+- [PASCO2V01BUMA1](058.md#group-9) · 1–1 of 1
+- [PB86_STEPSWITCH](058.md#group-10) · 1–1 of 1
+- [PCA9546 TSSOP](058.md#group-11) · 1–1 of 1
+- [PCA9546A TSSOP](058.md#group-12) · 1–1 of 1
+- [PCA9548A](058.md#group-13) · 1–1 of 1
+- [PCB_4UH_INDUCTOR-1X0.5](058.md#group-14) · 1–1 of 1
+- [PCB_THERMOCOUPLE](058.md#group-15) · 1–2 of 2
+- [PCBUSB](058.md#group-16) · 1–1 of 1
+- [PCF8574RGY](058.md#group-17) · 1–1 of 1
+- [PCF8575](058.md#group-18) · 1–1 of 1
+- [PCF8575C](058.md#group-19) · 1–1 of 1
+- [PCF8591T](058.md#group-20) · 1–1 of 1
+- [PCM1803SMD](058.md#group-21) · 1–1 of 1
+- [PCM5100](058.md#group-22) · 1–1 of 1
+- [PCM510XA](058.md#group-23) · 1–1 of 1
+- [PCM5122](058.md#group-24) · 1–1 of 1
+- [PCT2075D](058.md#group-25) · 1–1 of 1
+- [PDS560-13](058.md#group-26) · 1–1 of 1
+- [PDS760](058.md#group-27) · 1–1 of 1
+- [PEC11](058.md#group-28) · 1–2 of 2
+- [PEC11+SWITCH](058.md#group-29) · 1–1 of 1
+- [PESD1CAN](058.md#group-30) · 1–11 of 11
+- [PESD1CAN_SOT23R](058.md#group-31) · 1–1 of 1
+- [PFETZVP3306](058.md#group-32) · 1–1 of 1
+- [PGB1010402](058.md#group-33) · 1–1 of 1
+- [PGB1010603](058.md#group-34) · 1–1 of 1
+- [PHOTOCELLPTH](058.md#group-35) · 1–2 of 2
+- [PHOTON](058.md#group-36) · 1–1 of 1
+- [PHOTON_TEMPLATE_WIDE_LOCKING](058.md#group-37) · 1–1 of 1
+- [PI](058.md#group-38) · 1–2 of 2
+- [PIC-ICSP-MINI](058.md#group-39) · 1–2 of 2
+- [PIC-ICSPPTH](058.md#group-40) · 1–1 of 1
+- [PIC12(L)F157X](058.md#group-41) · 1–1 of 1
+- [PIC16F1455-QFN16](058.md#group-42) · 1–1 of 1
+- [PIC16F1823-14PINTSSOP](058.md#group-43) · 1–2 of 2
+- [PIC16F88-SSOP](058.md#group-44) · 1–1 of 1
+- [PIC16F913](058.md#group-45) · 1–1 of 1
+- [PIC18F2455](058.md#group-46) · 1–1 of 1
+- [PIC18F2455SMD](058.md#group-47) · 1–1 of 1
+- [PIC18F46J50-I/PT](058.md#group-48) · 1–1 of 1
+- [PIC24FJ256GB206](058.md#group-49) · 1–1 of 1
+- [PIC24FJ64GA002](058.md#group-50) · 1–1 of 1
+- [PIC32MX460F512L TQFP100](058.md#group-51) · 1–2 of 2
+- [Pico](058.md#group-52) · 1–4 of 4
+- [PICOWBELL_DUALSMT](058.md#group-53) · 1–1 of 1
+- [PICOWBELL_DUALSMTTHM](058.md#group-54) · 1–3 of 3
+- [PICOWBELL_THM](058.md#group-55) · 1–7 of 7
+- [PINHD-1X40-0.5MM](058.md#group-56) · 1–1 of 1
+- [PINHD-1X40-0.6MM](058.md#group-57) · 1–1 of 1
+- [PINHD-1X40-0.7MM](058.md#group-58) · 1–1 of 1
+- [PINHD-1X40-0.8MM](058.md#group-59) · 1–1 of 1
+- [PINHD-1X40-1MM](058.md#group-60) · 1–1 of 1
+- [PINHD-2X3THM](058.md#group-61) · 1–3 of 3
+- [PINHEAD](058.md#group-62) · 1–4 of 4
+- [PINK](058.md#group-63) · 1–1 of 1
+- [PIR](058.md#group-64) · 1–1 of 1
+- [PIR_lens](058.md#group-65) · 1–3 of 3
+- [Play Button](058.md#group-66) · 1–1 of 1
+- [PLR237/T10BK](058.md#group-67) · 1–1 of 1
+- [PLT237/T10WH](058.md#group-68) · 1–1 of 1
+- [PMEG2020](058.md#group-69) · 1–2 of 2
+- [PMEG2020AEA](058.md#group-70) · 1–8 of 8
+- [PMEG3050](058.md#group-71) · 1–1 of 1
+- [PMEG4005EJ](058.md#group-72) · 1–9 of 9
+- [PMEG4010ER](058.md#group-73) · 1–1 of 1
+- [PMEG6002EJ,115](058.md#group-74) · 1–1 of 1
+- [PN2222](058.md#group-75) · 1–1 of 1
+- [POE_PSU-DP990X](058.md#group-76) · 1–3 of 3
+- [Poke-Home](058.md#group-77) · 1–1 of 1
+- [Pokehome](058.md#group-78) · 1–1 of 1
+- [POWER](058.md#group-79) · 1–10 of 10
+- [Power](058.md#group-80) · 1–8 of 8
+- [Power In](058.md#group-81) · 1–1 of 1
+- [POWER PFET](058.md#group-82) · 1–1 of 1
+- [Power Select](058.md#group-83) · 1–1 of 1
+- [Power Switch](058.md#group-84) · 1–3 of 3
+- [POWER-DIVIDER](058.md#group-85) · 1–1 of 1
+- [POWER-SWITCH-MIC94092YC6](058.md#group-86) · 1–1 of 1
+- [POWER_JACK](058.md#group-87) · 1–3 of 3
+- [POWER_JACK DNS](058.md#group-88) · 1–1 of 1
+- [POWER_JACK_TIP_NEGATIVE](058.md#group-89) · 1–1 of 1
+- [POWER_JACKOVERPASTE_REDBOARD_0603](058.md#group-90) · 1–1 of 1
+- [POWER_JACKPOWER_JACK_SLOT](058.md#group-91) · 1–1 of 1
+- [POWER_JACKPOWER_JACK_SLOT_COMBO](058.md#group-92) · 1–2 of 2
+- [POWER_JACKPTH](058.md#group-93) · 1–6 of 6
+- [POWER_JACKPTH_LOCK](058.md#group-94) · 1–10 of 10
+- [POWER_JACKRCA_LOCK](058.md#group-95) · 1–2 of 2
+- [POWER_JACKSMD](058.md#group-96) · 1–4 of 4
+- [POWER_JACKSUPER_BOMB_DIGITY](058.md#group-97) · 1–4 of 4
+- [POWER_JACKTOE](058.md#group-98) · 1–5 of 5
+- [PRG](058.md#group-99) · 1–2 of 2
+- [PROD_ID_NO-PASTE_SILK](058.md#group-100) · 1–4 of 4
+- [PROG](058.md#group-101) · 1–7 of 7
+- [PROG_HDR](058.md#group-102) · 1–1 of 1
+- [Program](058.md#group-103) · 1–1 of 1
+- [PRTR5V0U2F](058.md#group-104) · 1–31 of 31
+- [PS1240](058.md#group-105) · 1–1 of 1
+- [PT-IN-S63DTLS](058.md#group-106) · 1–1 of 1
+- [PT17-21C-L41-TR8](058.md#group-107) · 1–1 of 1
+- [PT5529B/L2/H3](058.md#group-108) · 1–1 of 1
+- [PTC](058.md#group-109) · 1–3 of 3
+- [PTC 5V/500mA](058.md#group-110) · 1–1 of 1
+- [PTCSMD](058.md#group-111) · 1–12 of 12
+- [PTCSMD-W](058.md#group-112) · 1–2 of 2
+- [PTCTHERMISTOR1206](058.md#group-113) · 1–1 of 1
+- [PTH](058.md#group-114) · 1–1 of 1
+- [PTH-LED](058.md#group-115) · 1–1 of 1
+- [PTH_5X2MM](058.md#group-116) · 1–2 of 2
+- [PTS645SH50SMTR92-Grey](058.md#group-117) · 1–1 of 1
+- [PTS645SK50SMTR92-Red](058.md#group-118) · 1–1 of 1
+- [PTVS58VS1UR,115](058.md#group-119) · 1–1 of 1
+- [PUCK](058.md#group-120) · 1–1 of 1
+- [PWMH](058.md#group-121) · 1–1 of 1
+- [PWML](058.md#group-122) · 1–1 of 1
+- [PWR/BLUE](058.md#group-123) · 1–1 of 1
+- [PWR_ON](058.md#group-124) · 1–2 of 2
+- [QMC5883P](058.md#group-125) · 1–1 of 1
+- [QRE1113](058.md#group-126) · 1–2 of 2
+- [QRE11131:1](058.md#group-127) · 1–1 of 1
+- [QRE1113SMD-W](058.md#group-128) · 1–1 of 1
+- [QTPY_SOCKET_DUAL_SMT](058.md#group-129) · 1–1 of 1
+- [Qwiic](058.md#group-130) · 1–8 of 8
+- [QWIIC](058.md#group-131) · 1–21 of 21
+- [Qwiic Right Angle](058.md#group-132) · 1–6 of 6
+- [QWIIC_CONNECTORJS-1MM](058.md#group-133) · 1–2 of 2
+- [Qwiic_RA](058.md#group-134) · 1–1 of 1
+- [QWIIC_RIGHT_ANGLE](058.md#group-135) · 1–3 of 3
+- [Qwiic_Vertical](058.md#group-136) · 1–2 of 2
+- [R](058.md#group-137) · 1–2 of 2
+- [R-78E5.0-1.0](058.md#group-138) · 1–1 of 1
+- [R2](058.md#group-139) · 1–2 of 2
+- [R250](058.md#group-140) · 1–1 of 1
+- [R7FA6M5](058.md#group-141) · 1–1 of 1
+- [R_0R01_0603](058.md#group-142) · 1–1 of 1
+- [R_0R_0402](058.md#group-143) · 1–2 of 2
+- [R_0R_22.4A_0603](058.md#group-144) · 1–1 of 1
+- [R_100k_0402](058.md#group-145) · 1–2 of 2
+- [R_10k_0.1%_0402](058.md#group-146) · 1–1 of 1
+- [R_10k_0402](058.md#group-147) · 1–1 of 1
+- [R_10R_0402](058.md#group-148) · 1–1 of 1
+- [R_12k_2010](058.md#group-149) · 1–1 of 1
+- [R_140k_0.1%_0402](058.md#group-150) · 1–1 of 1
+- [R_158k_0402](058.md#group-151) · 1–1 of 1
+- [R_17k4_0402](058.md#group-152) · 1–1 of 1
+- [R_1k3_0603](058.md#group-153) · 1–1 of 1
+- [R_1k_0402](058.md#group-154) · 1–2 of 2
+- [R_22k_0402](058.md#group-155) · 1–1 of 1
+- [R_24k9_0402](058.md#group-156) · 1–1 of 1
+- [R_270k_0402](058.md#group-157) · 1–1 of 1
+- [R_2k7_0402](058.md#group-158) · 1–1 of 1
+- [R_2k_0402](058.md#group-159) · 1–1 of 1
+- [R_3k16_0402](058.md#group-160) · 1–1 of 1
+- [R_3R3_0402](058.md#group-161) · 1–1 of 1
+- [R_470_0402](058.md#group-162) · 1–1 of 1
+- [R_470k_0402](058.md#group-163) · 1–1 of 1
+- [R_49k9_0402](058.md#group-164) · 1–1 of 1
+- [R_4k7_0402](058.md#group-165) · 1–1 of 1
+- [R_4k7_0603](058.md#group-166) · 1–1 of 1
+- [R_51k_0603](058.md#group-167) · 1–1 of 1
+- [R_5k23_0402](058.md#group-168) · 1–1 of 1
+- [R_63R4_0603](058.md#group-169) · 1–1 of 1
+- [R_6k8_0402](058.md#group-170) · 1–1 of 1
+- [R_7k5_0402](058.md#group-171) · 1–1 of 1
+- [R_7k68_0402](058.md#group-172) · 1–1 of 1
+- [R_90R9_0603](058.md#group-173) · 1–1 of 1
+- [R_9k1_0402](058.md#group-174) · 1–1 of 1
+- [R_PROG](058.md#group-175) · 1–1 of 1
+- [RA SW](058.md#group-176) · 1–1 of 1
+- [RA TACT](058.md#group-177) · 1–2 of 2
+- [RA Tact](058.md#group-178) · 1–5 of 5
+- [RA8875](058.md#group-179) · 1–1 of 1
+- [RA_TACT](058.md#group-180) · 1–4 of 4
+- [Raspberry Pi Header](058.md#group-181) · 1–1 of 1
+- [Raspberry_Pi_2_3](058.md#group-182) · 1–1 of 1
+- [RASPBERRYPI-26-PIN-GPIO](058.md#group-183) · 1–1 of 1
+- [RASPBERRYPI-40-PIN-GPIO](058.md#group-184) · 1–1 of 1
+- [RASPBERRYPI-40-PIN-GPIO-SMT](058.md#group-185) · 1–1 of 1
+- [RASPBERRYPI-40-PIN-GPIO_RIGHT_ANGLE](058.md#group-186) · 1–1 of 1
+- [RASPBERRYPI-40-PIN-GPIO_SMD_MALE](058.md#group-187) · 1–1 of 1
+- [RASPBERRYPI-40-PIN-GPIO_SMD_STACK_NOHOLES_NOREF](058.md#group-188) · 1–1 of 1
+- [RASPBERRYPI-40-PIN-GPIO_SMD_STACKABLE_NOHOLES](058.md#group-189) · 1–1 of 1
+- [RASPBERRYPI-B+-GPIO](058.md#group-190) · 1–2 of 2
+- [RASPBERRYPI-GPIOPTH](058.md#group-191) · 1–1 of 1
+- [RASPBERRYPI_2X12_SMT](058.md#group-192) · 1–1 of 1
+- [RASPBERRYPI_2X12_THMSMT](058.md#group-193) · 1–1 of 1
+- [RASPBERRYPI_2X3](058.md#group-194) · 1–3 of 3
+- [RASPBERRYPI_2X3_SMTTOP](058.md#group-195) · 1–1 of 1
+- [RASPBERRYPI_2X5](058.md#group-196) · 1–2 of 2
+- [RASPBERRYPI_B_MODELB_V2](058.md#group-197) · 1–1 of 1
+- [RASPBERRYPI_BB](058.md#group-198) · 1–2 of 2
+- [RASPBERRYPI_BPLUS-SMT+SLOTS](058.md#group-199) · 1–1 of 1
+- [RASPBERRYPI_BPLUS_2X20_THMSMT](058.md#group-200) · 1–2 of 2
+- [RASPBERRYPI_BPLUS_2X20_THMSMT_TOP](058.md#group-201) · 1–2 of 2
+- [RASPBERRYPI_BPLUS_BONNET_THMSMT](058.md#group-202) · 1–11 of 11
+- [RASPBERRYPI_BPLUS_BONNETNODIM](058.md#group-203) · 1–3 of 3
+- [RASPBERRYPI_BPLUS_BONNETSMT](058.md#group-204) · 1–3 of 3
+- [RASPBERRYPI_BPLUS_HAT_SMTTHM_SLOTS](058.md#group-205) · 1–2 of 2
+- [RASPBERRYPI_BPLUS_HATNODIM](058.md#group-206) · 1–1 of 1
+- [RASPBERRYPI_BPLUS_HATNOSLOTS](058.md#group-207) · 1–2 of 2
+- [RASPBERRYPI_BPLUS_HATSLOTS](058.md#group-208) · 1–6 of 6
+- [RASPBERRYPI_BPLUS_IDC](058.md#group-209) · 1–2 of 2
+- [RASPBERRYPI_BPLUS_PHAT](058.md#group-210) · 1–2 of 2
+- [RASPBERRYPI_BPLUS_SHIELD_NODIM](058.md#group-211) · 1–1 of 1
+- [RASPBERRYPI_BPLUS_SMT](058.md#group-212) · 1–2 of 2
+- [RASPBERRYPI_BPLUS_SMT_NODIM](058.md#group-213) · 1–1 of 1
+- [RB1-125BAG1A](059.md#group-1) · 1–2 of 2
+- [RB521S30T1G](059.md#group-2) · 1–1 of 1
+- [RB751](059.md#group-3) · 1–4 of 4
+- [RC01812](059.md#group-4) · 1–1 of 1
+- [RE1C001ZPTL](059.md#group-5) · 1–1 of 1
+- [RE1C002UNTCL](059.md#group-6) · 1–1 of 1
+- [RED](059.md#group-7) · 1–6 of 6
+- [Red](059.md#group-8) · 1–7 of 7
+- [red](059.md#group-9) · 1–1 of 1
+- [RedBoard](059.md#group-10) · 1–3 of 3
+- [REED](059.md#group-11) · 1–1 of 1
+- [REED_SWITCH-PTH-INSULATED](059.md#group-12) · 1–1 of 1
+- [RELAY-SPDT-JZC-11F](059.md#group-13) · 1–1 of 1
+- [RELAY_G5LE](059.md#group-14) · 1–1 of 1
+- [RELAY_LATCHINGEE2NUH](059.md#group-15) · 1–1 of 1
+- [RELAY_NONLATCHING-EE2NUH](059.md#group-16) · 1–2 of 2
+- [RELOWABLE_BATTERY_MS421R](059.md#group-17) · 1–5 of 5
+- [REMBRANDT-ELECTRONICS---JST-XH-CONNECTORS-V1-0_JST-XH-02-PIN-LONG-PAD](059.md#group-18) · 1–1 of 1
+- [RES-07859](059.md#group-19) · 1–1 of 1
+- [reset](059.md#group-20) · 1–3 of 3
+- [Reset](059.md#group-21) · 1–63 of 63
+- [RESET](059.md#group-22) · 1–46 of 46
+- [Reset Switch](059.md#group-23) · 1–1 of 1
+- [RESET_SUPERVISORAPX80X_SA](059.md#group-24) · 1–6 of 6
+- [RESONATOR-16MHZ](059.md#group-25) · 1–1 of 1
+- [Resonator_12MHz_ABM8G](059.md#group-26) · 1–1 of 1
+- [RESONATORSMD](059.md#group-27) · 1–5 of 5
+- [RF_In](059.md#group-28) · 1–1 of 1
+- [RF_Out](059.md#group-29) · 1–1 of 1
+- [RFB-0505S](059.md#group-30) · 1–1 of 1
+- [RFD77101](059.md#group-31) · 1–2 of 2
+- [RFD77402](059.md#group-32) · 1–1 of 1
+- [RFID](059.md#group-33) · 1–1 of 1
+- [RFM22](059.md#group-34) · 1–2 of 2
+- [RFM69/9x](059.md#group-35) · 1–2 of 2
+- [RFM69HCW](059.md#group-36) · 1–3 of 3
+- [RFM95W](059.md#group-37) · 1–2 of 2
+- [RFM9x](059.md#group-38) · 1–1 of 1
+- [RFM9XRFM95](059.md#group-39) · 1–1 of 1
+- [RFM9XW](059.md#group-40) · 1–2 of 2
+- [RFP30N6LE](059.md#group-41) · 1–1 of 1
+- [RG LED](059.md#group-42) · 1–1 of 1
+- [RGB](059.md#group-43) · 1–3 of 3
+- [RGB LED](059.md#group-44) · 1–1 of 1
+- [RGB PLCC](059.md#group-45) · 1–1 of 1
+- [RGBLED5050](059.md#group-46) · 1–1 of 1
+- [RGBLED_CA](059.md#group-47) · 1–1 of 1
+- [RGBLED_CA_2121](059.md#group-48) · 1–2 of 2
+- [RGBMATRIX_THMSMT](059.md#group-49) · 1–1 of 1
+- [RIGHT_ANGLE_SLIDE_SWITCH_SMD](059.md#group-50) · 1–1 of 1
+- [RING_END_CONN_X3](059.md#group-51) · 1–1 of 1
+- [RJ11](059.md#group-52) · 1–3 of 3
+- [RJ11 - RAIN](059.md#group-53) · 1–1 of 1
+- [RJ11 - WIND](059.md#group-54) · 1–1 of 1
+- [RJ11-6PTH](059.md#group-55) · 1–1 of 1
+- [RJ11-RAIN](059.md#group-56) · 1–1 of 1
+- [RJ11-WIND](059.md#group-57) · 1–1 of 1
+- [RJ45](059.md#group-58) · 1–5 of 5
+- [RJ45-6L-B](059.md#group-59) · 1–1 of 1
+- [RJ45-8PTH](059.md#group-60) · 1–2 of 2
+- [RJ45_V_UNSH](059.md#group-61) · 1–3 of 3
+- [RK09K1130D62](059.md#group-62) · 1–1 of 1
+- [RKB](059.md#group-63) · 1–4 of 4
+- [RM2](059.md#group-64) · 1–3 of 3
+- [RMCM01](059.md#group-65) · 1–1 of 1
+- [RN-131G](059.md#group-66) · 1–1 of 1
+- [Rotary Encoder](059.md#group-67) · 1–1 of 1
+- [ROTARY_ENCODER](059.md#group-68) · 1–1 of 1
+- [RP-SMA](059.md#group-69) · 1–3 of 3
+- [RP2040-ZERO](059.md#group-70) · 1–1 of 1
+- [RP2040-Zero](059.md#group-71) · 1–1 of 1
+- [RP2350-Tiny](059.md#group-72) · 1–1 of 1
+- [RP2350A](059.md#group-73) · 1–1 of 1
+- [RP2350B](059.md#group-74) · 1–4 of 4
+- [RPI](059.md#group-75) · 1–1 of 1
+- [RPI-1031](059.md#group-76) · 1–1 of 1
+- [RPI-Connector](059.md#group-77) · 1–1 of 1
+- [RPI_PICO_W_XRP](059.md#group-78) · 1–1 of 1
+- [RS232](059.md#group-79) · 1–1 of 1
+- [RS485](059.md#group-80) · 1–1 of 1
+- [RS485SOIC](059.md#group-81) · 1–1 of 1
+- [RS9110-N-11-22](059.md#group-82) · 1–1 of 1
+- [RST](059.md#group-83) · 1–2 of 2
+- [RT9080-1.8V](059.md#group-84) · 1–1 of 1
+- [RT9080-33GJ5](059.md#group-85) · 1–4 of 4
+- [RT9080/AP2112-3.3](059.md#group-86) · 1–3 of 3
+- [RT9080/AP2112K-3.3](059.md#group-87) · 1–1 of 1
+- [RT9193](059.md#group-88) · 1–5 of 5
+- [RT9193-33](059.md#group-89) · 1–1 of 1
+- [RT9193-33GB](059.md#group-90) · 1–2 of 2
+- [RT_NTC_10k_0603](059.md#group-91) · 1–1 of 1
+- [RTC_PCF8523/TK](059.md#group-92) · 1–1 of 1
+- [RUN-N.C.](059.md#group-93) · 1–1 of 1
+- [RUN/PROGRAM](059.md#group-94) · 1–1 of 1
+- [RV-1805](059.md#group-95) · 1–1 of 1
+- [RV-3028](059.md#group-96) · 1–1 of 1
+- [RV-8803](059.md#group-97) · 1–1 of 1
+- [RX](059.md#group-98) · 1–1 of 1
+- [S-35710](059.md#group-99) · 1–1 of 1
+- [S1](059.md#group-100) · 1–1 of 1
+- [S25FL216K](059.md#group-101) · 1–1 of 1
+- [S3](059.md#group-102) · 1–1 of 1
+- [S3B-PH-SM4-TB (HC-PH-3AWT)](059.md#group-103) · 1–1 of 1
+- [S4B-PH-SM4-TB (HC-PH-4AWT)](059.md#group-104) · 1–1 of 1
+- [S5B-PH-SM4-TB](059.md#group-105) · 1–1 of 1
+- [S70KS128](059.md#group-106) · 1–1 of 1
+- [S8550](059.md#group-107) · 1–1 of 1
+- [SAMD11D14A-M](059.md#group-108) · 1–1 of 1
+- [SAMD21E](059.md#group-109) · 1–2 of 2
+- [SAMD51PXXA](059.md#group-110) · 1–1 of 1
+- [SARA-R410M-2B](059.md#group-111) · 1–1 of 1
+- [SARA-R510M8S](059.md#group-112) · 1–3 of 3
+- [SARA_PWR](059.md#group-113) · 1–2 of 2
+- [SC16IS750](059.md#group-114) · 1–1 of 1
+- [SC662K](059.md#group-115) · 1–1 of 1
+- [SCANTOOL](059.md#group-116) · 1–1 of 1
+- [SCD-41](059.md#group-117) · 1–1 of 1
+- [SCD-43](059.md#group-118) · 1–1 of 1
+- [SCD30](059.md#group-119) · 1–2 of 2
+- [SCD40/1](059.md#group-120) · 1–2 of 2
+- [SCD4X](059.md#group-121) · 1–1 of 1
+- [SCHOTTKY](059.md#group-122) · 1–13 of 13
+- [SCHOTTKY (1A)](059.md#group-123) · 1–1 of 1
+- [Screw](059.md#group-124) · 1–1 of 1
+- [SCREW](059.md#group-125) · 1–2 of 2
+- [Screw Pin](059.md#group-126) · 1–1 of 1
+- [Screw Terminal](059.md#group-127) · 1–3 of 3
+- [Screw Terminals](059.md#group-128) · 1–1 of 1
+- [Screw_Terminal_01x02](059.md#group-129) · 1–2 of 2
+- [Screw_Terminal_01x03](059.md#group-130) · 1–2 of 2
+- [SCREWTERMINAL-3.5MM-2](059.md#group-131) · 1–2 of 2
+- [SCREWTERMINAL-3.5MM-4](059.md#group-132) · 1–1 of 1
+- [SD_CARD_SOCKET](059.md#group-133) · 1–2 of 2
+- [SD_MMC_CARDSD_PCB](059.md#group-134) · 1–1 of 1
+- [SDA04H1SBD](059.md#group-135) · 1–1 of 1
+- [SDCARD_PCBCARRIERTDOCU](059.md#group-136) · 1–1 of 1
+- [SDER041H-2R2MS](059.md#group-137) · 1–2 of 2
+- [SDFRICTION](059.md#group-138) · 1–1 of 1
+- [SDMMC06132](059.md#group-139) · 1–4 of 4
+- [Select](059.md#group-140) · 1–1 of 1
+- [Serial](059.md#group-141) · 1–1 of 1
+- [Serial Interface](059.md#group-142) · 1–1 of 1
+- [SFA40](059.md#group-143) · 1–1 of 1
+- [SFH4641SHORT2](059.md#group-144) · 1–2 of 2
+- [SGM2036S-1.5XXDH4G/TR](059.md#group-145) · 1–1 of 1
+- [SGM2036S-2.8XXDH4G/TR](059.md#group-146) · 1–1 of 1
+- [SGP30](059.md#group-147) · 1–2 of 2
+- [SGP40](059.md#group-148) · 1–3 of 3
+- [SGP41](059.md#group-149) · 1–1 of 1
+- [SHOTTKY_MBRA140](059.md#group-150) · 1–1 of 1
+- [Shrouded 2x8](059.md#group-151) · 1–3 of 3
+- [SHT1XSMD](059.md#group-152) · 1–1 of 1
+- [SHT30](059.md#group-153) · 1–2 of 2
+- [SHT31-DIS](059.md#group-154) · 1–1 of 1
+- [SHT40](059.md#group-155) · 1–1 of 1
+- [SHT41](059.md#group-156) · 1–2 of 2
+- [SHT4X_](059.md#group-157) · 1–3 of 3
+- [SHTC3](059.md#group-158) · 1–4 of 4
+- [SI1145](059.md#group-159) · 1–2 of 2
+- [SI4703](059.md#group-160) · 1–2 of 2
+- [Si471x](059.md#group-161) · 1–1 of 1
+- [SI4721](059.md#group-162) · 1–1 of 1
+- [Si5351A-B-GT](059.md#group-163) · 1–1 of 1
+- [SI7021](059.md#group-164) · 1–3 of 3
+- [Si7021-A20](059.md#group-165) · 1–2 of 2
+- [SIC477ED-T1-GE3](059.md#group-166) · 1–1 of 1
+- [SIL2308](059.md#group-167) · 1–2 of 2
+- [SIL2308-TP](059.md#group-168) · 1–2 of 2
+- [SIM 6P](059.md#group-169) · 1–1 of 1
+- [SIM 8P](059.md#group-170) · 1–1 of 1
+- [SIM5320](059.md#group-171) · 1–1 of 1
+- [SIM800H/L](059.md#group-172) · 1–3 of 3
+- [SIM808](059.md#group-173) · 1–2 of 2
+- [SIM_LOCKAMPHENOL](059.md#group-174) · 1–5 of 5
+- [SIMHOLDER](059.md#group-175) · 1–2 of 2
+- [SJ_BUTTON](059.md#group-176) · 1–1 of 1
+- [SK34A](059.md#group-177) · 1–2 of 2
+- [SK6812-3535](059.md#group-178) · 1–1 of 1
+- [SK6822](059.md#group-179) · 1–2 of 2
+- [SLEEP-PTH](059.md#group-180) · 1–2 of 2
+- [SLIDE](059.md#group-181) · 1–1 of 1
+- [Slide Switch](059.md#group-182) · 1–2 of 2
+- [SLIDE_POT_35MM](059.md#group-183) · 1–1 of 1
+- [SLIDE_POT_75MM](059.md#group-184) · 1–1 of 1
+- [Slide_Vertical](059.md#group-185) · 1–1 of 1
+- [Slider1](059.md#group-186) · 1–1 of 1
+- [Slider2](059.md#group-187) · 1–1 of 1
+- [Slider3](059.md#group-188) · 1–1 of 1
+- [SLIDER_POT](059.md#group-189) · 1–2 of 2
+- [SM04B-SRSS-TB (HC-1.0-4PWT)](059.md#group-190) · 1–1 of 1
+- [SM06B-GHS-TB](059.md#group-191) · 1–2 of 2
+- [SMA](059.md#group-192) · 1–6 of 6
+- [SMA-B500](059.md#group-193) · 1–1 of 1
+- [SMBJP6KE-DNP](059.md#group-194) · 1–1 of 1
+- [SMD](060.md#group-1) · 1–9 of 9
+- [SMD-14](060.md#group-2) · 1–1 of 1
+- [SMD-16SOIC](060.md#group-3) · 1–1 of 1
+- [SMD_4.6x2.8mm_h2.5mm](060.md#group-4) · 1–5 of 5
+- [SMD_5.2MM](060.md#group-5) · 1–2 of 2
+- [SMD_5.2x5.2mm_h2.5mm](060.md#group-6) · 1–4 of 4
+- [SMT_2DIP](060.md#group-7) · 1–1 of 1
+- [SMTU1225LF](060.md#group-8) · 1–1 of 1
+- [SN74AUP1T04](060.md#group-9) · 1–1 of 1
+- [SN74HC590A](060.md#group-10) · 1–1 of 1
+- [SN74LVC1G139](060.md#group-11) · 1–1 of 1
+- [SN74LVC1G32DCKR](060.md#group-12) · 1–1 of 1
+- [SO-8](060.md#group-13) · 1–1 of 1
+- [SOCKET](060.md#group-14) · 1–1 of 1
+- [SOFT_SWITCH](060.md#group-15) · 1–1 of 1
+- [SOIC_20](060.md#group-16) · 1–1 of 1
+- [Solid State Relay - 40A](060.md#group-17) · 1–1 of 1
+- [SOT223](060.md#group-18) · 1–1 of 1
+- [SOT23](060.md#group-19) · 1–1 of 1
+- [SOT363_PHILIPS](060.md#group-20) · 1–2 of 2
+- [SOT89](060.md#group-21) · 1–1 of 1
+- [SP-CSS-0575A-SMT](060.md#group-22) · 1–1 of 1
+- [SP6214 1.8V](060.md#group-23) · 1–1 of 1
+- [SPA06-003](060.md#group-24) · 1–1 of 1
+- [SPARK_PHOTONTEMPLATE_WIDE](060.md#group-25) · 1–4 of 4
+- [SPARKFUN-POWERIC_PAM2401](060.md#group-26) · 1–1 of 1
+- [SPDT](060.md#group-27) · 1–4 of 4
+- [SPDT_Slide_SMD_6.7x2.6mm](060.md#group-28) · 1–2 of 2
+- [SPDT_VERT](060.md#group-29) · 1–1 of 1
+- [SPEAKER/PS12](060.md#group-30) · 1–2 of 2
+- [SPEAKER_7.5MM](060.md#group-31) · 1–2 of 2
+- [SPEAKER_BUZZER5MM](060.md#group-32) · 1–1 of 1
+- [SPEAKERPCB_MOUNT](060.md#group-33) · 1–1 of 1
+- [SPEAKJETSMD_WIDE](060.md#group-34) · 1–1 of 1
+- [SPH0641LM4H](060.md#group-35) · 1–3 of 3
+- [SPH0641LM4H-1](060.md#group-36) · 1–8 of 8
+- [SPH8878LR5H-1](060.md#group-37) · 1–1 of 1
+- [SPI](060.md#group-38) · 1–1 of 1
+- [SPI FLASH](060.md#group-39) · 1–1 of 1
+- [SPI Flash](060.md#group-40) · 1–2 of 2
+- [SPI-FLASH](060.md#group-41) · 1–1 of 1
+- [SPI0](060.md#group-42) · 1–2 of 2
+- [SPI1/GPIO](060.md#group-43) · 1–2 of 2
+- [SPI_FLASH-X25XXSMD1](060.md#group-44) · 1–1 of 1
+- [SPKLEFT](060.md#group-45) · 1–1 of 1
+- [SPKRIGHT](060.md#group-46) · 1–1 of 1
+- [SPOT-CONNECT](060.md#group-47) · 1–1 of 1
+- [SPST-MOM](060.md#group-48) · 1–1 of 1
+- [SPST_RA](060.md#group-49) · 1–2 of 2
+- [SPST_TACT-EVQQ2](060.md#group-50) · 1–5 of 5
+- [SPST_TACT-KMR2](060.md#group-51) · 1–1 of 1
+- [SPW2430](060.md#group-52) · 1–1 of 1
+- [SPW2430HR5H-B](060.md#group-53) · 1–1 of 1
+- [SPX29302](060.md#group-54) · 1–1 of 1
+- [SPX3819](060.md#group-55) · 1–2 of 2
+- [SPX3819M5-L-1-2/TR](060.md#group-56) · 1–1 of 1
+- [SPX3819M5-L-1-8/TR](060.md#group-57) · 1–1 of 1
+- [SPX3819M5-L-3-3/TR](060.md#group-58) · 1–2 of 2
+- [SPX3819M5-L-5-0](060.md#group-59) · 1–1 of 1
+- [SPX3819M5_3_3](060.md#group-60) · 1–1 of 1
+- [SQS401EN-T1_BE3](060.md#group-61) · 1–1 of 1
+- [SS12D07VG5](060.md#group-62) · 1–1 of 1
+- [SSD1306_I2C](060.md#group-63) · 1–2 of 2
+- [SSM3J332R](060.md#group-64) · 1–1 of 1
+- [SSOP16](060.md#group-65) · 1–1 of 1
+- [SSOP20](060.md#group-66) · 1–1 of 1
+- [SSOP28](060.md#group-67) · 1–1 of 1
+- [SSOP8](060.md#group-68) · 1–1 of 1
+- [ST-BTB-058060-A](060.md#group-69) · 1–1 of 1
+- [ST-BTB-058060-B](060.md#group-70) · 1–2 of 2
+- [ST-TF-003J](060.md#group-71) · 1–1 of 1
+- [ST-USB-Y3120](060.md#group-72) · 1–1 of 1
+- [ST25DV64KC](060.md#group-73) · 1–1 of 1
+- [ST25DVXX_TSSOP](060.md#group-74) · 1–1 of 1
+- [STAND-OFF](060.md#group-75) · 1–1 of 1
+- [STAND-OFF-REFLOW-M2.0_6.0MM_TALL](060.md#group-76) · 1–1 of 1
+- [STAND-OFF-REFLOW-M2.5_1.5MM_TALL](060.md#group-77) · 1–1 of 1
+- [STAND-OFF-REFLOW-M2.5_2.5MM_TALL](060.md#group-78) · 1–5 of 5
+- [STAND-OFF-REFLOW2.5MM_TALL](060.md#group-79) · 1–8 of 8
+- [Start Base](060.md#group-80) · 1–1 of 1
+- [STC31](060.md#group-81) · 1–2 of 2
+- [STCC-4](060.md#group-82) · 1–1 of 1
+- [STCC4](060.md#group-83) · 1–1 of 1
+- [STEMMA_I2C_QTRA](060.md#group-84) · 1–21 of 21
+- [STEMMA_I2C_QTSKINNY](060.md#group-85) · 1–11 of 11
+- [STEMMA_I2C_RASMT](060.md#group-86) · 1–5 of 5
+- [STEREOJACK](060.md#group-87) · 1–1 of 1
+- [STG3856QTR](060.md#group-88) · 1–2 of 2
+- [STHS34PF80TR](060.md#group-89) · 1–1 of 1
+- [STLQ015](060.md#group-90) · 1–1 of 1
+- [STLQ015-3.3V](060.md#group-91) · 1–3 of 3
+- [STM32F030F4Px](060.md#group-92) · 1–1 of 1
+- [STM32F405R](060.md#group-93) · 1–1 of 1
+- [STM32F405RG](060.md#group-94) · 1–1 of 1
+- [STM32F405RGT6](060.md#group-95) · 1–2 of 2
+- [STM32WB5MMG](060.md#group-96) · 1–1 of 1
+- [STM8L051](060.md#group-97) · 1–1 of 1
+- [STMPE610](060.md#group-98) · 1–6 of 6
+- [STMPE811](060.md#group-99) · 1–2 of 2
+- [Stop](060.md#group-100) · 1–1 of 1
+- [STOP-N.C.](060.md#group-101) · 1–1 of 1
+- [STSPIN220](060.md#group-102) · 1–2 of 2
+- [STTS22H](060.md#group-103) · 1–2 of 2
+- [STUSB4500](060.md#group-104) · 1–1 of 1
+- [STUSB4500_QFN](060.md#group-105) · 1–1 of 1
+- [SW-2UM-CUS22B](060.md#group-106) · 1–1 of 1
+- [SW-2UMGF1260159](060.md#group-107) · 1–1 of 1
+- [SW-TACTILE-PTS840P](060.md#group-108) · 1–2 of 2
+- [SW1/RESET](060.md#group-109) · 1–1 of 1
+- [SW2/BOOT](060.md#group-110) · 1–1 of 1
+- [SW_DIP-2_SMD](060.md#group-111) · 1–1 of 1
+- [SW_DIP_x03](060.md#group-112) · 1–1 of 1
+- [SW_GP8](060.md#group-113) · 1–2 of 2
+- [SW_GP9](060.md#group-114) · 1–2 of 2
+- [SW_Push](060.md#group-115) · 1–9 of 9
+- [SW_RA](060.md#group-116) · 1–2 of 2
+- [SW_RST](060.md#group-117) · 1–1 of 1
+- [SW_SMDS](060.md#group-118) · 1–2 of 2
+- [SW_SPDT](060.md#group-119) · 1–5 of 5
+- [SW_SPST](060.md#group-120) · 1–1 of 1
+- [SWARM_M138_TRANSCEIVER_MAIN](060.md#group-121) · 1–1 of 1
+- [SWCLK](060.md#group-122) · 1–1 of 1
+- [SWD](060.md#group-123) · 1–4 of 4
+- [SWD (DNP)](060.md#group-124) · 1–1 of 1
+- [SWD-1X5-SMDNC](060.md#group-125) · 1–1 of 1
+- [SWD-2X5-SMD](060.md#group-126) · 1–1 of 1
+- [SWDIO](060.md#group-127) · 1–1 of 1
+- [Switch](060.md#group-128) · 1–1 of 1
+- [SWITCH-3PDT](060.md#group-129) · 1–1 of 1
+- [SWITCH-DPDTGPI](060.md#group-130) · 1–1 of 1
+- [SWITCH-MOMENTARY-212MM](060.md#group-131) · 1–2 of 2
+- [SWITCH-MOMENTARY-2PTH](060.md#group-132) · 1–2 of 2
+- [SWITCH-MOMENTARY-2PTH_REED2](060.md#group-133) · 1–1 of 1
+- [SWITCH-MOMENTARY-2SMD](060.md#group-134) · 1–9 of 9
+- [SWITCH-MOMENTARY-2SMD-2](060.md#group-135) · 1–1 of 1
+- [SWITCH-MOMENTARY-2SMD-4](060.md#group-136) · 1–1 of 1
+- [SWITCH-MOMENTARY-2SMD-REDUNDANT](060.md#group-137) · 1–2 of 2
+- [SWITCH-MOMENTARY-LEDEZ](060.md#group-138) · 1–1 of 1
+- [SWITCH-PTS840P](060.md#group-139) · 1–1 of 1
+- [SWITCH-SMD](060.md#group-140) · 1–1 of 1
+- [SWITCH-SPST-SMD-A](060.md#group-141) · 1–1 of 1
+- [SWITCH_ROTARY_1X10KIT](060.md#group-142) · 1–1 of 1
+- [SWITCH_SP3T_SMD_MSK13C01](060.md#group-143) · 1–1 of 1
+- [SWITCH_SPDT](060.md#group-144) · 1–2 of 2
+- [SWITCH_SPST_NOMNT_3X6](060.md#group-145) · 1–1 of 1
+- [SWITCH_TOGGLE](060.md#group-146) · 1–1 of 1
+- [SX1509](060.md#group-147) · 1–1 of 1
+- [System](060.md#group-148) · 1–1 of 1
+- [SZSMF4L12AT3G](060.md#group-149) · 1–1 of 1
+- [T5400](060.md#group-150) · 1–1 of 1
+- [TAC_SWITCHSMD](060.md#group-151) · 1–2 of 2
+- [tact](060.md#group-152) · 1–2 of 2
+- [TACT](060.md#group-153) · 1–1 of 1
+- [Tact RA](060.md#group-154) · 1–1 of 1
+- [TACT_RA](060.md#group-155) · 1–1 of 1
+- [TACTILE_SWITCH_SMD](060.md#group-156) · 1–1 of 1
+- [TACTILE_SWITCH_SMD_4_6X2_8MM](060.md#group-157) · 1–1 of 1
+- [TACTILE_SWITCH_SMD_5.2MM](060.md#group-158) · 1–1 of 1
+- [TactSwitch](060.md#group-159) · 1–1 of 1
+- [Tag-Connect_TC2050-IDC-NL_2x5_P1.27mm](060.md#group-160) · 1–1 of 1
+- [Tall Switch](060.md#group-161) · 1–2 of 2
+- [TB6612 SSOP](060.md#group-162) · 1–1 of 1
+- [TBD](060.md#group-163) · 1–8 of 8
+- [tbd](060.md#group-164) · 1–1 of 1
+- [TC2030](060.md#group-165) · 1–1 of 1
+- [tc33x-2-103e](060.md#group-166) · 1–4 of 4
+- [TC33X-2-103E](060.md#group-167) · 1–15 of 15
+- [TC33X-2-104E (100K)](060.md#group-168) · 1–1 of 1
+- [TC33X-2-105E](060.md#group-169) · 1–1 of 1
+- [TC78H670FTG](060.md#group-170) · 1–1 of 1
+- [TC7USB40MU](060.md#group-171) · 1–1 of 1
+- [TCA4307](060.md#group-172) · 1–1 of 1
+- [TCA8418](060.md#group-173) · 1–1 of 1
+- [TCA9406DCU](060.md#group-174) · 1–1 of 1
+- [TCA9534](060.md#group-175) · 1–1 of 1
+- [TCAN1051HGV](060.md#group-176) · 1–1 of 1
+- [TCR2EF33](060.md#group-177) · 1–1 of 1
+- [TCRT1000_VERT](060.md#group-178) · 1–1 of 1
+- [TCS34303](060.md#group-179) · 1–1 of 1
+- [TCS3448](060.md#group-180) · 1–1 of 1
+- [TCS34725](060.md#group-181) · 1–3 of 3
+- [TCT40-16R](060.md#group-182) · 1–1 of 1
+- [TCT40-16T](060.md#group-183) · 1–1 of 1
+- [TD-1100AP-A4N-D1R](060.md#group-184) · 1–1 of 1
+- [TEENSY](060.md#group-185) · 1–1 of 1
+- [TEENSY-3.1NOSILK](060.md#group-186) · 1–1 of 1
+- [TEENSY-3.1SILK](060.md#group-187) · 1–1 of 1
+- [TEENSY-PLACEHOLDER](060.md#group-188) · 1–1 of 1
+- [TEENSY_3.1_ALL_PINS](060.md#group-189) · 1–2 of 2
+- [TEENSY_EXTENDED](060.md#group-190) · 1–1 of 1
+- [TEMT6000](060.md#group-191) · 1–4 of 4
+- [TERM5](060.md#group-192) · 1–1 of 1
+- [TERMBLK](060.md#group-193) · 1–2 of 2
+- [TERMBLOCK_1X2-3.5MM](060.md#group-194) · 1–1 of 1
+- [Test Point](060.md#group-195) · 1–1 of 1
+- [TESTER_PROGCABLE_FLIP](060.md#group-196) · 1–1 of 1
+- [TF-001B](060.md#group-197) · 1–1 of 1
+- [TFP401](060.md#group-198) · 1–3 of 3
+- [TFP401A-PAD](060.md#group-199) · 1–1 of 1
+- [TFTLCD-40PIN-TTL-KD070](060.md#group-200) · 1–1 of 1
+- [TFTLCD-KD50G21-40NT-A1](060.md#group-201) · 1–1 of 1
+- [TGT_RST](060.md#group-202) · 1–1 of 1
+- [THAT1206](060.md#group-203) · 1–1 of 1
+- [THAT1646](060.md#group-204) · 1–1 of 1
+- [THERM](060.md#group-205) · 1–3 of 3
+- [THING_PLUS](060.md#group-206) · 1–4 of 4
+- [THING_PLUS_LOGICAL](060.md#group-207) · 1–7 of 7
+- [ThingPlus](060.md#group-208) · 1–2 of 2
+- [TILT_SENSORV5](060.md#group-209) · 1–1 of 1
+- [TINY85-20-DIP](060.md#group-210) · 1–1 of 1
+- [Tiny85-20-SMT](060.md#group-211) · 1–1 of 1
+- [TINY85S](060.md#group-212) · 1–1 of 1
+- [Titan X1 GPS](060.md#group-213) · 1–1 of 1
+- [TJA1027](060.md#group-214) · 1–1 of 1
+- [TJA1051T/3](060.md#group-215) · 1–3 of 3
+- [TL1260BQRBLK](060.md#group-216) · 1–1 of 1
+- [TL3330AF260QG](060.md#group-217) · 1–3 of 3
+- [TL431](060.md#group-218) · 1–1 of 1
+- [TL9210](060.md#group-219) · 1–1 of 1
+- [TLC555](060.md#group-220) · 1–1 of 1
+- [TLC5940-RHB](060.md#group-221) · 1–2 of 2
+- [TLC5947-DAP](060.md#group-222) · 1–1 of 1
+- [TLC59711](060.md#group-223) · 1–1 of 1
+- [TLV320DAC3100](060.md#group-224) · 1–2 of 2
+- [TLV493D](060.md#group-225) · 1–2 of 2
+- [TLV62569DBV](060.md#group-226) · 1–1 of 1
+- [TLV74315](060.md#group-227) · 1–3 of 3
+- [TLV74328](060.md#group-228) · 1–3 of 3
+- [TLVH431](060.md#group-229) · 1–1 of 1
+- [TMAG5273](060.md#group-230) · 1–1 of 1
+- [TMAG5273A1](060.md#group-231) · 1–1 of 1
+- [TMAG5273A2](060.md#group-232) · 1–1 of 1
+- [TMC2209_QFN](060.md#group-233) · 1–1 of 1
+- [TMC6300](060.md#group-234) · 1–2 of 2
+- [TMF8801](060.md#group-235) · 1–1 of 1
+- [TMF8806](060.md#group-236) · 1–1 of 1
+- [TMF882X_TMF8820](060.md#group-237) · 1–2 of 2
+- [TMF882X_TMF8821](060.md#group-238) · 1–2 of 2
+- [TMP006](060.md#group-239) · 1–1 of 1
+- [TMP006AIYZFR](060.md#group-240) · 1–1 of 1
+- [TMP1021:1](060.md#group-241) · 1–1 of 1
+- [TMP117](060.md#group-242) · 1–1 of 1
+- [TMP117_WSON](060.md#group-243) · 1–1 of 1
+- [TMP119](060.md#group-244) · 1–1 of 1
+- [TMP235_DCKR](060.md#group-245) · 1–1 of 1
+- [TMP36](060.md#group-246) · 1–1 of 1
+- [TMR](060.md#group-247) · 1–1 of 1
+- [TPA2005D1](060.md#group-248) · 1–1 of 1
+- [TPA2005D1DRB](060.md#group-249) · 1–1 of 1
+- [TPA2012](060.md#group-250) · 1–1 of 1
+- [TPA2016D2](060.md#group-251) · 1–1 of 1
+- [TPA2016D2QFN](061.md#group-1) · 1–1 of 1
+- [TPA2016D2RTJ](061.md#group-2) · 1–1 of 1
+- [TPA6111](061.md#group-3) · 1–2 of 2
+- [TPA6111A2DR](061.md#group-4) · 1–1 of 1
+- [TPA6138A2](061.md#group-5) · 1–1 of 1
+- [TPD4E02B04DQA](061.md#group-6) · 1–1 of 1
+- [TPD4E05U06QDQARQ1](061.md#group-7) · 1–1 of 1
+- [TPIC6C596](061.md#group-8) · 1–1 of 1
+- [TPL5110](061.md#group-9) · 1–2 of 2
+- [TPL5111DDC](061.md#group-10) · 1–1 of 1
+- [TPS2372-3RGWR](061.md#group-11) · 1–1 of 1
+- [TPS259573](061.md#group-12) · 1–4 of 4
+- [TPS54202](061.md#group-13) · 1–1 of 1
+- [TPS563201](061.md#group-14) · 1–1 of 1
+- [TPS61030RSAR](061.md#group-15) · 1–2 of 2
+- [TPS61040](061.md#group-16) · 1–2 of 2
+- [TPS61090RSAR](061.md#group-17) · 1–3 of 3
+- [TPS61200](061.md#group-18) · 1–4 of 4
+- [TPS62133RGTT](061.md#group-19) · 1–1 of 1
+- [TPS6282X](061.md#group-20) · 1–1 of 1
+- [TPS63060](061.md#group-21) · 1–1 of 1
+- [TPS63070](061.md#group-22) · 1–2 of 2
+- [TPS65131](061.md#group-23) · 1–1 of 1
+- [TPS65987DDHRSHR](061.md#group-24) · 1–1 of 1
+- [TPS82130](061.md#group-25) · 1–1 of 1
+- [Trace Antenna](061.md#group-26) · 1–1 of 1
+- [Train](061.md#group-27) · 1–3 of 3
+- [TRANSFORMERAUDIO](061.md#group-28) · 1–1 of 1
+- [TRANSISTOR_NPN_2PTH](061.md#group-29) · 1–1 of 1
+- [TRANSISTOR_PNPSMD](061.md#group-30) · 1–3 of 3
+- [TRICOLOR-5050](061.md#group-31) · 1–1 of 1
+- [TRIG+](061.md#group-32) · 1–1 of 1
+- [TRIG-](061.md#group-33) · 1–1 of 1
+- [TRIG1](061.md#group-34) · 1–2 of 2
+- [TRIG2](061.md#group-35) · 1–2 of 2
+- [TRIMPOT-2](061.md#group-36) · 1–1 of 1
+- [TRIMPOT-PTH-KNOB](061.md#group-37) · 1–2 of 2
+- [TRIMPOTSMD](061.md#group-38) · 1–3 of 3
+- [TRIMPOTSMD - 10K](061.md#group-39) · 1–1 of 1
+- [TRRS_2SWITCH_PJ332A](061.md#group-40) · 1–6 of 6
+- [TRS_INPUT](061.md#group-41) · 1–1 of 1
+- [TS](061.md#group-42) · 1–1 of 1
+- [TS-1187A-B-A-B](061.md#group-43) · 1–1 of 1
+- [TS1117-3.3V](061.md#group-44) · 1–1 of 1
+- [TS12864A](061.md#group-45) · 1–1 of 1
+- [TS2012](061.md#group-46) · 1–3 of 3
+- [TS3USB221A](061.md#group-47) · 1–2 of 2
+- [TS3USB30RSWR](061.md#group-48) · 1–1 of 1
+- [TS5204-3V3](061.md#group-49) · 1–2 of 2
+- [TS53YL502MR10](061.md#group-50) · 1–1 of 1
+- [TS922](061.md#group-51) · 1–1 of 1
+- [TSAL6100](061.md#group-52) · 1–1 of 1
+- [TSAL6200](061.md#group-53) · 1–1 of 1
+- [TSC2046PW](061.md#group-54) · 1–1 of 1
+- [TSH82](061.md#group-55) · 1–1 of 1
+- [TSL2561](061.md#group-56) · 1–3 of 3
+- [TSL2561FN](061.md#group-57) · 1–1 of 1
+- [TSL2585](061.md#group-58) · 1–1 of 1
+- [TSL2591](061.md#group-59) · 1–2 of 2
+- [TSMP9600TT](061.md#group-60) · 1–1 of 1
+- [TSOP57238TT1](061.md#group-61) · 1–1 of 1
+- [TSOP75XYY](061.md#group-62) · 1–1 of 1
+- [TSSOP-8](061.md#group-63) · 1–1 of 1
+- [TSSP57038](061.md#group-64) · 1–1 of 1
+- [TSSP77038TR](061.md#group-65) · 1–1 of 1
+- [TSV524](061.md#group-66) · 1–1 of 1
+- [TVS](061.md#group-67) · 1–2 of 2
+- [TVS Diode](061.md#group-68) · 1–1 of 1
+- [TVS2200DRVR](061.md#group-69) · 1–1 of 1
+- [TVS_DIODE](061.md#group-70) · 1–1 of 1
+- [TX](061.md#group-71) · 1–1 of 1
+- [TXB0108](061.md#group-72) · 1–6 of 6
+- [TXB0108DQSR](061.md#group-73) · 1–2 of 2
+- [TXB0108PWR](061.md#group-74) · 1–1 of 1
+- [TXS0108](061.md#group-75) · 1–1 of 1
+- [TYPE C](061.md#group-76) · 1–1 of 1
+- [u-blox USB](061.md#group-77) · 1–1 of 1
+- [U-BLOX_MEO-M8U](061.md#group-78) · 1–1 of 1
+- [U-BLOX_NEO-D9S-00B](061.md#group-79) · 1–4 of 4
+- [U-BLOX_NEO-M9N](061.md#group-80) · 1–4 of 4
+- [U-BLOX_NINA_B306](061.md#group-81) · 1–1 of 1
+- [U-BLOX_SAM_M10Q-00B_100_PASTE](061.md#group-82) · 1–1 of 1
+- [U-BLOX_ZED-F9P](061.md#group-83) · 1–9 of 9
+- [U-BLOX_ZED-F9R](061.md#group-84) · 1–3 of 3
+- [U-BLOX_ZED_F9K](061.md#group-85) · 1–1 of 1
+- [U-BLOX_ZED_F9R](061.md#group-86) · 1–1 of 1
+- [U-BLOX_ZED_F9T](061.md#group-87) · 1–1 of 1
+- [u-blox_ZOE_M8Q-0-10](061.md#group-88) · 1–1 of 1
+- [U-BLOX_ZOE_M8Q-0-10](061.md#group-89) · 1–1 of 1
+- [UART0](061.md#group-90) · 1–2 of 2
+- [UBLOX_NORA_W306](061.md#group-91) · 1–1 of 1
+- [UBLOX_SAM_M8Q-0-10](061.md#group-92) · 1–1 of 1
+- [UBW32_MX460_v262:1X02](061.md#group-93) · 1–1 of 1
+- [UBW32_MX460_v262:1X05](061.md#group-94) · 1–1 of 1
+- [UBW32_MX460_v262:1X08](061.md#group-95) · 1–1 of 1
+- [UBW32_MX460_v262:SMA-DIODE](061.md#group-96) · 1–1 of 1
+- [UBW32_MX460_v262:TACTILE_SWITCH_SMD](061.md#group-97) · 1–1 of 1
+- [UDA1334ATS](061.md#group-98) · 1–2 of 2
+- [UDD32C03L01](061.md#group-99) · 1–1 of 1
+- [uFL](061.md#group-100) · 1–10 of 10
+- [uFL/SMA](061.md#group-101) · 1–3 of 3
+- [UG-2828GDEDF11](061.md#group-102) · 1–2 of 2
+- [UG-2832HSWEG02_WRAPUNDER](061.md#group-103) · 1–1 of 1
+- [UG-2832HSWEG04](061.md#group-104) · 1–1 of 1
+- [UG-2856KLBAG01_4WSPI](061.md#group-105) · 1–1 of 1
+- [UG-2864HSWEG01](061.md#group-106) · 1–6 of 6
+- [UG-9664HDDAG01](061.md#group-107) · 1–1 of 1
+- [UHS_INVERTER_SCHMITT_TRIGGER_MPAK2](061.md#group-108) · 1–1 of 1
+- [UHS_INVERTER_SCHMITT_TRIGGERSIP6](061.md#group-109) · 1–3 of 3
+- [ULN2003AD](061.md#group-110) · 1–4 of 4
+- [uln2803](061.md#group-111) · 1–1 of 1
+- [UNO](061.md#group-112) · 1–2 of 2
+- [UNO_ISP](061.md#group-113) · 1–1 of 1
+- [UNO_R3_SHIELD](061.md#group-114) · 1–1 of 1
+- [Unresolved](061.md#group-115) · 1–36 of 36
+- [URB2405YMD](061.md#group-116) · 1–1 of 1
+- [USB](061.md#group-117) · 1–7 of 7
+- [USB A](061.md#group-118) · 1–6 of 6
+- [USB A Host](061.md#group-119) · 1–1 of 1
+- [USB C](061.md#group-120) · 1–18 of 18
+- [USB Female C](061.md#group-121) · 1–1 of 1
+- [USB Female Type C Connector](061.md#group-122) · 1–20 of 20
+- [USB Micro B](061.md#group-123) · 1–1 of 1
+- [USB Micro B Plug](061.md#group-124) · 1–1 of 1
+- [USB Plug](061.md#group-125) · 1–1 of 1
+- [USB Type A](061.md#group-126) · 1–1 of 1
+- [USB Type C](061.md#group-127) · 1–9 of 9
+- [USB TYPE C](061.md#group-128) · 1–8 of 8
+- [USB Type C Plug](061.md#group-129) · 1–2 of 2
+- [USB+SHIELDUSB-A-S-NOSILK-FEMALE](061.md#group-130) · 1–1 of 1
+- [USB-A](061.md#group-131) · 1–2 of 2
+- [USB-A-H](061.md#group-132) · 1–2 of 2
+- [USB-A-S](061.md#group-133) · 1–2 of 2
+- [USB-AB-MICRO-SMD_V03](061.md#group-134) · 1–1 of 1
+- [USB-AB-MICROB-2](061.md#group-135) · 1–1 of 1
+- [USB-B](061.md#group-136) · 1–3 of 3
+- [USB-C](061.md#group-137) · 1–13 of 13
+- [USB-C Connector](061.md#group-138) · 1–1 of 1
+- [USB-C-16P-2LAYER-PADS](061.md#group-139) · 1–2 of 2
+- [USB-C-16P_4LAYER-PADS](061.md#group-140) · 1–1 of 1
+- [USB-C-S](061.md#group-141) · 1–1 of 1
+- [USB-C_GCT_USB4105-GF-A](061.md#group-142) · 1–2 of 2
+- [USB-C_Prog](061.md#group-143) · 1–1 of 1
+- [USB-MICROB](061.md#group-144) · 1–4 of 4
+- [USB-MICROB&quot;](061.md#group-145) · 1–2 of 2
+- [USB-MICROB-2](061.md#group-146) · 1–2 of 2
+- [USB-MINIB](061.md#group-147) · 1–2 of 2
+- [USB-MINIB-5PIN](061.md#group-148) · 1–3 of 3
+- [USB-MINIB_LARGER](061.md#group-149) · 1–1 of 1
+- [USB-SMD-NS](061.md#group-150) · 1–2 of 2
+- [USB224X_2241_V04](061.md#group-151) · 1–1 of 1
+- [USB251XB](061.md#group-152) · 1–2 of 2
+- [USB251XB_USB2514B](061.md#group-153) · 1–1 of 1
+- [USB4110GFA](061.md#group-154) · 1–1 of 1
+- [USB_A](061.md#group-155) · 1–2 of 2
+- [USB_A-UGO4DD](061.md#group-156) · 1–2 of 2
+- [USB_A_SMT_FEMALE](061.md#group-157) · 1–2 of 2
+- [USB_A_SMT_MALE](061.md#group-158) · 1–1 of 1
+- [USB_A_Stacked](061.md#group-159) · 1–1 of 1
+- [USB_B_Micro](061.md#group-160) · 1–1 of 1
+- [USB_B_PTH](061.md#group-161) · 1–1 of 1
+- [USB_MICRO-B](061.md#group-162) · 1–1 of 1
+- [USB_MICROB](061.md#group-163) · 1–3 of 3
+- [USB_MICROB_PLUG](061.md#group-164) · 1–1 of 1
+- [USB_MICROB_PLUGCONN-11752](061.md#group-165) · 1–4 of 4
+- [USB_OTG](061.md#group-166) · 1–3 of 3
+- [USB_TYPEA](061.md#group-167) · 1–1 of 1
+- [USBA-SMD-MALE](061.md#group-168) · 1–1 of 1
+- [USBA_FEMALE](061.md#group-169) · 1–5 of 5
+- [USBC](061.md#group-170) · 1–3 of 3
+- [USBPCB](061.md#group-171) · 1–5 of 5
+- [USBPCB_NOPASTE](061.md#group-172) · 1–1 of 1
+- [USBPTH](061.md#group-173) · 1–3 of 3
+- [USBSMD](061.md#group-174) · 1–24 of 24
+- [USD-SDIO-SOCKET](061.md#group-175) · 1–2 of 2
+- [USD-SOCKET](061.md#group-176) · 1–5 of 5
+- [USD-SOCKETNEW](061.md#group-177) · 1–7 of 7
+- [USD_CONNECTOR](061.md#group-178) · 1–4 of 4
+- [USER](062.md#group-1) · 1–6 of 6
+- [User](062.md#group-2) · 1–2 of 2
+- [USER LED](062.md#group-3) · 1–1 of 1
+- [UV](062.md#group-4) · 1–1 of 1
+- [V_REG_3.3V](062.md#group-5) · 1–1 of 1
+- [V_REG_317DPACK](062.md#group-6) · 1–1 of 1
+- [V_REG_317SINK](062.md#group-7) · 1–1 of 1
+- [V_REG_317SMD](062.md#group-8) · 1–5 of 5
+- [V_REG_LD1085D2](062.md#group-9) · 1–1 of 1
+- [V_REG_LDOSMD](062.md#group-10) · 1–11 of 11
+- [V_REG_LDOSMD2](062.md#group-11) · 1–1 of 1
+- [V_REG_MIC52053.3V](062.md#group-12) · 1–1 of 1
+- [V_REG_MIC52055V](062.md#group-13) · 1–1 of 1
+- [V_REG_NCP50X](062.md#group-14) · 1–1 of 1
+- [V_SUPERVISOR_BD48K24G_2.4V](062.md#group-15) · 1–1 of 1
+- [VCNL4000](062.md#group-16) · 1–1 of 1
+- [VCNL4000-GS08](062.md#group-17) · 1–1 of 1
+- [VCNL4010](062.md#group-18) · 1–1 of 1
+- [VCNL4020-GS08](062.md#group-19) · 1–1 of 1
+- [VCNL4030X01](062.md#group-20) · 1–1 of 1
+- [VCNL4040](062.md#group-21) · 1–1 of 1
+- [VCNL4040M3OE](062.md#group-22) · 1–1 of 1
+- [VCNL4200](062.md#group-23) · 1–1 of 1
+- [VEML6030](062.md#group-24) · 1–1 of 1
+- [VEML6070](062.md#group-25) · 1–2 of 2
+- [VEML6075](062.md#group-26) · 1–3 of 3
+- [VEML7700](062.md#group-27) · 1–2 of 2
+- [VEML7700-TT](062.md#group-28) · 1–1 of 1
+- [VENUS634SMD](062.md#group-29) · 1–1 of 1
+- [VENUS638FLPX-L](062.md#group-30) · 1–1 of 1
+- [VHF](062.md#group-31) · 1–1 of 1
+- [VL53L0X](062.md#group-32) · 1–5 of 5
+- [VL53L1X](062.md#group-33) · 1–1 of 1
+- [VL53L4CD](062.md#group-34) · 1–1 of 1
+- [VL53L5CX](062.md#group-35) · 1–2 of 2
+- [VL53L7CX](062.md#group-36) · 1–1 of 1
+- [VL53LC5](062.md#group-37) · 1–1 of 1
+- [VL6180](062.md#group-38) · 1–2 of 2
+- [VL6180X](062.md#group-39) · 1–2 of 2
+- [VLC5045-6.8uH](062.md#group-40) · 1–3 of 3
+- [VLC5045T-3R3N](062.md#group-41) · 1–1 of 1
+- [VM2020](062.md#group-42) · 1–1 of 1
+- [VMOTORIN](062.md#group-43) · 1–2 of 2
+- [Voltage](062.md#group-44) · 1–3 of 3
+- [VPDEV0](062.md#group-45) · 1–1 of 1
+- [VREG-AP2111H-3V3](062.md#group-46) · 1–1 of 1
+- [VREG-TS1117CW-3V3](062.md#group-47) · 1–2 of 2
+- [VREG-TS1117CW-5V](062.md#group-48) · 1–1 of 1
+- [VREG_BUCK_5PIN_AP3429/A](062.md#group-49) · 1–1 of 1
+- [VS1000](062.md#group-50) · 1–4 of 4
+- [VS1000D](062.md#group-51) · 1–2 of 2
+- [VS1053](062.md#group-52) · 1–5 of 5
+- [VS1053B](062.md#group-53) · 1–4 of 4
+- [VS1063](062.md#group-54) · 1–1 of 1
+- [VSH2](062.md#group-55) · 1–1 of 1
+- [VSOP383](062.md#group-56) · 1–1 of 1
+- [W25Q128](062.md#group-57) · 1–3 of 3
+- [W25Q128JVS](062.md#group-58) · 1–1 of 1
+- [W25Q16JV](062.md#group-59) · 1–2 of 2
+- [W25Q32FV](062.md#group-60) · 1–4 of 4
+- [W25Q32FVSS](062.md#group-61) · 1–2 of 2
+- [W25Q64JV](062.md#group-62) · 1–2 of 2
+- [W25Q64JVSSIQ](062.md#group-63) · 1–1 of 1
+- [W25Q80DV_SOIC-8](062.md#group-64) · 1–1 of 1
+- [W25QXX128MBIT](062.md#group-65) · 1–5 of 5
+- [W25QXX128MBIT-6X5](062.md#group-66) · 1–7 of 7
+- [W25QXX128MBIT-6X5-NO_CENTER](062.md#group-67) · 1–1 of 1
+- [W3011](062.md#group-68) · 1–1 of 1
+- [W3062A](062.md#group-69) · 1–1 of 1
+- [WE-STST](062.md#group-70) · 1–1 of 1
+- [WE-TVS](062.md#group-71) · 1–1 of 1
+- [WEATHER_METER-RAIN](062.md#group-72) · 1–1 of 1
+- [WEATHER_METER-WIND](062.md#group-73) · 1–1 of 1
+- [White](062.md#group-74) · 1–2 of 2
+- [White, 60mA](062.md#group-75) · 1–1 of 1
+- [WIFLY_GSX](062.md#group-76) · 1–1 of 1
+- [WIICHUCK](062.md#group-77) · 1–1 of 1
+- [WISECHIP_HUD_FPC](062.md#group-78) · 1–1 of 1
+- [WM-N-BM-14](062.md#group-79) · 1–1 of 1
+- [WM8960](062.md#group-80) · 1–4 of 4
+- [working-import-fps:0201](062.md#group-81) · 1–1 of 1
+- [working-import-fps:0207_10](062.md#group-82) · 1–3 of 3
+- [working-import-fps:0207_5V](062.md#group-83) · 1–1 of 1
+- [working-import-fps:0207_9](062.md#group-84) · 1–1 of 1
+- [working-import-fps:0402](062.md#group-85) · 1–1 of 1
+- [working-import-fps:0402-CAP](062.md#group-86) · 1–1 of 1
+- [working-import-fps:0402-RES](062.md#group-87) · 1–2 of 2
+- [working-import-fps:0603](062.md#group-88) · 1–2 of 2
+- [working-import-fps:0603-NO](062.md#group-89) · 1–3 of 3
+- [working-import-fps:0603-RES](062.md#group-90) · 1–2 of 2
+- [working-import-fps:0805](062.md#group-91) · 1–2 of 2
+- [working-import-fps:0805-NO](062.md#group-92) · 1–3 of 3
+- [working-import-fps:1,6_0,8](062.md#group-93) · 1–1 of 1
+- [working-import-fps:1206](062.md#group-94) · 1–2 of 2
+- [working-import-fps:1210](062.md#group-95) · 1–1 of 1
+- [working-import-fps:1X01](062.md#group-96) · 1–2 of 2
+- [working-import-fps:1X01-CLEANBIG](062.md#group-97) · 1–2 of 2
+- [working-import-fps:1X01_ALLIGATOR_3MM](062.md#group-98) · 1–1 of 1
+- [working-import-fps:1X01_ROUND](062.md#group-99) · 1–1 of 1
+- [working-import-fps:1X01_SMD_MASKHELD_2X2MM](062.md#group-100) · 1–2 of 2
+- [working-import-fps:1X02_POKEHOME](062.md#group-101) · 1–3 of 3
+- [working-import-fps:1X02_SMD](062.md#group-102) · 1–1 of 1
+- [working-import-fps:1X03-SMD-FEMALE](062.md#group-103) · 1–1 of 1
+- [working-import-fps:1X03_SMD_RA_MALE](062.md#group-104) · 1–1 of 1
+- [working-import-fps:1X03_SMD_RA_MALE_POST](062.md#group-105) · 1–3 of 3
+- [working-import-fps:1X03_SMD_RA_MALE_POST_SMALLER](062.md#group-106) · 1–1 of 1
+- [working-import-fps:1X04-SMD](062.md#group-107) · 1–1 of 1
+- [working-import-fps:1X04_1MM_RA](062.md#group-108) · 1–1 of 1
+- [working-import-fps:1X04_SMD_RA_FEMALE](062.md#group-109) · 1–2 of 2
+- [working-import-fps:1X04_SMD_RA_MALE](062.md#group-110) · 1–1 of 1
+- [working-import-fps:1X04_SMD_STRAIGHT_COMBO](062.md#group-111) · 1–2 of 2
+- [working-import-fps:1X04_SMD_VERTICAL_COMBO](062.md#group-112) · 1–1 of 1
+- [working-import-fps:1X05_SMD_VERTICAL_COMBO](062.md#group-113) · 1–2 of 2
+- [working-import-fps:1X06-SMD](062.md#group-114) · 1–11 of 11
+- [working-import-fps:1X06-SMD-FEMALE](062.md#group-115) · 1–1 of 1
+- [working-import-fps:1X06-SMD-FEMALE-V2](062.md#group-116) · 1–5 of 5
+- [working-import-fps:1X06-SMD_RA_MALE](062.md#group-117) · 1–1 of 1
+- [working-import-fps:1X06_SMD_STRAIGHT_COMBO](062.md#group-118) · 1–7 of 7
+- [working-import-fps:1X08-BIG](062.md#group-119) · 1–1 of 1
+- [working-import-fps:1X08_SMD_COMBINED](062.md#group-120) · 1–7 of 7
+- [working-import-fps:1X08_SMD_COMBINED@1](062.md#group-121) · 1–2 of 2
+- [working-import-fps:1X08_SMD_COMBINED_1](062.md#group-122) · 1–3 of 3
+- [working-import-fps:1X08_SMD_COMBINED_NC](062.md#group-123) · 1–2 of 2
+- [working-import-fps:1X10_SMD_COMBINED](062.md#group-124) · 1–4 of 4
+- [working-import-fps:1X12_SMD_COMBINED](062.md#group-125) · 1–3 of 3
+- [working-import-fps:1X5_SMT](062.md#group-126) · 1–1 of 1
+- [working-import-fps:2010](062.md#group-127) · 1–1 of 1
+- [working-import-fps:2POL254](062.md#group-128) · 1–1 of 1
+- [working-import-fps:2X03](062.md#group-129) · 1–3 of 3
+- [working-import-fps:2X03_ROUND_70MIL](062.md#group-130) · 1–4 of 4
+- [working-import-fps:2X03_SMTTHM](062.md#group-131) · 1–1 of 1
+- [working-import-fps:2X04](062.md#group-132) · 1–1 of 1
+- [working-import-fps:2X05_1.27MM_BOX_POSTS](062.md#group-133) · 1–1 of 1
+- [working-import-fps:2X05_1.27MM_SMT](062.md#group-134) · 1–2 of 2
+- [working-import-fps:2X07_ROUND_70MIL](062.md#group-135) · 1–1 of 1
+- [working-import-fps:2X08](062.md#group-136) · 1–4 of 4
+- [working-import-fps:2X08_SHROUDED](062.md#group-137) · 1–2 of 2
+- [working-import-fps:2X09-BIG](062.md#group-138) · 1–1 of 1
+- [working-import-fps:2X10](062.md#group-139) · 1–1 of 1
+- [working-import-fps:2X10_ROUND_NOSILK](062.md#group-140) · 1–1 of 1
+- [working-import-fps:2X13](062.md#group-141) · 1–2 of 2
+- [working-import-fps:2X13_SMT_MALE](062.md#group-142) · 1–2 of 2
+- [working-import-fps:2X18_THICKWAVE](062.md#group-143) · 1–1 of 1
+- [working-import-fps:2X20](062.md#group-144) · 1–1 of 1
+- [working-import-fps:2X20-BIG](062.md#group-145) · 1–1 of 1
+- [working-import-fps:2X20_SMT_MALE](062.md#group-146) · 1–1 of 1
+- [working-import-fps:2X3](062.md#group-147) · 1–6 of 6
+- [working-import-fps:2X3-NS](062.md#group-148) · 1–2 of 2
+- [working-import-fps:2X3-SHROUDED](062.md#group-149) · 1–1 of 1
+- [working-import-fps:2X3_POGO](062.md#group-150) · 1–1 of 1
+- [working-import-fps:2X3_SMD](062.md#group-151) · 1–1 of 1
+- [working-import-fps:2X3_SMT_POSTS](062.md#group-152) · 1–4 of 4
+- [working-import-fps:2X4_SMT_NO_POSTS_NS](062.md#group-153) · 1–1 of 1
+- [working-import-fps:2X5-SHROUDED](062.md#group-154) · 1–1 of 1
+- [working-import-fps:2X5-SHROUDED_SMD](062.md#group-155) · 1–1 of 1
+- [working-import-fps:2X5_NOSILK](062.md#group-156) · 1–1 of 1
+- [working-import-fps:2X5_PTH_SILK_.05](062.md#group-157) · 1–2 of 2
+- [working-import-fps:3X04](062.md#group-158) · 1–5 of 5
+- [working-import-fps:3X08](062.md#group-159) · 1–1 of 1
+- [working-import-fps:4P-65_35MIL](062.md#group-160) · 1–1 of 1
+- [working-import-fps:4UCONN_18510](062.md#group-161) · 1–3 of 3
+- [working-import-fps:4UCONN_19269](062.md#group-162) · 1–1 of 1
+- [working-import-fps:5-2,5](062.md#group-163) · 1–1 of 1
+- [working-import-fps:5P_EDGECONNECT](062.md#group-164) · 1–2 of 2
+- [working-import-fps:6_PIN_SERIAL_TARGET_SIDE_W_SILK](062.md#group-165) · 1–2 of 2
+- [working-import-fps:6MM_SMT](062.md#group-166) · 1–1 of 1
+- [working-import-fps:6MM_SMT_1](062.md#group-167) · 1–1 of 1
+- [working-import-fps:6MM_SMT_6MMCAP](062.md#group-168) · 1–1 of 1
+- [working-import-fps:_0805](062.md#group-169) · 1–2 of 2
+- [working-import-fps:_0805MP](062.md#group-170) · 1–1 of 1
+- [working-import-fps:_0805NO](062.md#group-171) · 1–1 of 1
+- [working-import-fps:ACS37800_THROUGH_HOLE](062.md#group-172) · 1–1 of 1
+- [working-import-fps:ADXL362-1_1](062.md#group-173) · 1–1 of 1
+- [working-import-fps:ALS-PT19-315C](062.md#group-174) · 1–1 of 1
+- [working-import-fps:ANT-2.4GHZ-8.0X1.0MM](062.md#group-175) · 1–1 of 1
+- [working-import-fps:ANT_2450AT18B100](062.md#group-176) · 1–1 of 1
+- [working-import-fps:ANT_PCB_2.4GHZ_NRF8001_1.6MM_1OZ](062.md#group-177) · 1–1 of 1
+- [working-import-fps:APA102_2020](062.md#group-178) · 1–2 of 2
+- [working-import-fps:AUDIO-JACK-3.5MM-SMD](062.md#group-179) · 1–6 of 6
+- [working-import-fps:AXIAL-0.1EZ](062.md#group-180) · 1–2 of 2
+- [working-import-fps:AXIAL-0.3](062.md#group-181) · 1–2 of 2
+- [working-import-fps:AXIAL-0.4](062.md#group-182) · 1–2 of 2
+- [working-import-fps:AXIAL-0.8](062.md#group-183) · 1–1 of 1
+- [working-import-fps:AYZ0202](062.md#group-184) · 1–11 of 11
+- [working-import-fps:B2B-PH-K-S](062.md#group-185) · 1–1 of 1
+- [working-import-fps:B3F-10XX](062.md#group-186) · 1–7 of 7
+- [working-import-fps:B3F-31XX](062.md#group-187) · 1–2 of 2
+- [working-import-fps:B3F-31XX-SKINNIER](062.md#group-188) · 1–1 of 1
+- [working-import-fps:B3F-40XX-ROUND](062.md#group-189) · 1–1 of 1
+- [working-import-fps:BANANA-JACK](062.md#group-190) · 1–1 of 1
+- [working-import-fps:BATTCOM_20MM_PTH](062.md#group-191) · 1–1 of 1
+- [working-import-fps:BATTCOM_20MM_PTH_KIT](062.md#group-192) · 1–1 of 1
+- [working-import-fps:BATTCON_12MM](062.md#group-193) · 1–3 of 3
+- [working-import-fps:BATTCON_12MM_PTH](062.md#group-194) · 1–2 of 2
+- [working-import-fps:BATTCON_20MM_4LEGS](062.md#group-195) · 1–2 of 2
+- [working-import-fps:BATTCON_20MM_4LEGS_OVERPASTE_INNER](062.md#group-196) · 1–1 of 1
+- [working-import-fps:BATTCON_24.5MM_SMD](062.md#group-197) · 1–1 of 1
+- [working-import-fps:BATTERY-AA-KIT](062.md#group-198) · 1–1 of 1
+- [working-import-fps:BATTERY-AA-KIT_1](062.md#group-199) · 1–1 of 1
+- [working-import-fps:BATTERY_20MM_PTH_COMPACT](062.md#group-200) · 1–1 of 1
+- [working-import-fps:BC118](062.md#group-201) · 1–1 of 1
+- [working-import-fps:BC127_XTRA_PASTE](062.md#group-202) · 1–1 of 1
+- [working-import-fps:BLE_MODULE_RAYTAC_MDBT40](062.md#group-203) · 1–1 of 1
+- [working-import-fps:BMX280_COMBO](062.md#group-204) · 1–2 of 2
+- [working-import-fps:BREAKOUT_SOIC8](062.md#group-205) · 1–1 of 1
+- [working-import-fps:BREAKOUT_SOT23-6](062.md#group-206) · 1–1 of 1
+- [working-import-fps:C025-025X050](062.md#group-207) · 1–3 of 3
+- [working-import-fps:C0402](062.md#group-208) · 1–1 of 1
+- [working-import-fps:C0603](062.md#group-209) · 1–6 of 6
+- [working-import-fps:C0603K](062.md#group-210) · 1–2 of 2
+- [working-import-fps:C0805K](062.md#group-211) · 1–2 of 2
+- [working-import-fps:CAP-PTH-SMALL](062.md#group-212) · 1–2 of 2
+- [working-import-fps:CAP_SENSE_SLIDER](062.md#group-213) · 1–1 of 1
+- [working-import-fps:CR1220](062.md#group-214) · 1–2 of 2
+- [working-import-fps:CR1220-2](062.md#group-215) · 1–1 of 1
+- [working-import-fps:CR2032_SMT_BAT-HLD-001](062.md#group-216) · 1–2 of 2
+- [working-import-fps:CRYSTAL-SMD-2.5X2](062.md#group-217) · 1–1 of 1
+- [working-import-fps:CRYSTAL-SMD-3.2X2.5](062.md#group-218) · 1–1 of 1
+- [working-import-fps:CRYSTAL-SMD-5X3.2](062.md#group-219) · 1–1 of 1
+- [working-import-fps:DB9](062.md#group-220) · 1–1 of 1
+- [working-import-fps:DC-JACK](062.md#group-221) · 1–1 of 1
+- [working-import-fps:DCJACK_2MM_PTH](062.md#group-222) · 1–3 of 3
+- [working-import-fps:DHVQFN-16-2.5X3.5MM](062.md#group-223) · 1–1 of 1
+- [working-import-fps:DIL16](062.md#group-224) · 1–1 of 1
+- [working-import-fps:DIL28-EZ-PB0](062.md#group-225) · 1–1 of 1
+- [working-import-fps:DO214AC](062.md#group-226) · 1–1 of 1
+- [working-import-fps:DO34Z7](062.md#group-227) · 1–1 of 1
+- [working-import-fps:E3,5-8](062.md#group-228) · 1–4 of 4
+- [working-import-fps:EG1390](062.md#group-229) · 1–2 of 2
+- [working-import-fps:ELAST_PAD_SQUARE_10MM_5.4MM_4X4GRID](062.md#group-230) · 1–1 of 1
+- [working-import-fps:ENCODER_LED_3_KIT](062.md#group-231) · 1–1 of 1
+- [working-import-fps:FE08](062.md#group-232) · 1–1 of 1
+- [working-import-fps:FE08-2](062.md#group-233) · 1–1 of 1
+- [working-import-fps:FPC05040-17204](062.md#group-234) · 1–1 of 1
+- [working-import-fps:FPC_12_0.5MM](062.md#group-235) · 1–1 of 1
+- [working-import-fps:FPC_12_DOUBLESIDED_BACKFLIP](062.md#group-236) · 1–2 of 2
+- [working-import-fps:FPC_15PIN_1.0MM](062.md#group-237) · 1–1 of 1
+- [working-import-fps:FPC_6_1MM-LIF](062.md#group-238) · 1–3 of 3
+- [working-import-fps:FPC_GENERIC_0.5MM_20PIN](062.md#group-239) · 1–1 of 1
+- [working-import-fps:FPC_GENERIC_1.0MM_20PIN](062.md#group-240) · 1–1 of 1
+- [working-import-fps:FTDI_BASIC](062.md#group-241) · 1–1 of 1
+- [working-import-fps:FTDI_DEVICE_SIDE](063.md#group-1) · 1–1 of 1
+- [working-import-fps:HC49U-V](063.md#group-2) · 1–1 of 1
+- [working-import-fps:HC49UP](063.md#group-3) · 1–1 of 1
+- [working-import-fps:HC49US](063.md#group-4) · 1–1 of 1
+- [working-import-fps:HEADER1X4](063.md#group-5) · 1–1 of 1
+- [working-import-fps:HEATSINK_PRT-9576](063.md#group-6) · 1–1 of 1
+- [working-import-fps:INDUCTOR-SRP4020](063.md#group-7) · 1–1 of 1
+- [working-import-fps:JOYSTICK_MINI](063.md#group-8) · 1–3 of 3
+- [working-import-fps:JP1](063.md#group-9) · 1–4 of 4
+- [working-import-fps:JST-2-PTH](063.md#group-10) · 1–6 of 6
+- [working-import-fps:JST-2-PTH-NS](063.md#group-11) · 1–3 of 3
+- [working-import-fps:JST-2-SMD](063.md#group-12) · 1–60 of 60
+- [working-import-fps:JST-3-PTH](063.md#group-13) · 1–1 of 1
+- [working-import-fps:JST-4-PTH-VERT-NS](063.md#group-14) · 1–1 of 1
+- [working-import-fps:JST-4-SMD-1.25MM-LOCKING](063.md#group-15) · 1–4 of 4
+- [working-import-fps:JST-6-SMD-1.25MM-LOCKING](063.md#group-16) · 1–3 of 3
+- [working-import-fps:JST-PH-2-SMT-RA](063.md#group-17) · 1–2 of 2
+- [working-import-fps:JST04_1MM_RA](063.md#group-18) · 1–5 of 5
+- [working-import-fps:JSTPH2](063.md#group-19) · 1–8 of 8
+- [working-import-fps:JSTPH3](063.md#group-20) · 1–1 of 1
+- [working-import-fps:KAILH_SOCKET](063.md#group-21) · 1–2 of 2
+- [working-import-fps:KPS-1290](063.md#group-22) · 1–1 of 1
+- [working-import-fps:LATCHTERMINAL-5MM-3](063.md#group-23) · 1–1 of 1
+- [working-import-fps:LATCHTERMINAL-5MM-4](063.md#group-24) · 1–1 of 1
+- [working-import-fps:LED-TRICOLOR-5050](063.md#group-25) · 1–1 of 1
+- [working-import-fps:LED3MM](063.md#group-26) · 1–5 of 5
+- [working-import-fps:LED3MM-NS](063.md#group-27) · 1–1 of 1
+- [working-import-fps:LED5MM](063.md#group-28) · 1–5 of 5
+- [working-import-fps:LED5MM-EZ](063.md#group-29) · 1–1 of 1
+- [working-import-fps:LED5MM-KIT](063.md#group-30) · 1–2 of 2
+- [working-import-fps:LED5MM-KIT_1](063.md#group-31) · 1–1 of 1
+- [working-import-fps:LED_3MM](063.md#group-32) · 1–1 of 1
+- [working-import-fps:LED_5MM](063.md#group-33) · 1–1 of 1
+- [working-import-fps:LED_5MM-KIT-NO-SILK](063.md#group-34) · 1–1 of 1
+- [working-import-fps:LED_5MM_NOSILK](063.md#group-35) · 1–1 of 1
+- [working-import-fps:LED_BARGAPH_10](063.md#group-36) · 1–2 of 2
+- [working-import-fps:LIPO-110-TABS](063.md#group-37) · 1–1 of 1
+- [working-import-fps:LUXEON-PAD](063.md#group-38) · 1–1 of 1
+- [working-import-fps:MA03-1](063.md#group-39) · 1–1 of 1
+- [working-import-fps:MA04-1](063.md#group-40) · 1–1 of 1
+- [working-import-fps:MA08-1](063.md#group-41) · 1–1 of 1
+- [working-import-fps:MICROMELF-R](063.md#group-42) · 1–1 of 1
+- [working-import-fps:MICROSD](063.md#group-43) · 1–11 of 11
+- [working-import-fps:MLF20_4X4MM_0.5MM_ATMEL](063.md#group-44) · 1–1 of 1
+- [working-import-fps:MOLEX-1X4](063.md#group-45) · 1–1 of 1
+- [working-import-fps:MOLEX-1X6](063.md#group-46) · 1–2 of 2
+- [working-import-fps:MSOP8](063.md#group-47) · 1–3 of 3
+- [working-import-fps:NANO_SIM_MOLEX_104224-0820](063.md#group-48) · 1–1 of 1
+- [working-import-fps:NANO_SIM_PP](063.md#group-49) · 1–1 of 1
+- [working-import-fps:NX5032](063.md#group-50) · 1–1 of 1
+- [working-import-fps:P-LCC-4-3](063.md#group-51) · 1–3 of 3
+- [working-import-fps:P8X32A-Q44](063.md#group-52) · 1–1 of 1
+- [working-import-fps:PADS-10](063.md#group-53) · 1–2 of 2
+- [working-import-fps:PADS-14](063.md#group-54) · 1–2 of 2
+- [working-import-fps:PADS-3](063.md#group-55) · 1–1 of 1
+- [working-import-fps:PADS-4](063.md#group-56) · 1–5 of 5
+- [working-import-fps:PADS-6](063.md#group-57) · 1–2 of 2
+- [working-import-fps:PADS-8](063.md#group-58) · 1–3 of 3
+- [working-import-fps:PEC11+SWITCH](063.md#group-59) · 1–2 of 2
+- [working-import-fps:PG-USON10-10-2](063.md#group-60) · 1–1 of 1
+- [working-import-fps:PN87520](063.md#group-61) · 1–2 of 2
+- [working-import-fps:POT_PTH_SWITCH](063.md#group-62) · 1–1 of 1
+- [working-import-fps:POWER_JACK_SMD_OVERPASTE_TOE](063.md#group-63) · 1–1 of 1
+- [working-import-fps:PTC-1206](063.md#group-64) · 1–4 of 4
+- [working-import-fps:PTH-JUMPER-2-NO_NO_SILK](063.md#group-65) · 1–1 of 1
+- [working-import-fps:QFN-24](063.md#group-66) · 1–1 of 1
+- [working-import-fps:QFN20_3MM_NOTHERMAL](063.md#group-67) · 1–1 of 1
+- [working-import-fps:QFN24_4MM_SMSC](063.md#group-68) · 1–1 of 1
+- [working-import-fps:R0603](063.md#group-69) · 1–1 of 1
+- [working-import-fps:R0805](063.md#group-70) · 1–1 of 1
+- [working-import-fps:RASBERRYPI_IDC](063.md#group-71) · 1–4 of 4
+- [working-import-fps:RASPBERRY_PI_SHIELD_BOTTOM_ENTRY_NOHOLES](063.md#group-72) · 1–1 of 1
+- [working-import-fps:RASPBERRYPI_B+_IDC](063.md#group-73) · 1–2 of 2
+- [working-import-fps:RFMHCW_SMT](063.md#group-74) · 1–1 of 1
+- [working-import-fps:RGBLED_3535_PLCC6](063.md#group-75) · 1–1 of 1
+- [working-import-fps:RN-10](063.md#group-76) · 1–1 of 1
+- [working-import-fps:SC70](063.md#group-77) · 1–1 of 1
+- [working-import-fps:SC70-6](063.md#group-78) · 1–7 of 7
+- [working-import-fps:SC79_INFINEON](063.md#group-79) · 1–1 of 1
+- [working-import-fps:SCHMALZHAUS_SCREWTERMINAL-3.5MM-4_LOCK](063.md#group-80) · 1–1 of 1
+- [working-import-fps:SCREWTERMINAL-3.5MM-2](063.md#group-81) · 1–8 of 8
+- [working-import-fps:SCREWTERMINAL-3.5MM-2-NS](063.md#group-82) · 1–6 of 6
+- [working-import-fps:SCREWTERMINAL-3.5MM-2_LOCK](063.md#group-83) · 1–5 of 5
+- [working-import-fps:SCREWTERMINAL-3.5MM-3](063.md#group-84) · 1–5 of 5
+- [working-import-fps:SCREWTERMINAL-3.5MM-3-NS](063.md#group-85) · 1–1 of 1
+- [working-import-fps:SCREWTERMINAL-3.5MM-3_LOCK.007S](063.md#group-86) · 1–3 of 3
+- [working-import-fps:SCREWTERMINAL-3.5MM-4](063.md#group-87) · 1–4 of 4
+- [working-import-fps:SCREWTERMINAL-3.5MM-4_LOCK](063.md#group-88) · 1–1 of 1
+- [working-import-fps:SCREWTERMINAL-3.5MM-6](063.md#group-89) · 1–2 of 2
+- [working-import-fps:SCREWTERMINAL-3.5MM-8](063.md#group-90) · 1–1 of 1
+- [working-import-fps:SCREWTERMINAL-5MM-2](063.md#group-91) · 1–2 of 2
+- [working-import-fps:SCREWTERMINAL-5MM-3](063.md#group-92) · 1–3 of 3
+- [working-import-fps:SEGMENT-BL-Q56C43](063.md#group-93) · 1–3 of 3
+- [working-import-fps:SEGMENT_BICOL_BL-M12A883XX](063.md#group-94) · 1–2 of 2
+- [working-import-fps:SEGMENT_BL-M07C881UR](063.md#group-95) · 1–1 of 1
+- [working-import-fps:SEGMENT_BL-M12A881UR](063.md#group-96) · 1–1 of 1
+- [working-import-fps:SEGMENT_STARTBUST_DUAL_KWA-541CBB](063.md#group-97) · 1–3 of 3
+- [working-import-fps:SHT3X](063.md#group-98) · 1–1 of 1
+- [working-import-fps:SI470X](063.md#group-99) · 1–1 of 1
+- [working-import-fps:SLIDER](063.md#group-100) · 1–1 of 1
+- [working-import-fps:SMA-DIODE](063.md#group-101) · 1–3 of 3
+- [working-import-fps:SMA_EDGELAUNCH](063.md#group-102) · 1–1 of 1
+- [working-import-fps:SMA_EDGELAUNCH_UFL](063.md#group-103) · 1–1 of 1
+- [working-import-fps:SMB-DIODE](063.md#group-104) · 1–1 of 1
+- [working-import-fps:SMC](063.md#group-105) · 1–1 of 1
+- [working-import-fps:SMD1,27-2,54](063.md#group-106) · 1–1 of 1
+- [working-import-fps:SMLK34](063.md#group-107) · 1–1 of 1
+- [working-import-fps:SMTSO-256-ET](063.md#group-108) · 1–1 of 1
+- [working-import-fps:SMTSO-256-ET-0.165DIA](063.md#group-109) · 1–1 of 1
+- [working-import-fps:SO014](063.md#group-110) · 1–1 of 1
+- [working-import-fps:SO08](063.md#group-111) · 1–2 of 2
+- [working-import-fps:SO14](063.md#group-112) · 1–3 of 3
+- [working-import-fps:SO18L](063.md#group-113) · 1–1 of 1
+- [working-import-fps:SOD-123](063.md#group-114) · 1–1 of 1
+- [working-import-fps:SOD-123_MINI-SMA](063.md#group-115) · 1–1 of 1
+- [working-import-fps:SOD-128](063.md#group-116) · 1–1 of 1
+- [working-import-fps:SOD-323](063.md#group-117) · 1–7 of 7
+- [working-import-fps:SOD-523](063.md#group-118) · 1–1 of 1
+- [working-import-fps:SOD106-R](063.md#group-119) · 1–1 of 1
+- [working-import-fps:SOD123](063.md#group-120) · 1–1 of 1
+- [working-import-fps:SOD323](063.md#group-121) · 1–1 of 1
+- [working-import-fps:SOD80](063.md#group-122) · 1–1 of 1
+- [working-import-fps:SOD80C](063.md#group-123) · 1–1 of 1
+- [working-import-fps:SOIC16](063.md#group-124) · 1–1 of 1
+- [working-import-fps:SOIC8_150MIL](063.md#group-125) · 1–1 of 1
+- [working-import-fps:SOP20W](063.md#group-126) · 1–1 of 1
+- [working-import-fps:SOP24_300MIL](063.md#group-127) · 1–1 of 1
+- [working-import-fps:SOP28_300MIL](063.md#group-128) · 1–3 of 3
+- [working-import-fps:SOP28_300MIL_SKINNY](063.md#group-129) · 1–2 of 2
+- [working-import-fps:SOT-23](063.md#group-130) · 1–1 of 1
+- [working-import-fps:SOT223](063.md#group-131) · 1–3 of 3
+- [working-import-fps:SOT223-R](063.md#group-132) · 1–1 of 1
+- [working-import-fps:SOT23](063.md#group-133) · 1–4 of 4
+- [working-import-fps:SOT23-3](063.md#group-134) · 1–1 of 1
+- [working-import-fps:SOT23-5](063.md#group-135) · 1–5 of 5
+- [working-import-fps:SOT23-BEC](063.md#group-136) · 1–1 of 1
+- [working-import-fps:SOT363_PHILIPS](063.md#group-137) · 1–9 of 9
+- [working-import-fps:SOT89](063.md#group-138) · 1–1 of 1
+- [working-import-fps:SPARKFUN-CONNECTORS_2X3-NS_PISHIM_LOCKING_SLOTS-4MILS](063.md#group-139) · 1–1 of 1
+- [working-import-fps:SPST_TACTILE_RA](063.md#group-140) · 1–4 of 4
+- [working-import-fps:SPW2430HR5H-B](063.md#group-141) · 1–2 of 2
+- [working-import-fps:SWITCH-SPDT_KIT](063.md#group-142) · 1–5 of 5
+- [working-import-fps:SWITCH-SPST-SMD-A](063.md#group-143) · 1–6 of 6
+- [working-import-fps:SWITCH_4WAY_TPA511GLFS](063.md#group-144) · 1–1 of 1
+- [working-import-fps:SWITCH_DPDT_SMD_AYZ0202](063.md#group-145) · 1–5 of 5
+- [working-import-fps:SWITCH_SP3T_SMD](063.md#group-146) · 1–2 of 2
+- [working-import-fps:SWITCH_SPDT_PTH_11.6X4.0MM](063.md#group-147) · 1–1 of 1
+- [working-import-fps:SWITCH_SPDT_PTH_11.6X4.0MM_KIT](063.md#group-148) · 1–1 of 1
+- [working-import-fps:SWITCH_SPDT_PTH_11.6X4.0MM_LOCK](063.md#group-149) · 1–1 of 1
+- [working-import-fps:SWITCH_SPST_SMD_A](063.md#group-150) · 1–7 of 7
+- [working-import-fps:TACT_PANA-EVQ](063.md#group-151) · 1–4 of 4
+- [working-import-fps:TACTILE-PTH](063.md#group-152) · 1–2 of 2
+- [working-import-fps:TACTILE-PTH-12MM](063.md#group-153) · 1–2 of 2
+- [working-import-fps:TACTILE-PTH-LED-12MM-EZ](063.md#group-154) · 1–1 of 1
+- [working-import-fps:TACTILE-PTH-SIDEEZ](063.md#group-155) · 1–1 of 1
+- [working-import-fps:TACTILE-SWITCH-SMD](063.md#group-156) · 1–4 of 4
+- [working-import-fps:TACTILE_3X6MM](063.md#group-157) · 1–2 of 2
+- [working-import-fps:TACTILE_SWITCH_SMD](063.md#group-158) · 1–14 of 14
+- [working-import-fps:TACTILE_SWITCH_SMD_4.6X2.8MM](063.md#group-159) · 1–11 of 11
+- [working-import-fps:TACTILE_SWITCH_SMD_5.2MM](063.md#group-160) · 1–12 of 12
+- [working-import-fps:TACTILE_SWITCH_SMD_RIGHT_ANGLE](063.md#group-161) · 1–1 of 1
+- [working-import-fps:TERMBLOCK_1X2-3.5MM](063.md#group-162) · 1–12 of 12
+- [working-import-fps:TERMBLOCK_1X3-3.5MM](063.md#group-163) · 1–2 of 2
+- [working-import-fps:TERMBLOCK_1X3_5.08MM](063.md#group-164) · 1–1 of 1
+- [working-import-fps:TERMBLOCK_508_1X2](063.md#group-165) · 1–1 of 1
+- [working-import-fps:TESTPOINT_SMT](064.md#group-1) · 1–5 of 5
+- [working-import-fps:TFT_3.5IN_320X480_50PIN](064.md#group-2) · 1–2 of 2
+- [working-import-fps:TO-92](064.md#group-3) · 1–1 of 1
+- [working-import-fps:TO-92-KIT](064.md#group-4) · 1–1 of 1
+- [working-import-fps:TO92-INLINE](064.md#group-5) · 1–1 of 1
+- [working-import-fps:TQFP32-08](064.md#group-6) · 1–1 of 1
+- [working-import-fps:TQFP32-5MM](064.md#group-7) · 1–1 of 1
+- [working-import-fps:TSL2561_FN](064.md#group-8) · 1–1 of 1
+- [working-import-fps:TSSOP16](064.md#group-9) · 1–1 of 1
+- [working-import-fps:TSSOP20](064.md#group-10) · 1–2 of 2
+- [working-import-fps:U.FL_REDUCED_FOOTPRINT](064.md#group-11) · 1–2 of 2
+- [working-import-fps:UBGA_169](064.md#group-12) · 1–1 of 1
+- [working-import-fps:UG-2832HSWEG02_WRAPUNDER](064.md#group-13) · 1–1 of 1
+- [working-import-fps:USB-AB-MICRO-SMD-V03-IN&amp;OUT](064.md#group-14) · 1–1 of 1
+- [working-import-fps:USB-AB-MICRO-SMD_V03](064.md#group-15) · 1–6 of 6
+- [working-import-fps:USB-B-MICRO-SMD](064.md#group-16) · 1–1 of 1
+- [working-import-fps:USB-B-MICRO-SMD_V03](064.md#group-17) · 1–8 of 8
+- [working-import-fps:USB-B-MICRO-SMD_VERT](064.md#group-18) · 1–1 of 1
+- [working-import-fps:USB-C-16P](064.md#group-19) · 1–9 of 9
+- [working-import-fps:USB-C-16P-2LAYER-PADS](064.md#group-20) · 1–27 of 27
+- [working-import-fps:USB-C-16P-5](064.md#group-21) · 1–1 of 1
+- [working-import-fps:USB-C-16P_4LAYER-PADS](064.md#group-22) · 1–9 of 9
+- [working-import-fps:USB-MICROB-PTH](064.md#group-23) · 1–1 of 1
+- [working-import-fps:USB-MICROB-PTH-MILL](064.md#group-24) · 1–9 of 9
+- [working-import-fps:USB-MINI_MEDIUM](064.md#group-25) · 1–1 of 1
+- [working-import-fps:USB-MINIB](064.md#group-26) · 1–5 of 5
+- [working-import-fps:USB-MINIB_LARGER](064.md#group-27) · 1–3 of 3
+- [working-import-fps:USB_A-THM](064.md#group-28) · 1–1 of 1
+- [working-import-fps:USB_C_CUSB31-CFM2AX-01-X](064.md#group-29) · 1–6 of 6
+- [working-import-fps:USB_HOST-PTH](064.md#group-30) · 1–1 of 1
+- [working-import-fps:USBA_PCB](064.md#group-31) · 1–6 of 6
+- [working-import-fps:USI_WM-N-BM-09](064.md#group-32) · 1–1 of 1
+- [working-import-fps:VK16K33](064.md#group-33) · 1–1 of 1
+- [working-import-fps:XBEE-SMD](064.md#group-34) · 1–1 of 1
+- [working-import-fps:XBEE3-SMD](064.md#group-35) · 1–3 of 3
+- [working-import-fps:XTAL-2X1.2](064.md#group-36) · 1–1 of 1
+- [WPS](064.md#group-37) · 1–1 of 1
+- [WS2811-SOP8](064.md#group-38) · 1–1 of 1
+- [WS28115050](064.md#group-39) · 1–4 of 4
+- [WS2811F](064.md#group-40) · 1–1 of 1
+- [WS2812](064.md#group-41) · 1–5 of 5
+- [WS2812-2020](064.md#group-42) · 1–2 of 2
+- [WS2812_2020](064.md#group-43) · 1–8 of 8
+- [WS2812_Out](064.md#group-44) · 1–1 of 1
+- [WS2812B](064.md#group-45) · 1–12 of 12
+- [WS2812B3535](064.md#group-46) · 1–33 of 33
+- [WS2812B_3535FULL](064.md#group-47) · 1–12 of 12
+- [WS2812B_4020](064.md#group-48) · 1–3 of 3
+- [WS2812B_SK6805_1515](064.md#group-49) · 1–39 of 39
+- [WS2812B_SK6812E](064.md#group-50) · 1–11 of 11
+- [WT2003S](064.md#group-51) · 1–1 of 1
+- [WTV020SD-20S](064.md#group-52) · 1–1 of 1
+- [XBEE](064.md#group-53) · 1–2 of 2
+- [XBEE HEADER](064.md#group-54) · 1–1 of 1
+- [XBEE-1B3](064.md#group-55) · 1–9 of 9
+- [XBEE-1XBEE-1_LOCK](064.md#group-56) · 1–1 of 1
+- [XBEE-2B3](064.md#group-57) · 1–1 of 1
+- [XBEE-TP](064.md#group-58) · 1–1 of 1
+- [XBEE3-SMD](064.md#group-59) · 1–1 of 1
+- [XBEE3_Micro](064.md#group-60) · 1–1 of 1
+- [XC9140](064.md#group-61) · 1–1 of 1
+- [XF2-40-RARBT](064.md#group-62) · 1–2 of 2
+- [XF2-50-REV](064.md#group-63) · 1–1 of 1
+- [XIOH1](064.md#group-64) · 1–1 of 1
+- [XIOH2](064.md#group-65) · 1–1 of 1
+- [XIOL1](064.md#group-66) · 1–1 of 1
+- [XIOL2](064.md#group-67) · 1–1 of 1
+- [XLR-3-FEMALE](064.md#group-68) · 1–1 of 1
+- [XLR-3-MALE](064.md#group-69) · 1–1 of 1
+- [XMEGA-100SMD](064.md#group-70) · 1–1 of 1
+- [XN04312](064.md#group-71) · 1–2 of 2
+- [XTAL-ABS07AIG-32.768KHZ-7-T](064.md#group-72) · 1–1 of 1
+- [XTSD](064.md#group-73) · 1–1 of 1
+- [XZM2CRKM2DGFBB45SCCB](064.md#group-74) · 1–4 of 4
+- [YELLOW](064.md#group-75) · 1–1 of 1
+- [Yellow](064.md#group-76) · 1–3 of 3
+- [yellow](064.md#group-77) · 1–1 of 1
+- [YJL2102W](064.md#group-78) · 1–1 of 1
+- [Z0103MN](064.md#group-79) · 1–2 of 2
+- [ZED-F9P](064.md#group-80) · 1–1 of 1
+- [ZED-X20P](064.md#group-81) · 1–1 of 1
+- [Zener](064.md#group-82) · 1–1 of 1
+- [ZIF SOCKET](064.md#group-83) · 1–1 of 1
+- [ZJY130-2864KSWLG22](064.md#group-84) · 1–1 of 1
+- [ZLLS500](064.md#group-85) · 1–1 of 1
+- [ZMOD4450 Refrigeration Gas Sensor](064.md#group-86) · 1–1 of 1
+- [ZXMP6A13F](064.md#group-87) · 1–1 of 1
+- [ZXMP6A13FTA](064.md#group-88) · 1–3 of 3
+- [~](064.md#group-89) · 1–3 of 3
+- [~1000uF](064.md#group-90) · 1–1 of 1
+- [~2.2K](064.md#group-91) · 1–1 of 1
+- [~22 OHM](064.md#group-92) · 1–1 of 1
