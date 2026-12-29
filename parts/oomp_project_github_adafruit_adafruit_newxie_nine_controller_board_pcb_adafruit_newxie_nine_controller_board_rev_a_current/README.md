@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **45 of 78 eligible references (57.7%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 124 other references. The PCB contains 105 footprints. Assembly placement coverage is unavailable.
+OOMP matched **50 of 69 eligible references (72.5%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 133 other references. The PCB contains 105 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -28,6 +28,8 @@ OOMP matched **45 of 78 eligible references (57.7%)**. Those matches cover 12 di
 | CEN0 | 1 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | CONN1 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | COUT1, COUT2 | 2 | [`electronic_capacitor_0805_22_micro_farad`](https://oom.lt/electronic_capacitor_0805_22_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| ESD0 | 1 | [`electronic_diode_esd_array_sot_23_6_stmicroelectronics_usblc6_2sc6`](https://oom.lt/electronic_diode_esd_array_sot_23_6_stmicroelectronics_usblc6_2sc6) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
+| POWER0 | 1 | [`electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101`](https://oom.lt/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 | RBL1, RBL2, RBL3, RBL4, RBL5, RBL6, RBL7, RBL8, RBL9 | 9 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | RBOOT0, RCS1, RCS2, RCS3, RCS4, RCS5, RCS6, RCS7, RCS8, RCS9, REN0, RSCL0, RSD1, RSD2, RSDA0, RSDCS0, RSDDI0, RSDDO0 | 18 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | RCC1, RCC2 | 2 | [`electronic_resistor_0603_5100_ohm`](https://oom.lt/electronic_resistor_0603_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -35,13 +37,15 @@ OOMP matched **45 of 78 eligible references (57.7%)**. Those matches cover 12 di
 | RFB1 | 1 | [`electronic_resistor_0603_453000_ohm`](https://oom.lt/electronic_resistor_0603_453000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | RFB2 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | RPWR0 | 1 | [`electronic_resistor_0603_47000_ohm`](https://oom.lt/electronic_resistor_0603_47000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_power_management_buck_converter_adjustable_sot_23_5_texas_instruments_tlv62569dbvr`](https://oom.lt/electronic_ic_power_management_buck_converter_adjustable_sot_23_5_texas_instruments_tlv62569dbvr) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
+| U3 | 1 | [`electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2`](https://oom.lt/electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
+| USB0 | 1 | [`electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12`](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | BOOT0 | Mini RA Tact | SPST_TACTILE_RA | No supported OOMP component family could be inferred. |
-| ESD0 | USBLC6-2SC6 | SOT23_6L_ST | No supported OOMP component family could be inferred. |
 | J1 | NEWXIE_8.5MM | PM254_2X7_SMT_H8.5 | No supported OOMP component family could be inferred. |
 | J2 | NEWXIE_8.5MM | PM254_2X7_SMT_H8.5 | No supported OOMP component family could be inferred. |
 | J3 | NEWXIE_8.5MM | PM254_2X7_SMT_H8.5 | No supported OOMP component family could be inferred. |
@@ -57,22 +61,9 @@ OOMP matched **45 of 78 eligible references (57.7%)**. Those matches cover 12 di
 | MH2 | SMTSO3060CTJ | SMT_NUT_3MM | Component family was inferred, but package size was not. |
 | MH3 | SMTSO3060CTJ | SMT_NUT_3MM | Component family was inferred, but package size was not. |
 | MH4 | SMTSO3060CTJ | SMT_NUT_3MM | Component family was inferred, but package size was not. |
-| POWER0 | SSSS811101 | SPDT_SMT_SSSS811101 | No supported OOMP component family could be inferred. |
 | RESET0 | Mini RA Tact | SPST_TACTILE_RA | PCB pad count or mounting type conflicts with the inferred part. |
 | SD0 | TF-001B | MICROSD | No supported OOMP component family could be inferred. |
-| TOUCH1 | TOUCH | CAPTOUCH_6X9MM_GOLD | No supported OOMP component family could be inferred. |
-| TOUCH2 | TOUCH | CAPTOUCH_6X9MM_GOLD | No supported OOMP component family could be inferred. |
-| TOUCH3 | TOUCH | CAPTOUCH_6X9MM_GOLD | No supported OOMP component family could be inferred. |
-| TOUCH4 | TOUCH | CAPTOUCH_6X9MM_GOLD | No supported OOMP component family could be inferred. |
-| TOUCH5 | TOUCH | CAPTOUCH_6X9MM_GOLD | No supported OOMP component family could be inferred. |
-| TOUCH6 | TOUCH | CAPTOUCH_6X9MM_GOLD | No supported OOMP component family could be inferred. |
-| TOUCH7 | TOUCH | CAPTOUCH_6X9MM_GOLD | No supported OOMP component family could be inferred. |
-| TOUCH8 | TOUCH | CAPTOUCH_6X9MM_GOLD | No supported OOMP component family could be inferred. |
-| TOUCH9 | TOUCH | CAPTOUCH_6X9MM_GOLD | No supported OOMP component family could be inferred. |
 | U1 | ESP32-S3-MINI-1-N4R2 | ESP32-S2-MINI-1 | No supported OOMP component family could be inferred. |
-| U2 | TLV62569 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U3 | MPR121 | QFN20_3MM_NOTHERMAL | No supported OOMP component family could be inferred. |
-| USB0 | USB-C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -88,7 +79,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_newxie_nine_controller_board_pcb_adafruit_newxie_nine_controller_board_rev_a_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [spi](../../navigation/board_pattern/display/spi/README.md) / [example_0005](../board_pattern_display_spi/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [example_0017](../board_pattern_display/example/example_0017/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Newxie Nine Controller Board - No Displays Included modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -109,14 +100,14 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [tlv62569](../../navigation/functional_block/power_supply/switching_converter/tlv62569/README.md) / [example_0002](../functional_block_power_supply_switching_converter_tlv62569/example/example_0002/README.md) | U2 TLV62569 (unmatched) · L1 2.2uH (unmatched) · [RFB1 453K](https://oom.lt/electronic_resistor_0603_453000_ohm) · [RFB2 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · [CIN0 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [COUT1 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [COUT2 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [RPWR0 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) |
+| [B1 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [tlv62569](../../navigation/functional_block/power_supply/switching_converter/tlv62569/README.md) / [example_0002](../functional_block_power_supply_switching_converter_tlv62569/example/example_0002/README.md) | [U2 TLV62569](https://oom.lt/electronic_ic_power_management_buck_converter_adjustable_sot_23_5_texas_instruments_tlv62569dbvr) · L1 2.2uH (unmatched) · [RFB1 453K](https://oom.lt/electronic_resistor_0603_453000_ohm) · [RFB2 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · [CIN0 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [COUT1 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [COUT2 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [RPWR0 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) |
 
 <a name="circuit-2"></a>
 ### Touch · U3 · MPR121
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Touch · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [mpr121](../../navigation/functional_block/input/touch/mpr121/README.md) / [example_0002](../functional_block_input_touch_mpr121/example/example_0002/README.md) | U3 MPR121 (unmatched) · [REXT0 75K](https://oom.lt/electronic_resistor_0603_75000_ohm) · [CREG0 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [CTOUCH0 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · TOUCH1 TOUCH (unmatched) · TOUCH2 TOUCH (unmatched) · TOUCH3 TOUCH (unmatched) · TOUCH4 TOUCH (unmatched) · TOUCH5 TOUCH (unmatched) · TOUCH6 TOUCH (unmatched) · TOUCH7 TOUCH (unmatched) · TOUCH8 TOUCH (unmatched) · TOUCH9 TOUCH (unmatched) |
+| [B2 · Touch · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [mpr121](../../navigation/functional_block/input/touch/mpr121/README.md) / [example_0002](../functional_block_input_touch_mpr121/example/example_0002/README.md) | [U3 MPR121](https://oom.lt/electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2) · [REXT0 75K](https://oom.lt/electronic_resistor_0603_75000_ohm) · [CREG0 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [CTOUCH0 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · TOUCH1 TOUCH (unmatched) · TOUCH2 TOUCH (unmatched) · TOUCH3 TOUCH (unmatched) · TOUCH4 TOUCH (unmatched) · TOUCH5 TOUCH (unmatched) · TOUCH6 TOUCH (unmatched) · TOUCH7 TOUCH (unmatched) · TOUCH8 TOUCH (unmatched) · TOUCH9 TOUCH (unmatched) |
 
 <a name="circuit-3"></a>
 ### Removable · SD0 · TF-001B
@@ -224,7 +215,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B42 · USB · USB0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B42)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0151](../functional_block_connector_usb/example/example_0151/README.md) | USB0 USB-C (unmatched) |
+| [B42 · USB · USB0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B42)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0151](../functional_block_connector_usb/example/example_0151/README.md) | [USB0 USB-C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) |
 
 <a name="circuit-14"></a>
 ### Status · LED1 · WS2812B_3535FULL
@@ -242,7 +233,7 @@ The indicator makes the state of a supply or signal visible.
 |---|---|
 | [B44 · Switch · BOOT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B44)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0347](../functional_block_input_switch/example/example_0347/README.md) | BOOT0 Mini RA Tact (unmatched) |
 | [B45 · Switch · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B45)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0348](../functional_block_input_switch/example/example_0348/README.md) | RESET0 Mini RA Tact (unmatched) |
-| [B46 · Switch · POWER0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B46)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0349](../functional_block_input_switch/example/example_0349/README.md) | POWER0 SSSS811101 (unmatched) |
+| [B46 · Switch · POWER0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B46)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0349](../functional_block_input_switch/example/example_0349/README.md) | [POWER0 SSSS811101](https://oom.lt/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101) |
 
 <a name="circuit-16"></a>
 ### Bypass · 2 × 0.1uF · 10uF
@@ -268,7 +259,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B52 · Transient suppression · ESD0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B52)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [transient_suppression](../../navigation/functional_block/protection/transient_suppression/README.md) / [example_0006](../functional_block_protection_transient_suppression/example/example_0006/README.md) | ESD0 USBLC6-2SC6 (unmatched) |
+| [B52 · Transient suppression · ESD0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cef1e7&block=B52)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [transient_suppression](../../navigation/functional_block/protection/transient_suppression/README.md) / [example_0006](../functional_block_protection_transient_suppression/example/example_0006/README.md) | [ESD0 USBLC6-2SC6](https://oom.lt/electronic_diode_esd_array_sot_23_6_stmicroelectronics_usblc6_2sc6) |
 
 <a name="circuit-19"></a>
 ### Test contacts · BOOT · RST + 2 more

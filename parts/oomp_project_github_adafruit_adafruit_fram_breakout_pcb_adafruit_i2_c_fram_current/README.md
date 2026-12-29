@@ -48,7 +48,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fe2b06) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_fram_breakout_pcb_adafruit_i2_c_fram_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [memory](../../navigation/board_pattern/memory/README.md) / [i2c](../../navigation/board_pattern/memory/i2c/README.md) / [example_0003](../board_pattern_memory_i2c/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [storage](../../navigation/board_pattern/storage/README.md) / [fram](../../navigation/board_pattern/storage/fram/README.md) / [example_0003](../board_pattern_storage_fram/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit I2 C FRAM modules">](oomp_normalized/presentation/module_square.svg)
 

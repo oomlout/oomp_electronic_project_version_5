@@ -1,5 +1,5 @@
 {
-  "count": 16,
+  "count": 14,
   "components": [
     {
       "reference": "AL1",
@@ -364,77 +364,42 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
         "inferred": {
-          "kind": null,
+          "kind": "switch",
           "package_size": null,
           "value": "SPST_TACT-EVQQ2",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "net conflict"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
+            "score": 0.9,
+            "reasons": [
+              "net conflict"
+            ]
+          }
+        ],
+        "variant_review": {
+          "decision": "conflict",
+          "geometry": "8a3e0e205083",
+          "wiring": "2070682db960",
+          "footprint": "minimum met",
+          "deviations": {
+            "x_mm": 0.0,
+            "y_mm": 0.0,
+            "w_percent": 0.0,
+            "h_percent": 20.0
+          },
+          "contacts": "net conflict",
+          "order_confirmed": false,
+          "reason": "net conflict"
+        }
       },
       "generated_directory": "components/SW2"
-    },
-    {
-      "reference": "U2",
-      "fields": {
-        "reference": "U2",
-        "value": "MPR121",
-        "footprint": "QFN20_3MM_NOTHERMAL",
-        "library_id": "working-eagle-import:MPR121Q",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "MPR121",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U2"
-    },
-    {
-      "reference": "U4",
-      "fields": {
-        "reference": "U4",
-        "value": "MIC5225-3.3",
-        "footprint": "SOT23-5",
-        "library_id": "working-eagle-import:VREG_SOT23-5",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "MIC5225-3.3",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U4"
     },
     {
       "reference": "U$41",

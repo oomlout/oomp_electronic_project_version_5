@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **28 of 43 eligible references (65.1%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 56 other references. The PCB contains 50 footprints. Assembly placement coverage is unavailable.
+OOMP matched **30 of 41 eligible references (73.2%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 58 other references. The PCB contains 50 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -29,6 +29,7 @@ OOMP matched **28 of 43 eligible references (65.1%)**. Those matches cover 12 di
 | C16 | 1 | [`electronic_capacitor_0402_100_pico_farad`](https://oom.lt/electronic_capacitor_0402_100_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C17, C18 | 2 | [`electronic_capacitor_0402_16_pico_farad`](https://oom.lt/electronic_capacitor_0402_16_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP1, JP3 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| Q1, Q2 | 2 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | awaiting render |
 | R1, R2 | 2 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3 | 1 | [`electronic_resistor_0402_0_ohm`](https://oom.lt/electronic_resistor_0402_0_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5, R6 | 2 | [`electronic_resistor_0402_5100_ohm`](https://oom.lt/electronic_resistor_0402_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -43,17 +44,13 @@ OOMP matched **28 of 43 eligible references (65.1%)**. Those matches cover 12 di
 | C7 | TBD | _0402NO | The component value could not be normalized into an OOMP ID. |
 | C9 | TBD | _0402NO | The component value could not be normalized into an OOMP ID. |
 | CONN1 | STEMMA_I2C_QTSKINNY | JST_SH4_SKINNY | Component family was inferred, but package size was not. |
-| D1 | NSR0320 | SOD-323_MINI | Component family was inferred, but package size was not. |
-| D2 | NSR0320 | SOD-323_MINI | Component family was inferred, but package size was not. |
-| GND0 | TESTPOINT_1X3 | TESTPOINT_RECT_1X3MM | No supported OOMP component family could be inferred. |
+| D1 | NSR0320 | SOD-323_MINI | different land dimensions; verify mirrored pin numbering |
+| D2 | NSR0320 | SOD-323_MINI | different land dimensions; verify mirrored pin numbering |
 | L1 | 2nH | _0402 | The exact normalized component is not present in the OOMP parts directory. |
 | L2 | 0 ohm | _0402 | No supported OOMP component family could be inferred. |
 | LED1 | WS2812B_SK6805_1515 | SK6805_1515 | Component family was inferred, but package size was not. |
-| Q1 | BOOT0 | BTN_KMR2_4.6X2.8 | Component family was inferred, but package size was not. |
-| Q2 | reset | BTN_KMR2_4.6X2.8 | Component family was inferred, but package size was not. |
 | U$15 | ESP32-S2QFN54 | QFN40P700X700X90-57T400N | No supported OOMP component family could be inferred. |
-| VBAT0 | TESTPOINT_1X3 | TESTPOINT_RECT_1X3MM | No supported OOMP component family could be inferred. |
-| X6 | USB TYPE C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
+| X6 | USB TYPE C | USB_C_CUSB31-CFM2AX-01-X | Confirm the C165948 supplier code and shield contacts. |
 | Y1 | 40MHz | CRYSTAL_2X1.6 | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -70,7 +67,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14743f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_s2_pcb_adafruit_qt_py_esp32_s2_u_fl_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [usb](../../navigation/board_pattern/mcu_breakout/usb/README.md) / [example_0001](../board_pattern_mcu_breakout_usb/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [esp32](../../navigation/board_pattern/mcu/esp32/README.md) / [example_0005](../board_pattern_mcu_esp32/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit QT Py ESP32 S2 u FL modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -125,8 +122,8 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14743f&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0053](../functional_block_analog_diode/example/example_0053/README.md) | D1   NSR0320 (unmatched) |
-| [B9 · Diode · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14743f&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0100](../functional_block_analog_diode/example/example_0100/README.md) | D2   NSR0320 (unmatched) |
+| [B8 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14743f&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0053](../functional_block_analog_diode/example/example_0053/README.md) | [D1   NSR0320](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g) (candidate) |
+| [B9 · Diode · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14743f&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0100](../functional_block_analog_diode/example/example_0100/README.md) | [D2   NSR0320](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g) (candidate) |
 
 <a name="circuit-6"></a>
 ### Rail bias · 2 × 5.1K · 10K + 1 more
@@ -185,7 +182,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B20 · USB · X6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14743f&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0133](../functional_block_connector_usb/example/example_0133/README.md) | X6 USB TYPE C (unmatched) |
+| [B20 · USB · X6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14743f&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0133](../functional_block_connector_usb/example/example_0133/README.md) | [X6 USB TYPE C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) (candidate) |
 
 <a name="circuit-14"></a>
 ### Status · LED1 · WS2812B_SK6805_1515
@@ -201,7 +198,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B22 · Switch · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14743f&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0166](../functional_block_input_switch/example/example_0166/README.md) | Q1 BOOT0 (unmatched) |
+| [B22 · Switch · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14743f&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0166](../functional_block_input_switch/example/example_0166/README.md) | [Q1 BOOT0](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-16"></a>
 ### 3.3V rail bypass · 5 × 0.1uF · 5 × 1uF + 1 more
@@ -234,7 +231,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B36 · Reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14743f&block=B36)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0054](../functional_block_programming_reset/example/example_0054/README.md) | Q2 reset (unmatched) |
+| [B36 · Reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14743f&block=B36)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0054](../functional_block_programming_reset/example/example_0054/README.md) | [Q2 reset](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-19"></a>
 ### Reset bias · R1 · 10K

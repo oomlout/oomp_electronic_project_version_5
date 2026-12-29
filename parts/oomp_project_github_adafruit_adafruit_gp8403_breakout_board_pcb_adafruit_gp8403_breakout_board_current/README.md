@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 62 other references. The PCB contains 61 footprints. The last render placed 19 component models. Check model coverage for R6, D3, L1, U1, U3, D2, D4. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **24 of 30 eligible references (80.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 62 other references. The PCB contains 61 footprints. The last render placed 19 component models. Check model coverage for R6, D3, L1, U1, U3, D2, D4. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,6 +49,7 @@ OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 10 di
 | C8 | 1 | [`electronic_capacitor_0603_22_pico_farad`](https://oom.lt/electronic_capacitor_0603_22_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | CONN3, CONN4 | 2 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D1 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D2 | 1 | [`electronic_diode_schottky_sod_123_onsemi_mbr0540`](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0540) | MBR0540 contact map consistent, probable geometry. Representative family only. | unmatched |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2, R3, R4, R5, R7, R8 | 7 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -58,7 +59,6 @@ OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 10 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D2 | MBR0540 | SOD-123FL | Component family was inferred, but package size was not. |
 | D3 | H12VND5U | SOD-523 | Component family was inferred, but package size was not. |
 | D4 | H12VND5U | SOD-523 | Component family was inferred, but package size was not. |
 | L1 | 10uH | INDUCTOR_1007 | Component family was inferred, but package size was not. |
@@ -84,7 +84,7 @@ The last fabrication report lists **345 DRC violations** (46 errors and 299 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7f8f78) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_gp8403_breakout_board_pcb_adafruit_gp8403_breakout_board_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog_converter](../../navigation/board_pattern/analog_converter/README.md) / [dac](../../navigation/board_pattern/analog_converter/dac/README.md) / [i2c](../../navigation/board_pattern/analog_converter/dac/i2c/README.md) / [example_0001](../board_pattern_analog_converter_dac_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [dac](../../navigation/board_pattern/analog/dac/README.md) / [example_0007](../board_pattern_analog_dac/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit GP8403 Breakout Board modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -110,7 +110,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Switching converter · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7f8f78&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps61040](../../navigation/functional_block/power_supply/switching_converter/boost/tps61040/README.md) / [example_0001](../functional_block_power_supply_switching_converter_boost_tps61040/example/example_0001/README.md)<br>↳ Input bypass · C1 0.1uF · VCC to GND<br>↳ Input bypass · C2 10uF · VCC to GND | U3 TPS61040 (unmatched) · L1 10uH (unmatched) · D2 MBR0540 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B2 · Switching converter · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7f8f78&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps61040](../../navigation/functional_block/power_supply/switching_converter/boost/tps61040/README.md) / [example_0001](../functional_block_power_supply_switching_converter_boost_tps61040/example/example_0001/README.md)<br>↳ Input bypass · C1 0.1uF · VCC to GND<br>↳ Input bypass · C2 10uF · VCC to GND | U3 TPS61040 (unmatched) · L1 10uH (unmatched) · [D2 MBR0540](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0540) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-3"></a>
 ### Feedback · R6 · 87.6k

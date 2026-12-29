@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Spark Fun Qwiic To F Imager VL53 L5 CX
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0988 · f7782f
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0319/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical_distance_time_of_flight/example/example_0020/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_qwiic_to_f_imager_vl53_l5_cx_spark_fun_qwiic_to_f_imager_vl53_l5_cx_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 25.4 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Spark Fun I2 C Expander PCF8575
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0717 · b260b6
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_i2_c_expander_breakout_pcf8575_spark_fun_i2_c_expander_pcf8575_current/README.md) · [Board pattern](../../../board_pattern_interface_io_expander_i2c/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_i2_c_expander_breakout_pcf8575_spark_fun_i2_c_expander_pcf8575_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_i2_c_expander_breakout_pcf8575_spark_fun_i2_c_expander_pcf8575_current/README.md) · [Board pattern](../../../board_pattern_interface_io_expander/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_i2_c_expander_breakout_pcf8575_spark_fun_i2_c_expander_pcf8575_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 26.67 × 26.67 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

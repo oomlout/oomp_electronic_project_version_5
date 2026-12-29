@@ -63,7 +63,7 @@ OOMP matched **24 of 38 eligible references (63.2%)**. Those matches cover 8 dis
 | LDO0 | LP298XS | SOT23-5L | No supported OOMP component family could be inferred. |
 | LIPO0 | MCP73811/2 | SOT23-5L | No supported OOMP component family could be inferred. |
 | Q1 | PN2222 | SOT23-BEC | Component family was inferred, but package size was not. |
-| RESET/BOOT0 | EVQQ2 | EVQ-Q2 | PCB pad count or mounting type conflicts with the inferred part. |
+| RESET/BOOT0 | EVQQ2 | EVQ-Q2 | open contact |
 | U1 | MICROSD | MICRO-SD-SOCKET-PP | No supported OOMP component family could be inferred. |
 | U2 | KSSMINISWITCH | KSSMINI | No supported OOMP component family could be inferred. |
 | U$1 | ATMEGA32U4 | TQFP44 | No supported OOMP component family could be inferred. |
@@ -89,7 +89,7 @@ The last fabrication report lists **118 DRC violations** (63 errors and 55 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ea755f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_microtouch_microtouch_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [touchscreen](../../navigation/board_pattern/controller/touchscreen/README.md) / [example_0001](../board_pattern_controller_touchscreen/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [touchscreen](../../navigation/board_pattern/controller/touchscreen/README.md) / [example_0001](../board_pattern_controller_touchscreen/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Microtouch modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -220,7 +220,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B27 · Switch · RESET/BOOT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ea755f&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0388](../functional_block_input_switch/example/example_0388/README.md) | RESET/BOOT0 EVQQ2 (unmatched) |
+| [B27 · Switch · RESET/BOOT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ea755f&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0388](../functional_block_input_switch/example/example_0388/README.md) | [RESET/BOOT0 EVQQ2](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) (candidate) |
 | [B28 · Switch · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ea755f&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0389](../functional_block_input_switch/example/example_0389/README.md) | U2 KSSMINISWITCH (unmatched) |
 
 <a name="circuit-16"></a>

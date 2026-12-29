@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "30903f05e05ddc557c01ddd3cfe58e73db84c4ac9a2cb96d616722fb5dace93a",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "8455c9880fd2f5de15b978964d9be1384d69d651ef5b7e3902004347cb432fd1",
   "pcb_sha256": "e4ee72121babf2fa82bbd6463ead2aca10ae744b74ca8cf71ad8da7846ec3c35",
   "references": {
     "#GND1": {
@@ -1007,21 +1007,22 @@
       "candidates": []
     },
     "IC5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_dual_buffer_tssop_6_nexperia_74lvc2g34gw_125",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_dual_buffer_tssop_6_nexperia_74lvc2g34gw_125",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "74LVC2G34GW",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "JP1": {
       "status": "matched",
@@ -1074,6 +1075,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15",
+          "score": 0.3026,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc",
           "score": 0.2199,
           "reasons": [
@@ -1088,22 +1096,15 @@
           ]
         },
         {
+          "oomp_id": "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6",
+          "score": 0.1921,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_led_0805_red",
           "score": 0.1483,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1205_rgb",
-          "score": 0.1483,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0805_blue",
-          "score": 0.1464,
           "reasons": [
             "same component family"
           ]
@@ -1498,6 +1499,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_transistor_sot_363_dual_mosfet_n_channel_enhancement_mode_60_volt_onsemi_2n7002dw",
+          "score": 0.1858,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
           "score": 0.18,
           "reasons": [
@@ -1506,13 +1514,6 @@
         },
         {
           "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138",
-          "score": 0.1495,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002",
           "score": 0.1495,
           "reasons": [
             "same component family"
@@ -1980,11 +1981,11 @@
       "candidates": []
     },
     "X5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
       "inferred": {
         "kind": "connector",
         "package_size": null,
@@ -1992,45 +1993,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
-          "score": 0.3947,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-          "score": 0.3891,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-          "score": 0.3586,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
-          "score": 0.3231,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.2994,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "exact_order"
     }
   }
 }

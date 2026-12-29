@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # UART · Spark Fun MP3 Breakout VS1033 D
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0533 · ffd8c6
 

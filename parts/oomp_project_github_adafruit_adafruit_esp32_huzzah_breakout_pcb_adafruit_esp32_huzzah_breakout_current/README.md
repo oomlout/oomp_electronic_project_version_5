@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 22 eligible references (72.7%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 28 footprints. The last render placed 11 component models. Check model coverage for X1, D1, D5, SW2, D2, D3, SW1, D6, X2. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **18 of 22 eligible references (81.8%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 28 footprints. The last render placed 11 component models. Check model coverage for X1, D1, D5, SW2, D2, D3, SW1, D6, X2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -51,6 +51,7 @@ OOMP matched **16 of 22 eligible references (72.7%)**. Those matches cover 10 di
 | JP2, JP5 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_15_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_15_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1, SW2 | 2 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | unmatched |
 | U1 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$15, U$16 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
@@ -60,8 +61,6 @@ OOMP matched **16 of 22 eligible references (72.7%)**. Those matches cover 10 di
 | --- | --- | --- | --- |
 | D5 | MBR120 | SOD-123 | Component family was inferred, but package size was not. |
 | D6 | MBR120 | SOD-123 | Component family was inferred, but package size was not. |
-| SW1 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
-| SW2 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | X1 | ESP32_WROOM32 | WROOM32 | No supported OOMP component family could be inferred. |
 | X2 | JSTPH | JSTPH2 | No supported OOMP component family could be inferred. |
 
@@ -83,7 +82,7 @@ The last fabrication report lists **341 DRC violations** (33 errors and 308 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9f97d4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_esp32_huzzah_breakout_pcb_adafruit_esp32_huzzah_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [esp32](../../navigation/board_pattern/mcu_breakout/esp32/README.md) / [example_0009](../board_pattern_mcu_breakout_esp32/example/example_0009/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [esp32](../../navigation/board_pattern/mcu/esp32/README.md) / [example_0025](../board_pattern_mcu_esp32/example/example_0025/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit ESP32 Huzzah Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -106,7 +105,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9f97d4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0058](../functional_block_programming_reset/example/example_0058/README.md) | SW1 KMR2 (unmatched) · [C5 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [D1 1n4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) |
+| [B2 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9f97d4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0058](../functional_block_programming_reset/example/example_0058/README.md) | [SW1 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) · [C5 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [D1 1n4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) |
 
 <a name="circuit-3"></a>
 ### Activity · D3 · RED
@@ -167,7 +166,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Boot · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9f97d4&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0014](../functional_block_programming_boot/example/example_0014/README.md) | SW2 KMR2 (unmatched) |
+| [B11 · Boot · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9f97d4&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0014](../functional_block_programming_boot/example/example_0014/README.md) | [SW2 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

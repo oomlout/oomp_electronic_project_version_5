@@ -1,5 +1,5 @@
 {
-  "count": 10,
+  "count": 9,
   "components": [
     {
       "reference": "IC2",
@@ -16,48 +16,27 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_24_microchip_atsamd09d14a_mut",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "ATSAMD09D14A-MU",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_24_microchip_atsamd09d14a_mut",
+            "score": 0.9,
+            "reasons": [
+              "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
+            ]
+          }
+        ]
       },
       "generated_directory": "components/IC2"
-    },
-    {
-      "reference": "IC3",
-      "fields": {
-        "reference": "IC3",
-        "value": "741G125DBVAHCT",
-        "footprint": "SOT23-5",
-        "library_id": "working-eagle-import:741G125DBVAHCT",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "741G125DBVAHCT",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/IC3"
     },
     {
       "reference": "LED1",

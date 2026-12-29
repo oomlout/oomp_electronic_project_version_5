@@ -78,7 +78,7 @@ The last fabrication report lists **102 DRC violations** (16 errors and 86 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=728496) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ad5693_r_breakout_board_pcb_adafruit_ad5693_r_breakout_board_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [dac](../../navigation/board_pattern/analog/dac/README.md) / [example_0003](../board_pattern_analog_dac/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [dac](../../navigation/board_pattern/analog/dac/README.md) / [example_0003](../board_pattern_analog_dac/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit AD5693 R Breakout Board modules">](oomp_normalized/presentation/module_square.svg)
 

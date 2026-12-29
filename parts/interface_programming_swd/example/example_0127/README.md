@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # SWD · Adafruit Feather 32u4 Bluefruit LE
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [SWD](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [SWD](../../README.md)
 
 interface_programming_swd · example_0127 · cfb632
 
 A debug clock and bidirectional data line connect to the target.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_feather_32u4_bluefruit_le_pcb_adafruit_feather_32u4_bluefruit_le_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_avr/example/example_0027/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_feather_32u4_bluefruit_le_pcb_adafruit_feather_32u4_bluefruit_le_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_feather_32u4_bluefruit_le_pcb_adafruit_feather_32u4_bluefruit_le_current/README.md) · [Board pattern](../../../board_pattern_mcu_avr/example/example_0052/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_feather_32u4_bluefruit_le_pcb_adafruit_feather_32u4_bluefruit_le_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 50.8 × 22.86 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

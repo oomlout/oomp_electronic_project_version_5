@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "5644418ee7cb599c9050254ca454d17bc291e04dcbad7ed85c2b25fc3476c4f5",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "a54e460bc6aa46fbd68b055701d1d76db55cd9f4c0d28be278ae82b6a16c8038",
   "pcb_sha256": "568113170bc6699e4b9ccd44ee8e9b4f6fbcf151b7dbfccebe552538b6d25d59",
   "references": {
     "#FRAME1": {
@@ -467,7 +467,7 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_transistor_sot_363_dual_mosfet_n_channel_enhancement_mode_60_volt_onsemi_2n7002dw",
       "inferred": {
         "kind": "transistor",
         "package_size": null,
@@ -475,42 +475,14 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Verify dual-channel pin grouping"
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-          "score": 0.209,
+          "oomp_id": "electronic_transistor_sot_363_dual_mosfet_n_channel_enhancement_mode_60_volt_onsemi_2n7002dw",
+          "score": 0.9,
           "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-          "score": 0.1604,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002",
-          "score": 0.1583,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138",
-          "score": 0.1333,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_300_milliamp_cbi_mmbt7002k",
-          "score": 0.1332,
-          "reasons": [
-            "same component family"
+            "Verify dual-channel pin grouping"
           ]
         }
       ]
@@ -550,21 +522,22 @@
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MIC5225-3.3",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$1": {
       "status": "not_applicable",

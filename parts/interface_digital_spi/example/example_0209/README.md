@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # SPI · SMT Datalogger Shield Rev C
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
 
 interface_digital_spi · example_0209 · 74b4f3
 

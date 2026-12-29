@@ -37,17 +37,15 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 41 eligible references (26.8%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 61 footprints. The last render placed 4 component models. Check model coverage for U$18, R1, C1, U$14, U$17, U$15, C2, LED1, U$23, U$29, S1, R2, U$31, U$26, U$5, U$22, M1, U$28, U$20, U$12, U$11, LED2, U$32, U$13, U$33, U$21, IC1, RESET0, U$10, U$30. The match total includes 7 mounting holes. The component BOM excludes them.
+OOMP matched **4 of 41 eligible references (9.8%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 61 footprints. The last render placed 4 component models. Check model coverage for U$18, R1, C1, U$14, U$17, U$15, C2, LED1, U$23, U$29, S1, R2, U$31, U$26, U$5, U$22, M1, U$28, U$20, U$12, U$11, LED2, U$32, U$13, U$33, U$21, IC1, RESET0, U$10, U$30.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
-| GNDSTRIP1, GNDSTRIP2, VCCSTRIP1, VCCSTRIP2 | 4 | [`mechanical_mounting_hole_1_2_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_1_2_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | JP1, JP4 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP9 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_10_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| U$3, U$24, U$43 | 3 | [`mechanical_mounting_hole_1_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
 
@@ -55,6 +53,8 @@ OOMP matched **11 of 41 eligible references (26.8%)**. Those matches cover 5 dis
 | --- | --- | --- | --- |
 | C1 | C-US025-025X050 | C025-025X050 | Component family was inferred, but package size was not. |
 | C2 | C-US025-025X050 | C025-025X050 | Component family was inferred, but package size was not. |
+| GNDSTRIP1 | 12-STRIP | 12-STRIP | No supported OOMP component family could be inferred. |
+| GNDSTRIP2 | 12-STRIP | 12-STRIP | No supported OOMP component family could be inferred. |
 | IC1 | SMD-14 | SO-14NMW | No supported OOMP component family could be inferred. |
 | LED1 | LED3MM | LED3MM | Component family was inferred, but package size was not. |
 | LED2 | LED3MM | LED3MM | Component family was inferred, but package size was not. |
@@ -63,6 +63,7 @@ OOMP matched **11 of 41 eligible references (26.8%)**. Those matches cover 5 dis
 | R2 | R-US_0207/5V | 0207_5V | Component family was inferred, but package size was not. |
 | RESET0 | Reset | B3F-10XX | PCB pad count or mounting type conflicts with the inferred part. |
 | S1 | Reset | B3F-10XX | No supported OOMP component family could be inferred. |
+| U$3 | 5-STRIP | 5-STRIP | No supported OOMP component family could be inferred. |
 | U$5 | 3-STRIP | 3-STRIP | No supported OOMP component family could be inferred. |
 | U$10 | 3-STRIP | 3-STRIP | No supported OOMP component family could be inferred. |
 | U$11 | 3-STRIP | 3-STRIP | No supported OOMP component family could be inferred. |
@@ -76,6 +77,7 @@ OOMP matched **11 of 41 eligible references (26.8%)**. Those matches cover 5 dis
 | U$21 | 3-STRIP | 3-STRIP | No supported OOMP component family could be inferred. |
 | U$22 | 3-STRIP | 3-STRIP | No supported OOMP component family could be inferred. |
 | U$23 | 3-STRIP | 3-STRIP | No supported OOMP component family could be inferred. |
+| U$24 | 5-STRIP | 5-STRIP | No supported OOMP component family could be inferred. |
 | U$26 | 3-STRIP | 3-STRIP | No supported OOMP component family could be inferred. |
 | U$28 | 3-STRIP | 3-STRIP | No supported OOMP component family could be inferred. |
 | U$29 | 3-STRIP | 3-STRIP | No supported OOMP component family could be inferred. |
@@ -83,6 +85,9 @@ OOMP matched **11 of 41 eligible references (26.8%)**. Those matches cover 5 dis
 | U$31 | 3-STRIP | 3-STRIP | No supported OOMP component family could be inferred. |
 | U$32 | 3-STRIP | 3-STRIP | No supported OOMP component family could be inferred. |
 | U$33 | 3-STRIP | 3-STRIP | No supported OOMP component family could be inferred. |
+| U$43 | 5-STRIP | 5-STRIP | No supported OOMP component family could be inferred. |
+| VCCSTRIP1 | 12-STRIP | 12-STRIP | No supported OOMP component family could be inferred. |
+| VCCSTRIP2 | 12-STRIP | 12-STRIP | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -102,7 +107,7 @@ The last fabrication report lists **721 DRC violations** (459 errors and 262 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd2db5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_proto_shield_pcb_adafruit_proto_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [prototype_shield](../../navigation/board_pattern/prototype_shield/README.md) / [example_0008](../board_pattern_prototype_shield/example/example_0008/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [prototyping](../../navigation/board_pattern/prototyping/README.md) / [example_0021](../board_pattern_prototyping/example/example_0021/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Proto Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -184,13 +189,13 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B26 · Prototype strip · GNDSTRIP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd2db5&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [prototype_strip](../../navigation/functional_block/connector/prototype_strip/README.md) / [example_0001](../functional_block_connector_prototype_strip/example/example_0001/README.md) | [GNDSTRIP1 12-STRIP](https://oom.lt/mechanical_mounting_hole_1_2_mm_round_plated) |
-| [B27 · Prototype strip · GNDSTRIP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd2db5&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [prototype_strip](../../navigation/functional_block/connector/prototype_strip/README.md) / [example_0001](../functional_block_connector_prototype_strip/example/example_0001/README.md) | [GNDSTRIP2 12-STRIP](https://oom.lt/mechanical_mounting_hole_1_2_mm_round_plated) |
-| [B28 · Prototype strip · VCCSTRIP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd2db5&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [prototype_strip](../../navigation/functional_block/connector/prototype_strip/README.md) / [example_0002](../functional_block_connector_prototype_strip/example/example_0002/README.md) | [VCCSTRIP1 12-STRIP](https://oom.lt/mechanical_mounting_hole_1_2_mm_round_plated) |
-| [B29 · Prototype strip · VCCSTRIP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd2db5&block=B29)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [prototype_strip](../../navigation/functional_block/connector/prototype_strip/README.md) / [example_0002](../functional_block_connector_prototype_strip/example/example_0002/README.md) | [VCCSTRIP2 12-STRIP](https://oom.lt/mechanical_mounting_hole_1_2_mm_round_plated) |
-| [B30 · Prototype strip · U$24](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd2db5&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [prototype_strip](../../navigation/functional_block/connector/prototype_strip/README.md) / [example_0003](../functional_block_connector_prototype_strip/example/example_0003/README.md) | [U$24 5-STRIP](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
-| [B31 · Prototype strip · U$3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd2db5&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [prototype_strip](../../navigation/functional_block/connector/prototype_strip/README.md) / [example_0004](../functional_block_connector_prototype_strip/example/example_0004/README.md) | [U$3 5-STRIP](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
-| [B32 · Prototype strip · U$43](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd2db5&block=B32)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [prototype_strip](../../navigation/functional_block/connector/prototype_strip/README.md) / [example_0005](../functional_block_connector_prototype_strip/example/example_0005/README.md) | [U$43 5-STRIP](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
+| [B26 · Prototype strip · GNDSTRIP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd2db5&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [prototype_strip](../../navigation/functional_block/connector/prototype_strip/README.md) / [example_0001](../functional_block_connector_prototype_strip/example/example_0001/README.md) | GNDSTRIP1 12-STRIP (unmatched) |
+| [B27 · Prototype strip · GNDSTRIP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd2db5&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [prototype_strip](../../navigation/functional_block/connector/prototype_strip/README.md) / [example_0001](../functional_block_connector_prototype_strip/example/example_0001/README.md) | GNDSTRIP2 12-STRIP (unmatched) |
+| [B28 · Prototype strip · VCCSTRIP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd2db5&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [prototype_strip](../../navigation/functional_block/connector/prototype_strip/README.md) / [example_0002](../functional_block_connector_prototype_strip/example/example_0002/README.md) | VCCSTRIP1 12-STRIP (unmatched) |
+| [B29 · Prototype strip · VCCSTRIP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd2db5&block=B29)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [prototype_strip](../../navigation/functional_block/connector/prototype_strip/README.md) / [example_0002](../functional_block_connector_prototype_strip/example/example_0002/README.md) | VCCSTRIP2 12-STRIP (unmatched) |
+| [B30 · Prototype strip · U$24](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd2db5&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [prototype_strip](../../navigation/functional_block/connector/prototype_strip/README.md) / [example_0003](../functional_block_connector_prototype_strip/example/example_0003/README.md) | U$24 5-STRIP (unmatched) |
+| [B31 · Prototype strip · U$3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd2db5&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [prototype_strip](../../navigation/functional_block/connector/prototype_strip/README.md) / [example_0004](../functional_block_connector_prototype_strip/example/example_0004/README.md) | U$3 5-STRIP (unmatched) |
+| [B32 · Prototype strip · U$43](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fd2db5&block=B32)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [prototype_strip](../../navigation/functional_block/connector/prototype_strip/README.md) / [example_0005](../functional_block_connector_prototype_strip/example/example_0005/README.md) | U$43 5-STRIP (unmatched) |
 
 <a name="circuit-9"></a>
 ### Switch · S1 · Reset

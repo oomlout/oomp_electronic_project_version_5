@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **14 of 19 eligible references (73.7%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 46 other references. The PCB contains 43 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **16 of 19 eligible references (84.2%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 46 other references. The PCB contains 43 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -30,7 +30,9 @@ OOMP matched **14 of 19 eligible references (73.7%)**. Those matches cover 10 di
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2 | 2 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3 | 1 | [`electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | awaiting render |
+| R4 | 1 | [`electronic_resistor_0603_86600_ohm`](https://oom.lt/electronic_resistor_0603_86600_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5 | 1 | [`electronic_resistor_0603_120000_ohm`](https://oom.lt/electronic_resistor_0603_120000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R6 | 1 | [`electronic_resistor_0603_280000_ohm`](https://oom.lt/electronic_resistor_0603_280000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R8, R9 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U$1, U$17 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
@@ -38,8 +40,6 @@ OOMP matched **14 of 19 eligible references (73.7%)**. Those matches cover 10 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| R4 | 86.6K | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R6 | 280K | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
 | R7 | TBD | 0204_7 | Component family was inferred, but package size was not. |
 | SW1 | SMT_2DIP | DIPSWITCH_2PIN | No supported OOMP component family could be inferred. |
 | X1 | LT4316_DD | DFN10_3X3MM | No supported OOMP component family could be inferred. |
@@ -58,7 +58,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c66af0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ltc4316_pcb_adafruit_ltc4316_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c](../../navigation/board_pattern/interface/i2c/README.md) / [example_0016](../board_pattern_interface_i2c/example/example_0016/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c](../../navigation/board_pattern/interface/i2c/README.md) / [example_0016](../board_pattern_interface_i2c/example/example_0016/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit LTC4316 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -75,7 +75,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Address · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c66af0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0108](../functional_block_configuration_address/example/example_0108/README.md) | SW1 SMT_2DIP (unmatched) · [R2 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · R4 86.6K (unmatched) · [R5 120K](https://oom.lt/electronic_resistor_0603_120000_ohm) · R6 280K (unmatched) |
+| [B1 · Address · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c66af0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0108](../functional_block_configuration_address/example/example_0108/README.md) | SW1 SMT_2DIP (unmatched) · [R2 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R4 86.6K](https://oom.lt/electronic_resistor_0603_86600_ohm) · [R5 120K](https://oom.lt/electronic_resistor_0603_120000_ohm) · [R6 280K](https://oom.lt/electronic_resistor_0603_280000_ohm) |
 | [B2 · Address · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c66af0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [address](../../navigation/functional_block/configuration/address/README.md) / [example_0109](../functional_block_configuration_address/example/example_0109/README.md) | [R1 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · R7 TBD (unmatched) |
 
 <a name="circuit-2"></a>

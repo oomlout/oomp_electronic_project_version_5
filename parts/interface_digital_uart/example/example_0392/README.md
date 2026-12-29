@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # UART · Spark Fun GPS ZED F9 K
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0392 · bd1177
 

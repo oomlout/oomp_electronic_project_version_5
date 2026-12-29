@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # USB data · Spark Fun Digi XBee Explorer USB C
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [USB data](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [USB data](../../README.md)
 
 interface_digital_usb · example_0129 · 565d7b
 
 Look for a differential data pair. A USB-shaped power input alone does not establish a data connection.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_digi_xbee_explorer_usb_c_spark_fun_digi_xbee_explorer_usb_c_current/README.md) · [Board pattern](../../../board_pattern_carrier_xbee/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_digi_xbee_explorer_usb_c_spark_fun_digi_xbee_explorer_usb_c_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_digi_xbee_explorer_usb_c_spark_fun_digi_xbee_explorer_usb_c_current/README.md) · [Board pattern](../../../board_pattern_adapter_carrier/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_digi_xbee_explorer_usb_c_spark_fun_digi_xbee_explorer_usb_c_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 35.56 × 59.69 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

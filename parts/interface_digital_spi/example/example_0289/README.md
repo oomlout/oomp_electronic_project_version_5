@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # SPI · Adafruit Matrix Portal M4
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
 
 interface_digital_spi · example_0289 · a7e35e
 

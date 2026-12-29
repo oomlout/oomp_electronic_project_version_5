@@ -1,5 +1,5 @@
 {
-  "count": 16,
+  "count": 12,
   "components": [
     {
       "reference": "C7",
@@ -221,7 +221,7 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": "electronic_diode_schottky_sod_323",
+        "proposed_oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
         "inferred": {
           "kind": "diode",
           "package_size": null,
@@ -229,45 +229,32 @@
           "mpn": null
         },
         "reasons": [
-          "Component family was inferred, but package size was not."
+          "different land dimensions; verify mirrored pin numbering"
         ],
         "candidates": [
           {
-            "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-            "score": 0.4789,
+            "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+            "score": 0.9,
             "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-            "score": 0.4317,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-            "score": 0.4317,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-            "score": 0.4155,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.4068,
-            "reasons": [
-              "same component family"
+              "different land dimensions; verify mirrored pin numbering"
             ]
           }
-        ]
+        ],
+        "variant_review": {
+          "decision": "review",
+          "geometry": "4ee5d44182cb",
+          "wiring": "e92ee591246f",
+          "footprint": "different land dimensions",
+          "deviations": {
+            "x_mm": 0.04,
+            "y_mm": 0,
+            "w_percent": 42.85714286,
+            "h_percent": 3.61445783
+          },
+          "contacts": "consistent",
+          "order_confirmed": false,
+          "reason": "different land dimensions; verify mirrored pin numbering"
+        }
       },
       "generated_directory": "components/D1"
     },
@@ -286,7 +273,7 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": "electronic_diode_schottky_sod_323",
+        "proposed_oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
         "inferred": {
           "kind": "diode",
           "package_size": null,
@@ -294,76 +281,34 @@
           "mpn": null
         },
         "reasons": [
-          "Component family was inferred, but package size was not."
+          "different land dimensions; verify mirrored pin numbering"
         ],
         "candidates": [
           {
-            "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-            "score": 0.4789,
+            "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+            "score": 0.9,
             "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-            "score": 0.4317,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-            "score": 0.4317,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-            "score": 0.4155,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.4068,
-            "reasons": [
-              "same component family"
+              "different land dimensions; verify mirrored pin numbering"
             ]
           }
-        ]
+        ],
+        "variant_review": {
+          "decision": "review",
+          "geometry": "4ee5d44182cb",
+          "wiring": "e92ee591246f",
+          "footprint": "different land dimensions",
+          "deviations": {
+            "x_mm": 0.04,
+            "y_mm": 0,
+            "w_percent": 42.85714286,
+            "h_percent": 3.61445783
+          },
+          "contacts": "consistent",
+          "order_confirmed": false,
+          "reason": "different land dimensions; verify mirrored pin numbering"
+        }
       },
       "generated_directory": "components/D2"
-    },
-    {
-      "reference": "GND0",
-      "fields": {
-        "reference": "GND0",
-        "value": "TESTPOINT_1X3",
-        "footprint": "TESTPOINT_RECT_1X3MM",
-        "library_id": "working-eagle-import:TESTPOINT_1X3",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TESTPOINT_1X3",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/GND0"
     },
     {
       "reference": "L1",
@@ -392,38 +337,43 @@
         ],
         "candidates": [
           {
-            "oomp_id": "electronic_inductor_0603_33_nano_henry",
-            "score": 0.3764,
+            "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+            "score": 0.4708,
             "reasons": [
-              "same component family"
+              "same component family",
+              "same package size"
             ]
           },
           {
-            "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
-            "score": 0.3591,
+            "oomp_id": "electronic_inductor_0402_68_nano_henry",
+            "score": 0.466,
             "reasons": [
-              "same component family"
+              "same component family",
+              "same package size"
             ]
           },
           {
-            "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
-            "score": 0.3591,
+            "oomp_id": "electronic_inductor_0402_3_3_nano_henry",
+            "score": 0.4616,
             "reasons": [
-              "same component family"
+              "same component family",
+              "same package size"
             ]
           },
           {
-            "oomp_id": "electronic_inductor_1206_2_2_micro_henry",
-            "score": 0.35,
+            "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+            "score": 0.459,
             "reasons": [
-              "same component family"
+              "same component family",
+              "same package size"
             ]
           },
           {
-            "oomp_id": "electronic_inductor_0805_1_micro_henry",
-            "score": 0.3484,
+            "oomp_id": "electronic_inductor_0402_8_2_nano_henry",
+            "score": 0.459,
             "reasons": [
-              "same component family"
+              "same component family",
+              "same package size"
             ]
           }
         ]
@@ -525,136 +475,6 @@
       "generated_directory": "components/LED1"
     },
     {
-      "reference": "Q1",
-      "fields": {
-        "reference": "Q1",
-        "value": "BOOT0",
-        "footprint": "BTN_KMR2_4.6X2.8",
-        "library_id": "working-eagle-import:SWITCH_TACT_SMT4.6X2.8",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "transistor",
-          "package_size": null,
-          "value": "BOOT0",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_transistor_to_252_bipolar_pnp_80_volt_8_amp_onsemi_mjd45h11g",
-            "score": 0.0934,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_251_bipolar_npn_80_volt_8_amp_onsemi_mjd44h11_1g",
-            "score": 0.0901,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_251_bipolar_pnp_80_volt_8_amp_onsemi_mjd45h11_1g",
-            "score": 0.0901,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
-            "score": 0.0828,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
-            "score": 0.0828,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/Q1"
-    },
-    {
-      "reference": "Q2",
-      "fields": {
-        "reference": "Q2",
-        "value": "reset",
-        "footprint": "BTN_KMR2_4.6X2.8",
-        "library_id": "working-eagle-import:SWITCH_TACT_SMT4.6X2.8",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "transistor",
-          "package_size": null,
-          "value": "reset",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_transistor_to_252_bipolar_pnp_80_volt_8_amp_onsemi_mjd45h11g",
-            "score": 0.0842,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
-            "score": 0.0828,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
-            "score": 0.0828,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_251_bipolar_npn_80_volt_8_amp_onsemi_mjd44h11_1g",
-            "score": 0.0811,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_251_bipolar_pnp_80_volt_8_amp_onsemi_mjd45h11_1g",
-            "score": 0.0811,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/Q2"
-    },
-    {
       "reference": "U$15",
       "fields": {
         "reference": "U$15",
@@ -682,35 +502,6 @@
         "candidates": []
       },
       "generated_directory": "components/U_15"
-    },
-    {
-      "reference": "VBAT0",
-      "fields": {
-        "reference": "VBAT0",
-        "value": "TESTPOINT_1X3",
-        "footprint": "TESTPOINT_RECT_1X3MM",
-        "library_id": "working-eagle-import:TESTPOINT_1X3",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TESTPOINT_1X3",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/VBAT0"
     },
     {
       "reference": "X1",
@@ -756,7 +547,7 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
         "inferred": {
           "kind": "connector",
           "package_size": null,
@@ -764,42 +555,14 @@
           "mpn": null
         },
         "reasons": [
-          "Component family was inferred, but package size was not."
+          "Confirm the C165948 supplier code and shield contacts."
         ],
         "candidates": [
           {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
-            "score": 0.3947,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-            "score": 0.3891,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
             "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-            "score": 0.3586,
+            "score": 0.9,
             "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
-            "score": 0.3231,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_sma_edge_mount",
-            "score": 0.2994,
-            "reasons": [
-              "same component family"
+              "Confirm the C165948 supplier code and shield contacts."
             ]
           }
         ]

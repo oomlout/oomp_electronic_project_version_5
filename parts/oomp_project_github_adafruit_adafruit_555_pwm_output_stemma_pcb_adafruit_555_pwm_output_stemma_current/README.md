@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **14 of 21 eligible references (66.7%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 44 other references. The PCB contains 43 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **18 of 21 eligible references (85.7%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 44 other references. The PCB contains 43 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -32,6 +32,10 @@ OOMP matched **14 of 21 eligible references (66.7%)**. Those matches cover 10 di
 | R1 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3 | 1 | [`electronic_resistor_0603_33000_ohm`](https://oom.lt/electronic_resistor_0603_33000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4 | 1 | [`electronic_resistor_0603_1000000_ohm`](https://oom.lt/electronic_resistor_0603_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R5 | 1 | [`electronic_resistor_0603_2800_ohm`](https://oom.lt/electronic_resistor_0603_2800_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| SW1 | 1 | [`electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101`](https://oom.lt/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| U1 | 1 | [`electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125`](https://oom.lt/electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U$1, U$8 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -40,10 +44,6 @@ OOMP matched **14 of 21 eligible references (66.7%)**. Those matches cover 10 di
 | --- | --- | --- | --- |
 | IC1 | TLC555 | SO08 | No supported OOMP component family could be inferred. |
 | R2 | 3314J-1-503E 50K | RTRIM3314J | PCB pad count or mounting type conflicts with the inferred part. |
-| R5 | 2.8K | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
-| SW1 | SLIDE_SWITCH | SPDT_SMT_SSSS811101 | No supported OOMP component family could be inferred. |
-| U1 | 74HC1G04 | SC70-5 | No supported OOMP component family could be inferred. |
-| U2 | MIC5225-5.0 | SOT23-5 | No supported OOMP component family could be inferred. |
 | X4 | JST PH 3 | JSTPH3 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -60,7 +60,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_555_pwm_output_stemma_pcb_adafruit_555_pwm_output_stemma_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [timer](../../navigation/board_pattern/clock/timer/README.md) / [example_0003](../board_pattern_clock_timer/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [timer](../../navigation/board_pattern/clock/timer/README.md) / [example_0003](../board_pattern_clock_timer/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 555 PWM Output STEMMA modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -77,7 +77,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Timer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [tlc555](../../navigation/functional_block/clock/timer/tlc555/README.md) / [example_0001](../functional_block_clock_timer_tlc555/example/example_0001/README.md) | IC1 TLC555 (unmatched) · [C3 10 nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · SW1 SLIDE_SWITCH (unmatched) · R2 3314J-1-503E 50K (unmatched) · [R4 1Mohm](https://oom.lt/electronic_resistor_0603_1000000_ohm) · R5 2.8K (unmatched) · [C2 1 uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C4 10 nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
+| [B1 · Timer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [timer](../../navigation/functional_block/clock/timer/README.md) / [tlc555](../../navigation/functional_block/clock/timer/tlc555/README.md) / [example_0001](../functional_block_clock_timer_tlc555/example/example_0001/README.md) | IC1 TLC555 (unmatched) · [C3 10 nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [SW1 SLIDE_SWITCH](https://oom.lt/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101) · R2 3314J-1-503E 50K (unmatched) · [R4 1Mohm](https://oom.lt/electronic_resistor_0603_1000000_ohm) · [R5 2.8K](https://oom.lt/electronic_resistor_0603_2800_ohm) · [C2 1 uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C4 10 nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
 
 <a name="circuit-2"></a>
 ### Indicator · D2 · GREEN
@@ -102,7 +102,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/mic5225/README.md) / [example_0020](../functional_block_power_supply_linear_regulator_mic5225/example/example_0020/README.md)<br>↳ Input bypass · C5 1 uF · VIN to GND<br>↳ Output bypass · C1 10uF · +5V to GND (inferred, 2.47 mm) | U2 MIC5225-5.0 (unmatched) · [C5 1 uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B4 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/mic5225/README.md) / [example_0020](../functional_block_power_supply_linear_regulator_mic5225/example/example_0020/README.md)<br>↳ Input bypass · C5 1 uF · VIN to GND<br>↳ Output bypass · C1 10uF · +5V to GND (inferred, 2.47 mm) | [U2 MIC5225-5.0](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr) · [C5 1 uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 | [B9 · Local bypass for U2 (inferred) · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0769](../functional_block_power_supply_bypass/example/example_0769/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-5"></a>
@@ -125,7 +125,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Inverter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [inverter](../../navigation/functional_block/logic/inverter/README.md) / [74hc1g04](../../navigation/functional_block/logic/inverter/74hc1g04/README.md) / [example_0001](../functional_block_logic_inverter_74hc1g04/example/example_0001/README.md) | U1 74HC1G04 (unmatched) |
+| [B8 · Inverter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a99137&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [inverter](../../navigation/functional_block/logic/inverter/README.md) / [74hc1g04](../../navigation/functional_block/logic/inverter/74hc1g04/README.md) / [example_0001](../functional_block_logic_inverter_74hc1g04/example/example_0001/README.md) | [U1 74HC1G04](https://oom.lt/electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Adafruit DS2484 I2 C to 1 Wire Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0663 · a5277a
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_ds2484_i2_c_to_1_wire_bus_adapter_breakout_pcb_adafruit_ds2484_i2_c_to_1_wire_breakout_current/README.md) · [Board pattern](../../../board_pattern_interface_i2c/example/example_0010/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_ds2484_i2_c_to_1_wire_bus_adapter_breakout_pcb_adafruit_ds2484_i2_c_to_1_wire_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_ds2484_i2_c_to_1_wire_bus_adapter_breakout_pcb_adafruit_ds2484_i2_c_to_1_wire_breakout_current/README.md) · [Board pattern](../../../board_pattern_interface_i2c_one_wire/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_ds2484_i2_c_to_1_wire_bus_adapter_breakout_pcb_adafruit_ds2484_i2_c_to_1_wire_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 17.78 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

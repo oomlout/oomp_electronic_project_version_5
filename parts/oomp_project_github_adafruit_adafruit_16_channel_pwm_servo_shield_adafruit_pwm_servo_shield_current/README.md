@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **14 of 28 eligible references (50.0%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 80 other references. The PCB contains 50 footprints. The last render placed 11 component models. Check model coverage for J1, R13, C2, R12, JP6, LED2, U1, JP5, R11, Q1, R14, JP1, R2, U$44, JP2, LED1, SW1.
+OOMP matched **20 of 28 eligible references (71.4%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 80 other references. The PCB contains 50 footprints. The last render placed 11 component models. Check model coverage for J1, R13, C2, R12, JP6, LED2, U1, JP5, R11, Q1, R14, JP1, R2, U$44, JP2, LED1, SW1.
 
 ### Matched parts
 
@@ -53,6 +53,9 @@ OOMP matched **14 of 28 eligible references (50.0%)**. Those matches cover 10 di
 | R1 | 1 | [`electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | placed |
 | R3, R4, R7 | 3 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R10 | 2 | [`electronic_resistor_0805_470_ohm`](https://oom.lt/electronic_resistor_0805_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R11, R12, R13, R14 | 4 | [`electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | unmatched |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, minimum met geometry. Representative family only. | unmatched |
+| U1 | 1 | [`electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118`](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -65,12 +68,6 @@ OOMP matched **14 of 28 eligible references (50.0%)**. Those matches cover 10 di
 | JP6 | HEADER-3X04 | 3X04 | Component family was inferred, but package size was not. |
 | Q1 | IRLML6401 | SOT23-WIDE | Component family was inferred, but package size was not. |
 | R2 | 10K | RESPACK_4X0603 | Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance. |
-| R11 | 220 | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R12 | 220 | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R13 | 220 | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R14 | 220 | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
-| SW1 | SPST_TACT-EVQQ2 | EVQ-Q2 | No supported OOMP component family could be inferred. |
-| U1 | PCA9685 | TSSOP28 | No supported OOMP component family could be inferred. |
 | U$44 | ARDUINO_R3_ICSP | ARDUINOR3_ICSP | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -91,7 +88,7 @@ The last fabrication report lists **299 DRC violations** (7 errors and 292 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46993b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_shield_adafruit_pwm_servo_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [servo_shield](../../navigation/board_pattern/servo_shield/README.md) / [i2c](../../navigation/board_pattern/servo_shield/i2c/README.md) / [example_0001](../board_pattern_servo_shield_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [servo](../../navigation/board_pattern/drive/servo/README.md) / [example_0004](../board_pattern_drive_servo/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit PWM Servo Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -109,10 +106,10 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 |---|---|
 | [B1 · Resistor network · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46993b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0086](../functional_block_configuration_resistor_network/example/example_0086/README.md) | [R1 10K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) |
 | [B2 · Resistor network · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46993b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0087](../functional_block_configuration_resistor_network/example/example_0087/README.md) | R2 10K (unmatched) |
-| [B3 · Resistor network · R11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46993b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0088](../functional_block_configuration_resistor_network/example/example_0088/README.md) | R11 220 (unmatched) |
-| [B4 · Resistor network · R12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46993b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0089](../functional_block_configuration_resistor_network/example/example_0089/README.md) | R12 220 (unmatched) |
-| [B5 · Resistor network · R13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46993b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0090](../functional_block_configuration_resistor_network/example/example_0090/README.md) | R13 220 (unmatched) |
-| [B6 · Resistor network · R14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46993b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0091](../functional_block_configuration_resistor_network/example/example_0091/README.md) | R14 220 (unmatched) |
+| [B3 · Resistor network · R11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46993b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0088](../functional_block_configuration_resistor_network/example/example_0088/README.md) | [R11 220](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) |
+| [B4 · Resistor network · R12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46993b&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0089](../functional_block_configuration_resistor_network/example/example_0089/README.md) | [R12 220](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) |
+| [B5 · Resistor network · R13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46993b&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0090](../functional_block_configuration_resistor_network/example/example_0090/README.md) | [R13 220](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) |
+| [B6 · Resistor network · R14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46993b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0091](../functional_block_configuration_resistor_network/example/example_0091/README.md) | [R14 220](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) |
 
 <a name="circuit-2"></a>
 ### Indicator · GREEN · RED
@@ -136,7 +133,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Pwm · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46993b&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [pwm](../../navigation/functional_block/drive/pwm/README.md) / [pca9685](../../navigation/functional_block/drive/pwm/pca9685/README.md) / [example_0002](../functional_block_drive_pwm_pca9685/example/example_0002/README.md)<br>↳ Local bypass · C1 10uF · VCC to GND | U1 PCA9685 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B10 · Pwm · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46993b&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [pwm](../../navigation/functional_block/drive/pwm/README.md) / [pca9685](../../navigation/functional_block/drive/pwm/pca9685/README.md) / [example_0002](../functional_block_drive_pwm_pca9685/example/example_0002/README.md)<br>↳ Local bypass · C1 10uF · VCC to GND | [U1 PCA9685](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-5"></a>
 ### Rail bias · R7 · 10K
@@ -217,7 +214,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B29 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46993b&block=B29)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0137](../functional_block_input_switch/example/example_0137/README.md) | SW1 SPST_TACT-EVQQ2 (unmatched) |
+| [B29 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=46993b&block=B29)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0137](../functional_block_input_switch/example/example_0137/README.md) | [SW1 SPST_TACT-EVQQ2](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
 
 <a name="circuit-15"></a>
 ### 5.0V rail bypass · C2 · 1000uF+ 6.3V

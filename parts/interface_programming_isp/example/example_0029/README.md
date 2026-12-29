@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # In-system programming · Spark Fun Teensy Adapter
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [In-system programming](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [In-system programming](../../README.md)
 
 interface_programming_isp · example_0029 · c7ef3d
 
 A programming header exposes the processor programming signals without removing the device.
 
-[Board overview](../../../oomp_project_github_sparkfun_teensy_arduino_shield_adapter_spark_fun_teensy_adapter_current/README.md) · [Board pattern](../../../board_pattern_passive_adapter_teensy/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_teensy_arduino_shield_adapter_spark_fun_teensy_adapter_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_teensy_arduino_shield_adapter_spark_fun_teensy_adapter_current/README.md) · [Board pattern](../../../board_pattern_adapter/example/example_0059/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_teensy_arduino_shield_adapter_spark_fun_teensy_adapter_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 53.34 × 59.69 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

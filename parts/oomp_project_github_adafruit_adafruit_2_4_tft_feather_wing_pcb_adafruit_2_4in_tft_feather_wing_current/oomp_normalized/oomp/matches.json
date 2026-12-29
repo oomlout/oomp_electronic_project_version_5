@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "354b663f0575069026a8b7219e26fe410d8c6b9b1575f505e34347da36da7d35",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "8d976f8983e872aa1f5d48ee2b3d009e2c72f9ea9817b9d11bd55ebc0037f4b2",
   "pcb_sha256": "c0aae91326773c37d74f0a13bf3e6779817cbb4660f35ac7444cd59c86d61d27",
   "references": {
     "#U$1": {
@@ -786,21 +786,22 @@
       "candidates": []
     },
     "IC1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_controller_resistive_touch_screen_tssop_16_texas_instruments_tsc2007ipwr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_controller_resistive_touch_screen_tssop_16_texas_instruments_tsc2007ipwr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "TSC2007PW",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "IC5": {
       "status": "unmatched",

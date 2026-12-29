@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · Graphic LCD Backpack
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0332 · 9e331d
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/README.md) · [Board pattern](../../../board_pattern_display_breakout_uart/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/README.md) · [Board pattern](../../../board_pattern_display_lcd/example/example_0006/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_graphic_lcd_serial_backpack_graphic_lcd_backpack_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 51.3842 × 28.194 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

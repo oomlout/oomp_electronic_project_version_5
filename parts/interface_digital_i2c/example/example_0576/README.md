@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # I²C · Adafruit S 35710 Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0576 · 8f0e80
 

@@ -1,7 +1,7 @@
 <!-- block-examples:start -->
 # Ws2812 examples
 
-[Parent function](../README.md) · 99 distinct designs · 104 occurrences
+[Parent function](../README.md) · 101 distinct designs · 106 occurrences
 
 | Example | Source board | Maker | Placements | Uses |
 |---|---|---|---:|---:|
@@ -104,4 +104,6 @@
 | [example_0097](example_0097/README.md) | Spark Fun XRP Controller · f97338 | sparkfun | 1 | 1 |
 | [example_0098](example_0098/README.md) | Spark Fun Thing Plus NORA W306 · fc9a1c | sparkfun | 1 | 1 |
 | [example_0099](example_0099/README.md) | Spark Fun Thing Plus ESP32 WROOM C · feec75 | sparkfun | 1 | 1 |
+| [example_0100](example_0100/README.md) | RP2040 Thing Plus · 27c9b5 | sparkfun | 1 | 1 |
+| [example_0101](example_0101/README.md) | RP2040 Mikro BUS · a476ca | sparkfun | 1 | 1 |
 <!-- block-examples:end -->

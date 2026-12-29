@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **25 of 36 eligible references (69.4%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 95 other references. The PCB contains 87 footprints. The last render placed 23 component models. Check model coverage for E$1, CONN1, X4, SW2, X3, LED2, SW1, D1, Q5, D3, IC1, IC4, E$2.
+OOMP matched **26 of 36 eligible references (72.2%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 95 other references. The PCB contains 87 footprints. The last render placed 23 component models. Check model coverage for E$1, CONN1, X4, SW2, X3, LED2, SW1, D1, Q5, D3, IC1, IC4, E$2.
 
 ### Matched parts
 
@@ -53,6 +53,7 @@ OOMP matched **25 of 36 eligible references (69.4%)**. Those matches cover 10 di
 | R3, R9 | 2 | [`electronic_resistor_0603_47000_ohm`](https://oom.lt/electronic_resistor_0603_47000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5 | 1 | [`electronic_resistor_0603_20000_ohm`](https://oom.lt/electronic_resistor_0603_20000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| X4 | 1 | [`electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329`](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) | 4UCONN-20329 contact map consistent, probable geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
@@ -68,7 +69,6 @@ OOMP matched **25 of 36 eligible references (69.4%)**. Those matches cover 10 di
 | SW1 | KMR2 | BTN_RKB2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | SW2 | KMR2 | BTN_RKB2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | X3 | ESP32-PICO-MINI-02MINI | ESP32-PICO-MINI | No supported OOMP component family could be inferred. |
-| X4 | 20329 | 4UCONN_20329_SLIM | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -88,7 +88,7 @@ The last fabrication report lists **298 DRC violations** (176 errors and 122 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35afdc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_esp32_pcb_adafruit_itsy_bitsy_esp32_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [esp32](../../navigation/board_pattern/mcu_breakout/esp32/README.md) / [example_0003](../board_pattern_mcu_breakout_esp32/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [esp32](../../navigation/board_pattern/mcu/esp32/README.md) / [example_0010](../board_pattern_mcu_esp32/example/example_0010/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Itsy Bitsy ESP32 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -203,7 +203,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B14 · USB · X4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35afdc&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0033](../functional_block_connector_usb/example/example_0033/README.md) | X4 20329 (unmatched) |
+| [B14 · USB · X4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35afdc&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0033](../functional_block_connector_usb/example/example_0033/README.md) | [X4 20329](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) |
 
 <a name="circuit-14"></a>
 ### Addressable LED · LED2 · WS2812B_SK6805_1515

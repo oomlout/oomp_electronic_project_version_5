@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "eead1bbb21efdd9db38117a19a5bb3e014025cea3bf67b11764a1e5789f97090",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "2458f6fe5c3d2bd33a392cdbcd8e71e90c41f46768928dddc6b2aa71d9c3475e",
   "pcb_sha256": "e6195aee69cfda011492aa3d42257f07a3ae4a11de570080fb75a5830156f1f8",
   "references": {
     "#GND1": {
@@ -259,21 +259,22 @@
       "candidates": []
     },
     "IC2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_clock_management_real_time_clock_soic_16_wide_maxim_integrated_ds3231sn_t_r",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_clock_management_real_time_clock_soic_16_wide_maxim_integrated_ds3231sn_t_r",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "DS3231/SO",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "JP1": {
       "status": "matched",

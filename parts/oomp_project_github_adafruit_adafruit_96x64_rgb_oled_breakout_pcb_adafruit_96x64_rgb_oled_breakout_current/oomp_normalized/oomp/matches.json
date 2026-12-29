@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "b4970d89d50457f9f17d1ac9c518a25cdbc9d80397d22b7a0414b7fe8a0017d2",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "0b4c24a7eb794f516f8353f581009005a01c83b84125509c1f33958ad4af60d9",
   "pcb_sha256": "a30cac5a1b4dfc060326bc499002b4c333b6b3cf70d9bb0253cfb95eaa510306",
   "references": {
     "#FRAME1": {
@@ -556,29 +556,29 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.4477,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.4375,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.4343,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_onsemi_1n4148w",
-          "score": 0.4015,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_st_semtech_1n4148w",
-          "score": 0.3779,
           "reasons": [
             "same component family"
           ]
@@ -586,21 +586,22 @@
       ]
     },
     "IC1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MIC5225-3.3",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "JP2": {
       "status": "matched",
@@ -818,38 +819,40 @@
       ]
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_boost_converter_adjustable_sot_23_5_onsemi_fan5331sx",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_power_management_boost_converter_adjustable_sot_23_5_onsemi_fan5331sx",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "FAN5331SX",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "74HC4050",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$9": {
       "status": "matched",

@@ -37,12 +37,13 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **15 of 22 eligible references (68.2%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 32 footprints. The last render placed 13 component models. Check model coverage for PWR0, L1, IC1, CN1, ISP6, BOOT0, X3, C5, L0.
+OOMP matched **16 of 22 eligible references (72.7%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 32 footprints. The last render placed 13 component models. Check model coverage for PWR0, L1, IC1, CN1, ISP6, BOOT0, X3, C5, L0.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
+| BOOT0 | 1 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, minimum met geometry. Representative family only. | unmatched |
 | C1, C4, C6, C7 | 4 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C2, C3 | 2 | [`electronic_capacitor_0805_18_pico_farad`](https://oom.lt/electronic_capacitor_0805_18_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP1, JP5 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_15_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_15_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -56,7 +57,6 @@ OOMP matched **15 of 22 eligible references (68.2%)**. Those matches cover 8 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| BOOT0 | EVQQ2 | EVQ-Q2 | No supported OOMP component family could be inferred. |
 | C5 | 10uF | A_3216-18R | The exact normalized component is not present in the OOMP parts directory. |
 | CN1 | MiniB USB | USB-MINIB | Component family was inferred, but package size was not. |
 | IC1 | ATMEGA32U4-AU | TQFP44 | No supported OOMP component family could be inferred. |
@@ -82,7 +82,7 @@ The last fabrication report lists **144 DRC violations** (113 errors and 31 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5aeb51) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_atmega32u4_breakout_board_atmega32u4_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [usb](../../navigation/board_pattern/mcu_breakout/usb/README.md) / [example_0003](../board_pattern_mcu_breakout_usb/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0025](../board_pattern_mcu_avr/example/example_0025/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ATmega32u4 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -188,7 +188,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · Switch · BOOT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5aeb51&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0156](../functional_block_input_switch/example/example_0156/README.md) | BOOT0 EVQQ2 (unmatched) |
+| [B16 · Switch · BOOT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5aeb51&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0156](../functional_block_input_switch/example/example_0156/README.md) | [BOOT0 EVQQ2](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
 
 <a name="circuit-13"></a>
 ### +3V3 rail bypass · C1 · 0.1uF

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 20 eligible references (65.0%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 25 footprints. The last render placed 12 component models. Check model coverage for X3, SW1, D1, Y1, L0, U2, IC1, X1.
+OOMP matched **17 of 20 eligible references (85.0%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 25 footprints. The last render placed 12 component models. Check model coverage for X3, SW1, D1, Y1, L0, U2, IC1, X1.
 
 ### Matched parts
 
@@ -45,23 +45,23 @@ OOMP matched **13 of 20 eligible references (65.0%)**. Those matches cover 8 dis
 | --- | ---: | --- | --- | --- |
 | C6, C7, C8 | 3 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C9, C14 | 2 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC1 | 1 | [`electronic_ic_microcontroller_8_bit_avr_qfn_44_7_mm_x_7_mm_microchip_atmega32u4_mu`](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_qfn_44_7_mm_x_7_mm_microchip_atmega32u4_mu) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_5_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP2, JP4 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_14_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_14_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | L0 | 1 | [`electronic_led_0805_red`](https://oom.lt/electronic_led_0805_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | R4, R5 | 2 | [`electronic_resistor_0603_22_ohm`](https://oom.lt/electronic_resistor_0603_22_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7 | 1 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R9 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | unmatched |
+| U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| X3 | 1 | [`electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329`](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) | 4UCONN-20329 contact map consistent, probable geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | D1 | MBR120 | SOD-123 | Component family was inferred, but package size was not. |
-| IC1 | ATMEGA32U4-MU | TQFN44_7MM | No supported OOMP component family could be inferred. |
-| SW1 | SPST_TACT-KMR2 | KMR2 | No supported OOMP component family could be inferred. |
-| U2 | MIC5225-5.0 | SOT23-5 | No supported OOMP component family could be inferred. |
 | X1 | CON_JST_PH_2PIN | JSTPH2 | No supported OOMP component family could be inferred. |
-| X3 | microUSB | 4UCONN_20329_V2 | No supported OOMP component family could be inferred. |
 | Y1 | 16MHz | RESONATOR-SMD | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -82,7 +82,7 @@ The last fabrication report lists **356 DRC violations** (76 errors and 280 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bd6e5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_32u4_pcb_itsy_bitsy_32u4_5_v_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [avr](../../navigation/board_pattern/mcu_breakout/avr/README.md) / [example_0002](../board_pattern_mcu_breakout_avr/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0004](../board_pattern_mcu_avr/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Itsy Bitsy 32u4 5 V modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -105,7 +105,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Microcontroller · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bd6e5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atmega32](../../navigation/functional_block/controller/microcontroller/atmega32/README.md) / [example_0001](../functional_block_controller_microcontroller_atmega32/example/example_0001/README.md)<br>↳ Local bypass · C7 10uF · +5V to GND | IC1 ATMEGA32U4-MU (unmatched) · [C7 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B2 · Microcontroller · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bd6e5&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atmega32](../../navigation/functional_block/controller/microcontroller/atmega32/README.md) / [example_0001](../functional_block_controller_microcontroller_atmega32/example/example_0001/README.md)<br>↳ Local bypass · C7 10uF · +5V to GND | [IC1 ATMEGA32U4-MU](https://oom.lt/electronic_ic_microcontroller_8_bit_avr_qfn_44_7_mm_x_7_mm_microchip_atmega32u4_mu) · [C7 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-3"></a>
 ### Linear regulator · U2 · MIC5225-5.0
@@ -114,7 +114,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bd6e5&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522550](../../navigation/functional_block/power_supply/linear_regulator/mic522550/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_mic522550/example/example_0001/README.md)<br>↳ Input bypass · C6 10µF · VBAT to GND<br>↳ Output bypass · C8 10µF · +5V to GND | U2 MIC5225-5.0 (unmatched) · [C6 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B3 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bd6e5&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522550](../../navigation/functional_block/power_supply/linear_regulator/mic522550/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_mic522550/example/example_0001/README.md)<br>↳ Input bypass · C6 10µF · VBAT to GND<br>↳ Output bypass · C8 10µF · +5V to GND | [U2 MIC5225-5.0](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr) · [C6 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-4"></a>
 ### Diode · D1 · MBR120
@@ -189,7 +189,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B14 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bd6e5&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0006](../functional_block_connector_usb/example/example_0006/README.md) | X3 microUSB (unmatched) |
+| [B14 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bd6e5&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0006](../functional_block_connector_usb/example/example_0006/README.md) | [X3 microUSB](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) |
 
 <a name="circuit-14"></a>
 ### 3.3V rail bypass · C9 · 1uF
@@ -205,7 +205,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bd6e5&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0033](../functional_block_programming_reset/example/example_0033/README.md) | SW1 SPST_TACT-KMR2 (unmatched) |
+| [B16 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bd6e5&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0033](../functional_block_programming_reset/example/example_0033/README.md) | [SW1 SPST_TACT-KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

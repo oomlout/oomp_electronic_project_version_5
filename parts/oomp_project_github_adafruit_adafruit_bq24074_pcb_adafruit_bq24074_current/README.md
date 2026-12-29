@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **27 of 35 eligible references (77.1%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 50 other references. The PCB contains 46 footprints. The last render placed 21 component models. Check model coverage for D2, SYSOUT0, X2, R3, JP2, D4, X4, X3, JP4, BATT0. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **28 of 35 eligible references (80.0%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 50 other references. The PCB contains 46 footprints. The last render placed 21 component models. Check model coverage for D2, SYSOUT0, X2, R3, JP2, D4, X4, X3, JP4, BATT0. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -51,6 +51,7 @@ OOMP matched **27 of 35 eligible references (77.1%)**. Those matches cover 11 di
 | JP3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_11_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R9 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2, R7, R8, R10, R11 | 5 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R3 | 1 | [`electronic_resistor_0603_590_ohm`](https://oom.lt/electronic_resistor_0603_590_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R4, R6 | 2 | [`electronic_resistor_0603_5100_ohm`](https://oom.lt/electronic_resistor_0603_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5 | 1 | [`electronic_resistor_0603_2000_ohm`](https://oom.lt/electronic_resistor_0603_2000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$3, U$4, U$11, U$12 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
@@ -62,9 +63,8 @@ OOMP matched **27 of 35 eligible references (77.1%)**. Those matches cover 11 di
 | BATT0 | JST 2PH | JST-PH-2-SMT-RA | No supported OOMP component family could be inferred. |
 | D2 | SK34A | SMADIODE | Component family was inferred, but package size was not. |
 | D4 | SK34A | SMADIODE | Component family was inferred, but package size was not. |
-| R3 | 590 | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
 | SYSOUT0 | JST 2PH | JST-PH-2-SMT-RA | No supported OOMP component family could be inferred. |
-| X2 | USB Type C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
+| X2 | USB Type C | USB_C_CUSB31-CFM2AX-01-X | Confirm the C165948 supplier code and shield contacts. |
 | X3 | 2.1mm DC | DCJACK_2MM_SMT | No supported OOMP component family could be inferred. |
 | X4 | BQ24074 | QFN16_3MM | No supported OOMP component family could be inferred. |
 
@@ -86,7 +86,7 @@ The last fabrication report lists **431 DRC violations** (111 errors and 320 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0edc6b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_bq24074_pcb_adafruit_bq24074_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [example_0002](../board_pattern_battery_charger/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [battery](../../navigation/board_pattern/power/battery/README.md) / [charger](../../navigation/board_pattern/power/battery/charger/README.md) / [example_0002](../board_pattern_power_battery_charger/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit BQ24074 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -116,7 +116,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Charge program · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0edc6b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charge_program](../../navigation/functional_block/battery/charge_program/README.md) / [example_0002](../functional_block_battery_charge_program/example/example_0002/README.md) | [R5 2K](https://oom.lt/electronic_resistor_0603_2000_ohm) · UNK0.5A0 SOLDERJUMPER (unmatched) · [R9 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · UNK1A0 SOLDERJUMPERCLOSED (unmatched) · R3 590 (unmatched) · UNK1.5A0 SOLDERJUMPER (unmatched) |
+| [B3 · Charge program · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0edc6b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charge_program](../../navigation/functional_block/battery/charge_program/README.md) / [example_0002](../functional_block_battery_charge_program/example/example_0002/README.md) | [R5 2K](https://oom.lt/electronic_resistor_0603_2000_ohm) · UNK0.5A0 SOLDERJUMPER (unmatched) · [R9 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · UNK1A0 SOLDERJUMPERCLOSED (unmatched) · [R3 590](https://oom.lt/electronic_resistor_0603_590_ohm) · UNK1.5A0 SOLDERJUMPER (unmatched) |
 
 <a name="circuit-4"></a>
 ### Temperature sense · R10 · 10K
@@ -233,7 +233,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B20 · USB · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0edc6b&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0010](../functional_block_connector_usb/example/example_0010/README.md) | X2 USB Type C (unmatched) |
+| [B20 · USB · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0edc6b&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0010](../functional_block_connector_usb/example/example_0010/README.md) | [X2 USB Type C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) (candidate) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

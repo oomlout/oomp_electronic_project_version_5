@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **28 of 35 eligible references (80.0%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 82 other references. The PCB contains 78 footprints. The last render placed 20 component models. Check model coverage for IC1, CONN4, CONN3, LED3, LED1, LED2, LED4. The match total includes 8 mounting holes. The component BOM excludes them.
+OOMP matched **24 of 35 eligible references (68.6%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 82 other references. The PCB contains 78 footprints. The last render placed 20 component models. Check model coverage for IC1, CONN4, CONN3, LED3, LED1, LED2, LED4. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -48,7 +48,6 @@ OOMP matched **28 of 35 eligible references (80.0%)**. Those matches cover 9 dis
 | C4 | 1 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D2 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| ENC1, ENC2, ENC3, ENC4 | 4 | [`mechanical_mounting_hole_1_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | JP1, JP5 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2, R3, R4, R5, R6, R7, R8, R9 | 9 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$3, U$17, U$19, U$21 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
@@ -59,6 +58,10 @@ OOMP matched **28 of 35 eligible references (80.0%)**. Those matches cover 9 dis
 | --- | --- | --- | --- |
 | CONN3 | STEMMA_I2C_QTRA | JST_SH4_RA | Component family was inferred, but package size was not. |
 | CONN4 | STEMMA_I2C_QTRA | JST_SH4_RA | Component family was inferred, but package size was not. |
+| ENC1 | ENCODER_PLUS_SWITCH_PEC11_BOURNS | PEC11+SWITCH | No supported OOMP component family could be inferred. |
+| ENC2 | ENCODER_PLUS_SWITCH_PEC11_BOURNS | PEC11+SWITCH | No supported OOMP component family could be inferred. |
+| ENC3 | ENCODER_PLUS_SWITCH_PEC11_BOURNS | PEC11+SWITCH | No supported OOMP component family could be inferred. |
+| ENC4 | ENCODER_PLUS_SWITCH_PEC11_BOURNS | PEC11+SWITCH | No supported OOMP component family could be inferred. |
 | IC1 | ATTINY8X7-MU | QFN24_4MM | No supported OOMP component family could be inferred. |
 | LED1 | WS2812B_SK6812E | NEO3535_REVERSE | Component family was inferred, but package size was not. |
 | LED2 | WS2812B_SK6812E | NEO3535_REVERSE | Component family was inferred, but package size was not. |
@@ -83,7 +86,7 @@ The last fabrication report lists **246 DRC violations** (40 errors and 206 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=209126) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_i2_c_quad_rotary_encoder_breakout_pcb_adafruit_i2_c_quad_rotary_encoder_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [encoder](../../navigation/board_pattern/input/encoder/README.md) / [i2c](../../navigation/board_pattern/input/encoder/i2c/README.md) / [example_0001](../board_pattern_input_encoder_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [encoder](../../navigation/board_pattern/input/encoder/README.md) / [example_0002](../board_pattern_input_encoder/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit I2 C Quad Rotary Encoder Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -164,10 +167,10 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Rotary encoder · ENC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=209126&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_encoder](../../navigation/functional_block/input/rotary_encoder/README.md) / [example_0001](../functional_block_input_rotary_encoder/example/example_0001/README.md) | [ENC1 ENCODER_PLUS_SWITCH_PEC11_BOURNS](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
-| [B12 · Rotary encoder · ENC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=209126&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_encoder](../../navigation/functional_block/input/rotary_encoder/README.md) / [example_0002](../functional_block_input_rotary_encoder/example/example_0002/README.md) | [ENC2 ENCODER_PLUS_SWITCH_PEC11_BOURNS](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
-| [B13 · Rotary encoder · ENC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=209126&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_encoder](../../navigation/functional_block/input/rotary_encoder/README.md) / [example_0003](../functional_block_input_rotary_encoder/example/example_0003/README.md) | [ENC3 ENCODER_PLUS_SWITCH_PEC11_BOURNS](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
-| [B14 · Rotary encoder · ENC4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=209126&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_encoder](../../navigation/functional_block/input/rotary_encoder/README.md) / [example_0004](../functional_block_input_rotary_encoder/example/example_0004/README.md) | [ENC4 ENCODER_PLUS_SWITCH_PEC11_BOURNS](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
+| [B11 · Rotary encoder · ENC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=209126&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_encoder](../../navigation/functional_block/input/rotary_encoder/README.md) / [example_0001](../functional_block_input_rotary_encoder/example/example_0001/README.md) | ENC1 ENCODER_PLUS_SWITCH_PEC11_BOURNS (unmatched) |
+| [B12 · Rotary encoder · ENC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=209126&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_encoder](../../navigation/functional_block/input/rotary_encoder/README.md) / [example_0002](../functional_block_input_rotary_encoder/example/example_0002/README.md) | ENC2 ENCODER_PLUS_SWITCH_PEC11_BOURNS (unmatched) |
+| [B13 · Rotary encoder · ENC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=209126&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_encoder](../../navigation/functional_block/input/rotary_encoder/README.md) / [example_0003](../functional_block_input_rotary_encoder/example/example_0003/README.md) | ENC3 ENCODER_PLUS_SWITCH_PEC11_BOURNS (unmatched) |
+| [B14 · Rotary encoder · ENC4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=209126&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_encoder](../../navigation/functional_block/input/rotary_encoder/README.md) / [example_0004](../functional_block_input_rotary_encoder/example/example_0004/README.md) | ENC4 ENCODER_PLUS_SWITCH_PEC11_BOURNS (unmatched) |
 
 <a name="circuit-10"></a>
 ### VCC rail bypass · 4 × 1uF · 2 × 10uF + 1 more

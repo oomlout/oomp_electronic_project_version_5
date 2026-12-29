@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # SWD · Adafruit Neo Key Trinkey
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [SWD](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [SWD](../../README.md)
 
 interface_programming_swd · example_0157 · fd40db
 
 A debug clock and bidirectional data line connect to the target.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_neo_key_trinkey_pcb_adafruit_neo_key_trinkey_current/README.md) · [Board pattern](../../../board_pattern_input_keypad_usb/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_neo_key_trinkey_pcb_adafruit_neo_key_trinkey_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_neo_key_trinkey_pcb_adafruit_neo_key_trinkey_current/README.md) · [Board pattern](../../../board_pattern_input_keypad/example/example_0009/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_neo_key_trinkey_pcb_adafruit_neo_key_trinkey_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 31.623 × 16.51 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

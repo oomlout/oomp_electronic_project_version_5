@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # UART · Spark Fun Micro Mod Function SARA R5
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0110 · 336550
 

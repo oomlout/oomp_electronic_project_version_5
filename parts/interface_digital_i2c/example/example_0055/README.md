@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Triple Axis Accelerometer Gyro Breakout MPU 6050
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0055 · 0cc5a5
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_mpu_6050_breakout_triple_axis_accelerometer_gyro_breakout_mpu_6050_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0013/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_mpu_6050_breakout_triple_axis_accelerometer_gyro_breakout_mpu_6050_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_mpu_6050_breakout_triple_axis_accelerometer_gyro_breakout_mpu_6050_current/README.md) · [Board pattern](../../../board_pattern_sensor_motion_imu_six_axis/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_mpu_6050_breakout_triple_axis_accelerometer_gyro_breakout_mpu_6050_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 15.24 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

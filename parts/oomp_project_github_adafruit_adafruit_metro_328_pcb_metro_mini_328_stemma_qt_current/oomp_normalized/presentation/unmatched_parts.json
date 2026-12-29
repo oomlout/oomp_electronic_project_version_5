@@ -1,5 +1,5 @@
 {
-  "count": 7,
+  "count": 5,
   "components": [
     {
       "reference": "D1",
@@ -35,6 +35,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g",
+            "score": 0.4221,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
             "score": 0.4152,
             "reasons": [
@@ -49,15 +56,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-            "score": 0.3732,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-            "score": 0.3732,
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.3852,
             "reasons": [
               "same component family"
             ]
@@ -65,64 +65,6 @@
         ]
       },
       "generated_directory": "components/D1"
-    },
-    {
-      "reference": "RESET0",
-      "fields": {
-        "reference": "RESET0",
-        "value": "KMR2",
-        "footprint": "BTN_KMR2_4.6X2.8",
-        "library_id": "working-eagle-import:SWITCH_TACT_SMT4.6X2.8",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "resistor",
-          "package_size": null,
-          "value": "KMR2",
-          "mpn": null
-        },
-        "reasons": [
-          "PCB pad count or mounting type conflicts with the inferred part."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/RESET0"
-    },
-    {
-      "reference": "U1",
-      "fields": {
-        "reference": "U1",
-        "value": "MIC5225-5.0",
-        "footprint": "SOT23-5",
-        "library_id": "working-eagle-import:VREG_SOT23-5",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "MIC5225-5.0",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U1"
     },
     {
       "reference": "U2",
@@ -197,7 +139,7 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
         "inferred": {
           "kind": "connector",
           "package_size": null,
@@ -205,42 +147,14 @@
           "mpn": null
         },
         "reasons": [
-          "Component family was inferred, but package size was not."
+          "Confirm the C165948 supplier code and shield contacts."
         ],
         "candidates": [
           {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
-            "score": 0.4019,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
             "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-            "score": 0.3637,
+            "score": 0.9,
             "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-            "score": 0.3582,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
-            "score": 0.3273,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_sma_edge_mount",
-            "score": 0.3025,
-            "reasons": [
-              "same component family"
+              "Confirm the C165948 supplier code and shield contacts."
             ]
           }
         ]

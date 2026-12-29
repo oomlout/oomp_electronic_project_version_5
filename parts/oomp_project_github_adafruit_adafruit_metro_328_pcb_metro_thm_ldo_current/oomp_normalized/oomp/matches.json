@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "c01cdc993d05960e5a22f94cef43db8a6cae88941051611fe439bd5e1f1388ef",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "b3b3afc88635451995d7ab6edbc574ec430642e0db925d06b160139b6cd09ac7",
   "pcb_sha256": "7d293fddf2f5cba0850a4298e18e0bdc2ba17427b6fa9751df8738877af5b711",
   "references": {
     "#FRAME1": {
@@ -1166,29 +1166,29 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.4477,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.4375,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.4343,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_onsemi_1n4148w",
-          "score": 0.4015,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_st_semtech_1n4148w",
-          "score": 0.3779,
           "reasons": [
             "same component family"
           ]
@@ -1516,21 +1516,37 @@
       "candidates": []
     },
     "ON/OFF0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "EG1390",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "EG1390 contact map consistent, nominal geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "569339354bf3",
+        "wiring": "b6d41278572f",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "EG1390 contact map consistent, nominal geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "PC1": {
       "status": "unmatched",
@@ -1839,21 +1855,37 @@
       "candidates": []
     },
     "RESET0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
       "inferred": {
-        "kind": "resistor",
+        "kind": "switch",
         "package_size": null,
         "value": "SWITCH_TACT_SMT",
         "mpn": null
       },
       "reasons": [
-        "PCB pad count or mounting type conflicts with the inferred part."
+        "EVQ-Q2 contact map consistent, minimum met geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "8a3e0e205083",
+        "wiring": "2070682db960",
+        "footprint": "minimum met",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 20.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "EVQ-Q2 contact map consistent, minimum met geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "RESET-EN0": {
       "status": "not_applicable",
@@ -1962,17 +1994,25 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MIC5225-3.3",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Verify fixed MIC5225 pinout and NC pin 4. Check for a connected LP298X bypass."
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr",
+          "score": 0.9,
+          "reasons": [
+            "Verify fixed MIC5225 pinout and NC pin 4. Check for a connected LP298X bypass."
+          ]
+        }
+      ]
     },
     "U4": {
       "status": "unmatched",
@@ -2162,21 +2202,37 @@
       "candidates": []
     },
     "X3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
       "inferred": {
-        "kind": null,
+        "kind": "connector",
         "package_size": null,
         "value": "20329",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "4UCONN-20329 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "2f646e293f58",
+        "wiring": "5b9e0dbbbeda",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "4UCONN-20329 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "Y2": {
       "status": "unmatched",

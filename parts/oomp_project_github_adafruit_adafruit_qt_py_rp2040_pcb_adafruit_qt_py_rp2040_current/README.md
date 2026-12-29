@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **26 of 35 eligible references (74.3%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 54 other references. The PCB contains 42 footprints. The last render placed 23 component models. Check model coverage for X2, JP1, D1, SW2, CONN1, SW1, JP3, LED1, D2, U5, IC2, Y1.
+OOMP matched **28 of 35 eligible references (80.0%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 54 other references. The PCB contains 42 footprints. The last render placed 23 component models. Check model coverage for X2, JP1, D1, SW2, CONN1, SW1, JP3, LED1, D2, U5, IC2, Y1.
 
 ### Matched parts
 
@@ -53,6 +53,7 @@ OOMP matched **26 of 35 eligible references (74.3%)**. Those matches cover 11 di
 | R6, R16 | 2 | [`electronic_resistor_0402_1000_ohm`](https://oom.lt/electronic_resistor_0402_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R12, R13 | 2 | [`electronic_resistor_0402_5100_ohm`](https://oom.lt/electronic_resistor_0402_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R14, R15 | 2 | [`electronic_resistor_0402_27_ohm`](https://oom.lt/electronic_resistor_0402_27_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1, SW2 | 2 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | unmatched |
 | U1 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
@@ -60,13 +61,11 @@ OOMP matched **26 of 35 eligible references (74.3%)**. Those matches cover 11 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | CONN1 | STEMMA_I2C_QTSKINNY | JST_SH4_SKINNY | Component family was inferred, but package size was not. |
-| D1 | NSR0320 | SOD-323_MINI | Component family was inferred, but package size was not. |
-| D2 | NSR0320 | SOD-323_MINI | Component family was inferred, but package size was not. |
+| D1 | NSR0320 | SOD-323_MINI | different land dimensions |
+| D2 | NSR0320 | SOD-323_MINI | different land dimensions; verify mirrored pin numbering |
 | LED1 | WS2812B_SK6805_1515 | SK6805_1515 | Component family was inferred, but package size was not. |
-| SW1 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
-| SW2 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | U5 | 8MB QSPI Flash | USON8_4X4 | No supported OOMP component family could be inferred. |
-| X2 | USB Type C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
+| X2 | USB Type C | USB_C_CUSB31-CFM2AX-01-X | Confirm the C165948 supplier code and shield contacts. |
 | Y1 | 12MHZ | CRYSTAL_2.5X2 | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -87,7 +86,7 @@ The last fabrication report lists **439 DRC violations** (278 errors and 161 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68dfdc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [rp2040](../../navigation/board_pattern/mcu_breakout/rp2040/README.md) / [example_0005](../board_pattern_mcu_breakout_rp2040/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [rp2040](../../navigation/board_pattern/mcu/rp2040/README.md) / [example_0012](../board_pattern_mcu_rp2040/example/example_0012/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit QT Py RP2040 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -113,14 +112,14 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Boot · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68dfdc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0010](../functional_block_programming_boot/example/example_0010/README.md) | SW2 KMR2 (unmatched) · D2   NSR0320 (unmatched) · [R16 1K](https://oom.lt/electronic_resistor_0402_1000_ohm) |
+| [B2 · Boot · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68dfdc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0010](../functional_block_programming_boot/example/example_0010/README.md) | [SW2 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) · [D2   NSR0320](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g) (candidate) · [R16 1K](https://oom.lt/electronic_resistor_0402_1000_ohm) |
 
 <a name="circuit-3"></a>
 ### USB · X2 · USB Type C
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · USB · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68dfdc&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0074](../functional_block_connector_usb/example/example_0074/README.md) | X2 USB Type C (unmatched) · [R13 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R12 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R14 27](https://oom.lt/electronic_resistor_0402_27_ohm) · [R15 27](https://oom.lt/electronic_resistor_0402_27_ohm) |
+| [B3 · USB · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68dfdc&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0074](../functional_block_connector_usb/example/example_0074/README.md) | [X2 USB Type C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) (candidate) · [R13 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R12 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R14 27](https://oom.lt/electronic_resistor_0402_27_ohm) · [R15 27](https://oom.lt/electronic_resistor_0402_27_ohm) |
 
 <a name="circuit-4"></a>
 ### I²C · JST SH · CONN1 · 4 pads · 1 mm
@@ -152,7 +151,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68dfdc&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0053](../functional_block_analog_diode/example/example_0053/README.md) | D1   NSR0320 (unmatched) |
+| [B7 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68dfdc&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0053](../functional_block_analog_diode/example/example_0053/README.md) | [D1   NSR0320](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g) (candidate) |
 
 <a name="circuit-8"></a>
 ### Pullup · R3 · 10K
@@ -211,7 +210,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B20 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68dfdc&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0099](../functional_block_programming_reset/example/example_0099/README.md) | SW1 KMR2 (unmatched) |
+| [B20 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68dfdc&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0099](../functional_block_programming_reset/example/example_0099/README.md) | [SW1 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-15"></a>
 ### Reset bias · R9 · 10K

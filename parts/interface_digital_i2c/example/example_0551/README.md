@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Touch Shield
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0551 · 897d5d
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_touch_shield_touch_shield_current/README.md) · [Board pattern](../../../board_pattern_touch_shield_i2c/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_touch_shield_touch_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_touch_shield_touch_shield_current/README.md) · [Board pattern](../../../board_pattern_input_touch/example/example_0012/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_touch_shield_touch_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 53.34 × 59.69 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

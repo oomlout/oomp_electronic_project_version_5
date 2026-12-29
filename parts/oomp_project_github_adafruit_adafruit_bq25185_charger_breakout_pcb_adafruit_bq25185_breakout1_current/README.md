@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 75 other references. The PCB contains 69 footprints. The last render placed 16 component models. Check model coverage for CHG0, R9, D1, VBAT0, FAULT0, VSYSOK0, X3, D2, IC1, VSYS0. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **25 of 30 eligible references (83.3%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 75 other references. The PCB contains 69 footprints. The last render placed 16 component models. Check model coverage for CHG0, R9, D1, VBAT0, FAULT0, VSYSOK0, X3, D2, IC1, VSYS0. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -46,6 +46,7 @@ OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 12 di
 | C2, C3, C4 | 3 | [`electronic_capacitor_0805_22_micro_farad`](https://oom.lt/electronic_capacitor_0805_22_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | CHG0 | 1 | [`electronic_led_0805`](https://oom.lt/electronic_led_0805) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | FAULT0 | 1 | [`electronic_led_0805_red`](https://oom.lt/electronic_led_0805_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| IC1 | 1 | [`electronic_ic_power_management_single_cell_linear_battery_charger_wson_10_texas_instruments_bq25185dlhr`](https://oom.lt/electronic_ic_power_management_single_cell_linear_battery_charger_wson_10_texas_instruments_bq25185dlhr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | JP1, JP7 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2, R3 | 3 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4, R7, R12 | 3 | [`electronic_resistor_0603_5100_ohm`](https://oom.lt/electronic_resistor_0603_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -55,6 +56,7 @@ OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 12 di
 | R11 | 1 | [`electronic_resistor_0603_1200_ohm`](https://oom.lt/electronic_resistor_0603_1200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$11, U$16, U$18, U$19 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | VSYSOK0 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| X3 | 1 | [`electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12`](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 
 ### Unmatched parts
 
@@ -62,11 +64,9 @@ OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 12 di
 | --- | --- | --- | --- |
 | D1 | MBRX120 | SOD-123FL | Component family was inferred, but package size was not. |
 | D2 | MBRX120 | SOD-123FL | Component family was inferred, but package size was not. |
-| IC1 | BQ25185 | WSON10 | No supported OOMP component family could be inferred. |
 | R9 | 600 | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
 | VBAT0 | JST2PH | JSTPH2_BATT | No supported OOMP component family could be inferred. |
 | VSYS0 | JST2PH | JSTPH2_BATT | No supported OOMP component family could be inferred. |
-| X3 | USBC | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -86,7 +86,7 @@ The last fabrication report lists **246 DRC violations** (92 errors and 154 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=917c75) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_bq25185_charger_breakout_pcb_adafruit_bq25185_breakout1_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [example_0015](../board_pattern_battery_charger/example/example_0015/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [battery](../../navigation/board_pattern/power/battery/README.md) / [charger](../../navigation/board_pattern/power/battery/charger/README.md) / [example_0018](../board_pattern_power_battery_charger/example/example_0018/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit bq25185 Breakout1 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -101,7 +101,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Charger · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=917c75&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [bq25185](../../navigation/functional_block/battery/charger/bq25185/README.md) / [example_0001](../functional_block_battery_charger_bq25185/example/example_0001/README.md)<br>↳ Local bypass · C4 22uF · VBAT to GND | IC1 BQ25185 (unmatched) · [C2 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C4 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
+| [B1 · Charger · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=917c75&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [bq25185](../../navigation/functional_block/battery/charger/bq25185/README.md) / [example_0001](../functional_block_battery_charger_bq25185/example/example_0001/README.md)<br>↳ Local bypass · C4 22uF · VBAT to GND | [IC1 BQ25185](https://oom.lt/electronic_ic_power_management_single_cell_linear_battery_charger_wson_10_texas_instruments_bq25185dlhr) · [C2 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C4 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Diode or · D1 · MBRX120
@@ -196,7 +196,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=917c75&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0030](../functional_block_connector_usb/example/example_0030/README.md) | X3 USBC (unmatched) |
+| [B16 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=917c75&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0030](../functional_block_connector_usb/example/example_0030/README.md) | [X3 USBC](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

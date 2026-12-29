@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · Mi P Proto Back
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0174 · 5081dd
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_sparkfun_mi_p_proto_back_mi_p_proto_back_current/README.md) · [Board pattern](../../../board_pattern_passive_adapter/example/example_0014/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_mi_p_proto_back_mi_p_proto_back_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_mi_p_proto_back_mi_p_proto_back_current/README.md) · [Board pattern](../../../board_pattern_adapter/example/example_0023/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_mi_p_proto_back_mi_p_proto_back_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 69.91 × 61.32 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

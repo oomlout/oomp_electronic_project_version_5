@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "be76c710a05325ad875985ca95a14785afd6301a5b07aaa55433835efa67c6a1",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "0fa3a927f00988230bc53d69a21696f0e44c3be19062be7e279bdc5ffeab68aa",
   "pcb_sha256": "e68145e7c9088d87f604bd17bead60cc9af6c7a8a985c071ed887065dab1895e",
   "references": {
     "#GND1": {
@@ -786,21 +786,37 @@
       "candidates": []
     },
     "SW1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "KMR2",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "KMR2 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "baea3f7502d4",
+        "wiring": "ebc4aff0b3e0",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 10.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "KMR2 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "U$13": {
       "status": "not_applicable",

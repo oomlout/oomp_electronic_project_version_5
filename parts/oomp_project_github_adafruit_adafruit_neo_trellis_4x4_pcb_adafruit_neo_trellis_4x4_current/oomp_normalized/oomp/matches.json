@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "734a8bb4a7a5b91d5205697c8f5897bad59fed56f436be54330b2851defd92b5",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "4d220c53b1aa270494f5b0195c7bfa55be6efcba1592b2e1b43c56406ba1b49d",
   "pcb_sha256": "c5aed838188a5a9e207e0b8c1540ba438cc22ae07229671e9b2e1ad806f68ee4",
   "references": {
     "#GND1": {
@@ -1011,34 +1011,43 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_24_microchip_atsamd09d14a_mut",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "ATSAMD09D14A-MU",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_24_microchip_atsamd09d14a_mut",
+          "score": 0.9,
+          "reasons": [
+            "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
+          ]
+        }
+      ]
     },
     "IC3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_single_buffer_tri_state_sot_23_5_diodes_incorporated_74ahct1g125w5_7",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_single_buffer_tri_state_sot_23_5_diodes_incorporated_74ahct1g125w5_7",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "741G125DBVAHCT",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "JP1": {
       "status": "unmatched",

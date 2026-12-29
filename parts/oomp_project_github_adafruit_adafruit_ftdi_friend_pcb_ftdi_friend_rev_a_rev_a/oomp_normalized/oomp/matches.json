@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "ad9dde86094499e1d9ab6fa596897e0ef6b1d8649969dbcc544459eddcccd7ef",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "1cd080afacdcef8cad4573323c9fd01a6853b3ba91b988664c738fa39f2ef408",
   "pcb_sha256": "200312a3942aa4f5404943487c436a0aad903caaf89c95672c42c667e49fe25c",
   "references": {
     "#+3V1": {
@@ -224,6 +224,15 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+          "score": 0.9828,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "same normalized value"
+          ]
+        },
+        {
           "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
           "score": 0.9825,
           "reasons": [
@@ -252,15 +261,6 @@
         },
         {
           "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt_avx_taja475k016rnej",
-          "score": 0.7511,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_20_volt_avx_taja475k020rnej",
           "score": 0.7511,
           "reasons": [
             "same component family",
@@ -375,21 +375,22 @@
       "candidates": []
     },
     "IC1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "FT232RL",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "R1": {
       "status": "matched",

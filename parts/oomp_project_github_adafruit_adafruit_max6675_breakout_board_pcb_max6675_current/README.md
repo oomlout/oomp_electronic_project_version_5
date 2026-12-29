@@ -71,7 +71,7 @@ The last fabrication report lists **48 DRC violations** (2 errors and 46 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aa2d6b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_max6675_breakout_board_pcb_max6675_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0048](../board_pattern_sensor_breakout/example/example_0048/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [temperature](../../navigation/board_pattern/sensor/temperature/README.md) / [thermocouple](../../navigation/board_pattern/sensor/temperature/thermocouple/README.md) / [example_0007](../board_pattern_sensor_temperature_thermocouple/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="MAX6675 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

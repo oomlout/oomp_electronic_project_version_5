@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Adafruit HT16 K33 breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0906 · e34631
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_ht16_k33_breakout_current/README.md) · [Board pattern](../../../board_pattern_display_breakout/example/example_0022/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_ht16_k33_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_ht16_k33_breakout_current/README.md) · [Board pattern](../../../board_pattern_display/example/example_0021/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_ht16_k33_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 20.32 × 35.56 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Raspberry Pi Bonnet · Adafruit Joy Bonnet
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Raspberry Pi formats](../../../form_factor_raspberry_pi/README.md) / [Raspberry Pi Bonnet](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Raspberry Pi formats](../../../form_factor_raspberry_pi/README.md) / [Raspberry Pi Bonnet](../../README.md)
 
 form_factor_raspberry_pi_bonnet · example_0015 · a304ef
 

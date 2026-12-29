@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **12 of 23 eligible references (52.2%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 54 other references. The PCB contains 48 footprints. The last render placed 10 component models. Check model coverage for JP3, IC2, LED1, JP1, B2, D1, CONN1, X6, B1, TP2, TP1, SWDIO0, SWCLK0.
+OOMP matched **13 of 19 eligible references (68.4%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 58 other references. The PCB contains 48 footprints. The last render placed 10 component models. Check model coverage for JP3, IC2, LED1, JP1, B2, D1, CONN1, X6, B1, TP2, TP1, SWDIO0, SWCLK0.
 
 ### Matched parts
 
@@ -49,6 +49,7 @@ OOMP matched **12 of 23 eligible references (52.2%)**. Those matches cover 6 dis
 | R1, R2 | 2 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R6 | 2 | [`electronic_resistor_0402_5100_ohm`](https://oom.lt/electronic_resistor_0402_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U1 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| X6 | 1 | [`electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12`](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 
 ### Unmatched parts
 
@@ -57,14 +58,9 @@ OOMP matched **12 of 23 eligible references (52.2%)**. Those matches cover 6 dis
 | B1 | BTN_RST | BTN_RKB2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | B2 | BTN_BOOT | BTN_RKB2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | CONN1 | STEMMA_I2C_QTSKINNY | JST_SH4_SKINNY | Component family was inferred, but package size was not. |
-| D1 | NSR0320 | SOD-323_MINI | Component family was inferred, but package size was not. |
+| D1 | NSR0320 | SOD-323_MINI | different land dimensions |
 | IC2 | CH32V203G6U6_ | QFN28_4MM_0.4MM | No supported OOMP component family could be inferred. |
 | LED1 | WS2812B_SK6805_1515 | SK6805_1515 | Component family was inferred, but package size was not. |
-| SWCLK0 | SWCLK | B1,27 | No supported OOMP component family could be inferred. |
-| SWDIO0 | SWDIO | B1,27 | No supported OOMP component family could be inferred. |
-| TP1 | TESTPOINT_PLUS13 | TESTPOINT_PLUS_1X3MM | No supported OOMP component family could be inferred. |
-| TP2 | TESTPOINT_MINUS | TESTPOINT_MINUS_1X3MM | No supported OOMP component family could be inferred. |
-| X6 | USB TYPE C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -84,7 +80,7 @@ The last fabrication report lists **264 DRC violations** (151 errors and 113 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb89c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_qt_py_ch32_v203_pcb_adafruit_qt_py_ch32_v203_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [ch32](../../navigation/board_pattern/mcu_breakout/ch32/README.md) / [example_0001](../board_pattern_mcu_breakout_ch32/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [ch32](../../navigation/board_pattern/mcu/ch32/README.md) / [example_0001](../board_pattern_mcu_ch32/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit QT Py CH32 V203 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -103,7 +99,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · USB · X6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb89c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0070](../functional_block_connector_usb/example/example_0070/README.md) | X6 USB TYPE C (unmatched) · [R6 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R5 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) |
+| [B1 · USB · X6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb89c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0070](../functional_block_connector_usb/example/example_0070/README.md) | [X6 USB TYPE C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) · [R6 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R5 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) |
 
 <a name="circuit-2"></a>
 ### Boot · B2 · BTN_BOOT
@@ -151,7 +147,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb89c&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0109](../functional_block_analog_diode/example/example_0109/README.md) | D1 NSR0320 (unmatched) |
+| [B7 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6cb89c&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0109](../functional_block_analog_diode/example/example_0109/README.md) | [D1 NSR0320](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g) (candidate) |
 
 <a name="circuit-8"></a>
 ### Castellated · 2 × HEADER-1X7_CASTEL

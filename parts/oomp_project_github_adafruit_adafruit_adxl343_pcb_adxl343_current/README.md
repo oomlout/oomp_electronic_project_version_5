@@ -37,7 +37,7 @@ OOMP matched **12 of 13 eligible references (92.3%)**. Those matches cover 9 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| Q3 | 2N7002D | SOT363 | Component family was inferred, but package size was not. |
+| Q3 | 2N7002D | SOT363 | Verify dual-channel pin grouping |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -53,7 +53,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a404ce) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_adxl343_pcb_adxl343_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0213](../board_pattern_sensor_breakout_i2c/example/example_0213/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [motion](../../navigation/board_pattern/sensor/motion/README.md) / [acceleration](../../navigation/board_pattern/sensor/motion/acceleration/README.md) / [example_0024](../board_pattern_sensor_motion_acceleration/example/example_0024/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ADXL343 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -78,7 +78,7 @@ The MOSFET circuit connects signals that use different logic voltages.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · I²C level shift · Q3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a404ce&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [dual_i2c](../../navigation/functional_block/level_translation/mosfet/dual_i2c/README.md) / [example_0039](../functional_block_level_translation_mosfet_dual_i2c/example/example_0039/README.md) | Q3 2N7002D (unmatched) |
+| [B2 · I²C level shift · Q3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a404ce&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [mosfet](../../navigation/functional_block/level_translation/mosfet/README.md) / [dual_i2c](../../navigation/functional_block/level_translation/mosfet/dual_i2c/README.md) / [example_0039](../functional_block_level_translation_mosfet_dual_i2c/example/example_0039/README.md) | [Q3 2N7002D](https://oom.lt/electronic_transistor_sot_363_dual_mosfet_n_channel_enhancement_mode_60_volt_onsemi_2n7002dw) (candidate) |
 
 <a name="circuit-3"></a>
 ### Linear regulator · U2 · AP2112K-3.3

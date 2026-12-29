@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **41 of 76 eligible references (53.9%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 94 other references. The PCB contains 91 footprints. Assembly placement coverage is unavailable.
+OOMP matched **43 of 72 eligible references (59.7%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 98 other references. The PCB contains 91 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -37,6 +37,8 @@ OOMP matched **41 of 76 eligible references (53.9%)**. Those matches cover 15 di
 | R6 | 1 | [`electronic_resistor_0603_47000_ohm`](https://oom.lt/electronic_resistor_0603_47000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R11 | 1 | [`electronic_resistor_0603_100_ohm`](https://oom.lt/electronic_resistor_0603_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R14, R17 | 2 | [`electronic_resistor_0603_1000000_ohm`](https://oom.lt/electronic_resistor_0603_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| SW3 | 1 | [`electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) | EG1390 contact map consistent, nominal geometry. Representative family only. | awaiting render |
+| U2 | 1 | [`electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8`](https://oom.lt/electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U4 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -59,8 +61,7 @@ OOMP matched **41 of 76 eligible references (53.9%)**. Those matches cover 15 di
 | SENSE3 | JST PH 3 | JSTPH3 | No supported OOMP component family could be inferred. |
 | SP1 | 7.5mm SPK | BUZZER_SMT_7.5MM | No supported OOMP component family could be inferred. |
 | SW2 | FSM2JMTR | TACTILE_3X6MM | No supported OOMP component family could be inferred. |
-| SW3 | EG1390 | EG1390 | No supported OOMP component family could be inferred. |
-| SW4 | SPST_TACT-KMR2 | KMR2 | No supported OOMP component family could be inferred. |
+| SW4 | SPST_TACT-KMR2 | KMR2 | verify mirrored pin numbering |
 | SW5 | FSM2JMTR | TACTILE_3X6MM | No supported OOMP component family could be inferred. |
 | SW6 | FSM2JMTR | TACTILE_3X6MM | No supported OOMP component family could be inferred. |
 | SW7 | FSM2JMTR | TACTILE_3X6MM | No supported OOMP component family could be inferred. |
@@ -70,14 +71,9 @@ OOMP matched **41 of 76 eligible references (53.9%)**. Those matches cover 15 di
 | TP7 | SEWTAP_SMTNUTM3 | SMT_NUT_3MM | Component family was inferred, but package size was not. |
 | TP8 | SEWTAP_SMTNUTM3 | SMT_NUT_3MM | Component family was inferred, but package size was not. |
 | U1 | DPS3 | BMX280_COMBO | No supported OOMP component family could be inferred. |
-| U2 | ALS-PT19 | ALS-PT19-315C | Component family was inferred, but package size was not. |
 | U3 | ESP32-S2-MODULE_WROVER | MODULE_ESP32-S2-WROVER | No supported OOMP component family could be inferred. |
 | U5 | AHT20 | SNR6-1.0-3X3X1MM | No supported OOMP component family could be inferred. |
-| X1 | CAPTOUCH_10MM | CAPTOUCH_6X9MM | No supported OOMP component family could be inferred. |
-| X3 | CAPTOUCH_10MM | CAPTOUCH_7X9MM | No supported OOMP component family could be inferred. |
-| X4 | USB C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
-| X5 | CAPTOUCH_10MM | CAPTOUCH_7X9MM | No supported OOMP component family could be inferred. |
-| X6 | CAPTOUCH_5SLIDER_10MM | CAPTOUCH_5SLIDER | No supported OOMP component family could be inferred. |
+| X4 | USB C | USB_C_CUSB31-CFM2AX-01-X | Confirm the C165948 supplier code and shield contacts. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -93,7 +89,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0b20e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_fun_house_pcb_adafruit_fun_house_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [multisensor](../../navigation/board_pattern/controller/multisensor/README.md) / [example_0002](../board_pattern_controller_multisensor/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [multisensor](../../navigation/board_pattern/controller/multisensor/README.md) / [example_0002](../board_pattern_controller_multisensor/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Fun House modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -112,7 +108,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · USB configuration · X4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0b20e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0129](../functional_block_connector_usb/example/example_0129/README.md) | X4 USB C (unmatched) · [R3 5.1K](https://oom.lt/electronic_resistor_0603_5100_ohm) · [R8 5.1K](https://oom.lt/electronic_resistor_0603_5100_ohm) |
+| [B1 · USB configuration · X4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0b20e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0129](../functional_block_connector_usb/example/example_0129/README.md) | [X4 USB C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) (candidate) · [R3 5.1K](https://oom.lt/electronic_resistor_0603_5100_ohm) · [R8 5.1K](https://oom.lt/electronic_resistor_0603_5100_ohm) |
 
 <a name="circuit-2"></a>
 ### I²C · JST SH · CONN1 · 4 pads · 1 mm
@@ -199,7 +195,7 @@ The sensor measures environmental conditions and makes the readings available to
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Optical sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0b20e&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [phototransistor](../../navigation/functional_block/sensor/optical/phototransistor/README.md) / [example_0005](../functional_block_sensor_optical_phototransistor/example/example_0005/README.md) | U2 ALS-PT19 (unmatched) |
+| [B12 · Optical sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0b20e&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [phototransistor](../../navigation/functional_block/sensor/optical/phototransistor/README.md) / [example_0005](../functional_block_sensor_optical_phototransistor/example/example_0005/README.md) | [U2 ALS-PT19](https://oom.lt/electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8) |
 
 <a name="circuit-13"></a>
 ### Capacitor · 2 × 1uF · 10µF
@@ -301,12 +297,12 @@ The LED receives colour and brightness data through its control input.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B46 · Switch · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0b20e&block=B46)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0293](../functional_block_input_switch/example/example_0293/README.md) | SW3 EG1390 (unmatched) |
+| [B46 · Switch · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0b20e&block=B46)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0293](../functional_block_input_switch/example/example_0293/README.md) | [SW3 EG1390](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) |
 | [B47 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0b20e&block=B47)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0294](../functional_block_input_switch/example/example_0294/README.md) | SW2 FSM2JMTR (unmatched) |
 | [B48 · Switch · SW5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0b20e&block=B48)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0295](../functional_block_input_switch/example/example_0295/README.md) | SW5 FSM2JMTR (unmatched) |
 | [B49 · Switch · SW6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0b20e&block=B49)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0296](../functional_block_input_switch/example/example_0296/README.md) | SW6 FSM2JMTR (unmatched) |
 | [B50 · Switch · SW7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0b20e&block=B50)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0297](../functional_block_input_switch/example/example_0297/README.md) | SW7 FSM2JMTR (unmatched) |
-| [B51 · Switch · SW4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0b20e&block=B51)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0298](../functional_block_input_switch/example/example_0298/README.md) | SW4 SPST_TACT-KMR2 (unmatched) |
+| [B51 · Switch · SW4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0b20e&block=B51)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0298](../functional_block_input_switch/example/example_0298/README.md) | [SW4 SPST_TACT-KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) (candidate) |
 
 <a name="circuit-24"></a>
 ### Touch · 3 × CAPTOUCH_10MM · CAPTOUCH_5SLIDER_10MM

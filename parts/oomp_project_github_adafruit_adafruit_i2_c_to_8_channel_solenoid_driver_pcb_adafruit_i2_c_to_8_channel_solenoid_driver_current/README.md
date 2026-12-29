@@ -89,7 +89,7 @@ The last fabrication report lists **384 DRC violations** (61 errors and 323 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8e789c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_i2_c_to_8_channel_solenoid_driver_pcb_adafruit_i2_c_to_8_channel_solenoid_driver_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [solenoid](../../navigation/board_pattern/driver/solenoid/README.md) / [example_0001](../board_pattern_driver_solenoid/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [solenoid](../../navigation/board_pattern/drive/solenoid/README.md) / [example_0002](../board_pattern_drive_solenoid/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit I2 C to 8 Channel Solenoid Driver modules">](oomp_normalized/presentation/module_square.svg)
 

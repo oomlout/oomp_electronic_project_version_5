@@ -11,7 +11,7 @@
 
 - [Ili9325](../functional_block_display_panel_ili9325/README.md)
 - [Ili9341](../functional_block_display_panel_ili9341/README.md)
-- [Oled](../functional_block_display_panel_oled/README.md)
+- [OLED](../functional_block_display_panel_oled/README.md)
 - [Sh1107](../functional_block_display_panel_sh1107/README.md)
 - [Spi tft](../functional_block_display_panel_spi_tft/README.md)
 - [St7735](../functional_block_display_panel_st7735/README.md)
@@ -19,7 +19,7 @@
 - [St7789](../functional_block_display_panel_st7789/README.md)
 - [St778913](../functional_block_display_panel_st778913/README.md)
 - [St778919](../functional_block_display_panel_st778919/README.md)
-- [Tft](../functional_block_display_panel_tft/README.md)
+- [TFT](../functional_block_display_panel_tft/README.md)
 
 ## Examples
 

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # JTAG · feather five
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [JTAG](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [JTAG](../../README.md)
 
 interface_programming_jtag · example_0001 · 03505a
 
 Test clock and mode select control the serial test chain. Check the data paths as well.
 
-[Board overview](../../../oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/README.md) · [Board pattern](../../../board_pattern_unclassified_pcb_only/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/README.md) · [Board pattern](../../../board_pattern/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_feather_risc_v_pcb_feather_five_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 50.8 × 22.86 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

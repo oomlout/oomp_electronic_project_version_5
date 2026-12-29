@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "11101d1ce8d37e92a5532ff060c2e6d94454a72b4ec93c819a666c1d012d1c80",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "759cc97984a59c931e8e217db8500822b9803038b7ea88fd0b531056dc5eabf1",
   "pcb_sha256": "fbd580f4e009e17c62e3178de6c3472a68a1acb429f261ece4614ffdea92f5aa",
   "references": {
     "#+3V1": {
@@ -1215,38 +1215,40 @@
       "candidates": []
     },
     "IC1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "TB6612FNG",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "IC3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "TB6612FNG",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "J1": {
       "status": "matched",
@@ -1402,11 +1404,11 @@
       "candidates": []
     },
     "Q1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_transistor_to_252_2_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod417",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_transistor_to_252_2_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod417",
       "inferred": {
         "kind": "transistor",
         "package_size": null,
@@ -1414,45 +1416,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_transistor_to_252_bipolar_pnp_80_volt_8_amp_onsemi_mjd45h11g",
-          "score": 0.0764,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
-          "score": 0.0738,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
-          "score": 0.0738,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_to_251_bipolar_npn_80_volt_8_amp_onsemi_mjd44h11_1g",
-          "score": 0.0738,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_to_251_bipolar_pnp_80_volt_8_amp_onsemi_mjd45h11_1g",
-          "score": 0.0738,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "R1": {
       "status": "matched",
@@ -1659,21 +1626,37 @@
       "candidates": []
     },
     "SW1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "SPST_TACT-EVQQ2",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "EVQ-Q2 contact map consistent, minimum met geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "8a3e0e205083",
+        "wiring": "2070682db960",
+        "footprint": "minimum met",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 20.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "EVQ-Q2 contact map consistent, minimum met geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "TP1": {
       "status": "not_applicable",
@@ -1761,21 +1744,22 @@
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "PCA9685",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$1": {
       "status": "unmatched",

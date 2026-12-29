@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Qwiic BME688
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0693 · acbc76
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_qwiic_environmental_sensor_bme688_qwiic_bme688_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout/example/example_0051/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_qwiic_environmental_sensor_bme688_qwiic_bme688_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_qwiic_environmental_sensor_bme688_qwiic_bme688_current/README.md) · [Board pattern](../../../board_pattern_sensor_environmental_multi_parameter/example/example_0010/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_qwiic_environmental_sensor_bme688_qwiic_bme688_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 25.4 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

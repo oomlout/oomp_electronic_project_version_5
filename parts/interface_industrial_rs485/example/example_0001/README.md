@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # RS-485 · RS485 Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Field buses](../../../interface_industrial/README.md) / [RS-485](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Field buses](../../../interface_industrial/README.md) / [RS-485](../../README.md)
 
 interface_industrial_rs485 · example_0001 · 542366
 

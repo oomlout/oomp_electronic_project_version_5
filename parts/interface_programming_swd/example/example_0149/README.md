@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # SWD · Adafruit Itsy Bitsy M0
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [SWD](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [SWD](../../README.md)
 
 interface_programming_swd · example_0149 · f501be
 
 A debug clock and bidirectional data line connect to the target.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_samd/example/example_0013/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/README.md) · [Board pattern](../../../board_pattern_mcu_samd/example/example_0027/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_itsy_bitsy_m0_pcb_adafruit_itsy_bitsy_m0_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 35.56 × 17.78 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

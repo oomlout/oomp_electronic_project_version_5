@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · MAX30105 Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0499 · 7adc1c
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_max30105_particle_sensor_breakout_max30105_breakout_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0155/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_max30105_particle_sensor_breakout_max30105_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_max30105_particle_sensor_breakout_max30105_breakout_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical/example/example_0050/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_max30105_particle_sensor_breakout_max30105_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 20.32 × 22.86 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 25 eligible references (64.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 32 footprints. Assembly placement coverage is unavailable.
+OOMP matched **19 of 25 eligible references (76.0%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 32 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -32,6 +32,9 @@ OOMP matched **16 of 25 eligible references (64.0%)**. Those matches cover 11 di
 | LED5 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R9, R10 | 3 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| RESET0 | 1 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, minimum met geometry. Representative family only. | awaiting render |
+| SW1 | 1 | [`electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) | EG1390 contact map consistent, nominal geometry. Representative family only. | awaiting render |
+| U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U$9 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_10_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U$20 | 1 | [`electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1`](https://oom.lt/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
@@ -42,10 +45,7 @@ OOMP matched **16 of 25 eligible references (64.0%)**. Those matches cover 11 di
 | B1 | CR1220 | CR1220 | No supported OOMP component family could be inferred. |
 | CN2 | MICROSD | MICROSD | Component family was inferred, but package size was not. |
 | FB1 | Ferrite | 0805@1 | The component value could not be normalized into an OOMP ID. |
-| RESET0 | Reset | EVQ-Q2 | PCB pad count or mounting type conflicts with the inferred part. |
-| SW1 | DPDT-EG1390 | EG1390 | No supported OOMP component family could be inferred. |
 | U1 | FGPMMOPA6H | FGPMMOPA6H | No supported OOMP component family could be inferred. |
-| U2 | MIC5225-3.3 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U3 | ARDUINOR3-DIMENSION | ARDUINOR3 | No supported OOMP component family could be inferred. |
 | U4 | 4050 | SOIC16 | No supported OOMP component family could be inferred. |
 
@@ -63,7 +63,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a605ed) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_gps_logger_shield_pcb_adafruit_gps_logger_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [gps](../../navigation/board_pattern/data_logger/gps/README.md) / [example_0001](../board_pattern_data_logger_gps/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [gps](../../navigation/board_pattern/data_logger/gps/README.md) / [example_0001](../board_pattern_data_logger_gps/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit GPS Logger Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -98,7 +98,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a605ed&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/mic5225/README.md) / [example_0019](../functional_block_power_supply_linear_regulator_mic5225/example/example_0019/README.md)<br>↳ Input bypass · C3 10uF · +5V to GND<br>↳ Output bypass · C2 10uF · 3.3V to GND | U2 MIC5225-3.3 (unmatched) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B4 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a605ed&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/mic5225/README.md) / [example_0019](../functional_block_power_supply_linear_regulator_mic5225/example/example_0019/README.md)<br>↳ Input bypass · C3 10uF · +5V to GND<br>↳ Output bypass · C2 10uF · 3.3V to GND | [U2 MIC5225-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-4"></a>
 ### Capacitor · C1 · 0.1uF
@@ -176,7 +176,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a605ed&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0271](../functional_block_input_switch/example/example_0271/README.md) | SW1 DPDT-EG1390 (unmatched) |
+| [B16 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a605ed&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0271](../functional_block_input_switch/example/example_0271/README.md) | [SW1 DPDT-EG1390](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) |
 
 <a name="circuit-15"></a>
 ### 74hc4050 · U4 · 4050
@@ -204,7 +204,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B20 · Reset · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a605ed&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0061](../functional_block_programming_reset/example/example_0061/README.md) | RESET0 Reset (unmatched) |
+| [B20 · Reset · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a605ed&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0061](../functional_block_programming_reset/example/example_0061/README.md) | [RESET0 Reset](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

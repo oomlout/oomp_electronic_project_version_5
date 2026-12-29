@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · BC127 Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0445 · d7be83
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/README.md) · [Board pattern](../../../board_pattern_interface_bluetooth/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/README.md) · [Board pattern](../../../board_pattern_radio_bluetooth/example/example_0013/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 63.5 × 33.02 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

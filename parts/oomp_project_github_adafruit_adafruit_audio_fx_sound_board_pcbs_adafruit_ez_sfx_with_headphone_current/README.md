@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **29 of 37 eligible references (78.4%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 44 other references. The PCB contains 47 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **30 of 37 eligible references (81.1%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 44 other references. The PCB contains 47 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -34,6 +34,7 @@ OOMP matched **29 of 37 eligible references (78.4%)**. Those matches cover 11 di
 | R2, R9, R10, R11, R12 | 5 | [`electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | awaiting render |
 | R3, R6, R7, R8 | 4 | [`electronic_resistor_0805_470_ohm`](https://oom.lt/electronic_resistor_0805_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U$5, U$6, U$7, U$8 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| X1 | 1 | [`electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329`](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) | 4UCONN-20329 contact map consistent, probable geometry. Representative family only. | awaiting render |
 
 ### Unmatched parts
 
@@ -43,7 +44,6 @@ OOMP matched **29 of 37 eligible references (78.4%)**. Those matches cover 11 di
 | D4 | MBR120 | SOD-123 | Component family was inferred, but package size was not. |
 | U1 | MX25L1606 | SOIC8_208MIL | No supported OOMP component family could be inferred. |
 | U2 | VS1000 | LQFP48 | No supported OOMP component family could be inferred. |
-| X1 | Micro B | 4UCONN_20329 | No supported OOMP component family could be inferred. |
 | X2 | JST_PH_2 | JSTPH2 | No supported OOMP component family could be inferred. |
 | X3 | 19621 | 4UCONN_18510 | No supported OOMP component family could be inferred. |
 | Y2 | 12MHz | RESONATOR-SMD | No supported OOMP component family could be inferred. |
@@ -62,7 +62,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a451b6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_headphone_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0033](../board_pattern_audio/example/example_0033/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0033](../board_pattern_audio/example/example_0033/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit EZ SFX with Headphone modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -156,7 +156,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B17 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a451b6&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0116](../functional_block_connector_usb/example/example_0116/README.md) | X1 Micro B (unmatched) |
+| [B17 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a451b6&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0116](../functional_block_connector_usb/example/example_0116/README.md) | [X1 Micro B](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) |
 
 <a name="circuit-12"></a>
 ### Flash · U1 ·  MX25L1606

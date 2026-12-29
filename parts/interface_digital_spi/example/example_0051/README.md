@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # SPI · Spark Fun Micro Mod DA16200 Function
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
 
 interface_digital_spi · example_0051 · 1c50ce
 

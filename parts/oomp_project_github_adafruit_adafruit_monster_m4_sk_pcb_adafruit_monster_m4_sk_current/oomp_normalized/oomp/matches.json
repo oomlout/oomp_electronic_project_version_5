@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "8a69e345cbba05ba259b1d7e887b6baa2a7003455834e4eb63ab14562fa2ae04",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "1a9a136420a146f8f3905ec5caf0154c714cdb1400dc491aa6641886aecb5d82",
   "pcb_sha256": "23b2ef2fde655841a1762458cb2ad558bad0bf56a2fecc40ed38e21c53d1c7c4",
   "references": {
     "#+3V10": {
@@ -1163,15 +1163,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4599,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4822,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_switching_sod_323_onsemi_1n4148ws",
-          "score": 0.4528,
+          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+          "score": 0.4599,
           "reasons": [
             "same component family"
           ]
@@ -1216,15 +1216,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4599,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4822,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_switching_sod_323_onsemi_1n4148ws",
-          "score": 0.4528,
+          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+          "score": 0.4599,
           "reasons": [
             "same component family"
           ]
@@ -1232,11 +1232,11 @@
       ]
     },
     "D5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_diode_schottky_sod_123",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -1244,45 +1244,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.5026,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_onsemi_1n4148w",
-          "score": 0.4015,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_st_semtech_1n4148w",
-          "score": 0.3779,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "FB1": {
       "status": "unmatched",
@@ -1422,17 +1387,25 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_24_microchip_atsamd09d14a_mut",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "ATSAMD09D14A-MU",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_24_microchip_atsamd09d14a_mut",
+          "score": 0.9,
+          "reasons": [
+            "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
+          ]
+        }
+      ]
     },
     "IC3": {
       "status": "unmatched",
@@ -2425,21 +2398,22 @@
       "candidates": []
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MCP73831T-2ACI/OT",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U4": {
       "status": "matched",
@@ -2459,21 +2433,22 @@
       "candidates": []
     },
     "U5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "PAM8302AASCR",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U6": {
       "status": "unmatched",
@@ -3275,21 +3250,37 @@
       "candidates": []
     },
     "X3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
       "inferred": {
-        "kind": null,
+        "kind": "connector",
         "package_size": null,
         "value": "microUSB",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "4UCONN-20329 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "74331754c308",
+        "wiring": "5036ba7ec8df",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "4UCONN-20329 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     }
   }
 }

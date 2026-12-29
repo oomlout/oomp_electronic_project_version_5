@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "871bb9fee053304c72c6600547071c1b284c05f7fc4fe1c453b93d9242f533e2",
-  "analysis_sha256": "52288d16006f98eec8287a975d29c020ae2c10df885934ede1e262eaa60e81a9",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "0555e9fcb75dff03485732dd048890aacf3d742a64c118eaed33bd21d69a0069",
   "pcb_sha256": "b057db8150563d2ecc5b5b21fbba3a35d633d8ce8ee3ab257371dd70a0b79c65",
   "references": {
     "#+3V1": {
@@ -1551,11 +1551,11 @@
       "candidates": []
     },
     "X6": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
       "inferred": {
         "kind": "connector",
         "package_size": null,
@@ -1563,45 +1563,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
-          "score": 0.3947,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-          "score": 0.3586,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-          "score": 0.354,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
-          "score": 0.3231,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.2994,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "exact_order"
     }
   }
 }

@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 20 eligible references (65.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 23 footprints. Assembly placement coverage is unavailable.
+OOMP matched **14 of 20 eligible references (70.0%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 23 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -28,6 +28,7 @@ OOMP matched **13 of 20 eligible references (65.0%)**. Those matches cover 6 dis
 | C7 | 1 | [`electronic_capacitor_0805_2_2_micro_farad`](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | CONN1 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2, R8 | 3 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R3 | 1 | [`electronic_resistor_0805_910000_ohm`](https://oom.lt/electronic_resistor_0805_910000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R7 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -37,7 +38,6 @@ OOMP matched **13 of 20 eligible references (65.0%)**. Those matches cover 6 dis
 | D4 | MBR120 | SOD-123 | Component family was inferred, but package size was not. |
 | IC1 | APX803S-29SA | SOT23 | No supported OOMP component family could be inferred. |
 | L1 | 10uH | INDUCTOR_1007 | Component family was inferred, but package size was not. |
-| R3 | 910K | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
 | RPI1 | RASPBERRYPI_BPLUS_BONNETSMT | PI_BONNET_SMT | PCB pad count or mounting type conflicts with the inferred part. |
 | U1 | FAN5331 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U$33 | 2.23_INCH_OLEDBOTTOM_CONTACT_24_PIN_OLED | 2.23OLED_BOTTOM_CONTACT | Component family was inferred, but package size was not. |
@@ -56,7 +56,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=619d3d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_2_23_inch_monochrome_oled_bonnet_pcb_adafruit_2_23_inch_monochrome_oled_bonnet_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [i2c](../../navigation/board_pattern/display_shield/i2c/README.md) / [example_0002](../board_pattern_display_shield_i2c/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [oled](../../navigation/board_pattern/display/oled/README.md) / [example_0009](../board_pattern_display_oled/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 2.23 inch Monochrome OLED Bonnet modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -74,7 +74,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Panel · U$33](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=619d3d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [oled](../../navigation/functional_block/display/panel/oled/README.md) / [example_0008](../functional_block_display_panel_oled/example/example_0008/README.md) | U$33 2.23_INCH_OLEDBOTTOM_CONTACT_24_PIN_OLED (unmatched) · R3 910K (unmatched) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B1 · Panel · U$33](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=619d3d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [panel](../../navigation/functional_block/display/panel/README.md) / [oled](../../navigation/functional_block/display/panel/oled/README.md) / [example_0008](../functional_block_display_panel_oled/example/example_0008/README.md) | U$33 2.23_INCH_OLEDBOTTOM_CONTACT_24_PIN_OLED (unmatched) · [R3 910K](https://oom.lt/electronic_resistor_0805_910000_ohm) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Reset · IC1 · APX803S-29SA

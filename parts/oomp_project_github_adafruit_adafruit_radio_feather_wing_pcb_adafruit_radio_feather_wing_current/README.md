@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **12 of 16 eligible references (75.0%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 22 footprints. The last render placed 10 component models. Check model coverage for X1, MS1, SW1, U4. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **13 of 16 eligible references (81.2%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 22 footprints. The last render placed 10 component models. Check model coverage for X1, MS1, SW1, U4. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,6 +49,7 @@ OOMP matched **12 of 16 eligible references (75.0%)**. Those matches cover 7 dis
 | JP4, JP5 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP6 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2 | 2 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | unmatched |
 | U$7, U$8 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -56,7 +57,6 @@ OOMP matched **12 of 16 eligible references (75.0%)**. Those matches cover 7 dis
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | MS1 | FEATHERWING_NOHOLES | FEATHERWING_NOHOLES | No supported OOMP component family could be inferred. |
-| SW1 | SWITCH_TACT_SMT4.6X2.8 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | U4 | RFM69/9x | RFMHCW_SMT | No supported OOMP component family could be inferred. |
 | X1 | uFL/SMA | SMA_EDGELAUNCH_UFL | No supported OOMP component family could be inferred. |
 
@@ -78,7 +78,7 @@ The last fabrication report lists **249 DRC violations** (46 errors and 203 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=efe402) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_radio_feather_wing_pcb_adafruit_radio_feather_wing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio_shield](../../navigation/board_pattern/radio_shield/README.md) / [spi](../../navigation/board_pattern/radio_shield/spi/README.md) / [example_0005](../board_pattern_radio_shield_spi/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [example_0019](../board_pattern_radio/example/example_0019/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Radio Feather Wing modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -166,7 +166,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B13 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=efe402&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0393](../functional_block_input_switch/example/example_0393/README.md) | SW1 SWITCH_TACT_SMT4.6X2.8 (unmatched) |
+| [B13 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=efe402&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0393](../functional_block_input_switch/example/example_0393/README.md) | [SW1 SWITCH_TACT_SMT4.6X2.8](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

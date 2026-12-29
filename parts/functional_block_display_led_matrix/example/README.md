@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Led matrix examples
+# LED matrix examples
 
 [Parent function](../README.md) · 9 distinct designs · 9 occurrences
 

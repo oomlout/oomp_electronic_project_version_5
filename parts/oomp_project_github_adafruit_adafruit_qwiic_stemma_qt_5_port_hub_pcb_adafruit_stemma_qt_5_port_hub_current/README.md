@@ -76,7 +76,7 @@ The last fabrication report lists **122 DRC violations** (11 errors and 111 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=32affd) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_qwiic_stemma_qt_5_port_hub_pcb_adafruit_stemma_qt_5_port_hub_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [i2c_hub](../../navigation/board_pattern/i2c_hub/README.md) / [example_0001](../board_pattern_i2c_hub/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c_hub](../../navigation/board_pattern/interface/i2c_hub/README.md) / [example_0001](../board_pattern_interface_i2c_hub/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Stemma QT 5 Port Hub modules">](oomp_normalized/presentation/module_square.svg)
 

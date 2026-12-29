@@ -32,9 +32,9 @@ OOMP matched **5 of 10 eligible references (50.0%)**. Those matches cover 3 dist
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | CN1 | USB_TYPEAPCB | USBA_PCB | Component family was inferred, but package size was not. |
-| IC3 | ATSAMD21E | QFN32_5MM | No supported OOMP component family could be inferred. |
+| IC3 | ATSAMD21E | QFN32_5MM | Flash size and revision unspecified |
 | LED1 | WS2812B_SK6805_1515 | SK6805_1515 | Component family was inferred, but package size was not. |
-| Q2 | reset | BTN_KMR2_4.6X2.8 | Component family was inferred, but package size was not. |
+| Q2 | reset | BTN_KMR2_4.6X2.8 | verify mirrored pin numbering |
 | SW1 | PEC11 | PEC11+SWITCH | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -51,7 +51,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8499d8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_rotary_trinkey_pcb_adafruit_rotary_trinkey_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [encoder](../../navigation/board_pattern/input/encoder/README.md) / [usb](../../navigation/board_pattern/input/encoder/usb/README.md) / [example_0001](../board_pattern_input_encoder_usb/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [encoder](../../navigation/board_pattern/input/encoder/README.md) / [example_0006](../board_pattern_input_encoder/example/example_0006/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Rotary Trinkey modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -67,7 +67,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Microcontroller · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8499d8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21e](../../navigation/functional_block/controller/microcontroller/atsamd21e/README.md) / [example_0006](../functional_block_controller_microcontroller_atsamd21e/example/example_0006/README.md)<br>↳ Local bypass · C4 1uF · 3.3V to GND | IC3 ATSAMD21E (unmatched) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Microcontroller · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8499d8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21e](../../navigation/functional_block/controller/microcontroller/atsamd21e/README.md) / [example_0006](../functional_block_controller_microcontroller_atsamd21e/example/example_0006/README.md)<br>↳ Local bypass · C4 1uF · 3.3V to GND | [IC3 ATSAMD21E](https://oom.lt/electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_32_microchip_atsamd21e18a_mu) (candidate) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Linear regulator · U1 · AP2112K-3.3
@@ -106,7 +106,7 @@ The LED receives colour and brightness data through its control input.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8499d8&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0054](../functional_block_programming_reset/example/example_0054/README.md) | Q2 reset (unmatched) |
+| [B6 · Reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8499d8&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0054](../functional_block_programming_reset/example/example_0054/README.md) | [Q2 reset](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) (candidate) |
 
 <a name="circuit-7"></a>
 ### Test contacts · 3 × TPTP16R · TESTPOINTPAD1MM

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "7dc62898eb3c7da9ad61a6a91a17c53878e74e5c9764296217c1a0c0876cb1de",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "4e409313255e3d9d75a3ede29a72fc87042ff83371fa3ca99e59169c6399d446",
   "pcb_sha256": "835b61cc2c08c07dbd50eee1e2b82f116fd8ac66ed17827ee84088ff9702fd06",
   "references": {
     "#U$1": {
@@ -1326,29 +1326,29 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.4477,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.4375,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.4343,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_onsemi_1n4148w",
-          "score": 0.4015,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_st_semtech_1n4148w",
-          "score": 0.3779,
           "reasons": [
             "same component family"
           ]
@@ -1379,29 +1379,29 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.4477,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.4375,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.4343,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_onsemi_1n4148w",
-          "score": 0.4015,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_st_semtech_1n4148w",
-          "score": 0.3779,
           "reasons": [
             "same component family"
           ]
@@ -1899,21 +1899,37 @@
       "candidates": []
     },
     "SW1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "KMR2",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "KMR2 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "baea3f7502d4",
+        "wiring": "ebc4aff0b3e0",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 10.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "KMR2 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "U1": {
       "status": "unmatched",

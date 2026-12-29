@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "dbf42b9aae5b10f2fab020420e91e32994944799fbcc26f4f851ab3bf204c973",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "26f483b1c1e39193257b255f1b521bd5b91db27d34863a2461dad62fe87d186c",
   "pcb_sha256": "43b2e983107529d005f2a303c04e88f488bd7821febff4dd94de8b4060c4b4c3",
   "references": {
     "#GND1": {
@@ -395,10 +395,10 @@
       "candidates": []
     },
     "R5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_2512_0_1_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_2512_0_1_ohm",
       "inferred": {
         "kind": "resistor",
@@ -407,51 +407,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_2512_0_2_ohm",
-          "score": 0.7877,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_0_1_ohm",
-          "score": 0.7469,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1210_0_1_ohm",
-          "score": 0.7469,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_2512_0_015_ohm",
-          "score": 0.4217,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_1_ohm_5_percent",
-          "score": 0.3686,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R6": {
       "status": "matched",
@@ -471,21 +429,37 @@
       "candidates": []
     },
     "SW1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "KMR2",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "KMR2 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "baea3f7502d4",
+        "wiring": "ebc4aff0b3e0",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 10.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "KMR2 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "U1": {
       "status": "unmatched",

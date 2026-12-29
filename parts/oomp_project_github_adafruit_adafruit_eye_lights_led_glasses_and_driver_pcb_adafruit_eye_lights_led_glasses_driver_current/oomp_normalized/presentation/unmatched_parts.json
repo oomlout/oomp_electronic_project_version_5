@@ -1,5 +1,5 @@
 {
-  "count": 12,
+  "count": 9,
   "components": [
     {
       "reference": "D1",
@@ -35,29 +35,29 @@
             ]
           },
           {
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.4477,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+            "score": 0.4375,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+            "score": 0.4343,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
             "score": 0.4152,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.4152,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_switching_sod_123_onsemi_1n4148w",
-            "score": 0.4015,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_switching_sod_123_st_semtech_1n4148w",
-            "score": 0.3779,
             "reasons": [
               "same component family"
             ]
@@ -94,35 +94,6 @@
         "candidates": []
       },
       "generated_directory": "components/IC1"
-    },
-    {
-      "reference": "IC2",
-      "fields": {
-        "reference": "IC2",
-        "value": "GD25Q16",
-        "footprint": "SOIC8_150MIL",
-        "library_id": "working-eagle-import:SPIFLASH_8PIN",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "GD25Q16",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/IC2"
     },
     {
       "reference": "LED1",
@@ -342,64 +313,6 @@
       "generated_directory": "components/SW2"
     },
     {
-      "reference": "SW3",
-      "fields": {
-        "reference": "SW3",
-        "value": "KMR2",
-        "footprint": "BTN_KMR2_4.6X2.8",
-        "library_id": "working-eagle-import:SWITCH_TACT_SMT4.6X2.8",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "KMR2",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SW3"
-    },
-    {
-      "reference": "U3",
-      "fields": {
-        "reference": "U3",
-        "value": "MCP73831T-2ACI/OT",
-        "footprint": "SOT23-5",
-        "library_id": "working-eagle-import:MCP73831/2",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "MCP73831T-2ACI/OT",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U3"
-    },
-    {
       "reference": "X2",
       "fields": {
         "reference": "X2",
@@ -414,7 +327,7 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
         "inferred": {
           "kind": "connector",
           "package_size": null,
@@ -422,42 +335,14 @@
           "mpn": null
         },
         "reasons": [
-          "Component family was inferred, but package size was not."
+          "Confirm the C165948 supplier code and shield contacts."
         ],
         "candidates": [
           {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
-            "score": 0.3947,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
             "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-            "score": 0.3586,
+            "score": 0.9,
             "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-            "score": 0.354,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
-            "score": 0.3231,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_sma_edge_mount",
-            "score": 0.2994,
-            "reasons": [
-              "same component family"
+              "Confirm the C165948 supplier code and shield contacts."
             ]
           }
         ]

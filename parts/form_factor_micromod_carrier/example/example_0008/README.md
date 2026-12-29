@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # MicroMod carrier · Spark Fun Main Board Single
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [MicroMod](../../../form_factor_micromod/README.md) / [MicroMod carrier](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [MicroMod](../../../form_factor_micromod/README.md) / [MicroMod carrier](../../README.md)
 
 form_factor_micromod_carrier · example_0008 · 6fc0aa
 
 The carrier accepts a MicroMod card and routes its signals to peripherals.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current/README.md) · [Board pattern](../../../board_pattern_carrier_micromod/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current/README.md) · [Board pattern](../../../board_pattern_adapter_carrier/example/example_0009/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_single_spark_fun_main_board_single_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 86.36 × 73.66 mm. The outline follows the saved PCB geometry.
 

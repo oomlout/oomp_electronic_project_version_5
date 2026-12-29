@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **35 of 42 eligible references (83.3%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 62 other references. The PCB contains 51 footprints. The last render placed 29 component models. Check model coverage for JP2, JP6, Q1, C2, LED1, J1, U1, JP1, JP5. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **36 of 42 eligible references (85.7%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 62 other references. The PCB contains 51 footprints. The last render placed 29 component models. Check model coverage for JP2, JP6, Q1, C2, LED1, J1, U1, JP1, JP5. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,6 +49,7 @@ OOMP matched **35 of 42 eligible references (83.3%)**. Those matches cover 7 dis
 | LED1 | 1 | [`electronic_led_0805`](https://oom.lt/electronic_led_0805) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | R1, R2, R3, R4, R5, R6, R7, R8, R9 | 9 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R21, R22, R23, R24, R25, R26 | 17 | [`electronic_resistor_0805_220_ohm`](https://oom.lt/electronic_resistor_0805_220_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | [`electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118`](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U$47, U$48, U$49, U$50 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -61,7 +62,6 @@ OOMP matched **35 of 42 eligible references (83.3%)**. Those matches cover 7 dis
 | JP5 | HEADER-3X04 | 3X04 | Component family was inferred, but package size was not. |
 | JP6 | HEADER-3X04 | 3X04 | Component family was inferred, but package size was not. |
 | Q1 | IRLML6401 | SOT23-WIDE | Component family was inferred, but package size was not. |
-| U1 | PCA9685 | TSSOP28 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -81,7 +81,7 @@ The last fabrication report lists **293 DRC violations** (6 errors and 287 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=741595) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_driver_pcb_adafruit_pca9685_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [pwm](../../navigation/board_pattern/driver/pwm/README.md) / [example_0001](../board_pattern_driver_pwm/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [pwm](../../navigation/board_pattern/drive/pwm/README.md) / [example_0002](../board_pattern_drive_pwm/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit PCA9685 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -125,7 +125,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Pwm · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=741595&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [pwm](../../navigation/functional_block/drive/pwm/README.md) / [pca9685](../../navigation/functional_block/drive/pwm/pca9685/README.md) / [example_0003](../functional_block_drive_pwm_pca9685/example/example_0003/README.md) | U1 PCA9685 (unmatched) |
+| [B9 · Pwm · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=741595&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [pwm](../../navigation/functional_block/drive/pwm/README.md) / [pca9685](../../navigation/functional_block/drive/pwm/pca9685/README.md) / [example_0003](../functional_block_drive_pwm_pca9685/example/example_0003/README.md) | [U1 PCA9685](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118) |
 
 <a name="circuit-5"></a>
 ### Series resistor · 16 × 220

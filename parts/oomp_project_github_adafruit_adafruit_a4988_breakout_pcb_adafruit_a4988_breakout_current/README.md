@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **21 of 28 eligible references (75.0%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 36 other references. The PCB contains 34 footprints. The last render placed 17 component models. Check model coverage for VR1, R5, R9, C4, R2, R1, U1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **25 of 28 eligible references (89.3%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 36 other references. The PCB contains 34 footprints. The last render placed 17 component models. Check model coverage for VR1, R5, R9, C4, R2, R1, U1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -46,8 +46,10 @@ OOMP matched **21 of 28 eligible references (75.0%)**. Those matches cover 10 di
 | D3 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_10_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1, R2 | 2 | [`electronic_resistor_0603_0_05_ohm`](https://oom.lt/electronic_resistor_0603_0_05_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R3, R6, R7, R8, R10 | 5 | [`electronic_resistor_0603_20000_ohm`](https://oom.lt/electronic_resistor_0603_20000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4 | 1 | [`electronic_resistor_0603_33000_ohm`](https://oom.lt/electronic_resistor_0603_33000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R5, R9 | 2 | [`electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | unmatched |
 | U$18, U$22, U$26, U$27 | 4 | [`mechanical_mounting_hole_2_2_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_2_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -55,10 +57,6 @@ OOMP matched **21 of 28 eligible references (75.0%)**. Those matches cover 10 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | C4 | 22uF/50V | PANASONIC_C | Component family was inferred, but package size was not. |
-| R1 | 0.05Ω/0.25W | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R2 | 0.05Ω/0.25W | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R5 | 20K Pack | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R9 | 20K Pack | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | A4988QFN | QFN28_5MM | No supported OOMP component family could be inferred. |
 | VR1 | 10K | RTRIM3314J | No supported OOMP component family could be inferred. |
 
@@ -76,7 +74,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f91a07) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_a4988_breakout_pcb_adafruit_a4988_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [example_0014](../board_pattern_driver/example/example_0014/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [stepper](../../navigation/board_pattern/drive/stepper/README.md) / [example_0009](../board_pattern_drive_stepper/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit A4988 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -93,7 +91,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Motor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f91a07&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [a4988](../../navigation/functional_block/drive/motor/a4988/README.md) / [example_0001](../functional_block_drive_motor_a4988/example/example_0001/README.md)<br>↳ Local bypass · C3 0.22uF/50V · VDD to GND (inferred, 3.01 mm) | U1 A4988QFN (unmatched) · R2 0.05Ω/0.25W (unmatched) · R1 0.05Ω/0.25W (unmatched) · [C1 0.22uF/50V](https://oom.lt/electronic_capacitor_0603_220_nano_farad) · [C7 0.22uF/50V](https://oom.lt/electronic_capacitor_0603_220_nano_farad) · [C8 0.22uF/50V](https://oom.lt/electronic_capacitor_0603_220_nano_farad) |
+| [B1 · Motor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f91a07&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [a4988](../../navigation/functional_block/drive/motor/a4988/README.md) / [example_0001](../functional_block_drive_motor_a4988/example/example_0001/README.md)<br>↳ Local bypass · C3 0.22uF/50V · VDD to GND (inferred, 3.01 mm) | U1 A4988QFN (unmatched) · [R2 0.05Ω/0.25W](https://oom.lt/electronic_resistor_0603_0_05_ohm) · [R1 0.05Ω/0.25W](https://oom.lt/electronic_resistor_0603_0_05_ohm) · [C1 0.22uF/50V](https://oom.lt/electronic_capacitor_0603_220_nano_farad) · [C7 0.22uF/50V](https://oom.lt/electronic_capacitor_0603_220_nano_farad) · [C8 0.22uF/50V](https://oom.lt/electronic_capacitor_0603_220_nano_farad) |
 | [B15 · Local bypass for U1 (inferred) · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f91a07&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0794](../functional_block_power_supply_bypass/example/example_0794/README.md) | [C3 0.22uF/50V](https://oom.lt/electronic_capacitor_0603_220_nano_farad) |
 
 <a name="circuit-2"></a>
@@ -108,14 +106,14 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f91a07&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0340](../functional_block_indicator_activity/example/example_0340/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [D3 GREEN](https://oom.lt/electronic_led_0603_green) · [D2 YELLOW](https://oom.lt/electronic_led_0603_yellow) · R5 20K Pack (unmatched) |
+| [B3 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f91a07&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0340](../functional_block_indicator_activity/example/example_0340/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [D3 GREEN](https://oom.lt/electronic_led_0603_green) · [D2 YELLOW](https://oom.lt/electronic_led_0603_yellow) · [R5 20K Pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin) |
 
 <a name="circuit-4"></a>
 ### Resistor network · R9 · 20K Pack
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Resistor network · R9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f91a07&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0298](../functional_block_configuration_resistor_network/example/example_0298/README.md) | R9 20K Pack (unmatched) |
+| [B4 · Resistor network · R9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f91a07&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0298](../functional_block_configuration_resistor_network/example/example_0298/README.md) | [R9 20K Pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin) |
 
 <a name="circuit-5"></a>
 ### Capacitor · 0.22uF/50V · 22uF/50V

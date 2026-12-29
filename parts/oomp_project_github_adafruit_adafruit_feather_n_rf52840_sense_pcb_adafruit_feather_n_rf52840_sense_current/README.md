@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **23 of 39 eligible references (59.0%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 85 other references. The PCB contains 50 footprints. The last render placed 20 component models. Check model coverage for IC1, U4, IC4, X2, Q3, U1, LED1, IC3, MS1, D2, U3, MDBT1, SW1, X1, IC2, D3, D1, U5, SW2.
+OOMP matched **28 of 39 eligible references (71.8%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 85 other references. The PCB contains 50 footprints. The last render placed 20 component models. Check model coverage for IC1, U4, IC4, X2, Q3, U1, LED1, IC3, MS1, D2, U3, MDBT1, SW1, X1, IC2, D3, D1, U5, SW2.
 
 ### Matched parts
 
@@ -55,8 +55,12 @@ OOMP matched **23 of 39 eligible references (59.0%)**. Those matches cover 14 di
 | R7 | 1 | [`electronic_resistor_array_4_x_0603_convex_4700_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_4700_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | placed |
 | R10, R11 | 2 | [`electronic_resistor_0603_22_ohm`](https://oom.lt/electronic_resistor_0603_22_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R12 | 1 | [`electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | placed |
+| SW1, SW2 | 2 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | unmatched |
 | U1 | 1 | [`electronic_sensor_apds_9960_broadcom_apds_9960`](https://oom.lt/electronic_sensor_apds_9960_broadcom_apds_9960) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U3 | 1 | [`electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot`](https://oom.lt/electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
+| U5 | 1 | [`electronic_ic_sensor_barometric_pressure_lga_8_bosch_sensortec_bmp280`](https://oom.lt/electronic_ic_sensor_barometric_pressure_lga_8_bosch_sensortec_bmp280) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
+| X1 | 1 | [`electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329`](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) | 4UCONN-20329 contact map consistent, probable geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
@@ -64,19 +68,14 @@ OOMP matched **23 of 39 eligible references (59.0%)**. Those matches cover 14 di
 | --- | --- | --- | --- |
 | D1 | MBR054 | SOD-123 | Component family was inferred, but package size was not. |
 | IC1 | LSM6DS33 | LGA16_3X3MM | No supported OOMP component family could be inferred. |
-| IC2 | GD25Q16 | USON8 | No supported OOMP component family could be inferred. |
+| IC2 | GD25Q16 | USON8 | Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads. |
 | IC3 | LIS3MDL | LGA12_2X2MM | No supported OOMP component family could be inferred. |
 | IC4 | MIC_PDM | SPK0415HM4H | No supported OOMP component family could be inferred. |
 | LED1 | WS2812B3535 | LED3535 | Component family was inferred, but package size was not. |
 | MDBT1 | MDBT50 | MDBT50 | No supported OOMP component family could be inferred. |
 | MS1 | FEATHERWING_NODIM | FEATHERWING_NODIM | No supported OOMP component family could be inferred. |
 | Q3 | DMG2305 | SOT23-R | Component family was inferred, but package size was not. |
-| SW1 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
-| SW2 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
-| U3 | MCP73831T-2ACI/OT | SOT23-5 | No supported OOMP component family could be inferred. |
 | U4 | SHT30 | SHT3X | No supported OOMP component family could be inferred. |
-| U5 | BMP280 | BMP280 | No supported OOMP component family could be inferred. |
-| X1 | 4u20329 | 4UCONN_20329_V2 | No supported OOMP component family could be inferred. |
 | X2 | CON_JST_PH_2PIN_MTPH2 | JSTPH2 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -97,7 +96,7 @@ The last fabrication report lists **233 DRC violations** (49 errors and 184 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=09ee16) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_feather_n_rf52840_sense_pcb_adafruit_feather_n_rf52840_sense_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [feather](../../navigation/board_pattern/mcu_breakout/feather/README.md) / [example_0003](../board_pattern_mcu_breakout_feather/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [nrf52](../../navigation/board_pattern/mcu/nrf52/README.md) / [example_0001](../board_pattern_mcu_nrf52/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Feather n RF52840 Sense modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -116,7 +115,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Charger · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=09ee16&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0013](../functional_block_battery_charger_mcp73831/example/example_0013/README.md)<br>↳ Local bypass · C9 10uF · VBAT to GND (inferred, 1.82 mm) | U3 MCP73831T-2ACI/OT (unmatched) · [R4 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) |
+| [B1 · Charger · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=09ee16&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0013](../functional_block_battery_charger_mcp73831/example/example_0013/README.md)<br>↳ Local bypass · C9 10uF · VBAT to GND (inferred, 1.82 mm) | [U3 MCP73831T-2ACI/OT](https://oom.lt/electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot) · [R4 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) |
 | [B34 · Local bypass for U3 (inferred) · C9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=09ee16&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0739](../functional_block_power_supply_bypass/example/example_0739/README.md) | [C9 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-2"></a>
@@ -159,7 +158,7 @@ The sensor measures environmental conditions and makes the readings available to
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Environmental sensor · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=09ee16&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bmp280](../../navigation/functional_block/sensor/environmental/bmp280/README.md) / [example_0001](../functional_block_sensor_environmental_bmp280/example/example_0001/README.md) | U5 BMP280 (unmatched) |
+| [B8 · Environmental sensor · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=09ee16&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bmp280](../../navigation/functional_block/sensor/environmental/bmp280/README.md) / [example_0001](../functional_block_sensor_environmental_bmp280/example/example_0001/README.md) | [U5 BMP280](https://oom.lt/electronic_ic_sensor_barometric_pressure_lga_8_bosch_sensortec_bmp280) |
 
 <a name="circuit-7"></a>
 ### Environmental sensor · U4 · SHT30
@@ -251,7 +250,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B23 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=09ee16&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0003](../functional_block_connector_usb/example/example_0003/README.md) | X1 4u20329 (unmatched) |
+| [B23 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=09ee16&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0003](../functional_block_connector_usb/example/example_0003/README.md) | [X1 4u20329](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) |
 
 <a name="circuit-19"></a>
 ### Status · BLUE · WS2812B3535
@@ -268,15 +267,15 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B26 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=09ee16&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0192](../functional_block_input_switch/example/example_0192/README.md) | SW1 KMR2 (unmatched) |
-| [B27 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=09ee16&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0385](../functional_block_input_switch/example/example_0385/README.md) | SW2 KMR2 (unmatched) |
+| [B26 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=09ee16&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0192](../functional_block_input_switch/example/example_0192/README.md) | [SW1 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
+| [B27 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=09ee16&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0385](../functional_block_input_switch/example/example_0385/README.md) | [SW2 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-21"></a>
 ### Flash · IC2 · GD25Q16
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B28 · Flash · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=09ee16&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [flash](../../navigation/functional_block/memory/flash/README.md) / [example_0030](../functional_block_memory_flash/example/example_0030/README.md) | IC2 GD25Q16 (unmatched) |
+| [B28 · Flash · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=09ee16&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [flash](../../navigation/functional_block/memory/flash/README.md) / [example_0030](../functional_block_memory_flash/example/example_0030/README.md) | [IC2 GD25Q16](https://oom.lt/electronic_ic_memory_serial_nor_flash_16_megabit_uson_8_3x2_mm_gigadevice_gd25q16ceigr) (candidate) |
 
 <a name="circuit-22"></a>
 ### 3.3V rail bypass · 2 × 0.1uF · 1uF

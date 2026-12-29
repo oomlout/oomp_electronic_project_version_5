@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Audio
 
-[Atlas](../../navigation/atlas/README.md) / [Interface](../interface/README.md) / [Audio](README.md)
+[Navigation](../../navigation/README.md) / [Interface](../interface/README.md) / [Audio](README.md)
 
 Compare analog audio paths and clocked digital audio.
 

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **37 of 55 eligible references (67.3%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 68 other references. The PCB contains 70 footprints. The last render placed 31 component models. Check model coverage for U4, JP1, PC2, U5, X1, D2, L0, U1, ON0, ZU4, Y2, ICSP0, FB1, RESET0, D1, FB2, RXLED0, X3, TXLED0, U2, ON/OFF0, T1, T2, PC1.
+OOMP matched **40 of 55 eligible references (72.7%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 68 other references. The PCB contains 70 footprints. The last render placed 31 component models. Check model coverage for U4, JP1, PC2, U5, X1, D2, L0, U1, ON0, ZU4, Y2, ICSP0, FB1, RESET0, D1, FB2, RXLED0, X3, TXLED0, U2, ON/OFF0, T1, T2, PC1.
 
 ### Matched parts
 
@@ -53,10 +53,13 @@ OOMP matched **37 of 55 eligible references (67.3%)**. Those matches cover 14 di
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | L0 | 1 | [`electronic_led_0805_red`](https://oom.lt/electronic_led_0805_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | ON0 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| ON/OFF0 | 1 | [`electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) | EG1390 contact map consistent, nominal geometry. Representative family only. | unmatched |
 | R1, R3, R6, R9, R10, R11, R12 | 7 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4, R5 | 2 | [`electronic_resistor_0805_22_ohm`](https://oom.lt/electronic_resistor_0805_22_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7, R8, R13, R14, R15, R16 | 6 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| RESET0 | 1 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, minimum met geometry. Representative family only. | unmatched |
 | RXLED0, TXLED0 | 2 | [`electronic_led_0805_yellow`](https://oom.lt/electronic_led_0805_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| X3 | 1 | [`electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329`](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) | 4UCONN-20329 contact map consistent, probable geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
@@ -66,18 +69,15 @@ OOMP matched **37 of 55 eligible references (67.3%)**. Those matches cover 14 di
 | FB1 | FERRITE | 0805-NO | The component value could not be normalized into an OOMP ID. |
 | FB2 | FERRITE | 0805-NO | The component value could not be normalized into an OOMP ID. |
 | ICSP0 | 3x2 M | 2X03_ROUND_70MIL | No supported OOMP component family could be inferred. |
-| ON/OFF0 | EG1390 | EG1390 | No supported OOMP component family could be inferred. |
 | PC1 | 47uF/25V | PANASONIC_D | No supported OOMP component family could be inferred. |
 | PC2 | 47uF+/6.3V+ | PANASONIC_D | No supported OOMP component family could be inferred. |
-| RESET0 | SWITCH_TACT_SMT | EVQ-Q2 | PCB pad count or mounting type conflicts with the inferred part. |
 | T1 | DMG3415U | SOT-23 | No supported OOMP component family could be inferred. |
 | T2 | DMG3415U | SOT-23 | No supported OOMP component family could be inferred. |
 | U1 | NCP1117ST50T3G | SOT223-R | No supported OOMP component family could be inferred. |
-| U2 | MIC5225-3.3 | SOT23-DBV | No supported OOMP component family could be inferred. |
+| U2 | MIC5225-3.3 | SOT23-DBV | Verify fixed MIC5225 pinout and NC pin 4. Check for a connected LP298X bypass. |
 | U4 | FT231XQ-x | QFN20_4MM | No supported OOMP component family could be inferred. |
 | U5 | LMV358IDGKR | MSOP08 | No supported OOMP component family could be inferred. |
 | X1 | 2.1MMJACKSMT | DCJACK_2MM_SMT | No supported OOMP component family could be inferred. |
-| X3 | 20329 | 4UCONN_20329 | No supported OOMP component family could be inferred. |
 | Y2 | CSTCE16M0V53-R0 16MHZ | RESONATOR | No supported OOMP component family could be inferred. |
 | ZU4 | ATMEGA328P-AU | TQFP32-08 | No supported OOMP component family could be inferred. |
 
@@ -99,7 +99,7 @@ The last fabrication report lists **315 DRC violations** (137 errors and 178 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3a104c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [arduino](../../navigation/board_pattern/mcu_breakout/arduino/README.md) / [example_0004](../board_pattern_mcu_breakout_arduino/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0014](../board_pattern_mcu_avr/example/example_0014/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Metro THM+LDO modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -152,7 +152,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3a104c&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0007](../functional_block_power_supply_linear_regulator_mic522533/example/example_0007/README.md)<br>↳ Input bypass · C2 0.1uF · +5V to GND<br>↳ Output bypass · C13 0.1uF · 3.3V to GND<br>↳ Output bypass · C3 10uF · 3.3V to GND | U2 MIC5225-3.3 (unmatched) · [C13 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B7 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3a104c&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0007](../functional_block_power_supply_linear_regulator_mic522533/example/example_0007/README.md)<br>↳ Input bypass · C2 0.1uF · +5V to GND<br>↳ Output bypass · C13 0.1uF · 3.3V to GND<br>↳ Output bypass · C3 10uF · 3.3V to GND | [U2 MIC5225-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) (candidate) · [C13 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-6"></a>
 ### Amplifier · U5 · LMV358IDGKR
@@ -288,15 +288,15 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B41 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3a104c&block=B41)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0035](../functional_block_connector_usb/example/example_0035/README.md) | X3 20329 (unmatched) |
+| [B41 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3a104c&block=B41)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0035](../functional_block_connector_usb/example/example_0035/README.md) | [X3 20329](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) |
 
 <a name="circuit-22"></a>
 ### Switch · EG1390 · SWITCH_TACT_SMT
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B42 · Switch · ON/OFF0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3a104c&block=B42)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0120](../functional_block_input_switch/example/example_0120/README.md) | ON/OFF0 EG1390 (unmatched) |
-| [B43 · Switch · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3a104c&block=B43)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0121](../functional_block_input_switch/example/example_0121/README.md) | RESET0 SWITCH_TACT_SMT (unmatched) |
+| [B42 · Switch · ON/OFF0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3a104c&block=B42)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0120](../functional_block_input_switch/example/example_0120/README.md) | [ON/OFF0 EG1390](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) |
+| [B43 · Switch · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3a104c&block=B43)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0121](../functional_block_input_switch/example/example_0121/README.md) | [RESET0 SWITCH_TACT_SMT](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
 
 <a name="circuit-23"></a>
 ### Bulk · 47uF+/6.3V+ · 47uF/25V

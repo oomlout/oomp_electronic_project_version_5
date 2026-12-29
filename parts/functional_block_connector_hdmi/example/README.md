@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Hdmi examples
+# HDMI examples
 
 [Parent function](../README.md) · 7 distinct designs · 9 occurrences
 

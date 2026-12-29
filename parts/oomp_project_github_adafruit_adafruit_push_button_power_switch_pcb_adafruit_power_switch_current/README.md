@@ -76,7 +76,7 @@ The last fabrication report lists **74 DRC violations** (19 errors and 55 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=745911) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_push_button_power_switch_pcb_adafruit_power_switch_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_switch](../../navigation/board_pattern/power_switch/README.md) / [example_0001](../board_pattern_power_switch/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [switch](../../navigation/board_pattern/power/switch/README.md) / [example_0001](../board_pattern_power_switch/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Power Switch modules">](oomp_normalized/presentation/module_square.svg)
 

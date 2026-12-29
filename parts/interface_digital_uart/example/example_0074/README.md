@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · Wireless Motor Driver Shield
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0074 · 2315f0
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current/README.md) · [Board pattern](../../../board_pattern_driver_motor_shield/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current/README.md) · [Board pattern](../../../board_pattern_drive_motor/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_wireless_motor_driver_shield_wireless_motor_driver_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 59.69 × 53.34 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

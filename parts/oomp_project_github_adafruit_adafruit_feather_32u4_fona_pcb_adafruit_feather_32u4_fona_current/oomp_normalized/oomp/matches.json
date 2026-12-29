@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "0e4b9eba25c98cd3b1aa408f5cd7ba6dacf4898cdd7686102d2e467b0eb79d92",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "f44ef6b44e42b698092d6c9e8b023612e55efc0a32e61372cb1ba25f6781635f",
   "pcb_sha256": "b384bda62e0c64e29ee8785d591ee8f4b1619145a245ed741d1be809df3e6b34",
   "references": {
     "#+3V1": {
@@ -1007,11 +1007,11 @@
       "candidates": []
     },
     "D2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_tvs_array_sot_363_onsemi_smf05ct1g",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_tvs_array_sot_363_onsemi_smf05ct1g",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -1019,45 +1019,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_tvs_smb_hongjiacheng_smbj6_5ca",
-          "score": 0.0993,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.098,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_zener_do_35_st_semtech_bzx55c13",
-          "score": 0.0952,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_zener_do_35_st_semtech_bzx55c18",
-          "score": 0.0952,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_zener_do_35_st_semtech_bzx55c24",
-          "score": 0.0952,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "D3": {
       "status": "matched",
@@ -1100,29 +1065,29 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.4477,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.4375,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.4343,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_onsemi_1n4148w",
-          "score": 0.4015,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_st_semtech_1n4148w",
-          "score": 0.3779,
           "reasons": [
             "same component family"
           ]
@@ -1130,11 +1095,11 @@
       ]
     },
     "D5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_diode_zener_sod_123",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_zener_sod_123_onsemi_mmsz5231bt1g",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_diode_zener_sod_123_onsemi_mmsz5231bt1g",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -1142,45 +1107,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4346,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_onsemi_1n4148w",
-          "score": 0.3929,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_st_semtech_1n4148w",
-          "score": 0.3693,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.3483,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.3483,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "D7": {
       "status": "matched",
@@ -1217,21 +1147,22 @@
       "candidates": []
     },
     "IC1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_microcontroller_8_bit_avr_qfn_44_7_mm_x_7_mm_microchip_atmega32u4_mu",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_microcontroller_8_bit_avr_qfn_44_7_mm_x_7_mm_microchip_atmega32u4_mu",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "ATMEGA32U4-MU",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "JP1": {
       "status": "matched",
@@ -1489,21 +1420,37 @@
       "candidates": []
     },
     "SW1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "SPST_TACT-KMR2",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "KMR2 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "29c5a8d71882",
+        "wiring": "d75524727361",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.05,
+          "y_mm": 0.0,
+          "w_percent": 11.11111111,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "KMR2 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "TP1": {
       "status": "not_applicable",
@@ -1557,21 +1504,22 @@
       "candidates": []
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MCP73831T-2ACI/OT",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U$7": {
       "status": "not_applicable",
@@ -1812,21 +1760,37 @@
       "candidates": []
     },
     "X3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
       "inferred": {
-        "kind": null,
+        "kind": "connector",
         "package_size": null,
         "value": "microUSB",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "4UCONN-20329 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "afae02dda7de",
+        "wiring": "4c4dea66db33",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "4UCONN-20329 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "X4": {
       "status": "unmatched",

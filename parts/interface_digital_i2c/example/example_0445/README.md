@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Adafruit DVI Breakout Board
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0445 · 6f4016
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/README.md) · [Board pattern](../../../board_pattern_interface_dvi/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/README.md) · [Board pattern](../../../board_pattern_display_dvi/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_dvi_breakout_board_pcb_adafruit_dvi_breakout_board_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 30.48 × 19.05 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

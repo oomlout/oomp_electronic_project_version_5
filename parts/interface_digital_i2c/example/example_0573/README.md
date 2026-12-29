@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Spectacle Button Board
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0573 · 8e354e
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/README.md) · [Board pattern](../../../board_pattern_input/example/example_0019/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/README.md) · [Board pattern](../../../board_pattern_input_button/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spectacle_button_input_board_spectacle_button_board_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 44.45 × 73.66 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

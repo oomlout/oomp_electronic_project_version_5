@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **20 of 31 eligible references (64.5%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 81 other references. The PCB contains 80 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **24 of 31 eligible references (77.4%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 81 other references. The PCB contains 80 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -27,24 +27,22 @@ OOMP matched **20 of 31 eligible references (64.5%)**. Those matches cover 8 dis
 | C2, C3, C4, C5 | 4 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C18 | 1 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | CONN1 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| D2, D3, D4 | 3 | [`electronic_diode_schottky_sod_123_onsemi_mbr0540`](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0540) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 | R1 | 1 | [`electronic_resistor_0603_8_2_ohm`](https://oom.lt/electronic_resistor_0603_8_2_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2, R5, R6 | 3 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R4, R9 | 3 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U3 | 1 | [`electronic_ic_driver_boost_white_led_sc_70_5_texas_instruments_tps61169dckr`](https://oom.lt/electronic_ic_driver_boost_white_led_sc_70_5_texas_instruments_tps61169dckr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U$7, U$15, U$16, U$17 | 4 | [`mechanical_mounting_hole_3_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_3_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D2 | MBR0540 | SOD-123 | Component family was inferred, but package size was not. |
-| D3 | MBR0540 | SOD-123 | Component family was inferred, but package size was not. |
-| D4 | MBR0540 | SOD-123 | Component family was inferred, but package size was not. |
 | ENABLE0 | Slide Switch | EG1390 | No supported OOMP component family could be inferred. |
 | IC1 | RESET_SUPERVISORAPX80X_SA | SOT23-WIDE | No supported OOMP component family could be inferred. |
 | L1 | 6.8uH | INDUCTOR_5X5MM_NR5040_NOTHERMALS | Component family was inferred, but package size was not. |
 | MS2 | FEATHERWING_SMTDUAL | FEATHERWING_SMT2 | No supported OOMP component family could be inferred. |
 | RESET0 | SPST_RA | SPST_TACTILE_RA | PCB pad count or mounting type conflicts with the inferred part. |
-| U3 | TPS61169 | SC70-5 | No supported OOMP component family could be inferred. |
 | X2 | 3.5" TFT | TFT_3.5IN_320X480_50PIN | No supported OOMP component family could be inferred. |
 | X3 | MicroSD | MICROSD | No supported OOMP component family could be inferred. |
 
@@ -62,7 +60,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05817) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_3_5in_capacitive_touch_tft_feather_wing_pcb_adafruit_3_5in_480x320_feather_wing_capacitive_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [spi](../../navigation/board_pattern/display_shield/spi/README.md) / [example_0011](../board_pattern_display_shield_spi/example/example_0011/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [example_0019](../board_pattern_display/example/example_0019/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 3.5in 480x320 Feather Wing Capacitive modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -87,14 +85,14 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Diode or · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05817&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [diode_or](../../navigation/functional_block/power_supply/diode_or/README.md) / [example_0019](../functional_block_power_supply_diode_or/example/example_0019/README.md) | D3 MBR0540 (unmatched) · D4 MBR0540 (unmatched) |
+| [B2 · Diode or · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05817&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [diode_or](../../navigation/functional_block/power_supply/diode_or/README.md) / [example_0019](../functional_block_power_supply_diode_or/example/example_0019/README.md) | [D3 MBR0540](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0540) · [D4 MBR0540](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0540) |
 
 <a name="circuit-3"></a>
 ### Backlight · U3 · TPS61169
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Backlight · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05817&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [example_0034](../functional_block_drive_backlight/example/example_0034/README.md) | U3 TPS61169 (unmatched) · L1 6.8uH (unmatched) · D2 MBR0540 (unmatched) · [R1 8.2 ohm](https://oom.lt/electronic_resistor_0603_8_2_ohm) · [C18 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C20 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+| [B3 · Backlight · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e05817&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [example_0034](../functional_block_drive_backlight/example/example_0034/README.md) | [U3 TPS61169](https://oom.lt/electronic_ic_driver_boost_white_led_sc_70_5_texas_instruments_tps61169dckr) · L1 6.8uH (unmatched) · [D2 MBR0540](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0540) · [R1 8.2 ohm](https://oom.lt/electronic_resistor_0603_8_2_ohm) · [C18 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C20 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
 
 <a name="circuit-4"></a>
 ### I²C · JST SH · CONN1 · 4 pads · 1 mm

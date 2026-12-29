@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "a8d2cc28f16475fd4003ddf2a023c6c0811e1614c862234a652506a86a953079",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "52b5da1a853e64dd1ddd35cf798117ab8b8c595f42c6186e10f12ee28aea65c3",
   "pcb_sha256": "65e05253fe6af5892e64896b6daadbb697585586d9ff0822b290001d77677dd1",
   "references": {
     "#FRAME1": {
@@ -1264,21 +1264,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "CAT24C32",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U2": {
       "status": "unmatched",

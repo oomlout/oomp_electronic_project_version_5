@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # USB data · Adafruit EZ SFX with Amp
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [USB data](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [USB data](../../README.md)
 
 interface_digital_usb · example_0217 · 95f0d6
 
 Look for a differential data pair. A USB-shaped power input alone does not establish a data connection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/README.md) · [Board pattern](../../../board_pattern_audio/example/example_0030/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/README.md) · [Board pattern](../../../board_pattern_audio_amplifier/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 50.8 × 22.86 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

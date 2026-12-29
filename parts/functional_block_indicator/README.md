@@ -6,11 +6,11 @@
 ## More specific functions
 
 - [Activity](../functional_block_indicator_activity/README.md)
-- [Addressable led](../functional_block_indicator_addressable_led/README.md)
+- [Addressable LED](../functional_block_indicator_addressable_led/README.md)
 - [Bicolor led](../functional_block_indicator_bicolor_led/README.md)
 - [Bidirectional](../functional_block_indicator_bidirectional/README.md)
 - [Charlieplex](../functional_block_indicator_charlieplex/README.md)
-- [Led matrix](../functional_block_indicator_led_matrix/README.md)
+- [LED matrix](../functional_block_indicator_led_matrix/README.md)
 - [Parallel](../functional_block_indicator_parallel/README.md)
 - [Port status](../functional_block_indicator_port_status/README.md)
 - [Rgb](../functional_block_indicator_rgb/README.md)

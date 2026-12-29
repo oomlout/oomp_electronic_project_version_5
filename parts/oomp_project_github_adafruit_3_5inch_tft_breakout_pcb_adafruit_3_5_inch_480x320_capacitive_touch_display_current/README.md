@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **34 of 43 eligible references (79.1%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 152 other references. The PCB contains 143 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **36 of 43 eligible references (83.7%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 152 other references. The PCB contains 143 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -26,11 +26,13 @@ OOMP matched **34 of 43 eligible references (79.1%)**. Those matches cover 10 di
 | C1, C2, C3, C5, C16 | 5 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C4, C6, C7, C18 | 4 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C20 | 1 | [`electronic_capacitor_0805_1_micro_farad`](https://oom.lt/electronic_capacitor_0805_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| D2 | 1 | [`electronic_diode_schottky_sod_123_onsemi_mbr0540`](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0540) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 | D4 | 1 | [`electronic_diode_switching_sod_323_onsemi_1n4148ws`](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP1, JP2 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_20_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_20_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | Q2, Q3 | 2 | [`electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138`](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1 | 1 | [`electronic_resistor_0603_8_2_ohm`](https://oom.lt/electronic_resistor_0603_8_2_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2, R3, R4, R5, R6, R8, R9, R11, R12, R13, R14, R15, R16 | 13 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U3 | 1 | [`electronic_ic_driver_boost_white_led_sc_70_5_texas_instruments_tps61169dckr`](https://oom.lt/electronic_ic_driver_boost_white_led_sc_70_5_texas_instruments_tps61169dckr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U4 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U$7, U$15, U$16, U$17 | 4 | [`mechanical_mounting_hole_3_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_3_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
@@ -38,12 +40,10 @@ OOMP matched **34 of 43 eligible references (79.1%)**. Those matches cover 10 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D2 | MBR0540 | SOD-123 | Component family was inferred, but package size was not. |
 | IC4 | APX803-SAG | SOT23 | No supported OOMP component family could be inferred. |
 | L1 | 6.8uH inductor | INDUCTOR_5X5MM_NR5040_NOTHERMALS | No supported OOMP component family could be inferred. |
 | U1 | 74LVC245 | TSSOP20 | No supported OOMP component family could be inferred. |
 | U2 | 74LVC245 | TSSOP20 | No supported OOMP component family could be inferred. |
-| U3 | tps61169 | SC70-5 | No supported OOMP component family could be inferred. |
 | X1 | EYE_SPI_DISPLAY_FLIP | EYE_SPI_DISPLAY_BOTCONTACT | No supported OOMP component family could be inferred. |
 | X2 | DISP_LCD_3.5IN_320X480CTP_50PIN | TFT_3.5IN_320X480_50PIN | No supported OOMP component family could be inferred. |
 | X3 | MICROSD | MICROSD | No supported OOMP component family could be inferred. |
@@ -62,7 +62,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=295755) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_3_5inch_tft_breakout_pcb_adafruit_3_5_inch_480x320_capacitive_touch_display_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [parallel](../../navigation/board_pattern/display/parallel/README.md) / [example_0002](../board_pattern_display_parallel/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [example_0004](../board_pattern_display/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 3.5 inch 480x320 Capacitive Touch Display modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -80,7 +80,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Backlight · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=295755&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [backlight](../../navigation/functional_block/display/backlight/README.md) / [example_0002](../functional_block_display_backlight/example/example_0002/README.md) | U3 tps61169 (unmatched) · L1 6.8uH inductor (unmatched) · D2 MBR0540 (unmatched) · [C20 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [R1 8.2 ohm](https://oom.lt/electronic_resistor_0603_8_2_ohm) · [C18 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [D4 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B1 · Backlight · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=295755&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [backlight](../../navigation/functional_block/display/backlight/README.md) / [example_0002](../functional_block_display_backlight/example/example_0002/README.md) | [U3 tps61169](https://oom.lt/electronic_ic_driver_boost_white_led_sc_70_5_texas_instruments_tps61169dckr) · L1 6.8uH inductor (unmatched) · [D2 MBR0540](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0540) · [C20 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [R1 8.2 ohm](https://oom.lt/electronic_resistor_0603_8_2_ohm) · [C18 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [D4 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
 <a name="circuit-2"></a>
 ### Bus channel · 2 × BSS138

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "c30f92ec7b999bac08ab4fd452c9223b3f203dffa565c95565785686bfecfa80",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "48c5c794f097981915537b870ab9f195db99343623c19ebb2b8b26385a91560c",
   "pcb_sha256": "b94f1026fe2fe52af2b7d5b1ac6e894c12d76722d48c9aa197f7dc16a806f35d",
   "references": {
     "#U$1": {
@@ -399,21 +399,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MCP73831T-2ACI/OT",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U$8": {
       "status": "not_applicable",

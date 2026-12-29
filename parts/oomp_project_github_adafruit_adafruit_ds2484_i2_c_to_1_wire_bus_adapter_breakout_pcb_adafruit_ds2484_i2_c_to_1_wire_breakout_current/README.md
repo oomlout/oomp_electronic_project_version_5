@@ -54,7 +54,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a5277a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ds2484_i2_c_to_1_wire_bus_adapter_breakout_pcb_adafruit_ds2484_i2_c_to_1_wire_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c](../../navigation/board_pattern/interface/i2c/README.md) / [example_0010](../board_pattern_interface_i2c/example/example_0010/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c_one_wire](../../navigation/board_pattern/interface/i2c_one_wire/README.md) / [example_0002](../board_pattern_interface_i2c_one_wire/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit DS2484 I2 C to 1 Wire Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

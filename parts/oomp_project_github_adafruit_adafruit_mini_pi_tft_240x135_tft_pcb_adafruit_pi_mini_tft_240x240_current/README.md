@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 16 eligible references (62.5%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 26 footprints. The last render placed 10 component models. Check model coverage for RASPI1, SW2, SW1, IC5, Q1, DISPLAY1.
+OOMP matched **12 of 16 eligible references (75.0%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 26 footprints. The last render placed 10 component models. Check model coverage for RASPI1, SW2, SW1, IC5, Q1, DISPLAY1.
 
 ### Matched parts
 
@@ -49,6 +49,7 @@ OOMP matched **10 of 16 eligible references (62.5%)**. Those matches cover 6 dis
 | R1, R2, R3, R8 | 4 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5 | 1 | [`electronic_resistor_0603_10_ohm`](https://oom.lt/electronic_resistor_0603_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1, SW2 | 2 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, probable geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
@@ -58,8 +59,6 @@ OOMP matched **10 of 16 eligible references (62.5%)**. Those matches cover 6 dis
 | IC5 | APX803 | SOT23 | No supported OOMP component family could be inferred. |
 | Q1 | MMBT2222 | SOT23-WIDE | Component family was inferred, but package size was not. |
 | RASPI1 | RASPBERRYPI_2X12_SMT | RASPBERRYPI_2X12_SMT | PCB pad count or mounting type conflicts with the inferred part. |
-| SW1 | SWITCH_TACT_SMT_EVQQ2_SMALL | EVQ-Q2_SMALLER | No supported OOMP component family could be inferred. |
-| SW2 | SWITCH_TACT_SMT_EVQQ2_SMALL | EVQ-Q2_SMALLER | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -79,7 +78,7 @@ The last fabrication report lists **141 DRC violations** (10 errors and 131 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5771f0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_mini_pi_tft_240x135_tft_pcb_adafruit_pi_mini_tft_240x240_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [raspberry_pi](../../navigation/board_pattern/display_shield/raspberry_pi/README.md) / [example_0003](../board_pattern_display_shield_raspberry_pi/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [tft](../../navigation/board_pattern/display/tft/README.md) / [example_0017](../board_pattern_display_tft/example/example_0017/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Pi Mini TFT 240x240 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -110,8 +109,8 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5771f0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0111](../functional_block_input_switch/example/example_0111/README.md) | SW1 SWITCH_TACT_SMT_EVQQ2_SMALL (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-| [B4 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5771f0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0112](../functional_block_input_switch/example/example_0112/README.md) | SW2 SWITCH_TACT_SMT_EVQQ2_SMALL (unmatched) · [R3 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B3 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5771f0&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0111](../functional_block_input_switch/example/example_0111/README.md) | [SW1 SWITCH_TACT_SMT_EVQQ2_SMALL](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B4 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5771f0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0112](../functional_block_input_switch/example/example_0112/README.md) | [SW2 SWITCH_TACT_SMT_EVQQ2_SMALL](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) · [R3 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
 <a name="circuit-4"></a>
 ### I²C · JST SH · CONN1 · 4 pads · 1 mm

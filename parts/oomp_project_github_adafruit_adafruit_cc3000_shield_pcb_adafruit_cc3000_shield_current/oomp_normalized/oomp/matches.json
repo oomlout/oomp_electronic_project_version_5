@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "e6fefd1955e7a044fff72b9066c37da31b03f21c68210258dddc4dd225e0020b",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "ae63171e0fc031aaa11b5caed7e4afee1ce0fa742f87c218baebb95267eff6ec",
   "pcb_sha256": "b3a9b2d57e8ed20b80ee429bc58c9bcd58d2ba0633acbfa851d9d2807296b964",
   "references": {
     "#FRAME1": {
@@ -1023,21 +1023,22 @@
       "candidates": []
     },
     "IC1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "74AHC1G125",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "JP1": {
       "status": "matched",
@@ -1159,10 +1160,10 @@
       "candidates": []
     },
     "L2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_inductor_0402_2_2_nano_henry",
       "inferred": {
         "kind": "inductor",
@@ -1171,45 +1172,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
-          "score": 0.4194,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
-          "score": 0.4194,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_1206_2_2_micro_henry",
-          "score": 0.4106,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0603_33_nano_henry",
-          "score": 0.3633,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0805_1_micro_henry",
-          "score": 0.336,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "LED1": {
       "status": "matched",
@@ -1348,21 +1313,37 @@
       "candidates": []
     },
     "SW1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "SPST_TACT-EVQQ2",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "EVQ-Q2 contact map consistent, minimum met geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "8a3e0e205083",
+        "wiring": "2070682db960",
+        "footprint": "minimum met",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 20.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "EVQ-Q2 contact map consistent, minimum met geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "TP1": {
       "status": "not_applicable",
@@ -1433,21 +1414,22 @@
       "candidates": []
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "74HC4050D",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$8": {
       "status": "not_applicable",

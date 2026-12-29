@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # SWD · Black Board Artemis
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [SWD](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [SWD](../../README.md)
 
 interface_programming_swd · example_0090 · 9ea8de
 
 A debug clock and bidirectional data line connect to the target.
 
-[Board overview](../../../oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout/example/example_0016/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/README.md) · [Board pattern](../../../board_pattern_mcu/example/example_0015/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_black_board_artemis_black_board_artemis_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 68.58 × 53.34 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

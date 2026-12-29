@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **22 of 32 eligible references (68.8%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 37 footprints. The last render placed 20 component models. Check model coverage for D1, U4, R4, D2, U1, R2, D3, EINK2, L1, Q5. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **28 of 32 eligible references (87.5%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 37 footprints. The last render placed 20 component models. Check model coverage for D1, U4, R4, D2, U1, R2, D3, EINK2, L1, Q5. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -45,25 +45,23 @@ OOMP matched **22 of 32 eligible references (68.8%)**. Those matches cover 6 dis
 | --- | ---: | --- | --- | --- |
 | C1, C2, C3, C4, C6, C7, C16, C22, C23, C24 | 10 | [`electronic_capacitor_0805_1_micro_farad`](https://oom.lt/electronic_capacitor_0805_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C5, C15, C20, C21 | 4 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1, D2, D3 | 3 | [`electronic_diode_schottky_sod_123_onsemi_mbr0530t1g`](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0530t1g) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_12_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R3, R5, R6 | 4 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R2 | 1 | [`electronic_resistor_0805_0_47_ohm`](https://oom.lt/electronic_resistor_0805_0_47_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
+| R4 | 1 | [`electronic_resistor_0805_3_ohm`](https://oom.lt/electronic_resistor_0805_3_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U4 | 1 | [`electronic_ic_memory_serial_sram_256_kilobit_soic_8_microchip_23k256_i_sn`](https://oom.lt/electronic_ic_memory_serial_sram_256_kilobit_soic_8_microchip_23k256_i_sn) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 | U$3, U$4 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D1 | MBR0530 | SOD-123 | Component family was inferred, but package size was not. |
-| D2 | MBR0530 | SOD-123 | Component family was inferred, but package size was not. |
-| D3 | MBR0530 | SOD-123 | Component family was inferred, but package size was not. |
 | EINK2 | EINK_24PIN_CONNECTOR | EINK_24PIN | No supported OOMP component family could be inferred. |
 | L1 | 10uH | INDUCTOR_4X4MM_NR401 | Component family was inferred, but package size was not. |
 | Q5 | IRLML0100 | SOT23-3 | Component family was inferred, but package size was not. |
-| R2 | 0.47ohm | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R4 | 3 ohm | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | 74LCX245 | TSSOP20 | No supported OOMP component family could be inferred. |
-| U4 | 23K256-I/SN | SOIC8_150MIL | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -83,7 +81,7 @@ The last fabrication report lists **118 DRC violations** (29 errors and 89 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b95aa8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_e_paper_display_breakout_pcbs_adafruit_e_ink_breakout_friend_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [spi](../../navigation/board_pattern/display_breakout/spi/README.md) / [example_0029](../board_pattern_display_breakout_spi/example/example_0029/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [e_paper](../../navigation/board_pattern/display/e_paper/README.md) / [example_0014](../board_pattern_display_e_paper/example/example_0014/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit e Ink Breakout Friend modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -92,21 +90,21 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 | [Interface](../interface/README.md) | [SPI](../interface_digital_spi/example/example_0332/README.md) |
 | [Component role](../component_role/README.md) | [Input bypass capacitor](../component_role_power_supply_input_bypass_capacitor/example/example_0423/README.md) · [Output bypass capacitor](../component_role_power_supply_output_bypass_capacitor/example/example_0453/README.md) · [Regulating element](../component_role_power_supply_regulating_element/example/example_0592/README.md) · [Reset bias resistor](../component_role_programming_reset_bias_resistor/example/example_0275/README.md) |
 
-[Eink](#circuit-1) | [Display bias](#circuit-2) | [Linear regulator](#circuit-3) | [Buffer](#circuit-4) | [Enable pullup](#circuit-5) | [Pullup](#circuit-6) | [SPI header](#circuit-7) | [Sram](#circuit-8) | [3.3V rail bypass](#circuit-9) | [Reset bias](#circuit-10)
+[E paper](#circuit-1) | [Display bias](#circuit-2) | [Linear regulator](#circuit-3) | [Buffer](#circuit-4) | [Enable pullup](#circuit-5) | [Pullup](#circuit-6) | [SPI header](#circuit-7) | [Sram](#circuit-8) | [3.3V rail bypass](#circuit-9) | [Reset bias](#circuit-10)
 
 <a name="circuit-1"></a>
-### Eink · EINK2 · EINK_24PIN_CONNECTOR
+### E paper · EINK2 · EINK_24PIN_CONNECTOR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Eink · EINK2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b95aa8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [eink](../../navigation/functional_block/display/eink/README.md) / [example_0013](../functional_block_display_eink/example/example_0013/README.md) | EINK2 EINK_24PIN_CONNECTOR (unmatched) · [C2 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C6 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C16 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C22 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C23 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C24 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C7 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+| [B1 · E paper · EINK2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b95aa8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [e_paper](../../navigation/functional_block/display/e_paper/README.md) / [example_0014](../functional_block_display_e_paper/example/example_0014/README.md) | EINK2 EINK_24PIN_CONNECTOR (unmatched) · [C2 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C6 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C16 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C22 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C23 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C24 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C7 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Display bias · Q5 · IRLML0100
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Display bias · Q5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b95aa8&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [display_bias](../../navigation/functional_block/power_supply/display_bias/README.md) / [example_0011](../functional_block_power_supply_display_bias/example/example_0011/README.md) | Q5 IRLML0100 (unmatched) · L1 10uH (unmatched) · D1 MBR0530 (unmatched) · D2 MBR0530 (unmatched) · D3 MBR0530 (unmatched) · [C3 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · R2 0.47ohm (unmatched) · R4 3 ohm (unmatched) · SJ1 SOLDERJUMPER_2WAY (unmatched) |
+| [B2 · Display bias · Q5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b95aa8&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [display_bias](../../navigation/functional_block/power_supply/display_bias/README.md) / [example_0011](../functional_block_power_supply_display_bias/example/example_0011/README.md) | Q5 IRLML0100 (unmatched) · L1 10uH (unmatched) · [D1 MBR0530](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0530t1g) · [D2 MBR0530](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0530t1g) · [D3 MBR0530](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0530t1g) · [C3 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R2 0.47ohm](https://oom.lt/electronic_resistor_0805_0_47_ohm) · [R4 3 ohm](https://oom.lt/electronic_resistor_0805_3_ohm) · SJ1 SOLDERJUMPER_2WAY (unmatched) |
 
 <a name="circuit-3"></a>
 ### Linear regulator · U2 · AP2112K-3.3
@@ -151,7 +149,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Sram · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b95aa8&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [sram](../../navigation/functional_block/memory/sram/README.md) / [spi](../../navigation/functional_block/memory/sram/spi/README.md) / [example_0004](../functional_block_memory_sram_spi/example/example_0004/README.md) | U4 23K256-I/SN (unmatched) |
+| [B9 · Sram · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b95aa8&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [sram](../../navigation/functional_block/memory/sram/README.md) / [spi](../../navigation/functional_block/memory/sram/spi/README.md) / [example_0004](../functional_block_memory_sram_spi/example/example_0004/README.md) | [U4 23K256-I/SN](https://oom.lt/electronic_ic_memory_serial_sram_256_kilobit_soic_8_microchip_23k256_i_sn) |
 
 <a name="circuit-9"></a>
 ### 3.3V rail bypass · C15 · 10uF

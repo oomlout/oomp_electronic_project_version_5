@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **26 of 33 eligible references (78.8%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 55 other references. The PCB contains 45 footprints. The last render placed 26 component models. Check model coverage for RESET0, U2, U1, U3, X3, D1, Y2.
+OOMP matched **28 of 33 eligible references (84.8%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 55 other references. The PCB contains 45 footprints. The last render placed 26 component models. Check model coverage for RESET0, U2, U1, U3, X3, D1, Y2.
 
 ### Matched parts
 
@@ -56,6 +56,8 @@ OOMP matched **26 of 33 eligible references (78.8%)**. Those matches cover 14 di
 | R3 | 1 | [`electronic_resistor_0603_22000_ohm`](https://oom.lt/electronic_resistor_0603_22000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6, R8 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R11 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| RESET0 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | unmatched |
+| U1 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U4 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
@@ -63,11 +65,9 @@ OOMP matched **26 of 33 eligible references (78.8%)**. Those matches cover 14 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | D1 | MBR120 | SOD-123FL | Component family was inferred, but package size was not. |
-| RESET0 | KMR2 | BTN_KMR2_4.6X2.8 | PCB pad count or mounting type conflicts with the inferred part. |
-| U1 | MIC5225-5.0 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | ATMEGA328P | QFN28_4MM_.45MM | No supported OOMP component family could be inferred. |
 | U3 | CP210x | QFN24_4MM_SMSC | No supported OOMP component family could be inferred. |
-| X3 | USB C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
+| X3 | USB C | USB_C_CUSB31-CFM2AX-01-X | Confirm the C165948 supplier code and shield contacts. |
 | Y2 | CSTCE16M0V53-R0 16MHZ | RESONATOR | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -88,7 +88,7 @@ The last fabrication report lists **337 DRC violations** (81 errors and 256 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c07e74) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_mini_328_stemma_qt_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [avr](../../navigation/board_pattern/mcu_breakout/avr/README.md) / [example_0024](../board_pattern_mcu_breakout_avr/example/example_0024/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0047](../board_pattern_mcu_avr/example/example_0047/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Metro Mini 328 STEMMA QT modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -107,7 +107,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Reset · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c07e74&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0075](../functional_block_programming_reset/example/example_0075/README.md) | RESET0 KMR2 (unmatched) · [R8 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Reset · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c07e74&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0075](../functional_block_programming_reset/example/example_0075/README.md) | [RESET0 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) · [R8 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-2"></a>
 ### USB · R1 · 5.1K
@@ -163,7 +163,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c07e74&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522550](../../navigation/functional_block/power_supply/linear_regulator/mic522550/README.md) / [example_0003](../functional_block_power_supply_linear_regulator_mic522550/example/example_0003/README.md)<br>↳ Input bypass · C12 10uF · VIN to GND<br>↳ Output bypass · C2 10uF · +5V to GND | U1 MIC5225-5.0 (unmatched) · [C12 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B8 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c07e74&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522550](../../navigation/functional_block/power_supply/linear_regulator/mic522550/README.md) / [example_0003](../functional_block_power_supply_linear_regulator_mic522550/example/example_0003/README.md)<br>↳ Input bypass · C12 10uF · VIN to GND<br>↳ Output bypass · C2 10uF · +5V to GND | [U1 MIC5225-5.0](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr) · [C12 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-9"></a>
 ### Capacitor · C1 · 10uF
@@ -235,7 +235,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B18 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c07e74&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0139](../functional_block_connector_usb/example/example_0139/README.md) | X3 USB C (unmatched) |
+| [B18 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c07e74&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0139](../functional_block_connector_usb/example/example_0139/README.md) | [X3 USB C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) (candidate) |
 
 <a name="circuit-19"></a>
 ### Status · 2 × YELLOW · GREEN + 1 more

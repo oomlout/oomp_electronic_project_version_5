@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "2b40f3d718bd3b869294a3ae86f4564e153ddeffe8d97925ccda34f3528b6c23",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "866635cfe6714e66a9ad0d4ee9eab2ede28c5582dbae4d551aa69efc56273cde",
   "pcb_sha256": "5d8d20bdc2b43711c1fe38f0156fbbfc198098d3863efb30d870fdf5d7c13618",
   "references": {
     "#GND3": {
@@ -452,17 +452,25 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_32_microchip_atsamd21e18a_mu",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "ATSAMD21E",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Flash size and revision unspecified"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_32_microchip_atsamd21e18a_mu",
+          "score": 0.9,
+          "reasons": [
+            "Flash size and revision unspecified"
+          ]
+        }
+      ]
     },
     "LED1": {
       "status": "unmatched",
@@ -488,8 +496,22 @@
           ]
         },
         {
+          "oomp_id": "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6",
+          "score": 0.2095,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc",
           "score": 0.1969,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15",
+          "score": 0.1353,
           "reasons": [
             "same component family"
           ]
@@ -500,42 +522,44 @@
           "reasons": [
             "same component family"
           ]
-        },
-        {
-          "oomp_id": "electronic_led_1206_red",
-          "score": 0.1328,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0201_blue_clear",
-          "score": 0.1319,
-          "reasons": [
-            "same component family"
-          ]
         }
       ]
     },
     "RESET0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
       "inferred": {
-        "kind": "resistor",
+        "kind": "switch",
         "package_size": null,
         "value": "KMR2",
         "mpn": null
       },
       "reasons": [
-        "PCB pad count or mounting type conflicts with the inferred part."
+        "KMR2 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "baea3f7502d4",
+        "wiring": "ebc4aff0b3e0",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 10.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "KMR2 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "RST0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -547,45 +571,9 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0201_0_ohm",
-          "score": 0.1227,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_0_ohm",
-          "score": 0.1227,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_0_ohm",
-          "score": 0.1227,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_1_ohm",
-          "score": 0.1227,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_2_ohm",
-          "score": 0.1227,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "SW1": {
       "status": "unmatched",
@@ -605,7 +593,7 @@
       "candidates": []
     },
     "SWC0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -617,12 +605,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
     "SWD0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -634,7 +622,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },

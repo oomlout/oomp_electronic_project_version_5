@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 12 eligible references (66.7%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 33 other references. The PCB contains 26 footprints. Assembly placement coverage is unavailable.
+OOMP matched **9 of 12 eligible references (75.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 33 other references. The PCB contains 26 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -26,6 +26,7 @@ OOMP matched **8 of 12 eligible references (66.7%)**. Those matches cover 5 dist
 | C1, C2 | 2 | [`electronic_capacitor_0805_1_micro_farad`](https://oom.lt/electronic_capacitor_0805_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D1 | 1 | [`electronic_led_0805_red`](https://oom.lt/electronic_led_0805_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D2 | 1 | [`electronic_led_0805_blue`](https://oom.lt/electronic_led_0805_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| DFU0 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, nominal geometry. Representative family only. | awaiting render |
 | R1, R2, R4 | 3 | [`electronic_resistor_0805_2000_ohm`](https://oom.lt/electronic_resistor_0805_2000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
@@ -33,7 +34,6 @@ OOMP matched **8 of 12 eligible references (66.7%)**. Those matches cover 5 dist
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| DFU0 | KMR2 | BTN_KMR2_4.6X2.8 | Component family was inferred, but package size was not. |
 | SW1 | EG1319 | EG1390 | No supported OOMP component family could be inferred. |
 | U1 | MBT40 | BLE_MODULE_RAYTAC_MDBT40 | No supported OOMP component family could be inferred. |
 | Y1 | 32.768kHz (535-9166-2-ND) | CRYSTAL_CYL_2X6MM_SMT | Component family was inferred, but package size was not. |
@@ -52,7 +52,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4e9a3) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_flora_bluefruit_le_pcb_adafruit_flora_ble_friend_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [bluetooth](../../navigation/board_pattern/radio/bluetooth/README.md) / [example_0002](../board_pattern_radio_bluetooth/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [bluetooth](../../navigation/board_pattern/radio/bluetooth/README.md) / [example_0002](../board_pattern_radio_bluetooth/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Flora BLE Friend modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -79,7 +79,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Boot · DFU0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4e9a3&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0017](../functional_block_programming_boot/example/example_0017/README.md) | DFU0 KMR2 (unmatched) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B2 · Boot · DFU0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4e9a3&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0017](../functional_block_programming_boot/example/example_0017/README.md) | [DFU0 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
 <a name="circuit-3"></a>
 ### Sew tabs · GND0 · SEWTAP-2.0IN

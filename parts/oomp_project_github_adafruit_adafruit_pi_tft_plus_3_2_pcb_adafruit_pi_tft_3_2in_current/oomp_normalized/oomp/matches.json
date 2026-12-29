@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "f079dc0d2ff4d8cd0f7fc5909a66a6ebe08a8788e55a95a70a18c3be324ba6f7",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "78006e0acf8f851a7bc128b9810aaeed1612300b233fae8619a06dd3c98f236a",
   "pcb_sha256": "f4aabba11a06a8b18d03f40da9ac105beffa2486e13f416c22c177f940d06cae",
   "references": {
     "#FRAME1": {
@@ -667,7 +667,7 @@
       "candidates": []
     },
     "GPIO5": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -679,12 +679,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
     "GPIO6": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -696,12 +696,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
     "GPIO12": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -713,12 +713,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
     "GPIO13": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -730,12 +730,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
     "GPIO16": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -747,12 +747,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
     "GPIO19": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -764,12 +764,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
     "GPIO20": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -781,12 +781,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
     "GPIO21": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -798,12 +798,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
     "GPIO26": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -815,7 +815,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1281,21 +1281,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "CAT24C32",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U2": {
       "status": "unmatched",

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · Adafruit BNO08x
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0251 · 768ce9
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_bno08x_pcb_adafruit_bno08x_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0147/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_bno08x_pcb_adafruit_bno08x_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_bno08x_pcb_adafruit_bno08x_current/README.md) · [Board pattern](../../../board_pattern_sensor_motion_orientation/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_bno08x_pcb_adafruit_bno08x_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 22.86 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

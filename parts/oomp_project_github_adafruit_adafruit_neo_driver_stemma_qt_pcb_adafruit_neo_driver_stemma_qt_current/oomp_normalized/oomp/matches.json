@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "8148e3b898f6d189720393f031605537eac25602c7d25b2cd24f38708702af7f",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "4ee623e261c192167c48db3314ab585079463ec7b56a30319764695d696ebe2c",
   "pcb_sha256": "2c40df86889bc79ff1e9a58ed419b18c0c7245fafa144bfc069ba02732b372ea",
   "references": {
     "#GND1": {
@@ -667,21 +667,22 @@
       "candidates": []
     },
     "IC1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "AP3602",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "JP1": {
       "status": "matched",

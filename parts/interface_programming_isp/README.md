@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # In-system programming
 
-[Atlas](../../navigation/atlas/README.md) / [Interface](../interface/README.md) / [Programming and debug](../interface_programming/README.md) / [In-system programming](README.md)
+[Navigation](../../navigation/README.md) / [Interface](../interface/README.md) / [Programming and debug](../interface_programming/README.md) / [In-system programming](README.md)
 
 A programming header exposes the processor programming signals without removing the device.
 

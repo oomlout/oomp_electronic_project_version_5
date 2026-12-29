@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "3aa7c206f65680a5ebde3e181c4c8b9df3995e29b5ff30cf2539db1278805042",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "8b7aa3be625ddc751b10d197499ba23a68d5132b3a3a99fafee99d866526f349",
   "pcb_sha256": "d6b965140499a9105a48e5deb740c231f58f2617729fe79e9c8777b0f83d7d23",
   "references": {
     "#+3V1": {
@@ -701,21 +701,37 @@
       "candidates": []
     },
     "BOOT0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "SPST_TACT-KMR2",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "KMR2 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "29c5a8d71882",
+        "wiring": "d75524727361",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.05,
+          "y_mm": 0.0,
+          "w_percent": 11.11111111,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "KMR2 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "C4": {
       "status": "matched",
@@ -896,29 +912,29 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.5215,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.5114,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.5081,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.4841,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4841,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.4357,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.4357,
           "reasons": [
             "same component family"
           ]
@@ -949,29 +965,29 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.5215,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.5114,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.5081,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.4841,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4841,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.4357,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.4357,
           "reasons": [
             "same component family"
           ]
@@ -979,70 +995,70 @@
       ]
     },
     "D6": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "diode",
         "package_size": null,
         "value": "SEWTAP-2.0IN",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Plated sewing contact formed in the board."
       ],
       "candidates": []
     },
     "GND3TAP0": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": null,
         "package_size": null,
         "value": "SEWTAP-2.0IN",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Plated sewing contact formed in the board."
       ],
       "candidates": []
     },
     "GNDTAP0": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": null,
         "package_size": null,
         "value": "SEWTAP-2.0IN",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Plated sewing contact formed in the board."
       ],
       "candidates": []
     },
     "GNDTAP2": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": null,
         "package_size": null,
         "value": "SEWTAP-2.0IN",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Plated sewing contact formed in the board."
       ],
       "candidates": []
     },
@@ -1064,7 +1080,25 @@
       "candidates": []
     },
     "IC2": {
-      "status": "unmatched",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr",
+      "inferred": {
+        "kind": "ic",
+        "package_size": null,
+        "value": "MIC5225-3.3V",
+        "mpn": null
+      },
+      "reasons": [
+        "Family, package and contact count agree. The catalogue order is representative only."
+      ],
+      "candidates": [],
+      "identity_scope": "generic_family"
+    },
+    "IO9": {
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1072,62 +1106,45 @@
       "inferred": {
         "kind": null,
         "package_size": null,
-        "value": "MIC5225-3.3V",
-        "mpn": null
-      },
-      "reasons": [
-        "No supported OOMP component family could be inferred."
-      ],
-      "candidates": []
-    },
-    "IO9": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
-      "inferred": {
-        "kind": "mounting_hole",
-        "package_size": null,
         "value": "SEWTAP-2.0IN",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Plated sewing contact formed in the board."
       ],
       "candidates": []
     },
     "IO10": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": null,
         "package_size": null,
         "value": "SEWTAP-2.0IN",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Plated sewing contact formed in the board."
       ],
       "candidates": []
     },
     "IO12": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": null,
         "package_size": null,
         "value": "SEWTAP-2.0IN",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Plated sewing contact formed in the board."
       ],
       "candidates": []
     },
@@ -1236,21 +1253,37 @@
       ]
     },
     "ON/OFF0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "EG1390",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "EG1390 contact map consistent, nominal geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "569339354bf3",
+        "wiring": "2fc8f57339a6",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "EG1390 contact map consistent, nominal geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "PWR0": {
       "status": "matched",
@@ -1440,19 +1473,19 @@
       "candidates": []
     },
     "RX0": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "SEWTAP-2.0IN",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Plated sewing contact formed in the board."
       ],
       "candidates": []
     },
@@ -1474,36 +1507,36 @@
       "candidates": []
     },
     "SCL0": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": null,
         "package_size": null,
         "value": "SEWTAP-2.0IN",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Plated sewing contact formed in the board."
       ],
       "candidates": []
     },
     "SDA0": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": null,
         "package_size": null,
         "value": "SEWTAP-2.0IN",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Plated sewing contact formed in the board."
       ],
       "candidates": []
     },
@@ -1525,19 +1558,19 @@
       "candidates": []
     },
     "TX0": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": null,
         "package_size": null,
         "value": "SEWTAP-2.0IN",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Plated sewing contact formed in the board."
       ],
       "candidates": []
     },
@@ -1695,53 +1728,53 @@
       "candidates": []
     },
     "UNK3.3VTAP0": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": null,
         "package_size": null,
         "value": "SEWTAP-2.0IN",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Plated sewing contact formed in the board."
       ],
       "candidates": []
     },
     "UNK3V3TAP2": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": null,
         "package_size": null,
         "value": "SEWTAP-2.0IN",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Plated sewing contact formed in the board."
       ],
       "candidates": []
     },
     "VCC2": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": null,
         "package_size": null,
         "value": "SEWTAP-2.0IN",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Plated sewing contact formed in the board."
       ],
       "candidates": []
     },

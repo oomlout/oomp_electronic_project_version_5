@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "0466beb78bb1a3aab3194da6fe247e6bbfd3530927b186d9a58ffc2a59d95dee",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "42a1e73492ab9dfc0e9625624024e05edf6e6f5a1b99959783d0f6910bc8e7fa",
   "pcb_sha256": "b87730c982e42b96a580a86181e6ea9cf461932e8c47dbe727df98a919a1d98d",
   "references": {
     "#SUPPLY1": {
@@ -690,29 +690,29 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_rectifier_sma_m4",
-          "score": 0.1079,
+          "oomp_id": "electronic_diode_zener_sod_123_onsemi_mmsz5231bt1g",
+          "score": 0.12,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.0962,
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.1189,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_zener_do_35_st_semtech_bzx55c24",
-          "score": 0.0947,
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.1177,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_zener_do_35_st_semtech_bzx55c2v4",
-          "score": 0.0939,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.1156,
           "reasons": [
             "same component family"
           ]
@@ -720,11 +720,11 @@
       ]
     },
     "D2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_diode_schottky_sod_123",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -732,45 +732,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.5026,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_onsemi_1n4148w",
-          "score": 0.4015,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_st_semtech_1n4148w",
-          "score": 0.3779,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "D3": {
       "status": "matched",
@@ -1073,21 +1038,37 @@
       "candidates": []
     },
     "IC1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_controller_resistive_touch_screen_ssop_20_microchip_ar1100_i_ss",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_controller_resistive_touch_screen_ssop_20_microchip_ar1100_i_ss",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "AR1100_SSOP",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "AR1100 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "c71f6cbeeca8",
+        "wiring": "2fe86c670153",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.1178,
+          "w_percent": 23.8,
+          "h_percent": 33.15789474
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "AR1100 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "J1": {
       "status": "unmatched",
@@ -1714,21 +1695,22 @@
       "candidates": []
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_driver_boost_led_driver_sot_23_5_onsemi_fan5333bsx",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_driver_boost_led_driver_sot_23_5_onsemi_fan5333bsx",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "FAN5333BSX",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U$30": {
       "status": "not_applicable",
@@ -1782,21 +1764,37 @@
       "candidates": []
     },
     "X1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
       "inferred": {
-        "kind": null,
+        "kind": "connector",
         "package_size": null,
         "value": "MicroUSB",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "4UCONN-20329 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "2f646e293f58",
+        "wiring": "03cb022dac84",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "4UCONN-20329 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "Y1": {
       "status": "unmatched",

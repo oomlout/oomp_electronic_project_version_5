@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **29 of 39 eligible references (74.4%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 52 other references. The PCB contains 48 footprints. The last render placed 22 component models. Check model coverage for JP3, D2, U1, IC5, U2, D1, U$2, RPI1. The match total includes 5 mounting holes. The component BOM excludes them.
+OOMP matched **30 of 39 eligible references (76.9%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 52 other references. The PCB contains 48 footprints. The last render placed 22 component models. Check model coverage for JP3, D2, U1, IC5, U2, D1, U$2, RPI1. The match total includes 5 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -52,6 +52,7 @@ OOMP matched **29 of 39 eligible references (74.4%)**. Those matches cover 10 di
 | R9, R12, R13, R14 | 4 | [`electronic_resistor_0805_3900_ohm`](https://oom.lt/electronic_resistor_0805_3900_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R10, R11 | 2 | [`electronic_resistor_0805_22_ohm`](https://oom.lt/electronic_resistor_0805_22_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R15, R16, R17, R18 | 4 | [`electronic_resistor_0805_0_ohm`](https://oom.lt/electronic_resistor_0805_0_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | [`electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3`](https://oom.lt/electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U$3, U$15, U$16, U$17, U$40 | 5 | [`mechanical_mounting_hole_3_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_3_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -61,11 +62,10 @@ OOMP matched **29 of 39 eligible references (74.4%)**. Those matches cover 10 di
 | IC5 | APX803 | SOT23 | No supported OOMP component family could be inferred. |
 | JP3 | PINHD-2X20_SMT | 2X20_SMT_MALE | No supported OOMP component family could be inferred. |
 | RPI1 | RASPBERRYPI_BPLUS_SHIELD_NODIM | RASPBERRYPI_BPLUS_SHIELD_NODIM | PCB pad count or mounting type conflicts with the inferred part. |
-| SW1 | SWITCH_PUSHBUTTONEVQ-PE | TACT_PANA-EVQ | Component family was inferred, but package size was not. |
-| SW2 | SWITCH_PUSHBUTTONEVQ-PE | TACT_PANA-EVQ | Component family was inferred, but package size was not. |
-| SW3 | SWITCH_PUSHBUTTONEVQ-PE | TACT_PANA-EVQ | Component family was inferred, but package size was not. |
-| SW4 | SWITCH_PUSHBUTTONEVQ-PE | TACT_PANA-EVQ | Component family was inferred, but package size was not. |
-| U1 | CAT24C32 | SOIC8_150MIL | No supported OOMP component family could be inferred. |
+| SW1 | SWITCH_PUSHBUTTONEVQ-PE | TACT_PANA-EVQ | No supported OOMP component family could be inferred. |
+| SW2 | SWITCH_PUSHBUTTONEVQ-PE | TACT_PANA-EVQ | No supported OOMP component family could be inferred. |
+| SW3 | SWITCH_PUSHBUTTONEVQ-PE | TACT_PANA-EVQ | No supported OOMP component family could be inferred. |
+| SW4 | SWITCH_PUSHBUTTONEVQ-PE | TACT_PANA-EVQ | No supported OOMP component family could be inferred. |
 | U2 | STMPE811 | QFN16_3MM | No supported OOMP component family could be inferred. |
 | U$2 | DISP_LCD_240X320_50PIN_2.8IN | TFT_2.83IN_240X320_50PIN | No supported OOMP component family could be inferred. |
 
@@ -87,7 +87,7 @@ The last fabrication report lists **367 DRC violations** (23 errors and 344 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2221fd) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pi_tft_plus_2_8_pcb_adafruit_pi_tft_2_8in_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [raspberry_pi](../../navigation/board_pattern/display_shield/raspberry_pi/README.md) / [example_0001](../board_pattern_display_shield_raspberry_pi/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [tft](../../navigation/board_pattern/display/tft/README.md) / [example_0008](../board_pattern_display_tft/example/example_0008/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Pi TFT+ 2.8in modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -205,7 +205,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B26 · Eeprom · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2221fd&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [example_0003](../functional_block_memory_eeprom/example/example_0003/README.md) | U1 CAT24C32 (unmatched) |
+| [B26 · Eeprom · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2221fd&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [example_0003](../functional_block_memory_eeprom/example/example_0003/README.md) | [U1 CAT24C32](https://oom.lt/electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3) |
 
 <a name="circuit-14"></a>
 ### 3.3V rail bypass · 0.1uF · 10uF

@@ -71,7 +71,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a2f44d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_as7343_14_channel_light_color_sensor_pcb_adafruit_as7343_14_channel_light_color_sensor_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0210](../board_pattern_sensor_breakout_i2c/example/example_0210/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [optical](../../navigation/board_pattern/sensor/optical/README.md) / [spectral](../../navigation/board_pattern/sensor/optical/spectral/README.md) / [example_0005](../board_pattern_sensor_optical_spectral/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit AS7343 14 Channel Light Color Sensor Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

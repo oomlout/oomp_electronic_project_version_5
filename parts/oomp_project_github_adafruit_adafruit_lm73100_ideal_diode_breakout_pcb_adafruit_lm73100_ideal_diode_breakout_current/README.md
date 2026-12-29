@@ -57,7 +57,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee6433) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_lm73100_ideal_diode_breakout_pcb_adafruit_lm73100_ideal_diode_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_switch](../../navigation/board_pattern/power_switch/README.md) / [ideal_diode](../../navigation/board_pattern/power_switch/ideal_diode/README.md) / [example_0002](../board_pattern_power_switch_ideal_diode/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [switch](../../navigation/board_pattern/power/switch/README.md) / [ideal_diode](../../navigation/board_pattern/power/switch/ideal_diode/README.md) / [example_0002](../board_pattern_power_switch_ideal_diode/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit LM73100 Ideal Diode Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

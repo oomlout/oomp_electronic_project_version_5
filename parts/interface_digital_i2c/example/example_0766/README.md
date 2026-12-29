@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Photon Micro OLED Shield
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0766 · bccd8e
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/README.md) · [Board pattern](../../../board_pattern_display_breakout_oled/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/README.md) · [Board pattern](../../../board_pattern_display_oled/example/example_0021/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_photon_oled_shield_photon_micro_oled_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 62.23 × 35.56 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

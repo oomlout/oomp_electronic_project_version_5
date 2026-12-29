@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · Micro Mod Sno Processor
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0080 · 278db7
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_sparkfun_micro_mod_sno_processor_board_micro_mod_sno_processor_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_micromod/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_mod_sno_processor_board_micro_mod_sno_processor_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_micro_mod_sno_processor_board_micro_mod_sno_processor_current/README.md) · [Board pattern](../../../board_pattern_mcu/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_mod_sno_processor_board_micro_mod_sno_processor_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 22 × 22 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

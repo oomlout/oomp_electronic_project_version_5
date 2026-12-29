@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **37 of 52 eligible references (71.2%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 61 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **38 of 49 eligible references (77.6%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 56 other references. The PCB contains 61 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -36,6 +36,7 @@ OOMP matched **37 of 52 eligible references (71.2%)**. Those matches cover 13 di
 | R3, R6, R7, R8 | 4 | [`electronic_resistor_0805_470_ohm`](https://oom.lt/electronic_resistor_0805_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4, R5 | 2 | [`electronic_resistor_0805_100000_ohm`](https://oom.lt/electronic_resistor_0805_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U$5, U$6, U$7, U$8 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| X1 | 1 | [`electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329`](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) | 4UCONN-20329 contact map consistent, probable geometry. Representative family only. | awaiting render |
 
 ### Unmatched parts
 
@@ -47,13 +48,9 @@ OOMP matched **37 of 52 eligible references (71.2%)**. Those matches cover 13 di
 | FB2 | ferrite | _0805MP | The component value could not be normalized into an OOMP ID. |
 | J1 | 3.5mm | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 | J2 | 3.5mm | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
-| TP1 | PTR1B1,27 | B1,27 | No supported OOMP component family could be inferred. |
-| TP2 | PTR1B1,27 | B1,27 | No supported OOMP component family could be inferred. |
-| TP3 | PTR1B1,27 | B1,27 | No supported OOMP component family could be inferred. |
 | U1 | MX25L1606 | SOIC8_208MIL | No supported OOMP component family could be inferred. |
 | U2 | VS1000 | LQFP48 | No supported OOMP component family could be inferred. |
 | U3 | TS2012 | WQFN20 | No supported OOMP component family could be inferred. |
-| X1 | Micro B | 4UCONN_20329 | No supported OOMP component family could be inferred. |
 | X2 | JST-PH | JSTPH2 | No supported OOMP component family could be inferred. |
 | Y2 | 12MHz | RESONATOR-SMD | No supported OOMP component family could be inferred. |
 
@@ -71,7 +68,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95f0d6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_audio_fx_sound_board_pcbs_adafruit_ez_sfx_with_amp_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0030](../board_pattern_audio/example/example_0030/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [amplifier](../../navigation/board_pattern/audio/amplifier/README.md) / [example_0007](../board_pattern_audio_amplifier/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit EZ SFX with Amp modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -181,7 +178,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B25 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95f0d6&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0106](../functional_block_connector_usb/example/example_0106/README.md) | X1 Micro B (unmatched) |
+| [B25 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=95f0d6&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0106](../functional_block_connector_usb/example/example_0106/README.md) | [X1 Micro B](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) |
 
 <a name="circuit-13"></a>
 ### Diode · D2 · 1N4148

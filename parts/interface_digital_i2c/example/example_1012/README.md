@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Adafruit DS3231 Pi RTC
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_1012 · fc2ba5
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_pi_rtc_ds3231_pcb_adafruit_ds3231_pi_rtc_current/README.md) · [Board pattern](../../../board_pattern_clock_realtime_i2c/example/example_0008/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_pi_rtc_ds3231_pcb_adafruit_ds3231_pi_rtc_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_pi_rtc_ds3231_pcb_adafruit_ds3231_pi_rtc_current/README.md) · [Board pattern](../../../board_pattern_clock_realtime/example/example_0015/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_pi_rtc_ds3231_pcb_adafruit_ds3231_pi_rtc_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 19.9907 × 21.209 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

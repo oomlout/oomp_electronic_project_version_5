@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Gnss
+# GNSS
 
 [functional_block](../functional_block/README.md) / [level_translation](../functional_block_level_translation/README.md) / [mosfet](../functional_block_level_translation_mosfet/README.md) / [gnss](../functional_block_level_translation_mosfet_gnss/README.md)
 

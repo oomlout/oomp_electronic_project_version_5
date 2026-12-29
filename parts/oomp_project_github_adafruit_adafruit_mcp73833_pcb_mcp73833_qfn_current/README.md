@@ -82,7 +82,7 @@ The last fabrication report lists **99 DRC violations** (24 errors and 75 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bb025e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_mcp73833_pcb_mcp73833_qfn_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [example_0019](../board_pattern_battery_charger/example/example_0019/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [battery](../../navigation/board_pattern/power/battery/README.md) / [charger](../../navigation/board_pattern/power/battery/charger/README.md) / [example_0025](../board_pattern_power_battery_charger/example/example_0025/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="MCP73833 QFN modules">](oomp_normalized/presentation/module_square.svg)
 

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UPDI · Adafruit ATtiny8x7 Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [UPDI](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [UPDI](../../README.md)
 
 interface_programming_updi · example_0051 · ee2afd
 
 A single programming data line reaches a compatible target. Verify its reference and return pins.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_attiny8x7_breakout_pcb_adafruit_attiny8x7_breakout_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_avr/example/example_0030/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_attiny8x7_breakout_pcb_adafruit_attiny8x7_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_attiny8x7_breakout_pcb_adafruit_attiny8x7_breakout_current/README.md) · [Board pattern](../../../board_pattern_mcu_avr/example/example_0056/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_attiny8x7_breakout_pcb_adafruit_attiny8x7_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 12.7 × 33.02 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

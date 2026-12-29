@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # CAN · Adafruit CAN Pal Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Field buses](../../../interface_industrial/README.md) / [CAN](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Field buses](../../../interface_industrial/README.md) / [CAN](../../README.md)
 
 interface_industrial_can · example_0003 · 468122
 

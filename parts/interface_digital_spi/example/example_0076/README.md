@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # SPI · Qwiic GPS RTK ublox NEO M8 P Bottom Jig
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
 
 interface_digital_spi · example_0076 · 2f6968
 

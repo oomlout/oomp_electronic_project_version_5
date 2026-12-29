@@ -17,29 +17,25 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 14 eligible references (35.7%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 32 other references. The PCB contains 32 footprints. Assembly placement coverage is unavailable.
+OOMP matched **11 of 14 eligible references (78.6%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 32 other references. The PCB contains 32 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
 | D1 | 1 | [`electronic_led_0805_red`](https://oom.lt/electronic_led_0805_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| DOWN0, LEFT0, RIGHT0, UP0 | 4 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, probable geometry. Representative family only. | awaiting render |
 | R2, R5 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R4 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| SW6, SW7 | 2 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| DOWN0 | 6mm | EVQ-Q2_SMALLER | Component family was inferred, but package size was not. |
-| IC1 | ATSAMD09D14A-MU | QFN24_4MM | No supported OOMP component family could be inferred. |
+| IC1 | ATSAMD09D14A-MU | QFN24_4MM | Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads. |
 | JOY1 | JOYSTICK_ANALOG_XY | JOYSTICK_ANALOG_MINITHM | No supported OOMP component family could be inferred. |
-| LEFT0 | 6mm | EVQ-Q2_SMALLER | No supported OOMP component family could be inferred. |
 | MS1 | FEATHERWING | FEATHERWING | No supported OOMP component family could be inferred. |
-| RIGHT0 | 6mm | EVQ-Q2_SMALLER | PCB pad count or mounting type conflicts with the inferred part. |
-| SW6 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
-| SW7 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
-| UP0 | 6mm | EVQ-Q2_SMALLER | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -55,7 +51,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4d705) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_joy_featherwing_pcb_joypad_feather_wing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [shield](../../navigation/board_pattern/input/shield/README.md) / [joystick](../../navigation/board_pattern/input/shield/joystick/README.md) / [example_0001](../board_pattern_input_shield_joystick/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [joystick](../../navigation/board_pattern/input/joystick/README.md) / [example_0008](../board_pattern_input_joystick/example/example_0008/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Joypad Feather Wing modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -86,7 +82,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Microcontroller · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4d705&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd09](../../navigation/functional_block/controller/microcontroller/atsamd09/README.md) / [example_0001](../functional_block_controller_microcontroller_atsamd09/example/example_0001/README.md) | IC1 ATSAMD09D14A-MU (unmatched) |
+| [B3 · Microcontroller · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4d705&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd09](../../navigation/functional_block/controller/microcontroller/atsamd09/README.md) / [example_0001](../functional_block_controller_microcontroller_atsamd09/example/example_0001/README.md) | [IC1 ATSAMD09D14A-MU](https://oom.lt/electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_24_microchip_atsamd09d14a_mut) (candidate) |
 
 <a name="circuit-4"></a>
 ### Rail bias · R5 · 1k
@@ -131,12 +127,12 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · Switch · DOWN0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4d705&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0352](../functional_block_input_switch/example/example_0352/README.md) | DOWN0 6mm (unmatched) |
-| [B17 · Switch · LEFT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4d705&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0353](../functional_block_input_switch/example/example_0353/README.md) | LEFT0 6mm (unmatched) |
-| [B18 · Switch · RIGHT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4d705&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0354](../functional_block_input_switch/example/example_0354/README.md) | RIGHT0 6mm (unmatched) |
-| [B19 · Switch · UP0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4d705&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0355](../functional_block_input_switch/example/example_0355/README.md) | UP0 6mm (unmatched) |
-| [B20 · Switch · SW6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4d705&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0356](../functional_block_input_switch/example/example_0356/README.md) | SW6 KMR2 (unmatched) |
-| [B21 · Switch · SW7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4d705&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0300](../functional_block_input_switch/example/example_0300/README.md) | SW7 KMR2 (unmatched) |
+| [B16 · Switch · DOWN0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4d705&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0352](../functional_block_input_switch/example/example_0352/README.md) | [DOWN0 6mm](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
+| [B17 · Switch · LEFT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4d705&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0353](../functional_block_input_switch/example/example_0353/README.md) | [LEFT0 6mm](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
+| [B18 · Switch · RIGHT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4d705&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0354](../functional_block_input_switch/example/example_0354/README.md) | [RIGHT0 6mm](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
+| [B19 · Switch · UP0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4d705&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0355](../functional_block_input_switch/example/example_0355/README.md) | [UP0 6mm](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
+| [B20 · Switch · SW6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4d705&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0356](../functional_block_input_switch/example/example_0356/README.md) | [SW6 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
+| [B21 · Switch · SW7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d4d705&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0300](../functional_block_input_switch/example/example_0300/README.md) | [SW7 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-9"></a>
 ### Test contacts · 2 × TESTPOINTROUND2MM

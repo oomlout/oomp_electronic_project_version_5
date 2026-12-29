@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # MicroMod processor examples
 
-[Atlas](../../../navigation/atlas/README.md) / [Form factor](../../form_factor/README.md) / [MicroMod](../../form_factor_micromod/README.md) / [MicroMod processor](../README.md)
+[Navigation](../../../navigation/README.md) / [Form factor](../../form_factor/README.md) / [MicroMod](../../form_factor_micromod/README.md) / [MicroMod processor](../README.md)
 
 A removable processor card with a MicroMod edge connection.
 

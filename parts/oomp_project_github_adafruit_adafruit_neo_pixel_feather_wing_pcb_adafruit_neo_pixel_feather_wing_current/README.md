@@ -17,14 +17,16 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **7 of 44 eligible references (15.9%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 106 other references. The PCB contains 69 footprints. Assembly placement coverage is unavailable.
+OOMP matched **9 of 44 eligible references (20.5%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 106 other references. The PCB contains 69 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
 | C1, C2, C3, C4, C5 | 5 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| IC2 | 1 | [`electronic_ic_logic_single_buffer_tri_state_sot_23_5_diodes_incorporated_74ahct1g125w5_7`](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_diodes_incorporated_74ahct1g125w5_7) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | JP1, JP3 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | awaiting render |
 
 ### Unmatched parts
 
@@ -32,7 +34,6 @@ OOMP matched **7 of 44 eligible references (15.9%)**. Those matches cover 2 dist
 | --- | --- | --- | --- |
 | D1 | MBR120 | SOD-123 | Component family was inferred, but package size was not. |
 | D2 | MBR120 | SOD-123 | Component family was inferred, but package size was not. |
-| IC2 | 74AHCT1G125DBV | SOT23-5 | No supported OOMP component family could be inferred. |
 | LED1 | WS2812B3535 | LED3535 | Component family was inferred, but package size was not. |
 | LED2 | WS2812B3535 | LED3535 | Component family was inferred, but package size was not. |
 | LED3 | WS2812B3535 | LED3535 | Component family was inferred, but package size was not. |
@@ -66,7 +67,6 @@ OOMP matched **7 of 44 eligible references (15.9%)**. Those matches cover 2 dist
 | LED31 | WS2812B3535 | LED3535 | Component family was inferred, but package size was not. |
 | LED32 | WS2812B3535 | LED3535 | Component family was inferred, but package size was not. |
 | MS1 | FEATHERWING | FEATHERWING | No supported OOMP component family could be inferred. |
-| SW1 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -82,7 +82,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a2b68b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_neo_pixel_feather_wing_pcb_adafruit_neo_pixel_feather_wing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting_shield](../../navigation/board_pattern/lighting_shield/README.md) / [addressable](../../navigation/board_pattern/lighting_shield/addressable/README.md) / [example_0001](../board_pattern_lighting_shield_addressable/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [addressable_led](../../navigation/board_pattern/lighting/addressable_led/README.md) / [example_0025](../board_pattern_lighting_addressable_led/example/example_0025/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Neo Pixel Feather Wing modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -185,14 +185,14 @@ The LED receives colour and brightness data through its control input.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B57 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a2b68b&block=B57)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0257](../functional_block_input_switch/example/example_0257/README.md) | SW1 KMR2 (unmatched) |
+| [B57 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a2b68b&block=B57)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0257](../functional_block_input_switch/example/example_0257/README.md) | [SW1 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-7"></a>
 ### Buffer · IC2 · 74AHCT1G125DBV
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B58 · Buffer · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a2b68b&block=B58)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0017](../functional_block_logic_buffer/example/example_0017/README.md) | IC2 74AHCT1G125DBV (unmatched) |
+| [B58 · Buffer · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a2b68b&block=B58)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0017](../functional_block_logic_buffer/example/example_0017/README.md) | [IC2 74AHCT1G125DBV](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_diodes_incorporated_74ahct1g125w5_7) |
 
 <a name="circuit-8"></a>
 ### VDD rail bypass · 5 × 10uF

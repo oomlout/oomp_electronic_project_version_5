@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "49d573ae0a2afc51d7efb29395b6146a64f7b847a0fd25aae3730389fc0dbf03",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "1fa37cfdb5e9cbbda258f26c578f37d404f81172887f6ec9bdc08cbbb9a6fecc",
   "pcb_sha256": "a5735b61a8a5ada2a43d8f4f88a1b7c2264faf0b44e56d79bcfe9b82ee24a701",
   "references": {
     "#FRAME1": {
@@ -840,15 +840,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4238,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.428,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4152,
+          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+          "score": 0.4238,
           "reasons": [
             "same component family"
           ]
@@ -1417,11 +1417,11 @@
       "candidates": []
     },
     "X2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
       "inferred": {
         "kind": "connector",
         "package_size": null,
@@ -1429,45 +1429,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
-          "score": 0.3947,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-          "score": 0.3891,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-          "score": 0.3586,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
-          "score": 0.3231,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.2994,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "X3": {
       "status": "unmatched",

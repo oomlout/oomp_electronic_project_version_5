@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **29 of 38 eligible references (76.3%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 60 other references. The PCB contains 61 footprints. Assembly placement coverage is unavailable.
+OOMP matched **32 of 38 eligible references (84.2%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 60 other references. The PCB contains 61 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -25,6 +25,7 @@ OOMP matched **29 of 38 eligible references (76.3%)**. Those matches cover 10 di
 | --- | ---: | --- | --- | --- |
 | C1, C2, C3, C4, C6, C7 | 6 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C5 | 1 | [`electronic_capacitor_0805_1_micro_farad`](https://oom.lt/electronic_capacitor_0805_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| IC1 | 1 | [`electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125`](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | JP1, JP6, JP7, JP8, JP9, JP10, JP11, JP12, JP13, JP14 | 10 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP2, JP3 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -33,6 +34,8 @@ OOMP matched **29 of 38 eligible references (76.3%)**. Those matches cover 10 di
 | R1, R5, R6 | 3 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2, R7, R8 | 3 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4 | 1 | [`electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | awaiting render |
+| SW2 | 1 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, probable geometry. Representative family only. | awaiting render |
+| U2 | 1 | [`electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653`](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -40,11 +43,8 @@ OOMP matched **29 of 38 eligible references (76.3%)**. Those matches cover 10 di
 | --- | --- | --- | --- |
 | D1 | RGB PLCC | RGBLED_3535_PLCC6 | Component family was inferred, but package size was not. |
 | ECC1 | ATECC108 | SOIC8 | No supported OOMP component family could be inferred. |
-| IC1 | 74AHC1G125 | SOT23-5L | No supported OOMP component family could be inferred. |
 | IC4 | AP2112-3.3 | SOT23-5L | No supported OOMP component family could be inferred. |
 | M1 | ARDUINO_R3_ICSP_NODIM | ARDUINOR3_ICSP_NODIM | No supported OOMP component family could be inferred. |
-| SW2 | Tactile | EVQ-Q2_SMALLER | No supported OOMP component family could be inferred. |
-| U2 | 74HC4050 | SOIC16 | No supported OOMP component family could be inferred. |
 | X1 | microSd | MICROSD | No supported OOMP component family could be inferred. |
 | X2 | ESP32_WROOM32 | WROOM32 | No supported OOMP component family could be inferred. |
 
@@ -62,7 +62,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c14ced) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_airlift_shield_pcb_adafruit_air_lift_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [wifi](../../navigation/board_pattern/shield/wifi/README.md) / [example_0003](../board_pattern_shield_wifi/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [wifi](../../navigation/board_pattern/radio/wifi/README.md) / [example_0007](../board_pattern_radio_wifi/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Air Lift Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -210,21 +210,21 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B39 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c14ced&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0331](../functional_block_input_switch/example/example_0331/README.md) | SW2 Tactile (unmatched) |
+| [B39 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c14ced&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0331](../functional_block_input_switch/example/example_0331/README.md) | [SW2 Tactile](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
 
 <a name="circuit-17"></a>
 ### 74hc4050 · U2 · 74HC4050
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B40 · 74hc4050 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c14ced&block=B40)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0029](../functional_block_level_translation_integrated_74hc4050/example/example_0029/README.md) | U2 74HC4050 (unmatched) |
+| [B40 · 74hc4050 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c14ced&block=B40)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0029](../functional_block_level_translation_integrated_74hc4050/example/example_0029/README.md) | [U2 74HC4050](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) |
 
 <a name="circuit-18"></a>
 ### Buffer · IC1 · 74AHC1G125
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B41 · Buffer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c14ced&block=B41)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0022](../functional_block_logic_buffer/example/example_0022/README.md) | IC1 74AHC1G125 (unmatched) |
+| [B41 · Buffer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c14ced&block=B41)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0022](../functional_block_logic_buffer/example/example_0022/README.md) | [IC1 74AHC1G125](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125) |
 
 <a name="circuit-19"></a>
 ### Removable · X1 · microSd

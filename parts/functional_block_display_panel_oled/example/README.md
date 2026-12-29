@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Oled examples
+# OLED examples
 
 [Parent function](../README.md) · 28 distinct designs · 28 occurrences
 

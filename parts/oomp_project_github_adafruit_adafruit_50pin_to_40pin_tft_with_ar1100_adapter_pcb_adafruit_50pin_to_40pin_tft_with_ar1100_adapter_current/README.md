@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **14 of 23 eligible references (60.9%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 24 other references. The PCB contains 30 footprints. The last render placed 8 component models. Check model coverage for X1, J2, Y1, LED1, FB4, FB2, IC1, LED2, FB1, FB3, J1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **15 of 23 eligible references (65.2%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 24 other references. The PCB contains 30 footprints. The last render placed 8 component models. Check model coverage for X1, J2, Y1, LED1, FB4, FB2, IC1, LED2, FB1, FB3, J1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -42,6 +42,7 @@ OOMP matched **14 of 23 eligible references (60.9%)**. Those matches cover 8 dis
 | C1, C3 | 2 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C2 | 1 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C4, C6 | 2 | [`electronic_capacitor_0805_10_nano_farad`](https://oom.lt/electronic_capacitor_0805_10_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC1 | 1 | [`electronic_ic_controller_resistive_touch_screen_ssop_20_microchip_ar1100_i_ss`](https://oom.lt/electronic_ic_controller_resistive_touch_screen_ssop_20_microchip_ar1100_i_ss) | AR1100 contact map consistent, probable geometry. Representative family only. | unmatched |
 | LED1 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | LED2 | 1 | [`electronic_led_0805_red`](https://oom.lt/electronic_led_0805_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | R1 | 1 | [`electronic_resistor_0805_20000_ohm`](https://oom.lt/electronic_resistor_0805_20000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -56,7 +57,6 @@ OOMP matched **14 of 23 eligible references (60.9%)**. Those matches cover 8 dis
 | FB2 | Ferrite | _0805 | The component value could not be normalized into an OOMP ID. |
 | FB3 | Ferrite | _0805 | The component value could not be normalized into an OOMP ID. |
 | FB4 | Ferrite | _0805 | The component value could not be normalized into an OOMP ID. |
-| IC1 | AR1100_SSOP | TSSOP20-5.3MMBODY | No supported OOMP component family could be inferred. |
 | J1 | XF2-40?-RARBT | 4-1734839-0 | No supported OOMP component family could be inferred. |
 | J2 | XF2-50?-REV | 5-1734839-0-REV | No supported OOMP component family could be inferred. |
 | X1 | USBMINIBLARGE | USB-MINIB_LARGER | No supported OOMP component family could be inferred. |
@@ -76,7 +76,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_pcb_adafruit_50pin_to_40pin_tft_with_ar1100_adapter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_adapter](../../navigation/board_pattern/display_adapter/README.md) / [parallel](../../navigation/board_pattern/display_adapter/parallel/README.md) / [example_0002](../board_pattern_display_adapter_parallel/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [tft](../../navigation/board_pattern/display/tft/README.md) / [example_0028](../board_pattern_display_tft/example/example_0028/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 50pin to 40pin TFT with AR1100 Adapter modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -92,7 +92,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Touch · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [ar1100](../../navigation/functional_block/input/touch/ar1100/README.md) / [example_0005](../functional_block_input_touch_ar1100/example/example_0005/README.md)<br>↳ Local bypass · C3 10uF · Net-(IC1-VUSB) to GND | IC1 AR1100_SSOP (unmatched) · FB1 Ferrite (unmatched) · FB2 Ferrite (unmatched) · FB3 Ferrite (unmatched) · FB4 Ferrite (unmatched) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · C5 dnp (unmatched) · [C6 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · C7 dnp (unmatched) · [R1 20K](https://oom.lt/electronic_resistor_0805_20000_ohm) |
+| [B1 · Touch · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9d2db0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [ar1100](../../navigation/functional_block/input/touch/ar1100/README.md) / [example_0005](../functional_block_input_touch_ar1100/example/example_0005/README.md)<br>↳ Local bypass · C3 10uF · Net-(IC1-VUSB) to GND | [IC1 AR1100_SSOP](https://oom.lt/electronic_ic_controller_resistive_touch_screen_ssop_20_microchip_ar1100_i_ss) · FB1 Ferrite (unmatched) · FB2 Ferrite (unmatched) · FB3 Ferrite (unmatched) · FB4 Ferrite (unmatched) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · C5 dnp (unmatched) · [C6 0.01uF](https://oom.lt/electronic_capacitor_0805_10_nano_farad) · C7 dnp (unmatched) · [R1 20K](https://oom.lt/electronic_resistor_0805_20000_ohm) |
 
 <a name="circuit-2"></a>
 ### Indicator · LED1 · Green

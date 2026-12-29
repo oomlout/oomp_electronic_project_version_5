@@ -24,7 +24,7 @@ A header exposes board signals on a row or grid of contacts. Compare the purpose
 - [Expansion](../functional_block_connector_header_expansion/README.md)
 - [Feather](../functional_block_connector_header_feather/README.md)
 - [Floppy](../functional_block_connector_header_floppy/README.md)
-- [Gnss](../functional_block_connector_header_gnss/README.md)
+- [GNSS](../functional_block_connector_header_gnss/README.md)
 - [GPIO](../functional_block_connector_header_gpio/README.md)
 - [I²C spi seven](../functional_block_connector_header_i2c_spi_seven/README.md)
 - [Io](../functional_block_connector_header_io/README.md)

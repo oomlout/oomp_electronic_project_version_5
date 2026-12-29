@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Programming and debug
 
-[Atlas](../../navigation/atlas/README.md) / [Interface](../interface/README.md) / [Programming and debug](README.md)
+[Navigation](../../navigation/README.md) / [Interface](../interface/README.md) / [Programming and debug](README.md)
 
 Connections for loading firmware and inspecting a target processor.
 

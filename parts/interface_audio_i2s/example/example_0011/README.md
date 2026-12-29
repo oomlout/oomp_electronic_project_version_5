@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # I²S · Spark Fun I2 S Audio Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Audio](../../../interface_audio/README.md) / [I²S](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Audio](../../../interface_audio/README.md) / [I²S](../../README.md)
 
 interface_audio_i2s · example_0011 · 56df63
 

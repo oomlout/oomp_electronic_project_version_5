@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 43 eligible references (55.8%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 71 other references. The PCB contains 79 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **25 of 34 eligible references (73.5%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 80 other references. The PCB contains 79 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -31,21 +31,13 @@ OOMP matched **24 of 43 eligible references (55.8%)**. Those matches cover 9 dis
 | R6, R7, R11 | 3 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R12, R13, R14, R20 | 4 | [`electronic_resistor_0805_3900_ohm`](https://oom.lt/electronic_resistor_0805_3900_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R22, R23 | 2 | [`electronic_resistor_0805_22_ohm`](https://oom.lt/electronic_resistor_0805_22_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U1 | 1 | [`electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3`](https://oom.lt/electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U$15, U$16, U$17, U$20 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| GPIO5 | TESTPOINT1.5X2.0MM_NOCREAM | PAD-1.5X2.0 | No supported OOMP component family could be inferred. |
-| GPIO6 | TESTPOINT1.5X2.0MM_NOCREAM | PAD-1.5X2.0 | No supported OOMP component family could be inferred. |
-| GPIO12 | TESTPOINT1.5X2.0MM_NOCREAM | PAD-1.5X2.0 | No supported OOMP component family could be inferred. |
-| GPIO13 | TESTPOINT1.5X2.0MM_NOCREAM | PAD-1.5X2.0 | No supported OOMP component family could be inferred. |
-| GPIO16 | TESTPOINT1.5X2.0MM_NOCREAM | PAD-1.5X2.0 | No supported OOMP component family could be inferred. |
-| GPIO19 | TESTPOINT1.5X2.0MM_NOCREAM | PAD-1.5X2.0 | No supported OOMP component family could be inferred. |
-| GPIO20 | TESTPOINT1.5X2.0MM_NOCREAM | PAD-1.5X2.0 | No supported OOMP component family could be inferred. |
-| GPIO21 | TESTPOINT1.5X2.0MM_NOCREAM | PAD-1.5X2.0 | No supported OOMP component family could be inferred. |
-| GPIO26 | TESTPOINT1.5X2.0MM_NOCREAM | PAD-1.5X2.0 | No supported OOMP component family could be inferred. |
 | IC5 | AXP803 | SOT23 | No supported OOMP component family could be inferred. |
 | JP1 | HEADER-2X13-SMT | 2X13_SMT_MALE | Component family was inferred, but package size was not. |
 | RPI1 | RASPBERRYPI_BPLUS_SMT | RASPBERRYPI_BPLUS_SHIELD_SMT | PCB pad count or mounting type conflicts with the inferred part. |
@@ -53,7 +45,6 @@ OOMP matched **24 of 43 eligible references (55.8%)**. Those matches cover 9 dis
 | SW2 | SWITCH_PUSHBUTTONEVQ-PE | TACT_PANA-EVQ | No supported OOMP component family could be inferred. |
 | SW3 | SWITCH_PUSHBUTTONEVQ-PE | TACT_PANA-EVQ | No supported OOMP component family could be inferred. |
 | SW4 | SWITCH_PUSHBUTTONEVQ-PE | TACT_PANA-EVQ | No supported OOMP component family could be inferred. |
-| U1 | CAT24C32 | SOIC8_150MIL | No supported OOMP component family could be inferred. |
 | U2 | STMPE610 | QFN16_3MM | No supported OOMP component family could be inferred. |
 | U$1 | DISP_LCD_6LED_240X320_50PIN | TFT_3.2IN_240X320_50PIN | Component family was inferred, but package size was not. |
 
@@ -71,7 +62,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d9150f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pi_tft_plus_3_2_pcb_adafruit_pi_tft_3_2in_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [spi](../../navigation/board_pattern/display/spi/README.md) / [example_0006](../board_pattern_display_spi/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [tft](../../navigation/board_pattern/display/tft/README.md) / [example_0037](../board_pattern_display_tft/example/example_0037/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Pi TFT+ 3.2in modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -90,7 +81,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Eeprom · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d9150f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [cat24c32](../../navigation/functional_block/memory/eeprom/cat24c32/README.md) / [example_0003](../functional_block_memory_eeprom_cat24c32/example/example_0003/README.md) | U1 CAT24C32 (unmatched) · [R12 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R13 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R14 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · SJ1 WP (unmatched) |
+| [B1 · Eeprom · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d9150f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [cat24c32](../../navigation/functional_block/memory/eeprom/cat24c32/README.md) / [example_0003](../functional_block_memory_eeprom_cat24c32/example/example_0003/README.md) | [U1 CAT24C32](https://oom.lt/electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3) · [R12 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R13 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R14 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · SJ1 WP (unmatched) |
 
 <a name="circuit-2"></a>
 ### Backlight · Q2 · BSS138

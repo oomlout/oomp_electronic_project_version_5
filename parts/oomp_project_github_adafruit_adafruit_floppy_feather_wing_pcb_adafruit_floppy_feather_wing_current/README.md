@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 17 eligible references (47.1%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 76 other references. The PCB contains 59 footprints. The last render placed 8 component models. Check model coverage for R3, R2, IC1, R4, U2, U1, SW1, X1, MS1.
+OOMP matched **15 of 17 eligible references (88.2%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 76 other references. The PCB contains 59 footprints. The last render placed 8 component models. Check model coverage for R3, R2, IC1, R4, U2, U1, SW1, X1, MS1.
 
 ### Matched parts
 
@@ -45,22 +45,19 @@ OOMP matched **8 of 17 eligible references (47.1%)**. Those matches cover 5 dist
 | --- | ---: | --- | --- | --- |
 | C1, C2, C5 | 3 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C3, C4 | 2 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC1 | 1 | [`electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1`](https://oom.lt/electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_12_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_16_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R2, R3, R4 | 3 | [`electronic_resistor_array_4_x_0603_convex_2200_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_2200_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | unmatched |
 | R5 | 1 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1 | 1 | [`electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101`](https://oom.lt/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| U1, U2 | 2 | [`electronic_ic_logic_octal_bus_transceiver_tri_state_ssop_20_texas_instruments_sn74ahct245dbr`](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_ssop_20_texas_instruments_sn74ahct245dbr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| IC1 | AP3602 | SOT23-6 | No supported OOMP component family could be inferred. |
 | MS1 | FEATHERWING | FEATHERWING | No supported OOMP component family could be inferred. |
-| R2 | 2.2K pack | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R3 | 2.2K pack | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R4 | 2.2K pack | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
-| SW1 | RA_SLIDE | SPDT_SMT_SSSS811101 | No supported OOMP component family could be inferred. |
-| U1 | 74AHCT245 | SSOP20 | No supported OOMP component family could be inferred. |
-| U2 | 74AHCT245 | SSOP20 | No supported OOMP component family could be inferred. |
 | X1 | 3.5mm | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -81,7 +78,7 @@ The last fabrication report lists **266 DRC violations** (78 errors and 188 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_floppy_feather_wing_pcb_adafruit_floppy_feather_wing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [storage_shield](../../navigation/board_pattern/storage_shield/README.md) / [floppy](../../navigation/board_pattern/storage_shield/floppy/README.md) / [example_0001](../board_pattern_storage_shield_floppy/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [storage](../../navigation/board_pattern/storage/README.md) / [floppy](../../navigation/board_pattern/storage/floppy/README.md) / [example_0001](../board_pattern_storage_floppy/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Floppy Feather Wing modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -100,16 +97,16 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Charge pump · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [example_0007](../functional_block_power_supply_charge_pump/example/example_0007/README.md) | IC1 AP3602 (unmatched) · [C5 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Charge pump · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [example_0007](../functional_block_power_supply_charge_pump/example/example_0007/README.md) | [IC1 AP3602](https://oom.lt/electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1) · [C5 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Resistor network · 3 × 2.2K pack
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Resistor network · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0114](../functional_block_configuration_resistor_network/example/example_0114/README.md) | R2 2.2K pack (unmatched) |
-| [B3 · Resistor network · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0115](../functional_block_configuration_resistor_network/example/example_0115/README.md) | R3 2.2K pack (unmatched) |
-| [B4 · Resistor network · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0116](../functional_block_configuration_resistor_network/example/example_0116/README.md) | R4 2.2K pack (unmatched) |
+| [B2 · Resistor network · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0114](../functional_block_configuration_resistor_network/example/example_0114/README.md) | [R2 2.2K pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_2200_ohm_8_pin) |
+| [B3 · Resistor network · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0115](../functional_block_configuration_resistor_network/example/example_0115/README.md) | [R3 2.2K pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_2200_ohm_8_pin) |
+| [B4 · Resistor network · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0116](../functional_block_configuration_resistor_network/example/example_0116/README.md) | [R4 2.2K pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_2200_ohm_8_pin) |
 
 <a name="circuit-3"></a>
 ### Rail bias · R5 · 2.2K
@@ -162,15 +159,15 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0165](../functional_block_input_switch/example/example_0165/README.md) | SW1 RA_SLIDE (unmatched) |
+| [B11 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0165](../functional_block_input_switch/example/example_0165/README.md) | [SW1 RA_SLIDE](https://oom.lt/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101) |
 
 <a name="circuit-10"></a>
 ### Bus transceiver · 2 × 74AHCT245
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Bus transceiver · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0001](../functional_block_logic_bus_transceiver/example/example_0001/README.md) | U1 74AHCT245 (unmatched) |
-| [B13 · Bus transceiver · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0002](../functional_block_logic_bus_transceiver/example/example_0002/README.md)<br>↳ Local bypass · C2 1uF · 3.3V to GND (inferred, 1.55 mm) | U2 74AHCT245 (unmatched) |
+| [B12 · Bus transceiver · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0001](../functional_block_logic_bus_transceiver/example/example_0001/README.md) | [U1 74AHCT245](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_ssop_20_texas_instruments_sn74ahct245dbr) |
+| [B13 · Bus transceiver · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0002](../functional_block_logic_bus_transceiver/example/example_0002/README.md)<br>↳ Local bypass · C2 1uF · 3.3V to GND (inferred, 1.55 mm) | [U2 74AHCT245](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_ssop_20_texas_instruments_sn74ahct245dbr) |
 | [B17 · Local bypass for U2 (inferred) · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69c5d7&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0752](../functional_block_power_supply_bypass/example/example_0752/README.md) | [C2 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-11"></a>

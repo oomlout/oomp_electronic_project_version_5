@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Adafruit Bicolor 8x8 HT16 K33 STEMMA
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0223 · 35001a
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_bicolor_8x8_ht16_k33_stemma_current/README.md) · [Board pattern](../../../board_pattern_display_breakout_i2c/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_bicolor_8x8_ht16_k33_stemma_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_bicolor_8x8_ht16_k33_stemma_current/README.md) · [Board pattern](../../../board_pattern_display_led_matrix/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_bicolor_8x8_ht16_k33_stemma_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 33.0552 × 40.64 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

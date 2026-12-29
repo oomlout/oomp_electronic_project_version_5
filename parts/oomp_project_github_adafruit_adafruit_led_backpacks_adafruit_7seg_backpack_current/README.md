@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **9 of 10 eligible references (90.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 17 other references. The PCB contains 20 footprints. The last render placed 7 component models. Check model coverage for D1, U2. The match total includes 1 mounting hole. The component BOM excludes them.
+OOMP matched **8 of 10 eligible references (80.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 17 other references. The PCB contains 20 footprints. The last render placed 7 component models. Check model coverage for D1, U2.
 
 ### Matched parts
 
@@ -46,7 +46,6 @@ OOMP matched **9 of 10 eligible references (90.0%)**. Those matches cover 6 dist
 | C1 | 1 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | CN1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D1 | 1 | [`electronic_diode_switching_sod_323_onsemi_1n4148ws`](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
-| LED2 | 1 | [`mechanical_mounting_hole_0_8_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_0_8_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | R1, R2 | 2 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3, R4, R5 | 3 | [`electronic_resistor_0805_47000_ohm`](https://oom.lt/electronic_resistor_0805_47000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
@@ -54,6 +53,7 @@ OOMP matched **9 of 10 eligible references (90.0%)**. Those matches cover 6 dist
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
+| LED2 | DISP_SEGMENT_4DIGIT_BL-Q56C43 | SEGMENT-BL-Q56C43 | Component family was inferred, but package size was not. |
 | U2 | HT16K33_SOP28 | SOP28_300MIL | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -74,7 +74,7 @@ The last fabrication report lists **79 DRC violations** (5 errors and 74 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=79aef9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_7seg_backpack_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [example_0013](../board_pattern_display_breakout/example/example_0013/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [seven_segment](../../navigation/board_pattern/display/seven_segment/README.md) / [example_0002](../board_pattern_display_seven_segment/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 7seg backpack modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -111,7 +111,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Seven segment · LED2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=79aef9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [seven_segment](../../navigation/functional_block/display/seven_segment/README.md) / [example_0001](../functional_block_display_seven_segment/example/example_0001/README.md) | [LED2 DISP_SEGMENT_4DIGIT_BL-Q56C43](https://oom.lt/mechanical_mounting_hole_0_8_mm_round_plated) |
+| [B4 · Seven segment · LED2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=79aef9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [seven_segment](../../navigation/functional_block/display/seven_segment/README.md) / [example_0001](../functional_block_display_seven_segment/example/example_0001/README.md) | LED2 DISP_SEGMENT_4DIGIT_BL-Q56C43 (unmatched) |
 
 <a name="circuit-5"></a>
 ### I²C header · CN1 · 4 pads · 2.54 mm

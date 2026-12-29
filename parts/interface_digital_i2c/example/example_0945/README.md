@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Spark Fun Qwiic 12 Bit ADC 4 Channel ADS1015
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0945 · edd1bf
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/README.md) · [Board pattern](../../../board_pattern_analog_converter/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/README.md) · [Board pattern](../../../board_pattern_analog_adc/example/example_0015/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_spark_fun_qwiic_12_bit_adc_4_channel_ads1015_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 25.4 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

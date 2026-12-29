@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 13 eligible references (38.5%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 16 footprints. The last render placed 5 component models. Check model coverage for TP6, U1, TP4, LED1, TP5, TP3, TP2, TP1.
+OOMP matched **5 of 7 eligible references (71.4%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 16 footprints. The last render placed 5 component models. Check model coverage for TP6, U1, TP4, LED1, TP5, TP3, TP2, TP1.
 
 ### Matched parts
 
@@ -52,12 +52,6 @@ OOMP matched **5 of 13 eligible references (38.5%)**. Those matches cover 3 dist
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | LED1 | 45-21/LK2C-B38452C4CB2/2T | EVERLIGHT_45-21 | Component family was inferred, but package size was not. |
-| TP1 | SEWTAP0.5IN | SEWINGTAP_0.5 | No supported OOMP component family could be inferred. |
-| TP2 | SEWTAP0.5IN | SEWINGTAP_0.5 | No supported OOMP component family could be inferred. |
-| TP3 | SEWTAP0.5IN | SEWINGTAP_0.5 | No supported OOMP component family could be inferred. |
-| TP4 | SEWTAP0.5IN | SEWINGTAP_0.5 | No supported OOMP component family could be inferred. |
-| TP5 | SEWTAP0.5IN | SEWINGTAP_0.5 | No supported OOMP component family could be inferred. |
-| TP6 | SEWTAP0.5IN | SEWINGTAP_0.5 | No supported OOMP component family could be inferred. |
 | U1 | TCS34725 | TCS3472_FN6 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -78,7 +72,7 @@ The last fabrication report lists **103 DRC violations** (74 errors and 29 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90f004) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_flora_tcs34725_color_sensor_pcb_adafruit_flora_tcs34725_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0180](../board_pattern_sensor_breakout_i2c/example/example_0180/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [optical](../../navigation/board_pattern/sensor/optical/README.md) / [colour](../../navigation/board_pattern/sensor/optical/colour/README.md) / [example_0004](../board_pattern_sensor_optical_colour/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Flora TCS34725 modules">](oomp_normalized/presentation/module_square.svg)
 

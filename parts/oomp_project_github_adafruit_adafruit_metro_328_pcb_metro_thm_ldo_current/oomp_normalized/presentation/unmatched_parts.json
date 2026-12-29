@@ -1,5 +1,5 @@
 {
-  "count": 18,
+  "count": 15,
   "components": [
     {
       "reference": "D1",
@@ -35,29 +35,29 @@
             ]
           },
           {
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.4477,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+            "score": 0.4375,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+            "score": 0.4343,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
             "score": 0.4152,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.4152,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_switching_sod_123_onsemi_1n4148w",
-            "score": 0.4015,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_switching_sod_123_st_semtech_1n4148w",
-            "score": 0.3779,
             "reasons": [
               "same component family"
             ]
@@ -236,35 +236,6 @@
       "generated_directory": "components/ICSP0"
     },
     {
-      "reference": "ON/OFF0",
-      "fields": {
-        "reference": "ON/OFF0",
-        "value": "EG1390",
-        "footprint": "EG1390",
-        "library_id": "working-eagle-import:DPDT-EG1390",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "EG1390",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/ON_OFF0"
-    },
-    {
       "reference": "PC1",
       "fields": {
         "reference": "PC1",
@@ -321,35 +292,6 @@
         "candidates": []
       },
       "generated_directory": "components/PC2"
-    },
-    {
-      "reference": "RESET0",
-      "fields": {
-        "reference": "RESET0",
-        "value": "SWITCH_TACT_SMT",
-        "footprint": "EVQ-Q2",
-        "library_id": "working-eagle-import:SWITCH_TACT_SMT",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "resistor",
-          "package_size": null,
-          "value": "SWITCH_TACT_SMT",
-          "mpn": null
-        },
-        "reasons": [
-          "PCB pad count or mounting type conflicts with the inferred part."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/RESET0"
     },
     {
       "reference": "T1",
@@ -453,17 +395,25 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "MIC5225-3.3",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "Verify fixed MIC5225 pinout and NC pin 4. Check for a connected LP298X bypass."
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr",
+            "score": 0.9,
+            "reasons": [
+              "Verify fixed MIC5225 pinout and NC pin 4. Check for a connected LP298X bypass."
+            ]
+          }
+        ]
       },
       "generated_directory": "components/U2"
     },
@@ -553,35 +503,6 @@
         "candidates": []
       },
       "generated_directory": "components/X1"
-    },
-    {
-      "reference": "X3",
-      "fields": {
-        "reference": "X3",
-        "value": "20329",
-        "footprint": "4UCONN_20329",
-        "library_id": "working-eagle-import:USB_W_SHIELD_20329",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "20329",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/X3"
     },
     {
       "reference": "Y2",

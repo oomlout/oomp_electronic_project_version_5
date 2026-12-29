@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 14 eligible references (71.4%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 33 other references. The PCB contains 37 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **11 of 14 eligible references (78.6%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 33 other references. The PCB contains 37 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -31,6 +31,7 @@ OOMP matched **10 of 14 eligible references (71.4%)**. Those matches cover 9 dis
 | R1 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3 | 1 | [`electronic_resistor_0603_33000_ohm`](https://oom.lt/electronic_resistor_0603_33000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4 | 1 | [`electronic_resistor_0603_100_ohm`](https://oom.lt/electronic_resistor_0603_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| SW1 | 1 | [`electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101`](https://oom.lt/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U$1, U$8 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -39,7 +40,6 @@ OOMP matched **10 of 14 eligible references (71.4%)**. Those matches cover 9 dis
 | --- | --- | --- | --- |
 | O1 | IRM-H6XXT | IRM-H6XXT | No supported OOMP component family could be inferred. |
 | O2 | IRM-V5 | IRM-V5 | No supported OOMP component family could be inferred. |
-| SW1 | SPDT Slide | SPDT_SMT_SSSS811101 | No supported OOMP component family could be inferred. |
 | X4 | JST PH 3 | JSTPH3 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -56,7 +56,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=663666) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_infrared_ir_remote_receiver_pcb_adafruit_infrared_ir_remote_receiver_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [infrared](../../navigation/board_pattern/interface/infrared/README.md) / [example_0002](../board_pattern_interface_infrared/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [infrared](../../navigation/board_pattern/interface/infrared/README.md) / [example_0002](../board_pattern_interface_infrared/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Infrared IR Remote Receiver modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -94,7 +94,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=663666&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [switch](../../navigation/functional_block/analog/switch/README.md) / [spdt](../../navigation/functional_block/analog/switch/spdt/README.md) / [example_0001](../functional_block_analog_switch_spdt/example/example_0001/README.md) | SW1 SPDT Slide (unmatched) |
+| [B4 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=663666&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [switch](../../navigation/functional_block/analog/switch/README.md) / [spdt](../../navigation/functional_block/analog/switch/spdt/README.md) / [example_0001](../functional_block_analog_switch_spdt/example/example_0001/README.md) | [SW1 SPDT Slide](https://oom.lt/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101) |
 
 <a name="circuit-5"></a>
 ### Infrared · IRM-H6XXT · IRM-V5

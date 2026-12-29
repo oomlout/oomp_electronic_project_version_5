@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "32a6790b70f135799646c30bbd0a1c58825ef0f386a7a679a73b60dc7e5b6b2f",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "66667e7f628c534ebf51f8a6bb6a0e494c80f6c0e02963f7083c0fa8ff25ed1a",
   "pcb_sha256": "00133ac49cc1f8b8d489021c4ddf3d6e147cabaaeee352e8f40c606638658686",
   "references": {
     "#GND2": {
@@ -292,36 +292,36 @@
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_3_pin",
-          "score": 0.1372,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_2_pin_white_jst_phr_2",
+          "score": 0.1528,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_4_pin",
-          "score": 0.1372,
+          "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_i2c_7_position_4_contact",
+          "score": 0.1514,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_5_pin",
-          "score": 0.1372,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_3_pin_white_jst_phr_3",
+          "score": 0.1493,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
-          "score": 0.1342,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_4_pin_white_jst_phr_4",
+          "score": 0.1493,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_2_pin_jst_bm02b_srss_tb",
-          "score": 0.1335,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_5_pin_white_jst_phr_5",
+          "score": 0.1493,
           "reasons": [
             "same component family"
           ]
@@ -345,36 +345,36 @@
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_3_pin",
-          "score": 0.1372,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_2_pin_white_jst_phr_2",
+          "score": 0.1528,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_4_pin",
-          "score": 0.1372,
+          "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_i2c_7_position_4_contact",
+          "score": 0.1514,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_5_pin",
-          "score": 0.1372,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_3_pin_white_jst_phr_3",
+          "score": 0.1493,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
-          "score": 0.1342,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_4_pin_white_jst_phr_4",
+          "score": 0.1493,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_2_pin_jst_bm02b_srss_tb",
-          "score": 0.1335,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_5_pin_white_jst_phr_5",
+          "score": 0.1493,
           "reasons": [
             "same component family"
           ]
@@ -433,21 +433,57 @@
       "candidates": []
     },
     "LED2": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "led",
         "package_size": null,
         "value": "DISP_SEGMENT_4DIGIT_BL-Q56C43",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Component family was inferred, but package size was not."
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_led_0201_green_tint",
+          "score": 0.1449,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0402_blue_clear",
+          "score": 0.1449,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0402_green_tint",
+          "score": 0.1449,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0603_green_tint",
+          "score": 0.1449,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0805_green_tint",
+          "score": 0.1449,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
     },
     "LEDJMP0": {
       "status": "not_applicable",

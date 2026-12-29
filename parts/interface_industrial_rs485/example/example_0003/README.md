@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # RS-485 · Spark Fun ESP32 Thing Plus DMX to LED Shield
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Field buses](../../../interface_industrial/README.md) / [RS-485](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Field buses](../../../interface_industrial/README.md) / [RS-485](../../README.md)
 
 interface_industrial_rs485 · example_0003 · c27bdb
 
 A differential pair carries serial signals through a transceiver. Verify polarity and termination.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_esp32_thing_plus_dmx_to_led_shield_spark_fun_esp32_thing_plus_dmx_to_led_shield_current/README.md) · [Board pattern](../../../board_pattern_interface_shield_rs485/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_esp32_thing_plus_dmx_to_led_shield_spark_fun_esp32_thing_plus_dmx_to_led_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_esp32_thing_plus_dmx_to_led_shield_spark_fun_esp32_thing_plus_dmx_to_led_shield_current/README.md) · [Board pattern](../../../board_pattern_interface_rs485/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_esp32_thing_plus_dmx_to_led_shield_spark_fun_esp32_thing_plus_dmx_to_led_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 60.96 × 68.58 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

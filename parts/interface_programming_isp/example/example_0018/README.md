@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # In-system programming · Adafruit Metro M4 Express
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [In-system programming](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [In-system programming](../../README.md)
 
 interface_programming_isp · example_0018 · 6e5c66
 
 A programming header exposes the processor programming signals without removing the device.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_metro_m4_express_pcb_adafruit_metro_m4_express_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_arduino/example/example_0009/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_metro_m4_express_pcb_adafruit_metro_m4_express_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_metro_m4_express_pcb_adafruit_metro_m4_express_current/README.md) · [Board pattern](../../../board_pattern_mcu_samd/example/example_0009/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_metro_m4_express_pcb_adafruit_metro_m4_express_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 68.58 × 53.34 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

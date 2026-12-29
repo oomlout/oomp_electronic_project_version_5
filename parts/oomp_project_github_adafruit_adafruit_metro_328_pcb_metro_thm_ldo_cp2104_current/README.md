@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **36 of 54 eligible references (66.7%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 65 other references. The PCB contains 69 footprints. The last render placed 30 component models. Check model coverage for PC1, FB2, U3, FB1, ZU4, D2, ON0, PC2, RXLED0, JP1, T2, ICSP0, U1, F2, Y2, D1, T1, X3, X2, RESET0, L0, TXLED0, U5, SW2.
+OOMP matched **40 of 54 eligible references (74.1%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 65 other references. The PCB contains 69 footprints. The last render placed 30 component models. Check model coverage for PC1, FB2, U3, FB1, ZU4, D2, ON0, PC2, RXLED0, JP1, T2, ICSP0, U1, F2, Y2, D1, T1, X3, X2, RESET0, L0, TXLED0, U5, SW2.
 
 ### Matched parts
 
@@ -54,8 +54,12 @@ OOMP matched **36 of 54 eligible references (66.7%)**. Those matches cover 13 di
 | ON0 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | R1, R3, R6, R9, R10, R11, R12 | 7 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7, R8, R13, R14, R15, R16 | 6 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| RESET0 | 1 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, minimum met geometry. Representative family only. | unmatched |
 | RXLED0, TXLED0 | 2 | [`electronic_led_0805_yellow`](https://oom.lt/electronic_led_0805_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| SW2 | 1 | [`electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101`](https://oom.lt/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| U3 | 1 | [`electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2104_f03_gmr`](https://oom.lt/electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2104_f03_gmr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U4 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| X3 | 1 | [`electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329`](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) | 4UCONN-20329 contact map consistent, probable geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
@@ -68,15 +72,11 @@ OOMP matched **36 of 54 eligible references (66.7%)**. Those matches cover 13 di
 | ICSP0 | 3x2 M | 2X03_ROUND_70MIL | No supported OOMP component family could be inferred. |
 | PC1 | 47uF/25V | PANASONIC_D | No supported OOMP component family could be inferred. |
 | PC2 | 47uF+/6.3V+ | PANASONIC_D | No supported OOMP component family could be inferred. |
-| RESET0 | 6mm | EVQ-Q2 | PCB pad count or mounting type conflicts with the inferred part. |
-| SW2 | SWITCH_SPDT | SPDT_SMT_SSSS811101 | No supported OOMP component family could be inferred. |
 | T1 | DMP3098L | SOT-23 | No supported OOMP component family could be inferred. |
 | T2 | DMP3098L | SOT-23 | No supported OOMP component family could be inferred. |
 | U1 | NCP1117ST50T3G | SOT223-R | No supported OOMP component family could be inferred. |
-| U3 | CP2104 | QFN24_4MM_SMSC | No supported OOMP component family could be inferred. |
 | U5 | LMV358IDGKR | MSOP08 | No supported OOMP component family could be inferred. |
 | X2 | DCBARRELPTH | DCJACK_2MM_PTH | No supported OOMP component family could be inferred. |
-| X3 | 20329 | 4UCONN_20329_V2 | No supported OOMP component family could be inferred. |
 | Y2 | CSTCE16M0V53-R0 16MHZ | RESONATOR | No supported OOMP component family could be inferred. |
 | ZU4 | ATMEGA328P-AU | TQFP32-08 | No supported OOMP component family could be inferred. |
 
@@ -98,7 +98,7 @@ The last fabrication report lists **232 DRC violations** (48 errors and 184 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=472399) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_metro_328_pcb_metro_thm_ldo_cp2104_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [arduino](../../navigation/board_pattern/mcu_breakout/arduino/README.md) / [example_0007](../board_pattern_mcu_breakout_arduino/example/example_0007/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0019](../board_pattern_mcu_avr/example/example_0019/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Metro THM+LDO CP2104 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -215,7 +215,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B27 · Usb uart · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=472399&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [cp2104](../../navigation/functional_block/communication/usb_uart/cp2104/README.md) / [example_0004](../functional_block_communication_usb_uart_cp2104/example/example_0004/README.md) | U3 CP2104 (unmatched) |
+| [B27 · Usb uart · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=472399&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [cp2104](../../navigation/functional_block/communication/usb_uart/cp2104/README.md) / [example_0004](../functional_block_communication_usb_uart_cp2104/example/example_0004/README.md) | [U3 CP2104](https://oom.lt/electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2104_f03_gmr) |
 
 <a name="circuit-13"></a>
 ### Ground link · GROUND1 · SJ
@@ -284,15 +284,15 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B38 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=472399&block=B38)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0051](../functional_block_connector_usb/example/example_0051/README.md) | X3 20329 (unmatched) |
+| [B38 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=472399&block=B38)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0051](../functional_block_connector_usb/example/example_0051/README.md) | [X3 20329](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) |
 
 <a name="circuit-22"></a>
 ### Switch · 6mm · SWITCH_SPDT
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B39 · Switch · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=472399&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0138](../functional_block_input_switch/example/example_0138/README.md) | RESET0 6mm (unmatched) |
-| [B40 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=472399&block=B40)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0139](../functional_block_input_switch/example/example_0139/README.md) | SW2 SWITCH_SPDT (unmatched) |
+| [B39 · Switch · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=472399&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0138](../functional_block_input_switch/example/example_0138/README.md) | [RESET0 6mm](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
+| [B40 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=472399&block=B40)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0139](../functional_block_input_switch/example/example_0139/README.md) | [SW2 SWITCH_SPDT](https://oom.lt/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101) |
 
 <a name="circuit-23"></a>
 ### Bulk · 47uF+/6.3V+ · 47uF/25V

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "0133d8610fc4c9cef3b78d4135f4d47b67a9b247fd9eb4d03d9bafe37728f6bb",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "c3fdbd6ef924d3eacd3315564ec29dd4f92e807a48bc9d8f3a14d005ca2448b4",
   "pcb_sha256": "a0f516e3550b1d87e1460eff578351fe4ed424741c9f7a6e59dd2e6e62433f4b",
   "references": {
     "#+3V1": {
@@ -1499,36 +1499,36 @@
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_3_pin",
-          "score": 0.1372,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_2_pin_white_jst_phr_2",
+          "score": 0.1528,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_4_pin",
-          "score": 0.1372,
+          "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_i2c_7_position_4_contact",
+          "score": 0.1514,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_5_pin",
-          "score": 0.1372,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_3_pin_white_jst_phr_3",
+          "score": 0.1493,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
-          "score": 0.1342,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_4_pin_white_jst_phr_4",
+          "score": 0.1493,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_2_pin_jst_bm02b_srss_tb",
-          "score": 0.1335,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_5_pin_white_jst_phr_5",
+          "score": 0.1493,
           "reasons": [
             "same component family"
           ]
@@ -1580,8 +1580,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4068,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4155,
           "reasons": [
             "same component family"
           ]
@@ -1593,7 +1593,7 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "electronic_diode_schottky_sod_323",
+      "proposed_oomp_id": "electronic_diode_schottky_sod_323_nexperia_pmeg2020aea_115",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -1601,45 +1601,32 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "different land dimensions"
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.4248,
+          "oomp_id": "electronic_diode_schottky_sod_323_nexperia_pmeg2020aea_115",
+          "score": 0.9,
           "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4238,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.3817,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.3817,
-          "reasons": [
-            "same component family"
+            "different land dimensions"
           ]
         }
-      ]
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "aa630c719f0e",
+        "wiring": "93e11bedd43c",
+        "footprint": "different land dimensions",
+        "deviations": {
+          "x_mm": 0.1,
+          "y_mm": 0,
+          "w_percent": 100.0,
+          "h_percent": 60.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "different land dimensions"
+      }
     },
     "D+1": {
       "status": "not_applicable",
@@ -1654,7 +1641,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1671,7 +1658,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1760,6 +1747,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15",
+          "score": 0.3026,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc",
           "score": 0.2199,
           "reasons": [
@@ -1774,22 +1768,15 @@
           ]
         },
         {
+          "oomp_id": "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6",
+          "score": 0.1921,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_led_0805_red",
           "score": 0.1483,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1205_rgb",
-          "score": 0.1483,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0805_blue",
-          "score": 0.1464,
           "reasons": [
             "same component family"
           ]
@@ -2868,11 +2855,11 @@
       "candidates": []
     },
     "Q3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7",
       "inferred": {
         "kind": "transistor",
         "package_size": null,
@@ -2880,45 +2867,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf",
-          "score": 0.1523,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_12_volt_4_3_amp_infineon_technologies_irlml6401trpbf",
-          "score": 0.1518,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_3_7_amp_infineon_technologies_irlml6402trpbf",
-          "score": 0.1462,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_to_252_mosfet_p_channel_enhancement_mode_200_volt_3_6_amp_vishay_intertech_irfr9220trpbf",
-          "score": 0.1357,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_alpha_omega_semicon_ao3401a",
-          "score": 0.1317,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "R1": {
       "status": "matched",
@@ -3142,10 +3094,10 @@
       "candidates": []
     },
     "R14": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_array_4_x_0603_convex_47000_ohm_8_pin",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_array_4_x_0603_convex_47000_ohm_8_pin",
       "inferred": {
         "kind": "resistor_array",
@@ -3154,50 +3106,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Four isolated resistor pairs, eight SMD pad positions, package and resistance agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_4700_ohm_8_pin",
-          "score": 0.4552,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_1000_ohm_8_pin",
-          "score": 0.449,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin",
-          "score": 0.4461,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_30000_ohm_8_pin",
-          "score": 0.4461,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_36000_ohm_8_pin",
-          "score": 0.4461,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R15": {
       "status": "matched",
@@ -3234,38 +3145,70 @@
       "candidates": []
     },
     "SW1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_ck_rkb2sjg250smtrlfs",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_ck_rkb2sjg250smtrlfs",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "RKB2",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "RKB2 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "2f19f6da5a95",
+        "wiring": "6ef46507c4d6",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.277,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "RKB2 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "SW2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_ck_rkb2sjg250smtrlfs",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_ck_rkb2sjg250smtrlfs",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "RKB2",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "RKB2 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "2f19f6da5a95",
+        "wiring": "6ef46507c4d6",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.277,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "RKB2 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "TP3": {
       "status": "not_applicable",
@@ -3319,21 +3262,22 @@
       "candidates": []
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MCP73831T-2ACI/OT",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U$13": {
       "status": "not_applicable",
@@ -3557,11 +3501,11 @@
       "candidates": []
     },
     "X6": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
       "inferred": {
         "kind": "connector",
         "package_size": null,
@@ -3569,45 +3513,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
-          "score": 0.3947,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-          "score": 0.3891,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-          "score": 0.3586,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
-          "score": 0.3231,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.2994,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "Y1": {
       "status": "unmatched",

@@ -1,5 +1,5 @@
 {
-  "count": 31,
+  "count": 27,
   "components": [
     {
       "reference": "D3",
@@ -49,15 +49,15 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-            "score": 0.4599,
+            "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+            "score": 0.4822,
             "reasons": [
               "same component family"
             ]
           },
           {
-            "oomp_id": "electronic_diode_switching_sod_323_onsemi_1n4148ws",
-            "score": 0.4528,
+            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+            "score": 0.4599,
             "reasons": [
               "same component family"
             ]
@@ -114,15 +114,15 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-            "score": 0.4599,
+            "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+            "score": 0.4822,
             "reasons": [
               "same component family"
             ]
           },
           {
-            "oomp_id": "electronic_diode_switching_sod_323_onsemi_1n4148ws",
-            "score": 0.4528,
+            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+            "score": 0.4599,
             "reasons": [
               "same component family"
             ]
@@ -130,71 +130,6 @@
         ]
       },
       "generated_directory": "components/D4"
-    },
-    {
-      "reference": "D5",
-      "fields": {
-        "reference": "D5",
-        "value": "MBR0540",
-        "footprint": "SOD-123",
-        "library_id": "working-eagle-import:DIODE-SCHOTTKYSOD-123",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_diode_schottky_sod_123",
-        "inferred": {
-          "kind": "diode",
-          "package_size": null,
-          "value": "MBR0540",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-            "score": 0.5026,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-            "score": 0.4152,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.4152,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_switching_sod_123_onsemi_1n4148w",
-            "score": 0.4015,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_switching_sod_123_st_semtech_1n4148w",
-            "score": 0.3779,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/D5"
     },
     {
       "reference": "FB1",
@@ -380,17 +315,25 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_24_microchip_atsamd09d14a_mut",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "ATSAMD09D14A-MU",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_24_microchip_atsamd09d14a_mut",
+            "score": 0.9,
+            "reasons": [
+              "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
+            ]
+          }
+        ]
       },
       "generated_directory": "components/IC2"
     },
@@ -960,64 +903,6 @@
       "generated_directory": "components/U2"
     },
     {
-      "reference": "U3",
-      "fields": {
-        "reference": "U3",
-        "value": "MCP73831T-2ACI/OT",
-        "footprint": "SOT23-5",
-        "library_id": "working-eagle-import:MCP73831/2",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "MCP73831T-2ACI/OT",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U3"
-    },
-    {
-      "reference": "U5",
-      "fields": {
-        "reference": "U5",
-        "value": "PAM8302AASCR",
-        "footprint": "MSOP8_0.65MM",
-        "library_id": "",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "PAM8302AASCR",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U5"
-    },
-    {
       "reference": "U6",
       "fields": {
         "reference": "U6",
@@ -1132,35 +1017,6 @@
         "candidates": []
       },
       "generated_directory": "components/X2"
-    },
-    {
-      "reference": "X3",
-      "fields": {
-        "reference": "X3",
-        "value": "microUSB",
-        "footprint": "4UCONN_20329_NARROW",
-        "library_id": "working-eagle-import:USB_MICRO_NARROW",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "microUSB",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/X3"
     }
   ]
 }

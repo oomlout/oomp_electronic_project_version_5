@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **30 of 40 eligible references (75.0%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 57 other references. The PCB contains 47 footprints. The last render placed 27 component models. Check model coverage for X6, CONN1, SW3, R8, U5, Y1, SW2, LED1, D3, JP2, JP1, IC2, D1.
+OOMP matched **32 of 40 eligible references (80.0%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 57 other references. The PCB contains 47 footprints. The last render placed 27 component models. Check model coverage for X6, CONN1, SW3, R8, U5, Y1, SW2, LED1, D3, JP2, JP1, IC2, D1.
 
 ### Matched parts
 
@@ -54,6 +54,7 @@ OOMP matched **30 of 40 eligible references (75.0%)**. Those matches cover 12 di
 | R3, R4 | 2 | [`electronic_resistor_0402_27_ohm`](https://oom.lt/electronic_resistor_0402_27_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R7, R9 | 3 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6, R11 | 2 | [`electronic_resistor_0402_1000_ohm`](https://oom.lt/electronic_resistor_0402_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW2, SW3 | 2 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | unmatched |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
@@ -61,14 +62,12 @@ OOMP matched **30 of 40 eligible references (75.0%)**. Those matches cover 12 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | CONN1 | STEMMA_I2C_QTSKINNY | JST_SH4_SKINNY | Component family was inferred, but package size was not. |
-| D1 | NSR0320 | SOD-323F | Component family was inferred, but package size was not. |
-| D3 | NSR0320 | SOD-323F | Component family was inferred, but package size was not. |
+| D1 | NSR0320 | SOD-323F | different land dimensions |
+| D3 | NSR0320 | SOD-323F | different land dimensions |
 | LED1 | WS2812B_SK6805_1515 | SK6805_1515 | Component family was inferred, but package size was not. |
 | R8 | FUSE | 0805-NO | The component value could not be normalized into an OOMP ID. |
-| SW2 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
-| SW3 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | U5 | 8MB QSPI Flash | USON8_4X4 | No supported OOMP component family could be inferred. |
-| X6 | USB TYPE C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
+| X6 | USB TYPE C | USB_C_CUSB31-CFM2AX-01-X | Confirm the C165948 supplier code and shield contacts. |
 | Y1 | 12MHZ | CRYSTAL_2.5X2 | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -89,7 +88,7 @@ The last fabrication report lists **464 DRC violations** (279 errors and 185 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b4266) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_kb2040_pcb_adafruit_kb2040_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [rp2040](../../navigation/board_pattern/mcu_breakout/rp2040/README.md) / [example_0004](../board_pattern_mcu_breakout_rp2040/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [rp2040](../../navigation/board_pattern/mcu/rp2040/README.md) / [example_0009](../board_pattern_mcu_rp2040/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit KB2040 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -115,21 +114,21 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Boot · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b4266&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0001](../functional_block_programming_boot/example/example_0001/README.md) | SW3 KMR2 (unmatched) · D3 NSR0320 (unmatched) · [R11 1K](https://oom.lt/electronic_resistor_0402_1000_ohm) |
+| [B2 · Boot · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b4266&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0001](../functional_block_programming_boot/example/example_0001/README.md) | [SW3 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) · [D3 NSR0320](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g) (candidate) · [R11 1K](https://oom.lt/electronic_resistor_0402_1000_ohm) |
 
 <a name="circuit-3"></a>
 ### USB · X6 · USB TYPE C
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · USB · X6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b4266&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0053](../functional_block_connector_usb/example/example_0053/README.md) | X6 USB TYPE C (unmatched) · [R2 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R1 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R3 27](https://oom.lt/electronic_resistor_0402_27_ohm) · [R4 27](https://oom.lt/electronic_resistor_0402_27_ohm) |
+| [B3 · USB · X6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b4266&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0053](../functional_block_connector_usb/example/example_0053/README.md) | [X6 USB TYPE C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) (candidate) · [R2 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R1 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R3 27](https://oom.lt/electronic_resistor_0402_27_ohm) · [R4 27](https://oom.lt/electronic_resistor_0402_27_ohm) |
 
 <a name="circuit-4"></a>
 ### Rail isolation · R8 · FUSE
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Rail isolation · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b4266&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [rail_isolation](../../navigation/functional_block/power_supply/rail_isolation/README.md) / [example_0001](../functional_block_power_supply_rail_isolation/example/example_0001/README.md) | R8 FUSE (unmatched) · D1 NSR0320 (unmatched) · SJ1 SOLDERJUMPER (unmatched) |
+| [B4 · Rail isolation · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b4266&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [rail_isolation](../../navigation/functional_block/power_supply/rail_isolation/README.md) / [example_0001](../functional_block_power_supply_rail_isolation/example/example_0001/README.md) | R8 FUSE (unmatched) · [D1 NSR0320](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g) (candidate) · SJ1 SOLDERJUMPER (unmatched) |
 
 <a name="circuit-5"></a>
 ### I²C · JST SH · CONN1 · 4 pads · 1 mm
@@ -220,7 +219,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B19 · Reset · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b4266&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0099](../functional_block_programming_reset/example/example_0099/README.md) | SW2 KMR2 (unmatched) |
+| [B19 · Reset · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b4266&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0099](../functional_block_programming_reset/example/example_0099/README.md) | [SW2 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-16"></a>
 ### Reset bias · R9 · 10K

@@ -81,7 +81,7 @@ The last fabrication report lists **64 DRC violations** (32 errors and 32 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bf542b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_brain_machine_kit_brain_machine_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [wearable](../../navigation/board_pattern/wearable/README.md) / [audio](../../navigation/board_pattern/wearable/audio/README.md) / [example_0001](../board_pattern_wearable_audio/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0055](../board_pattern_audio/example/example_0055/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Brain Machine modules">](oomp_normalized/presentation/module_square.svg)
 

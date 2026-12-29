@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "b036aa113224efda508ea84425f52495d8e026be15c4af2374baf1834d90676c",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "9d1e8671eb0bfae02008624e6b079bba3a19a355fd4f988a3b4e3e6fe0d9a292",
   "pcb_sha256": "c1d5c15b04075b331c9c96f488955d619b3806a300854f6f360f2b916aa74818",
   "references": {
     "#FRAME1": {
@@ -1098,6 +1098,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f",
+          "score": 0.1421,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_sod_123_ss14",
           "score": 0.1209,
           "reasons": [
@@ -1121,13 +1128,6 @@
         {
           "oomp_id": "electronic_diode_schottky_0402",
           "score": 0.108,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_zener_do_27_onsemi_1n5338brlg",
-          "score": 0.107,
           "reasons": [
             "same component family"
           ]
@@ -1270,6 +1270,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+          "score": 0.0953,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
           "score": 0.0942,
           "reasons": [
@@ -1291,15 +1298,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0603_30_ohm",
-          "score": 0.09,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0603_470_ohm",
-          "score": 0.0889,
+          "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+          "score": 0.0922,
           "reasons": [
             "same component family"
           ]
@@ -1345,17 +1345,40 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "EG1390",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "check pole mapping"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b",
+          "score": 0.9,
+          "reasons": [
+            "check pole mapping"
+          ]
+        }
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "569339354bf3",
+        "wiring": "f497e1c66bf8",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "check pole mapping",
+        "order_confirmed": false,
+        "reason": "check pole mapping"
+      }
     },
     "Q1": {
       "status": "unmatched",
@@ -1615,10 +1638,10 @@
       "candidates": []
     },
     "R13": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_2512_0_058_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_2512_0_058_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1627,51 +1650,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_2512_0_2_ohm",
-          "score": 0.6206,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_2512_0_015_ohm",
-          "score": 0.5874,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_0_1_ohm",
-          "score": 0.5783,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1210_0_1_ohm",
-          "score": 0.5783,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_1000_ohm_5_percent",
-          "score": 0.3101,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R14": {
       "status": "matched",
@@ -1708,55 +1689,110 @@
       "candidates": []
     },
     "SW1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "SPST_TACT-EVQQ2",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "EVQ-Q2 contact map consistent, minimum met geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "8a3e0e205083",
+        "wiring": "2070682db960",
+        "footprint": "minimum met",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 20.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "EVQ-Q2 contact map consistent, minimum met geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "SW2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "SPST_TACT-EVQQ2",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "EVQ-Q2 contact map consistent, minimum met geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "8a3e0e205083",
+        "wiring": "2070682db960",
+        "footprint": "minimum met",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 20.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "EVQ-Q2 contact map consistent, minimum met geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "SW3": {
       "status": "unmatched",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "SPST_TACT-EVQQ2",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "open contact"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
+          "score": 0.9,
+          "reasons": [
+            "open contact"
+          ]
+        }
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "8a3e0e205083",
+        "wiring": "c422a7aa5864",
+        "footprint": "minimum met",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 20.0
+        },
+        "contacts": "open contact",
+        "order_confirmed": false,
+        "reason": "open contact"
+      }
     },
     "T1": {
       "status": "unmatched",

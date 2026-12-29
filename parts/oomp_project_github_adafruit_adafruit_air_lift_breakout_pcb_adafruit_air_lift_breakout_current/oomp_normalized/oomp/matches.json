@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "655462da35a2bc43f1ae67d116459b9d9699a207c751ec6a9515142df8bf325c",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "bbd1a024c5e7eca58622341d9d639e0e4345a7f5e532d1bbeaf76d6a6c380bd5",
   "pcb_sha256": "2eca69956ad03767c8b0451fdcc49663af2eb5acf08ab4e29c8326e56b2523c9",
   "references": {
     "#GND1": {
@@ -667,21 +667,22 @@
       "candidates": []
     },
     "IC1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "74AHC1G125",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "JP1": {
       "status": "matched",

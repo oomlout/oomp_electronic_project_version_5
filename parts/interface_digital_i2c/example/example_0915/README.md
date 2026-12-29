@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Adafruit Gemma M0
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0915 · e47843
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/README.md) · [Board pattern](../../../board_pattern_wearable_samd/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/README.md) · [Board pattern](../../../board_pattern_mcu_samd/example/example_0026/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_gemma_m0_pcb_adafruit_gemma_m0_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 27.9859 × 27.4572 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

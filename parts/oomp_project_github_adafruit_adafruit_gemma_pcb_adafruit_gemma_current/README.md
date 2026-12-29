@@ -37,15 +37,15 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **15 of 22 eligible references (68.2%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 27 footprints. The last render placed 7 component models. Check model coverage for Q1, BOOT0, D3, CN1, IC2, PWR0, D2, X2, IC3. The match total includes 6 mounting holes. The component BOM excludes them.
+OOMP matched **10 of 16 eligible references (62.5%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 27 footprints. The last render placed 7 component models. Check model coverage for Q1, BOOT0, D3, CN1, IC2, PWR0, D2, X2, IC3.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
-| B0, B1, B2, GND0, UNK3V3, VBAT0 | 6 | [`mechanical_mounting_hole_1_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | BOOT0 | 1 | [`electronic_led_0805_red`](https://oom.lt/electronic_led_0805_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | C1, C8 | 2 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | PWR0 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | R1, R2 | 2 | [`electronic_resistor_0603_68_ohm`](https://oom.lt/electronic_resistor_0603_68_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0603_1500_ohm`](https://oom.lt/electronic_resistor_0603_1500_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -58,9 +58,8 @@ OOMP matched **15 of 22 eligible references (68.2%)**. Those matches cover 7 dis
 | CN1 | JST-PH | JST-PH-2-SMT-RA | Component family was inferred, but package size was not. |
 | D2 | SCHOTTKY | SOD-123FL | Component family was inferred, but package size was not. |
 | D3 | SCHOTTKY | SOD-123FL | Component family was inferred, but package size was not. |
-| IC2 | MIC5225-3.3v | SOT23-5L | No supported OOMP component family could be inferred. |
-| IC3 | ATTINY85 | SOIC8 | No supported OOMP component family could be inferred. |
-| Q1 | reset | BTN_KMR2_4.6X2.8 | Component family was inferred, but package size was not. |
+| IC3 | ATTINY85 | SOIC8 | Verify wide-body package and revision |
+| Q1 | reset | BTN_KMR2_4.6X2.8 | missing net corroboration |
 | X2 | MiniB | USB-MINI_MEDIUM | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -81,7 +80,7 @@ The last fabrication report lists **189 DRC violations** (75 errors and 114 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41dd64) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_gemma_pcb_adafruit_gemma_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [wearable](../../navigation/board_pattern/wearable/README.md) / [avr](../../navigation/board_pattern/wearable/avr/README.md) / [example_0002](../board_pattern_wearable_avr/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0016](../board_pattern_mcu_avr/example/example_0016/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Gemma modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -110,7 +109,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Sew tabs · B0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41dd64&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0005](../functional_block_connector_sew_tab/example/example_0005/README.md) | [B0 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [B1 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [B2 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [GND0 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [UNK3V3 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [VBAT0 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) |
+| [B3 · Sew tabs · B0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41dd64&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0005](../functional_block_connector_sew_tab/example/example_0005/README.md) | B0 SEWTAP-2.0IN (unmatched) · B1 SEWTAP-2.0IN (unmatched) · B2 SEWTAP-2.0IN (unmatched) · GND0 SEWTAP-2.0IN (unmatched) · UNK3V3 SEWTAP-2.0IN (unmatched) · VBAT0 SEWTAP-2.0IN (unmatched) |
 
 <a name="circuit-4"></a>
 ### Indicator · PWR0 · green
@@ -133,7 +132,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Microcontroller · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41dd64&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0002](../functional_block_controller_microcontroller_attiny85/example/example_0002/README.md) | IC3 ATTINY85 (unmatched) |
+| [B6 · Microcontroller · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41dd64&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0002](../functional_block_controller_microcontroller_attiny85/example/example_0002/README.md) | [IC3 ATTINY85](https://oom.lt/electronic_ic_microcontroller_avr_8_bit_soic_8_wide_microchip_attiny85_20su) (candidate) |
 
 <a name="circuit-7"></a>
 ### Linear regulator · IC2 · MIC5225-3.3v
@@ -142,7 +141,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Linear regulator · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41dd64&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0009](../functional_block_power_supply_linear_regulator_mic522533/example/example_0009/README.md)<br>↳ Input bypass · C1 10uF · Net-(IC2-EN) to GND<br>↳ Output bypass · C8 10uF · +3V3 to GND | IC2 MIC5225-3.3v (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B7 · Linear regulator · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41dd64&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0009](../functional_block_power_supply_linear_regulator_mic522533/example/example_0009/README.md)<br>↳ Input bypass · C1 10uF · Net-(IC2-EN) to GND<br>↳ Output bypass · C8 10uF · +3V3 to GND | [IC2 MIC5225-3.3v](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-8"></a>
 ### Power · JST PH · CN1 · 2 pads · 2 mm
@@ -158,7 +157,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Reset · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41dd64&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0027](../functional_block_programming_reset/example/example_0027/README.md) | Q1 reset (unmatched) |
+| [B9 · Reset · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=41dd64&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0027](../functional_block_programming_reset/example/example_0027/README.md) | [Q1 reset](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) (candidate) |
 
 <a name="circuit-10"></a>
 ### Test contacts · TP1 · TPB2,54

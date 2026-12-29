@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · Red Board
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0084 · 28b546
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_sparkfun_red_board_red_board_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_arduino/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_red_board_red_board_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_red_board_red_board_current/README.md) · [Board pattern](../../../board_pattern_mcu_avr/example/example_0009/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_red_board_red_board_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 68.58 × 53.34 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

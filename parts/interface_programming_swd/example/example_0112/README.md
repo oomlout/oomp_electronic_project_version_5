@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # SWD · Adafruit Circuit Playground Express
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [SWD](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [SWD](../../README.md)
 
 interface_programming_swd · example_0112 · c074e0
 
 A debug clock and bidirectional data line connect to the target.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_wearable/example/example_0006/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/README.md) · [Board pattern](../../../board_pattern_mcu_samd/example/example_0018/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 50.8205 × 50.5793 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

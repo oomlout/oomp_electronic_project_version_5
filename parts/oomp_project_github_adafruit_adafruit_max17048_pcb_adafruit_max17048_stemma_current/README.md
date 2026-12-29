@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 14 eligible references (78.6%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 24 footprints. The last render placed 9 component models. Check model coverage for X2, X3, X1. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **12 of 14 eligible references (85.7%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 24 footprints. The last render placed 9 component models. Check model coverage for X2, X3, X1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -51,6 +51,7 @@ OOMP matched **11 of 14 eligible references (78.6%)**. Those matches cover 8 dis
 | R2 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | placed |
 | U$19, U$21 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| X3 | 1 | [`electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10`](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -58,7 +59,6 @@ OOMP matched **11 of 14 eligible references (78.6%)**. Those matches cover 8 dis
 | --- | --- | --- | --- |
 | X1 | JST 2 PH | JSTPH2_BATT | No supported OOMP component family could be inferred. |
 | X2 | JST 2 PH | JSTPH2_BATT | No supported OOMP component family could be inferred. |
-| X3 | MAX17048/T | TDFN8_2X2MM | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -78,7 +78,7 @@ The last fabrication report lists **127 DRC violations** (37 errors and 90 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=06100a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [fuel_gauge](../../navigation/board_pattern/battery/fuel_gauge/README.md) / [example_0001](../board_pattern_battery_fuel_gauge/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [battery](../../navigation/board_pattern/power/battery/README.md) / [fuel_gauge](../../navigation/board_pattern/power/battery/fuel_gauge/README.md) / [example_0001](../board_pattern_power_battery_fuel_gauge/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit MAX17048 STEMMA modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -122,7 +122,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Fuel gauge · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=06100a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [max17048](../../navigation/functional_block/battery/fuel_gauge/max17048/README.md) / [example_0001](../functional_block_battery_fuel_gauge_max17048/example/example_0001/README.md) | X3 MAX17048/T (unmatched) |
+| [B4 · Fuel gauge · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=06100a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [max17048](../../navigation/functional_block/battery/fuel_gauge/max17048/README.md) / [example_0001](../functional_block_battery_fuel_gauge_max17048/example/example_0001/README.md) | [X3 MAX17048/T](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) |
 
 <a name="circuit-5"></a>
 ### Pulldown · R2 · 10K

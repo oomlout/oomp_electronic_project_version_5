@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **17 of 22 eligible references (77.3%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 59 other references. The PCB contains 58 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **19 of 22 eligible references (86.4%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 59 other references. The PCB contains 58 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -31,6 +31,7 @@ OOMP matched **17 of 22 eligible references (77.3%)**. Those matches cover 9 dis
 | JP1, JP3 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP4, JP5 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2 | 2 | [`electronic_resistor_0402_100000_ohm`](https://oom.lt/electronic_resistor_0402_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R3, R4 | 2 | [`electronic_resistor_0402_18700_ohm`](https://oom.lt/electronic_resistor_0402_18700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U$14, U$15, U$17, U$18 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -39,8 +40,6 @@ OOMP matched **17 of 22 eligible references (77.3%)**. Those matches cover 9 dis
 | --- | --- | --- | --- |
 | D1 | MBR120 | SOD-123FL | Component family was inferred, but package size was not. |
 | IC1 | MPM3610 | MPM3610 | No supported OOMP component family could be inferred. |
-| R3 | 18.7K | _0402NO | The exact normalized component is not present in the OOMP parts directory. |
-| R4 | 18.7K | _0402NO | The exact normalized component is not present in the OOMP parts directory. |
 | X1 | 2.1mm Jack | DCJACK_2MM_PTH | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -57,7 +56,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_dc_power_bff_pcb_adafruit_dc_power_bff_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck](../../navigation/board_pattern/power_converter/buck/README.md) / [example_0010](../board_pattern_power_converter_buck/example/example_0010/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [buck](../../navigation/board_pattern/power/converter/buck/README.md) / [example_0010](../board_pattern_power_converter_buck/example/example_0010/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit DC Power BFF modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -82,7 +81,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Feedback · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [example_0010](../functional_block_power_supply_feedback_divider/example/example_0010/README.md) | [R2 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · R3 18.7K (unmatched) |
+| [B2 · Feedback · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [example_0010](../functional_block_power_supply_feedback_divider/example/example_0010/README.md) | [R2 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · [R3 18.7K](https://oom.lt/electronic_resistor_0402_18700_ohm) |
 
 <a name="circuit-3"></a>
 ### Indicator · D2 · GREEN
@@ -91,7 +90,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Indicator · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0131](../functional_block_indicator_status_power/example/example_0131/README.md) | [D2 GREEN](https://oom.lt/electronic_led_0603_green) · R4 18.7K (unmatched) |
+| [B3 · Indicator · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5aa88&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0131](../functional_block_indicator_status_power/example/example_0131/README.md) | [D2 GREEN](https://oom.lt/electronic_led_0603_green) · [R4 18.7K](https://oom.lt/electronic_resistor_0402_18700_ohm) |
 
 <a name="circuit-4"></a>
 ### Enable pullup · R1 · 100K

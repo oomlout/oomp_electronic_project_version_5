@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Teensy 3 1 XBee Adapter
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0302 · 499383
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/README.md) · [Board pattern](../../../board_pattern_host_shield_teensy_xbee/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/README.md) · [Board pattern](../../../board_pattern_radio_xbee/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_teensy_3_1_xbee_adapter_teensy_3_1_xbee_adapter_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 33.02 × 86.36 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

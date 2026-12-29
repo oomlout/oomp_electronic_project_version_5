@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Oled
+# OLED
 
 [functional_block](../functional_block/README.md) / [display](../functional_block_display/README.md) / [oled](../functional_block_display_oled/README.md)
 

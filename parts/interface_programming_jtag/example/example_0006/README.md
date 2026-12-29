@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # JTAG · tsunami
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [JTAG](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [JTAG](../../README.md)
 
 interface_programming_jtag · example_0006 · 66fd32
 

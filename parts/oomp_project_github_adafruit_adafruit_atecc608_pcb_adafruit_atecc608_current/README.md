@@ -76,7 +76,7 @@ The last fabrication report lists **66 DRC violations** (9 errors and 57 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=446bc1) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_atecc608_pcb_adafruit_atecc608_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [security](../../navigation/board_pattern/security/README.md) / [i2c](../../navigation/board_pattern/security/i2c/README.md) / [example_0001](../board_pattern_security_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [security](../../navigation/board_pattern/security/README.md) / [authentication](../../navigation/board_pattern/security/authentication/README.md) / [example_0001](../board_pattern_security_authentication/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit ATECC608 modules">](oomp_normalized/presentation/module_square.svg)
 

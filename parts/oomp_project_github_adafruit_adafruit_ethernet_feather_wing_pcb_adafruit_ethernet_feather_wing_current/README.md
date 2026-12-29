@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **33 of 41 eligible references (80.5%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 56 other references. The PCB contains 51 footprints. Assembly placement coverage is unavailable.
+OOMP matched **36 of 41 eligible references (87.8%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 56 other references. The PCB contains 51 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -28,6 +28,7 @@ OOMP matched **33 of 41 eligible references (80.5%)**. Those matches cover 14 di
 | C5, C6 | 2 | [`electronic_capacitor_0603_10_nano_farad`](https://oom.lt/electronic_capacitor_0603_10_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C7, C8, C9, C10, C13, C15 | 6 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C11, C12, C14 | 3 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| IC1 | 1 | [`electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125`](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_13_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_13_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_9_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -37,6 +38,8 @@ OOMP matched **33 of 41 eligible references (80.5%)**. Those matches cover 14 di
 | R4, R9, R10, R11 | 4 | [`electronic_resistor_0603_49_9_ohm`](https://oom.lt/electronic_resistor_0603_49_9_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R12 | 1 | [`electronic_resistor_0603_10_ohm`](https://oom.lt/electronic_resistor_0603_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R13, R14 | 2 | [`electronic_resistor_0603_470_ohm`](https://oom.lt/electronic_resistor_0603_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | awaiting render |
+| U$1 | 1 | [`electronic_ic_interface_ethernet_controller_lqfp_48_wiznet_w5500`](https://oom.lt/electronic_ic_interface_ethernet_controller_lqfp_48_wiznet_w5500) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 
 ### Unmatched parts
 
@@ -44,10 +47,7 @@ OOMP matched **33 of 41 eligible references (80.5%)**. Those matches cover 14 di
 | --- | --- | --- | --- |
 | FB1 | ferrite | 0805-NO | The component value could not be normalized into an OOMP ID. |
 | FB2 | ferrite | 0805-NO | The component value could not be normalized into an OOMP ID. |
-| IC1 | 74AHC1G125 | SOT23-5L | No supported OOMP component family could be inferred. |
 | MS1 | FEATHERWING_NODIM | FEATHERWING_NODIM | No supported OOMP component family could be inferred. |
-| SW1 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
-| U$1 | W5500 | LQFP48 | No supported OOMP component family could be inferred. |
 | X1 | RB1-125BAG1A | RJ45_PULSEJACK | No supported OOMP component family could be inferred. |
 | Y1 | 25MHz | CRYSTAL_3.2X2.5 | Component family was inferred, but package size was not. |
 
@@ -65,7 +65,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=866b8d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ethernet_feather_wing_pcb_adafruit_ethernet_feather_wing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface_shield](../../navigation/board_pattern/interface_shield/README.md) / [ethernet](../../navigation/board_pattern/interface_shield/ethernet/README.md) / [example_0001](../board_pattern_interface_shield_ethernet/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [ethernet](../../navigation/board_pattern/interface/ethernet/README.md) / [example_0003](../board_pattern_interface_ethernet/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Ethernet Feather Wing modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -90,7 +90,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 | Circuit and taxonomy | Components |
 |---|---|
 | [B2 · Ethernet · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=866b8d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [ethernet](../../navigation/functional_block/communication/ethernet/README.md) / [example_0001](../functional_block_communication_ethernet/example/example_0001/README.md) | X1 RB1-125BAG1A (unmatched) · [R4 49.9](https://oom.lt/electronic_resistor_0603_49_9_ohm) · [R9 49.9](https://oom.lt/electronic_resistor_0603_49_9_ohm) · [R10 49.9](https://oom.lt/electronic_resistor_0603_49_9_ohm) · [R11 49.9](https://oom.lt/electronic_resistor_0603_49_9_ohm) · [R12 10](https://oom.lt/electronic_resistor_0603_10_ohm) · [C3 6.8nF](https://oom.lt/electronic_capacitor_0603_6_8_nano_farad) · [C4 6.8nF](https://oom.lt/electronic_capacitor_0603_6_8_nano_farad) · [C5 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C6 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
-| [B13 · Ethernet · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=866b8d&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [ethernet](../../navigation/functional_block/communication/ethernet/README.md) / [example_0002](../functional_block_communication_ethernet/example/example_0002/README.md) | U$1 W5500 (unmatched) |
+| [B13 · Ethernet · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=866b8d&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [ethernet](../../navigation/functional_block/communication/ethernet/README.md) / [example_0002](../functional_block_communication_ethernet/example/example_0002/README.md) | [U$1 W5500](https://oom.lt/electronic_ic_interface_ethernet_controller_lqfp_48_wiznet_w5500) |
 
 <a name="circuit-3"></a>
 ### Capacitor · 0.1uF · 10uF
@@ -165,14 +165,14 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B22 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=866b8d&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0225](../functional_block_input_switch/example/example_0225/README.md) | SW1 KMR2 (unmatched) |
+| [B22 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=866b8d&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0225](../functional_block_input_switch/example/example_0225/README.md) | [SW1 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-12"></a>
 ### Buffer · IC1 · 74AHC1G125
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B23 · Buffer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=866b8d&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0013](../functional_block_logic_buffer/example/example_0013/README.md) | IC1 74AHC1G125 (unmatched) |
+| [B23 · Buffer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=866b8d&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0013](../functional_block_logic_buffer/example/example_0013/README.md) | [IC1 74AHC1G125](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125) |
 
 <a name="circuit-13"></a>
 ### AVDD rail bypass · 4 × 0.1uF · 10uF

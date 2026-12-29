@@ -75,7 +75,7 @@ The last fabrication report lists **60 DRC violations** (9 errors and 51 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bec5fd) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_iso1540_pcb_adafruit_iso1540_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [isolation](../../navigation/board_pattern/interface/isolation/README.md) / [i2c](../../navigation/board_pattern/interface/isolation/i2c/README.md) / [example_0001](../board_pattern_interface_isolation_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [isolation](../../navigation/board_pattern/interface/isolation/README.md) / [example_0001](../board_pattern_interface_isolation/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit ISO1540 modules">](oomp_normalized/presentation/module_square.svg)
 

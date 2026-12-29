@@ -1,5 +1,5 @@
 {
-  "count": 2,
+  "count": 3,
   "components": [
     {
       "reference": "IC1",
@@ -16,17 +16,25 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_24_microchip_atsamd09d14a_mut",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "ATSAMD09D14A-MU",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_24_microchip_atsamd09d14a_mut",
+            "score": 0.9,
+            "reasons": [
+              "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
+            ]
+          }
+        ]
       },
       "generated_directory": "components/IC1"
     },
@@ -64,8 +72,22 @@
             ]
           },
           {
+            "oomp_id": "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6",
+            "score": 0.2095,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc",
             "score": 0.1969,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15",
+            "score": 0.1353,
             "reasons": [
               "same component family"
             ]
@@ -76,24 +98,39 @@
             "reasons": [
               "same component family"
             ]
-          },
-          {
-            "oomp_id": "electronic_led_1206_red",
-            "score": 0.1328,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_led_0201_blue_clear",
-            "score": 0.1319,
-            "reasons": [
-              "same component family"
-            ]
           }
         ]
       },
       "generated_directory": "components/LED1"
+    },
+    {
+      "reference": "SW1",
+      "fields": {
+        "reference": "SW1",
+        "value": "ENCODER_PLUS_SWITCH_PEC11_BOURNS",
+        "footprint": "PEC11+SWITCH",
+        "library_id": "working-eagle-import:ENCODER_PLUS_SWITCH_PEC11_BOURNS",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "ENCODER_PLUS_SWITCH_PEC11_BOURNS",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/SW1"
     }
   ]
 }

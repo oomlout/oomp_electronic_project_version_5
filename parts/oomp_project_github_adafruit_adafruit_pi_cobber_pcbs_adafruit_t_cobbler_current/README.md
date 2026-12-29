@@ -70,7 +70,7 @@ The last fabrication report lists **22 DRC violations** (4 errors and 18 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c389e3) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pi_cobber_pcbs_adafruit_t_cobbler_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [i2c](../../navigation/board_pattern/passive_adapter/i2c/README.md) / [example_0010](../board_pattern_passive_adapter_i2c/example/example_0010/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [i2c](../../navigation/board_pattern/adapter/i2c/README.md) / [example_0011](../board_pattern_adapter_i2c/example/example_0011/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit T Cobbler modules">](oomp_normalized/presentation/module_square.svg)
 

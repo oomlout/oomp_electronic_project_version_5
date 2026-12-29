@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 12 eligible references (41.7%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 19 footprints. The last render placed 5 component models. Check model coverage for LED2, Q2, CN1, LED1, LED3, IC3, LED4.
+OOMP matched **6 of 12 eligible references (50.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 19 footprints. The last render placed 5 component models. Check model coverage for LED2, Q2, CN1, LED1, LED3, IC3, LED4.
 
 ### Matched parts
 
@@ -45,6 +45,7 @@ OOMP matched **5 of 12 eligible references (41.7%)**. Those matches cover 3 dist
 | --- | ---: | --- | --- | --- |
 | C3, C8 | 2 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C4, C5 | 2 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| Q2 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | unmatched |
 | U1 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
@@ -52,12 +53,11 @@ OOMP matched **5 of 12 eligible references (41.7%)**. Those matches cover 3 dist
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | CN1 | USB_TYPEAPCB | USBA_PCB | Component family was inferred, but package size was not. |
-| IC3 | ATSAMD21E | QFN32_5MM | No supported OOMP component family could be inferred. |
+| IC3 | ATSAMD21E | QFN32_5MM | Flash size and revision unspecified |
 | LED1 | WS2812B3535 | LED3535 | Component family was inferred, but package size was not. |
 | LED2 | WS2812B3535 | LED3535 | Component family was inferred, but package size was not. |
 | LED3 | WS2812B3535 | LED3535 | Component family was inferred, but package size was not. |
 | LED4 | WS2812B3535 | LED3535 | Component family was inferred, but package size was not. |
-| Q2 | reset | BTN_KMR2_4.6X2.8 | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -77,7 +77,7 @@ The last fabrication report lists **76 DRC violations** (29 errors and 47 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b20c55) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_neo_trinkey_pcb_adafruit_neo_trinkey_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [usb](../../navigation/board_pattern/lighting/usb/README.md) / [example_0002](../board_pattern_lighting_usb/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0026](../board_pattern_lighting/example/example_0026/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Neo Trinkey modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -102,7 +102,7 @@ The LED receives colour and brightness data through its control input.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Microcontroller · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b20c55&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21e](../../navigation/functional_block/controller/microcontroller/atsamd21e/README.md) / [example_0010](../functional_block_controller_microcontroller_atsamd21e/example/example_0010/README.md)<br>↳ Local bypass · C4 1uF · 3.3V to GND | IC3 ATSAMD21E (unmatched) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B2 · Microcontroller · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b20c55&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21e](../../navigation/functional_block/controller/microcontroller/atsamd21e/README.md) / [example_0010](../functional_block_controller_microcontroller_atsamd21e/example/example_0010/README.md)<br>↳ Local bypass · C4 1uF · 3.3V to GND | [IC3 ATSAMD21E](https://oom.lt/electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_32_microchip_atsamd21e18a_mu) (candidate) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-3"></a>
 ### Linear regulator · U1 · AP2112K-3.3
@@ -125,7 +125,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b20c55&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0054](../functional_block_programming_reset/example/example_0054/README.md) | Q2 reset (unmatched) |
+| [B5 · Reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b20c55&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0054](../functional_block_programming_reset/example/example_0054/README.md) | [Q2 reset](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-6"></a>
 ### Test contacts · 2 × TPTP16R · TPTP15R

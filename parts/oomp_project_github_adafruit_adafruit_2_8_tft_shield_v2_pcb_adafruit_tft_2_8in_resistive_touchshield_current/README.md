@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **30 of 37 eligible references (81.1%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 92 other references. The PCB contains 76 footprints. The last render placed 29 component models. Check model coverage for X1, U3, IC2, SW2, IC1, D1, ARD0, TFT1.
+OOMP matched **32 of 37 eligible references (86.5%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 92 other references. The PCB contains 76 footprints. The last render placed 29 component models. Check model coverage for X1, U3, IC2, SW2, IC1, D1, ARD0, TFT1.
 
 ### Matched parts
 
@@ -47,10 +47,12 @@ OOMP matched **30 of 37 eligible references (81.1%)**. Those matches cover 8 dis
 | C2, C3, C9 | 3 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | CONN1 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D1 | 1 | [`electronic_diode_switching_sod_323_onsemi_1n4148ws`](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| IC2 | 1 | [`electronic_ic_controller_resistive_touch_screen_tssop_16_texas_instruments_tsc2007ipwr`](https://oom.lt/electronic_ic_controller_resistive_touch_screen_tssop_16_texas_instruments_tsc2007ipwr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | Q1, Q2, Q3 | 3 | [`electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138`](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2, R3, R4 | 4 | [`electronic_resistor_0603_68_ohm`](https://oom.lt/electronic_resistor_0603_68_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R6, R7, R8, R9, R10, R11, R12, R13, R14 | 10 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U1, U2 | 2 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_diodes_ap2127k_3_3trg1) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U3 | 1 | [`electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653`](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -58,10 +60,8 @@ OOMP matched **30 of 37 eligible references (81.1%)**. Those matches cover 8 dis
 | --- | --- | --- | --- |
 | ARD0 | ARDUINO_R3_ICSPSMT | ARDUINOR3_ICSP_SMT | No supported OOMP component family could be inferred. |
 | IC1 | RESET_SUPERVISORAPX80X_SA | SOT23-WIDE | No supported OOMP component family could be inferred. |
-| IC2 | TSC2007PW | TSSOP16 | No supported OOMP component family could be inferred. |
 | SW2 | RA TACT | SPST_TACTILE_RA | No supported OOMP component family could be inferred. |
 | TFT1 | DISP_LCD_240X320_50PIN_2.8IN | TFT_2.83IN_240X320_50PIN | No supported OOMP component family could be inferred. |
-| U3 | 74HC4050 | SOIC16 | No supported OOMP component family could be inferred. |
 | X1 | MicroSD | MICROSD | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -82,7 +82,7 @@ The last fabrication report lists **393 DRC violations** (150 errors and 243 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5e9daf) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_2_8_tft_shield_v2_pcb_adafruit_tft_2_8in_resistive_touchshield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [spi](../../navigation/board_pattern/display/spi/README.md) / [example_0003](../board_pattern_display_spi/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [tft](../../navigation/board_pattern/display/tft/README.md) / [example_0022](../board_pattern_display_tft/example/example_0022/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit TFT 2.8in Resistive Touchshield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -232,14 +232,14 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B34 · Touch · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5e9daf&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [tsc2007](../../navigation/functional_block/input/touch/tsc2007/README.md) / [example_0001](../functional_block_input_touch_tsc2007/example/example_0001/README.md) | IC2 TSC2007PW (unmatched) |
+| [B34 · Touch · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5e9daf&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [tsc2007](../../navigation/functional_block/input/touch/tsc2007/README.md) / [example_0001](../functional_block_input_touch_tsc2007/example/example_0001/README.md) | [IC2 TSC2007PW](https://oom.lt/electronic_ic_controller_resistive_touch_screen_tssop_16_texas_instruments_tsc2007ipwr) |
 
 <a name="circuit-17"></a>
 ### 74hc4050 · U3 · 74HC4050
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B35 · 74hc4050 · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5e9daf&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0016](../functional_block_level_translation_integrated_74hc4050/example/example_0016/README.md)<br>↳ Local bypass · C2 0.1uF · 3.3V to GND (inferred, 2.27 mm) | U3 74HC4050 (unmatched) |
+| [B35 · 74hc4050 · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5e9daf&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0016](../functional_block_level_translation_integrated_74hc4050/example/example_0016/README.md)<br>↳ Local bypass · C2 0.1uF · 3.3V to GND (inferred, 2.27 mm) | [U3 74HC4050](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) |
 | [B37 · Local bypass for U3 (inferred) · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5e9daf&block=B37)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0624](../functional_block_power_supply_bypass/example/example_0624/README.md) | [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-18"></a>

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **51 of 70 eligible references (72.9%)**. Those matches cover 19 distinct catalogue entries. The matcher excluded 99 other references. The PCB contains 83 footprints. The last render placed 49 component models. Check model coverage for X5, Y1, SW1, U6, SW3, ICSP0, LED2, SW2, X3, TR1, SWD0, PC1, U1, IC2, SW4, JP1, DEBUG0, X1, PC2, T2, D1.
+OOMP matched **53 of 70 eligible references (75.7%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 99 other references. The PCB contains 83 footprints. The last render placed 49 component models. Check model coverage for X5, Y1, SW1, U6, SW3, ICSP0, LED2, SW2, X3, TR1, SWD0, PC1, U1, IC2, SW4, JP1, DEBUG0, X1, PC2, T2, D1.
 
 ### Matched parts
 
@@ -61,7 +61,9 @@ OOMP matched **51 of 70 eligible references (72.9%)**. Those matches cover 19 di
 | R3, R7, R10, R13, R17, R21 | 6 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R23, R26 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R24, R25 | 2 | [`electronic_resistor_0603_22_ohm`](https://oom.lt/electronic_resistor_0603_22_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1 | 1 | [`electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101`](https://oom.lt/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| X3 | 1 | [`electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12`](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 
 ### Unmatched parts
 
@@ -73,7 +75,6 @@ OOMP matched **51 of 70 eligible references (72.9%)**. Those matches cover 19 di
 | LED2 | WS2812B_3535FULL | LED3535_FULLPADS | Component family was inferred, but package size was not. |
 | PC1 | 47uF/25V | PANASONIC_D | No supported OOMP component family could be inferred. |
 | PC2 | 47uF/25V | PANASONIC_D | No supported OOMP component family could be inferred. |
-| SW1 | SPDT_RA | SPDT_SMT_SSSS811101 | No supported OOMP component family could be inferred. |
 | SW2 | SW_RA | SPST_TACTILE_RA | No supported OOMP component family could be inferred. |
 | SW3 | SW_RA | SPST_TACTILE_RA | No supported OOMP component family could be inferred. |
 | SW4 | DPDT | EG1390 | No supported OOMP component family could be inferred. |
@@ -83,7 +84,6 @@ OOMP matched **51 of 70 eligible references (72.9%)**. Those matches cover 19 di
 | U1 | NCP1117ST50T3G | SOT223-R | No supported OOMP component family could be inferred. |
 | U6 | W25Q128 | SOIC8_208MIL | No supported OOMP component family could be inferred. |
 | X1 | MICROSD | MICROSD | No supported OOMP component family could be inferred. |
-| X3 | USB Type C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
 | X5 | 2.1mm | DCJACK_2MM_PTH | No supported OOMP component family could be inferred. |
 | Y1 | 12MHz_12pF | CRYSTAL_2.5X2 | Component family was inferred, but package size was not. |
 
@@ -105,7 +105,7 @@ The last fabrication report lists **421 DRC violations** (220 errors and 201 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89d7b0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_metro_rp2040_pcb_adafruit_metro_rp2040_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [arduino](../../navigation/board_pattern/mcu_breakout/arduino/README.md) / [example_0012](../board_pattern_mcu_breakout_arduino/example/example_0012/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [rp2040](../../navigation/board_pattern/mcu/rp2040/README.md) / [example_0014](../board_pattern_mcu_rp2040/example/example_0014/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Metro RP2040 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -269,7 +269,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B30 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89d7b0&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0096](../functional_block_connector_usb/example/example_0096/README.md) | X3 USB Type C (unmatched) |
+| [B30 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89d7b0&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0096](../functional_block_connector_usb/example/example_0096/README.md) | [X3 USB Type C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) |
 
 <a name="circuit-20"></a>
 ### Status · LED2 · WS2812B_3535FULL
@@ -286,7 +286,7 @@ The indicator makes the state of a supply or signal visible.
 | Circuit and taxonomy | Components |
 |---|---|
 | [B32 · Switch · SW4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89d7b0&block=B32)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0228](../functional_block_input_switch/example/example_0228/README.md) | SW4 DPDT (unmatched) |
-| [B33 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89d7b0&block=B33)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0129](../functional_block_input_switch/example/example_0129/README.md) | SW1 SPDT_RA (unmatched) |
+| [B33 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89d7b0&block=B33)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0129](../functional_block_input_switch/example/example_0129/README.md) | [SW1 SPDT_RA](https://oom.lt/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101) |
 | [B34 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89d7b0&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0229](../functional_block_input_switch/example/example_0229/README.md) | SW2 SW_RA (unmatched) |
 | [B35 · Switch · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89d7b0&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0230](../functional_block_input_switch/example/example_0230/README.md) | SW3 SW_RA (unmatched) |
 

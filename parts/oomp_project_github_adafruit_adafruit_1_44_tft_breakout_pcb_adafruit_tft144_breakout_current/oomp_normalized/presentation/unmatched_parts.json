@@ -1,5 +1,5 @@
 {
-  "count": 5,
+  "count": 4,
   "components": [
     {
       "reference": "IC1",
@@ -29,35 +29,6 @@
         "candidates": []
       },
       "generated_directory": "components/IC1"
-    },
-    {
-      "reference": "IC2",
-      "fields": {
-        "reference": "IC2",
-        "value": "mic5225-3.3",
-        "footprint": "SOT23-5L",
-        "library_id": "working-eagle-import:LP298XS",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "mic5225-3.3",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/IC2"
     },
     {
       "reference": "Q2",
@@ -159,6 +130,14 @@
             ]
           },
           {
+            "oomp_id": "electronic_resistor_0805_2_ohm",
+            "score": 0.2037,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
             "oomp_id": "electronic_resistor_0805_8_2_ohm",
             "score": 0.1889,
             "reasons": [
@@ -175,13 +154,6 @@
           },
           {
             "oomp_id": "electronic_resistor_0402_8_2_ohm",
-            "score": 0.1512,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_2512_0_2_ohm",
             "score": 0.1512,
             "reasons": [
               "same component family"

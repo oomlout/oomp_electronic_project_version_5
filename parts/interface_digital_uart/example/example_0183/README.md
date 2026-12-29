@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · Battery Block
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0183 · 544594
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_sparkfun_edison_battery_block_battery_block_current/README.md) · [Board pattern](../../../board_pattern_battery_charger/example/example_0009/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_edison_battery_block_battery_block_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_edison_battery_block_battery_block_current/README.md) · [Board pattern](../../../board_pattern_power_battery_charger/example/example_0010/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_edison_battery_block_battery_block_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 30.48 × 44.45 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

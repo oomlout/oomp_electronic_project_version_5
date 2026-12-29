@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²S · wavtrigger
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Audio](../../../interface_audio/README.md) / [I²S](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Audio](../../../interface_audio/README.md) / [I²S](../../README.md)
 
 interface_audio_i2s · example_0015 · 68b822
 
 Bit clock and word select frame digital audio. Check the data pin and clock source.
 
-[Board overview](../../../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/README.md) · [Board pattern](../../../board_pattern_audio_playback/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/README.md) · [Board pattern](../../../board_pattern_audio_player/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_wav_trigger_wavtrigger_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 63.5 × 58.42 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

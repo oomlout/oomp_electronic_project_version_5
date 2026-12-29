@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **14 of 17 eligible references (82.4%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 15 other references. The PCB contains 20 footprints. The last render placed 10 component models. Check model coverage for LCD1, U1, U2. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **15 of 17 eligible references (88.2%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 15 other references. The PCB contains 20 footprints. The last render placed 10 component models. Check model coverage for LCD1, U1, U2. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -48,6 +48,7 @@ OOMP matched **14 of 17 eligible references (82.4%)**. Those matches cover 6 dis
 | C8 | 1 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1 | 1 | [`electronic_resistor_0805_390000_ohm`](https://oom.lt/electronic_resistor_0805_390000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | [`electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653`](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U$2, U$3, U$4, U$5 | 4 | [`mechanical_mounting_hole_2_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -55,7 +56,6 @@ OOMP matched **14 of 17 eligible references (82.4%)**. Those matches cover 6 dis
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | LCD1 | UG-2832HSWEG04 | UG-2832HSWEG04_WRAPAROUND | Component family was inferred, but package size was not. |
-| U1 | 74HC4050D | SOIC16 | No supported OOMP component family could be inferred. |
 | U2 | VREG_SOT23-5 | SOT23-5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -76,7 +76,7 @@ The last fabrication report lists **53 DRC violations** (6 errors and 47 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75c0c5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_128x32_spi_oled_breakout_board_pcb_adafruit_oled_128x32_mono_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [spi](../../navigation/board_pattern/display_breakout/spi/README.md) / [example_0023](../board_pattern_display_breakout_spi/example/example_0023/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [oled](../../navigation/board_pattern/display/oled/README.md) / [example_0013](../board_pattern_display_oled/example/example_0013/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit OLED 128x32 Mono modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -114,7 +114,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · 74hc4050 · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75c0c5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0018](../functional_block_level_translation_integrated_74hc4050/example/example_0018/README.md) | U1 74HC4050D (unmatched) |
+| [B4 · 74hc4050 · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=75c0c5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0018](../functional_block_level_translation_integrated_74hc4050/example/example_0018/README.md) | [U1 74HC4050D](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) |
 
 <a name="circuit-5"></a>
 ### 3.3V rail bypass · 0.1uF · 1.0uF

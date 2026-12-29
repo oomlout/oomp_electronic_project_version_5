@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **21 of 32 eligible references (65.6%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 38 other references. The PCB contains 38 footprints. Assembly placement coverage is unavailable.
+OOMP matched **24 of 32 eligible references (75.0%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 38 other references. The PCB contains 38 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -34,21 +34,21 @@ OOMP matched **21 of 32 eligible references (65.6%)**. Those matches cover 14 di
 | C11 | 1 | [`electronic_capacitor_0805_33_nano_farad`](https://oom.lt/electronic_capacitor_0805_33_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C15 | 1 | [`electronic_capacitor_0402_1_5_pico_farad`](https://oom.lt/electronic_capacitor_0402_1_5_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_10_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| L1 | 1 | [`electronic_inductor_0402_8_2_nano_henry`](https://oom.lt/electronic_inductor_0402_8_2_nano_henry) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| L3 | 1 | [`electronic_inductor_0402_3_9_nano_henry`](https://oom.lt/electronic_inductor_0402_3_9_nano_henry) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | L4 | 1 | [`electronic_inductor_0603_10_micro_henry`](https://oom.lt/electronic_inductor_0603_10_micro_henry) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1 | 1 | [`electronic_resistor_0805_22000_ohm`](https://oom.lt/electronic_resistor_0805_22000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | FB1 | MMZ1608B121C | 0805 | The component value could not be normalized into an OOMP ID. |
-| L1 | 8.2nH | _0402 | The exact normalized component is not present in the OOMP parts directory. |
 | L2 | 5.6nH | _0402 | The exact normalized component is not present in the OOMP parts directory. |
-| L3 | 3.9nH | _0402 | The exact normalized component is not present in the OOMP parts directory. |
 | L5 | 15nH | _0603 | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | nRF8001 | QFN32_5MM | No supported OOMP component family could be inferred. |
-| U2 | MIC5225-3.3v | SOT23-5 | No supported OOMP component family could be inferred. |
 | U3 | 74HC4050D | TSSOP16 | No supported OOMP component family could be inferred. |
 | U$28 | ANTENNA_PCBNRF8001_1.6MM | ANT_PCB_2.4GHZ_NRF8001_1.6MM_1OZ | No supported OOMP component family could be inferred. |
 | Y1 | 16MHz | CRYSTAL_3.2X2.5 | Component family was inferred, but package size was not. |
@@ -68,7 +68,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d1e1d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_bluefruit_le_n_rf8001_pcb_adafruit_bluefruit_le_n_rf8001_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [spi](../../navigation/board_pattern/radio/spi/README.md) / [example_0001](../board_pattern_radio_spi/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [bluetooth](../../navigation/board_pattern/radio/bluetooth/README.md) / [example_0004](../board_pattern_radio_bluetooth/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Bluefruit LE n RF8001 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -94,7 +94,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Radio · L1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d1e1d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [matching](../../navigation/functional_block/communication/radio/matching/README.md) / [example_0001](../functional_block_communication_radio_matching/example/example_0001/README.md) | L1 8.2nH (unmatched) · L2 5.6nH (unmatched) · L3 3.9nH (unmatched) · [C5 1.8pF](https://oom.lt/electronic_capacitor_0402_1_8_pico_farad) · [C6 1.2pF](https://oom.lt/electronic_capacitor_0402_1_2_pico_farad) · [C15 1.5pF](https://oom.lt/electronic_capacitor_0402_1_5_pico_farad) |
+| [B3 · Radio · L1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d1e1d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [matching](../../navigation/functional_block/communication/radio/matching/README.md) / [example_0001](../functional_block_communication_radio_matching/example/example_0001/README.md) | [L1 8.2nH](https://oom.lt/electronic_inductor_0402_8_2_nano_henry) · L2 5.6nH (unmatched) · [L3 3.9nH](https://oom.lt/electronic_inductor_0402_3_9_nano_henry) · [C5 1.8pF](https://oom.lt/electronic_capacitor_0402_1_8_pico_farad) · [C6 1.2pF](https://oom.lt/electronic_capacitor_0402_1_2_pico_farad) · [C15 1.5pF](https://oom.lt/electronic_capacitor_0402_1_5_pico_farad) |
 
 <a name="circuit-3"></a>
 ### Linear regulator · U2 · MIC5225-3.3v
@@ -103,7 +103,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d1e1d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/mic5225/README.md) / [example_0006](../functional_block_power_supply_linear_regulator_mic5225/example/example_0006/README.md)<br>↳ Input bypass · C16 10µF · VIN to GND | U2 MIC5225-3.3v (unmatched) · [C16 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B4 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d1e1d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/mic5225/README.md) / [example_0006](../functional_block_power_supply_linear_regulator_mic5225/example/example_0006/README.md)<br>↳ Input bypass · C16 10µF · VIN to GND | [U2 MIC5225-3.3v](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) · [C16 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-4"></a>
 ### Capacitor · 0.1uF · 2.2nF + 1 more

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # USB data · Breakout Board for USB micro B
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [USB data](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [USB data](../../README.md)
 
 interface_digital_usb · example_0263 · b4374c
 
 Look for a differential data pair. A USB-shaped power input alone does not establish a data connection.
 
-[Board overview](../../../oomp_project_github_sparkfun_usb_micro_b_breakout_board_breakout_board_for_usb_micro_b_current/README.md) · [Board pattern](../../../board_pattern_passive_adapter_usb/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_usb_micro_b_breakout_board_breakout_board_for_usb_micro_b_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_usb_micro_b_breakout_board_breakout_board_for_usb_micro_b_current/README.md) · [Board pattern](../../../board_pattern_adapter_usb/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_usb_micro_b_breakout_board_breakout_board_for_usb_micro_b_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 20.32 × 11.43 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

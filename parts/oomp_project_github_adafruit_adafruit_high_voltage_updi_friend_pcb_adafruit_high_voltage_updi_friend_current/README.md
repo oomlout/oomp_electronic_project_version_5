@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 30 eligible references (80.0%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 46 footprints. The last render placed 21 component models. Check model coverage for U3, SW1, X3, L1, X2, X1, D3. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **25 of 30 eligible references (83.3%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 46 footprints. The last render placed 21 component models. Check model coverage for U3, SW1, X3, L1, X2, X1, D3. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -59,6 +59,7 @@ OOMP matched **24 of 30 eligible references (80.0%)**. Those matches cover 16 di
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$18, U$19 | 2 | [`mechanical_mounting_hole_2_2_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_2_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | X1 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_3_pin_jst_sm03b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_3_pin_jst_sm03b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| X2 | 1 | [`electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12`](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 
 ### Unmatched parts
 
@@ -68,7 +69,6 @@ OOMP matched **24 of 30 eligible references (80.0%)**. Those matches cover 16 di
 | L1 | MPL2520S100MWT | INDUCTOR_1007 | No supported OOMP component family could be inferred. |
 | SW1 | MSS12C02LS | SPDT_SMT_SSSS811101 | No supported OOMP component family could be inferred. |
 | U3 | MT3608 | SOT23-6 | No supported OOMP component family could be inferred. |
-| X2 | USB TYPE C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
 | X3 | COS4561 | SOT23-6 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -89,7 +89,7 @@ The last fabrication report lists **103 DRC violations** (23 errors and 80 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b4da2b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programmer](../../navigation/board_pattern/programmer/README.md) / [updi](../../navigation/board_pattern/programmer/updi/README.md) / [example_0002](../board_pattern_programmer_updi/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programming](../../navigation/board_pattern/programming/README.md) / [updi](../../navigation/board_pattern/programming/updi/README.md) / [example_0002](../board_pattern_programming_updi/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit High Voltage UPDI Friend modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -184,7 +184,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · USB · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b4da2b&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0049](../functional_block_connector_usb/example/example_0049/README.md) | X2 USB TYPE C (unmatched) |
+| [B12 · USB · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b4da2b&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0049](../functional_block_connector_usb/example/example_0049/README.md) | [X2 USB TYPE C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) |
 
 <a name="circuit-12"></a>
 ### VDDIO rail bypass · C6 · 0.1uF

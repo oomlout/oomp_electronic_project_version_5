@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # In-system programming · Simon Tilts
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [In-system programming](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [In-system programming](../../README.md)
 
 interface_programming_isp · example_0006 · 39bdac
 

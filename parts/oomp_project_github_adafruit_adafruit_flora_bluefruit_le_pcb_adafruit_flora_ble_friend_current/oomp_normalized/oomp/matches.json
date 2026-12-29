@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "50fd60ff847f6b1484a4e2133fbcb24a651f5f520be37ba2b688fb9e6f56ad17",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "10b338abc075314a2f690e95485efe28a1dc85ecafcf4e49440d2cb2a44348a3",
   "pcb_sha256": "4a4cd12033a6284c387d3507b1f4f0c61ee645ab24fd78ba95b4e34640061f6f",
   "references": {
     "#U$1": {
@@ -395,57 +395,37 @@
       "candidates": []
     },
     "DFU0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
       "inferred": {
-        "kind": "diode",
+        "kind": "switch",
         "package_size": null,
         "value": "KMR2",
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "KMR2 contact map consistent, nominal geometry. Representative family only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_bridge_rectifier_kbpc_8_mdd_microdiode_semiconductor_kbpc1010",
-          "score": 0.0906,
-          "reasons": [
-            "same component family"
-          ]
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "922ecb4146a2",
+        "wiring": "9c95c710e279",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
         },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.0845,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_bridge_rectifier_dip_4_mdd_microdiode_semiconductor_w06",
-          "score": 0.0834,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g",
-          "score": 0.0828,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
-          "score": 0.076,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "KMR2 contact map consistent, nominal geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "FID1": {
       "status": "not_applicable",
@@ -630,7 +610,7 @@
         "mpn": null
       },
       "reasons": [
-        "Single exposed probe pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -647,7 +627,7 @@
         "mpn": null
       },
       "reasons": [
-        "Single exposed probe pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -664,7 +644,7 @@
         "mpn": null
       },
       "reasons": [
-        "Single exposed probe pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },

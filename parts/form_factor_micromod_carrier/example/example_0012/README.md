@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # MicroMod carrier · Spark Fun Micro Mod Input and Display Carrier
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [MicroMod](../../../form_factor_micromod/README.md) / [MicroMod carrier](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [MicroMod](../../../form_factor_micromod/README.md) / [MicroMod carrier](../../README.md)
 
 form_factor_micromod_carrier · example_0012 · eaa3a9
 
 The carrier accepts a MicroMod card and routes its signals to peripherals.
 
-[Board overview](../../../oomp_project_github_sparkfun_micro_mod_input_and_display_carrier_spark_fun_micro_mod_input_and_display_carrier_current/README.md) · [Board pattern](../../../board_pattern_display_spi/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_mod_input_and_display_carrier_spark_fun_micro_mod_input_and_display_carrier_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_micro_mod_input_and_display_carrier_spark_fun_micro_mod_input_and_display_carrier_current/README.md) · [Board pattern](../../../board_pattern_display/example/example_0023/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_mod_input_and_display_carrier_spark_fun_micro_mod_input_and_display_carrier_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 57.15 × 82.55 mm. The outline follows the saved PCB geometry.
 

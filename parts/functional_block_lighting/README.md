@@ -5,8 +5,7 @@
 
 ## More specific functions
 
-- [Addressable](../functional_block_lighting_addressable/README.md)
-- [Addressable led](../functional_block_lighting_addressable_led/README.md)
+- [Addressable LED](../functional_block_lighting_addressable_led/README.md)
 - [Driver](../functional_block_lighting_driver/README.md)
 - [Illumination](../functional_block_lighting_illumination/README.md)
 - [Led](../functional_block_lighting_led/README.md)

@@ -76,7 +76,7 @@ The last fabrication report lists **81 DRC violations** (11 errors and 70 warnin
 <!-- oomp:blocks:start -->
 ## Functional blocks
 
-[Board pattern](../board_pattern_sensor_breakout_i2c/example/example_0276/README.md) · [Interactive comparison](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/functional_blocks.html) · [Component details](oomp_normalized/presentation/functional_block_details.pdf)
+[Board pattern](../board_pattern_sensor_environmental_multi_parameter/example/example_0013/README.md) · [Interactive comparison](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/functional_blocks.html) · [Component details](oomp_normalized/presentation/functional_block_details.pdf)
 
 [<img src="oomp_normalized/presentation/functional_blocks.png" width="680" alt="Functional block diagram">](oomp_normalized/presentation/functional_blocks.pdf)
 
@@ -88,7 +88,7 @@ U2 supplies 3.3 V. Q2 translates clock and data with 10 kOhm pull-ups to each ra
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d42e21) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_bme680_pcb_adafruit_bme680_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0276](../board_pattern_sensor_breakout_i2c/example/example_0276/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [environmental](../../navigation/board_pattern/sensor/environmental/README.md) / [multi_parameter](../../navigation/board_pattern/sensor/environmental/multi_parameter/README.md) / [example_0013](../board_pattern_sensor_environmental_multi_parameter/example/example_0013/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit BME680 modules">](oomp_normalized/presentation/module_square.svg)
 

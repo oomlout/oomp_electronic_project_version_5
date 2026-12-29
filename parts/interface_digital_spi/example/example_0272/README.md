@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # SPI · Spark Fun Servo Trigger
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
 
 interface_digital_spi · example_0272 · 9c99c2
 
 A clock and one or two data lines move serial data. Check chip select and read or write direction.
 
-[Board overview](../../../oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/README.md) · [Board pattern](../../../board_pattern_servo_controller/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/README.md) · [Board pattern](../../../board_pattern_drive_servo/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_servo_trigger_spark_fun_servo_trigger_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 22.86 × 43.164 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

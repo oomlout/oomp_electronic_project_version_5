@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # SPI · AS726x Spectral
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
 
 interface_digital_spi · example_0428 · f4dbc1
 
 A clock and one or two data lines move serial data. Check chip select and read or write direction.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_as7262_breakout_pcb_as726x_spectral_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c_uart/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_as7262_breakout_pcb_as726x_spectral_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_as7262_breakout_pcb_as726x_spectral_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical_spectral/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_as7262_breakout_pcb_as726x_spectral_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 27.94 × 25.4 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

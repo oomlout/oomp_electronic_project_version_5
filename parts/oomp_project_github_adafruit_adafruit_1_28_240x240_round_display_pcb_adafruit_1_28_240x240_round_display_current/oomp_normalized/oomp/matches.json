@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "d7ced327b33c37881e492ea4d57312606b1b08a2cfc73c441847ff024b8e35a3",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "4b0aff70fbedd8db67c902536c2732c66f6852d89d9aa1c4ffec3d3d945a455f",
   "pcb_sha256": "fe0d8a0c02711b4ed4cd8f12bb0452df6c14b98968a0f83640fa867754e0af5e",
   "references": {
     "#+3V2": {
@@ -1132,17 +1132,25 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_ic_logic_hex_buffer_level_shifter_tssop_16_nexperia_74hc4050pw_118",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "74HC4050PWR",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Check the package and manufacturer suffix."
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_ic_logic_hex_buffer_level_shifter_tssop_16_nexperia_74hc4050pw_118",
+          "score": 0.9,
+          "reasons": [
+            "Check the package and manufacturer suffix."
+          ]
+        }
+      ]
     },
     "U2": {
       "status": "matched",

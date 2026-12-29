@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 28 eligible references (46.4%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 37 footprints. The last render placed 9 component models. Check model coverage for LED2, B1, R9, U1, L1, C6, R12, R2, C3, R10, R3, T1, X2, CN1, R1, LED1, X1. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **22 of 28 eligible references (78.6%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 37 footprints. The last render placed 9 component models. Check model coverage for LED2, B1, R9, U1, L1, C6, R12, R2, C3, R10, R3, T1, X2, CN1, R1, LED1, X1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -45,13 +45,19 @@ OOMP matched **13 of 28 eligible references (46.4%)**. Those matches cover 10 di
 | --- | ---: | --- | --- | --- |
 | C1 | 1 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C2 | 1 | [`electronic_capacitor_0805_2_2_micro_farad`](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C3, C6 | 2 | [`electronic_capacitor_1210_100_micro_farad`](https://oom.lt/electronic_capacitor_1210_100_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | C4 | 1 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | LED1 | 1 | [`electronic_led_0805_red`](https://oom.lt/electronic_led_0805_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | LED2 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| R1, R3 | 2 | [`electronic_resistor_0805_1870000_ohm`](https://oom.lt/electronic_resistor_0805_1870000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
+| R2 | 1 | [`electronic_resistor_0805_340000_ohm`](https://oom.lt/electronic_resistor_0805_340000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R4, R13 | 2 | [`electronic_resistor_0805_200000_ohm`](https://oom.lt/electronic_resistor_0805_200000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R20 | 2 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R9 | 1 | [`electronic_resistor_0805_43000_ohm`](https://oom.lt/electronic_resistor_0805_43000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
+| R10, R12 | 2 | [`electronic_resistor_0805_49900_ohm`](https://oom.lt/electronic_resistor_0805_49900_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R11 | 1 | [`electronic_resistor_0805_75000_ohm`](https://oom.lt/electronic_resistor_0805_75000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| T1 | 1 | [`electronic_transistor_sot_23_bipolar_pnp_bias_resistor_50_volt_100_milliamp_onsemi_mmun2133lt1g`](https://oom.lt/electronic_transistor_sot_23_bipolar_pnp_bias_resistor_50_volt_100_milliamp_onsemi_mmun2133lt1g) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 | U$10, U$11 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -59,17 +65,8 @@ OOMP matched **13 of 28 eligible references (46.4%)**. Those matches cover 10 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | B1 | 1.8-5V | JSTPH2 | No supported OOMP component family could be inferred. |
-| C3 | 100uF | C1210 | The exact normalized component is not present in the OOMP parts directory. |
-| C6 | 100uF | C1210 | The exact normalized component is not present in the OOMP parts directory. |
 | CN1 | USBA_FEMALE | USB_HOST-PTH | Component family was inferred, but package size was not. |
 | L1 | 6.8uH | INDUCTOR_8X8MM | Component family was inferred, but package size was not. |
-| R1 | 1.87M | _0805MP | The exact normalized component is not present in the OOMP parts directory. |
-| R2 | 340K | _0805MP | The exact normalized component is not present in the OOMP parts directory. |
-| R3 | 1.87M | _0805MP | The exact normalized component is not present in the OOMP parts directory. |
-| R9 | 43K 1% | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R10 | 49.9K 1% | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R12 | 49.9K 1% | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
-| T1 | MMUN2133LT1G | SC59-BEC | No supported OOMP component family could be inferred. |
 | U1 | TPS61030RSAR | PVQFN-16 | No supported OOMP component family could be inferred. |
 | X1 | TERMBLOCK_1X2 | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 | X2 | 3.5mm | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
@@ -92,7 +89,7 @@ The last fabrication report lists **125 DRC violations** (16 errors and 109 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9ee84d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_power_boost_1000_pcb_adafruit_power_boost_1000_basic_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [boost](../../navigation/board_pattern/power_converter/boost/README.md) / [example_0004](../board_pattern_power_converter_boost/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [boost](../../navigation/board_pattern/power/converter/boost/README.md) / [example_0004](../board_pattern_power_converter_boost/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Power Boost 1000 Basic modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -112,21 +109,21 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9ee84d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps61030](../../navigation/functional_block/power_supply/switching_converter/boost/tps61030/README.md) / [example_0001](../functional_block_power_supply_switching_converter_boost_tps61030/example/example_0001/README.md)<br>↳ Local bypass · C1 10uF · VBAT to GND<br>↳ Local bypass · C4 0.1uF · VBAT to GND<br>↳ Output bypass · C2 2.2uF · 5.0V to GND<br>↳ Output bypass · C3 100uF · 5.0V to GND<br>↳ Output bypass · C6 100uF · 5.0V to GND | U1 TPS61030RSAR (unmatched) · L1 6.8uH (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · C3 100uF (unmatched) · C6 100uF (unmatched) |
+| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9ee84d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps61030](../../navigation/functional_block/power_supply/switching_converter/boost/tps61030/README.md) / [example_0001](../functional_block_power_supply_switching_converter_boost_tps61030/example/example_0001/README.md)<br>↳ Local bypass · C1 10uF · VBAT to GND<br>↳ Local bypass · C4 0.1uF · VBAT to GND<br>↳ Output bypass · C2 2.2uF · 5.0V to GND<br>↳ Output bypass · C3 100uF · 5.0V to GND<br>↳ Output bypass · C6 100uF · 5.0V to GND | U1 TPS61030RSAR (unmatched) · L1 6.8uH (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 2.2uF](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [C3 100uF](https://oom.lt/electronic_capacitor_1210_100_micro_farad) · [C6 100uF](https://oom.lt/electronic_capacitor_1210_100_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Feedback · R3 · 1.87M
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Feedback · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9ee84d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [example_0005](../functional_block_power_supply_feedback_divider/example/example_0005/README.md) | R3 1.87M (unmatched) · [R4 200K](https://oom.lt/electronic_resistor_0805_200000_ohm) |
+| [B2 · Feedback · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9ee84d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [example_0005](../functional_block_power_supply_feedback_divider/example/example_0005/README.md) | [R3 1.87M](https://oom.lt/electronic_resistor_0805_1870000_ohm) · [R4 200K](https://oom.lt/electronic_resistor_0805_200000_ohm) |
 
 <a name="circuit-3"></a>
 ### Voltage sense · R1 · 1.87M
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Voltage sense · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9ee84d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [voltage_sense](../../navigation/functional_block/battery/voltage_sense/README.md) / [example_0005](../functional_block_battery_voltage_sense/example/example_0005/README.md) | R1 1.87M (unmatched) · R2 340K (unmatched) |
+| [B3 · Voltage sense · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9ee84d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [voltage_sense](../../navigation/functional_block/battery/voltage_sense/README.md) / [example_0005](../functional_block_battery_voltage_sense/example/example_0005/README.md) | [R1 1.87M](https://oom.lt/electronic_resistor_0805_1870000_ohm) · [R2 340K](https://oom.lt/electronic_resistor_0805_340000_ohm) |
 
 <a name="circuit-4"></a>
 ### Low battery · T1 · MMUN2133LT1G
@@ -135,14 +132,14 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Low battery · T1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9ee84d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [low_battery](../../navigation/functional_block/indicator/status/low_battery/README.md) / [example_0001](../functional_block_indicator_status_low_battery/example/example_0001/README.md) | T1 MMUN2133LT1G (unmatched) · [LED1 RED](https://oom.lt/electronic_led_0805_red) · [R20 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
+| [B4 · Low battery · T1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9ee84d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [low_battery](../../navigation/functional_block/indicator/status/low_battery/README.md) / [example_0001](../functional_block_indicator_status_low_battery/example/example_0001/README.md) | [T1 MMUN2133LT1G](https://oom.lt/electronic_transistor_sot_23_bipolar_pnp_bias_resistor_50_volt_100_milliamp_onsemi_mmun2133lt1g) · [LED1 RED](https://oom.lt/electronic_led_0805_red) · [R20 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
 
 <a name="circuit-5"></a>
 ### USB · R11 · 75K 1%
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · USB · R11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9ee84d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [data_bias](../../navigation/functional_block/communication/usb/data_bias/README.md) / [example_0002](../functional_block_communication_usb_data_bias/example/example_0002/README.md) | [R11 75K 1%](https://oom.lt/electronic_resistor_0805_75000_ohm) · R12 49.9K 1% (unmatched) · R9 43K 1% (unmatched) · R10 49.9K 1% (unmatched) |
+| [B5 · USB · R11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9ee84d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [data_bias](../../navigation/functional_block/communication/usb/data_bias/README.md) / [example_0002](../functional_block_communication_usb_data_bias/example/example_0002/README.md) | [R11 75K 1%](https://oom.lt/electronic_resistor_0805_75000_ohm) · [R12 49.9K 1%](https://oom.lt/electronic_resistor_0805_49900_ohm) · [R9 43K 1%](https://oom.lt/electronic_resistor_0805_43000_ohm) · [R10 49.9K 1%](https://oom.lt/electronic_resistor_0805_49900_ohm) |
 
 <a name="circuit-6"></a>
 ### Indicator · LED2 · GREEN

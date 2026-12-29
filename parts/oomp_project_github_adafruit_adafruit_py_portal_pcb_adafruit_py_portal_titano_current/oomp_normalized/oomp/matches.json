@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "7fe15e77db60be684610ab9c881513d456829fcd02651a47f434286cfbd30b34",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "f42648ef748a448c203b68d5d1c5b6ad73d9f00d894cb70d68c64cb58edb9359",
   "pcb_sha256": "2eec3eb9ce4a759bb7e599d88e3db6b6dd246ed847c75baabd76c3bb7fcc66cf",
   "references": {
     "#GND12": {
@@ -1078,15 +1078,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4599,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4822,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_switching_sod_323_onsemi_1n4148ws",
-          "score": 0.4528,
+          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+          "score": 0.4599,
           "reasons": [
             "same component family"
           ]
@@ -1131,15 +1131,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4455,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4605,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4368,
+          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+          "score": 0.4455,
           "reasons": [
             "same component family"
           ]
@@ -1147,11 +1147,11 @@
       ]
     },
     "D3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_diode_schottky_sod_123",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -1159,45 +1159,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.6039,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_onsemi_1n4148w",
-          "score": 0.4828,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.4693,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4693,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_st_semtech_1n4148w",
-          "score": 0.4446,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "D4": {
       "status": "unmatched",
@@ -1223,6 +1188,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_zener_sod_123_onsemi_mmsz5231bt1g",
+          "score": 0.1422,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_rectifier_sma_m4",
           "score": 0.1417,
           "reasons": [
@@ -1230,22 +1202,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.1258,
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.1411,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.1232,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_zener_do_35_st_semtech_bzx55c24",
-          "score": 0.1133,
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.14,
           "reasons": [
             "same component family"
           ]
@@ -1328,38 +1293,40 @@
       "candidates": []
     },
     "IC1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "74AHC1G125",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "IC2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_audio_mono_class_d_amplifier_sot_23_6_diodes_incorporated_pam8301aaf",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_audio_mono_class_d_amplifier_sot_23_6_diodes_incorporated_pam8301aaf",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "PAM8301",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "IC3": {
       "status": "unmatched",
@@ -1823,21 +1790,37 @@
       "candidates": []
     },
     "RESET0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
       "inferred": {
-        "kind": "resistor",
+        "kind": "switch",
         "package_size": null,
         "value": "EVQQ 6mm",
         "mpn": null
       },
       "reasons": [
-        "PCB pad count or mounting type conflicts with the inferred part."
+        "EVQ-Q2 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "029de0b650ad",
+        "wiring": "25cec0dc9170",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.3,
+          "y_mm": 0.0,
+          "w_percent": 37.5,
+          "h_percent": 20.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "EVQ-Q2 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "SENSE0": {
       "status": "unmatched",
@@ -1954,7 +1937,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -2027,38 +2010,40 @@
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_memory_serial_nor_flash_64_megabit_soic_8_208_mil_gigadevice_gd25q64csigr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_memory_serial_nor_flash_64_megabit_soic_8_208_mil_gigadevice_gd25q64csigr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "GD25Q64",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_driver_boost_led_driver_sot_23_5_onsemi_fan5333bsx",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_driver_boost_led_driver_sot_23_5_onsemi_fan5333bsx",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "FAN5333BSX",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U4": {
       "status": "unmatched",
@@ -2343,8 +2328,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.3025,
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.3138,
           "reasons": [
             "same component family"
           ]

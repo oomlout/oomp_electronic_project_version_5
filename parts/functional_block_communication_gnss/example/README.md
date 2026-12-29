@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Gnss examples
+# GNSS examples
 
 [Parent function](../README.md) · 30 distinct designs · 32 occurrences
 

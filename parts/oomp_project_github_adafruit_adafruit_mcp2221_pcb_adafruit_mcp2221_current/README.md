@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 16 eligible references (81.2%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 25 footprints. The last render placed 11 component models. Check model coverage for R1, X6, IC1. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **14 of 16 eligible references (87.5%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 25 footprints. The last render placed 11 component models. Check model coverage for R1, X6, IC1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,6 +49,7 @@ OOMP matched **13 of 16 eligible references (81.2%)**. Those matches cover 9 dis
 | CONN1 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP1, JP2 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | LED1 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1 | 1 | [`electronic_resistor_array_4_x_0603_convex_5100_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_5100_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | unmatched |
 | R3 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$6, U$7 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
@@ -58,8 +59,7 @@ OOMP matched **13 of 16 eligible references (81.2%)**. Those matches cover 9 dis
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | IC1 | MCP2221_ML | QFN16_4MM | No supported OOMP component family could be inferred. |
-| R1 | 5.1K | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
-| X6 | USBC | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
+| X6 | USBC | USB_C_CUSB31-CFM2AX-01-X | Confirm the C165948 supplier code and shield contacts. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -79,7 +79,7 @@ The last fabrication report lists **292 DRC violations** (40 errors and 252 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2fd1b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_mcp2221_pcb_adafruit_mcp2221_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [usb_bridge](../../navigation/board_pattern/usb_bridge/README.md) / [mcp2221](../../navigation/board_pattern/usb_bridge/mcp2221/README.md) / [example_0001](../board_pattern_usb_bridge_mcp2221/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_bridge](../../navigation/board_pattern/interface/usb_bridge/README.md) / [example_0006](../board_pattern_interface_usb_bridge/example/example_0006/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit MCP2221 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -107,7 +107,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Resistor network · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2fd1b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0276](../functional_block_configuration_resistor_network/example/example_0276/README.md) | R1 5.1K (unmatched) |
+| [B2 · Resistor network · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2fd1b&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0276](../functional_block_configuration_resistor_network/example/example_0276/README.md) | [R1 5.1K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_5100_ohm_8_pin) |
 
 <a name="circuit-3"></a>
 ### Indicator · LED1 · green
@@ -161,7 +161,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · USB · X6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2fd1b&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0131](../functional_block_connector_usb/example/example_0131/README.md) | X6 USBC (unmatched) |
+| [B9 · USB · X6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2fd1b&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0131](../functional_block_connector_usb/example/example_0131/README.md) | [X6 USBC](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) (candidate) |
 
 <a name="circuit-10"></a>
 ### Test contacts · 2 × TPTP17R

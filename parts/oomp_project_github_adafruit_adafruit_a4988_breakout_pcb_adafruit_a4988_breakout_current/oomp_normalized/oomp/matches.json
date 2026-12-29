@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "cebf6e3e448c382de8248d56cb77d9a8ea3855d2901d12e8e725c1c7d71f88c1",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "f45e453c4e80edb977ecffff4d9d4f05aad5638a3a18bf66c239e5b367595596",
   "pcb_sha256": "724881ddcbda8625f0ca217a3ca7b73a2048f383579714bfc465116149b6468c",
   "references": {
     "#FRAME1": {
@@ -759,10 +759,10 @@
       "candidates": []
     },
     "R1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_0_05_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_0_05_ohm",
       "inferred": {
         "kind": "resistor",
@@ -771,56 +771,15 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_1206_0_1_ohm",
-          "score": 0.5339,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1210_0_1_ohm",
-          "score": 0.5324,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_2512_0_015_ohm",
-          "score": 0.3773,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_82000_ohm_5_percent",
-          "score": 0.3685,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_220_ohm_5_percent",
-          "score": 0.3667,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_0_05_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_0_05_ohm",
       "inferred": {
         "kind": "resistor",
@@ -829,50 +788,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_1206_0_1_ohm",
-          "score": 0.5339,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1210_0_1_ohm",
-          "score": 0.5324,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_2512_0_015_ohm",
-          "score": 0.3773,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_82000_ohm_5_percent",
-          "score": 0.3685,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_220_ohm_5_percent",
-          "score": 0.3667,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R3": {
       "status": "matched",
@@ -909,10 +827,10 @@
       "candidates": []
     },
     "R5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin",
       "inferred": {
         "kind": "resistor_array",
@@ -921,50 +839,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Four isolated resistor pairs, eight SMD pad positions, package and resistance agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin",
-          "score": 0.4465,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_30000_ohm_8_pin",
-          "score": 0.4465,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin",
-          "score": 0.4435,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_1000_ohm_8_pin",
-          "score": 0.4433,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_1000000_ohm_8_pin",
-          "score": 0.4406,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R6": {
       "status": "matched",
@@ -1018,10 +895,10 @@
       "candidates": []
     },
     "R9": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin",
       "inferred": {
         "kind": "resistor_array",
@@ -1030,50 +907,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Four isolated resistor pairs, eight SMD pad positions, package and resistance agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin",
-          "score": 0.4465,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_30000_ohm_8_pin",
-          "score": 0.4465,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin",
-          "score": 0.4435,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_1000_ohm_8_pin",
-          "score": 0.4433,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_1000000_ohm_8_pin",
-          "score": 0.4406,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R10": {
       "status": "matched",

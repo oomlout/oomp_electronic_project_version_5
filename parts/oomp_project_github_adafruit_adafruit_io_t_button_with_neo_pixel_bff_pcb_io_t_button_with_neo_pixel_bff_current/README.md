@@ -46,7 +46,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eb3fd2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_io_t_button_with_neo_pixel_bff_pcb_io_t_button_with_neo_pixel_bff_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0013](../board_pattern_lighting/example/example_0013/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0013](../board_pattern_lighting/example/example_0013/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Io T Button with Neo Pixel BFF modules">](oomp_normalized/presentation/module_square.svg)
 

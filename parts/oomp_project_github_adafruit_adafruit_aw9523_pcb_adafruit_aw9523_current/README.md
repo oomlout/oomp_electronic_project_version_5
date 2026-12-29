@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 17 eligible references (94.1%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 24 footprints. The last render placed 12 component models. Check model coverage for IC1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **17 of 17 eligible references (100.0%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 24 footprints. The last render placed 12 component models. Check model coverage for IC1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -47,6 +47,7 @@ OOMP matched **16 of 17 eligible references (94.1%)**. Those matches cover 9 dis
 | C2 | 1 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | CONN3, CONN4 | 2 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D1 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC1 | 1 | [`electronic_ic_interface_gpio_expander_led_driver_tqfn_24_awinic_aw9523btqr`](https://oom.lt/electronic_ic_interface_gpio_expander_led_driver_tqfn_24_awinic_aw9523btqr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | JP1, JP2, JP7 | 3 | [`electronic_connector_header_2_54_mm_pitch_through_hole_11_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_5_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -55,9 +56,7 @@ OOMP matched **16 of 17 eligible references (94.1%)**. Those matches cover 9 dis
 
 ### Unmatched parts
 
-| Reference | Source value | Footprint | Why the match failed |
-| --- | --- | --- | --- |
-| IC1 | AW9523 | QFN24_4MM_SMSC | No supported OOMP component family could be inferred. |
+Every eligible reference has an accepted OOMP match.
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -77,7 +76,7 @@ The last fabrication report lists **97 DRC violations** (25 errors and 72 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98872c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_aw9523_pcb_adafruit_aw9523_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c](../../navigation/board_pattern/interface/i2c/README.md) / [example_0009](../board_pattern_interface_i2c/example/example_0009/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [io_expander](../../navigation/board_pattern/interface/io_expander/README.md) / [example_0003](../board_pattern_interface_io_expander/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit AW9523 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -126,7 +125,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Io expander · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98872c&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [io_expander](../../navigation/functional_block/communication/io_expander/README.md) / [aw9523](../../navigation/functional_block/communication/io_expander/aw9523/README.md) / [example_0001](../functional_block_communication_io_expander_aw9523/example/example_0001/README.md) | IC1 AW9523 (unmatched) |
+| [B5 · Io expander · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=98872c&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [io_expander](../../navigation/functional_block/communication/io_expander/README.md) / [aw9523](../../navigation/functional_block/communication/io_expander/aw9523/README.md) / [example_0001](../functional_block_communication_io_expander_aw9523/example/example_0001/README.md) | [IC1 AW9523](https://oom.lt/electronic_ic_interface_gpio_expander_led_driver_tqfn_24_awinic_aw9523btqr) |
 
 <a name="circuit-6"></a>
 ### Address · 2 × SOLDERJUMPER

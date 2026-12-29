@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Analog audio · Spark Fun MP3 Breakout VS1063
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Audio](../../../interface_audio/README.md) / [Analog audio](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Audio](../../../interface_audio/README.md) / [Analog audio](../../README.md)
 
 interface_audio_analog · example_0003 · 22d015
 

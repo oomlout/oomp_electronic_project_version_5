@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # SWD · Spark Fun Tensor Flow Ambiq Apollo3
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [SWD](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [SWD](../../README.md)
 
 interface_programming_swd · example_0100 · ab76dc
 

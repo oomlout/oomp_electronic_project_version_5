@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Spark Fun Temperature Sensor STTS22 H
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0871 · dacd7d
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_temperature_sensor_stts22_h_spark_fun_temperature_sensor_stts22_h_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0285/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_temperature_sensor_stts22_h_spark_fun_temperature_sensor_stts22_h_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_temperature_sensor_stts22_h_spark_fun_temperature_sensor_stts22_h_current/README.md) · [Board pattern](../../../board_pattern_sensor_temperature_contact/example/example_0013/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_temperature_sensor_stts22_h_spark_fun_temperature_sensor_stts22_h_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 25.4 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

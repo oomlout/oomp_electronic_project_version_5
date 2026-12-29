@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Adafruit MAX17048 STEMMA
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0027 · 06100a
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/README.md) · [Board pattern](../../../board_pattern_battery_fuel_gauge/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/README.md) · [Board pattern](../../../board_pattern_power_battery_fuel_gauge/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_max17048_pcb_adafruit_max17048_stemma_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 20.32 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

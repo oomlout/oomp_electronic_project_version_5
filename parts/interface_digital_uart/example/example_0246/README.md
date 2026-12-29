@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · UART Block
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0246 · 754d32
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_sparkfun_edison_uart_block_uart_block_current/README.md) · [Board pattern](../../../board_pattern_interface_uart/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_edison_uart_block_uart_block_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_edison_uart_block_uart_block_current/README.md) · [Board pattern](../../../board_pattern_interface/example/example_0017/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_edison_uart_block_uart_block_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 30.48 × 44.45 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

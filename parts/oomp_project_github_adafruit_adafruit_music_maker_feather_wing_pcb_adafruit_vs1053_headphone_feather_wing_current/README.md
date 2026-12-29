@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **22 of 33 eligible references (66.7%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 51 other references. The PCB contains 41 footprints. Assembly placement coverage is unavailable.
+OOMP matched **23 of 33 eligible references (69.7%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 51 other references. The PCB contains 41 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -37,6 +37,7 @@ OOMP matched **22 of 33 eligible references (66.7%)**. Those matches cover 14 di
 | R3, R4 | 2 | [`electronic_resistor_0603_22_ohm`](https://oom.lt/electronic_resistor_0603_22_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R6, R7 | 2 | [`electronic_resistor_0603_100_ohm`](https://oom.lt/electronic_resistor_0603_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R16 | 1 | [`electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | awaiting render |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | awaiting render |
 
 ### Unmatched parts
 
@@ -48,7 +49,6 @@ OOMP matched **22 of 33 eligible references (66.7%)**. Those matches cover 14 di
 | FB1 | FERITTE | 0805-NO | The component value could not be normalized into an OOMP ID. |
 | FB2 | FERITTE | 0805-NO | The component value could not be normalized into an OOMP ID. |
 | MS1 | FEATHERWING_NODIM | FEATHERWING_NODIM | No supported OOMP component family could be inferred. |
-| SW1 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | U1 | VS1053B | LQFP48 | No supported OOMP component family could be inferred. |
 | U2 | AP7312-1833W6-7 | SOT23-6 | No supported OOMP component family could be inferred. |
 | X1 | AUDIO_3.5MMJACK_4POL | 4UCONN_18510 | No supported OOMP component family could be inferred. |
@@ -68,7 +68,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6776d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_music_maker_feather_wing_pcb_adafruit_vs1053_headphone_feather_wing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio_shield](../../navigation/board_pattern/audio_shield/README.md) / [spi](../../navigation/board_pattern/audio_shield/spi/README.md) / [example_0002](../board_pattern_audio_shield_spi/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0056](../board_pattern_audio/example/example_0056/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit VS1053 Headphone Feather Wing modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -198,7 +198,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B25 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6776d&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0407](../functional_block_input_switch/example/example_0407/README.md) | SW1 KMR2 (unmatched) |
+| [B25 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6776d&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0407](../functional_block_input_switch/example/example_0407/README.md) | [SW1 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-16"></a>
 ### Removable · CN1 · 2908-05WB-M6

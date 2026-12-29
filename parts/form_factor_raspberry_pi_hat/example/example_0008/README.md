@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Raspberry Pi HAT · Top p HAT
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Raspberry Pi formats](../../../form_factor_raspberry_pi/README.md) / [Raspberry Pi HAT](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Raspberry Pi formats](../../../form_factor_raspberry_pi/README.md) / [Raspberry Pi HAT](../../README.md)
 
 form_factor_raspberry_pi_hat · example_0008 · 8a289e
 
 Full-size expansion boards identified as HATs. A matching header cannot establish HAT compliance.
 
-[Board overview](../../../oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/README.md) · [Board pattern](../../../board_pattern_shield_display_audio/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/README.md) · [Board pattern](../../../board_pattern/example/example_0024/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_top_p_hat_top_p_hat_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 85 × 56 mm. The outline follows the saved PCB geometry.
 

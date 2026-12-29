@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "c8d33eded5c41cfaa904c7e6de1aa30fab0ee861449a35a72b3758662992bcac",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "46527ce87df2b206f3e41fc14c50cb41ebf1502c9045ea786e721c9b337bc9db",
   "pcb_sha256": "fde75cb6b0610d6b7563845cb3c7f5cd9ae3cdbbc3f0a2d0d1599c2587c58a33",
   "references": {
     "#SUPPLY1": {
@@ -429,21 +429,37 @@
       "candidates": []
     },
     "IC1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_controller_resistive_touch_screen_ssop_20_microchip_ar1100_i_ss",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_controller_resistive_touch_screen_ssop_20_microchip_ar1100_i_ss",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "AR1100_SSOP",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "AR1100 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "c71f6cbeeca8",
+        "wiring": "b4ece6c0955c",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.1178,
+          "w_percent": 23.8,
+          "h_percent": 33.15789474
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "AR1100 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "LED1": {
       "status": "matched",

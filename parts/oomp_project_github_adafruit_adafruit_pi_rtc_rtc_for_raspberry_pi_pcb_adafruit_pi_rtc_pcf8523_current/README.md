@@ -37,13 +37,14 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **3 of 7 eligible references (42.9%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 13 footprints. The last render placed 2 component models. Check model coverage for B1, RPI1, IC1, Q1. The match total includes 1 mounting hole. The component BOM excludes them.
+OOMP matched **4 of 7 eligible references (57.1%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 13 footprints. The last render placed 2 component models. Check model coverage for B1, RPI1, IC1, Q1. The match total includes 1 mounting hole. The component BOM excludes them.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
 | C1 | 1 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC1 | 1 | [`electronic_ic_clock_management_real_time_clock_calendar_soic_8_nxp_pcf8523t_1_118`](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_soic_8_nxp_pcf8523t_1_118) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | R1 | 1 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$4 | 1 | [`mechanical_mounting_hole_3_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_3_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
@@ -52,7 +53,6 @@ OOMP matched **3 of 7 eligible references (42.9%)**. Those matches cover 3 disti
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | B1 | CR1220 | CR1220 | No supported OOMP component family could be inferred. |
-| IC1 | RTC_PCF8523T | SOIC8_150MIL | No supported OOMP component family could be inferred. |
 | Q1 | 32.768 | CRYSTAL_8X3.8 | Component family was inferred, but package size was not. |
 | RPI1 | RASPBERRYPI_2X3 | RASPBERRYPI_2X3_THMSMT | PCB pad count or mounting type conflicts with the inferred part. |
 
@@ -74,7 +74,7 @@ The last fabrication report lists **31 DRC violations** (5 errors and 26 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pi_rtc_rtc_for_raspberry_pi_pcb_adafruit_pi_rtc_pcf8523_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [realtime](../../navigation/board_pattern/clock/realtime/README.md) / [i2c](../../navigation/board_pattern/clock/realtime/i2c/README.md) / [example_0007](../board_pattern_clock_realtime_i2c/example/example_0007/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [realtime](../../navigation/board_pattern/clock/realtime/README.md) / [example_0013](../board_pattern_clock_realtime/example/example_0013/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Pi RTC PCF8523 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -90,7 +90,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Realtime · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [pcf8523](../../navigation/functional_block/clock/realtime/pcf8523/README.md) / [example_0009](../functional_block_clock_realtime_pcf8523/example/example_0009/README.md)<br>↳ Local bypass · C1 10uF · VDD to GND | IC1 RTC_PCF8523T (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B1 · Realtime · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d99f8e&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [pcf8523](../../navigation/functional_block/clock/realtime/pcf8523/README.md) / [example_0009](../functional_block_clock_realtime_pcf8523/example/example_0009/README.md)<br>↳ Local bypass · C1 10uF · VDD to GND | [IC1 RTC_PCF8523T](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_soic_8_nxp_pcf8523t_1_118) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Coin cell · B1 · CR1220

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 18 eligible references (72.2%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 121 other references. The PCB contains 114 footprints. The last render placed 6 component models. Check model coverage for X2, R1, J1, X1, R2, DCJACK0, J2. The match total includes 5 mounting holes. The component BOM excludes them.
+OOMP matched **12 of 18 eligible references (66.7%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 121 other references. The PCB contains 114 footprints. The last render placed 6 component models. Check model coverage for X2, R1, J1, X1, R2, DCJACK0, J2. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -48,7 +48,6 @@ OOMP matched **13 of 18 eligible references (72.2%)**. Those matches cover 7 dis
 | KB2040-1, KB2040-2 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_13_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_13_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | MOTOR1, MOTOR2 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_10_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | MPM3601 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| ROTARY0 | 1 | [`mechanical_mounting_hole_1_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | TFT0 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_11_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
@@ -58,6 +57,7 @@ OOMP matched **13 of 18 eligible references (72.2%)**. Those matches cover 7 dis
 | DCJACK0 | DCBARRELPTH | DCJACK_2MM_PTH | Component family was inferred, but package size was not. |
 | R1 | 2.2K | 0309_12 | Component family was inferred, but package size was not. |
 | R2 | 2.2K | 0309_12 | Component family was inferred, but package size was not. |
+| ROTARY0 | ENCODER_PLUS_SWITCH_PEC11_BOURNS | PEC11+SWITCH | PCB pad count or mounting type conflicts with the inferred part. |
 | X1 | REMBRANDT-ELECTRONICS---JST-XH-CONNECTORS-V1-0_JST-XH-02-PIN-LONG-PAD | REMBRANDT-ELECTRONICS---JST-XH-CONNECTORS-V1-0_JST-XH-02-PACKAGE-LONG-PAD | No supported OOMP component family could be inferred. |
 | X2 | REMBRANDT-ELECTRONICS---JST-XH-CONNECTORS-V1-0_JST-XH-02-PIN-LONG-PAD | REMBRANDT-ELECTRONICS---JST-XH-CONNECTORS-V1-0_JST-XH-02-PACKAGE-LONG-PAD | No supported OOMP component family could be inferred. |
 
@@ -79,7 +79,7 @@ The last fabrication report lists **117 DRC violations** (26 errors and 91 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_learning_system_guides_tmc2209_camera_slider_pcb_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [example_0007](../board_pattern_driver/example/example_0007/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [stepper](../../navigation/board_pattern/drive/stepper/README.md) / [example_0008](../board_pattern_drive_stepper/example/example_0008/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="TMC2209 Camera Slider PCB modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -157,7 +157,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B14 · Rotary encoder · ROTARY0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_encoder](../../navigation/functional_block/input/rotary_encoder/README.md) / [example_0007](../functional_block_input_rotary_encoder/example/example_0007/README.md) | [ROTARY0 ENCODER_PLUS_SWITCH_PEC11_BOURNS](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
+| [B14 · Rotary encoder · ROTARY0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a60d16&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [rotary_encoder](../../navigation/functional_block/input/rotary_encoder/README.md) / [example_0007](../functional_block_input_rotary_encoder/example/example_0007/README.md) | ROTARY0 ENCODER_PLUS_SWITCH_PEC11_BOURNS (unmatched) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

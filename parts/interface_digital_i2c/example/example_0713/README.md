@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · ZX Gesture Sensor SMD
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0713 · b1b4a6
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_zx_gesture_sensor_smd_zx_gesture_sensor_smd_current/README.md) · [Board pattern](../../../board_pattern_interface_i2c/example/example_0012/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_zx_gesture_sensor_smd_zx_gesture_sensor_smd_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_zx_gesture_sensor_smd_zx_gesture_sensor_smd_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical_gesture/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_zx_gesture_sensor_smd_zx_gesture_sensor_smd_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 61.7559 × 16.5168 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

@@ -1,3 +1,247 @@
+connector_overrides:
+  RPI2:
+    include: true
+    pins:
+      '1':
+        description: 3.3 V supply
+        name: 3.3V
+      '10':
+        description: RXD to RPI1.10
+        name: RXD
+      '11':
+        description: GPIO17 to RPI1.11
+        name: GPIO17
+      '12':
+        description: GPIO18 to D1.C
+        name: GPIO18
+      '13':
+        description: GPIO27 to RPI1.13
+        name: GPIO27
+      '14':
+        description: Ground return
+        name: GND
+      '15':
+        description: GPIO22 to RPI1.15
+        name: GPIO22
+      '16':
+        description: GPIO23 to RPI1.16
+        name: GPIO23
+      '17':
+        description: 3.3 V supply
+        name: 3.3V
+      '18':
+        description: GPIO24 to RPI1.18
+        name: GPIO24
+      '19':
+        description: Host MOSI, net SPI_MOSI
+        name: SPI_MOSI
+      '2':
+        description: 5 V supply
+        name: 5.0V
+      '20':
+        description: Ground return
+        name: GND
+      '21':
+        description: Host MISO, net SPI_MISO
+        name: SPI_MISO
+      '22':
+        description: GPIO25 to RPI1.22
+        name: GPIO25
+      '23':
+        description: Host SCLK, net SPI_SCLK
+        name: SPI_SCLK
+      '24':
+        description: Host CE0, net SPI_CE0 to RPI1.24
+        name: SPI_CE0
+      '25':
+        description: Ground return
+        name: GND
+      '26':
+        description: Host CE1, net SPI_CE1 to RPI1.26
+        name: SPI_CE1
+      '27':
+        description: EEDATA to RPI1.27
+        name: EEDATA
+      '28':
+        description: EECLK to RPI1.28
+        name: EECLK
+      '29':
+        description: GPIO5 to RPI1.29
+        name: GPIO5
+      '3':
+        description: SDA to CONN1.3
+        name: SDA
+      '30':
+        description: Ground return
+        name: GND
+      '31':
+        description: GPIO6 to RPI1.31
+        name: GPIO6
+      '32':
+        description: GPIO12 to RPI1.32
+        name: GPIO12
+      '33':
+        description: GPIO13 to D2.C
+        name: GPIO13
+      '34':
+        description: Ground return
+        name: GND
+      '35':
+        description: GPIO19 to RPI1.35
+        name: GPIO19
+      '36':
+        description: GPIO16 to RPI1.36
+        name: GPIO16
+      '37':
+        description: GPIO26 to RPI1.37
+        name: GPIO26
+      '38':
+        description: GPIO20 to RPI1.38
+        name: GPIO20
+      '39':
+        description: Ground return
+        name: GND
+      '4':
+        description: 5 V supply
+        name: 5.0V
+      '40':
+        description: GPIO21 to RPI1.40
+        name: GPIO21
+      '5':
+        description: SCL to CONN1.4
+        name: SCL
+      '6':
+        description: Ground return
+        name: GND
+      '7':
+        description: GPIO4 to RPI1.7
+        name: GPIO4
+      '8':
+        description: TXD to RPI1.8
+        name: TXD
+      '9':
+        description: Ground return
+        name: GND
+      S1:
+        description: 3.3 V supply
+        name: 3.3V
+      S10:
+        description: RXD to RPI1.10
+        name: RXD
+      S11:
+        description: GPIO17 to RPI1.11
+        name: GPIO17
+      S12:
+        description: GPIO18 to D1.C
+        name: GPIO18
+      S13:
+        description: GPIO27 to RPI1.13
+        name: GPIO27
+      S14:
+        description: Ground return
+        name: GND
+      S15:
+        description: GPIO22 to RPI1.15
+        name: GPIO22
+      S16:
+        description: GPIO23 to RPI1.16
+        name: GPIO23
+      S17:
+        description: 3.3 V supply
+        name: 3.3V
+      S18:
+        description: GPIO24 to RPI1.18
+        name: GPIO24
+      S19:
+        description: Host MOSI, net SPI_MOSI
+        name: SPI_MOSI
+      S2:
+        description: 5 V supply
+        name: 5.0V
+      S20:
+        description: Ground return
+        name: GND
+      S21:
+        description: Host MISO, net SPI_MISO
+        name: SPI_MISO
+      S22:
+        description: GPIO25 to RPI1.22
+        name: GPIO25
+      S23:
+        description: Host SCLK, net SPI_SCLK
+        name: SPI_SCLK
+      S24:
+        description: Host CE0, net SPI_CE0 to RPI1.24
+        name: SPI_CE0
+      S25:
+        description: Ground return
+        name: GND
+      S26:
+        description: Host CE1, net SPI_CE1 to RPI1.26
+        name: SPI_CE1
+      S27:
+        description: EEDATA to RPI1.27
+        name: EEDATA
+      S28:
+        description: EECLK to RPI1.28
+        name: EECLK
+      S29:
+        description: GPIO5 to RPI1.29
+        name: GPIO5
+      S3:
+        description: SDA to CONN1.3
+        name: SDA
+      S30:
+        description: Ground return
+        name: GND
+      S31:
+        description: GPIO6 to RPI1.31
+        name: GPIO6
+      S32:
+        description: GPIO12 to RPI1.32
+        name: GPIO12
+      S33:
+        description: GPIO13 to D2.C
+        name: GPIO13
+      S34:
+        description: Ground return
+        name: GND
+      S35:
+        description: GPIO19 to RPI1.35
+        name: GPIO19
+      S36:
+        description: GPIO16 to RPI1.36
+        name: GPIO16
+      S37:
+        description: GPIO26 to RPI1.37
+        name: GPIO26
+      S38:
+        description: GPIO20 to RPI1.38
+        name: GPIO20
+      S39:
+        description: Ground return
+        name: GND
+      S4:
+        description: 5 V supply
+        name: 5.0V
+      S40:
+        description: GPIO21 to RPI1.40
+        name: GPIO21
+      S5:
+        description: SCL to CONN1.4
+        name: SCL
+      S6:
+        description: Ground return
+        name: GND
+      S7:
+        description: GPIO4 to RPI1.7
+        name: GPIO4
+      S8:
+        description: TXD to RPI1.8
+        name: TXD
+      S9:
+        description: Ground return
+        name: GND
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_adafruit_adafruit_cyberdeck_pcb_adafruit_cyber_deck_bonnet_current
 id: oomp_project_github_adafruit_adafruit_cyberdeck_pcb_adafruit_cyber_deck_bonnet_current
@@ -36,8 +280,8 @@ project_github_user: adafruit
 project_match_blocked: {}
 project_match_overrides: {}
 project_review_notes:
-- RPI2 uses the RASPI_2X20_THMSMT_TOP footprint. The Eagle board and schematic agree on 80 mapped lands. Each host
-  position has two lands. Both positions are shown.
+- RPI2 uses the RASPI_2X20_THMSMT_TOP footprint. The Eagle board and schematic agree
+  on 80 mapped lands. Each host position has two lands. Both positions are shown.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -57,248 +301,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_cyberdeck_pcb
 taxonomy_6: adafruit_cyber_deck_bonnet
 taxonomy_7: current
-connector_overrides:
-  RPI2:
-    include: true
-    pins:
-      S1:
-        name: 3.3V
-        description: 3.3 V supply
-      S2:
-        name: 5.0V
-        description: 5 V supply
-      S3:
-        name: SDA
-        description: SDA to CONN1.3
-      S4:
-        name: 5.0V
-        description: 5 V supply
-      S6:
-        name: GND
-        description: Ground return
-      S5:
-        name: SCL
-        description: SCL to CONN1.4
-      S8:
-        name: TXD
-        description: TXD to RPI1.8
-      S7:
-        name: GPIO4
-        description: GPIO4 to RPI1.7
-      S10:
-        name: RXD
-        description: RXD to RPI1.10
-      S9:
-        name: GND
-        description: Ground return
-      S12:
-        name: GPIO18
-        description: GPIO18 to D1.C
-      S11:
-        name: GPIO17
-        description: GPIO17 to RPI1.11
-      S14:
-        name: GND
-        description: Ground return
-      S13:
-        name: GPIO27
-        description: GPIO27 to RPI1.13
-      S16:
-        name: GPIO23
-        description: GPIO23 to RPI1.16
-      S15:
-        name: GPIO22
-        description: GPIO22 to RPI1.15
-      S18:
-        name: GPIO24
-        description: GPIO24 to RPI1.18
-      S17:
-        name: 3.3V
-        description: 3.3 V supply
-      S20:
-        name: GND
-        description: Ground return
-      S19:
-        name: SPI_MOSI
-        description: Host MOSI, net SPI_MOSI
-      S22:
-        name: GPIO25
-        description: GPIO25 to RPI1.22
-      S21:
-        name: SPI_MISO
-        description: Host MISO, net SPI_MISO
-      S24:
-        name: SPI_CE0
-        description: Host CE0, net SPI_CE0 to RPI1.24
-      S23:
-        name: SPI_SCLK
-        description: Host SCLK, net SPI_SCLK
-      S26:
-        name: SPI_CE1
-        description: Host CE1, net SPI_CE1 to RPI1.26
-      S25:
-        name: GND
-        description: Ground return
-      S28:
-        name: EECLK
-        description: EECLK to RPI1.28
-      S27:
-        name: EEDATA
-        description: EEDATA to RPI1.27
-      S30:
-        name: GND
-        description: Ground return
-      S29:
-        name: GPIO5
-        description: GPIO5 to RPI1.29
-      S32:
-        name: GPIO12
-        description: GPIO12 to RPI1.32
-      S31:
-        name: GPIO6
-        description: GPIO6 to RPI1.31
-      S34:
-        name: GND
-        description: Ground return
-      S33:
-        name: GPIO13
-        description: GPIO13 to D2.C
-      S36:
-        name: GPIO16
-        description: GPIO16 to RPI1.36
-      S35:
-        name: GPIO19
-        description: GPIO19 to RPI1.35
-      S38:
-        name: GPIO20
-        description: GPIO20 to RPI1.38
-      S37:
-        name: GPIO26
-        description: GPIO26 to RPI1.37
-      S40:
-        name: GPIO21
-        description: GPIO21 to RPI1.40
-      S39:
-        name: GND
-        description: Ground return
-      '1':
-        name: 3.3V
-        description: 3.3 V supply
-      '2':
-        name: 5.0V
-        description: 5 V supply
-      '3':
-        name: SDA
-        description: SDA to CONN1.3
-      '4':
-        name: 5.0V
-        description: 5 V supply
-      '5':
-        name: SCL
-        description: SCL to CONN1.4
-      '6':
-        name: GND
-        description: Ground return
-      '7':
-        name: GPIO4
-        description: GPIO4 to RPI1.7
-      '8':
-        name: TXD
-        description: TXD to RPI1.8
-      '9':
-        name: GND
-        description: Ground return
-      '10':
-        name: RXD
-        description: RXD to RPI1.10
-      '11':
-        name: GPIO17
-        description: GPIO17 to RPI1.11
-      '12':
-        name: GPIO18
-        description: GPIO18 to D1.C
-      '13':
-        name: GPIO27
-        description: GPIO27 to RPI1.13
-      '14':
-        name: GND
-        description: Ground return
-      '15':
-        name: GPIO22
-        description: GPIO22 to RPI1.15
-      '16':
-        name: GPIO23
-        description: GPIO23 to RPI1.16
-      '17':
-        name: 3.3V
-        description: 3.3 V supply
-      '18':
-        name: GPIO24
-        description: GPIO24 to RPI1.18
-      '19':
-        name: SPI_MOSI
-        description: Host MOSI, net SPI_MOSI
-      '20':
-        name: GND
-        description: Ground return
-      '21':
-        name: SPI_MISO
-        description: Host MISO, net SPI_MISO
-      '22':
-        name: GPIO25
-        description: GPIO25 to RPI1.22
-      '23':
-        name: SPI_SCLK
-        description: Host SCLK, net SPI_SCLK
-      '24':
-        name: SPI_CE0
-        description: Host CE0, net SPI_CE0 to RPI1.24
-      '25':
-        name: GND
-        description: Ground return
-      '26':
-        name: SPI_CE1
-        description: Host CE1, net SPI_CE1 to RPI1.26
-      '27':
-        name: EEDATA
-        description: EEDATA to RPI1.27
-      '28':
-        name: EECLK
-        description: EECLK to RPI1.28
-      '29':
-        name: GPIO5
-        description: GPIO5 to RPI1.29
-      '30':
-        name: GND
-        description: Ground return
-      '31':
-        name: GPIO6
-        description: GPIO6 to RPI1.31
-      '32':
-        name: GPIO12
-        description: GPIO12 to RPI1.32
-      '33':
-        name: GPIO13
-        description: GPIO13 to D2.C
-      '34':
-        name: GND
-        description: Ground return
-      '35':
-        name: GPIO19
-        description: GPIO19 to RPI1.35
-      '36':
-        name: GPIO16
-        description: GPIO16 to RPI1.36
-      '37':
-        name: GPIO26
-        description: GPIO26 to RPI1.37
-      '38':
-        name: GPIO20
-        description: GPIO20 to RPI1.38
-      '39':
-        name: GND
-        description: Ground return
-      '40':
-        name: GPIO21
-        description: GPIO21 to RPI1.40
-

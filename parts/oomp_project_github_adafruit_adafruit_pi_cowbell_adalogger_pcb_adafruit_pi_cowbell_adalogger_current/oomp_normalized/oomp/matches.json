@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "ad298109e76f235b615ef400f94935ccaa615cafbc09f89cab75b3c2d03616f3",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "b64b162f3df31c20ceeb59168bcc8ff72d9cd3d133345a76cf65780d4f61b5e8",
   "pcb_sha256": "ed57f40a08ab18eef83784d90c3dc8896b6eb60bc4437caaca70cd22223ef329",
   "references": {
     "#GND1": {
@@ -482,21 +482,22 @@
       "candidates": []
     },
     "IC1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_clock_management_real_time_clock_calendar_soic_8_nxp_pcf8523t_1_118",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_clock_management_real_time_clock_calendar_soic_8_nxp_pcf8523t_1_118",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "RTC_PCF8523/T",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "JP3": {
       "status": "matched",

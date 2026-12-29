@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **18 of 27 eligible references (66.7%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 59 other references. The PCB contains 52 footprints. Assembly placement coverage is unavailable.
+OOMP matched **20 of 27 eligible references (74.1%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 59 other references. The PCB contains 52 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -33,6 +33,8 @@ OOMP matched **18 of 27 eligible references (66.7%)**. Those matches cover 10 di
 | JP4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4 | 1 | [`electronic_resistor_0603_120_ohm`](https://oom.lt/electronic_resistor_0603_120_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_ck_rkb2sjg250smtrlfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_rkb2sjg250smtrlfs) | RKB2 contact map consistent, probable geometry. Representative family only. | awaiting render |
+| U1 | 1 | [`electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1`](https://oom.lt/electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -43,8 +45,6 @@ OOMP matched **18 of 27 eligible references (66.7%)**. Those matches cover 10 di
 | IC2 | MCP2515/SO | SOIC18WIDE | No supported OOMP component family could be inferred. |
 | MS1 | FEATHERWING_NODIM | FEATHERWING_NODIM | No supported OOMP component family could be inferred. |
 | NEOPIX1 | 3.5mm | TERMBLOCK_1X3-3.5MM | No supported OOMP component family could be inferred. |
-| SW1 | RKB2 | BTN_RKB2_4.6X2.8 | No supported OOMP component family could be inferred. |
-| U1 | AP3602 | SOT23-6 | No supported OOMP component family could be inferred. |
 | X2 | DE-9 | M09D | No supported OOMP component family could be inferred. |
 | Y1 | 16MHz 9pF | CRYSTAL_3.2X2.5 | Component family was inferred, but package size was not. |
 
@@ -62,7 +62,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=772258) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_can_bus_feather_wing_pcb_adafruit_can_bus_feather_wing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface_shield](../../navigation/board_pattern/interface_shield/README.md) / [can](../../navigation/board_pattern/interface_shield/can/README.md) / [example_0001](../board_pattern_interface_shield_can/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [can](../../navigation/board_pattern/interface/can/README.md) / [example_0002](../board_pattern_interface_can/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit CAN Bus Feather Wing modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -88,7 +88,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Charge pump · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=772258&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [example_0008](../functional_block_power_supply_charge_pump/example/example_0008/README.md)<br>↳ Input bypass · C2 10uF · 3.3V to GND (inferred, 3.49 mm) | U1 AP3602 (unmatched) · [C3 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+| [B2 · Charge pump · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=772258&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [example_0008](../functional_block_power_supply_charge_pump/example/example_0008/README.md)<br>↳ Input bypass · C2 10uF · 3.3V to GND (inferred, 3.49 mm) | [U1 AP3602](https://oom.lt/electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1) · [C3 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
 | [B26 · Local bypass for U1 (inferred) · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=772258&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0671](../functional_block_power_supply_bypass/example/example_0671/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-3"></a>
@@ -180,7 +180,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B19 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=772258&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0187](../functional_block_input_switch/example/example_0187/README.md) | SW1 RKB2 (unmatched) |
+| [B19 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=772258&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0187](../functional_block_input_switch/example/example_0187/README.md) | [SW1 RKB2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_rkb2sjg250smtrlfs) |
 
 <a name="circuit-15"></a>
 ### 5.0V rail bypass · 2 × 0.1uF · 2 × 10uF

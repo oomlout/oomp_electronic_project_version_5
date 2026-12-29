@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Adafruit DVI Sock for Pico
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0005 · 00ebb6
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_dvi_sock_for_pico_pcb_adafruit_dvi_sock_for_pico_current/README.md) · [Board pattern](../../../board_pattern_interface_dvi/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_dvi_sock_for_pico_pcb_adafruit_dvi_sock_for_pico_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_dvi_sock_for_pico_pcb_adafruit_dvi_sock_for_pico_current/README.md) · [Board pattern](../../../board_pattern_display_dvi/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_dvi_sock_for_pico_pcb_adafruit_dvi_sock_for_pico_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 27.94 × 22.86 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

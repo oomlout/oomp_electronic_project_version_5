@@ -72,7 +72,7 @@ OOMP matched **10 of 31 eligible references (32.3%)**. Those matches cover 4 dis
 | R3 | 1.0 K | 0207_10 | Component family was inferred, but package size was not. |
 | S1 | RESET | B3F-10XX | No supported OOMP component family could be inferred. |
 | U$2 | ARDUINO-NOHOLE | ARDUINO-NOHOLE | No supported OOMP component family could be inferred. |
-| X1 | 16.00MHz | CERM_OSC | Component family was inferred, but package size was not. |
+| X1 | 16.00MHz | CERM_OSC | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -92,7 +92,7 @@ The last fabrication report lists **799 DRC violations** (543 errors and 256 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a8a860) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_menta_pcb_menta_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [avr](../../navigation/board_pattern/mcu_breakout/avr/README.md) / [example_0022](../board_pattern_mcu_breakout_avr/example/example_0022/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0044](../board_pattern_mcu_avr/example/example_0044/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Menta modules">](oomp_normalized/presentation/module_square.svg)
 

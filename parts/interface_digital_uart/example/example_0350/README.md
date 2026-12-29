@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · SAMD51 Thing Plus
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0350 · a8012a
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_sparkfun_samd51_thing_plus_samd51_thing_plus_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_thing_plus/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_samd51_thing_plus_samd51_thing_plus_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_samd51_thing_plus_samd51_thing_plus_current/README.md) · [Board pattern](../../../board_pattern_mcu_samd/example/example_0015/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_samd51_thing_plus_samd51_thing_plus_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 22.86 × 58.42 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

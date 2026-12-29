@@ -1,271 +1,271 @@
 connector_overrides:
-  TP32:
-    include: true
-    pins:
-      P$1:
-        name: CAPTOUCH2
-        description: Capacitive touch channel 2
-  TP29:
-    include: true
-    pins:
-      P$1:
-        name: CAPTOUCH3
-        description: Capacitive touch channel 3
-  TP30:
-    include: true
-    pins:
-      P$1:
-        name: CAPTOUCH1
-        description: Capacitive touch channel 1
-  TP31:
-    include: true
-    pins:
-      P$1:
-        name: CAPTOUCH4
-        description: Capacitive touch channel 4
   RPI1:
     include: true
     pins:
       '1':
-        name: 3.3V
         description: Local header pads only
-      '2':
-        name: 5.0V
-        description: 5 V supply
-      '3':
-        name: PI_SDA
-        description: Host SDA, net PI_SDA to IC1.1
-      '4':
-        name: 5.0V
-        description: 5 V supply
-      '5':
-        name: PI_SCL
-        description: Host SCL, net PI_SCL to IC1.2
-      '6':
-        name: GND
-        description: Ground return
-      '7':
-        name: GPIO4
-        description: No PCB connection
-      '8':
-        name: PI_TX
-        description: Host TXD, net PI_TX to IC1.38
-      '9':
-        name: GND
-        description: Ground return
+        name: 3.3V
       '10':
-        name: PI_RX
         description: Host RXD, net PI_RX to IC1.47
+        name: PI_RX
       '11':
-        name: GPIO17
         description: No PCB connection
+        name: GPIO17
       '12':
-        name: I2S_BCLK
         description: Host GPIO18, net I2S_BCLK
+        name: I2S_BCLK
       '13':
-        name: GPIO27
         description: No PCB connection
+        name: GPIO27
       '14':
-        name: GND
         description: Ground return
+        name: GND
       '15':
-        name: GPIO22
         description: No PCB connection
+        name: GPIO22
       '16':
-        name: GPIO23
         description: No PCB connection
+        name: GPIO23
       '17':
-        name: 3.3V
         description: Local header pads only
+        name: 3.3V
       '18':
-        name: GPIO24
         description: No PCB connection
+        name: GPIO24
       '19':
-        name: MOSI
         description: No PCB connection
+        name: MOSI
+      '2':
+        description: 5 V supply
+        name: 5.0V
       '20':
-        name: GND
         description: Ground return
+        name: GND
       '21':
-        name: MISO
         description: No PCB connection
+        name: MISO
       '22':
-        name: GPIO25
         description: No PCB connection
+        name: GPIO25
       '23':
-        name: SCLK
         description: No PCB connection
+        name: SCLK
       '24':
-        name: CE0
         description: No PCB connection
+        name: CE0
       '25':
-        name: GND
         description: Ground return
+        name: GND
       '26':
-        name: CE1
         description: No PCB connection
+        name: CE1
       '27':
-        name: EEDATA
         description: No PCB connection
+        name: EEDATA
       '28':
-        name: EECLK
         description: No PCB connection
+        name: EECLK
       '29':
+        description: No PCB connection
         name: GPIO5
-        description: No PCB connection
-      '30':
-        name: GND
-        description: Ground return
-      '31':
-        name: GPIO6
-        description: No PCB connection
-      '32':
-        name: GPIO12
-        description: No PCB connection
-      '33':
-        name: GPIO13
-        description: No PCB connection
-      '34':
-        name: GND
-        description: Ground return
-      '35':
-        name: I2S_LRCLK
-        description: Host GPIO19, net I2S_LRCLK
-      '36':
-        name: GPIO16
-        description: GPIO16 to SJ1.1
-      '37':
-        name: GPIO26
-        description: No PCB connection
-      '38':
-        name: GPIO20
-        description: Local header pads only
-      '39':
-        name: GND
-        description: Ground return
-      '40':
-        name: I2S_DIN
-        description: Host GPIO21, net I2S_DIN to U3.1
-      S1:
-        name: 3.3V
-        description: Local header pads only
-      S2:
-        name: 5.0V
-        description: 5 V supply
-      S3:
-        name: PI_SDA
+      '3':
         description: Host SDA, net PI_SDA to IC1.1
-      S4:
-        name: 5.0V
-        description: 5 V supply
-      S6:
-        name: GND
+        name: PI_SDA
+      '30':
         description: Ground return
-      S5:
-        name: PI_SCL
-        description: Host SCL, net PI_SCL to IC1.2
-      S8:
-        name: PI_TX
-        description: Host TXD, net PI_TX to IC1.38
-      S7:
-        name: GPIO4
-        description: No PCB connection
-      S10:
-        name: PI_RX
-        description: Host RXD, net PI_RX to IC1.47
-      S9:
         name: GND
-        description: Ground return
-      S12:
-        name: I2S_BCLK
-        description: Host GPIO18, net I2S_BCLK
-      S11:
-        name: GPIO17
+      '31':
         description: No PCB connection
-      S14:
-        name: GND
-        description: Ground return
-      S13:
-        name: GPIO27
-        description: No PCB connection
-      S16:
-        name: GPIO23
-        description: No PCB connection
-      S15:
-        name: GPIO22
-        description: No PCB connection
-      S18:
-        name: GPIO24
-        description: No PCB connection
-      S17:
-        name: 3.3V
-        description: Local header pads only
-      S20:
-        name: GND
-        description: Ground return
-      S19:
-        name: MOSI
-        description: No PCB connection
-      S22:
-        name: GPIO25
-        description: No PCB connection
-      S21:
-        name: MISO
-        description: No PCB connection
-      S24:
-        name: CE0
-        description: No PCB connection
-      S23:
-        name: SCLK
-        description: No PCB connection
-      S26:
-        name: CE1
-        description: No PCB connection
-      S25:
-        name: GND
-        description: Ground return
-      S28:
-        name: EECLK
-        description: No PCB connection
-      S27:
-        name: EEDATA
-        description: No PCB connection
-      S30:
-        name: GND
-        description: Ground return
-      S29:
-        name: GPIO5
-        description: No PCB connection
-      S32:
-        name: GPIO12
-        description: No PCB connection
-      S31:
         name: GPIO6
+      '32':
         description: No PCB connection
-      S34:
-        name: GND
-        description: Ground return
-      S33:
+        name: GPIO12
+      '33':
+        description: No PCB connection
         name: GPIO13
-        description: No PCB connection
-      S36:
-        name: GPIO16
-        description: GPIO16 to SJ1.1
-      S35:
-        name: I2S_LRCLK
-        description: Host GPIO19, net I2S_LRCLK
-      S38:
-        name: GPIO20
-        description: Local header pads only
-      S37:
-        name: GPIO26
-        description: No PCB connection
-      S40:
-        name: I2S_DIN
-        description: Host GPIO21, net I2S_DIN to U3.1
-      S39:
-        name: GND
+      '34':
         description: Ground return
+        name: GND
+      '35':
+        description: Host GPIO19, net I2S_LRCLK
+        name: I2S_LRCLK
+      '36':
+        description: GPIO16 to SJ1.1
+        name: GPIO16
+      '37':
+        description: No PCB connection
+        name: GPIO26
+      '38':
+        description: Local header pads only
+        name: GPIO20
+      '39':
+        description: Ground return
+        name: GND
+      '4':
+        description: 5 V supply
+        name: 5.0V
+      '40':
+        description: Host GPIO21, net I2S_DIN to U3.1
+        name: I2S_DIN
+      '5':
+        description: Host SCL, net PI_SCL to IC1.2
+        name: PI_SCL
+      '6':
+        description: Ground return
+        name: GND
+      '7':
+        description: No PCB connection
+        name: GPIO4
+      '8':
+        description: Host TXD, net PI_TX to IC1.38
+        name: PI_TX
+      '9':
+        description: Ground return
+        name: GND
+      S1:
+        description: Local header pads only
+        name: 3.3V
+      S10:
+        description: Host RXD, net PI_RX to IC1.47
+        name: PI_RX
+      S11:
+        description: No PCB connection
+        name: GPIO17
+      S12:
+        description: Host GPIO18, net I2S_BCLK
+        name: I2S_BCLK
+      S13:
+        description: No PCB connection
+        name: GPIO27
+      S14:
+        description: Ground return
+        name: GND
+      S15:
+        description: No PCB connection
+        name: GPIO22
+      S16:
+        description: No PCB connection
+        name: GPIO23
+      S17:
+        description: Local header pads only
+        name: 3.3V
+      S18:
+        description: No PCB connection
+        name: GPIO24
+      S19:
+        description: No PCB connection
+        name: MOSI
+      S2:
+        description: 5 V supply
+        name: 5.0V
+      S20:
+        description: Ground return
+        name: GND
+      S21:
+        description: No PCB connection
+        name: MISO
+      S22:
+        description: No PCB connection
+        name: GPIO25
+      S23:
+        description: No PCB connection
+        name: SCLK
+      S24:
+        description: No PCB connection
+        name: CE0
+      S25:
+        description: Ground return
+        name: GND
+      S26:
+        description: No PCB connection
+        name: CE1
+      S27:
+        description: No PCB connection
+        name: EEDATA
+      S28:
+        description: No PCB connection
+        name: EECLK
+      S29:
+        description: No PCB connection
+        name: GPIO5
+      S3:
+        description: Host SDA, net PI_SDA to IC1.1
+        name: PI_SDA
+      S30:
+        description: Ground return
+        name: GND
+      S31:
+        description: No PCB connection
+        name: GPIO6
+      S32:
+        description: No PCB connection
+        name: GPIO12
+      S33:
+        description: No PCB connection
+        name: GPIO13
+      S34:
+        description: Ground return
+        name: GND
+      S35:
+        description: Host GPIO19, net I2S_LRCLK
+        name: I2S_LRCLK
+      S36:
+        description: GPIO16 to SJ1.1
+        name: GPIO16
+      S37:
+        description: No PCB connection
+        name: GPIO26
+      S38:
+        description: Local header pads only
+        name: GPIO20
+      S39:
+        description: Ground return
+        name: GND
+      S4:
+        description: 5 V supply
+        name: 5.0V
+      S40:
+        description: Host GPIO21, net I2S_DIN to U3.1
+        name: I2S_DIN
+      S5:
+        description: Host SCL, net PI_SCL to IC1.2
+        name: PI_SCL
+      S6:
+        description: Ground return
+        name: GND
+      S7:
+        description: No PCB connection
+        name: GPIO4
+      S8:
+        description: Host TXD, net PI_TX to IC1.38
+        name: PI_TX
+      S9:
+        description: Ground return
+        name: GND
+  TP29:
+    include: true
+    pins:
+      P$1:
+        description: Capacitive touch channel 3
+        name: CAPTOUCH3
+  TP30:
+    include: true
+    pins:
+      P$1:
+        description: Capacitive touch channel 1
+        name: CAPTOUCH1
+  TP31:
+    include: true
+    pins:
+      P$1:
+        description: Capacitive touch channel 4
+        name: CAPTOUCH4
+  TP32:
+    include: true
+    pins:
+      P$1:
+        description: Capacitive touch channel 2
+        name: CAPTOUCH2
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_hat_current
 id: oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_hat_current
@@ -303,11 +303,12 @@ project_github_user: adafruit
 project_match_blocked: {}
 project_match_overrides: {}
 project_review_notes:
-- The plated alligator clip contacts are part of the PCB. The Eagle schematic and layout agree on TP29 on CAPTOUCH3,
-  TP30 on CAPTOUCH1, TP31 on CAPTOUCH4, TP32 on CAPTOUCH2.
-- RPI1 uses the PI_HAT_SMTTHM_SLOTS footprint. The Eagle board and schematic agree on 80 mapped lands. Each host
-  position has two lands. Both positions are shown. Pads 41 and 42 are isolated round copper marks without schematic
-  pins.
+- The plated alligator clip contacts are part of the PCB. The Eagle schematic and
+  layout agree on TP29 on CAPTOUCH3, TP30 on CAPTOUCH1, TP31 on CAPTOUCH4, TP32 on
+  CAPTOUCH2.
+- RPI1 uses the PI_HAT_SMTTHM_SLOTS footprint. The Eagle board and schematic agree
+  on 80 mapped lands. Each host position has two lands. Both positions are shown.
+  Pads 41 and 42 are isolated round copper marks without schematic pins.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -326,4 +327,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_crickit_pcbs
 taxonomy_6: adafruit_crickit_hat
 taxonomy_7: current
-

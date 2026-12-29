@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · Adafruit Cyber Deck HAT
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0514 · f94001
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_cyberdeck_pcb_adafruit_cyber_deck_hat_current/README.md) · [Board pattern](../../../board_pattern_passive_adapter_raspberry_pi/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_cyberdeck_pcb_adafruit_cyber_deck_hat_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_cyberdeck_pcb_adafruit_cyber_deck_hat_current/README.md) · [Board pattern](../../../board_pattern_adapter/example/example_0073/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_cyberdeck_pcb_adafruit_cyber_deck_hat_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 65.1597 × 77.4737 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Adafruit 0.54 Alphanumeric
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0709 · b0362f
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_0_54_alphanumeric_current/README.md) · [Board pattern](../../../board_pattern_display_breakout/example/example_0020/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_0_54_alphanumeric_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_0_54_alphanumeric_current/README.md) · [Board pattern](../../../board_pattern_display_alphanumeric/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_0_54_alphanumeric_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 50.8 × 27.94 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

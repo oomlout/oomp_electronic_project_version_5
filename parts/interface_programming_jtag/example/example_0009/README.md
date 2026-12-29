@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # JTAG · Adafruit Metro ESP32 S2
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [JTAG](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [JTAG](../../README.md)
 
 interface_programming_jtag · example_0009 · aa550e
 
 Test clock and mode select control the serial test chain. Check the data paths as well.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_metro_esp32_s2_pcb_adafruit_metro_esp32_s2_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_arduino/example/example_0013/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_metro_esp32_s2_pcb_adafruit_metro_esp32_s2_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_metro_esp32_s2_pcb_adafruit_metro_esp32_s2_current/README.md) · [Board pattern](../../../board_pattern_mcu_esp32/example/example_0027/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_metro_esp32_s2_pcb_adafruit_metro_esp32_s2_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 53.34 × 68.58 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

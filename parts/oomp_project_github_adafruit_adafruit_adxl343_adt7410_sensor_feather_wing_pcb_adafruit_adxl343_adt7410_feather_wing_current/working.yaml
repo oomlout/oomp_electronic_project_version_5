@@ -1,3 +1,91 @@
+connector_overrides:
+  MS1:
+    include: true
+    pins:
+      '1':
+        description: Also routed to JP3.16
+        name: '!RESET'
+      '10':
+        description: Also routed to JP3.7
+        name: A5
+      '11':
+        description: Also routed to JP3.6
+        name: SCK
+      '12':
+        description: Also routed to JP3.5
+        name: MOSI
+      '13':
+        description: Also routed to JP3.4
+        name: MISO
+      '14':
+        description: Also routed to JP3.3
+        name: RX
+      '15':
+        description: Also routed to JP3.2
+        name: TX
+      '16':
+        description: Also routed to JP3.1
+        name: RESERVED
+      '17':
+        description: I2C data
+        name: SDA
+      '18':
+        description: I2C clock
+        name: SCL
+      '19':
+        description: Also routed to JP2.10
+        name: D5
+      '2':
+        description: 3.3 V rail
+        name: 3V3
+      '20':
+        description: Also routed to JP2.9
+        name: D6
+      '21':
+        description: Also routed to JP2.8
+        name: D9
+      '22':
+        description: Also routed to JP2.7
+        name: D10
+      '23':
+        description: Also routed to JP2.6
+        name: D11
+      '24':
+        description: Also routed to JP2.5
+        name: D12
+      '25':
+        description: Also routed to JP2.4
+        name: D13
+      '26':
+        description: USB supply
+        name: USB
+      '27':
+        description: Also routed to JP2.2
+        name: EN
+      '28':
+        description: Feather battery rail
+        name: VBAT
+      '3':
+        description: Also routed to JP3.14
+        name: AREF
+      '4':
+        description: Ground return
+        name: GND
+      '5':
+        description: Also routed to JP3.12
+        name: A0
+      '6':
+        description: Also routed to JP3.11
+        name: A1
+      '7':
+        description: Also routed to JP3.10
+        name: A2
+      '8':
+        description: Also routed to JP3.9
+        name: A3
+      '9':
+        description: Also routed to JP3.8
+        name: A4
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_adafruit_adafruit_adxl343_adt7410_sensor_feather_wing_pcb_adafruit_adxl343_adt7410_feather_wing_current
 id: oomp_project_github_adafruit_adafruit_adxl343_adt7410_sensor_feather_wing_pcb_adafruit_adxl343_adt7410_feather_wing_current
@@ -43,8 +131,8 @@ project_products:
   provider: adafruit
   title: Adafruit ADXL343 + ADT7410 Sensor FeatherWing
 project_review_notes:
-- The Eagle schematic and PCB agree on 28 host signals per header at MS1. P$1 and P$2 are mounting holes. The pin
-  table follows the numbered contacts.
+- The Eagle schematic and PCB agree on 28 host signals per header at MS1. P$1 and
+  P$2 are mounting holes. The pin table follows the numbered contacts.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -64,92 +152,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_adxl343_adt7410_sensor_feather_wing_pcb
 taxonomy_6: adafruit_adxl343_adt7410_feather_wing
 taxonomy_7: current
-connector_overrides:
-  MS1:
-    include: true
-    pins:
-      '1':
-        name: '!RESET'
-        description: Also routed to JP3.16
-      '2':
-        name: 3V3
-        description: 3.3 V rail
-      '3':
-        name: AREF
-        description: Also routed to JP3.14
-      '4':
-        name: GND
-        description: Ground return
-      '5':
-        name: A0
-        description: Also routed to JP3.12
-      '6':
-        name: A1
-        description: Also routed to JP3.11
-      '7':
-        name: A2
-        description: Also routed to JP3.10
-      '8':
-        name: A3
-        description: Also routed to JP3.9
-      '9':
-        name: A4
-        description: Also routed to JP3.8
-      '10':
-        name: A5
-        description: Also routed to JP3.7
-      '11':
-        name: SCK
-        description: Also routed to JP3.6
-      '12':
-        name: MOSI
-        description: Also routed to JP3.5
-      '13':
-        name: MISO
-        description: Also routed to JP3.4
-      '14':
-        name: RX
-        description: Also routed to JP3.3
-      '15':
-        name: TX
-        description: Also routed to JP3.2
-      '16':
-        name: RESERVED
-        description: Also routed to JP3.1
-      '17':
-        name: SDA
-        description: I2C data
-      '18':
-        name: SCL
-        description: I2C clock
-      '19':
-        name: D5
-        description: Also routed to JP2.10
-      '20':
-        name: D6
-        description: Also routed to JP2.9
-      '21':
-        name: D9
-        description: Also routed to JP2.8
-      '22':
-        name: D10
-        description: Also routed to JP2.7
-      '23':
-        name: D11
-        description: Also routed to JP2.6
-      '24':
-        name: D12
-        description: Also routed to JP2.5
-      '25':
-        name: D13
-        description: Also routed to JP2.4
-      '26':
-        name: USB
-        description: USB supply
-      '27':
-        name: EN
-        description: Also routed to JP2.2
-      '28':
-        name: VBAT
-        description: Feather battery rail
-

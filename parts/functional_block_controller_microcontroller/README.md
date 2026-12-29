@@ -53,7 +53,7 @@
 - [Attiny841](../functional_block_controller_microcontroller_attiny841/README.md)
 - [Attiny85](../functional_block_controller_microcontroller_attiny85/README.md)
 - [Attiny8520](../functional_block_controller_microcontroller_attiny8520/README.md)
-- [Avr](../functional_block_controller_microcontroller_avr/README.md)
+- [AVR](../functional_block_controller_microcontroller_avr/README.md)
 - [Ch32v203](../functional_block_controller_microcontroller_ch32v203/README.md)
 - [Ch549g](../functional_block_controller_microcontroller_ch549g/README.md)
 - [CH552](../functional_block_controller_microcontroller_ch552/README.md)

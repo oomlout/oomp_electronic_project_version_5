@@ -76,7 +76,7 @@ The last fabrication report lists **92 DRC violations** (36 errors and 56 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c691f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_bicolor_bargraph_24_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [example_0009](../board_pattern_display_breakout/example/example_0009/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [bargraph](../../navigation/board_pattern/display/bargraph/README.md) / [example_0001](../board_pattern_display_bargraph/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit bicolor bargraph 24 modules">](oomp_normalized/presentation/module_square.svg)
 

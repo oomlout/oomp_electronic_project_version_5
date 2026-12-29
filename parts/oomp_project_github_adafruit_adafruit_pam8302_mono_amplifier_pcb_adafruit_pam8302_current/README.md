@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 16 eligible references (68.8%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 22 footprints. The last render placed 9 component models. Check model coverage for U1, X1, VR1, FB2, FB1. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **12 of 16 eligible references (75.0%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 22 footprints. The last render placed 9 component models. Check model coverage for U1, X1, VR1, FB2, FB1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,6 +49,7 @@ OOMP matched **11 of 16 eligible references (68.8%)**. Those matches cover 7 dis
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_5_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2 | 2 | [`electronic_resistor_0805_100_ohm`](https://oom.lt/electronic_resistor_0805_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | [`electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr`](https://oom.lt/electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 | U$10, U$11 | 2 | [`mechanical_mounting_hole_2_2_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_2_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -57,7 +58,6 @@ OOMP matched **11 of 16 eligible references (68.8%)**. Those matches cover 7 dis
 | --- | --- | --- | --- |
 | FB1 | Ferrite | _0805 | The component value could not be normalized into an OOMP ID. |
 | FB2 | Ferrite | _0805 | The component value could not be normalized into an OOMP ID. |
-| U1 | PAM8302AASCR | MSOP8_0.65MM | No supported OOMP component family could be inferred. |
 | VR1 | 10K trim | TRIMPOT_BOURNS_3303W | No supported OOMP component family could be inferred. |
 | X1 | TERMBLOCK_1X2 | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 
@@ -79,7 +79,7 @@ The last fabrication report lists **55 DRC violations** (2 errors and 53 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73232b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pam8302_mono_amplifier_pcb_adafruit_pam8302_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0025](../board_pattern_audio/example/example_0025/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0025](../board_pattern_audio/example/example_0025/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit PAM8302 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -94,7 +94,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Amplifier · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73232b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0017](../functional_block_audio_amplifier/example/example_0017/README.md)<br>↳ Local bypass · C3 10uF · VCC to GND | U1 PAM8302AASCR (unmatched) · VR1 10K trim (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C2 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [R1 100](https://oom.lt/electronic_resistor_0805_100_ohm) · [R2 100](https://oom.lt/electronic_resistor_0805_100_ohm) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B1 · Amplifier · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73232b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0017](../functional_block_audio_amplifier/example/example_0017/README.md)<br>↳ Local bypass · C3 10uF · VCC to GND | [U1 PAM8302AASCR](https://oom.lt/electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr) · VR1 10K trim (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C2 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [R1 100](https://oom.lt/electronic_resistor_0805_100_ohm) · [R2 100](https://oom.lt/electronic_resistor_0805_100_ohm) · [R3 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Output filter · FB1 · Ferrite

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **36 of 54 eligible references (66.7%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 92 other references. The PCB contains 63 footprints. The last render placed 32 component models. Check model coverage for LED1, JP2, D2, R10, PC2, U6, DOWN0, U1, SENSE0, U5, U3, SW1, RST0, X5, UP0, JP3. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **41 of 54 eligible references (75.9%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 92 other references. The PCB contains 63 footprints. The last render placed 32 component models. Check model coverage for LED1, JP2, D2, R10, PC2, U6, DOWN0, U1, SENSE0, U5, U3, SW1, RST0, X5, UP0, JP3. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -51,11 +51,15 @@ OOMP matched **36 of 54 eligible references (66.7%)**. Those matches cover 13 di
 | L0 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2, R3, R6, R7, R16 | 6 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R9 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R10 | 1 | [`electronic_resistor_array_4_x_0603_convex_5100_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_5100_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | unmatched |
 | R17 | 1 | [`electronic_resistor_0603_1000000_ohm`](https://oom.lt/electronic_resistor_0603_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1, U5 | 2 | [`electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118`](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U4 | 1 | [`electronic_sensor_accelerometer_lga_16_st_lis3dhtr`](https://oom.lt/electronic_sensor_accelerometer_lga_16_st_lis3dhtr) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U6 | 1 | [`electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8`](https://oom.lt/electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 | U$14, U$19, U$22, U$24 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | UNK3VON0, UNK5VON0 | 2 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| X5 | 1 | [`electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12`](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 
 ### Unmatched parts
 
@@ -67,18 +71,13 @@ OOMP matched **36 of 54 eligible references (66.7%)**. Those matches cover 13 di
 | JP3 | 2x10_SMT_F | 2X10_SMT_FEMALE | Component family was inferred, but package size was not. |
 | LED1 | WS2812B_3535FULL | LED3535_FULLPADS | Component family was inferred, but package size was not. |
 | PC2 | 100uF/6.3V | PANASONIC_D | No supported OOMP component family could be inferred. |
-| R10 | 5.1K Pack | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
 | RST0 | TL3330AF260QG | SPST_TACTILE_RA | PCB pad count or mounting type conflicts with the inferred part. |
 | SENSE0 | JST PH 3 | JSTPH3 | No supported OOMP component family could be inferred. |
 | SW1 | KMR2 | BTN_RKB2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | TP1 | SEWTAP_SMTNUTM3 | SMT_NUT_3MM | Component family was inferred, but package size was not. |
 | TP2 | SEWTAP_SMTNUTM3 | SMT_NUT_3MM | Component family was inferred, but package size was not. |
-| U1 | 74AHCT245 | TSSOP20 | No supported OOMP component family could be inferred. |
 | U3 | ESP32-S3-WROOM | S3-WROOM32 | No supported OOMP component family could be inferred. |
-| U5 | 74AHCT245 | TSSOP20 | No supported OOMP component family could be inferred. |
-| U6 | ALS-PT19 | ALS-PT19-315C | Component family was inferred, but package size was not. |
 | UP0 | TL3330AF260QG | SPST_TACTILE_RA | No supported OOMP component family could be inferred. |
-| X5 | USB TYPE C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -98,7 +97,7 @@ The last fabrication report lists **310 DRC violations** (83 errors and 227 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bf51b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_matrix_portal_s3_pcb_adafruit_matrix_portal_s3_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting_controller](../../navigation/board_pattern/lighting_controller/README.md) / [example_0001](../board_pattern_lighting_controller/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [controller](../../navigation/board_pattern/lighting/controller/README.md) / [example_0001](../board_pattern_lighting_controller/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Matrix Portal S3 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -133,7 +132,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Resistor network · R10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bf51b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0014](../functional_block_configuration_resistor_network/example/example_0014/README.md) | R10 5.1K Pack (unmatched) |
+| [B3 · Resistor network · R10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bf51b&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0014](../functional_block_configuration_resistor_network/example/example_0014/README.md) | [R10 5.1K Pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_5100_ohm_8_pin) |
 
 <a name="circuit-4"></a>
 ### Indicator · 2 × GREEN
@@ -180,7 +179,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Optical sensor · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bf51b&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [phototransistor](../../navigation/functional_block/sensor/optical/phototransistor/README.md) / [example_0001](../functional_block_sensor_optical_phototransistor/example/example_0001/README.md) | U6 ALS-PT19 (unmatched) |
+| [B10 · Optical sensor · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bf51b&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [phototransistor](../../navigation/functional_block/sensor/optical/phototransistor/README.md) / [example_0001](../functional_block_sensor_optical_phototransistor/example/example_0001/README.md) | [U6 ALS-PT19](https://oom.lt/electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8) |
 
 <a name="circuit-10"></a>
 ### Capacitor · 2 × 1uF
@@ -248,7 +247,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B24 · USB · X5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bf51b&block=B24)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0007](../functional_block_connector_usb/example/example_0007/README.md) | X5 USB TYPE C (unmatched) |
+| [B24 · USB · X5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bf51b&block=B24)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0007](../functional_block_connector_usb/example/example_0007/README.md) | [X5 USB TYPE C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) |
 
 <a name="circuit-19"></a>
 ### Switch · 3 × TL3330AF260QG · KMR2
@@ -265,8 +264,8 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B29 · Integrated · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bf51b&block=B29)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [example_0001](../functional_block_level_translation_integrated/example/example_0001/README.md) | U1 74AHCT245 (unmatched) |
-| [B30 · Integrated · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bf51b&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [example_0002](../functional_block_level_translation_integrated/example/example_0002/README.md) | U5 74AHCT245 (unmatched) |
+| [B29 · Integrated · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bf51b&block=B29)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [example_0001](../functional_block_level_translation_integrated/example/example_0001/README.md) | [U1 74AHCT245](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118) |
+| [B30 · Integrated · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0bf51b&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [example_0002](../functional_block_level_translation_integrated/example/example_0002/README.md) | [U5 74AHCT245](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118) |
 
 <a name="circuit-21"></a>
 ### Addressable LED · LED1 · WS2812B_3535FULL

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **26 of 36 eligible references (72.2%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 49 other references. The PCB contains 41 footprints. The last render placed 25 component models. Check model coverage for U1, SW3, IC1, D1, Y1, D2, IC3, D3, SW2, X3, LED1.
+OOMP matched **29 of 36 eligible references (80.6%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 49 other references. The PCB contains 41 footprints. The last render placed 25 component models. Check model coverage for U1, SW3, IC1, D1, Y1, D2, IC3, D3, SW2, X3, LED1.
 
 ### Matched parts
 
@@ -54,21 +54,20 @@ OOMP matched **26 of 36 eligible references (72.2%)**. Those matches cover 12 di
 | R1, R2, R5 | 3 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3, R4 | 2 | [`electronic_resistor_0402_22_ohm`](https://oom.lt/electronic_resistor_0402_22_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6, R7, R11 | 3 | [`electronic_resistor_0402_1000_ohm`](https://oom.lt/electronic_resistor_0402_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW2, SW3 | 2 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | unmatched |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| X3 | 1 | [`electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329`](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) | 4UCONN-20329 contact map consistent, probable geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D1 | NSR0320 | SOD-323F | Component family was inferred, but package size was not. |
-| D2 | NSR0320 | SOD-323F | Component family was inferred, but package size was not. |
-| D3 | NSR0320 | SOD-323F | Component family was inferred, but package size was not. |
+| D1 | NSR0320 | SOD-323F | different land dimensions |
+| D2 | NSR0320 | SOD-323F | different land dimensions |
+| D3 | NSR0320 | SOD-323F | different land dimensions |
 | IC1 | 74HCT1G125DBV | SC70-5 | No supported OOMP component family could be inferred. |
 | LED1 | WS2812B_SK6805_1515 | SK6805_1515 | Component family was inferred, but package size was not. |
-| SW2 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
-| SW3 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | U1 | GD25x16 | USON8_4X4 | No supported OOMP component family could be inferred. |
-| X3 | microUSB | 4UCONN_20329_NARROW | No supported OOMP component family could be inferred. |
 | Y1 | 12MHZ | CRYSTAL_2.5X2 | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -89,7 +88,7 @@ The last fabrication report lists **355 DRC violations** (209 errors and 146 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1f2a53) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_rp2040_pcb_adafruit_itsy_bitsy_rp2040_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [rp2040](../../navigation/board_pattern/mcu_breakout/rp2040/README.md) / [example_0001](../board_pattern_mcu_breakout_rp2040/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [rp2040](../../navigation/board_pattern/mcu/rp2040/README.md) / [example_0004](../board_pattern_mcu_rp2040/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Itsy Bitsy RP2040 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -109,7 +108,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Diode or · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1f2a53&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [diode_or](../../navigation/functional_block/power_supply/diode_or/README.md) / [example_0002](../functional_block_power_supply_diode_or/example/example_0002/README.md) | D1 NSR0320 (unmatched) · D2 NSR0320 (unmatched) |
+| [B1 · Diode or · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1f2a53&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [diode_or](../../navigation/functional_block/power_supply/diode_or/README.md) / [example_0002](../functional_block_power_supply_diode_or/example/example_0002/README.md) | [D1 NSR0320](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g) (candidate) · [D2 NSR0320](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g) (candidate) |
 
 <a name="circuit-2"></a>
 ### Crystal network · Y1 · 12MHZ
@@ -123,14 +122,14 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Boot · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1f2a53&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0002](../functional_block_programming_boot/example/example_0002/README.md) | SW3 KMR2 (unmatched) · D3 NSR0320 (unmatched) · [R11 1K](https://oom.lt/electronic_resistor_0402_1000_ohm) |
+| [B3 · Boot · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1f2a53&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0002](../functional_block_programming_boot/example/example_0002/README.md) | [SW3 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) · [D3 NSR0320](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g) (candidate) · [R11 1K](https://oom.lt/electronic_resistor_0402_1000_ohm) |
 
 <a name="circuit-4"></a>
 ### Usb filter · X3 · microUSB
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Usb filter · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1f2a53&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_filter](../../navigation/functional_block/communication/usb_filter/README.md) / [example_0001](../functional_block_communication_usb_filter/example/example_0001/README.md) | X3 microUSB (unmatched) · [R3 22](https://oom.lt/electronic_resistor_0402_22_ohm) · [R4 22](https://oom.lt/electronic_resistor_0402_22_ohm) |
+| [B4 · Usb filter · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1f2a53&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_filter](../../navigation/functional_block/communication/usb_filter/README.md) / [example_0001](../functional_block_communication_usb_filter/example/example_0001/README.md) | [X3 microUSB](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) · [R3 22](https://oom.lt/electronic_resistor_0402_22_ohm) · [R4 22](https://oom.lt/electronic_resistor_0402_22_ohm) |
 
 <a name="circuit-5"></a>
 ### Activity · L0 · RED
@@ -230,7 +229,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B20 · Reset · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1f2a53&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0010](../functional_block_programming_reset/example/example_0010/README.md) | SW2 KMR2 (unmatched) |
+| [B20 · Reset · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1f2a53&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0010](../functional_block_programming_reset/example/example_0010/README.md) | [SW2 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-18"></a>
 ### Reset bias · R5 · 10K

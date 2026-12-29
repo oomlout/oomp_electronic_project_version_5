@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **15 of 22 eligible references (68.2%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 51 other references. The PCB contains 44 footprints. The last render placed 11 component models. Check model coverage for SW1, U2, X2, LED4, LED1, X1, LED3, U1, LED2, SW2, Y1.
+OOMP matched **16 of 22 eligible references (72.7%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 51 other references. The PCB contains 44 footprints. The last render placed 11 component models. Check model coverage for SW1, U2, X2, LED4, LED1, X1, LED3, U1, LED2, SW2, Y1.
 
 ### Matched parts
 
@@ -52,12 +52,12 @@ OOMP matched **15 of 22 eligible references (68.2%)**. Those matches cover 9 dis
 | R1, R2, R3, R7 | 4 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4 | 1 | [`electronic_resistor_0805_0_ohm`](https://oom.lt/electronic_resistor_0805_0_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R6 | 2 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, nominal geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| SW1 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | SW2 | KMR2 | EG1390 | No supported OOMP component family could be inferred. |
 | U1 | nrf51822_32KB | BLE_MODULE_RAYTAC_MDBT40 | No supported OOMP component family could be inferred. |
 | U2 | FT231XQ-x | QFN20_4MM | No supported OOMP component family could be inferred. |
@@ -83,7 +83,7 @@ The last fabrication report lists **186 DRC violations** (17 errors and 169 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=764437) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_bluefruit_le_usb_friend_and_sniffer_pcb_adafruit_bluefruit_le_usb_friend_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [bluetooth_usb](../../navigation/board_pattern/radio/bluetooth_usb/README.md) / [example_0002](../board_pattern_radio_bluetooth_usb/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [bluetooth](../../navigation/board_pattern/radio/bluetooth/README.md) / [example_0009](../board_pattern_radio_bluetooth/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Bluefruit LE USB Friend modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -160,7 +160,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B13 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=764437&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0183](../functional_block_input_switch/example/example_0183/README.md) | SW1 KMR2 (unmatched) |
+| [B13 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=764437&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0183](../functional_block_input_switch/example/example_0183/README.md) | [SW1 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 | [B14 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=764437&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0184](../functional_block_input_switch/example/example_0184/README.md) | SW2 KMR2 (unmatched) |
 
 <a name="circuit-9"></a>

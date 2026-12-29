@@ -72,7 +72,7 @@ The last fabrication report lists **6 DRC violations** (0 errors and 6 warnings)
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=68b190) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_lm4040_voltage_reference_pcb_adafruit_lm4040_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [voltage_reference](../../navigation/board_pattern/voltage_reference/README.md) / [example_0001](../board_pattern_voltage_reference/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [voltage_reference](../../navigation/board_pattern/analog/voltage_reference/README.md) / [example_0001](../board_pattern_analog_voltage_reference/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit LM4040 modules">](oomp_normalized/presentation/module_square.svg)
 

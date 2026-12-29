@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **7 of 10 eligible references (70.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 10 other references. The PCB contains 13 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **9 of 10 eligible references (90.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 10 other references. The PCB contains 13 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -26,6 +26,8 @@ OOMP matched **7 of 10 eligible references (70.0%)**. Those matches cover 4 dist
 | C1 | 1 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_5_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| RSHUNT0 | 1 | [`electronic_resistor_2512_0_1_ohm`](https://oom.lt/electronic_resistor_2512_0_1_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U1 | 1 | [`electronic_ic_power_management_high_side_current_monitor_sot_23_5_texas_instruments_ina169na_3k`](https://oom.lt/electronic_ic_power_management_high_side_current_monitor_sot_23_5_texas_instruments_ina169na_3k) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U$7, U$8, U$9, U$10 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -33,8 +35,6 @@ OOMP matched **7 of 10 eligible references (70.0%)**. Those matches cover 4 dist
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | J1 | TERMBLOCK_1X2 | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
-| RSHUNT0 | 0.1/1% (PT2512FK-070R1L) | 2512 | The exact normalized component is not present in the OOMP parts directory. |
-| U1 | INA169 | SOT23-5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -50,7 +50,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d317c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ina169_breakout_pcb_adafruit_ina169_cur_power_monitor_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0004](../board_pattern_sensor_breakout/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [current](../../navigation/board_pattern/sensor/current/README.md) / [example_0005](../board_pattern_sensor_current/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit INA169 Cur Power Monitor modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -65,14 +65,14 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Current sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d317c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [ina169](../../navigation/functional_block/sensor/current/ina169/README.md) / [example_0001](../functional_block_sensor_current_ina169/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1µF · VCC to GND | U1 INA169 (unmatched) · [C1 0.1µF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B1 · Current sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d317c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [ina169](../../navigation/functional_block/sensor/current/ina169/README.md) / [example_0001](../functional_block_sensor_current_ina169/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1µF · VCC to GND | [U1 INA169](https://oom.lt/electronic_ic_power_management_high_side_current_monitor_sot_23_5_texas_instruments_ina169na_3k) · [C1 0.1µF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
 <a name="circuit-2"></a>
 ### Current sensor · RSHUNT0 · 0.1/1% (PT2512FK-070R1L)
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Current sensor · RSHUNT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d317c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [shunt](../../navigation/functional_block/sensor/current/shunt/README.md) / [example_0001](../functional_block_sensor_current_shunt/example/example_0001/README.md) | RSHUNT0 0.1/1% (PT2512FK-070R1L) (unmatched) |
+| [B2 · Current sensor · RSHUNT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d317c&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [shunt](../../navigation/functional_block/sensor/current/shunt/README.md) / [example_0001](../functional_block_sensor_current_shunt/example/example_0001/README.md) | [RSHUNT0 0.1/1% (PT2512FK-070R1L)](https://oom.lt/electronic_resistor_2512_0_1_ohm) |
 
 <a name="circuit-3"></a>
 ### Rail bias · R1 · 10K

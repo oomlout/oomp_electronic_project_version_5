@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # UART · Spark Fun Digi XBee Regulated Qwiic
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0273 · 814b21
 

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Spark Fun Level Translator PCA9306
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0638 · 9f54c2
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_pca9306_level_translator_breakout_spark_fun_level_translator_pca9306_current/README.md) · [Board pattern](../../../board_pattern_level_translation/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_pca9306_level_translator_breakout_spark_fun_level_translator_pca9306_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_pca9306_level_translator_breakout_spark_fun_level_translator_pca9306_current/README.md) · [Board pattern](../../../board_pattern_interface_level_translation/example/example_0010/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_pca9306_level_translator_breakout_spark_fun_level_translator_pca9306_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 19.05 × 12.7 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

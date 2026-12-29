@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # USB data · SAMD21 Pro RF
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [USB data](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [USB data](../../README.md)
 
 interface_digital_usb · example_0215 · 94df72
 
 Look for a differential data pair. A USB-shaped power input alone does not establish a data connection.
 
-[Board overview](../../../oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_wireless/example/example_0004/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/README.md) · [Board pattern](../../../board_pattern_mcu_samd/example/example_0014/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_samd21_pro_rf_samd21_pro_rf_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 44.45 × 30.48 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

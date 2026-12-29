@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "c3ac8d56a1bc0135e22a38b70019447d558f6b7f1f67d3fe61a6c3e75db92e16",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "7b259955f6ef8b26100372d77b7c0734ce3cad0e3058e57d3beb5e50f365297e",
   "pcb_sha256": "eedd6353d1af26e6059645cfff7bd349ef63d7cd858c36b282eadb0f71aed472",
   "references": {
     "#+3V1": {
@@ -429,21 +429,37 @@
       "candidates": []
     },
     "BOOT0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "EVQQ2",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "EVQ-Q2 contact map consistent, minimum met geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "8a3e0e205083",
+        "wiring": "2070682db960",
+        "footprint": "minimum met",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 20.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "EVQ-Q2 contact map consistent, minimum met geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "C1": {
       "status": "matched",
@@ -530,6 +546,15 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+          "score": 0.9828,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "same normalized value"
+          ]
+        },
+        {
           "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
           "score": 0.9825,
           "reasons": [
@@ -558,15 +583,6 @@
         },
         {
           "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt_avx_taja475k016rnej",
-          "score": 0.7511,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_20_volt_avx_taja475k020rnej",
           "score": 0.7511,
           "reasons": [
             "same component family",

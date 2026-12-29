@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · Adafruit AR1100
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0265 · 7f0f0e
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/README.md) · [Board pattern](../../../board_pattern_touch_controller_usb/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/README.md) · [Board pattern](../../../board_pattern_input_touch/example/example_0011/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_ar1100_resistive_touch_controller_pcb_adafruit_ar1100_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 27.94 × 20.32 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

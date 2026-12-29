@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 15 eligible references (33.3%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 24 footprints. Assembly placement coverage is unavailable.
+OOMP matched **7 of 15 eligible references (46.7%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 24 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -27,6 +27,7 @@ OOMP matched **5 of 15 eligible references (33.3%)**. Those matches cover 4 dist
 | D2 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4, R13 | 2 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U3, U5 | 2 | [`electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118`](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -37,10 +38,8 @@ OOMP matched **5 of 15 eligible references (33.3%)**. Those matches cover 4 dist
 | JP15 | HEADER-2X8_SHROUDED | 2X08_SHROUDED | Component family was inferred, but package size was not. |
 | MATRIX_PWR0 | PINHEAD | TERMBLOCK508 | No supported OOMP component family could be inferred. |
 | Q1 | AON3414 | POWERPAK-1212-8 | Component family was inferred, but package size was not. |
-| Q2 | AON7401 | POWERDI3333 | Component family was inferred, but package size was not. |
+| Q2 | AON7401 | POWERDI3333 | Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads. |
 | RPI1 | RASPBERRYPI_BPLUS_BONNET_THMSMT | PI_BONNET_THMSMT | PCB pad count or mounting type conflicts with the inferred part. |
-| U3 | 74AHCT245 | TSSOP20 | No supported OOMP component family could be inferred. |
-| U5 | 74AHCT245 | TSSOP20 | No supported OOMP component family could be inferred. |
 | X1 | 2.1mm DC | DCJACK_2MM_PTH | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -57,7 +56,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdefc3) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_rgb_matrix_bonnet_pcb_adafruit_rgb_matrix_bonnet_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [matrix](../../navigation/board_pattern/display_shield/matrix/README.md) / [example_0002](../board_pattern_display_shield_matrix/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [led_matrix](../../navigation/board_pattern/display/led_matrix/README.md) / [example_0009](../board_pattern_display_led_matrix/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit RGB Matrix Bonnet modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -74,7 +73,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Power input · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdefc3&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [power_input](../../navigation/functional_block/protection/power_input/README.md) / [example_0002](../functional_block_protection_power_input/example/example_0002/README.md) | IC3 MAX4866T (unmatched) · Q1 AON3414 (unmatched) · Q2 AON7401 (unmatched) · [R13 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
+| [B1 · Power input · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdefc3&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [power_input](../../navigation/functional_block/protection/power_input/README.md) / [example_0002](../functional_block_protection_power_input/example/example_0002/README.md) | IC3 MAX4866T (unmatched) · Q1 AON3414 (unmatched) · [Q2 AON7401](https://oom.lt/electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aon7401) (candidate) · [R13 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
 
 <a name="circuit-2"></a>
 ### Indicator · D2 · green
@@ -150,8 +149,8 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Bus transceiver · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdefc3&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0007](../functional_block_logic_bus_transceiver/example/example_0007/README.md) | U3 74AHCT245 (unmatched) |
-| [B12 · Bus transceiver · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdefc3&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0008](../functional_block_logic_bus_transceiver/example/example_0008/README.md) | U5 74AHCT245 (unmatched) |
+| [B11 · Bus transceiver · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdefc3&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0007](../functional_block_logic_bus_transceiver/example/example_0007/README.md) | [U3 74AHCT245](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118) |
+| [B12 · Bus transceiver · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdefc3&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0008](../functional_block_logic_bus_transceiver/example/example_0008/README.md) | [U5 74AHCT245](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

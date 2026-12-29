@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "871bb9fee053304c72c6600547071c1b284c05f7fc4fe1c453b93d9242f533e2",
-  "analysis_sha256": "ab9f9dd4fcf8d917d5032b4a8964f8ba9a97c39f259229f04b1e325242cfceb5",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "d4594785e20d4220e4755accdeeb201da0f7a77bf55ac21e23bb10eb4afe6efb",
   "pcb_sha256": "2a03d34550184b67da27f6ec26cdb3e04f66d51487e9b4021236bf81beff7af8",
   "references": {
     "#FRAME1": {
@@ -1874,21 +1874,22 @@
       "candidates": []
     },
     "ESD0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_esd_array_sot_23_6_stmicroelectronics_usblc6_2sc6",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_diode_esd_array_sot_23_6_stmicroelectronics_usblc6_2sc6",
       "inferred": {
-        "kind": null,
+        "kind": "diode",
         "package_size": null,
         "value": "USBLC6-2SC6",
         "mpn": "USBLC6-2SC6"
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "FID1": {
       "status": "not_applicable",
@@ -2128,6 +2129,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+          "score": 0.1636,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
           "score": 0.1622,
           "reasons": [
@@ -2149,15 +2157,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0603_30_ohm",
-          "score": 0.1083,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0603_470_ohm",
-          "score": 0.1068,
+          "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+          "score": 0.1565,
           "reasons": [
             "same component family"
           ]
@@ -2719,21 +2720,22 @@
       "candidates": []
     },
     "POWER0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "SSSS811101",
         "mpn": "SSSS811101"
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "RBL1": {
       "status": "matched",
@@ -3331,7 +3333,7 @@
       "candidates": []
     },
     "TOUCH1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -3343,12 +3345,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Capacitive touch electrodes formed in the PCB."
       ],
       "candidates": []
     },
     "TOUCH2": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -3360,12 +3362,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Capacitive touch electrodes formed in the PCB."
       ],
       "candidates": []
     },
     "TOUCH3": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -3377,12 +3379,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Capacitive touch electrodes formed in the PCB."
       ],
       "candidates": []
     },
     "TOUCH4": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -3394,12 +3396,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Capacitive touch electrodes formed in the PCB."
       ],
       "candidates": []
     },
     "TOUCH5": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -3411,12 +3413,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Capacitive touch electrodes formed in the PCB."
       ],
       "candidates": []
     },
     "TOUCH6": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -3428,12 +3430,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Capacitive touch electrodes formed in the PCB."
       ],
       "candidates": []
     },
     "TOUCH7": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -3445,12 +3447,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Capacitive touch electrodes formed in the PCB."
       ],
       "candidates": []
     },
     "TOUCH8": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -3462,12 +3464,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Capacitive touch electrodes formed in the PCB."
       ],
       "candidates": []
     },
     "TOUCH9": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -3479,7 +3481,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Capacitive touch electrodes formed in the PCB."
       ],
       "candidates": []
     },
@@ -3569,38 +3571,40 @@
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_buck_converter_adjustable_sot_23_5_texas_instruments_tlv62569dbvr",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_power_management_buck_converter_adjustable_sot_23_5_texas_instruments_tlv62569dbvr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "TLV62569",
         "mpn": "TLV62569DBVR"
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MPR121",
         "mpn": "MPR121QR2"
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U$1": {
       "status": "not_applicable",
@@ -3637,11 +3641,11 @@
       "candidates": []
     },
     "USB0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
       "inferred": {
         "kind": "connector",
         "package_size": null,
@@ -3649,45 +3653,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
-          "score": 0.4019,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-          "score": 0.3637,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-          "score": 0.3582,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
-          "score": 0.3273,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.3025,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "exact_order"
     }
   }
 }

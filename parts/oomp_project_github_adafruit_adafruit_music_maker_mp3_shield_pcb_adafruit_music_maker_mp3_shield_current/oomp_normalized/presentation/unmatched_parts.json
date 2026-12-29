@@ -1,5 +1,5 @@
 {
-  "count": 18,
+  "count": 17,
   "components": [
     {
       "reference": "C1",
@@ -634,17 +634,40 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
         "inferred": {
-          "kind": null,
+          "kind": "switch",
           "package_size": null,
           "value": "SPST_TACT-EVQQ2",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "net conflict"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
+            "score": 0.9,
+            "reasons": [
+              "net conflict"
+            ]
+          }
+        ],
+        "variant_review": {
+          "decision": "conflict",
+          "geometry": "8a3e0e205083",
+          "wiring": "2070682db960",
+          "footprint": "minimum met",
+          "deviations": {
+            "x_mm": 0.0,
+            "y_mm": 0.0,
+            "w_percent": 0.0,
+            "h_percent": 20.0
+          },
+          "contacts": "net conflict",
+          "order_confirmed": false,
+          "reason": "net conflict"
+        }
       },
       "generated_directory": "components/SW2"
     },
@@ -734,35 +757,6 @@
         "candidates": []
       },
       "generated_directory": "components/U4"
-    },
-    {
-      "reference": "U5",
-      "fields": {
-        "reference": "U5",
-        "value": "74HC4050D",
-        "footprint": "SOIC16",
-        "library_id": "working-eagle-import:74HC4050D",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "74HC4050D",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U5"
     },
     {
       "reference": "U$41",

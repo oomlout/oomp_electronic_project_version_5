@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Raspberry Pi Bonnet · Adafruit Perma Proto Bonnet
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Raspberry Pi formats](../../../form_factor_raspberry_pi/README.md) / [Raspberry Pi Bonnet](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Raspberry Pi formats](../../../form_factor_raspberry_pi/README.md) / [Raspberry Pi Bonnet](../../README.md)
 
 form_factor_raspberry_pi_bonnet · example_0013 · 87c9c7
 
 Compact expansion designs identified as Bonnets. Check connector orientation and clearance.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_perma_proto_bonnet_pcb_adafruit_perma_proto_bonnet_current/README.md) · [Board pattern](../../../board_pattern_prototype_shield/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_perma_proto_bonnet_pcb_adafruit_perma_proto_bonnet_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_perma_proto_bonnet_pcb_adafruit_perma_proto_bonnet_current/README.md) · [Board pattern](../../../board_pattern_prototyping/example/example_0015/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_perma_proto_bonnet_pcb_adafruit_perma_proto_bonnet_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 65.0007 × 30.0007 mm. The outline follows the saved PCB geometry.
 

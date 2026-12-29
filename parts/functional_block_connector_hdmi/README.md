@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Hdmi
+# HDMI
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [hdmi](../functional_block_connector_hdmi/README.md)
 

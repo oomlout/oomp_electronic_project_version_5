@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 25 eligible references (64.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 32 footprints. Assembly placement coverage is unavailable.
+OOMP matched **19 of 25 eligible references (76.0%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 32 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -26,10 +26,13 @@ OOMP matched **16 of 25 eligible references (64.0%)**. Those matches cover 11 di
 | B1 | 1 | [`electronic_led_0805_red`](https://oom.lt/electronic_led_0805_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C1, C8 | 2 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C2, C3 | 2 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| CN1 | 1 | [`electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329`](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) | 4UCONN-20329 contact map consistent, probable geometry. Representative family only. | awaiting render |
 | FTDI0 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| IC2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | JP1, JP4 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_12_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | PWR0 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| Q1 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, nominal geometry. Representative family only. | awaiting render |
 | R1, R2 | 2 | [`electronic_resistor_0603_68_ohm`](https://oom.lt/electronic_resistor_0603_68_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3 | 1 | [`electronic_resistor_0603_1500_ohm`](https://oom.lt/electronic_resistor_0603_1500_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4, R5 | 2 | [`electronic_resistor_0603_470_ohm`](https://oom.lt/electronic_resistor_0603_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -40,13 +43,10 @@ OOMP matched **16 of 25 eligible references (64.0%)**. Those matches cover 11 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | BAT0 | JST 2-PH | JSTPH2 | No supported OOMP component family could be inferred. |
-| CN1 | USBMICRO_20329 | 4UCONN_20329 | Component family was inferred, but package size was not. |
 | D1 | 3.6v | SOD-323 | Component family was inferred, but package size was not. |
 | D2 | SCHOTTKY | SOD-123FL | Component family was inferred, but package size was not. |
 | D4 | 3.6V | SOD-323 | Component family was inferred, but package size was not. |
 | IC1 | ATmega328P | MLF32-TH | No supported OOMP component family could be inferred. |
-| IC2 | MIC5225-5v | SOT23-5L | No supported OOMP component family could be inferred. |
-| Q1 | reset | BTN_KMR2_4.6X2.8 | Component family was inferred, but package size was not. |
 | Y1 | 16MHz | RESONATOR-SMD | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -63,7 +63,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=31f146) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pro_trinket_pcbs_adafruit_pro_trinket_5v0_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [avr](../../navigation/board_pattern/mcu_breakout/avr/README.md) / [example_0005](../board_pattern_mcu_breakout_avr/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0012](../board_pattern_mcu_avr/example/example_0012/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Pro Trinket 5v0 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -79,14 +79,14 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Reset · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=31f146&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0019](../functional_block_programming_reset/example/example_0019/README.md) | Q1 reset (unmatched) · [R6 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B1 · Reset · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=31f146&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0019](../functional_block_programming_reset/example/example_0019/README.md) | [Q1 reset](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) · [R6 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
 <a name="circuit-2"></a>
 ### Usb filter · CN1 · USBMICRO_20329
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Usb filter · CN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=31f146&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_filter](../../navigation/functional_block/communication/usb_filter/README.md) / [example_0004](../functional_block_communication_usb_filter/example/example_0004/README.md) | CN1 USBMICRO_20329 (unmatched) · [R1 68 (0603)](https://oom.lt/electronic_resistor_0603_68_ohm) · [R2 68 (0603)](https://oom.lt/electronic_resistor_0603_68_ohm) · [R3 1.5K (0603)](https://oom.lt/electronic_resistor_0603_1500_ohm) · D1 3.6v (unmatched) · D4 3.6V (unmatched) |
+| [B2 · Usb filter · CN1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=31f146&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_filter](../../navigation/functional_block/communication/usb_filter/README.md) / [example_0004](../functional_block_communication_usb_filter/example/example_0004/README.md) | [CN1 USBMICRO_20329](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) · [R1 68 (0603)](https://oom.lt/electronic_resistor_0603_68_ohm) · [R2 68 (0603)](https://oom.lt/electronic_resistor_0603_68_ohm) · [R3 1.5K (0603)](https://oom.lt/electronic_resistor_0603_1500_ohm) · D1 3.6v (unmatched) · D4 3.6V (unmatched) |
 
 <a name="circuit-3"></a>
 ### Indicator · PWR0 · green
@@ -118,7 +118,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Linear regulator · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=31f146&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic52255](../../navigation/functional_block/power_supply/linear_regulator/mic52255/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_mic52255/example/example_0001/README.md)<br>↳ Input bypass · C1 10uF · VBAT to GND<br>↳ Output bypass · C8 10uF · +5V to GND | IC2 MIC5225-5v (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B6 · Linear regulator · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=31f146&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic52255](../../navigation/functional_block/power_supply/linear_regulator/mic52255/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_mic52255/example/example_0001/README.md)<br>↳ Input bypass · C1 10uF · VBAT to GND<br>↳ Output bypass · C8 10uF · +5V to GND | [IC2 MIC5225-5v](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_23_5_microchip_mic5225_5_0ym5_tr) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-7"></a>
 ### Capacitor · C2 · 0.1uF

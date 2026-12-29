@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Adafruit ST25 DV16
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0122 · 1a6b8b
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/README.md) · [Board pattern](../../../board_pattern_radio_nfc_i2c/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/README.md) · [Board pattern](../../../board_pattern_radio_nfc/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 31.75 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

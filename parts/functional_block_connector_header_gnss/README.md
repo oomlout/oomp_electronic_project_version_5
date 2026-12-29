@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Gnss
+# GNSS
 
 [functional_block](../functional_block/README.md) / [connector](../functional_block_connector/README.md) / [header](../functional_block_connector_header/README.md) / [gnss](../functional_block_connector_header_gnss/README.md)
 

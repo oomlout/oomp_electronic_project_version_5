@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **19 of 25 eligible references (76.0%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 46 other references. The PCB contains 51 footprints. The last render placed 15 component models. Check model coverage for R2, LEFTSPK0, RIGHTSPK0, R4, LEFTAMP0, RIGHTAMP0. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **22 of 25 eligible references (88.0%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 46 other references. The PCB contains 51 footprints. The last render placed 15 component models. Check model coverage for R2, LEFTSPK0, RIGHTSPK0, R4, LEFTAMP0, RIGHTAMP0. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -48,18 +48,17 @@ OOMP matched **19 of 25 eligible references (76.0%)**. Those matches cover 7 dis
 | C4, C5, C7, C8 | 4 | [`electronic_capacitor_0603_220_pico_farad`](https://oom.lt/electronic_capacitor_0603_220_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | FB1, FB2, FB3, FB4 | 4 | [`electronic_ferrite_bead_0603_600_ohm_500_milliamp`](https://oom.lt/electronic_ferrite_bead_0603_600_ohm_500_milliamp) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| LEFTAMP0, RIGHTAMP0 | 2 | [`electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t`](https://oom.lt/electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | R1, R3 | 2 | [`electronic_resistor_0603_49900_ohm`](https://oom.lt/electronic_resistor_0603_49900_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R4 | 1 | [`electronic_resistor_0603_487000_ohm`](https://oom.lt/electronic_resistor_0603_487000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | U$9, U$10, U$23, U$24 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| LEFTAMP0 | MAX98357A | QFN16_3MM | No supported OOMP component family could be inferred. |
 | LEFTSPK0 | 3.5mm | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 | R2 | 370K | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R4 | 487K | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
-| RIGHTAMP0 | MAX98357A | QFN16_3MM | PCB pad count or mounting type conflicts with the inferred part. |
 | RIGHTSPK0 | 3.5mm | TERMBLOCK_1X2-3.5MM | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -80,7 +79,7 @@ The last fabrication report lists **124 DRC violations** (36 errors and 88 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b8b8d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_max98357_i2_s_amp_breakout_adafruit_max98357_breakout_stereo_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0017](../board_pattern_audio/example/example_0017/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0017](../board_pattern_audio/example/example_0017/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit MAX98357 Breakout Stereo modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -96,7 +95,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 | Circuit and taxonomy | Components |
 |---|---|
 | [B1 · Mode · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b8b8d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0012](../functional_block_configuration_mode/example/example_0012/README.md) | SJ1 SOLDERJUMPER_2WAY (unmatched) · [R1 49.9K](https://oom.lt/electronic_resistor_0603_49900_ohm) · [R3 49.9K](https://oom.lt/electronic_resistor_0603_49900_ohm) |
-| [B2 · Mode · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b8b8d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0013](../functional_block_configuration_mode/example/example_0013/README.md) | R2 370K (unmatched) · R4 487K (unmatched) · UNK3V0 SOLDERJUMPER (unmatched) |
+| [B2 · Mode · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b8b8d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode](../../navigation/functional_block/configuration/mode/README.md) / [example_0013](../functional_block_configuration_mode/example/example_0013/README.md) | R2 370K (unmatched) · [R4 487K](https://oom.lt/electronic_resistor_0603_487000_ohm) · UNK3V0 SOLDERJUMPER (unmatched) |
 
 <a name="circuit-2"></a>
 ### Output filter · 2 × Ferrite
@@ -111,8 +110,8 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Amplifier · LEFTAMP0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b8b8d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0009](../functional_block_audio_amplifier/example/example_0009/README.md) | LEFTAMP0 MAX98357A (unmatched) |
-| [B6 · Amplifier · RIGHTAMP0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b8b8d&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0010](../functional_block_audio_amplifier/example/example_0010/README.md) | RIGHTAMP0 MAX98357A (unmatched) |
+| [B5 · Amplifier · LEFTAMP0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b8b8d&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0009](../functional_block_audio_amplifier/example/example_0009/README.md) | [LEFTAMP0 MAX98357A](https://oom.lt/electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t) |
+| [B6 · Amplifier · RIGHTAMP0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4b8b8d&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0010](../functional_block_audio_amplifier/example/example_0010/README.md) | [RIGHTAMP0 MAX98357A](https://oom.lt/electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t) |
 
 <a name="circuit-4"></a>
 ### I²S header · JP2 · 6 pads · 2.54 mm

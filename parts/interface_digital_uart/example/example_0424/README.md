@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · ADXL345 Eval Board v11
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0424 · ca26dd
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_sparkfun_adxl345_eval_adxl345_eval_board_v11_current/README.md) · [Board pattern](../../../board_pattern_sensor_evaluation_accelerometer/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_adxl345_eval_adxl345_eval_board_v11_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_adxl345_eval_adxl345_eval_board_v11_current/README.md) · [Board pattern](../../../board_pattern_sensor_motion_acceleration/example/example_0026/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_adxl345_eval_adxl345_eval_board_v11_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 69.85 × 68.58 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

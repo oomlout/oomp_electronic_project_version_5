@@ -1,35 +1,6 @@
 {
-  "count": 7,
+  "count": 6,
   "components": [
-    {
-      "reference": "BOOT0",
-      "fields": {
-        "reference": "BOOT0",
-        "value": "EVQQ2",
-        "footprint": "EVQ-Q2",
-        "library_id": "working-eagle-import:EVQQ2",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "EVQQ2",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/BOOT0"
-    },
     {
       "reference": "C5",
       "fields": {
@@ -56,6 +27,15 @@
           "The exact normalized component is not present in the OOMP parts directory."
         ],
         "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+            "score": 0.9828,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "same normalized value"
+            ]
+          },
           {
             "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
             "score": 0.9825,
@@ -85,15 +65,6 @@
           },
           {
             "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt_avx_taja475k016rnej",
-            "score": 0.7511,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_20_volt_avx_taja475k020rnej",
             "score": 0.7511,
             "reasons": [
               "same component family",

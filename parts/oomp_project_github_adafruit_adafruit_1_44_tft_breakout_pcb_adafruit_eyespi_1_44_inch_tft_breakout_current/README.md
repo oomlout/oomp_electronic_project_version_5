@@ -36,7 +36,7 @@ OOMP matched **14 of 18 eligible references (77.8%)**. Those matches cover 7 dis
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | TFT2 | DISP_LCD_ST7735_1.44IN | TFT_1.44IN_128_128 | No supported OOMP component family could be inferred. |
-| U2 | 74HC4050PWR | TSSOP16 | No supported OOMP component family could be inferred. |
+| U2 | 74HC4050PWR | TSSOP16 | Check the package and manufacturer suffix. |
 | X1 | MICROSD | MICROSD | No supported OOMP component family could be inferred. |
 | X2 | EYE_SPI_DISPLAY_FLIP | EYE_SPI_DISPLAY_BOTCONTACT | No supported OOMP component family could be inferred. |
 
@@ -54,7 +54,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00b3fe) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_1_44_tft_breakout_pcb_adafruit_eyespi_1_44_inch_tft_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [spi](../../navigation/board_pattern/display_breakout/spi/README.md) / [example_0002](../board_pattern_display_breakout_spi/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [tft](../../navigation/board_pattern/display/tft/README.md) / [example_0002](../board_pattern_display_tft/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit EYESPI 1.44 inch TFT Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -115,7 +115,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · 74hc4050 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00b3fe&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0001](../functional_block_level_translation_integrated_74hc4050/example/example_0001/README.md) | U2 74HC4050PWR (unmatched) |
+| [B8 · 74hc4050 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00b3fe&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0001](../functional_block_level_translation_integrated_74hc4050/example/example_0001/README.md) | [U2 74HC4050PWR](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_tssop_16_nexperia_74hc4050pw_118) (candidate) |
 
 <a name="circuit-8"></a>
 ### Removable · X1 · MICROSD

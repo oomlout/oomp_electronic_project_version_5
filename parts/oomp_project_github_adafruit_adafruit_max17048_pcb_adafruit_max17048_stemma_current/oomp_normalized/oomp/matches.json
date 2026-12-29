@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "b9d024c7f9708d083f944f02d2bf55884830d244a5e80ab30784df78cda70269",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "5febc2d2e33cfbacdfc762477cd699a3462f1e4fcd880535b2777741143682e7",
   "pcb_sha256": "dd37e221fe148cf0dc38494b9012386d471fa79aa1f4a0a434efa70e630d4996",
   "references": {
     "#GND1": {
@@ -735,21 +735,22 @@
       "candidates": []
     },
     "X3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MAX17048/T",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     }
   }
 }

@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **33 of 54 eligible references (61.1%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 85 other references. The PCB contains 79 footprints. Assembly placement coverage is unavailable.
+OOMP matched **39 of 54 eligible references (72.2%)**. Those matches cover 23 distinct catalogue entries. The matcher excluded 85 other references. The PCB contains 79 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -28,8 +28,11 @@ OOMP matched **33 of 54 eligible references (61.1%)**. Those matches cover 17 di
 | C5 | 1 | [`electronic_capacitor_0805_10_pico_farad`](https://oom.lt/electronic_capacitor_0805_10_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C7 | 1 | [`electronic_capacitor_1210_100_micro_farad`](https://oom.lt/electronic_capacitor_1210_100_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | CHRG0 | 1 | [`electronic_led_0805`](https://oom.lt/electronic_led_0805) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| D1 | 1 | [`electronic_diode_zener_sod_123_onsemi_mmsz5231bt1g`](https://oom.lt/electronic_diode_zener_sod_123_onsemi_mmsz5231bt1g) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
+| D2 | 1 | [`electronic_diode_tvs_array_sot_363_onsemi_smf05ct1g`](https://oom.lt/electronic_diode_tvs_array_sot_363_onsemi_smf05ct1g) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | D3, D4, D5, D6, D7, D9 | 6 | [`electronic_diode_switching_sod_323_onsemi_1n4148ws`](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | DONE0, PWRSTAT0 | 2 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| IC1 | 1 | [`electronic_ic_logic_quad_buffer_three_state_tssop_14_nexperia_74vhct125pw_118`](https://oom.lt/electronic_ic_logic_quad_buffer_three_state_tssop_14_nexperia_74vhct125pw_118) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | JP1, JP2, JP3 | 3 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_10_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP5, JP6, JP10 | 3 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -40,6 +43,9 @@ OOMP matched **33 of 54 eligible references (61.1%)**. Those matches cover 17 di
 | R2, R4, R5 | 3 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3 | 1 | [`electronic_resistor_0805_2000_ohm`](https://oom.lt/electronic_resistor_0805_2000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R6 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, minimum met geometry. Representative family only. | awaiting render |
+| SW2 | 1 | [`electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) | EG1390 contact map consistent, nominal geometry. Representative family only. | awaiting render |
+| U2 | 1 | [`electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot`](https://oom.lt/electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 
 ### Unmatched parts
 
@@ -50,17 +56,11 @@ OOMP matched **33 of 54 eligible references (61.1%)**. Those matches cover 17 di
 | C16 | 33pF | RESPACK_4X0603 | Capacitor network requires a verified array identity and topology. |
 | C17 | 10pF | RESPACK_4X0603 | Capacitor network requires a verified array identity and topology. |
 | CN2 | JSTPH | JSTPH2 | Component family was inferred, but package size was not. |
-| D1 | MMSZ5231BT1G | SOD-123 | Component family was inferred, but package size was not. |
-| D2 | SMF05C | SOT363 | Component family was inferred, but package size was not. |
 | D8 | MBR120 | SOD-123 | Component family was inferred, but package size was not. |
 | DTR0 | PINHD-1X1CB | 1X01-CLEANBIG | Component family was inferred, but package size was not. |
-| IC1 | 74VHCT125PW | TSSOP14 | No supported OOMP component family could be inferred. |
 | L2 | 33nH | _0805MP | The exact normalized component is not present in the OOMP parts directory. |
 | M1 | ARDUINO_R3_ICSP_NODIM | ARDUINOR3_ICSP_NODIM | No supported OOMP component family could be inferred. |
 | Q1 | DTC143ZUAT106 | SC59-BEC | Component family was inferred, but package size was not. |
-| SW1 | EVQQ2 | EVQ-Q2 | No supported OOMP component family could be inferred. |
-| SW2 | EG1390 | EG1390 | No supported OOMP component family could be inferred. |
-| U2 | MCP73831T-2ACI/OT | SOT23-5 | No supported OOMP component family could be inferred. |
 | U3 | SIM808 | SIM900_SMT | No supported OOMP component family could be inferred. |
 | X1 | uFL | SMA_EDGELAUNCH_UFL | No supported OOMP component family could be inferred. |
 | X3 | uFL | U.FL | No supported OOMP component family could be inferred. |
@@ -81,7 +81,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_fona808_shield_pcb_adafruit_sim808_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [cellular](../../navigation/board_pattern/shield/cellular/README.md) / [example_0001](../board_pattern_shield_cellular/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [cellular](../../navigation/board_pattern/radio/cellular/README.md) / [example_0006](../board_pattern_radio_cellular/example/example_0006/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit SIM808 Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -101,7 +101,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Charger · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [example_0002](../functional_block_battery_charger/example/example_0002/README.md)<br>↳ Local bypass · C1 10µF · +5V to GND (inferred, 1.72 mm) | U2 MCP73831T-2ACI/OT (unmatched) · [R3 2K](https://oom.lt/electronic_resistor_0805_2000_ohm) |
+| [B1 · Charger · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [example_0002](../functional_block_battery_charger/example/example_0002/README.md)<br>↳ Local bypass · C1 10µF · +5V to GND (inferred, 1.72 mm) | [U2 MCP73831T-2ACI/OT](https://oom.lt/electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot) · [R3 2K](https://oom.lt/electronic_resistor_0805_2000_ohm) |
 | [B53 · Local bypass for U2 (inferred) · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B53)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0055](../functional_block_power_supply_bypass/example/example_0055/README.md) | [C1 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-2"></a>
@@ -138,8 +138,8 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 | [B16 · Diode · D7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0038](../functional_block_analog_diode/example/example_0038/README.md) | [D7 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) |
 | [B17 · Diode · D9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0039](../functional_block_analog_diode/example/example_0039/README.md) | [D9 1N4148](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) |
 | [B18 · Diode · D8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0040](../functional_block_analog_diode/example/example_0040/README.md) | D8 MBR120 (unmatched) |
-| [B19 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0041](../functional_block_analog_diode/example/example_0041/README.md) | D1 MMSZ5231BT1G (unmatched) |
-| [B20 · Diode · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0042](../functional_block_analog_diode/example/example_0042/README.md) | D2 SMF05C (unmatched) |
+| [B19 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0041](../functional_block_analog_diode/example/example_0041/README.md) | [D1 MMSZ5231BT1G](https://oom.lt/electronic_diode_zener_sod_123_onsemi_mmsz5231bt1g) |
+| [B20 · Diode · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0042](../functional_block_analog_diode/example/example_0042/README.md) | [D2 SMF05C](https://oom.lt/electronic_diode_tvs_array_sot_363_onsemi_smf05ct1g) |
 
 <a name="circuit-5"></a>
 ### Rail bias · R6 · 10K
@@ -273,15 +273,15 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B48 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B48)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0041](../functional_block_input_switch/example/example_0041/README.md) | SW2 EG1390 (unmatched) |
-| [B49 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B49)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0042](../functional_block_input_switch/example/example_0042/README.md) | SW1 EVQQ2 (unmatched) |
+| [B48 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B48)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0041](../functional_block_input_switch/example/example_0041/README.md) | [SW2 EG1390](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) |
+| [B49 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B49)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0042](../functional_block_input_switch/example/example_0042/README.md) | [SW1 EVQQ2](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
 
 <a name="circuit-22"></a>
 ### Buffer · IC1 · 74VHCT125PW
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B50 · Buffer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B50)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0001](../functional_block_logic_buffer/example/example_0001/README.md) | IC1 74VHCT125PW (unmatched) |
+| [B50 · Buffer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=10b229&block=B50)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0001](../functional_block_logic_buffer/example/example_0001/README.md) | [IC1 74VHCT125PW](https://oom.lt/electronic_ic_logic_quad_buffer_three_state_tssop_14_nexperia_74vhct125pw_118) |
 
 <a name="circuit-23"></a>
 ### +3V3 rail bypass · C2 · 33pF

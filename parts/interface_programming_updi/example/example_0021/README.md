@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UPDI · Hall Effect Digital Output easyC
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [UPDI](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [UPDI](../../README.md)
 
 interface_programming_updi · example_0021 · 5a36e3
 
 A single programming data line reaches a compatible target. Verify its reference and return pins.
 
-[Board overview](../../../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_easy_c_hardware_design_sensor_hall_digital_easyc_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0103/README.md) · [Source pins and placement](../../../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_easy_c_hardware_design_sensor_hall_digital_easyc_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_easy_c_hardware_design_sensor_hall_digital_easyc_current/README.md) · [Board pattern](../../../board_pattern_sensor_magnetic_hall_switch/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_soldered_electronics_hall_effect_sensor_breakout_with_digital_output_easy_c_hardware_design_sensor_hall_digital_easyc_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 22 × 22 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

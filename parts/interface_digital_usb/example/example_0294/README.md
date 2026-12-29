@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # USB data · picodvi
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [USB data](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [USB data](../../README.md)
 
 interface_digital_usb · example_0294 · caf987
 
 Look for a differential data pair. A USB-shaped power input alone does not establish a data connection.
 
-[Board overview](../../../oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/README.md) · [Board pattern](../../../board_pattern_display_controller_dvi/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/README.md) · [Board pattern](../../../board_pattern_display_dvi/example/example_0006/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_pico_dvi_mini_board_picodvi_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 22.75 × 18.75 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

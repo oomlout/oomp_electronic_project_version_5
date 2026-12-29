@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **15 of 24 eligible references (62.5%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 69 other references. The PCB contains 69 footprints. The last render placed 11 component models. Check model coverage for RPI1, SW4, U1, SW3, SW2, JP1, U2, Q1, SW1, JP4, JP3, JP2, IC1.
+OOMP matched **20 of 24 eligible references (83.3%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 69 other references. The PCB contains 69 footprints. The last render placed 11 component models. Check model coverage for RPI1, SW4, U1, SW3, SW2, JP1, U2, Q1, SW1, JP4, JP3, JP2, IC1.
 
 ### Matched parts
 
@@ -49,6 +49,8 @@ OOMP matched **15 of 24 eligible references (62.5%)**. Those matches cover 6 dis
 | R4, R5, R7, R8 | 4 | [`electronic_resistor_0805_100_ohm`](https://oom.lt/electronic_resistor_0805_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R9, R10 | 2 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1, SW2, SW3, SW4 | 4 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, minimum met geometry. Representative family only. | unmatched |
+| U1 | 1 | [`electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3`](https://oom.lt/electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -57,11 +59,6 @@ OOMP matched **15 of 24 eligible references (62.5%)**. Those matches cover 6 dis
 | IC1 | RESET_SUPERVISORAPX80X_SA | SOT23-WIDE | No supported OOMP component family could be inferred. |
 | Q1 | MMBT2222 | SOT23-BEC | Component family was inferred, but package size was not. |
 | RPI1 | RASPBERRYPI_BPLUS_HATNODIM | PI_HAT_NODIM | PCB pad count or mounting type conflicts with the inferred part. |
-| SW1 | 6mm Tact | EVQ-Q2 | No supported OOMP component family could be inferred. |
-| SW2 | 6mm Tact | EVQ-Q2 | No supported OOMP component family could be inferred. |
-| SW3 | 6mm Tact | EVQ-Q2 | No supported OOMP component family could be inferred. |
-| SW4 | 6mm Tact | EVQ-Q2 | No supported OOMP component family could be inferred. |
-| U1 | CAT24C32 | SOIC8_150MIL | No supported OOMP component family could be inferred. |
 | U2 | 2.2TFT | TM022HDH26_2.2IN_LCD | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -82,7 +79,7 @@ The last fabrication report lists **191 DRC violations** (27 errors and 164 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc5d6d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pi_tft_2_2_inch_hat_pcb_adafruit_2_2in_tft_hat_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [spi](../../navigation/board_pattern/display_shield/spi/README.md) / [example_0010](../board_pattern_display_shield_spi/example/example_0010/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [tft](../../navigation/board_pattern/display/tft/README.md) / [example_0038](../board_pattern_display_tft/example/example_0038/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 2.2in TFT HAT modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -100,7 +97,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Eeprom · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc5d6d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [cat24c32](../../navigation/functional_block/memory/eeprom/cat24c32/README.md) / [example_0004](../functional_block_memory_eeprom_cat24c32/example/example_0004/README.md) | U1 CAT24C32 (unmatched) · [R1 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R2 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R3 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · SJ1 WP (unmatched) |
+| [B1 · Eeprom · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc5d6d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [cat24c32](../../navigation/functional_block/memory/eeprom/cat24c32/README.md) / [example_0004](../functional_block_memory_eeprom_cat24c32/example/example_0004/README.md) | [U1 CAT24C32](https://oom.lt/electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3) · [R1 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R2 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R3 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · SJ1 WP (unmatched) |
 
 <a name="circuit-2"></a>
 ### Backlight · Q1 · MMBT2222
@@ -160,10 +157,10 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc5d6d&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0366](../functional_block_input_switch/example/example_0366/README.md) | SW1 6mm Tact (unmatched) |
-| [B12 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc5d6d&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0367](../functional_block_input_switch/example/example_0367/README.md) | SW2 6mm Tact (unmatched) |
-| [B13 · Switch · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc5d6d&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0368](../functional_block_input_switch/example/example_0368/README.md) | SW3 6mm Tact (unmatched) |
-| [B14 · Switch · SW4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc5d6d&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0369](../functional_block_input_switch/example/example_0369/README.md) | SW4 6mm Tact (unmatched) |
+| [B11 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc5d6d&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0366](../functional_block_input_switch/example/example_0366/README.md) | [SW1 6mm Tact](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
+| [B12 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc5d6d&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0367](../functional_block_input_switch/example/example_0367/README.md) | [SW2 6mm Tact](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
+| [B13 · Switch · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc5d6d&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0368](../functional_block_input_switch/example/example_0368/README.md) | [SW3 6mm Tact](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
+| [B14 · Switch · SW4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc5d6d&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0369](../functional_block_input_switch/example/example_0369/README.md) | [SW4 6mm Tact](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -53,7 +53,7 @@ OOMP matched **8 of 10 eligible references (80.0%)**. Those matches cover 4 dist
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | IC1 | INA260 | TSSOP16 | No supported OOMP component family could be inferred. |
-| X1 | 5.08mm Term | TERMBLOCK_508_1X2 | Component family was inferred, but package size was not. |
+| X1 | 5.08mm Term | TERMBLOCK_508_1X2 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -73,7 +73,7 @@ The last fabrication report lists **109 DRC violations** (54 errors and 55 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f9043) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ina260_pcb_adafruit_ina260_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0059](../board_pattern_sensor_breakout_i2c/example/example_0059/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [current](../../navigation/board_pattern/sensor/current/README.md) / [example_0006](../board_pattern_sensor_current/example/example_0006/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit INA260 modules">](oomp_normalized/presentation/module_square.svg)
 

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# USB uart examples
+# USB to UART examples
 
 [Parent function](../README.md) · 6 distinct designs · 6 occurrences
 

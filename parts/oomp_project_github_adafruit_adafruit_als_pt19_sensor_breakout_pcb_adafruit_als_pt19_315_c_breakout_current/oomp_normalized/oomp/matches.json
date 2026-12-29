@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "347120ef88f37f6150e59a067af1b03d52c4370174af75910aa01857d8c0933f",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "ed64b45f5d99324e6b00fb0c1bfc473cf949e02d489c6c95c2a21b571be80d7f",
   "pcb_sha256": "0c6938ea801df60eaf5e36db36a14247354d68e63d62ad83be7afbde348b7723",
   "references": {
     "#FRAME1": {
@@ -72,21 +72,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8",
       "inferred": {
-        "kind": null,
+        "kind": "sensor",
         "package_size": null,
         "value": "ALS-PT19-315C",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$1": {
       "status": "not_applicable",

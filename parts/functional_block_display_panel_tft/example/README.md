@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Tft examples
+# TFT examples
 
 [Parent function](../README.md) · 8 distinct designs · 8 occurrences
 

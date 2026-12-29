@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **35 of 54 eligible references (64.8%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 55 other references. The PCB contains 64 footprints. The last render placed 28 component models. Check model coverage for C16, D1, IC1, D2, SW1, Q1, T1, SW3, SW2, L2, JP1, U1, L1, LED1, U2, ON/OFF0, X1, ISP1, T2, X3, X2, R13. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **38 of 54 eligible references (70.4%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 55 other references. The PCB contains 64 footprints. The last render placed 28 component models. Check model coverage for C16, D1, IC1, D2, SW1, Q1, T1, SW3, SW2, L2, JP1, U1, L1, LED1, U2, ON/OFF0, X1, ISP1, T2, X3, X2, R13. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -58,6 +58,8 @@ OOMP matched **35 of 54 eligible references (64.8%)**. Those matches cover 16 di
 | R8, R10 | 2 | [`electronic_resistor_0805_47000_ohm`](https://oom.lt/electronic_resistor_0805_47000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R11 | 1 | [`electronic_resistor_0805_15000_ohm`](https://oom.lt/electronic_resistor_0805_15000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R12 | 1 | [`electronic_resistor_0805_7500_ohm`](https://oom.lt/electronic_resistor_0805_7500_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R13 | 1 | [`electronic_resistor_2512_0_058_ohm`](https://oom.lt/electronic_resistor_2512_0_058_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
+| SW1, SW2 | 2 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, minimum met geometry. Representative family only. | unmatched |
 | U$11, U$32, U$33, U$34 | 4 | [`mechanical_mounting_hole_3_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_3_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -70,12 +72,9 @@ OOMP matched **35 of 54 eligible references (64.8%)**. Those matches cover 16 di
 | ISP1 | AVRISP-6 | AVRISP | No supported OOMP component family could be inferred. |
 | L1 | 22uH | INDUCTOR_6X6MM_SUMIDA_CDRH5D28 | Component family was inferred, but package size was not. |
 | L2 | 4.7uH (445-6526-1-ND) | INDUCTOR_5X5MM_TDK_VLC5045 | No supported OOMP component family could be inferred. |
-| ON/OFF0 | EG1390 | EG1390 | No supported OOMP component family could be inferred. |
+| ON/OFF0 | EG1390 | EG1390 | check pole mapping |
 | Q1 | IRLR024NTRPBF | DPAK | Component family was inferred, but package size was not. |
-| R13 | 0.058 | 2512 | The exact normalized component is not present in the OOMP parts directory. |
-| SW1 | SPST_TACT-EVQQ2 | EVQ-Q2 | No supported OOMP component family could be inferred. |
-| SW2 | SPST_TACT-EVQQ2 | EVQ-Q2 | No supported OOMP component family could be inferred. |
-| SW3 | SPST_TACT-EVQQ2 | EVQ-Q2 | No supported OOMP component family could be inferred. |
+| SW3 | SPST_TACT-EVQQ2 | EVQ-Q2 | open contact |
 | T1 | IRLML2246 | SOT-23 | No supported OOMP component family could be inferred. |
 | T2 | IRLML2246 | SOT-23 | No supported OOMP component family could be inferred. |
 | U1 | LT3754 | QFN32_5MM | No supported OOMP component family could be inferred. |
@@ -102,7 +101,7 @@ The last fabrication report lists **237 DRC violations** (23 errors and 214 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8eb08) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_qualia_driver_pcb_adafruit_qualia_driver_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [displayport](../../navigation/board_pattern/display/displayport/README.md) / [example_0001](../board_pattern_display_displayport/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [displayport](../../navigation/board_pattern/display/displayport/README.md) / [example_0001](../board_pattern_display_displayport/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Qualia Driver modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -172,7 +171,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B14 · Rail bias · R13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8eb08&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0697](../functional_block_analog_rail_bias/example/example_0697/README.md) | R13 0.058 (unmatched) |
+| [B14 · Rail bias · R13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8eb08&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0697](../functional_block_analog_rail_bias/example/example_0697/README.md) | [R13 0.058](https://oom.lt/electronic_resistor_2512_0_058_ohm) |
 | [B15 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8eb08&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0698](../functional_block_analog_rail_bias/example/example_0698/README.md) | [R2 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) |
 | [B16 · Rail bias · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8eb08&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0699](../functional_block_analog_rail_bias/example/example_0699/README.md) | [R3 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) |
 | [B17 · Rail bias · R11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8eb08&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0700](../functional_block_analog_rail_bias/example/example_0700/README.md) | [R11 15K](https://oom.lt/electronic_resistor_0805_15000_ohm) |
@@ -246,10 +245,10 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B34 · Switch · ON/OFF0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8eb08&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0408](../functional_block_input_switch/example/example_0408/README.md) | ON/OFF0 EG1390 (unmatched) |
-| [B35 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8eb08&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0409](../functional_block_input_switch/example/example_0409/README.md) | SW1 SPST_TACT-EVQQ2 (unmatched) |
-| [B36 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8eb08&block=B36)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0410](../functional_block_input_switch/example/example_0410/README.md) | SW2 SPST_TACT-EVQQ2 (unmatched) |
-| [B37 · Switch · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8eb08&block=B37)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0411](../functional_block_input_switch/example/example_0411/README.md) | SW3 SPST_TACT-EVQQ2 (unmatched) |
+| [B34 · Switch · ON/OFF0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8eb08&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0408](../functional_block_input_switch/example/example_0408/README.md) | [ON/OFF0 EG1390](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) (candidate) |
+| [B35 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8eb08&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0409](../functional_block_input_switch/example/example_0409/README.md) | [SW1 SPST_TACT-EVQQ2](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
+| [B36 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8eb08&block=B36)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0410](../functional_block_input_switch/example/example_0410/README.md) | [SW2 SPST_TACT-EVQQ2](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
+| [B37 · Switch · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f8eb08&block=B37)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0411](../functional_block_input_switch/example/example_0411/README.md) | [SW3 SPST_TACT-EVQQ2](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) (candidate) |
 
 <a name="circuit-17"></a>
 ### VIN rail bypass · 2 × 10uF/16V · 10uF + 1 more

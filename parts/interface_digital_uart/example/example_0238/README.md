@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # UART · Adafruit RS 232 Full Pinout Level Shifter Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0238 · 6ff8dd
 

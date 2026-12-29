@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **19 of 28 eligible references (67.9%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 34 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **22 of 28 eligible references (78.6%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 34 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -30,6 +30,9 @@ OOMP matched **19 of 28 eligible references (67.9%)**. Those matches cover 8 dis
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_11_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R6 | 1 | [`electronic_resistor_0805_100000_ohm`](https://oom.lt/electronic_resistor_0805_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R7, R8 | 2 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| U3 | 1 | [`electronic_ic_power_management_boost_converter_adjustable_sot_23_5_onsemi_fan5331sx`](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_onsemi_fan5331sx) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
+| U4 | 1 | [`electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653`](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U$22, U$23, U$24, U$25 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -42,9 +45,6 @@ OOMP matched **19 of 28 eligible references (67.9%)**. Those matches cover 8 dis
 | R4 | 600K | 0805 | The exact normalized component is not present in the OOMP parts directory. |
 | R5 | 50 | 0805 | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | UG-2828GDEDF11 | FPC_XF2M-3015-1A | Component family was inferred, but package size was not. |
-| U2 | MIC5225-3.3v | SOT23-5 | No supported OOMP component family could be inferred. |
-| U3 | FAN5331SX | SOT23-5@1 | No supported OOMP component family could be inferred. |
-| U4 | 74HC4050D | SOIC16 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -60,7 +60,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aea37d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_1_5inch_color_oled_pcb_adafruit_1_5_128x128_rgb_oled_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [spi](../../navigation/board_pattern/display_breakout/spi/README.md) / [example_0027](../board_pattern_display_breakout_spi/example/example_0027/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [oled](../../navigation/board_pattern/display/oled/README.md) / [example_0017](../board_pattern_display_oled/example/example_0017/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 1.5 128x128 RGB OLED modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -94,7 +94,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Switching converter · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aea37d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0006](../functional_block_power_supply_switching_converter_boost/example/example_0006/README.md)<br>↳ Input bypass · C7 10uF · 3.3V to GND (inferred, 2.84 mm) | U3 FAN5331SX (unmatched) · L1 10uH (unmatched) · D2 BAT54T1G (unmatched) · [C1 10uF/16V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R6 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) · [R7 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [C8 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B3 · Switching converter · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aea37d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0006](../functional_block_power_supply_switching_converter_boost/example/example_0006/README.md)<br>↳ Input bypass · C7 10uF · 3.3V to GND (inferred, 2.84 mm) | [U3 FAN5331SX](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_onsemi_fan5331sx) · L1 10uH (unmatched) · D2 BAT54T1G (unmatched) · [C1 10uF/16V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [R6 100K](https://oom.lt/electronic_resistor_0805_100000_ohm) · [R7 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [C8 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 | [B10 · Local bypass for U3 (inferred) · C7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aea37d&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0717](../functional_block_power_supply_bypass/example/example_0717/README.md) | [C7 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-4"></a>
@@ -104,7 +104,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aea37d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/mic5225/README.md) / [example_0022](../functional_block_power_supply_linear_regulator_mic5225/example/example_0022/README.md)<br>↳ Input bypass · C6 10uF · VIN to GND<br>↳ Output bypass · C9 10uF · 3.3V to GND | U2 MIC5225-3.3v (unmatched) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C9 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B4 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aea37d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/mic5225/README.md) / [example_0022](../functional_block_power_supply_linear_regulator_mic5225/example/example_0022/README.md)<br>↳ Input bypass · C6 10uF · VIN to GND<br>↳ Output bypass · C9 10uF · 3.3V to GND | [U2 MIC5225-3.3v](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C9 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-5"></a>
 ### SPI header · JP1 · 11 pads · 2.54 mm
@@ -118,7 +118,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · 74hc4050 · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aea37d&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0027](../functional_block_level_translation_integrated_74hc4050/example/example_0027/README.md) | U4 74HC4050D (unmatched) |
+| [B6 · 74hc4050 · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=aea37d&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0027](../functional_block_level_translation_integrated_74hc4050/example/example_0027/README.md) | [U4 74HC4050D](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) |
 
 <a name="circuit-7"></a>
 ### Removable · CN1 · microSD

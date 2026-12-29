@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 23 eligible references (47.8%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 96 other references. The PCB contains 82 footprints. The last render placed 10 component models. Check model coverage for LED1, X3, C4, Q1, X2, IC3, U2, C5, IC1, RPI1, X4, X1, MPOWER0.
+OOMP matched **15 of 23 eligible references (65.2%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 96 other references. The PCB contains 82 footprints. The last render placed 10 component models. Check model coverage for LED1, X3, C4, Q1, X2, IC3, U2, C5, IC1, RPI1, X4, X1, MPOWER0.
 
 ### Matched parts
 
@@ -47,11 +47,14 @@ OOMP matched **11 of 23 eligible references (47.8%)**. Those matches cover 9 dis
 | C6, C10 | 2 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | CONN1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_25_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_25_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | CONN2 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC1, IC3 | 2 | [`electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el`](https://oom.lt/electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | LED1 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| Q1 | 1 | [`electronic_transistor_to_252_2_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod417`](https://oom.lt/electronic_transistor_to_252_2_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod417) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 | R1 | 1 | [`electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | placed |
 | R2 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U2 | 1 | [`electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118`](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -59,12 +62,8 @@ OOMP matched **11 of 23 eligible references (47.8%)**. Those matches cover 9 dis
 | --- | --- | --- | --- |
 | C4 | 47uF/16v | PANASONIC_C | Component family was inferred, but package size was not. |
 | C5 | 47uF+/16v | PANASONIC_C | Component family was inferred, but package size was not. |
-| IC1 | TB6612FNG | SSOP24 | No supported OOMP component family could be inferred. |
-| IC3 | TB6612FNG | SSOP24 | No supported OOMP component family could be inferred. |
 | MPOWER0 | 1x2 3.5mm | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
-| Q1 | AOD417 | D-PAK_TO252AA | Component family was inferred, but package size was not. |
 | RPI1 | RASPBERRYPI_BPLUS_BONNET_THMSMT | PI_BONNET_THMSMT | PCB pad count or mounting type conflicts with the inferred part. |
-| U2 | PCA9685 | TSSOP28 | No supported OOMP component family could be inferred. |
 | X1 | 1x2 3.5mm | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 | X2 | 1x2 3.5mm | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 | X3 | 1x3 3.5mm | TERMBLOCK_1X3-3.5MM | No supported OOMP component family could be inferred. |
@@ -88,7 +87,7 @@ The last fabrication report lists **236 DRC violations** (64 errors and 172 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d5247) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_bonnet_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [motor_shield](../../navigation/board_pattern/motor_shield/README.md) / [i2c](../../navigation/board_pattern/motor_shield/i2c/README.md) / [example_0001](../board_pattern_motor_shield_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [motor](../../navigation/board_pattern/drive/motor/README.md) / [example_0004](../board_pattern_drive_motor/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Motor Bonnet modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -131,15 +130,15 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Motor · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d5247&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [tb6612](../../navigation/functional_block/drive/motor/tb6612/README.md) / [example_0003](../functional_block_drive_motor_tb6612/example/example_0003/README.md)<br>↳ Local bypass · C10 10uF · 3.3V to GND | IC1 TB6612FNG (unmatched) · [C10 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · C5 47uF+/16v (unmatched) |
-| [B5 · Motor · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d5247&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [tb6612](../../navigation/functional_block/drive/motor/tb6612/README.md) / [example_0004](../functional_block_drive_motor_tb6612/example/example_0004/README.md)<br>↳ Local bypass · C6 10uF · 3.3V to GND | IC3 TB6612FNG (unmatched) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B4 · Motor · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d5247&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [tb6612](../../navigation/functional_block/drive/motor/tb6612/README.md) / [example_0003](../functional_block_drive_motor_tb6612/example/example_0003/README.md)<br>↳ Local bypass · C10 10uF · 3.3V to GND | [IC1 TB6612FNG](https://oom.lt/electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el) · [C10 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · C5 47uF+/16v (unmatched) |
+| [B5 · Motor · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d5247&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [tb6612](../../navigation/functional_block/drive/motor/tb6612/README.md) / [example_0004](../functional_block_drive_motor_tb6612/example/example_0004/README.md)<br>↳ Local bypass · C6 10uF · 3.3V to GND | [IC3 TB6612FNG](https://oom.lt/electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-5"></a>
 ### Pwm · U2 · PCA9685
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Pwm · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d5247&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [pwm](../../navigation/functional_block/drive/pwm/README.md) / [pca9685](../../navigation/functional_block/drive/pwm/pca9685/README.md) / [example_0001](../functional_block_drive_pwm_pca9685/example/example_0001/README.md)<br>↳ Local bypass · C3 0.1uF · 3.3V to GND | U2 PCA9685 (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B6 · Pwm · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d5247&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [pwm](../../navigation/functional_block/drive/pwm/README.md) / [pca9685](../../navigation/functional_block/drive/pwm/pca9685/README.md) / [example_0001](../functional_block_drive_pwm_pca9685/example/example_0001/README.md)<br>↳ Local bypass · C3 0.1uF · 3.3V to GND | [U2 PCA9685](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-6"></a>
 ### Rail bias · R2 · 10K
@@ -213,7 +212,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B22 · MOSFET · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d5247&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [mosfet](../../navigation/functional_block/power_supply/mosfet/README.md) / [example_0002](../functional_block_power_supply_mosfet/example/example_0002/README.md) | Q1 AOD417 (unmatched) |
+| [B22 · MOSFET · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1d5247&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [mosfet](../../navigation/functional_block/power_supply/mosfet/README.md) / [example_0002](../functional_block_power_supply_mosfet/example/example_0002/README.md) | [Q1 AOD417](https://oom.lt/electronic_transistor_to_252_2_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod417) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

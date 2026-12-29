@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "7bfccac1ed52e3e9d4ab609cfb4ca4a11155eac31caa438be7a8e3cac893ae15",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "7e3a06783d0bf61c1a626c2e3fb6b19ff1d74e6546957cea443bec8b18f64911",
   "pcb_sha256": "5a77dcc65894079d1c9a937758decc5f661e39ef846261b9efc09bfa7de452d3",
   "references": {
     "#P+1": {
@@ -4363,6 +4363,14 @@
           ]
         },
         {
+          "oomp_id": "electronic_resistor_0805_2_ohm",
+          "score": 0.3622,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
           "oomp_id": "electronic_resistor_0805_3_ohm",
           "score": 0.3622,
           "reasons": [
@@ -4372,14 +4380,6 @@
         },
         {
           "oomp_id": "electronic_resistor_0805_10_ohm",
-          "score": 0.3575,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_12_ohm",
           "score": 0.3575,
           "reasons": [
             "same component family",
@@ -4406,21 +4406,37 @@
       "candidates": []
     },
     "SW1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "SPST_TACT-EVQQ2",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "EVQ-Q2 contact map consistent, minimum met geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "8a3e0e205083",
+        "wiring": "2070682db960",
+        "footprint": "minimum met",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 20.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "EVQ-Q2 contact map consistent, minimum met geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "U1": {
       "status": "unmatched",

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Raspberry Pi Bonnet · Adafruit Motor Bonnet
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Raspberry Pi formats](../../../form_factor_raspberry_pi/README.md) / [Raspberry Pi Bonnet](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Raspberry Pi formats](../../../form_factor_raspberry_pi/README.md) / [Raspberry Pi Bonnet](../../README.md)
 
 form_factor_raspberry_pi_bonnet · example_0004 · 1d5247
 
 Compact expansion designs identified as Bonnets. Check connector orientation and clearance.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_bonnet_current/README.md) · [Board pattern](../../../board_pattern_motor_shield_i2c/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_bonnet_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_bonnet_current/README.md) · [Board pattern](../../../board_pattern_drive_motor/example/example_0004/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_dc_stepper_motor_hat_pcb_adafruit_motor_bonnet_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 65 × 30.7 mm. The outline follows the saved PCB geometry.
 

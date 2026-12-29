@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # MicroMod carrier
 
-[Atlas](../../navigation/atlas/README.md) / [Form factor](../form_factor/README.md) / [MicroMod](../form_factor_micromod/README.md) / [MicroMod carrier](README.md)
+[Navigation](../../navigation/README.md) / [Form factor](../form_factor/README.md) / [MicroMod](../form_factor_micromod/README.md) / [MicroMod carrier](README.md)
 
 The carrier accepts a MicroMod card and routes its signals to peripherals.
 

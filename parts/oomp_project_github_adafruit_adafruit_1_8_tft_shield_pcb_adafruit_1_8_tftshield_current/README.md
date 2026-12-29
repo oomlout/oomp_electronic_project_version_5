@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **19 of 27 eligible references (70.4%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 32 other references. The PCB contains 31 footprints. The last render placed 17 component models. Check model coverage for IC2, Q1, IC1, BTN1, U$3, U$1, NAV0, U$2, U$4, BACKLITE0.
+OOMP matched **20 of 27 eligible references (74.1%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 32 other references. The PCB contains 31 footprints. The last render placed 17 component models. Check model coverage for IC2, Q1, IC1, BTN1, U$3, U$1, NAV0, U$2, U$4, BACKLITE0.
 
 ### Matched parts
 
@@ -53,6 +53,7 @@ OOMP matched **19 of 27 eligible references (70.4%)**. Those matches cover 10 di
 | R4 | 1 | [`electronic_resistor_0805_470_ohm`](https://oom.lt/electronic_resistor_0805_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5 | 1 | [`electronic_resistor_0805_220_ohm`](https://oom.lt/electronic_resistor_0805_220_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U$4 | 1 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, minimum met geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
@@ -65,7 +66,6 @@ OOMP matched **19 of 27 eligible references (70.4%)**. Those matches cover 10 di
 | U$1 | JD-T1800 | JD-T1800 | No supported OOMP component family could be inferred. |
 | U$2 | ARDUINOUNO | ARDUINO | No supported OOMP component family could be inferred. |
 | U$3 | MICROSD | MICROSD | No supported OOMP component family could be inferred. |
-| U$4 | EVQQ2 | EVQ-Q2 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -85,7 +85,7 @@ The last fabrication report lists **190 DRC violations** (3 errors and 187 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c4e37d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_1_8_tft_shield_pcb_adafruit_1_8_tftshield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [spi](../../navigation/board_pattern/display_shield/spi/README.md) / [example_0009](../board_pattern_display_shield_spi/example/example_0009/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [tft](../../navigation/board_pattern/display/tft/README.md) / [example_0035](../board_pattern_display_tft/example/example_0035/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 1.8 TFTshield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -176,7 +176,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Switch · U$4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c4e37d&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0342](../functional_block_input_switch/example/example_0342/README.md) | U$4 EVQQ2 (unmatched) |
+| [B12 · Switch · U$4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c4e37d&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0342](../functional_block_input_switch/example/example_0342/README.md) | [U$4 EVQQ2](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
 
 <a name="circuit-12"></a>
 ### 4050 · IC1 · 4050D

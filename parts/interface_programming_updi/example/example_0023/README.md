@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UPDI · Obstacle Sensor qwiic
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [UPDI](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [UPDI](../../README.md)
 
 interface_programming_updi · example_0023 · 5b04df
 
 A single programming data line reaches a compatible target. Verify its reference and return pins.
 
-[Board overview](../../../oomp_project_github_soldered_electronics_obstacle_sensor_qwiic_hardware_design_sensor_obstacle_qwiic_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0106/README.md) · [Source pins and placement](../../../oomp_project_github_soldered_electronics_obstacle_sensor_qwiic_hardware_design_sensor_obstacle_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_soldered_electronics_obstacle_sensor_qwiic_hardware_design_sensor_obstacle_qwiic_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical_reflective/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_soldered_electronics_obstacle_sensor_qwiic_hardware_design_sensor_obstacle_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 38 × 22 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

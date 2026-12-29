@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "10dd2ccfa7dd20cf5a98268f3c3419be282fd740380f9b7b774128ed5fc4ff1f",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "15111664da62b09a90eb423eae73ffe5a905e04116e8eac16a54a275d86d2d9a",
   "pcb_sha256": "f041a43f72f42b98fb4b747b42f8d3f736e2fbc2418b4b9539393fde3d87549a",
   "references": {
     "#GND1": {
@@ -701,11 +701,11 @@
       "candidates": []
     },
     "D2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_diode_schottky_sod_123",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -713,45 +713,25 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "MBR0540 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4337,
-          "reasons": [
-            "same component family"
-          ]
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "bb000eee7b33",
+        "wiring": "68ea069d7f2c",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.0025,
+          "y_mm": 0,
+          "w_percent": 3.40909091,
+          "h_percent": 19.60784314
         },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.3732,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.3732,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "MBR0540 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "D3": {
       "status": "unmatched",

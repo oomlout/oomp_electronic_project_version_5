@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **17 of 25 eligible references (68.0%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 39 other references. The PCB contains 31 footprints. The last render placed 17 component models. Check model coverage for D1, SW1, L2, D2, U1, IC1, X3, IC2.
+OOMP matched **19 of 25 eligible references (76.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 39 other references. The PCB contains 31 footprints. The last render placed 17 component models. Check model coverage for D1, SW1, L2, D2, U1, IC1, X3, IC2.
 
 ### Matched parts
 
@@ -51,7 +51,9 @@ OOMP matched **17 of 25 eligible references (68.0%)**. Those matches cover 9 dis
 | R1, R2 | 2 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3, R7 | 2 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | unmatched |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| X3 | 1 | [`electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329`](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) | 4UCONN-20329 contact map consistent, probable geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
@@ -59,12 +61,10 @@ OOMP matched **17 of 25 eligible references (68.0%)**. Those matches cover 9 dis
 | --- | --- | --- | --- |
 | D1 | MBR120 | SOD-123FL | Component family was inferred, but package size was not. |
 | D2 | MBR120 | SOD-123FL | Component family was inferred, but package size was not. |
-| IC1 | 74HCT1G125DBV | SOT23-5 | No supported OOMP component family could be inferred. |
+| IC1 | 74HCT1G125DBV | SOT23-5 | Check HCT versus AHC input thresholds |
 | IC2 | ATSAMD51G_TQFN48 | TQFN48_7MM | No supported OOMP component family could be inferred. |
 | L2 | AP102-2020 | APA102_2020 | No supported OOMP component family could be inferred. |
-| SW1 | SPST_TACT-KMR2 | KMR2 | No supported OOMP component family could be inferred. |
 | U1 | GD25x16 | USON8 | No supported OOMP component family could be inferred. |
-| X3 | microUSB | 4UCONN_20329_V2 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -84,7 +84,7 @@ The last fabrication report lists **166 DRC violations** (59 errors and 107 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f26bd) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_itsy_bitsy_m4_express_pcb_adafruit_itsy_bitsy_m4_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [samd](../../navigation/board_pattern/mcu_breakout/samd/README.md) / [example_0007](../board_pattern_mcu_breakout_samd/example/example_0007/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [samd](../../navigation/board_pattern/mcu/samd/README.md) / [example_0007](../board_pattern_mcu_samd/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Itsy Bitsy M4 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -118,7 +118,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f26bd&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0035](../functional_block_programming_reset/example/example_0035/README.md) | SW1 SPST_TACT-KMR2 (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B3 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f26bd&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0035](../functional_block_programming_reset/example/example_0035/README.md) | [SW1 SPST_TACT-KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) · [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R4 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
 <a name="circuit-4"></a>
 ### Activity · L0 · RED
@@ -156,7 +156,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Buffer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f26bd&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [example_0004](../functional_block_communication_buffer/example/example_0004/README.md) | IC1 74HCT1G125DBV (unmatched) |
+| [B8 · Buffer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f26bd&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [example_0004](../functional_block_communication_buffer/example/example_0004/README.md) | [IC1 74HCT1G125DBV](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74hct1g125gv_q100h) (candidate) |
 
 <a name="circuit-9"></a>
 ### Strap · SJ1 · SOLDERJUMPERCLOSED
@@ -191,7 +191,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B13 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f26bd&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0059](../functional_block_connector_usb/example/example_0059/README.md) | X3 microUSB (unmatched) |
+| [B13 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4f26bd&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0059](../functional_block_connector_usb/example/example_0059/README.md) | [X3 microUSB](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) |
 
 <a name="circuit-14"></a>
 ### Addressable LED · L2 · AP102-2020

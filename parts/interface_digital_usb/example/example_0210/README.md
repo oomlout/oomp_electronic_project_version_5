@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # USB data · 9dof block
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [USB data](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [USB data](../../README.md)
 
 interface_digital_usb · example_0210 · 929288
 
 Look for a differential data pair. A USB-shaped power input alone does not establish a data connection.
 
-[Board overview](../../../oomp_project_github_sparkfun_edison_9_dof_block_9dof_block_current/README.md) · [Board pattern](../../../board_pattern_sensor_motion/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_edison_9_dof_block_9dof_block_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_edison_9_dof_block_9dof_block_current/README.md) · [Board pattern](../../../board_pattern_sensor_motion_imu_nine_axis/example/example_0013/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_edison_9_dof_block_9dof_block_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 30.48 × 44.45 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

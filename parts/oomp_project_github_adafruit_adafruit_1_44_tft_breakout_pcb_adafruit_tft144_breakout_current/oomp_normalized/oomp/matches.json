@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "9d14ea446324268f9e0f3d4f6ee40c3fe77cc9ab28ee1ca9b23f828be146bb81",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "8f383edbd4f34b18b49c208df97c199d0aa5681a4b68fb1ca1f73413c227833a",
   "pcb_sha256": "34826507ca205466d07f4d889885c881cdbcdb5cc36cbf70318635af6cf776fb",
   "references": {
     "#+3V1": {
@@ -429,21 +429,22 @@
       "candidates": []
     },
     "IC2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "mic5225-3.3",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "JP1": {
       "status": "matched",
@@ -557,6 +558,14 @@
           ]
         },
         {
+          "oomp_id": "electronic_resistor_0805_2_ohm",
+          "score": 0.2037,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
           "oomp_id": "electronic_resistor_0805_8_2_ohm",
           "score": 0.1889,
           "reasons": [
@@ -573,13 +582,6 @@
         },
         {
           "oomp_id": "electronic_resistor_0402_8_2_ohm",
-          "score": 0.1512,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_2512_0_2_ohm",
           "score": 0.1512,
           "reasons": [
             "same component family"

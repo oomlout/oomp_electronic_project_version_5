@@ -1,5 +1,5 @@
 {
-  "count": 10,
+  "count": 8,
   "components": [
     {
       "reference": "IC1",
@@ -60,35 +60,6 @@
       "generated_directory": "components/IC2"
     },
     {
-      "reference": "IC5",
-      "fields": {
-        "reference": "IC5",
-        "value": "74LVC2G34GW",
-        "footprint": "SC70-6L",
-        "library_id": "working-eagle-import:74LVC2G34GW",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "74LVC2G34GW",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/IC5"
-    },
-    {
       "reference": "LED1",
       "fields": {
         "reference": "LED1",
@@ -115,6 +86,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15",
+            "score": 0.3026,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc",
             "score": 0.2199,
             "reasons": [
@@ -129,22 +107,15 @@
             ]
           },
           {
+            "oomp_id": "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6",
+            "score": 0.1921,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_led_0805_red",
             "score": 0.1483,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_led_1205_rgb",
-            "score": 0.1483,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_led_0805_blue",
-            "score": 0.1464,
             "reasons": [
               "same component family"
             ]
@@ -223,6 +194,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_transistor_sot_363_dual_mosfet_n_channel_enhancement_mode_60_volt_onsemi_2n7002dw",
+            "score": 0.1858,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
             "score": 0.18,
             "reasons": [
@@ -231,13 +209,6 @@
           },
           {
             "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138",
-            "score": 0.1495,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002",
             "score": 0.1495,
             "reasons": [
               "same component family"
@@ -333,71 +304,6 @@
         "candidates": []
       },
       "generated_directory": "components/X4"
-    },
-    {
-      "reference": "X5",
-      "fields": {
-        "reference": "X5",
-        "value": "USB Type C",
-        "footprint": "USB_C_CUSB31-CFM2AX-01-X",
-        "library_id": "working-eagle-import:USB_C",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
-        "inferred": {
-          "kind": "connector",
-          "package_size": null,
-          "value": "USB Type C",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
-            "score": 0.3947,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-            "score": 0.3891,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-            "score": 0.3586,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
-            "score": 0.3231,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_sma_edge_mount",
-            "score": 0.2994,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/X5"
     }
   ]
 }

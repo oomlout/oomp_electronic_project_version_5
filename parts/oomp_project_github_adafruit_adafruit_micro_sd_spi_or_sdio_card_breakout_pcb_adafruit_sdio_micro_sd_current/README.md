@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 8 eligible references (62.5%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 15 other references. The PCB contains 12 footprints. The last render placed 3 component models. Check model coverage for X1, R1, R2. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **6 of 8 eligible references (75.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 15 other references. The PCB contains 12 footprints. The last render placed 3 component models. Check model coverage for X1, R1, R2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -46,13 +46,13 @@ OOMP matched **5 of 8 eligible references (62.5%)**. Those matches cover 4 disti
 | C1 | 1 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C2 | 1 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_9_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1 | 1 | [`electronic_resistor_array_4_x_0603_convex_47000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_47000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | unmatched |
 | U$1, U$2 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| R1 | 47K | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
 | R2 | 47K | RESPACK_4X0603 | Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance. |
 | X1 | microSD | MICROSD | No supported OOMP component family could be inferred. |
 
@@ -74,7 +74,7 @@ The last fabrication report lists **18 DRC violations** (2 errors and 16 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=01cf49) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_micro_sd_spi_or_sdio_card_breakout_pcb_adafruit_sdio_micro_sd_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [memory](../../navigation/board_pattern/memory/README.md) / [sdio](../../navigation/board_pattern/memory/sdio/README.md) / [example_0001](../board_pattern_memory_sdio/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [storage](../../navigation/board_pattern/storage/README.md) / [example_0001](../board_pattern_storage/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit SDIO micro SD modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -86,7 +86,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 | Circuit and taxonomy | Components |
 |---|---|
 | [B1 · Resistor network · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=01cf49&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0001](../functional_block_configuration_resistor_network/example/example_0001/README.md) | R2 47K (unmatched) |
-| [B2 · Resistor network · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=01cf49&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0002](../functional_block_configuration_resistor_network/example/example_0002/README.md) | R1 47K (unmatched) |
+| [B2 · Resistor network · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=01cf49&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0002](../functional_block_configuration_resistor_network/example/example_0002/README.md) | [R1 47K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_47000_ohm_8_pin) |
 
 <a name="circuit-2"></a>
 ### SPI header · JP1 · 9 pads · 2.54 mm

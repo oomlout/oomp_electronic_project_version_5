@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **7 of 13 eligible references (53.8%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 30 footprints. The last render placed 5 component models. Check model coverage for R10, IC1, SW2, R11, X4, IC3. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **8 of 13 eligible references (61.5%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 30 footprints. The last render placed 5 component models. Check model coverage for R10, IC1, SW2, R11, X4, IC3. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -46,6 +46,7 @@ OOMP matched **7 of 13 eligible references (53.8%)**. Those matches cover 5 dist
 | C1 | 1 | [`electronic_capacitor_0603_4_7_nano_farad`](https://oom.lt/electronic_capacitor_0603_4_7_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C16, C17 | 2 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C18 | 1 | [`electronic_capacitor_0805_1_micro_farad`](https://oom.lt/electronic_capacitor_0805_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC3 | 1 | [`electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1`](https://oom.lt/electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$2, U$3 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
@@ -54,7 +55,6 @@ OOMP matched **7 of 13 eligible references (53.8%)**. Those matches cover 5 dist
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | IC1 | TJA1051T/3 | SOIC8_150MIL | No supported OOMP component family could be inferred. |
-| IC3 | AP3602 | SOT23-6 | No supported OOMP component family could be inferred. |
 | R10 | 60 ohm | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
 | R11 | 60 ohm | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
 | SW2 | EG1390 | EG1390 | No supported OOMP component family could be inferred. |
@@ -78,7 +78,7 @@ The last fabrication report lists **44 DRC violations** (15 errors and 29 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_can_pal_pcb_adafruit_can_pal_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [example_0005](../board_pattern_interface/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [example_0005](../board_pattern_interface/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit CAN Pal Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -103,7 +103,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Charge pump · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [example_0005](../functional_block_power_supply_charge_pump/example/example_0005/README.md) | IC3 AP3602 (unmatched) · [C18 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+| [B2 · Charge pump · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=468122&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [example_0005](../functional_block_power_supply_charge_pump/example/example_0005/README.md) | [IC3 AP3602](https://oom.lt/electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1) · [C18 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
 
 <a name="circuit-3"></a>
 ### Can · IC1 · TJA1051T/3

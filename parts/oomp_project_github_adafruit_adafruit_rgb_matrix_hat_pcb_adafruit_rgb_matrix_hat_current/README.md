@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **21 of 36 eligible references (58.3%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 88 other references. The PCB contains 97 footprints. The last render placed 6 component models. Check model coverage for D1, Y2, RPI1, X1, U1, JP6, JP12, D2, U3, U5, Q2, JP7, JP14, JP9, Y1, B1, JP5, JP15, JP4, JP8, U4, JP1, IC3, JP13, Q1, JP2, JP10, JP3, JP11.
+OOMP matched **26 of 36 eligible references (72.2%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 88 other references. The PCB contains 97 footprints. The last render placed 6 component models. Check model coverage for D1, Y2, RPI1, X1, U1, JP6, JP12, D2, U3, U5, Q2, JP7, JP14, JP9, Y1, B1, JP5, JP15, JP4, JP8, U4, JP1, IC3, JP13, Q1, JP2, JP10, JP3, JP11.
 
 ### Matched parts
 
@@ -46,8 +46,12 @@ OOMP matched **21 of 36 eligible references (58.3%)**. Those matches cover 5 dis
 | CONN1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_25_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_25_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D2 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | JP1, JP2, JP3, JP4, JP5, JP6, JP7, JP8, JP9, JP10, JP11, JP12, JP13, JP14 | 14 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| Q2 | 1 | [`electronic_transistor_to_252_2_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod417`](https://oom.lt/electronic_transistor_to_252_2_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod417) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 | R1, R2, R3 | 3 | [`electronic_resistor_0805_3900_ohm`](https://oom.lt/electronic_resistor_0805_3900_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4, R13 | 2 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | [`electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3`](https://oom.lt/electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| U3, U5 | 2 | [`electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118`](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| U4 | 1 | [`electronic_ic_clock_management_real_time_clock_calendar_soic_8_maxim_integrated_ds1307z_plus_t_and_r`](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_soic_8_maxim_integrated_ds1307z_plus_t_and_r) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -57,14 +61,9 @@ OOMP matched **21 of 36 eligible references (58.3%)**. Those matches cover 5 dis
 | D1 | MBR120 | SOD-123 | Component family was inferred, but package size was not. |
 | IC3 | MAX4866T | SOT23-6 | No supported OOMP component family could be inferred. |
 | JP15 | HEADER-2X8_SHROUDED | 2X08_SHROUDED | Component family was inferred, but package size was not. |
-| MATRIX_PWR0 | PINHEAD | TERMBLOCK508 | Component family was inferred, but package size was not. |
+| MATRIX_PWR0 | PINHEAD | TERMBLOCK508 | No supported OOMP component family could be inferred. |
 | Q1 | AOD514 | TO252 | Component family was inferred, but package size was not. |
-| Q2 | AOD417 | TO252 | Component family was inferred, but package size was not. |
 | RPI1 | RASPBERRYPI_BPLUS_HATSLOTS | PI_HAT_SLOTS | PCB pad count or mounting type conflicts with the inferred part. |
-| U1 | CAT24C32 | SOIC8_150MIL | No supported OOMP component family could be inferred. |
-| U3 | 74AHCT245 | TSSOP20 | No supported OOMP component family could be inferred. |
-| U4 | DS1307 | SOIC8_150MIL | No supported OOMP component family could be inferred. |
-| U5 | 74AHCT245 | TSSOP20 | No supported OOMP component family could be inferred. |
 | X1 | 2.1mm DC | DCJACK_2MM_SMT | No supported OOMP component family could be inferred. |
 | Y1 | 32.768kHz | CRYSTAL_8X3.8 | Component family was inferred, but package size was not. |
 | Y2 | 32.768kHz | XTAL3215 | Component family was inferred, but package size was not. |
@@ -87,7 +86,7 @@ The last fabrication report lists **213 DRC violations** (27 errors and 186 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7d1fe) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_rgb_matrix_hat_pcb_adafruit_rgb_matrix_hat_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [matrix](../../navigation/board_pattern/display_shield/matrix/README.md) / [example_0001](../board_pattern_display_shield_matrix/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [led_matrix](../../navigation/board_pattern/display/led_matrix/README.md) / [example_0008](../board_pattern_display_led_matrix/example/example_0008/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit RGB Matrix HAT modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -105,21 +104,21 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Power input · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7d1fe&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [power_input](../../navigation/functional_block/protection/power_input/README.md) / [example_0001](../functional_block_protection_power_input/example/example_0001/README.md) | IC3 MAX4866T (unmatched) · Q1 AOD514 (unmatched) · Q2 AOD417 (unmatched) · [R13 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
+| [B1 · Power input · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7d1fe&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [power_input](../../navigation/functional_block/protection/power_input/README.md) / [example_0001](../functional_block_protection_power_input/example/example_0001/README.md) | IC3 MAX4866T (unmatched) · Q1 AOD514 (unmatched) · [Q2 AOD417](https://oom.lt/electronic_transistor_to_252_2_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod417) · [R13 1K](https://oom.lt/electronic_resistor_0805_1000_ohm) |
 
 <a name="circuit-2"></a>
 ### Eeprom · U1 · CAT24C32
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Eeprom · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7d1fe&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [cat24c32](../../navigation/functional_block/memory/eeprom/cat24c32/README.md) / [example_0004](../functional_block_memory_eeprom_cat24c32/example/example_0004/README.md) | U1 CAT24C32 (unmatched) · [R1 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R2 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R3 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · SJ1 WP (unmatched) |
+| [B2 · Eeprom · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7d1fe&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [cat24c32](../../navigation/functional_block/memory/eeprom/cat24c32/README.md) / [example_0004](../functional_block_memory_eeprom_cat24c32/example/example_0004/README.md) | [U1 CAT24C32](https://oom.lt/electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3) · [R1 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R2 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R3 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · SJ1 WP (unmatched) |
 
 <a name="circuit-3"></a>
 ### Realtime · U4 · DS1307
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Realtime · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7d1fe&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds1307](../../navigation/functional_block/clock/realtime/ds1307/README.md) / [example_0005](../functional_block_clock_realtime_ds1307/example/example_0005/README.md) | U4 DS1307 (unmatched) · Y1 32.768kHz (unmatched) · Y2 32.768kHz (unmatched) · B1 CR1220 (unmatched) |
+| [B3 · Realtime · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7d1fe&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds1307](../../navigation/functional_block/clock/realtime/ds1307/README.md) / [example_0005](../functional_block_clock_realtime_ds1307/example/example_0005/README.md) | [U4 DS1307](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_soic_8_maxim_integrated_ds1307z_plus_t_and_r) · Y1 32.768kHz (unmatched) · Y2 32.768kHz (unmatched) · B1 CR1220 (unmatched) |
 
 <a name="circuit-4"></a>
 ### Indicator · D2 · green
@@ -206,8 +205,8 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B26 · Bus transceiver · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7d1fe&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0005](../functional_block_logic_bus_transceiver/example/example_0005/README.md) | U3 74AHCT245 (unmatched) |
-| [B27 · Bus transceiver · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7d1fe&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0006](../functional_block_logic_bus_transceiver/example/example_0006/README.md) | U5 74AHCT245 (unmatched) |
+| [B26 · Bus transceiver · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7d1fe&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0005](../functional_block_logic_bus_transceiver/example/example_0005/README.md) | [U3 74AHCT245](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118) |
+| [B27 · Bus transceiver · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7d1fe&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0006](../functional_block_logic_bus_transceiver/example/example_0006/README.md) | [U5 74AHCT245](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

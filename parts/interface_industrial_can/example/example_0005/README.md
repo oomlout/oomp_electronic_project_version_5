@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # CAN · Adafruit Feather M4 Express CAN
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Field buses](../../../interface_industrial/README.md) / [CAN](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Field buses](../../../interface_industrial/README.md) / [CAN](../../README.md)
 
 interface_industrial_can · example_0005 · abf90f
 
 CAN high and CAN low form the differential bus. Check the transceiver and termination separately.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_feather_m4_can_pcb_adafruit_feather_m4_express_can_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_feather/example/example_0017/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_feather_m4_can_pcb_adafruit_feather_m4_express_can_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_feather_m4_can_pcb_adafruit_feather_m4_express_can_current/README.md) · [Board pattern](../../../board_pattern_mcu_samd/example/example_0017/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_feather_m4_can_pcb_adafruit_feather_m4_express_can_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 50.8 × 22.86 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

@@ -1,3 +1,127 @@
+connector_overrides:
+  RPI1:
+    include: true
+    pins:
+      '1':
+        description: 3.3 V supply
+        name: 3.3V
+      '10':
+        description: No PCB connection
+        name: RXD
+      '11':
+        description: No PCB connection
+        name: GPIO17
+      '12':
+        description: No PCB connection
+        name: GPIO18
+      '13':
+        description: No PCB connection
+        name: GPIO27
+      '14':
+        description: Ground return
+        name: GND
+      '15':
+        description: No PCB connection
+        name: GPIO22
+      '16':
+        description: No PCB connection
+        name: GPIO23
+      '17':
+        description: 3.3 V supply
+        name: 3.3V
+      '18':
+        description: No PCB connection
+        name: GPIO24
+      '19':
+        description: No PCB connection
+        name: MOSI
+      '2':
+        description: Local header pads only
+        name: 5.0V
+      '20':
+        description: Ground return
+        name: GND
+      '21':
+        description: No PCB connection
+        name: MISO
+      '22':
+        description: No PCB connection
+        name: GPIO25
+      '23':
+        description: No PCB connection
+        name: SCLK
+      '24':
+        description: No PCB connection
+        name: CE0
+      '25':
+        description: Ground return
+        name: GND
+      '26':
+        description: No PCB connection
+        name: CE1
+      '27':
+        description: No PCB connection
+        name: EEDATA
+      '28':
+        description: No PCB connection
+        name: EECLK
+      '29':
+        description: No PCB connection
+        name: GPIO5
+      '3':
+        description: SDA to CONN1.3
+        name: SDA
+      '30':
+        description: Ground return
+        name: GND
+      '31':
+        description: No PCB connection
+        name: GPIO6
+      '32':
+        description: No PCB connection
+        name: GPIO12
+      '33':
+        description: No PCB connection
+        name: GPIO13
+      '34':
+        description: Ground return
+        name: GND
+      '35':
+        description: No PCB connection
+        name: GPIO19
+      '36':
+        description: No PCB connection
+        name: GPIO16
+      '37':
+        description: No PCB connection
+        name: GPIO26
+      '38':
+        description: No PCB connection
+        name: GPIO20
+      '39':
+        description: Ground return
+        name: GND
+      '4':
+        description: Local header pads only
+        name: 5.0V
+      '40':
+        description: No PCB connection
+        name: GPIO21
+      '5':
+        description: SCL to CONN1.4
+        name: SCL
+      '6':
+        description: Ground return
+        name: GND
+      '7':
+        description: Host GPIO4, net RST to IC1.2
+        name: RST
+      '8':
+        description: No PCB connection
+        name: TXD
+      '9':
+        description: Ground return
+        name: GND
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_adafruit_adafruit_2_23_inch_monochrome_oled_bonnet_pcb_adafruit_2_23_inch_monochrome_oled_bonnet_current
 id: oomp_project_github_adafruit_adafruit_2_23_inch_monochrome_oled_bonnet_pcb_adafruit_2_23_inch_monochrome_oled_bonnet_current
@@ -38,8 +162,8 @@ project_github_user: adafruit
 project_match_blocked: {}
 project_match_overrides: {}
 project_review_notes:
-- RPI1 uses the PI_BONNET_SMT footprint. The Eagle board and schematic agree on 40 mapped lands. Pads 41 and 42
-  are isolated round copper marks without schematic pins.
+- RPI1 uses the PI_BONNET_SMT footprint. The Eagle board and schematic agree on 40
+  mapped lands. Pads 41 and 42 are isolated round copper marks without schematic pins.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -59,128 +183,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_2_23_inch_monochrome_oled_bonnet_pcb
 taxonomy_6: adafruit_2_23_inch_monochrome_oled_bonnet
 taxonomy_7: current
-connector_overrides:
-  RPI1:
-    include: true
-    pins:
-      '1':
-        name: 3.3V
-        description: 3.3 V supply
-      '2':
-        name: 5.0V
-        description: Local header pads only
-      '3':
-        name: SDA
-        description: SDA to CONN1.3
-      '4':
-        name: 5.0V
-        description: Local header pads only
-      '6':
-        name: GND
-        description: Ground return
-      '5':
-        name: SCL
-        description: SCL to CONN1.4
-      '8':
-        name: TXD
-        description: No PCB connection
-      '7':
-        name: RST
-        description: Host GPIO4, net RST to IC1.2
-      '10':
-        name: RXD
-        description: No PCB connection
-      '9':
-        name: GND
-        description: Ground return
-      '12':
-        name: GPIO18
-        description: No PCB connection
-      '11':
-        name: GPIO17
-        description: No PCB connection
-      '14':
-        name: GND
-        description: Ground return
-      '13':
-        name: GPIO27
-        description: No PCB connection
-      '16':
-        name: GPIO23
-        description: No PCB connection
-      '15':
-        name: GPIO22
-        description: No PCB connection
-      '18':
-        name: GPIO24
-        description: No PCB connection
-      '17':
-        name: 3.3V
-        description: 3.3 V supply
-      '20':
-        name: GND
-        description: Ground return
-      '19':
-        name: MOSI
-        description: No PCB connection
-      '22':
-        name: GPIO25
-        description: No PCB connection
-      '21':
-        name: MISO
-        description: No PCB connection
-      '24':
-        name: CE0
-        description: No PCB connection
-      '23':
-        name: SCLK
-        description: No PCB connection
-      '26':
-        name: CE1
-        description: No PCB connection
-      '25':
-        name: GND
-        description: Ground return
-      '28':
-        name: EECLK
-        description: No PCB connection
-      '27':
-        name: EEDATA
-        description: No PCB connection
-      '30':
-        name: GND
-        description: Ground return
-      '29':
-        name: GPIO5
-        description: No PCB connection
-      '32':
-        name: GPIO12
-        description: No PCB connection
-      '31':
-        name: GPIO6
-        description: No PCB connection
-      '34':
-        name: GND
-        description: Ground return
-      '33':
-        name: GPIO13
-        description: No PCB connection
-      '36':
-        name: GPIO16
-        description: No PCB connection
-      '35':
-        name: GPIO19
-        description: No PCB connection
-      '38':
-        name: GPIO20
-        description: No PCB connection
-      '37':
-        name: GPIO26
-        description: No PCB connection
-      '40':
-        name: GPIO21
-        description: No PCB connection
-      '39':
-        name: GND
-        description: Ground return
-

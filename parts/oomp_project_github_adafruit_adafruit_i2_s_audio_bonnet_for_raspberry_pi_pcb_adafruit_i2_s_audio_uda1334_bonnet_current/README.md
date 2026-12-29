@@ -85,7 +85,7 @@ The last fabrication report lists **297 DRC violations** (67 errors and 230 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3ac638) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_i2_s_audio_bonnet_for_raspberry_pi_pcb_adafruit_i2_s_audio_uda1334_bonnet_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [dac](../../navigation/board_pattern/audio/dac/README.md) / [example_0001](../board_pattern_audio_dac/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [dac](../../navigation/board_pattern/audio/dac/README.md) / [example_0001](../board_pattern_audio_dac/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit I2 S Audio UDA1334 Bonnet modules">](oomp_normalized/presentation/module_square.svg)
 

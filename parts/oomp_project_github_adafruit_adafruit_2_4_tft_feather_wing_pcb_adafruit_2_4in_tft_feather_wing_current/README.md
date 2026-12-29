@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **28 of 35 eligible references (80.0%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 87 other references. The PCB contains 87 footprints. The last render placed 23 component models. Check model coverage for MS2, SW2, D1, IC5, X2, IC1, SW3, U$10. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **29 of 35 eligible references (82.9%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 87 other references. The PCB contains 87 footprints. The last render placed 23 component models. Check model coverage for MS2, SW2, D1, IC5, X2, IC1, SW3, U$10. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -47,6 +47,7 @@ OOMP matched **28 of 35 eligible references (80.0%)**. Those matches cover 10 di
 | C3, C5, C6 | 3 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | CONN1 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D1 | 1 | [`electronic_diode_switching_sod_323_onsemi_1n4148ws`](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| IC1 | 1 | [`electronic_ic_controller_resistive_touch_screen_tssop_16_texas_instruments_tsc2007ipwr`](https://oom.lt/electronic_ic_controller_resistive_touch_screen_tssop_16_texas_instruments_tsc2007ipwr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | Q4 | 1 | [`electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138`](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2, R3, R4 | 4 | [`electronic_resistor_0603_10_ohm`](https://oom.lt/electronic_resistor_0603_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R6, R10, R11 | 4 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -58,7 +59,6 @@ OOMP matched **28 of 35 eligible references (80.0%)**. Those matches cover 10 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| IC1 | TSC2007PW | TSSOP16 | No supported OOMP component family could be inferred. |
 | IC5 | APX803 | SOT23 | No supported OOMP component family could be inferred. |
 | MS2 | FEATHERWING_SMTDUAL | FEATHERWING_SMT2 | No supported OOMP component family could be inferred. |
 | SW2 | Slide Switch | EG1390 | No supported OOMP component family could be inferred. |
@@ -84,7 +84,7 @@ The last fabrication report lists **497 DRC violations** (104 errors and 393 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e177d4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_2_4_tft_feather_wing_pcb_adafruit_2_4in_tft_feather_wing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [spi](../../navigation/board_pattern/display_shield/spi/README.md) / [example_0012](../board_pattern_display_shield_spi/example/example_0012/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [tft](../../navigation/board_pattern/display/tft/README.md) / [example_0040](../board_pattern_display_tft/example/example_0040/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 2.4in TFT Feather Wing modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -212,7 +212,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B23 · Touch · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e177d4&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [tsc2007](../../navigation/functional_block/input/touch/tsc2007/README.md) / [example_0003](../functional_block_input_touch_tsc2007/example/example_0003/README.md) | IC1 TSC2007PW (unmatched) |
+| [B23 · Touch · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e177d4&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [tsc2007](../../navigation/functional_block/input/touch/tsc2007/README.md) / [example_0003](../functional_block_input_touch_tsc2007/example/example_0003/README.md) | [IC1 TSC2007PW](https://oom.lt/electronic_ic_controller_resistive_touch_screen_tssop_16_texas_instruments_tsc2007ipwr) |
 
 <a name="circuit-16"></a>
 ### Removable · X2 · MicroSD

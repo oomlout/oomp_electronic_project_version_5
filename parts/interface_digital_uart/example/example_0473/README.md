@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · RN41 Rootooth
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0473 · e63b88
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_sparkfun_roo_tooth_rn41_rootooth_current/README.md) · [Board pattern](../../../board_pattern_radio_uart/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_roo_tooth_rn41_rootooth_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_roo_tooth_rn41_rootooth_current/README.md) · [Board pattern](../../../board_pattern_radio/example/example_0017/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_roo_tooth_rn41_rootooth_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 41.148 × 22.606 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

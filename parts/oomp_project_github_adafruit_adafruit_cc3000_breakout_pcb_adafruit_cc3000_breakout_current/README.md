@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 23 eligible references (69.6%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 43 other references. The PCB contains 32 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **18 of 23 eligible references (78.3%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 43 other references. The PCB contains 32 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -29,9 +29,11 @@ OOMP matched **16 of 23 eligible references (69.6%)**. Those matches cover 11 di
 | C6, C7, C8 | 3 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_9_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| L2 | 1 | [`electronic_inductor_0402_2_2_nano_henry`](https://oom.lt/electronic_inductor_0402_2_2_nano_henry) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | LED1 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1 | 1 | [`electronic_resistor_0805_470_ohm`](https://oom.lt/electronic_resistor_0805_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2, R3 | 2 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U3 | 1 | [`electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653`](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U$24, U$34 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U$35 | 1 | [`electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1`](https://oom.lt/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
@@ -41,10 +43,8 @@ OOMP matched **16 of 23 eligible references (69.6%)**. Those matches cover 11 di
 | --- | --- | --- | --- |
 | C3 | DNC_10pF | _0402 | The component value could not be normalized into an OOMP ID. |
 | FB1 | FERRITE_0805MP | _0805MP | The component value could not be normalized into an OOMP ID. |
-| L2 | 2.2nH | _0402 | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | CC3000MOD | CC3000MOD | No supported OOMP component family could be inferred. |
 | U2 | VREG_SOT223 | SOT223-R | No supported OOMP component family could be inferred. |
-| U3 | 74HC4050D | SOIC16 | No supported OOMP component family could be inferred. |
 | X1 | 2500AT44M0400E | ANT_2500AT44M0400 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -61,7 +61,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7179e5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_cc3000_breakout_pcb_adafruit_cc3000_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [wifi](../../navigation/board_pattern/interface/wifi/README.md) / [example_0003](../board_pattern_interface_wifi/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [wifi](../../navigation/board_pattern/radio/wifi/README.md) / [example_0006](../board_pattern_radio_wifi/example/example_0006/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit CC3000 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -77,7 +77,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Radio · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7179e5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [matching](../../navigation/functional_block/communication/radio/matching/README.md) / [example_0003](../functional_block_communication_radio_matching/example/example_0003/README.md) | [C2 10pF](https://oom.lt/electronic_capacitor_0402_10_pico_farad) · [C1 2.2pF](https://oom.lt/electronic_capacitor_0402_2_2_pico_farad) · L1 DNP (unmatched) · L2 2.2nH (unmatched) · C3 DNC_10pF (unmatched) |
+| [B1 · Radio · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7179e5&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [matching](../../navigation/functional_block/communication/radio/matching/README.md) / [example_0003](../functional_block_communication_radio_matching/example/example_0003/README.md) | [C2 10pF](https://oom.lt/electronic_capacitor_0402_10_pico_farad) · [C1 2.2pF](https://oom.lt/electronic_capacitor_0402_2_2_pico_farad) · L1 DNP (unmatched) · [L2 2.2nH](https://oom.lt/electronic_inductor_0402_2_2_nano_henry) · C3 DNC_10pF (unmatched) |
 
 <a name="circuit-2"></a>
 ### Indicator · LED1 · green
@@ -152,7 +152,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · 74hc4050 · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7179e5&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0017](../functional_block_level_translation_integrated_74hc4050/example/example_0017/README.md) | U3 74HC4050D (unmatched) |
+| [B12 · 74hc4050 · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7179e5&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0017](../functional_block_level_translation_integrated_74hc4050/example/example_0017/README.md) | [U3 74HC4050D](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) |
 
 <a name="circuit-12"></a>
 ### VIN rail bypass · C6 · 10µF

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **47 of 85 eligible references (55.3%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 80 other references. The PCB contains 94 footprints. The last render placed 44 component models. Check model coverage for X1, SW2, R14, U1, IC3, IC2, Y1, R1, IC1, SP2, D3, U$5, U$42, LED12, LED4, LED5, LED9, LED11, U$13, U$3, U$43, LED3, LED8, U$4, LED6, U$40, LED1, U$6, U$1, LED7, LED10, X2, LED2, U$12, U$41, U$2. The match total includes 1 mounting hole. The component BOM excludes them.
+OOMP matched **47 of 85 eligible references (55.3%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 80 other references. The PCB contains 94 footprints. The last render placed 44 component models. Check model coverage for X1, SW2, R14, U1, IC3, IC2, Y1, R1, IC1, SP2, D3, U$5, U$42, LED12, LED4, LED5, LED9, LED11, U$13, U$3, U$43, LED3, LED8, U$4, LED6, U$40, LED1, U$6, U$1, LED7, LED10, X2, LED2, U$12, U$41, U$2.
 
 ### Matched parts
 
@@ -50,6 +50,7 @@ OOMP matched **47 of 85 eligible references (55.3%)**. Those matches cover 16 di
 | C30 | 1 | [`electronic_capacitor_0603_10_nano_farad`](https://oom.lt/electronic_capacitor_0603_10_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | CONN1 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D3 | 1 | [`electronic_diode_switching_sod_323_onsemi_1n4148ws`](https://oom.lt/electronic_diode_switching_sod_323_onsemi_1n4148ws) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| IC2 | 1 | [`electronic_ic_audio_mono_class_d_amplifier_sot_23_6_diodes_incorporated_pam8301aaf`](https://oom.lt/electronic_ic_audio_mono_class_d_amplifier_sot_23_6_diodes_incorporated_pam8301aaf) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | IC3 | 1 | [`electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040`](https://oom.lt/electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | L0 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2, R7, R10 | 3 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -57,15 +58,13 @@ OOMP matched **47 of 85 eligible references (55.3%)**. Those matches cover 16 di
 | R5 | 1 | [`electronic_resistor_0603_47000_ohm`](https://oom.lt/electronic_resistor_0603_47000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6, R8, R11 | 3 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R12 | 1 | [`electronic_resistor_0603_680000_ohm`](https://oom.lt/electronic_resistor_0603_680000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| SW1 | 1 | [`mechanical_mounting_hole_1_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| IC1 | 74HCT1G125DBV | SOT23-5 | No supported OOMP component family could be inferred. |
-| IC2 | PAM8301 | SOT23-6 | No supported OOMP component family could be inferred. |
+| IC1 | 74HCT1G125DBV | SOT23-5 | Check HCT versus AHC input thresholds |
 | LED1 | WS2812B_SK6812E | NEO3535_REVERSE | Component family was inferred, but package size was not. |
 | LED2 | WS2812B_SK6812E | NEO3535_REVERSE | Component family was inferred, but package size was not. |
 | LED3 | WS2812B_SK6812E | NEO3535_REVERSE | Component family was inferred, but package size was not. |
@@ -81,6 +80,7 @@ OOMP matched **47 of 85 eligible references (55.3%)**. Those matches cover 16 di
 | R1 | 5.1K | RESPACK_4X0603 | Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance. |
 | R14 | 5.1K | RESPACK_4X0603 | Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance. |
 | SP2 | 7.5mm SPK | BUZZER_SMT_7.5MM | No supported OOMP component family could be inferred. |
+| SW1 | PEC11 | PEC11+SWITCH | No supported OOMP component family could be inferred. |
 | SW2 | RA SW | SPST_TACTILE_RA | No supported OOMP component family could be inferred. |
 | TP1 | SEWTAP_SMTNUTM3 | SMT_NUT_3MM | Component family was inferred, but package size was not. |
 | TP2 | SEWTAP_SMTNUTM3 | SMT_NUT_3MM | Component family was inferred, but package size was not. |
@@ -99,7 +99,7 @@ OOMP matched **47 of 85 eligible references (55.3%)**. Those matches cover 16 di
 | U$41 | SOCKET | KAILH_SOCKET | No supported OOMP component family could be inferred. |
 | U$42 | SOCKET | KAILH_SOCKET | No supported OOMP component family could be inferred. |
 | U$43 | SOCKET | KAILH_SOCKET | No supported OOMP component family could be inferred. |
-| X1 | TYPE C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
+| X1 | TYPE C | USB_C_CUSB31-CFM2AX-01-X | Confirm the C165948 supplier code and shield contacts. |
 | X2 | ZJY130-2864KSWLG22 | ZJY130-2864KSWLG22 | No supported OOMP component family could be inferred. |
 | Y1 | 12MHZ | CRYSTAL_2.5X2 | Component family was inferred, but package size was not. |
 
@@ -121,7 +121,7 @@ The last fabrication report lists **957 DRC violations** (304 errors and 653 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16958c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_macro_pad_rp2040_pcb_adafruit_macro_pad_2040_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [keypad](../../navigation/board_pattern/input/keypad/README.md) / [example_0001](../board_pattern_input_keypad/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [keypad](../../navigation/board_pattern/input/keypad/README.md) / [example_0001](../board_pattern_input_keypad/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Macro Pad 2040 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -140,7 +140,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Amplifier · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16958c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [pam8301](../../navigation/functional_block/audio/amplifier/pam8301/README.md) / [example_0001](../functional_block_audio_amplifier_pam8301/example/example_0001/README.md) | IC2 PAM8301 (unmatched) · SP2 7.5mm SPK (unmatched) · [R8 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · R9 DNP (unmatched) · [C30 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C18 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R5 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R10 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B1 · Amplifier · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16958c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [pam8301](../../navigation/functional_block/audio/amplifier/pam8301/README.md) / [example_0001](../functional_block_audio_amplifier_pam8301/example/example_0001/README.md) | [IC2 PAM8301](https://oom.lt/electronic_ic_audio_mono_class_d_amplifier_sot_23_6_diodes_incorporated_pam8301aaf) · SP2 7.5mm SPK (unmatched) · [R8 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · R9 DNP (unmatched) · [C30 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C18 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R5 47K](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R10 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
 <a name="circuit-2"></a>
 ### Panel · X2 · ZJY130-2864KSWLG22
@@ -225,7 +225,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B14 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16958c&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0015](../functional_block_connector_usb/example/example_0015/README.md) | X1 TYPE C (unmatched) |
+| [B14 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16958c&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0015](../functional_block_connector_usb/example/example_0015/README.md) | [X1 TYPE C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) (candidate) |
 
 <a name="circuit-13"></a>
 ### Status · L0 · RED
@@ -241,7 +241,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · Encoder · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16958c&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [encoder](../../navigation/functional_block/input/encoder/README.md) / [example_0001](../functional_block_input_encoder/example/example_0001/README.md) | [SW1 PEC11](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
+| [B16 · Encoder · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16958c&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [encoder](../../navigation/functional_block/input/encoder/README.md) / [example_0001](../functional_block_input_encoder/example/example_0001/README.md) | SW1 PEC11 (unmatched) |
 
 <a name="circuit-15"></a>
 ### Switch · 12 × SOCKET · RA SW
@@ -267,7 +267,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B30 · Buffer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16958c&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0002](../functional_block_logic_buffer/example/example_0002/README.md) | IC1 74HCT1G125DBV (unmatched) |
+| [B30 · Buffer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16958c&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0002](../functional_block_logic_buffer/example/example_0002/README.md) | [IC1 74HCT1G125DBV](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74hct1g125gv_q100h) (candidate) |
 
 <a name="circuit-17"></a>
 ### Mounting · 4 × SEWTAP_SMTNUTM3

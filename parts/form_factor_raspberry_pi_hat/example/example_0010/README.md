@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Raspberry Pi HAT · Adafruit Ha D Proto HAT
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Raspberry Pi formats](../../../form_factor_raspberry_pi/README.md) / [Raspberry Pi HAT](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Raspberry Pi formats](../../../form_factor_raspberry_pi/README.md) / [Raspberry Pi HAT](../../README.md)
 
 form_factor_raspberry_pi_hat · example_0010 · 951afc
 
 Full-size expansion boards identified as HATs. A matching header cannot establish HAT compliance.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_perma_proto_hat_pcb_adafruit_ha_d_proto_hat_current/README.md) · [Board pattern](../../../board_pattern_prototype_shield/example/example_0004/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_perma_proto_hat_pcb_adafruit_ha_d_proto_hat_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_perma_proto_hat_pcb_adafruit_ha_d_proto_hat_current/README.md) · [Board pattern](../../../board_pattern_prototyping/example/example_0016/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_perma_proto_hat_pcb_adafruit_ha_d_proto_hat_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 65 × 56.5 mm. The outline follows the saved PCB geometry.
 

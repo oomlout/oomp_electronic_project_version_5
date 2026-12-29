@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **4 of 5 eligible references (80.0%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 18 footprints. The last render placed 2 component models. Check model coverage for X1. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **5 of 5 eligible references (100.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 18 footprints. The last render placed 2 component models. Check model coverage for X1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -46,12 +46,11 @@ OOMP matched **4 of 5 eligible references (80.0%)**. Those matches cover 3 disti
 | JP3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2 | 1 | [`electronic_resistor_0603_1000000_ohm`](https://oom.lt/electronic_resistor_0603_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$1, U$9 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| X1 | 1 | [`electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr`](https://oom.lt/electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
-| Reference | Source value | Footprint | Why the match failed |
-| --- | --- | --- | --- |
-| X1 | LM66200 | SOT583 | No supported OOMP component family could be inferred. |
+Every eligible reference has an accepted OOMP match.
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -71,7 +70,7 @@ The last fabrication report lists **22 DRC violations** (3 errors and 19 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89b582) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_lm66200_pcb_adafruit_lm66200_ideal_diode_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_switch](../../navigation/board_pattern/power_switch/README.md) / [ideal_diode](../../navigation/board_pattern/power_switch/ideal_diode/README.md) / [example_0001](../board_pattern_power_switch_ideal_diode/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [switch](../../navigation/board_pattern/power/switch/README.md) / [ideal_diode](../../navigation/board_pattern/power/switch/ideal_diode/README.md) / [example_0001](../board_pattern_power_switch_ideal_diode/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit LM66200 Ideal Diode Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -82,7 +81,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Diode or · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89b582&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [diode_or](../../navigation/functional_block/power_supply/diode_or/README.md) / [lm66200](../../navigation/functional_block/power_supply/diode_or/lm66200/README.md) / [example_0001](../functional_block_power_supply_diode_or_lm66200/example/example_0001/README.md) | X1 LM66200 (unmatched) · [R2 1Meg](https://oom.lt/electronic_resistor_0603_1000000_ohm) |
+| [B1 · Diode or · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89b582&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [diode_or](../../navigation/functional_block/power_supply/diode_or/README.md) / [lm66200](../../navigation/functional_block/power_supply/diode_or/lm66200/README.md) / [example_0001](../functional_block_power_supply_diode_or_lm66200/example/example_0001/README.md) | [X1 LM66200](https://oom.lt/electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr) · [R2 1Meg](https://oom.lt/electronic_resistor_0603_1000000_ohm) |
 
 <a name="circuit-2"></a>
 ### Power and data header · JP3 · 6 pads · 2.54 mm

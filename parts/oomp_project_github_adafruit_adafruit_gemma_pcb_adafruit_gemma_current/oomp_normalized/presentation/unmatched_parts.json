@@ -1,5 +1,5 @@
 {
-  "count": 7,
+  "count": 6,
   "components": [
     {
       "reference": "CN1",
@@ -100,6 +100,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g",
+            "score": 0.5196,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
             "score": 0.5018,
             "reasons": [
@@ -114,15 +121,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-            "score": 0.4504,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-            "score": 0.4504,
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.4625,
             "reasons": [
               "same component family"
             ]
@@ -165,6 +165,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g",
+            "score": 0.5196,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
             "score": 0.5018,
             "reasons": [
@@ -179,15 +186,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-            "score": 0.4504,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-            "score": 0.4504,
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.4625,
             "reasons": [
               "same component family"
             ]
@@ -195,35 +195,6 @@
         ]
       },
       "generated_directory": "components/D3"
-    },
-    {
-      "reference": "IC2",
-      "fields": {
-        "reference": "IC2",
-        "value": "MIC5225-3.3v",
-        "footprint": "SOT23-5L",
-        "library_id": "working-eagle-import:LP298XS",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "MIC5225-3.3v",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/IC2"
     },
     {
       "reference": "IC3",
@@ -240,17 +211,25 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_microcontroller_avr_8_bit_soic_8_wide_microchip_attiny85_20su",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "ATTINY85",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "Verify wide-body package and revision"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_microcontroller_avr_8_bit_soic_8_wide_microchip_attiny85_20su",
+            "score": 0.9,
+            "reasons": [
+              "Verify wide-body package and revision"
+            ]
+          }
+        ]
       },
       "generated_directory": "components/IC3"
     },
@@ -269,53 +248,40 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
         "inferred": {
-          "kind": "transistor",
+          "kind": "switch",
           "package_size": null,
           "value": "reset",
           "mpn": null
         },
         "reasons": [
-          "Component family was inferred, but package size was not."
+          "missing net corroboration"
         ],
         "candidates": [
           {
-            "oomp_id": "electronic_transistor_to_252_bipolar_pnp_80_volt_8_amp_onsemi_mjd45h11g",
-            "score": 0.0842,
+            "oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
+            "score": 0.9,
             "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
-            "score": 0.0828,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
-            "score": 0.0828,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_251_bipolar_npn_80_volt_8_amp_onsemi_mjd44h11_1g",
-            "score": 0.0811,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_251_bipolar_pnp_80_volt_8_amp_onsemi_mjd45h11_1g",
-            "score": 0.0811,
-            "reasons": [
-              "same component family"
+              "missing net corroboration"
             ]
           }
-        ]
+        ],
+        "variant_review": {
+          "decision": "review",
+          "geometry": "922ecb4146a2",
+          "wiring": "9c95c710e279",
+          "footprint": "nominal",
+          "deviations": {
+            "x_mm": 0.0,
+            "y_mm": 0.0,
+            "w_percent": 0.0,
+            "h_percent": 0.0
+          },
+          "contacts": "missing net corroboration",
+          "order_confirmed": false,
+          "reason": "missing net corroboration"
+        }
       },
       "generated_directory": "components/Q1"
     },

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · ADXL343
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0656 · a404ce
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_adxl343_pcb_adxl343_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0213/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_adxl343_pcb_adxl343_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_adxl343_pcb_adxl343_current/README.md) · [Board pattern](../../../board_pattern_sensor_motion_acceleration/example/example_0024/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_adxl343_pcb_adxl343_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 17.78 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

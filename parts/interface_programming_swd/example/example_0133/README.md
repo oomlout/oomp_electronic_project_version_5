@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # SWD · Lily Mini Protosnap
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [SWD](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [SWD](../../README.md)
 
 interface_programming_swd · example_0133 · dc39eb
 
 A debug clock and bidirectional data line connect to the target.
 
-[Board overview](../../../oomp_project_github_sparkfun_lily_pad_lily_mini_proto_snap_lily_mini_protosnap_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout/example/example_0018/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_lily_pad_lily_mini_proto_snap_lily_mini_protosnap_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_lily_pad_lily_mini_proto_snap_lily_mini_protosnap_current/README.md) · [Board pattern](../../../board_pattern_mcu_samd/example/example_0023/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_lily_pad_lily_mini_proto_snap_lily_mini_protosnap_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 77.47 × 53.34 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

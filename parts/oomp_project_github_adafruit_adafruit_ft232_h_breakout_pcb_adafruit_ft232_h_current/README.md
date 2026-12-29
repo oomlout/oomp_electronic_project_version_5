@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **31 of 38 eligible references (81.6%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 51 other references. The PCB contains 46 footprints. The last render placed 25 component models. Check model coverage for IC1, X6, FB1, LED1, LED2, IC2, Q1, FB2, SW1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **32 of 38 eligible references (84.2%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 51 other references. The PCB contains 46 footprints. The last render placed 25 component models. Check model coverage for IC1, X6, FB1, LED1, LED2, IC2, Q1, FB2, SW1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -53,6 +53,7 @@ OOMP matched **31 of 38 eligible references (81.6%)**. Those matches cover 12 di
 | R3, R4 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5 | 1 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6, R8, R9 | 3 | [`electronic_resistor_0603_5100_ohm`](https://oom.lt/electronic_resistor_0603_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1 | 1 | [`electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) | EG1390 contact map consistent, nominal geometry. Representative family only. | unmatched |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$4, U$5, U$6, U$7 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
@@ -65,8 +66,7 @@ OOMP matched **31 of 38 eligible references (81.6%)**. Those matches cover 12 di
 | IC1 | 93LC56B | SOT23-6 | No supported OOMP component family could be inferred. |
 | IC2 | FT232HQ | QFN48_8MM | No supported OOMP component family could be inferred. |
 | Q1 | 12MHz | RESONATOR-SMD | Component family was inferred, but package size was not. |
-| SW1 | SWITCH_DPDTEG1390 | EG1390 | No supported OOMP component family could be inferred. |
-| X6 | USBC | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
+| X6 | USBC | USB_C_CUSB31-CFM2AX-01-X | Confirm the C165948 supplier code and shield contacts. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -86,7 +86,7 @@ The last fabrication report lists **175 DRC violations** (56 errors and 119 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b60507) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ft232_h_breakout_pcb_adafruit_ft232_h_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [usb_bridge](../../navigation/board_pattern/usb_bridge/README.md) / [ft232h](../../navigation/board_pattern/usb_bridge/ft232h/README.md) / [example_0002](../board_pattern_usb_bridge_ft232h/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_bridge](../../navigation/board_pattern/interface/usb_bridge/README.md) / [example_0004](../board_pattern_interface_usb_bridge/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit FT232 H modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -187,14 +187,14 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B17 · USB · X6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b60507&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0131](../functional_block_connector_usb/example/example_0131/README.md) | X6 USBC (unmatched) |
+| [B17 · USB · X6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b60507&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0131](../functional_block_connector_usb/example/example_0131/README.md) | [X6 USBC](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) (candidate) |
 
 <a name="circuit-12"></a>
 ### Switch · SW1 · SWITCH_DPDTEG1390
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B18 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b60507&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0308](../functional_block_input_switch/example/example_0308/README.md) | SW1 SWITCH_DPDTEG1390 (unmatched) |
+| [B18 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b60507&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0308](../functional_block_input_switch/example/example_0308/README.md) | [SW1 SWITCH_DPDTEG1390](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) |
 
 <a name="circuit-13"></a>
 ### VCCA rail bypass · C2 · 0.1uF

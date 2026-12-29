@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Raspberry Pi HAT · Adafruit Servo HAT
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [Raspberry Pi formats](../../../form_factor_raspberry_pi/README.md) / [Raspberry Pi HAT](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [Raspberry Pi formats](../../../form_factor_raspberry_pi/README.md) / [Raspberry Pi HAT](../../README.md)
 
 form_factor_raspberry_pi_hat · example_0005 · 382da2
 
 Full-size expansion boards identified as HATs. A matching header cannot establish HAT compliance.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_adafruit_servo_hat_current/README.md) · [Board pattern](../../../board_pattern_driver_i2c/example/example_0005/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_adafruit_servo_hat_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_adafruit_servo_hat_current/README.md) · [Board pattern](../../../board_pattern_drive_servo/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_adafruit_servo_hat_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 65 × 56.5 mm. The outline follows the saved PCB geometry.
 

@@ -77,7 +77,7 @@ The last fabrication report lists **70 DRC violations** (3 errors and 67 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f23141) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_1_8_inch_tft_breakout_pcb_1_8_inch_tft_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [example_0024](../board_pattern_display_breakout/example/example_0024/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [tft](../../navigation/board_pattern/display/tft/README.md) / [example_0042](../board_pattern_display_tft/example/example_0042/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="1.8 Inch TFT Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

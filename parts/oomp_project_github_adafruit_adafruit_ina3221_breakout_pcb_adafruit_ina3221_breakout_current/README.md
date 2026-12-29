@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 17 eligible references (58.8%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 54 footprints. The last render placed 8 component models. Check model coverage for R5, IC1, J1, J2, R2, J3, R1. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **13 of 17 eligible references (76.5%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 54 footprints. The last render placed 8 component models. Check model coverage for R5, IC1, J1, J2, R2, J3, R1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -48,6 +48,7 @@ OOMP matched **10 of 17 eligible references (58.8%)**. Those matches cover 7 dis
 | CONN3, CONN4 | 2 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D1 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_15_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_15_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1, R2, R5 | 3 | [`electronic_resistor_1206_0_05_ohm`](https://oom.lt/electronic_resistor_1206_0_05_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R3, R6 | 2 | [`electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | placed |
 | U$20, U$21 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
@@ -59,9 +60,6 @@ OOMP matched **10 of 17 eligible references (58.8%)**. Those matches cover 7 dis
 | J1 | 3.5mm | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 | J2 | 3.5mm | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 | J3 | 3.5mm | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
-| R1 | 0.05ohm | _1206 | The exact normalized component is not present in the OOMP parts directory. |
-| R2 | 0.05ohm | _1206 | The exact normalized component is not present in the OOMP parts directory. |
-| R5 | 0.05ohm | _1206 | The exact normalized component is not present in the OOMP parts directory. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -81,7 +79,7 @@ The last fabrication report lists **115 DRC violations** (44 errors and 71 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ina3221_breakout_pcb_adafruit_ina3221_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [current](../../navigation/board_pattern/sensor_breakout/current/README.md) / [example_0001](../board_pattern_sensor_breakout_current/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [current](../../navigation/board_pattern/sensor/current/README.md) / [example_0010](../board_pattern_sensor_current/example/example_0010/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit INA3221 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -98,9 +96,9 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Current sensor · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [shunt](../../navigation/functional_block/sensor/current/shunt/README.md) / [example_0002](../functional_block_sensor_current_shunt/example/example_0002/README.md) | R5 0.05ohm (unmatched) · J1 3.5mm (unmatched) |
-| [B2 · Current sensor · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [shunt](../../navigation/functional_block/sensor/current/shunt/README.md) / [example_0003](../functional_block_sensor_current_shunt/example/example_0003/README.md) | R1 0.05ohm (unmatched) · J2 3.5mm (unmatched) |
-| [B3 · Current sensor · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [shunt](../../navigation/functional_block/sensor/current/shunt/README.md) / [example_0004](../functional_block_sensor_current_shunt/example/example_0004/README.md) | R2 0.05ohm (unmatched) · J3 3.5mm (unmatched) |
+| [B1 · Current sensor · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [shunt](../../navigation/functional_block/sensor/current/shunt/README.md) / [example_0002](../functional_block_sensor_current_shunt/example/example_0002/README.md) | [R5 0.05ohm](https://oom.lt/electronic_resistor_1206_0_05_ohm) · J1 3.5mm (unmatched) |
+| [B2 · Current sensor · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [shunt](../../navigation/functional_block/sensor/current/shunt/README.md) / [example_0003](../functional_block_sensor_current_shunt/example/example_0003/README.md) | [R1 0.05ohm](https://oom.lt/electronic_resistor_1206_0_05_ohm) · J2 3.5mm (unmatched) |
+| [B3 · Current sensor · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80cdc7&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [shunt](../../navigation/functional_block/sensor/current/shunt/README.md) / [example_0004](../functional_block_sensor_current_shunt/example/example_0004/README.md) | [R2 0.05ohm](https://oom.lt/electronic_resistor_1206_0_05_ohm) · J3 3.5mm (unmatched) |
 
 <a name="circuit-2"></a>
 ### I²C · JST SH · CONN3 · 4 pads · 1 mm

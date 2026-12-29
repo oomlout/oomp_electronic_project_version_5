@@ -1,196 +1,196 @@
 connector_overrides:
-  MS1:
-    include: true
-    pins:
-      '1':
-        name: '!RESET'
-        description: Connected to JP2 pad 1
-      '2':
-        name: 3V
-        description: Supply rail on 3.3V
-      '3':
-        name: AREF
-        description: Connected to JP5 pad 1
-      '4':
-        name: GND
-        description: Ground return
-      '5':
-        name: A0
-        description: Connected to JP12 pad 9
-      '6':
-        name: A1
-        description: Connected to JP12 pad 8
-      '7':
-        name: A2
-        description: Connected to JP12 pad 7
-      '8':
-        name: A3
-        description: Connected to JP12 pad 6
-      '9':
-        name: A4
-        description: Connected to JP12 pad 5
-      '10':
-        name: A5
-        description: Connected to JP12 pad 4
-      '11':
-        name: SCK
-        description: Output selection via SJ2
-      '12':
-        name: MOSI
-        description: Connected to JP12 pad 2
-      '13':
-        name: MISO
-        description: Connected to JP12 pad 1
-      '14':
-        name: RX
-        description: Output selection via SJ2
-      '15':
-        name: TX
-        description: Output selection via SJ1
-      '16':
-        name: NC
-        description: Host NC routed to JP1
-      '17':
-        name: SDA
-        description: Output selection via SJ4
-      '18':
-        name: SCL
-        description: Output selection via SJ5
-      '19':
-        name: D5
-        description: Output selection via SJ1
-      '20':
-        name: D6
-        description: Output selection via SJ4
-      '21':
-        name: D9
-        description: Output selection via SJ5
-      '22':
-        name: D10
-        description: Connected to IC2 pad 2
-      '23':
-        name: D11
-        description: Connected to IC2 pad 5
-      '24':
-        name: D12
-        description: Connected to IC2 pad 9
-      '25':
-        name: D13
-        description: Connected to IC2 pad 12
-      '26':
-        name: USB
-        description: Connected to JP9 pad 3
-      '27':
-        name: EN
-        description: Connected to JP9 pad 2
-      '28':
-        name: VBAT
-        description: Connected to JP9 pad 1
   CN1:
     include: true
     pins:
       '1':
-        name: GND
         description: Ground return
+        name: GND
       '2':
-        name: NEO7
         description: LED data output 7
+        name: NEO7
       '3':
-        name: GND
         description: Ground return
+        name: GND
       '4':
-        name: NEO6
         description: LED data output 6
+        name: NEO6
       '5':
-        name: GND
         description: Ground return
+        name: GND
       '6':
-        name: NEO5
         description: LED data output 5
+        name: NEO5
       '7':
-        name: GND
         description: Ground return
+        name: GND
       '8':
-        name: NEO4
         description: LED data output 4
+        name: NEO4
   CN2:
     include: true
     pins:
       '1':
-        name: GND
         description: Ground return
+        name: GND
       '2':
-        name: NEO3
         description: LED data output 3
+        name: NEO3
       '3':
-        name: GND
         description: Ground return
+        name: GND
       '4':
-        name: NEO2
         description: LED data output 2
+        name: NEO2
       '5':
-        name: GND
         description: Ground return
+        name: GND
       '6':
-        name: NEO1
         description: LED data output 1
+        name: NEO1
       '7':
-        name: GND
         description: Ground return
+        name: GND
       '8':
-        name: NEO0
         description: LED data output 0
+        name: NEO0
+  MS1:
+    include: true
+    pins:
+      '1':
+        description: Connected to JP2 pad 1
+        name: '!RESET'
+      '10':
+        description: Connected to JP12 pad 4
+        name: A5
+      '11':
+        description: Output selection via SJ2
+        name: SCK
+      '12':
+        description: Connected to JP12 pad 2
+        name: MOSI
+      '13':
+        description: Connected to JP12 pad 1
+        name: MISO
+      '14':
+        description: Output selection via SJ2
+        name: RX
+      '15':
+        description: Output selection via SJ1
+        name: TX
+      '16':
+        description: Host NC routed to JP1
+        name: NC
+      '17':
+        description: Output selection via SJ4
+        name: SDA
+      '18':
+        description: Output selection via SJ5
+        name: SCL
+      '19':
+        description: Output selection via SJ1
+        name: D5
+      '2':
+        description: Supply rail on 3.3V
+        name: 3V
+      '20':
+        description: Output selection via SJ4
+        name: D6
+      '21':
+        description: Output selection via SJ5
+        name: D9
+      '22':
+        description: Connected to IC2 pad 2
+        name: D10
+      '23':
+        description: Connected to IC2 pad 5
+        name: D11
+      '24':
+        description: Connected to IC2 pad 9
+        name: D12
+      '25':
+        description: Connected to IC2 pad 12
+        name: D13
+      '26':
+        description: Connected to JP9 pad 3
+        name: USB
+      '27':
+        description: Connected to JP9 pad 2
+        name: EN
+      '28':
+        description: Connected to JP9 pad 1
+        name: VBAT
+      '3':
+        description: Connected to JP5 pad 1
+        name: AREF
+      '4':
+        description: Ground return
+        name: GND
+      '5':
+        description: Connected to JP12 pad 9
+        name: A0
+      '6':
+        description: Connected to JP12 pad 8
+        name: A1
+      '7':
+        description: Connected to JP12 pad 7
+        name: A2
+      '8':
+        description: Connected to JP12 pad 6
+        name: A3
+      '9':
+        description: Connected to JP12 pad 5
+        name: A4
   NEO_OUT0:
     include: true
     pins:
       '1':
-        name: GND
         description: Ground return
-      '2':
-        name: NEO7
-        description: LED data output 7
-      '3':
         name: GND
-        description: Ground return
-      '4':
-        name: NEO6
-        description: LED data output 6
-      '5':
-        name: GND
-        description: Ground return
-      '6':
-        name: NEO5
-        description: LED data output 5
-      '7':
-        name: GND
-        description: Ground return
-      '8':
-        name: NEO4
-        description: LED data output 4
-      '9':
-        name: GND
-        description: Ground return
       '10':
-        name: NEO3
         description: LED data output 3
+        name: NEO3
       '11':
-        name: GND
         description: Ground return
+        name: GND
       '12':
-        name: NEO2
         description: LED data output 2
+        name: NEO2
       '13':
-        name: GND
         description: Ground return
+        name: GND
       '14':
-        name: NEO1
         description: LED data output 1
+        name: NEO1
       '15':
-        name: GND
         description: Ground return
+        name: GND
       '16':
-        name: NEO0
         description: LED data output 0
+        name: NEO0
+      '2':
+        description: LED data output 7
+        name: NEO7
+      '3':
+        description: Ground return
+        name: GND
+      '4':
+        description: LED data output 6
+        name: NEO6
+      '5':
+        description: Ground return
+        name: GND
+      '6':
+        description: LED data output 5
+        name: NEO5
+      '7':
+        description: Ground return
+        name: GND
+      '8':
+        description: LED data output 4
+        name: NEO4
+      '9':
+        description: Ground return
+        name: GND
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m4_wing_current
 id: oomp_project_github_adafruit_adafruit_neo_pxl8_pcbs_adafruit_neo_pxl8_m4_wing_current
@@ -228,12 +228,12 @@ project_github_user: adafruit
 project_match_blocked: {}
 project_match_overrides: {}
 project_review_notes:
-- MS1 supplies the 28 Feather positions. The Eagle schematic and PCB agree on the net for each pad. P$1 and P$2
-  are mechanical holes.
-- M4 version. NEO_OUT and the two RJ45 connectors carry the same eight LED channels. Output selection differs from
-  the M0 design.
-- Eagle NEO_OUT is NEO_OUT0 on the converted board. Contacts 2 to 16 on the even positions carry channels 7 down
-  to 0. Odd positions are ground.
+- MS1 supplies the 28 Feather positions. The Eagle schematic and PCB agree on the
+  net for each pad. P$1 and P$2 are mechanical holes.
+- M4 version. NEO_OUT and the two RJ45 connectors carry the same eight LED channels.
+  Output selection differs from the M0 design.
+- Eagle NEO_OUT is NEO_OUT0 on the converted board. Contacts 2 to 16 on the even positions
+  carry channels 7 down to 0. Odd positions are ground.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -253,4 +253,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_neo_pxl8_pcbs
 taxonomy_6: adafruit_neo_pxl8_m4_wing
 taxonomy_7: current
-

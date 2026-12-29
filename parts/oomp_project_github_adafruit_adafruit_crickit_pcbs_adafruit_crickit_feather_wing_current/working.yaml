@@ -1,199 +1,199 @@
 connector_overrides:
-  TP30:
-    include: true
-    pins:
-      P$1:
-        name: CAPTOUCH1
-        description: Capacitive touch channel 1
-  TP29:
-    include: true
-    pins:
-      P$1:
-        name: CAPTOUCH3
-        description: Capacitive touch channel 3
-  TP31:
-    include: true
-    pins:
-      P$1:
-        name: CAPTOUCH4
-        description: Capacitive touch channel 4
-  TP32:
-    include: true
-    pins:
-      P$1:
-        name: CAPTOUCH2
-        description: Capacitive touch channel 2
   MS2:
     include: true
     pins:
       '1':
-        name: '!RESET'
         description: Feather reset
+        name: '!RESET'
       1':
-        name: '!RESET'
         description: Feather reset
-      '2':
-        name: 3V3
-        description: 3.3 V rail
-      2':
-        name: 3V3
-        description: 3.3 V rail
-      '3':
-        name: AREF
-        description: Analog reference
-      3':
-        name: AREF
-        description: Analog reference
-      '4':
-        name: GND
-        description: Ground return
-      4':
-        name: GND
-        description: Ground return
-      '5':
-        name: A0
-        description: Board net AUDIO_OUT
-      5':
-        name: A0
-        description: Board net AUDIO_OUT
-      '6':
-        name: A1
-        description: Also routed to JP3.11
-      6':
-        name: A1
-        description: Also routed to JP3.11
-      '7':
-        name: A2
-        description: Also routed to JP3.10
-      7':
-        name: A2
-        description: Also routed to JP3.10
-      '8':
-        name: A3
-        description: Also routed to JP3.9
-      8':
-        name: A3
-        description: Also routed to JP3.9
-      '9':
-        name: A4
-        description: Also routed to JP3.8
-      9':
-        name: A4
-        description: Also routed to JP3.8
+        name: '!RESET'
       '10':
-        name: A5
         description: Also routed to JP3.7
+        name: A5
       10':
-        name: A5
         description: Also routed to JP3.7
+        name: A5
       '11':
-        name: SCK
         description: SPI clock
+        name: SCK
       11':
-        name: SCK
         description: SPI clock
+        name: SCK
       '12':
-        name: MOSI
         description: SPI data from host
+        name: MOSI
       12':
-        name: MOSI
         description: SPI data from host
+        name: MOSI
       '13':
-        name: MISO
         description: SPI data to host
+        name: MISO
       13':
-        name: MISO
         description: SPI data to host
+        name: MISO
       '14':
-        name: RX
         description: Board net RX
+        name: RX
       14':
-        name: RX
         description: Board net RX
+        name: RX
       '15':
-        name: TX
         description: Board net TX
+        name: TX
       15':
-        name: TX
         description: Board net TX
+        name: TX
       '16':
-        name: RESERVED
         description: Also routed to JP3.1
+        name: RESERVED
       16':
-        name: RESERVED
         description: Also routed to JP3.1
+        name: RESERVED
       '17':
-        name: SDA
         description: I2C data
+        name: SDA
       17':
-        name: SDA
         description: I2C data
+        name: SDA
       '18':
-        name: SCL
         description: I2C clock
+        name: SCL
       18':
-        name: SCL
         description: I2C clock
+        name: SCL
       '19':
-        name: D5
         description: Also routed to JP4.10
+        name: D5
       19':
-        name: D5
         description: Also routed to JP4.10
+        name: D5
+      '2':
+        description: 3.3 V rail
+        name: 3V3
+      2':
+        description: 3.3 V rail
+        name: 3V3
       '20':
-        name: D6
         description: Also routed to JP4.9
+        name: D6
       20':
-        name: D6
         description: Also routed to JP4.9
+        name: D6
       '21':
-        name: D9
         description: Also routed to JP4.8
+        name: D9
       21':
-        name: D9
         description: Also routed to JP4.8
+        name: D9
       '22':
-        name: D10
         description: Also routed to JP4.7
+        name: D10
       22':
-        name: D10
         description: Also routed to JP4.7
+        name: D10
       '23':
-        name: D11
         description: Also routed to JP4.6
+        name: D11
       23':
-        name: D11
         description: Also routed to JP4.6
+        name: D11
       '24':
-        name: D12
         description: Also routed to JP4.5
+        name: D12
       24':
-        name: D12
         description: Also routed to JP4.5
+        name: D12
       '25':
-        name: D13
         description: Also routed to JP4.4
+        name: D13
       25':
-        name: D13
         description: Also routed to JP4.4
+        name: D13
       '26':
-        name: USB
         description: USB supply
+        name: USB
       26':
-        name: USB
         description: USB supply
+        name: USB
       '27':
-        name: EN
         description: Board net ENABLE
+        name: EN
       27':
-        name: EN
         description: Board net ENABLE
+        name: EN
       '28':
-        name: VBAT
         description: Feather battery rail
+        name: VBAT
       28':
-        name: VBAT
         description: Feather battery rail
+        name: VBAT
+      '3':
+        description: Analog reference
+        name: AREF
+      3':
+        description: Analog reference
+        name: AREF
+      '4':
+        description: Ground return
+        name: GND
+      4':
+        description: Ground return
+        name: GND
+      '5':
+        description: Board net AUDIO_OUT
+        name: A0
+      5':
+        description: Board net AUDIO_OUT
+        name: A0
+      '6':
+        description: Also routed to JP3.11
+        name: A1
+      6':
+        description: Also routed to JP3.11
+        name: A1
+      '7':
+        description: Also routed to JP3.10
+        name: A2
+      7':
+        description: Also routed to JP3.10
+        name: A2
+      '8':
+        description: Also routed to JP3.9
+        name: A3
+      8':
+        description: Also routed to JP3.9
+        name: A3
+      '9':
+        description: Also routed to JP3.8
+        name: A4
+      9':
+        description: Also routed to JP3.8
+        name: A4
+  TP29:
+    include: true
+    pins:
+      P$1:
+        description: Capacitive touch channel 3
+        name: CAPTOUCH3
+  TP30:
+    include: true
+    pins:
+      P$1:
+        description: Capacitive touch channel 1
+        name: CAPTOUCH1
+  TP31:
+    include: true
+    pins:
+      P$1:
+        description: Capacitive touch channel 4
+        name: CAPTOUCH4
+  TP32:
+    include: true
+    pins:
+      P$1:
+        description: Capacitive touch channel 2
+        name: CAPTOUCH2
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current
 id: oomp_project_github_adafruit_adafruit_crickit_pcbs_adafruit_crickit_feather_wing_current
@@ -233,10 +233,11 @@ project_github_user: adafruit
 project_match_blocked: {}
 project_match_overrides: {}
 project_review_notes:
-- The plated alligator clip contacts are part of the PCB. The Eagle schematic and layout agree on TP29 on CAPTOUCH3,
-  TP30 on CAPTOUCH1, TP31 on CAPTOUCH4, TP32 on CAPTOUCH2.
-- The Eagle schematic and PCB agree on 28 host signals per header at MS2. Each signal uses two distinct surface
-  lands. Both appear in the pin table.
+- The plated alligator clip contacts are part of the PCB. The Eagle schematic and
+  layout agree on TP29 on CAPTOUCH3, TP30 on CAPTOUCH1, TP31 on CAPTOUCH4, TP32 on
+  CAPTOUCH2.
+- The Eagle schematic and PCB agree on 28 host signals per header at MS2. Each signal
+  uses two distinct surface lands. Both appear in the pin table.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -255,4 +256,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_crickit_pcbs
 taxonomy_6: adafruit_crickit_feather_wing
 taxonomy_7: current
-

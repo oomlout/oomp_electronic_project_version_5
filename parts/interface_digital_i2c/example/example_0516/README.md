@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Qwiic Flex Glove Controller
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0516 · 7f454c
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_qwiic_flex_glove_controller_qwiic_flex_glove_controller_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0159/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_qwiic_flex_glove_controller_qwiic_flex_glove_controller_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_qwiic_flex_glove_controller_qwiic_flex_glove_controller_current/README.md) · [Board pattern](../../../board_pattern_sensor/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_qwiic_flex_glove_controller_qwiic_flex_glove_controller_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 36.83 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

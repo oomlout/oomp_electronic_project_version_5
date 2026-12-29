@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **9 of 15 eligible references (60.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 84 other references. The PCB contains 78 footprints. Assembly placement coverage is unavailable.
+OOMP matched **10 of 15 eligible references (66.7%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 84 other references. The PCB contains 78 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -25,6 +25,7 @@ OOMP matched **9 of 15 eligible references (60.0%)**. Those matches cover 5 dist
 | --- | ---: | --- | --- | --- |
 | C1, C2 | 2 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | CONN1 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| IC1 | 1 | [`electronic_ic_clock_management_real_time_clock_calendar_soic_8_nxp_pcf8523t_1_118`](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_soic_8_nxp_pcf8523t_1_118) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | JP3, JP4 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_15_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_15_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2, R4 | 3 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -35,7 +36,6 @@ OOMP matched **9 of 15 eligible references (60.0%)**. Those matches cover 5 dist
 | --- | --- | --- | --- |
 | B1 | CR1220 | CR1220-2 | No supported OOMP component family could be inferred. |
 | CB1 | PICOWBELL_THM | PICOWBELL_THM | Component family was inferred, but package size was not. |
-| IC1 | RTC_PCF8523/T | SOIC8_150MIL | No supported OOMP component family could be inferred. |
 | Q1 | 32.768 | XTAL3215 | Component family was inferred, but package size was not. |
 | SW2 | tact | BTN_RKB2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | X1 | MICROSD | MOLEX_104031-0811 | No supported OOMP component family could be inferred. |
@@ -54,7 +54,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=45a2c8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pi_cowbell_adalogger_pcb_adafruit_pi_cowbell_adalogger_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_shield](../../navigation/board_pattern/host_shield/README.md) / [datalogger](../../navigation/board_pattern/host_shield/datalogger/README.md) / [example_0001](../board_pattern_host_shield_datalogger/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [example_0003](../board_pattern_data_logger/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Pi Cowbell Adalogger modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -71,7 +71,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Realtime · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=45a2c8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [pcf8523](../../navigation/functional_block/clock/realtime/pcf8523/README.md) / [example_0003](../functional_block_clock_realtime_pcf8523/example/example_0003/README.md)<br>↳ Local bypass · C1 10uF · Net-(IC1-VDD) to GND | IC1 RTC_PCF8523/T (unmatched) · Q1 32.768 (unmatched) · [R3 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B1 · Realtime · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=45a2c8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [pcf8523](../../navigation/functional_block/clock/realtime/pcf8523/README.md) / [example_0003](../functional_block_clock_realtime_pcf8523/example/example_0003/README.md)<br>↳ Local bypass · C1 10uF · Net-(IC1-VDD) to GND | [IC1 RTC_PCF8523/T](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_soic_8_nxp_pcf8523t_1_118) · Q1 32.768 (unmatched) · [R3 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-2"></a>
 ### I²C · JST SH · CONN1 · 4 pads · 1 mm

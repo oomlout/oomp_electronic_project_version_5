@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Addressable led
+# Addressable LED
 
 [All example ranges](README.md)
 

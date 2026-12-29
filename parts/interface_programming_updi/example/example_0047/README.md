@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UPDI · MQ4 Breakout qwiic
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [UPDI](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [UPDI](../../README.md)
 
 interface_programming_updi · example_0047 · cdf22b
 
 A single programming data line reaches a compatible target. Verify its reference and return pins.
 
-[Board overview](../../../oomp_project_github_soldered_electronics_methane_cng_sensor_mq4_breakout_qwiic_hardware_design_sensor_gas_mq4_qwiic_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0275/README.md) · [Source pins and placement](../../../oomp_project_github_soldered_electronics_methane_cng_sensor_mq4_breakout_qwiic_hardware_design_sensor_gas_mq4_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_soldered_electronics_methane_cng_sensor_mq4_breakout_qwiic_hardware_design_sensor_gas_mq4_qwiic_current/README.md) · [Board pattern](../../../board_pattern_sensor_gas_combustible/example/example_0013/README.md) · [Source pins and placement](../../../oomp_project_github_soldered_electronics_methane_cng_sensor_mq4_breakout_qwiic_hardware_design_sensor_gas_mq4_qwiic_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 22 × 54 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

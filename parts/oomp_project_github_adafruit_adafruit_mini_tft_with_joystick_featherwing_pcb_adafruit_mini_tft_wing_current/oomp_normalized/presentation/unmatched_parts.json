@@ -1,5 +1,5 @@
 {
-  "count": 7,
+  "count": 4,
   "components": [
     {
       "reference": "IC2",
@@ -16,17 +16,25 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_24_microchip_atsamd09d14a_mut",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "ATSAMD09D14A-MU",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_24_microchip_atsamd09d14a_mut",
+            "score": 0.9,
+            "reasons": [
+              "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
+            ]
+          }
+        ]
       },
       "generated_directory": "components/IC2"
     },
@@ -58,93 +66,6 @@
         "candidates": []
       },
       "generated_directory": "components/MS1"
-    },
-    {
-      "reference": "SW1",
-      "fields": {
-        "reference": "SW1",
-        "value": "KMR2",
-        "footprint": "BTN_KMR2_4.6X2.8",
-        "library_id": "working-eagle-import:SWITCH_TACT_SMT4.6X2.8",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "KMR2",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SW1"
-    },
-    {
-      "reference": "SW2",
-      "fields": {
-        "reference": "SW2",
-        "value": "EVQQ",
-        "footprint": "EVQ-Q2_SMALLER",
-        "library_id": "working-eagle-import:SWITCH_TACT_SMT_EVQQ2_SMALL",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "EVQQ",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SW2"
-    },
-    {
-      "reference": "SW3",
-      "fields": {
-        "reference": "SW3",
-        "value": "EVQQ",
-        "footprint": "EVQ-Q2_SMALLER",
-        "library_id": "working-eagle-import:SWITCH_TACT_SMT_EVQQ2_SMALL",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "EVQQ",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SW3"
     },
     {
       "reference": "SW4",

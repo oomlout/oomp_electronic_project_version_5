@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **6 of 8 eligible references (75.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 42 other references. The PCB contains 39 footprints. The last render placed 3 component models. Check model coverage for IC2, JP2, NEO0, JP3, JP1.
+OOMP matched **7 of 8 eligible references (87.5%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 42 other references. The PCB contains 39 footprints. The last render placed 3 component models. Check model coverage for IC2, JP2, NEO0, JP3, JP1.
 
 ### Matched parts
 
@@ -45,6 +45,7 @@ OOMP matched **6 of 8 eligible references (75.0%)**. Those matches cover 5 disti
 | --- | ---: | --- | --- | --- |
 | C3 | 1 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C4 | 1 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC2 | 1 | [`electronic_ic_logic_single_buffer_tri_state_sot_23_5_diodes_incorporated_74ahct1g125w5_7`](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_diodes_incorporated_74ahct1g125w5_7) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | JP1, JP3 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | R1 | 1 | [`electronic_resistor_0603_100_ohm`](https://oom.lt/electronic_resistor_0603_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -53,7 +54,6 @@ OOMP matched **6 of 8 eligible references (75.0%)**. Those matches cover 5 disti
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| IC2 | 74AHCT1G125DBV | SOT23-5 | No supported OOMP component family could be inferred. |
 | NEO0 | JST PH 3 | JSTPH3 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -74,7 +74,7 @@ The last fabrication report lists **290 DRC violations** (112 errors and 178 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_neo_pixel_driver_bff_pcb_adafruit_neo_pixel_driver_bff_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0010](../board_pattern_lighting/example/example_0010/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0010](../board_pattern_lighting/example/example_0010/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Neo Pixel Driver BFF modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -90,7 +90,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Buffer · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74ahct1g125](../../navigation/functional_block/communication/buffer/74ahct1g125/README.md) / [example_0001](../functional_block_communication_buffer_74ahct1g125/example/example_0001/README.md)<br>↳ Local bypass · C3 10uF · +5V to GND<br>↳ Local bypass · C4 1uF · +5V to GND | IC2 74AHCT1G125DBV (unmatched) · [R1 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Buffer · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cc30f0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74ahct1g125](../../navigation/functional_block/communication/buffer/74ahct1g125/README.md) / [example_0001](../functional_block_communication_buffer_74ahct1g125/example/example_0001/README.md)<br>↳ Local bypass · C3 10uF · +5V to GND<br>↳ Local bypass · C4 1uF · +5V to GND | [IC2 74AHCT1G125DBV](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_diodes_incorporated_74ahct1g125w5_7) · [R1 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Signal link · SJ1 · SOLDERJUMPERCLOSED

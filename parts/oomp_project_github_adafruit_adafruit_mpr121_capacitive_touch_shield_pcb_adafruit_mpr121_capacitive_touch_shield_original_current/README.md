@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **32 of 48 eligible references (66.7%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 56 footprints. Assembly placement coverage is unavailable.
+OOMP matched **34 of 48 eligible references (70.8%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 56 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -34,6 +34,8 @@ OOMP matched **32 of 48 eligible references (66.7%)**. Those matches cover 11 di
 | R1, R2, R3, R4 | 4 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5, R6 | 2 | [`electronic_resistor_0805_75000_ohm`](https://oom.lt/electronic_resistor_0805_75000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R7 | 1 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2`](https://oom.lt/electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| U4 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -51,9 +53,7 @@ OOMP matched **32 of 48 eligible references (66.7%)**. Those matches cover 11 di
 | AL10 | ALLIGATORCLIP_MICRO | ALLIGATORCLIP | No supported OOMP component family could be inferred. |
 | AL11 | ALLIGATORCLIP_MICRO | ALLIGATORCLIP | No supported OOMP component family could be inferred. |
 | AL12 | ALLIGATORCLIP_MICRO | ALLIGATORCLIP | No supported OOMP component family could be inferred. |
-| SW2 | SPST_TACT-EVQQ2 | EVQ-Q2 | No supported OOMP component family could be inferred. |
-| U2 | MPR121 | QFN20_3MM_NOTHERMAL | No supported OOMP component family could be inferred. |
-| U4 | MIC5225-3.3 | SOT23-5 | No supported OOMP component family could be inferred. |
+| SW2 | SPST_TACT-EVQQ2 | EVQ-Q2 | net conflict |
 | U$41 | ARDUINO_R3_ICSP | ARDUINOR3_ICSP | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -70,7 +70,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=598fea) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_mpr121_capacitive_touch_shield_pcb_adafruit_mpr121_capacitive_touch_shield_original_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [touch_shield](../../navigation/board_pattern/touch_shield/README.md) / [i2c](../../navigation/board_pattern/touch_shield/i2c/README.md) / [example_0001](../board_pattern_touch_shield_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [touch](../../navigation/board_pattern/input/touch/README.md) / [example_0009](../board_pattern_input_touch/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit MPR121 Capacitive Touch Shield Original modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -105,7 +105,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Linear regulator · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=598fea&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/mic5225/README.md) / [example_0014](../functional_block_power_supply_linear_regulator_mic5225/example/example_0014/README.md)<br>↳ Input bypass · C5 10uF · +5V to GND<br>↳ Output bypass · C2 10uF · 3.3V to GND | U4 MIC5225-3.3 (unmatched) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B4 · Linear regulator · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=598fea&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/mic5225/README.md) / [example_0014](../functional_block_power_supply_linear_regulator_mic5225/example/example_0014/README.md)<br>↳ Input bypass · C5 10uF · +5V to GND<br>↳ Output bypass · C2 10uF · 3.3V to GND | [U4 MIC5225-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) · [C2 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-4"></a>
 ### Capacitor · C4 · 0.1uF
@@ -200,14 +200,14 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B39 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=598fea&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0155](../functional_block_input_switch/example/example_0155/README.md) | SW2 SPST_TACT-EVQQ2 (unmatched) |
+| [B39 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=598fea&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0155](../functional_block_input_switch/example/example_0155/README.md) | [SW2 SPST_TACT-EVQQ2](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) (candidate) |
 
 <a name="circuit-14"></a>
 ### Touch · U2 · MPR121
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B40 · Touch · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=598fea&block=B40)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [mpr121](../../navigation/functional_block/input/touch/mpr121/README.md) / [example_0005](../functional_block_input_touch_mpr121/example/example_0005/README.md) | U2 MPR121 (unmatched) |
+| [B40 · Touch · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=598fea&block=B40)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [mpr121](../../navigation/functional_block/input/touch/mpr121/README.md) / [example_0005](../functional_block_input_touch_mpr121/example/example_0005/README.md) | [U2 MPR121](https://oom.lt/electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2) |
 
 <a name="circuit-15"></a>
 ### 3.3V rail bypass · C3 · 0.1uF

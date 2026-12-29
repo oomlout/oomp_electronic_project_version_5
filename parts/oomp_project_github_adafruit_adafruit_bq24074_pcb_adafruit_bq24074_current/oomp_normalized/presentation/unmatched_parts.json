@@ -1,5 +1,5 @@
 {
-  "count": 8,
+  "count": 7,
   "components": [
     {
       "reference": "BATT0",
@@ -85,8 +85,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-            "score": 0.1019,
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.1028,
             "reasons": [
               "same component family"
             ]
@@ -150,8 +150,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-            "score": 0.1019,
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.1028,
             "reasons": [
               "same component family"
             ]
@@ -159,81 +159,6 @@
         ]
       },
       "generated_directory": "components/D4"
-    },
-    {
-      "reference": "R3",
-      "fields": {
-        "reference": "R3",
-        "value": "590",
-        "footprint": "0603-NO",
-        "library_id": "working-eagle-import:RESISTOR_0603_NOOUT",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_resistor_0603_590_ohm",
-        "inferred": {
-          "kind": "resistor",
-          "package_size": "0603",
-          "value": "590",
-          "mpn": null
-        },
-        "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_resistor_0603_59_ohm",
-            "score": 0.9923,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_0_ohm",
-            "score": 0.9918,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_150_ohm",
-            "score": 0.9917,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_390_ohm",
-            "score": 0.9916,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_510_ohm",
-            "score": 0.9916,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/R3"
     },
     {
       "reference": "SYSOUT0",
@@ -279,7 +204,7 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
         "inferred": {
           "kind": "connector",
           "package_size": null,
@@ -287,42 +212,14 @@
           "mpn": null
         },
         "reasons": [
-          "Component family was inferred, but package size was not."
+          "Confirm the C165948 supplier code and shield contacts."
         ],
         "candidates": [
           {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
-            "score": 0.3947,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-            "score": 0.3891,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
             "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-            "score": 0.3586,
+            "score": 0.9,
             "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
-            "score": 0.3231,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_sma_edge_mount",
-            "score": 0.2994,
-            "reasons": [
-              "same component family"
+              "Confirm the C165948 supplier code and shield contacts."
             ]
           }
         ]

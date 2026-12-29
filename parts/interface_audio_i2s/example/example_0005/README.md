@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²S · Adafruit I2 S MEMS Microphone Breakout ICS 43434
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Audio](../../../interface_audio/README.md) / [I²S](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Audio](../../../interface_audio/README.md) / [I²S](../../README.md)
 
 interface_audio_i2s · example_0005 · 2a57cf
 
 Bit clock and word select frame digital audio. Check the data pin and clock source.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_i2_s_mems_microphone_breakout_pcb_adafruit_i2_s_mems_microphone_breakout_ics_43434_current/README.md) · [Board pattern](../../../board_pattern_audio/example/example_0008/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_i2_s_mems_microphone_breakout_pcb_adafruit_i2_s_mems_microphone_breakout_ics_43434_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_i2_s_mems_microphone_breakout_pcb_adafruit_i2_s_mems_microphone_breakout_ics_43434_current/README.md) · [Board pattern](../../../board_pattern_audio_microphone/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_i2_s_mems_microphone_breakout_pcb_adafruit_i2_s_mems_microphone_breakout_ics_43434_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 16.51 × 12.7 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Adafruit MCP2221
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0903 · e2fd1b
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_mcp2221_pcb_adafruit_mcp2221_current/README.md) · [Board pattern](../../../board_pattern_usb_bridge_mcp2221/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_mcp2221_pcb_adafruit_mcp2221_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_mcp2221_pcb_adafruit_mcp2221_current/README.md) · [Board pattern](../../../board_pattern_interface_usb_bridge/example/example_0006/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_mcp2221_pcb_adafruit_mcp2221_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 17.78 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

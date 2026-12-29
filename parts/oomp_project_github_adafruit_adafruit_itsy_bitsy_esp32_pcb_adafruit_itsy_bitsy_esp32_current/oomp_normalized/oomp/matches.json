@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "ba6327a9c6d228aca64ba7492d4c77db793428c0fc2ef7988d6c66cb4150f78b",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "7fbe15984592bf21d6b565ea29e6fae46dcc25ae11ef1f2cdfa7f080360e3bec",
   "pcb_sha256": "25fc8bca9cf71331ad746267605bd948a2334de1a19c1c18ade6d88797c18bbb",
   "references": {
     "#GND1": {
@@ -938,36 +938,36 @@
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_3_pin",
-          "score": 0.1372,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_2_pin_white_jst_phr_2",
+          "score": 0.1528,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_4_pin",
-          "score": 0.1372,
+          "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_i2c_7_position_4_contact",
+          "score": 0.1514,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_5_pin",
-          "score": 0.1372,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_3_pin_white_jst_phr_3",
+          "score": 0.1493,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
-          "score": 0.1342,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_4_pin_white_jst_phr_4",
+          "score": 0.1493,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_2_pin_jst_bm02b_srss_tb",
-          "score": 0.1335,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_5_pin_white_jst_phr_5",
+          "score": 0.1493,
           "reasons": [
             "same component family"
           ]
@@ -1212,6 +1212,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15",
+          "score": 0.3026,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc",
           "score": 0.2199,
           "reasons": [
@@ -1226,22 +1233,15 @@
           ]
         },
         {
+          "oomp_id": "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6",
+          "score": 0.1921,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_led_0805_red",
           "score": 0.1483,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1205_rgb",
-          "score": 0.1483,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0805_blue",
-          "score": 0.1464,
           "reasons": [
             "same component family"
           ]
@@ -2044,6 +2044,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_transistor_sot_363_dual_mosfet_n_channel_enhancement_mode_60_volt_onsemi_2n7002dw",
+          "score": 0.1858,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
           "score": 0.18,
           "reasons": [
@@ -2052,13 +2059,6 @@
         },
         {
           "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138",
-          "score": 0.1495,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002",
           "score": 0.1495,
           "reasons": [
             "same component family"
@@ -2322,21 +2322,37 @@
       "candidates": []
     },
     "X4": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
       "inferred": {
-        "kind": null,
+        "kind": "connector",
         "package_size": null,
         "value": "20329",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "4UCONN-20329 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "999caa687d74",
+        "wiring": "2e2506692b5d",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "4UCONN-20329 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     }
   }
 }

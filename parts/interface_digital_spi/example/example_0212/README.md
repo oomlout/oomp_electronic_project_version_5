@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # SPI · Simon Says PTH
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
 
 interface_digital_spi · example_0212 · 7658cb
 
 A clock and one or two data lines move serial data. Check chip select and read or write direction.
 
-[Board overview](../../../oomp_project_github_sparkfun_simon_says_simon_says_pth_current/README.md) · [Board pattern](../../../board_pattern_input_game/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_simon_says_simon_says_pth_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_simon_says_simon_says_pth_current/README.md) · [Board pattern](../../../board_pattern_input/example/example_0033/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_simon_says_simon_says_pth_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 76.2 × 68.58 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

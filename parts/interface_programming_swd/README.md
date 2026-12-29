@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # SWD
 
-[Atlas](../../navigation/atlas/README.md) / [Interface](../interface/README.md) / [Programming and debug](../interface_programming/README.md) / [SWD](README.md)
+[Navigation](../../navigation/README.md) / [Interface](../interface/README.md) / [Programming and debug](../interface_programming/README.md) / [SWD](README.md)
 
 A debug clock and bidirectional data line connect to the target.
 

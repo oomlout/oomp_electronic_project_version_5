@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # SPI · RFM69 HCW BOB
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
 
 interface_digital_spi · example_0425 · f450a1
 
 A clock and one or two data lines move serial data. Check chip select and read or write direction.
 
-[Board overview](../../../oomp_project_github_sparkfun_rfm69_hcw_breakout_rfm69_hcw_bob_current/README.md) · [Board pattern](../../../board_pattern_radio_spi/example/example_0008/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_rfm69_hcw_breakout_rfm69_hcw_bob_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_rfm69_hcw_breakout_rfm69_hcw_bob_current/README.md) · [Board pattern](../../../board_pattern_radio/example/example_0021/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_rfm69_hcw_breakout_rfm69_hcw_bob_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 27.94 × 20.32 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

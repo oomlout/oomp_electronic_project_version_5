@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Analog audio · Adafruit IS31 FL3731 STEMMA QT
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Audio](../../../interface_audio/README.md) / [Analog audio](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Audio](../../../interface_audio/README.md) / [Analog audio](../../README.md)
 
 interface_audio_analog · example_0001 · 08e81e
 
 Audio enters or leaves through a named audio connection. Confirm signal level and return path.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_stemma_qt_current/README.md) · [Board pattern](../../../board_pattern_display_driver_i2c/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_stemma_qt_current/README.md) · [Board pattern](../../../board_pattern_display/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_stemma_qt_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 43.18 × 27.94 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

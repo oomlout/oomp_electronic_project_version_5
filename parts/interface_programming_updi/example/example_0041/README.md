@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UPDI · Adafruit High Voltage UPDI Friend
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [UPDI](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Programming and debug](../../../interface_programming/README.md) / [UPDI](../../README.md)
 
 interface_programming_updi · example_0041 · b4da2b
 
 A single programming data line reaches a compatible target. Verify its reference and return pins.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/README.md) · [Board pattern](../../../board_pattern_programmer_updi/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/README.md) · [Board pattern](../../../board_pattern_programming_updi/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_high_voltage_updi_friend_pcb_adafruit_high_voltage_updi_friend_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 17.78 × 27.94 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Raspberry Pi Bonnet
 
-[Atlas](../../navigation/atlas/README.md) / [Form factor](../form_factor/README.md) / [Raspberry Pi formats](../form_factor_raspberry_pi/README.md) / [Raspberry Pi Bonnet](README.md)
+[Navigation](../../navigation/README.md) / [Form factor](../form_factor/README.md) / [Raspberry Pi formats](../form_factor_raspberry_pi/README.md) / [Raspberry Pi Bonnet](README.md)
 
 Compact expansion designs identified as Bonnets. Check connector orientation and clearance.
 

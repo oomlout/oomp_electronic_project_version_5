@@ -52,7 +52,7 @@ OOMP matched **6 of 10 eligible references (60.0%)**. Those matches cover 3 dist
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | JP15 | Shrouded 2x8 | 2X08_SHROUDED | Component family was inferred, but package size was not. |
-| MATRIX_PWR0 | PINHEAD | TERMBLOCK508 | Component family was inferred, but package size was not. |
+| MATRIX_PWR0 | PINHEAD | TERMBLOCK508 | No supported OOMP component family could be inferred. |
 | S4 | 6mm | B3F-10XX | No supported OOMP component family could be inferred. |
 | U$41 | ARDUINO_R3_ICSP_NODIM | ARDUINOR3_ICSP_NODIM | No supported OOMP component family could be inferred. |
 
@@ -74,7 +74,7 @@ The last fabrication report lists **153 DRC violations** (80 errors and 73 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ab7069) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_rgb_matrix_shield_pcb_adafruit_rgb_matrix_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [parallel](../../navigation/board_pattern/display_breakout/parallel/README.md) / [example_0005](../board_pattern_display_breakout_parallel/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [led_matrix](../../navigation/board_pattern/display/led_matrix/README.md) / [example_0007](../board_pattern_display_led_matrix/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit RGB Matrix Shield modules">](oomp_normalized/presentation/module_square.svg)
 

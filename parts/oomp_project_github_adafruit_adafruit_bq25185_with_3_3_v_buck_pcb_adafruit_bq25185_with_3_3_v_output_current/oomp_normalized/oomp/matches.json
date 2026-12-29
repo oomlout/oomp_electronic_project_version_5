@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "bafea6ef92b296317466517cfb6163a48e35fa07c69f3f415316c348079c031c",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "f9521b84a8659c1ebd06557706bdd21ef7893103fe01bcb30f24d166a4882aa9",
   "pcb_sha256": "41d9560fc2757feca15d5b7beed0bb500ce5110a4aef0f256a6469a2c46e2411",
   "references": {
     "#U$1": {
@@ -841,7 +841,7 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "electronic_diode_schottky_sod_323",
+      "proposed_oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -849,52 +849,39 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "different land dimensions"
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.4789,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.9,
           "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.4317,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.4317,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4155,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4068,
-          "reasons": [
-            "same component family"
+            "different land dimensions"
           ]
         }
-      ]
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "4ee5d44182cb",
+        "wiring": "e92ee591246f",
+        "footprint": "different land dimensions",
+        "deviations": {
+          "x_mm": 0.04,
+          "y_mm": 0,
+          "w_percent": 42.85714286,
+          "h_percent": 3.61445783
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "different land dimensions"
+      }
     },
     "D2": {
       "status": "unmatched",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "electronic_diode_schottky_sod_323",
+      "proposed_oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -902,45 +889,32 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "different land dimensions"
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.4789,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.9,
           "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.4317,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.4317,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4155,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4068,
-          "reasons": [
-            "same component family"
+            "different land dimensions"
           ]
         }
-      ]
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "4ee5d44182cb",
+        "wiring": "e92ee591246f",
+        "footprint": "different land dimensions",
+        "deviations": {
+          "x_mm": 0.04,
+          "y_mm": 0,
+          "w_percent": 42.85714286,
+          "h_percent": 3.61445783
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "different land dimensions"
+      }
     },
     "FAULT0": {
       "status": "matched",
@@ -994,38 +968,40 @@
       "candidates": []
     },
     "IC1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_buck_converter_adjustable_sot_23_5_texas_instruments_tlv62569dbvr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_buck_converter_adjustable_sot_23_5_texas_instruments_tlv62569dbvr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "TLV62569",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "IC2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_single_cell_linear_battery_charger_wson_10_texas_instruments_bq25185dlhr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_single_cell_linear_battery_charger_wson_10_texas_instruments_bq25185dlhr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "BQ25185",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "JP2": {
       "status": "matched",
@@ -1567,10 +1543,10 @@
       "candidates": []
     },
     "R8": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_453000_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0402_453000_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1579,50 +1555,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_470000_ohm",
-          "score": 0.7207,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_510000_ohm",
-          "score": 0.6947,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_390000_ohm",
-          "score": 0.6852,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_560000_ohm",
-          "score": 0.6663,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_330000_ohm",
-          "score": 0.6345,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R9": {
       "status": "matched",
@@ -1710,10 +1645,10 @@
       "candidates": []
     },
     "R19": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_13000_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0402_13000_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1722,50 +1657,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_12000_ohm",
-          "score": 0.7083,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_15000_ohm",
-          "score": 0.6891,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
-          "score": 0.6528,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_18000_ohm",
-          "score": 0.6337,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_20000_ohm",
-          "score": 0.6005,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R20": {
       "status": "unmatched",
@@ -1984,11 +1878,11 @@
       "candidates": []
     },
     "X2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
       "inferred": {
         "kind": "connector",
         "package_size": null,
@@ -1996,45 +1890,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
-          "score": 0.4019,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-          "score": 0.3637,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-          "score": 0.3582,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
-          "score": 0.3273,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.3025,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "exact_order"
     }
   }
 }

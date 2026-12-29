@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · BBB Breakout Cape
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0947 · ee108f
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_beagle_bone_black_proto_cape_bbb_breakout_cape_current/README.md) · [Board pattern](../../../board_pattern_prototype_shield/example/example_0006/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_beagle_bone_black_proto_cape_bbb_breakout_cape_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_beagle_bone_black_proto_cape_bbb_breakout_cape_current/README.md) · [Board pattern](../../../board_pattern_prototyping/example/example_0019/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_beagle_bone_black_proto_cape_bbb_breakout_cape_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 86.36 × 54.61 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

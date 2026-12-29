@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # CAN examples
 
-[Atlas](../../../navigation/atlas/README.md) / [Interface](../../interface/README.md) / [Field buses](../../interface_industrial/README.md) / [CAN](../README.md)
+[Navigation](../../../navigation/README.md) / [Interface](../../interface/README.md) / [Field buses](../../interface_industrial/README.md) / [CAN](../README.md)
 
 CAN high and CAN low form the differential bus. Check the transceiver and termination separately.
 

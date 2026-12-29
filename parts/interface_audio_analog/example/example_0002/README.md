@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # Analog audio · Stereo Audio Codec Breakout WM8960
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Audio](../../../interface_audio/README.md) / [Analog audio](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Audio](../../../interface_audio/README.md) / [Analog audio](../../README.md)
 
 interface_audio_analog · example_0002 · 1e04fb
 
 Audio enters or leaves through a named audio connection. Confirm signal level and return path.
 
-[Board overview](../../../oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/README.md) · [Board pattern](../../../board_pattern_audio/example/example_0006/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/README.md) · [Board pattern](../../../board_pattern_audio_codec/example/example_0003/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 40.64 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

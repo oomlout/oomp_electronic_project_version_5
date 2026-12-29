@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **21 of 46 eligible references (45.7%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 40 other references. The PCB contains 59 footprints. Assembly placement coverage is unavailable.
+OOMP matched **25 of 46 eligible references (54.3%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 40 other references. The PCB contains 59 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -25,10 +25,12 @@ OOMP matched **21 of 46 eligible references (45.7%)**. Those matches cover 6 dis
 | --- | ---: | --- | --- | --- |
 | C1, C2, C3, C8, C15 | 5 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C5, C6, C7, C9, C10, C13, C16, C22, C23, C24 | 10 | [`electronic_capacitor_0805_1_micro_farad`](https://oom.lt/electronic_capacitor_0805_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| D3, D4, D5 | 3 | [`electronic_diode_schottky_sod_123_onsemi_mbr0530t1g`](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0530t1g) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | R2, R5 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R6 | 1 | [`electronic_resistor_0805_0_47_ohm`](https://oom.lt/electronic_resistor_0805_0_47_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R7 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R12, R13 | 2 | [`electronic_resistor_0603_100_ohm`](https://oom.lt/electronic_resistor_0603_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U5 | 1 | [`electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr`](https://oom.lt/electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 
 ### Unmatched parts
 
@@ -36,9 +38,6 @@ OOMP matched **21 of 46 eligible references (45.7%)**. Those matches cover 6 dis
 | --- | --- | --- | --- |
 | D1 | 3.6V | SOD-323 | Component family was inferred, but package size was not. |
 | D2 | 3.6V | SOD-323 | Component family was inferred, but package size was not. |
-| D3 | MBR0530 | SOD-123 | Component family was inferred, but package size was not. |
-| D4 | MBR0530 | SOD-123 | Component family was inferred, but package size was not. |
-| D5 | MBR0530 | SOD-123 | Component family was inferred, but package size was not. |
 | EINK2 | EINK_24PIN_154IN | EINK_154IN | No supported OOMP component family could be inferred. |
 | L1 | 10uH | INDUCTOR_4X4MM_NR401 | Component family was inferred, but package size was not. |
 | LEFT0 | JST PH 3 | JSTPH3 | No supported OOMP component family could be inferred. |
@@ -56,7 +55,6 @@ OOMP matched **21 of 46 eligible references (45.7%)**. Those matches cover 6 dis
 | TP11 | SEWTAP_SMTNUTM3 | SMT_NUT_3MM | Component family was inferred, but package size was not. |
 | TP12 | SEWTAP_SMTNUTM3 | SMT_NUT_3MM | Component family was inferred, but package size was not. |
 | TP13 | SEWTAP_SMTNUTM3 | SMT_NUT_3MM | Component family was inferred, but package size was not. |
-| U5 | PAM8302AASCR | MSOP8_0.65MM | No supported OOMP component family could be inferred. |
 | U$1 | CON_MOLEX_2P | 53398-0271 | No supported OOMP component family could be inferred. |
 | VR2 | 10K trim | TRIMPOT_BOURNS_3303W | No supported OOMP component family could be inferred. |
 
@@ -74,7 +72,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e11881) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_circuit_playground_tri_color_e_ink_gizmo_pcb_circuit_playground_tri_color_e_ink_gizmo_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_shield](../../navigation/board_pattern/host_shield/README.md) / [circuit_playground](../../navigation/board_pattern/host_shield/circuit_playground/README.md) / [eink](../../navigation/board_pattern/host_shield/circuit_playground/eink/README.md) / [example_0001](../board_pattern_host_shield_circuit_playground_eink/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [e_paper](../../navigation/board_pattern/display/e_paper/README.md) / [example_0015](../board_pattern_display_e_paper/example/example_0015/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Circuit Playground Tri color E Ink Gizmo modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -84,28 +82,28 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 **Still to verify** · Check Q5 IRLML0100 value against IRLML2060 symbol before reuse.
 
-[Display bias](#circuit-1) | [Eink](#circuit-2) | [Amplifier](#circuit-3) | [Sew tabs](#circuit-4) | [Resistor](#circuit-5) | [Audio](#circuit-6) | [Power and data · JST PH](#circuit-7) | [V+ rail bypass](#circuit-8) | [3.3V rail bypass](#circuit-9) | [Zener](#circuit-10) | [Test contacts](#circuit-11)
+[Display bias](#circuit-1) | [E paper](#circuit-2) | [Amplifier](#circuit-3) | [Sew tabs](#circuit-4) | [Resistor](#circuit-5) | [Audio](#circuit-6) | [Power and data · JST PH](#circuit-7) | [V+ rail bypass](#circuit-8) | [3.3V rail bypass](#circuit-9) | [Zener](#circuit-10) | [Test contacts](#circuit-11)
 
 <a name="circuit-1"></a>
 ### Display bias · Q5 · IRLML0100
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Display bias · Q5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e11881&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [display_bias](../../navigation/functional_block/power_supply/display_bias/README.md) / [example_0012](../functional_block_power_supply_display_bias/example/example_0012/README.md) | Q5 IRLML0100 (unmatched) · L1 10uH (unmatched) · [R6 .47ohm](https://oom.lt/electronic_resistor_0805_0_47_ohm) · D5 MBR0530 (unmatched) · [C6 1uF/25V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C8 10uF/25V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · D3 MBR0530 (unmatched) · D4 MBR0530 (unmatched) · [C7 1uF/25V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+| [B1 · Display bias · Q5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e11881&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [display_bias](../../navigation/functional_block/power_supply/display_bias/README.md) / [example_0012](../functional_block_power_supply_display_bias/example/example_0012/README.md) | Q5 IRLML0100 (unmatched) · L1 10uH (unmatched) · [R6 .47ohm](https://oom.lt/electronic_resistor_0805_0_47_ohm) · [D5 MBR0530](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0530t1g) · [C6 1uF/25V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C8 10uF/25V](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [D3 MBR0530](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0530t1g) · [D4 MBR0530](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0530t1g) · [C7 1uF/25V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
 
 <a name="circuit-2"></a>
-### Eink · EINK2 · EINK_24PIN_154IN
+### E paper · EINK2 · EINK_24PIN_154IN
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Eink · EINK2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e11881&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [eink](../../navigation/functional_block/display/eink/README.md) / [example_0014](../functional_block_display_eink/example/example_0014/README.md) | EINK2 EINK_24PIN_154IN (unmatched) · [C5 1uF/10V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C10 1uF/10V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C16 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C22 1uF/25V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C23 1uF/25V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C24 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [R7 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B2 · E paper · EINK2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e11881&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [e_paper](../../navigation/functional_block/display/e_paper/README.md) / [example_0015](../functional_block_display_e_paper/example/example_0015/README.md) | EINK2 EINK_24PIN_154IN (unmatched) · [C5 1uF/10V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C10 1uF/10V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C16 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C22 1uF/25V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C23 1uF/25V](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C24 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [R7 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
 
 <a name="circuit-3"></a>
 ### Amplifier · U5 · PAM8302AASCR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Amplifier · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e11881&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0033](../functional_block_audio_amplifier/example/example_0033/README.md) | U5 PAM8302AASCR (unmatched) · VR2 10K trim (unmatched) · [C13 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [R13 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C9 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [R12 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+| [B3 · Amplifier · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e11881&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0033](../functional_block_audio_amplifier/example/example_0033/README.md) | [U5 PAM8302AASCR](https://oom.lt/electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr) · VR2 10K trim (unmatched) · [C13 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [R13 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C9 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [R12 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
 
 <a name="circuit-4"></a>
 ### Sew tabs · TP10 · SEWTAP_SMTNUTM3

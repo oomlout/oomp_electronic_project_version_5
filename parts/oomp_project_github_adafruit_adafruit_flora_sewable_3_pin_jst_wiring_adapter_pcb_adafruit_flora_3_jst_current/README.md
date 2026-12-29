@@ -65,7 +65,7 @@ The last fabrication report lists **14 DRC violations** (8 errors and 6 warnings
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=901b1b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_flora_sewable_3_pin_jst_wiring_adapter_pcb_adafruit_flora_3_jst_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [textile](../../navigation/board_pattern/passive_adapter/textile/README.md) / [example_0001](../board_pattern_passive_adapter_textile/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [textile](../../navigation/board_pattern/adapter/textile/README.md) / [example_0001](../board_pattern_adapter_textile/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Flora 3 JST modules">](oomp_normalized/presentation/module_square.svg)
 

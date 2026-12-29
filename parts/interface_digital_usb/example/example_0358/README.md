@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # USB data · SparkFun Timing GNSS Breakout - mosaic-T
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [USB data](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [USB data](../../README.md)
 
 interface_digital_usb · example_0358 · fbd999
 

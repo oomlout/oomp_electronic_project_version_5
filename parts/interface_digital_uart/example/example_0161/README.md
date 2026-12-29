@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · Serial 7 Segment Shield
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0161 · 4bd26a
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_sparkfun_serial_7_segment_shield_serial_7_segment_shield_current/README.md) · [Board pattern](../../../board_pattern_display_shield_serial/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_serial_7_segment_shield_serial_7_segment_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_serial_7_segment_shield_serial_7_segment_shield_current/README.md) · [Board pattern](../../../board_pattern_display_seven_segment/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_serial_7_segment_shield_serial_7_segment_shield_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 59.69 × 53.34 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

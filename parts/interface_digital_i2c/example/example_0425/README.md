@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Digital Temperature Sensor Breakout TMP102
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0425 · 69f007
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_digital_temperature_sensor_breakout_tmp102_digital_temperature_sensor_breakout_tmp102_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0125/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_digital_temperature_sensor_breakout_tmp102_digital_temperature_sensor_breakout_tmp102_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_digital_temperature_sensor_breakout_tmp102_digital_temperature_sensor_breakout_tmp102_current/README.md) · [Board pattern](../../../board_pattern_sensor_temperature_contact/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_digital_temperature_sensor_breakout_tmp102_digital_temperature_sensor_breakout_tmp102_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 15.24 × 15.24 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

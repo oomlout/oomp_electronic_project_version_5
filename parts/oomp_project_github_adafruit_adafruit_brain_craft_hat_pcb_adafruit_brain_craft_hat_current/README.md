@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **47 of 85 eligible references (55.3%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 47 other references. The PCB contains 95 footprints. The last render placed 46 component models. Check model coverage for SW6, LEFTMIC0, HEADPHONE0, SW1, C6, X1, SENSE0, LED3, X5, TFT2, LED1, C4, RPI1, NEOPIX0, RIGHTMIC0, SW5, LED2, FB9, R9, FB1, FB4, D1, FB8, U3, OSC1, IC4, FB7, U$84, R10, FB10, D2, FB3, IC3, FB2, D3.
+OOMP matched **48 of 85 eligible references (56.5%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 47 other references. The PCB contains 95 footprints. The last render placed 46 component models. Check model coverage for SW6, LEFTMIC0, HEADPHONE0, SW1, C6, X1, SENSE0, LED3, X5, TFT2, LED1, C4, RPI1, NEOPIX0, RIGHTMIC0, SW5, LED2, FB9, R9, FB1, FB4, D1, FB8, U3, OSC1, IC4, FB7, U$84, R10, FB10, D2, FB3, IC3, FB2, D3.
 
 ### Matched parts
 
@@ -56,6 +56,7 @@ OOMP matched **47 of 85 eligible references (55.3%)**. Those matches cover 13 di
 | R1, R2, R3, R4, R6 | 5 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5 | 1 | [`electronic_resistor_0603_10_ohm`](https://oom.lt/electronic_resistor_0603_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7, R8 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW6 | 1 | [`electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) | EG1390 contact map consistent, nominal geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
@@ -87,9 +88,8 @@ OOMP matched **47 of 85 eligible references (55.3%)**. Those matches cover 13 di
 | RIGHTMIC0 | SPW2430HR5H-B | SPW2430HR5H-B | PCB pad count or mounting type conflicts with the inferred part. |
 | RPI1 | RASPBERRYPI_BPLUS_HAT_SMTTHM_SLOTS | PI_HAT_SMTTHM_SLOTS | PCB pad count or mounting type conflicts with the inferred part. |
 | SENSE0 | JST PH 3 | JSTPH3 | No supported OOMP component family could be inferred. |
-| SW1 | EVQQ | EVQ-Q2_SMALLER | No supported OOMP component family could be inferred. |
+| SW1 | EVQQ | EVQ-Q2_SMALLER | missing schematic pins |
 | SW5 | NAVSWITCHSKQUABAUE010 | SKQUBAE010 | No supported OOMP component family could be inferred. |
-| SW6 | EG1390 | EG1390 | No supported OOMP component family could be inferred. |
 | TFT2 | DISP_TFT_1.54IN_240X240_22P | TFT_1.54IN_240X240_22PIN | No supported OOMP component family could be inferred. |
 | TP1 | SEWTAP_SMTNUTM3 | SMT_NUT_3MM | Component family was inferred, but package size was not. |
 | TP2 | SEWTAP_SMTNUTM3 | SMT_NUT_3MM | Component family was inferred, but package size was not. |
@@ -118,7 +118,7 @@ The last fabrication report lists **523 DRC violations** (78 errors and 445 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8bab97) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_brain_craft_hat_pcb_adafruit_brain_craft_hat_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [audio_display](../../navigation/board_pattern/shield/audio_display/README.md) / [example_0001](../board_pattern_shield_audio_display/example/example_0001/README.md)
+Pattern awaiting review · [board_pattern](../../navigation/board_pattern/README.md) / [example_0025](../board_pattern/example/example_0025/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Brain Craft HAT modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -327,8 +327,8 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B56 · Switch · SW6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8bab97&block=B56)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0235](../functional_block_input_switch/example/example_0235/README.md) | SW6 EG1390 (unmatched) |
-| [B57 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8bab97&block=B57)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0236](../functional_block_input_switch/example/example_0236/README.md) | SW1 EVQQ (unmatched) |
+| [B56 · Switch · SW6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8bab97&block=B56)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0235](../functional_block_input_switch/example/example_0235/README.md) | [SW6 EG1390](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) |
+| [B57 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8bab97&block=B57)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0236](../functional_block_input_switch/example/example_0236/README.md) | [SW1 EVQQ](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) (candidate) |
 | [B58 · Switch · SW5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8bab97&block=B58)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0237](../functional_block_input_switch/example/example_0237/README.md) | SW5 NAVSWITCHSKQUABAUE010 (unmatched) |
 
 <a name="circuit-23"></a>

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 19 eligible references (68.4%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 116 other references. The PCB contains 110 footprints. The last render placed 12 component models. Check model coverage for R14, CB1, SW1, X2, SW2, R15, Q2.
+OOMP matched **16 of 19 eligible references (84.2%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 116 other references. The PCB contains 110 footprints. The last render placed 12 component models. Check model coverage for R14, CB1, SW1, X2, SW2, R15, Q2.
 
 ### Matched parts
 
@@ -52,16 +52,15 @@ OOMP matched **13 of 19 eligible references (68.4%)**. Those matches cover 10 di
 | JP3, JP4 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_17_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_17_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | Q2 | 1 | [`electronic_transistor_sot_363_6_mosfet_n_channel_dual`](https://oom.lt/electronic_transistor_sot_363_6_mosfet_n_channel_dual) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
 | R1 | 1 | [`electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | placed |
+| R14, R15 | 2 | [`electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | unmatched |
 | R16, R17 | 2 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_ck_rkb2sjg250smtrlfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_rkb2sjg250smtrlfs) | RKB2 contact map consistent, probable geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | CB1 | PICOWBELL_THM | PICOWBELL_THM | Component family was inferred, but package size was not. |
-| R14 | 220 Pack | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R15 | 220 Pack | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
-| SW1 | RKB2 | BTN_RKB2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | SW2 | Slide_Vertical | SPDT_SMT_SSSS811101 | No supported OOMP component family could be inferred. |
 | X2 | 47151-0001 | MINIHDMI_CNCTECH | No supported OOMP component family could be inferred. |
 
@@ -83,7 +82,7 @@ The last fabrication report lists **343 DRC violations** (148 errors and 195 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e1d9e5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_pi_cow_bell_hstx_dvi_output_pcb_adafruit_pi_cowbell_hstx_dvi_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_shield](../../navigation/board_pattern/host_shield/README.md) / [dvi](../../navigation/board_pattern/host_shield/dvi/README.md) / [example_0003](../board_pattern_host_shield_dvi/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [dvi](../../navigation/board_pattern/display/dvi/README.md) / [example_0008](../board_pattern_display_dvi/example/example_0008/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Pi Cowbell HSTX DVI modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -125,8 +124,8 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Resistor network · R14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e1d9e5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0221](../functional_block_configuration_resistor_network/example/example_0221/README.md) | R14 220 Pack (unmatched) |
-| [B5 · Resistor network · R15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e1d9e5&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0222](../functional_block_configuration_resistor_network/example/example_0222/README.md) | R15 220 Pack (unmatched) |
+| [B4 · Resistor network · R14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e1d9e5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0221](../functional_block_configuration_resistor_network/example/example_0221/README.md) | [R14 220 Pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) |
+| [B5 · Resistor network · R15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e1d9e5&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [resistor_network](../../navigation/functional_block/configuration/resistor_network/README.md) / [example_0222](../functional_block_configuration_resistor_network/example/example_0222/README.md) | [R15 220 Pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) |
 
 <a name="circuit-5"></a>
 ### Strap · SJ1 · SOLDERJUMPER_CLOSED
@@ -175,7 +174,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e1d9e5&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0292](../functional_block_input_switch/example/example_0292/README.md) | SW1 RKB2 (unmatched) |
+| [B12 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e1d9e5&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0292](../functional_block_input_switch/example/example_0292/README.md) | [SW1 RKB2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_rkb2sjg250smtrlfs) |
 | [B13 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e1d9e5&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0377](../functional_block_input_switch/example/example_0377/README.md) | SW2 Slide_Vertical (unmatched) |
 
 <a name="circuit-12"></a>

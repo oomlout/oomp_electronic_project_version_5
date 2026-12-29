@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **9 of 15 eligible references (60.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 18 footprints. The last render placed 9 component models. Check model coverage for U1, RPI1, SW1, SW2, SW3, IC1.
+OOMP matched **11 of 15 eligible references (73.3%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 18 footprints. The last render placed 9 component models. Check model coverage for U1, RPI1, SW1, SW2, SW3, IC1.
 
 ### Matched parts
 
@@ -47,6 +47,7 @@ OOMP matched **9 of 15 eligible references (60.0%)**. Those matches cover 4 dist
 | C3, C4, C6, C7, C8 | 5 | [`electronic_capacitor_0805_2_2_micro_farad`](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0805_390000_ohm`](https://oom.lt/electronic_resistor_0805_390000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1, SW2 | 2 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, probable geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
@@ -54,8 +55,6 @@ OOMP matched **9 of 15 eligible references (60.0%)**. Those matches cover 4 dist
 | --- | --- | --- | --- |
 | IC1 | APX803 | SOT23 | No supported OOMP component family could be inferred. |
 | RPI1 | RASPBERRYPI_BPLUS_BONNET_THMSMT | PI_BONNET_THMSMT | PCB pad count or mounting type conflicts with the inferred part. |
-| SW1 | EVQQ | EVQ-Q2_SMALLER | No supported OOMP component family could be inferred. |
-| SW2 | EVQQ | EVQ-Q2_SMALLER | No supported OOMP component family could be inferred. |
 | SW3 | NAVSWITCHSKQUABAUE010 | SKQUBAE010 | No supported OOMP component family could be inferred. |
 | U1 | UG-2864HSWEG01 | UG-2864HSWEG01_1.3_WRAPAROUND | Component family was inferred, but package size was not. |
 
@@ -77,7 +76,7 @@ The last fabrication report lists **175 DRC violations** (58 errors and 117 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_128x64_oled_bonnet_for_raspberry_pi_pcb_adafruit_128x64_oled_bonnet_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [i2c](../../navigation/board_pattern/display_shield/i2c/README.md) / [example_0008](../board_pattern_display_shield_i2c/example/example_0008/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [oled](../../navigation/board_pattern/display/oled/README.md) / [example_0026](../board_pattern_display_oled/example/example_0026/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 128x64 OLED Bonnet modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -115,8 +114,8 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0413](../functional_block_input_switch/example/example_0413/README.md) | SW1 EVQQ (unmatched) |
-| [B5 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0414](../functional_block_input_switch/example/example_0414/README.md) | SW2 EVQQ (unmatched) |
+| [B4 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0413](../functional_block_input_switch/example/example_0413/README.md) | [SW1 EVQQ](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
+| [B5 · Switch · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0414](../functional_block_input_switch/example/example_0414/README.md) | [SW2 EVQQ](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
 | [B6 · Switch · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9ed87&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0415](../functional_block_input_switch/example/example_0415/README.md) | SW3 NAVSWITCHSKQUABAUE010 (unmatched) |
 
 <a name="circuit-5"></a>

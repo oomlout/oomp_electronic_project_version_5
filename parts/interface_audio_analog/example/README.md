@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Analog audio examples
 
-[Atlas](../../../navigation/atlas/README.md) / [Interface](../../interface/README.md) / [Audio](../../interface_audio/README.md) / [Analog audio](../README.md)
+[Navigation](../../../navigation/README.md) / [Interface](../../interface/README.md) / [Audio](../../interface_audio/README.md) / [Analog audio](../README.md)
 
 Audio enters or leaves through a named audio connection. Confirm signal level and return path.
 

@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # I²C · Adafruit ADS7830 Breakout PCB
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0045 · 0ad2ba
 

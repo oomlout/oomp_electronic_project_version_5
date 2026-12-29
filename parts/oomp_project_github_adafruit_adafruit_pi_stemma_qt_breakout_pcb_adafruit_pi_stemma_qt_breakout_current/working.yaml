@@ -1,3 +1,43 @@
+connector_overrides:
+  RPI1:
+    include: true
+    pins:
+      '1':
+        description: No PCB connection
+        name: 3.3V
+      1':
+        description: No PCB connection
+        name: 3.3V
+      '2':
+        description: 5 V supply
+        name: +5V
+      2':
+        description: 5 V supply
+        name: +5V
+      '3':
+        description: SDA to CONN3.3
+        name: SDA
+      3':
+        description: SDA to CONN3.3
+        name: SDA
+      '4':
+        description: 5 V supply
+        name: +5V
+      4':
+        description: 5 V supply
+        name: +5V
+      '5':
+        description: SCL to CONN3.4
+        name: SCL
+      5':
+        description: SCL to CONN3.4
+        name: SCL
+      '6':
+        description: Ground return
+        name: GND
+      6':
+        description: Ground return
+        name: GND
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_adafruit_adafruit_pi_stemma_qt_breakout_pcb_adafruit_pi_stemma_qt_breakout_current
 id: oomp_project_github_adafruit_adafruit_pi_stemma_qt_breakout_pcb_adafruit_pi_stemma_qt_breakout_current
@@ -43,8 +83,8 @@ project_products:
   provider: adafruit
   title: Adafruit Pi Stemma QT Breakout for Raspberry Pi and Compatibles
 project_review_notes:
-- RPI1 uses the RASPBERRYPI_2X3_THMSMTTOP footprint. The Eagle board and schematic agree on 12 mapped lands. Numbered
-  and primed pads share the same host signals.
+- RPI1 uses the RASPBERRYPI_2X3_THMSMTTOP footprint. The Eagle board and schematic
+  agree on 12 mapped lands. Numbered and primed pads share the same host signals.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -64,44 +104,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_pi_stemma_qt_breakout_pcb
 taxonomy_6: adafruit_pi_stemma_qt_breakout
 taxonomy_7: current
-connector_overrides:
-  RPI1:
-    include: true
-    pins:
-      '1':
-        name: 3.3V
-        description: No PCB connection
-      '2':
-        name: +5V
-        description: 5 V supply
-      '3':
-        name: SDA
-        description: SDA to CONN3.3
-      '4':
-        name: +5V
-        description: 5 V supply
-      '5':
-        name: SCL
-        description: SCL to CONN3.4
-      '6':
-        name: GND
-        description: Ground return
-      2':
-        name: +5V
-        description: 5 V supply
-      4':
-        name: +5V
-        description: 5 V supply
-      6':
-        name: GND
-        description: Ground return
-      1':
-        name: 3.3V
-        description: No PCB connection
-      3':
-        name: SDA
-        description: SDA to CONN3.3
-      5':
-        name: SCL
-        description: SCL to CONN3.4
-

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "238d37be88a48c412aaf4304e5915a162d4d1af0fd208ba7020a67233c82cd6f",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "894aa349656aff0d878e31fbc555840a2e1c8affa55a2a6849fefce3287845ee",
   "pcb_sha256": "05f8e8b71b6eb0becdc23ca2076f00d3f2d57abce3839bbbcca8698dff048558",
   "references": {
     "#AGND2": {
@@ -1364,15 +1364,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4599,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4822,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_switching_sod_323_onsemi_1n4148ws",
-          "score": 0.4528,
+          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+          "score": 0.4599,
           "reasons": [
             "same component family"
           ]
@@ -1417,15 +1417,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4599,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4822,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_switching_sod_323_onsemi_1n4148ws",
-          "score": 0.4528,
+          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+          "score": 0.4599,
           "reasons": [
             "same component family"
           ]
@@ -2049,6 +2049,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_led_2020_rgb_apa102_led_color_apa102_2020",
+          "score": 0.2099,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_led_0201",
           "score": 0.158,
           "reasons": [
@@ -2071,13 +2078,6 @@
         },
         {
           "oomp_id": "electronic_led_0805",
-          "score": 0.158,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1206",
           "score": 0.158,
           "reasons": [
             "same component family"
@@ -2102,6 +2102,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_led_2020_rgb_apa102_led_color_apa102_2020",
+          "score": 0.2099,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_led_0201",
           "score": 0.158,
           "reasons": [
@@ -2124,13 +2131,6 @@
         },
         {
           "oomp_id": "electronic_led_0805",
-          "score": 0.158,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1206",
           "score": 0.158,
           "reasons": [
             "same component family"
@@ -2155,6 +2155,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_led_2020_rgb_apa102_led_color_apa102_2020",
+          "score": 0.2099,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_led_0201",
           "score": 0.158,
           "reasons": [
@@ -2177,13 +2184,6 @@
         },
         {
           "oomp_id": "electronic_led_0805",
-          "score": 0.158,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1206",
           "score": 0.158,
           "reasons": [
             "same component family"
@@ -2519,17 +2519,40 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "EVQQ",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "missing schematic pins"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
+          "score": 0.9,
+          "reasons": [
+            "missing schematic pins"
+          ]
+        }
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "029de0b650ad",
+        "wiring": "25cec0dc9170",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.3,
+          "y_mm": 0.0,
+          "w_percent": 37.5,
+          "h_percent": 20.0
+        },
+        "contacts": "missing schematic pins",
+        "order_confirmed": false,
+        "reason": "missing schematic pins"
+      }
     },
     "SW5": {
       "status": "unmatched",
@@ -2549,21 +2572,37 @@
       "candidates": []
     },
     "SW6": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "EG1390",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "EG1390 contact map consistent, nominal geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "569339354bf3",
+        "wiring": "fcc19310356a",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "EG1390 contact map consistent, nominal geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "TFT2": {
       "status": "unmatched",

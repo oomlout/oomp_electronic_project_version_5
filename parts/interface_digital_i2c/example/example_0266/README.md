@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Adafruit VL53L7CX Time-of-Flight Distance 8x8 Pixel Camera - STEMMA QT / Qwiic
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0266 · 406e63
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_vl53_l7_cx_time_of_flight_pcb_adafruit_vl53_l7_cx_rev_b_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0073/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_vl53_l7_cx_time_of_flight_pcb_adafruit_vl53_l7_cx_rev_b_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_vl53_l7_cx_time_of_flight_pcb_adafruit_vl53_l7_cx_rev_b_current/README.md) · [Board pattern](../../../board_pattern_sensor_optical_distance_time_of_flight/example/example_0007/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_vl53_l7_cx_time_of_flight_pcb_adafruit_vl53_l7_cx_rev_b_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 17.78 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

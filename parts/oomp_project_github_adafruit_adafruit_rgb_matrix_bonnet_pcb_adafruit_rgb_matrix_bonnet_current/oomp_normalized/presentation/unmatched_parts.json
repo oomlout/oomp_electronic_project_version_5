@@ -1,5 +1,5 @@
 {
-  "count": 10,
+  "count": 8,
   "components": [
     {
       "reference": "D1",
@@ -35,29 +35,29 @@
             ]
           },
           {
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.4477,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+            "score": 0.4375,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+            "score": 0.4343,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
             "score": 0.4152,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.4152,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_switching_sod_123_onsemi_1n4148w",
-            "score": 0.4015,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_switching_sod_123_st_semtech_1n4148w",
-            "score": 0.3779,
             "reasons": [
               "same component family"
             ]
@@ -269,7 +269,7 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aon7401",
         "inferred": {
           "kind": "transistor",
           "package_size": null,
@@ -277,42 +277,14 @@
           "mpn": null
         },
         "reasons": [
-          "Component family was inferred, but package size was not."
+          "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
         ],
         "candidates": [
           {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_alpha_omega_semicon_ao3401a",
-            "score": 0.1308,
+            "oomp_id": "electronic_transistor_dfn_3_mm_x_3_mm_8_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aon7401",
+            "score": 0.9,
             "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_vishay_si2301cds_t1_ge3",
-            "score": 0.1252,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_247ac_mosfet_p_channel_enhancement_mode_200_volt_12_amp_vishay_intertech_irfp9240pbf",
-            "score": 0.123,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_10_amp_infineon_technologies_irf7416trpbf",
-            "score": 0.1228,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_220ab_mosfet_p_channel_enhancement_mode_55_volt_74_amp_infineon_technologies_irf4905pbf",
-            "score": 0.1223,
-            "reasons": [
-              "same component family"
+              "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
             ]
           }
         ]
@@ -347,64 +319,6 @@
         "candidates": []
       },
       "generated_directory": "components/RPI1"
-    },
-    {
-      "reference": "U3",
-      "fields": {
-        "reference": "U3",
-        "value": "74AHCT245",
-        "footprint": "TSSOP20",
-        "library_id": "working-eagle-import:74LCX245",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "74AHCT245",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U3"
-    },
-    {
-      "reference": "U5",
-      "fields": {
-        "reference": "U5",
-        "value": "74AHCT245",
-        "footprint": "TSSOP20",
-        "library_id": "working-eagle-import:74LCX245",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "74AHCT245",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U5"
     },
     {
       "reference": "X1",

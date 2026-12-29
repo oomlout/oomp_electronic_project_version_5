@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 24 eligible references (66.7%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 31 footprints. The last render placed 15 component models. Check model coverage for RED0, R2, U3, D1, U2, J1, L1, D2. The match total includes 1 mounting hole. The component BOM excludes them.
+OOMP matched **19 of 24 eligible references (79.2%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 31 footprints. The last render placed 15 component models. Check model coverage for RED0, R2, U3, D1, U2, J1, L1, D2. The match total includes 1 mounting hole. The component BOM excludes them.
 
 ### Matched parts
 
@@ -44,10 +44,13 @@ OOMP matched **16 of 24 eligible references (66.7%)**. Those matches cover 10 di
 | C2, C8 | 2 | [`electronic_capacitor_0805_1_micro_farad`](https://oom.lt/electronic_capacitor_0805_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C6, C7 | 2 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | CONTROL0, JP1 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D2 | 1 | [`electronic_diode_schottky_sod_123_onsemi_mbr0540`](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0540) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 | R1 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3, R4, R7 | 3 | [`electronic_resistor_0805_12_ohm`](https://oom.lt/electronic_resistor_0805_12_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5 | 1 | [`electronic_resistor_0805_22_ohm`](https://oom.lt/electronic_resistor_0805_22_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | TOUCH0 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| U3 | 1 | [`electronic_ic_driver_boost_led_driver_sot_23_5_onsemi_fan5333bsx`](https://oom.lt/electronic_ic_driver_boost_led_driver_sot_23_5_onsemi_fan5333bsx) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 | U$7 | 1 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -55,13 +58,10 @@ OOMP matched **16 of 24 eligible references (66.7%)**. Those matches cover 10 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | D1 | MM3Z24VT1G | SMADIODE | Component family was inferred, but package size was not. |
-| D2 | MBR0540 | SOD-123 | Component family was inferred, but package size was not. |
 | J1 | 40PINFPC4-1734839-0M | 4-1734839-0 | No supported OOMP component family could be inferred. |
 | L1 | 6.8uH power L CID 2276 | INDUCTOR_5X5MM_NR5040_NOTHERMALS | No supported OOMP component family could be inferred. |
 | R2 | 6Ω | _0805MP | The exact normalized component is not present in the OOMP parts directory. |
 | RED0 | PINHD-1X8BIG | 1X08-BIG | PCB pad count or mounting type conflicts with the inferred part. |
-| U2 | MIC5225-3.3v | SOT23-5 | No supported OOMP component family could be inferred. |
-| U3 | FAN5333BSX | SOT23-5@1 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -77,7 +77,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a22eb) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_40_pin_tft_friend_adafruit_40pin_tft_friend_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_adapter](../../navigation/board_pattern/display_adapter/README.md) / [parallel](../../navigation/board_pattern/display_adapter/parallel/README.md) / [example_0001](../board_pattern_display_adapter_parallel/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [tft](../../navigation/board_pattern/display/tft/README.md) / [example_0020](../board_pattern_display_tft/example/example_0020/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 40pin TFT friend modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -92,7 +92,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Backlight · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a22eb&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [example_0016](../functional_block_drive_backlight/example/example_0016/README.md) | U3 FAN5333BSX (unmatched) · L1 6.8uH power L CID 2276 (unmatched) · D1 MM3Z24VT1G (unmatched) · D2 MBR0540 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R7 12Ω](https://oom.lt/electronic_resistor_0805_12_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C8 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · R2 6Ω (unmatched) · [R3 12Ω](https://oom.lt/electronic_resistor_0805_12_ohm) · [R4 12Ω](https://oom.lt/electronic_resistor_0805_12_ohm) · SJ1 +50mA (unmatched) · SJ2 +25mA (unmatched) · SJ3 +100mA (unmatched) |
+| [B1 · Backlight · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a22eb&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [backlight](../../navigation/functional_block/drive/backlight/README.md) / [example_0016](../functional_block_drive_backlight/example/example_0016/README.md) | [U3 FAN5333BSX](https://oom.lt/electronic_ic_driver_boost_led_driver_sot_23_5_onsemi_fan5333bsx) · L1 6.8uH power L CID 2276 (unmatched) · D1 MM3Z24VT1G (unmatched) · [D2 MBR0540](https://oom.lt/electronic_diode_schottky_sod_123_onsemi_mbr0540) · [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [R7 12Ω](https://oom.lt/electronic_resistor_0805_12_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C8 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · R2 6Ω (unmatched) · [R3 12Ω](https://oom.lt/electronic_resistor_0805_12_ohm) · [R4 12Ω](https://oom.lt/electronic_resistor_0805_12_ohm) · SJ1 +50mA (unmatched) · SJ2 +25mA (unmatched) · SJ3 +100mA (unmatched) |
 
 <a name="circuit-2"></a>
 ### Linear regulator · U2 · MIC5225-3.3v
@@ -101,7 +101,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a22eb&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/mic5225/README.md) / [example_0015](../functional_block_power_supply_linear_regulator_mic5225/example/example_0015/README.md)<br>↳ Input bypass · C6 10uF · VIN to GND | U2 MIC5225-3.3v (unmatched) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B2 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5a22eb&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/mic5225/README.md) / [example_0015](../functional_block_power_supply_linear_regulator_mic5225/example/example_0015/README.md)<br>↳ Input bypass · C6 10uF · VIN to GND | [U2 MIC5225-3.3v](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-3"></a>
 ### Series resistor · R5 · 22

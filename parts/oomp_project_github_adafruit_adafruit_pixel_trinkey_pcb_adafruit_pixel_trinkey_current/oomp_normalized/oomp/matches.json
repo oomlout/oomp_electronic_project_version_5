@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "749acee5fbde3ddbec33ecaeb291822b431baa8216317195e4172e9f0d805ae0",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "d89e5f8642dc9f911872c065d40e7547d7250b0d4e9036f2ec4d5e03c73f780e",
   "pcb_sha256": "a52d020793c196f922c214a4dcf570cb9880fe959073ffbd2b41b93714d265a8",
   "references": {
     "#GND1": {
@@ -588,17 +588,25 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_32_microchip_atsamd21e18a_mu",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "ATSAMD21E",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Flash size and revision unspecified"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_32_microchip_atsamd21e18a_mu",
+          "score": 0.9,
+          "reasons": [
+            "Flash size and revision unspecified"
+          ]
+        }
+      ]
     },
     "JP1": {
       "status": "matched",
@@ -1023,7 +1031,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1040,7 +1048,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1057,7 +1065,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },

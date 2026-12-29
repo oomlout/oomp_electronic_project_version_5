@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · Open Segment
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0469 · e4f940
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_sparkfun_open_segment_open_segment_current/README.md) · [Board pattern](../../../board_pattern_display_controller_seven_segment/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_open_segment_open_segment_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_open_segment_open_segment_current/README.md) · [Board pattern](../../../board_pattern_display_seven_segment/example/example_0008/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_open_segment_open_segment_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 35.56 × 38.1 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

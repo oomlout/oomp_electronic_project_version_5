@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Qwiic Shield for Photon
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0046 · 0ae113
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_qwiic_shield_for_photon_qwiic_shield_for_photon_current/README.md) · [Board pattern](../../../board_pattern_passive_adapter_i2c/example/example_0001/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_qwiic_shield_for_photon_qwiic_shield_for_photon_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_qwiic_shield_for_photon_qwiic_shield_for_photon_current/README.md) · [Board pattern](../../../board_pattern_adapter_i2c/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_qwiic_shield_for_photon_qwiic_shield_for_photon_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 43.18 × 35.56 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

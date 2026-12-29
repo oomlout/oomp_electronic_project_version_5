@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Avr examples
+# AVR examples
 
 [Parent function](../README.md) · 2 distinct designs · 2 occurrences
 

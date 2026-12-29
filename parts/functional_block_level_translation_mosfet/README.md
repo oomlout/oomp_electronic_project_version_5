@@ -12,7 +12,7 @@ The MOSFET circuit connects signals that use different logic voltages.
 - [Bus channel](../functional_block_level_translation_mosfet_bus_channel/README.md)
 - [Dual channel](../functional_block_level_translation_mosfet_dual_channel/README.md)
 - [Dual i2c](../functional_block_level_translation_mosfet_dual_i2c/README.md)
-- [Gnss](../functional_block_level_translation_mosfet_gnss/README.md)
+- [GNSS](../functional_block_level_translation_mosfet_gnss/README.md)
 - [Reset](../functional_block_level_translation_mosfet_reset/README.md)
 - [UART](../functional_block_level_translation_mosfet_uart/README.md)
 

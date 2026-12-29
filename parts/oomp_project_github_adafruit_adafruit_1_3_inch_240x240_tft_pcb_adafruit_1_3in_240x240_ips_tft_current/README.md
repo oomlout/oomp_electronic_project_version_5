@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **15 of 19 eligible references (78.9%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 31 other references. The PCB contains 24 footprints. The last render placed 11 component models. Check model coverage for U1, Q2, DISPLAY1, IC4. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **16 of 19 eligible references (84.2%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 31 other references. The PCB contains 24 footprints. The last render placed 11 component models. Check model coverage for U1, Q2, DISPLAY1, IC4. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -51,6 +51,7 @@ OOMP matched **15 of 19 eligible references (78.9%)**. Those matches cover 9 dis
 | R1, R2, R4 | 3 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5 | 1 | [`electronic_resistor_0603_10_ohm`](https://oom.lt/electronic_resistor_0603_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | [`electronic_ic_logic_hex_buffer_level_shifter_tssop_16_nexperia_74hc4050pw_118`](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_tssop_16_nexperia_74hc4050pw_118) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U$7, U$8, U$9, U$10 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -60,7 +61,6 @@ OOMP matched **15 of 19 eligible references (78.9%)**. Those matches cover 9 dis
 | DISPLAY1 | DISP_LCD_ST7789_1.3IN | TFT_1.3IN_240X240_24P | Component family was inferred, but package size was not. |
 | IC4 | APX803-SAG | SOT23 | No supported OOMP component family could be inferred. |
 | Q2 | MICROSD | MICROSD | Component family was inferred, but package size was not. |
-| U1 | 74HC4050 | TSSOP16 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -80,7 +80,7 @@ The last fabrication report lists **68 DRC violations** (7 errors and 61 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b04aa) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_1_3_inch_240x240_tft_pcb_adafruit_1_3in_240x240_ips_tft_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [spi](../../navigation/board_pattern/display_breakout/spi/README.md) / [example_0014](../board_pattern_display_breakout_spi/example/example_0014/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [tft](../../navigation/board_pattern/display/tft/README.md) / [example_0011](../board_pattern_display_tft/example/example_0011/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 1.3in 240x240 IPS TFT modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -141,7 +141,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · 74hc4050 · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b04aa&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0010](../functional_block_level_translation_integrated_74hc4050/example/example_0010/README.md) | U1 74HC4050 (unmatched) |
+| [B8 · 74hc4050 · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b04aa&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0010](../functional_block_level_translation_integrated_74hc4050/example/example_0010/README.md) | [U1 74HC4050](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_tssop_16_nexperia_74hc4050pw_118) |
 
 <a name="circuit-8"></a>
 ### Removable · Q2 · MICROSD

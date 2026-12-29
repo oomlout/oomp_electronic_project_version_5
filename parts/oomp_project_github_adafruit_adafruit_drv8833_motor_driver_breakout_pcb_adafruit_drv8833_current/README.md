@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 15 eligible references (66.7%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 22 footprints. The last render placed 8 component models. Check model coverage for R1, R2, J1, Q1, U1. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **13 of 15 eligible references (86.7%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 22 footprints. The last render placed 8 component models. Check model coverage for R1, R2, J1, Q1, U1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -43,6 +43,8 @@ OOMP matched **10 of 15 eligible references (66.7%)**. Those matches cover 5 dis
 | C3 | 1 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP2, JP3, JP4 | 3 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP5 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1, R2 | 2 | [`electronic_resistor_1206_0_2_ohm`](https://oom.lt/electronic_resistor_1206_0_2_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
+| U1 | 1 | [`electronic_ic_driver_dual_h_bridge_motor_htssop_16_texas_instruments_drv8833pwpr`](https://oom.lt/electronic_ic_driver_dual_h_bridge_motor_htssop_16_texas_instruments_drv8833pwpr) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 | U$13, U$14 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -51,9 +53,6 @@ OOMP matched **10 of 15 eligible references (66.7%)**. Those matches cover 5 dis
 | --- | --- | --- | --- |
 | J1 | VMOTORIN | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 | Q1 | DMG3415U | SOT23-WIDE | Component family was inferred, but package size was not. |
-| R1 | 0.2Ω | _1206 | The exact normalized component is not present in the OOMP parts directory. |
-| R2 | 0.2Ω | _1206 | The exact normalized component is not present in the OOMP parts directory. |
-| U1 | DRV8833PWPR | HTSSOP16 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -69,7 +68,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66ad8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_drv8833_motor_driver_breakout_pcb_adafruit_drv8833_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [motor](../../navigation/board_pattern/driver/motor/README.md) / [example_0007](../board_pattern_driver_motor/example/example_0007/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [motor](../../navigation/board_pattern/drive/motor/README.md) / [example_0021](../board_pattern_drive_motor/example/example_0021/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit DRV8833 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -80,15 +79,15 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Current sense · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66ad8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0005](../functional_block_analog_current_sense/example/example_0005/README.md) | R2 0.2Ω (unmatched) · SJ1 ISENSEA (unmatched) |
-| [B2 · Current sense · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66ad8&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0006](../functional_block_analog_current_sense/example/example_0006/README.md) | R1 0.2Ω (unmatched) · SJ2 ISENSEB (unmatched) |
+| [B1 · Current sense · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66ad8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0005](../functional_block_analog_current_sense/example/example_0005/README.md) | [R2 0.2Ω](https://oom.lt/electronic_resistor_1206_0_2_ohm) · SJ1 ISENSEA (unmatched) |
+| [B2 · Current sense · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66ad8&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0006](../functional_block_analog_current_sense/example/example_0006/README.md) | [R1 0.2Ω](https://oom.lt/electronic_resistor_1206_0_2_ohm) · SJ2 ISENSEB (unmatched) |
 
 <a name="circuit-2"></a>
 ### Motor · U1 · DRV8833PWPR
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Motor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66ad8&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [drv8833](../../navigation/functional_block/drive/motor/drv8833/README.md) / [example_0004](../functional_block_drive_motor_drv8833/example/example_0004/README.md) | U1 DRV8833PWPR (unmatched) · [C2 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B3 · Motor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d66ad8&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [drv8833](../../navigation/functional_block/drive/motor/drv8833/README.md) / [example_0004](../functional_block_drive_motor_drv8833/example/example_0004/README.md) | [U1 DRV8833PWPR](https://oom.lt/electronic_ic_driver_dual_h_bridge_motor_htssop_16_texas_instruments_drv8833pwpr) · [C2 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-3"></a>
 ### Capacitor · 2 × 10µF/16V

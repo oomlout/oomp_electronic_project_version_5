@@ -37,16 +37,17 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **35 of 47 eligible references (74.5%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 41 other references. The PCB contains 51 footprints. The last render placed 17 component models. Check model coverage for JP1, BATT0, PWR0, RXLED0, L0, BOOT0, IC2, T1, D2, ON/OFF0, IC1, TXLED0, X3, D1, CN1, L1. The match total includes 14 mounting holes. The component BOM excludes them.
+OOMP matched **23 of 33 eligible references (69.7%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 55 other references. The PCB contains 51 footprints. The last render placed 17 component models. Check model coverage for JP1, BATT0, PWR0, RXLED0, L0, BOOT0, IC2, T1, D2, ON/OFF0, IC1, TXLED0, X3, D1, CN1, L1.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
+| BOOT0 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | unmatched |
 | C2, C3 | 2 | [`electronic_capacitor_0805_18_pico_farad`](https://oom.lt/electronic_capacitor_0805_18_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C4, C5, C6, C7, C8, C9 | 6 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| D6, GND3TAP0, GNDTAP0, GNDTAP2, IO9, IO10, IO12, RX0, SCL0, SDA0, TX0, UNK3.3VTAP0, UNK3V3TAP2, VCC2 | 14 | [`mechanical_mounting_hole_1_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | L0 | 1 | [`electronic_led_0805_red`](https://oom.lt/electronic_led_0805_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| ON/OFF0 | 1 | [`electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) | EG1390 contact map consistent, nominal geometry. Representative family only. | unmatched |
 | PWR0 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | R1, R2 | 2 | [`electronic_resistor_0805_22_ohm`](https://oom.lt/electronic_resistor_0805_22_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0805_470_ohm`](https://oom.lt/electronic_resistor_0805_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -60,7 +61,6 @@ OOMP matched **35 of 47 eligible references (74.5%)**. Those matches cover 11 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | BATT0 | 3-9VDC | JST-PH-2-SMT-RA | No supported OOMP component family could be inferred. |
-| BOOT0 | SPST_TACT-KMR2 | KMR2 | No supported OOMP component family could be inferred. |
 | CN1 | MiniB USB | USB-MINIB_LARGER | Component family was inferred, but package size was not. |
 | D1 | SCHOTTKY | SOD-123 | Component family was inferred, but package size was not. |
 | D2 | SCHOTTKY | SOD-123 | Component family was inferred, but package size was not. |
@@ -68,7 +68,6 @@ OOMP matched **35 of 47 eligible references (74.5%)**. Those matches cover 11 di
 | IC2 | LP2985-3.3v | SOT23-5L | No supported OOMP component family could be inferred. |
 | JP1 | ICSP | 2X03 | No supported OOMP component family could be inferred. |
 | L1 | 500mA | R1206 | No supported OOMP component family could be inferred. |
-| ON/OFF0 | EG1390 | EG1390 | No supported OOMP component family could be inferred. |
 | T1 | IRLML2246 | SOT-23 | No supported OOMP component family could be inferred. |
 | X3 | 8MHz | NX5032 | No supported OOMP component family could be inferred. |
 
@@ -90,7 +89,7 @@ The last fabrication report lists **277 DRC violations** (118 errors and 159 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c3475d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_flora_mainboard_adafruit_flora_mainboard_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [wearable](../../navigation/board_pattern/mcu_breakout/wearable/README.md) / [example_0007](../board_pattern_mcu_breakout_wearable/example/example_0007/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0048](../board_pattern_mcu_avr/example/example_0048/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="adafruit flora mainboard modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -121,14 +120,14 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Input switch · T1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c3475d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0014](../functional_block_power_supply_input_switch/example/example_0014/README.md) | T1 IRLML2246 (unmatched) · [R7 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · D2 SCHOTTKY (unmatched) · ON/OFF0 EG1390 (unmatched) |
+| [B3 · Input switch · T1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c3475d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0014](../functional_block_power_supply_input_switch/example/example_0014/README.md) | T1 IRLML2246 (unmatched) · [R7 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · D2 SCHOTTKY (unmatched) · [ON/OFF0 EG1390](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) |
 
 <a name="circuit-4"></a>
 ### Sew tabs · D6 · SEWTAP-2.0IN
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Sew tabs · D6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c3475d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0019](../functional_block_connector_sew_tab/example/example_0019/README.md) | [D6 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [GND3TAP0 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [GNDTAP0 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [GNDTAP2 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [IO10 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [IO12 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [IO9 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [RX0 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [SCL0 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [SDA0 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [TX0 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [UNK3.3VTAP0 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [UNK3V3TAP2 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) · [VCC2 SEWTAP-2.0IN](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) |
+| [B4 · Sew tabs · D6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c3475d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0019](../functional_block_connector_sew_tab/example/example_0019/README.md) | D6 SEWTAP-2.0IN (unmatched) · GND3TAP0 SEWTAP-2.0IN (unmatched) · GNDTAP0 SEWTAP-2.0IN (unmatched) · GNDTAP2 SEWTAP-2.0IN (unmatched) · IO10 SEWTAP-2.0IN (unmatched) · IO12 SEWTAP-2.0IN (unmatched) · IO9 SEWTAP-2.0IN (unmatched) · RX0 SEWTAP-2.0IN (unmatched) · SCL0 SEWTAP-2.0IN (unmatched) · SDA0 SEWTAP-2.0IN (unmatched) · TX0 SEWTAP-2.0IN (unmatched) · UNK3.3VTAP0 SEWTAP-2.0IN (unmatched) · UNK3V3TAP2 SEWTAP-2.0IN (unmatched) · VCC2 SEWTAP-2.0IN (unmatched) |
 
 <a name="circuit-5"></a>
 ### Indicator · PWR0 · GREEN
@@ -226,7 +225,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B20 · Reset · BOOT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c3475d&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0033](../functional_block_programming_reset/example/example_0033/README.md) | BOOT0 SPST_TACT-KMR2 (unmatched) |
+| [B20 · Reset · BOOT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c3475d&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0033](../functional_block_programming_reset/example/example_0033/README.md) | [BOOT0 SPST_TACT-KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-17"></a>
 ### Overcurrent · L1 · 500mA

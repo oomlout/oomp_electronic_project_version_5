@@ -1,5 +1,5 @@
 {
-  "count": 18,
+  "count": 13,
   "components": [
     {
       "reference": "D2",
@@ -56,8 +56,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-            "score": 0.3471,
+            "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+            "score": 0.3583,
             "reasons": [
               "same component family"
             ]
@@ -93,6 +93,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+            "score": 0.1114,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_diode_schottky_0402",
             "score": 0.0953,
             "reasons": [
@@ -116,13 +123,6 @@
           {
             "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
             "score": 0.0935,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
-            "score": 0.0889,
             "reasons": [
               "same component family"
             ]
@@ -302,6 +302,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6",
+            "score": 0.1792,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_led_0201_yellow",
             "score": 0.1424,
             "reasons": [
@@ -311,13 +318,6 @@
           {
             "oomp_id": "electronic_led_1206_yellow",
             "score": 0.1424,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_led_0201_blue_clear",
-            "score": 0.1303,
             "reasons": [
               "same component family"
             ]
@@ -354,76 +354,6 @@
         "candidates": []
       },
       "generated_directory": "components/PC2"
-    },
-    {
-      "reference": "R10",
-      "fields": {
-        "reference": "R10",
-        "value": "5.1K Pack",
-        "footprint": "RESPACK_4X0603",
-        "library_id": "working-eagle-import:RESISTOR_4PACK",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_resistor_array_4_x_0603_convex_5100_ohm_8_pin",
-        "inferred": {
-          "kind": "resistor_array",
-          "package_size": "0603",
-          "value": "5.1K Pack",
-          "mpn": null
-        },
-        "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_resistor_array_4_x_0603_convex_510_ohm_8_pin",
-            "score": 0.4443,
-            "reasons": [
-              "same component family",
-              "same package size"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_array_4_x_0603_convex_1000_ohm_8_pin",
-            "score": 0.4412,
-            "reasons": [
-              "same component family",
-              "same package size"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_array_4_x_0603_convex_1500_ohm_8_pin",
-            "score": 0.4412,
-            "reasons": [
-              "same component family",
-              "same package size"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin",
-            "score": 0.4382,
-            "reasons": [
-              "same component family",
-              "same package size"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_array_4_x_0603_convex_0_ohm_8_pin",
-            "score": 0.4379,
-            "reasons": [
-              "same component family",
-              "same package size"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/R10"
     },
     {
       "reference": "RST0",
@@ -643,35 +573,6 @@
       "generated_directory": "components/TP2"
     },
     {
-      "reference": "U1",
-      "fields": {
-        "reference": "U1",
-        "value": "74AHCT245",
-        "footprint": "TSSOP20",
-        "library_id": "working-eagle-import:74LCX245_TSSOP20",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "74AHCT245",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U1"
-    },
-    {
       "reference": "U3",
       "fields": {
         "reference": "U3",
@@ -701,100 +602,6 @@
       "generated_directory": "components/U3"
     },
     {
-      "reference": "U5",
-      "fields": {
-        "reference": "U5",
-        "value": "74AHCT245",
-        "footprint": "TSSOP20",
-        "library_id": "working-eagle-import:74LCX245_TSSOP20",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "74AHCT245",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U5"
-    },
-    {
-      "reference": "U6",
-      "fields": {
-        "reference": "U6",
-        "value": "ALS-PT19",
-        "footprint": "ALS-PT19-315C",
-        "library_id": "working-eagle-import:PHOTOTRANSISTOR_PT19-315C",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "transistor",
-          "package_size": null,
-          "value": "ALS-PT19",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
-            "score": 0.1083,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
-            "score": 0.1083,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_252_bipolar_pnp_80_volt_8_amp_onsemi_mjd45h11g",
-            "score": 0.0874,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_204_bipolar_pnp_140_volt_20_amp_onsemi_mj15004g",
-            "score": 0.0867,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_204_bipolar_pnp_250_volt_16_amp_onsemi_mj15025g",
-            "score": 0.0867,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/U6"
-    },
-    {
       "reference": "UP0",
       "fields": {
         "reference": "UP0",
@@ -822,71 +629,6 @@
         "candidates": []
       },
       "generated_directory": "components/UP0"
-    },
-    {
-      "reference": "X5",
-      "fields": {
-        "reference": "X5",
-        "value": "USB TYPE C",
-        "footprint": "USB_C_CUSB31-CFM2AX-01-X",
-        "library_id": "working-eagle-import:USB_C",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
-        "inferred": {
-          "kind": "connector",
-          "package_size": null,
-          "value": "USB TYPE C",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
-            "score": 0.3947,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-            "score": 0.3891,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-            "score": 0.3586,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
-            "score": 0.3231,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_sma_edge_mount",
-            "score": 0.2994,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/X5"
     }
   ]
 }

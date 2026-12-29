@@ -75,7 +75,7 @@ The last fabrication report lists **100 DRC violations** (10 errors and 90 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0362f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_led_backpacks_adafruit_0_54_alphanumeric_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [example_0020](../board_pattern_display_breakout/example/example_0020/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [alphanumeric](../../navigation/board_pattern/display/alphanumeric/README.md) / [example_0005](../board_pattern_display_alphanumeric/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit 0.54 Alphanumeric modules">](oomp_normalized/presentation/module_square.svg)
 

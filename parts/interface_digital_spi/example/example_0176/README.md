@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # SPI · Spark Fun Badger Stick
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [SPI](../../README.md)
 
 interface_digital_spi · example_0176 · 605436
 
 A clock and one or two data lines move serial data. Check chip select and read or write direction.
 
-[Board overview](../../../oomp_project_github_sparkfun_badger_stick_spark_fun_badger_stick_current/README.md) · [Board pattern](../../../board_pattern_mcu_breakout_avr/example/example_0011/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_badger_stick_spark_fun_badger_stick_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_badger_stick_spark_fun_badger_stick_current/README.md) · [Board pattern](../../../board_pattern_mcu_avr/example/example_0026/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_badger_stick_spark_fun_badger_stick_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 17.78 × 66.04 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

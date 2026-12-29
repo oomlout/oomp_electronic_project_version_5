@@ -68,7 +68,7 @@ The last fabrication report lists **429 DRC violations** (26 errors and 403 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f9d8db) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_charlie_plex_grid_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [charlieplex](../../navigation/board_pattern/lighting/charlieplex/README.md) / [example_0001](../board_pattern_lighting_charlieplex/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [charlieplex](../../navigation/board_pattern/lighting/charlieplex/README.md) / [example_0001](../board_pattern_lighting_charlieplex/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit IS31 FL3731 Charlie Plex Grid modules">](oomp_normalized/presentation/module_square.svg)
 

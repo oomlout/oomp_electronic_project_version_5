@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **21 of 35 eligible references (60.0%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 42 footprints. The last render placed 19 component models. Check model coverage for CONN1, JP3, LED1, Q2, JP1, X1, X6, Q1, VBAT0, GND0, D1, IC1, L2, X2, Q5, D2.
+OOMP matched **24 of 33 eligible references (72.7%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 50 other references. The PCB contains 42 footprints. The last render placed 19 component models. Check model coverage for CONN1, JP3, LED1, Q2, JP1, X1, X6, Q1, VBAT0, GND0, D1, IC1, L2, X2, Q5, D2.
 
 ### Matched parts
 
@@ -49,6 +49,8 @@ OOMP matched **21 of 35 eligible references (60.0%)**. Those matches cover 10 di
 | C7, C9 | 2 | [`electronic_capacitor_0402_1_2_pico_farad`](https://oom.lt/electronic_capacitor_0402_1_2_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C19 | 1 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP1, JP3 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| L2 | 1 | [`electronic_inductor_0402_2_2_nano_henry`](https://oom.lt/electronic_inductor_0402_2_2_nano_henry) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
+| Q1, Q2 | 2 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | unmatched |
 | R1, R2, R3, R7 | 4 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4 | 1 | [`electronic_resistor_0402_22000_ohm`](https://oom.lt/electronic_resistor_0402_22000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R6 | 2 | [`electronic_resistor_0402_5100_ohm`](https://oom.lt/electronic_resistor_0402_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -59,19 +61,14 @@ OOMP matched **21 of 35 eligible references (60.0%)**. Those matches cover 10 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | CONN1 | STEMMA_I2C_QTSKINNY | JST_SH4_SKINNY | Component family was inferred, but package size was not. |
-| D1 | NSR0320 | SOD-323_MINI | Component family was inferred, but package size was not. |
-| D2 | NSR0320 | SOD-323_MINI | Component family was inferred, but package size was not. |
-| GND0 | TESTPOINT_MINUS | TESTPOINT_MINUS_1X3MM | No supported OOMP component family could be inferred. |
+| D1 | NSR0320 | SOD-323_MINI | different land dimensions; verify mirrored pin numbering |
+| D2 | NSR0320 | SOD-323_MINI | different land dimensions; verify mirrored pin numbering |
 | IC1 | CP2102N-24 | QFN24_4MM_SMSC | No supported OOMP component family could be inferred. |
-| L2 | 2.2nH | _0402 | The exact normalized component is not present in the OOMP parts directory. |
 | LED1 | WS2812B_SK6805_1515 | SK6805_1515 | Component family was inferred, but package size was not. |
-| Q1 | BOOT0 | BTN_KMR2_4.6X2.8 | Component family was inferred, but package size was not. |
-| Q2 | reset | BTN_KMR2_4.6X2.8 | Component family was inferred, but package size was not. |
 | Q5 | DUAL NPN | SOT363 | Component family was inferred, but package size was not. |
-| VBAT0 | TESTPOINT_PLUS13 | TESTPOINT_PLUS_1X3MM | No supported OOMP component family could be inferred. |
 | X1 | 2.4GHz | ANT_2450AT18B100 | No supported OOMP component family could be inferred. |
 | X2 | ESP-32-PICO-V3-02 | QFN48_7X7 | No supported OOMP component family could be inferred. |
-| X6 | USB TYPE C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
+| X6 | USB TYPE C | USB_C_CUSB31-CFM2AX-01-X | Confirm the C165948 supplier code and shield contacts. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -91,7 +88,7 @@ The last fabrication report lists **503 DRC violations** (342 errors and 161 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4edbf9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_qt_py_esp32_pico_pcb_adafruit_qt_py_esp32_pico_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [esp32](../../navigation/board_pattern/mcu_breakout/esp32/README.md) / [example_0005](../board_pattern_mcu_breakout_esp32/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [esp32](../../navigation/board_pattern/mcu/esp32/README.md) / [example_0017](../board_pattern_mcu_esp32/example/example_0017/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit QT Py ESP32 Pico modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -110,14 +107,14 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · USB · X6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4edbf9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0058](../functional_block_connector_usb/example/example_0058/README.md) | X6 USB TYPE C (unmatched) · [R6 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R5 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) |
+| [B1 · USB · X6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4edbf9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0058](../functional_block_connector_usb/example/example_0058/README.md) | [X6 USB TYPE C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) (candidate) · [R6 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R5 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) |
 
 <a name="circuit-2"></a>
 ### Radio · X1 · 2.4GHz
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Radio · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4edbf9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [matching](../../navigation/functional_block/communication/radio/matching/README.md) / [example_0002](../functional_block_communication_radio_matching/example/example_0002/README.md) | X1 2.4GHz (unmatched) · [C9 1.2pF](https://oom.lt/electronic_capacitor_0402_1_2_pico_farad) · L2 2.2nH (unmatched) · [C7 1.2pF](https://oom.lt/electronic_capacitor_0402_1_2_pico_farad) |
+| [B2 · Radio · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4edbf9&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [radio](../../navigation/functional_block/communication/radio/README.md) / [matching](../../navigation/functional_block/communication/radio/matching/README.md) / [example_0002](../functional_block_communication_radio_matching/example/example_0002/README.md) | X1 2.4GHz (unmatched) · [C9 1.2pF](https://oom.lt/electronic_capacitor_0402_1_2_pico_farad) · [L2 2.2nH](https://oom.lt/electronic_inductor_0402_2_2_nano_henry) · [C7 1.2pF](https://oom.lt/electronic_capacitor_0402_1_2_pico_farad) |
 
 <a name="circuit-3"></a>
 ### Voltage sense · R7 · 10K
@@ -131,7 +128,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Boot · Q5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4edbf9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0007](../functional_block_programming_boot/example/example_0007/README.md) | Q5 DUAL NPN (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R3 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · Q1 BOOT0 (unmatched) · Q2 reset (unmatched) · [C3 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [R1 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B4 · Boot · Q5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4edbf9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0007](../functional_block_programming_boot/example/example_0007/README.md) | Q5 DUAL NPN (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R3 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [Q1 BOOT0](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) · [Q2 reset](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) · [C3 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [R1 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 
 <a name="circuit-5"></a>
 ### I²C · JST SH · CONN1 · 4 pads · 1 mm
@@ -163,8 +160,8 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4edbf9&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0101](../functional_block_analog_diode/example/example_0101/README.md) | D1   NSR0320 (unmatched) |
-| [B9 · Diode · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4edbf9&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0102](../functional_block_analog_diode/example/example_0102/README.md) | D2   NSR0320 (unmatched) |
+| [B8 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4edbf9&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0101](../functional_block_analog_diode/example/example_0101/README.md) | [D1   NSR0320](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g) (candidate) |
+| [B9 · Diode · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4edbf9&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0102](../functional_block_analog_diode/example/example_0102/README.md) | [D2   NSR0320](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g) (candidate) |
 
 <a name="circuit-9"></a>
 ### Usb uart · IC1 · CP2102N-24

@@ -1,3 +1,85 @@
+connector_overrides:
+  U$3:
+    include: true
+    pins:
+      '1':
+        description: 3.3 V supply
+        name: 3.3V
+      '10':
+        description: RXD to JP1.10
+        name: RXD
+      '11':
+        description: GPIO17 to JP1.11
+        name: GPIO17
+      '12':
+        description: GPIO18 to JP1.12
+        name: GPIO18
+      '13':
+        description: GPIO21 to JP1.13
+        name: GPIO21
+      '14':
+        description: Ground return
+        name: GND
+      '15':
+        description: Host GPIO22_27, net GPIO22
+        name: GPIO22
+      '16':
+        description: GPIO23 to JP1.16
+        name: GPIO23
+      '17':
+        description: 3.3 V supply
+        name: 3.3V
+      '18':
+        description: Host GPIO24, net RT_INT
+        name: RT_INT
+      '19':
+        description: Host MOSI, net MOSI_3V to JP1.19
+        name: MOSI_3V
+      '2':
+        description: 5 V supply
+        name: 5.0V
+      '20':
+        description: Ground return
+        name: GND
+      '21':
+        description: MISO to JP1.21
+        name: MISO
+      '22':
+        description: Host GPIO25, net TFT_DC_3V
+        name: TFT_DC_3V
+      '23':
+        description: Host SCLK, net SCLK_3V to JP1.23
+        name: SCLK_3V
+      '24':
+        description: Host CE0, net TFT_CS_3V
+        name: TFT_CS_3V
+      '25':
+        description: Ground return
+        name: GND
+      '26':
+        description: Host CE1, net RT_CS_3V to JP1.26
+        name: RT_CS_3V
+      '3':
+        description: SDA to JP1.3
+        name: SDA
+      '4':
+        description: 5 V supply
+        name: 5.0V
+      '5':
+        description: SCL to JP1.5
+        name: SCL
+      '6':
+        description: Ground return
+        name: GND
+      '7':
+        description: GPIO4 to JP1.7
+        name: GPIO4
+      '8':
+        description: TXD to JP1.8
+        name: TXD
+      '9':
+        description: Ground return
+        name: GND
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_adafruit_adafruit_pi_tft_2_8_inch_display_pcb_adafruit_pi_tft_2_8inch_resistive_pcb_current
 id: oomp_project_github_adafruit_adafruit_pi_tft_2_8_inch_display_pcb_adafruit_pi_tft_2_8inch_resistive_pcb_current
@@ -43,9 +125,10 @@ project_products:
   provider: adafruit
   title: Adafruit PiTFT 2.8 inch LCD Display
 project_review_notes:
-- U$3 uses the RASPBERRYPIV2_SHIELD footprint. The Eagle board and schematic agree on 26 mapped lands.
-- The original shield symbol and board both identify position 13 as GPIO21. It reaches JP1.13 and SW3. Check this
-  revision before substituting a newer header.
+- U$3 uses the RASPBERRYPIV2_SHIELD footprint. The Eagle board and schematic agree
+  on 26 mapped lands.
+- The original shield symbol and board both identify position 13 as GPIO21. It reaches
+  JP1.13 and SW3. Check this revision before substituting a newer header.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -65,86 +148,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_pi_tft_2_8_inch_display_pcb
 taxonomy_6: adafruit_pi_tft_2_8inch_resistive_pcb
 taxonomy_7: current
-connector_overrides:
-  U$3:
-    include: true
-    pins:
-      '1':
-        name: 3.3V
-        description: 3.3 V supply
-      '2':
-        name: 5.0V
-        description: 5 V supply
-      '3':
-        name: SDA
-        description: SDA to JP1.3
-      '4':
-        name: 5.0V
-        description: 5 V supply
-      '5':
-        name: SCL
-        description: SCL to JP1.5
-      '6':
-        name: GND
-        description: Ground return
-      '7':
-        name: GPIO4
-        description: GPIO4 to JP1.7
-      '8':
-        name: TXD
-        description: TXD to JP1.8
-      '9':
-        name: GND
-        description: Ground return
-      '10':
-        name: RXD
-        description: RXD to JP1.10
-      '11':
-        name: GPIO17
-        description: GPIO17 to JP1.11
-      '12':
-        name: GPIO18
-        description: GPIO18 to JP1.12
-      '13':
-        name: GPIO21
-        description: GPIO21 to JP1.13
-      '14':
-        name: GND
-        description: Ground return
-      '15':
-        name: GPIO22
-        description: Host GPIO22_27, net GPIO22
-      '16':
-        name: GPIO23
-        description: GPIO23 to JP1.16
-      '17':
-        name: 3.3V
-        description: 3.3 V supply
-      '18':
-        name: RT_INT
-        description: Host GPIO24, net RT_INT
-      '19':
-        name: MOSI_3V
-        description: Host MOSI, net MOSI_3V to JP1.19
-      '20':
-        name: GND
-        description: Ground return
-      '21':
-        name: MISO
-        description: MISO to JP1.21
-      '22':
-        name: TFT_DC_3V
-        description: Host GPIO25, net TFT_DC_3V
-      '23':
-        name: SCLK_3V
-        description: Host SCLK, net SCLK_3V to JP1.23
-      '24':
-        name: TFT_CS_3V
-        description: Host CE0, net TFT_CS_3V
-      '25':
-        name: GND
-        description: Ground return
-      '26':
-        name: RT_CS_3V
-        description: Host CE1, net RT_CS_3V to JP1.26
-

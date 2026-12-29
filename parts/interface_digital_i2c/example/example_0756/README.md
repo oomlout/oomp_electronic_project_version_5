@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Adafruit SCD 41
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0756 · b9d961
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0250/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/README.md) · [Board pattern](../../../board_pattern_sensor_environmental_carbon_dioxide/example/example_0008/README.md) · [Source pins and placement](../../../oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd_41_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 25.4 × 22.86 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

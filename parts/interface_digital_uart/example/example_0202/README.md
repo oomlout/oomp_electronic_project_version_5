@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # UART · Gator Log
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [UART](../../README.md)
 
 interface_digital_uart · example_0202 · 5f6f15
 
 TX and RX carry serial data. Check whose perspective the pin names use.
 
-[Board overview](../../../oomp_project_github_sparkfun_gator_log_gator_log_current/README.md) · [Board pattern](../../../board_pattern_data_logger_serial/example/example_0002/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_gator_log_gator_log_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_gator_log_gator_log_current/README.md) · [Board pattern](../../../board_pattern_data_logger/example/example_0006/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_gator_log_gator_log_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 38.1 × 25.4 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

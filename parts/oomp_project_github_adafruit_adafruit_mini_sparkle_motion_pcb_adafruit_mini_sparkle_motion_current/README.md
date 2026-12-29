@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **31 of 41 eligible references (75.6%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 72 other references. The PCB contains 68 footprints. The last render placed 26 component models. Check model coverage for SW1, X5, X2, Q5, SW2, LED1, IC1, IC2, IC5, PTC1, X4. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **33 of 41 eligible references (80.5%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 72 other references. The PCB contains 68 footprints. The last render placed 26 component models. Check model coverage for SW1, X5, X2, Q5, SW2, LED1, IC1, IC2, IC5, PTC1, X4. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,6 +49,7 @@ OOMP matched **31 of 41 eligible references (75.6%)**. Those matches cover 14 di
 | CONN1 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D3 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D4 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC5 | 1 | [`electronic_ic_logic_dual_buffer_tssop_6_nexperia_74lvc2g34gw_125`](https://oom.lt/electronic_ic_logic_dual_buffer_tssop_6_nexperia_74lvc2g34gw_125) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R3, R5, R6, R7, R8, R10 | 7 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2, R4 | 2 | [`electronic_resistor_0402_5100_ohm`](https://oom.lt/electronic_resistor_0402_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -57,6 +58,7 @@ OOMP matched **31 of 41 eligible references (75.6%)**. Those matches cover 14 di
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$14, U$20, U$28, U$31 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | X2 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_3_pin_jst_sm03b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_3_pin_jst_sm03b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| X5 | 1 | [`electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12`](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 
 ### Unmatched parts
 
@@ -64,14 +66,12 @@ OOMP matched **31 of 41 eligible references (75.6%)**. Those matches cover 14 di
 | --- | --- | --- | --- |
 | IC1 | CH343P | QFN16_3MM | No supported OOMP component family could be inferred. |
 | IC2 | ICS-43434 | SPH0645LM4H | No supported OOMP component family could be inferred. |
-| IC5 | 74LVC2G34GW | SC70-6L | No supported OOMP component family could be inferred. |
 | LED1 | WS2812B_SK6805_1515 | SK6805_1515 | Component family was inferred, but package size was not. |
 | PTC1 | 6V 5A | PTC1210 | No supported OOMP component family could be inferred. |
 | Q5 | DUAL NPN | SOT363 | Component family was inferred, but package size was not. |
 | SW1 | KMR2 | BTN_RKB2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | SW2 | KMR2 | BTN_RKB2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | X4 | ESP32-MINI-1 | ESP32-MINI-1 | No supported OOMP component family could be inferred. |
-| X5 | USB Type C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -91,7 +91,7 @@ The last fabrication report lists **444 DRC violations** (153 errors and 291 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f8b04) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_mini_sparkle_motion_pcb_adafruit_mini_sparkle_motion_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting_controller](../../navigation/board_pattern/lighting_controller/README.md) / [example_0003](../board_pattern_lighting_controller/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [controller](../../navigation/board_pattern/lighting/controller/README.md) / [example_0003](../board_pattern_lighting_controller/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Mini Sparkle Motion modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -110,14 +110,14 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Buffer · IC5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f8b04&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0014](../functional_block_logic_buffer/example/example_0014/README.md) | IC5 74LVC2G34GW (unmatched) · [R13 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [R14 100](https://oom.lt/electronic_resistor_0402_100_ohm) |
+| [B1 · Buffer · IC5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f8b04&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0014](../functional_block_logic_buffer/example/example_0014/README.md) | [IC5 74LVC2G34GW](https://oom.lt/electronic_ic_logic_dual_buffer_tssop_6_nexperia_74lvc2g34gw_125) · [R13 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [R14 100](https://oom.lt/electronic_resistor_0402_100_ohm) |
 
 <a name="circuit-2"></a>
 ### USB configuration · X5 · USB Type C
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · USB configuration · X5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f8b04&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0103](../functional_block_connector_usb/example/example_0103/README.md) | X5 USB Type C (unmatched) · [R2 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R4 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) |
+| [B2 · USB configuration · X5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f8b04&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0103](../functional_block_connector_usb/example/example_0103/README.md) | [X5 USB Type C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) · [R2 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R4 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) |
 
 <a name="circuit-3"></a>
 ### I²C · JST SH · CONN1 · 4 pads · 1 mm

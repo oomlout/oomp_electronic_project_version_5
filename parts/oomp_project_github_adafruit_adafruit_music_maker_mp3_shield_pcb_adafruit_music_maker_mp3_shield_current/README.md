@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **55 of 73 eligible references (75.3%)**. Those matches cover 19 distinct catalogue entries. The matcher excluded 83 other references. The PCB contains 92 footprints. Assembly placement coverage is unavailable.
+OOMP matched **56 of 73 eligible references (76.7%)**. Those matches cover 20 distinct catalogue entries. The matcher excluded 83 other references. The PCB contains 92 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -42,6 +42,7 @@ OOMP matched **55 of 73 eligible references (75.3%)**. Those matches cover 19 di
 | R5 | 1 | [`electronic_resistor_0805_10_ohm`](https://oom.lt/electronic_resistor_0805_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R6, R7 | 2 | [`electronic_resistor_0805_100_ohm`](https://oom.lt/electronic_resistor_0805_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R9, R10, R19, R20, R21 | 5 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U5 | 1 | [`electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653`](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -57,11 +58,10 @@ OOMP matched **55 of 73 eligible references (75.3%)**. Those matches cover 19 di
 | LEFTSPK0 | 3.5mm Term | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 | MP3GPIO0 | HEADER-2X7_ROUND_70MIL | 2X07_ROUND_70MIL | No supported OOMP component family could be inferred. |
 | RIGHTSPK0 | 3.5mm Term | TERMBLOCK_1X2-3.5MM | Component family was inferred, but package size was not. |
-| SW2 | SPST_TACT-EVQQ2 | EVQ-Q2 | No supported OOMP component family could be inferred. |
+| SW2 | SPST_TACT-EVQQ2 | EVQ-Q2 | net conflict |
 | U1 | VS1053B | LQFP48 | No supported OOMP component family could be inferred. |
 | U2 | AP7312-1833W6-7 | SOT23-6 | No supported OOMP component family could be inferred. |
 | U4 | TS2012 | WQFN20 | No supported OOMP component family could be inferred. |
-| U5 | 74HC4050D | SOIC16 | No supported OOMP component family could be inferred. |
 | U$41 | ARDUINO_R3_ICSP | ARDUINOR3_ICSP | No supported OOMP component family could be inferred. |
 | X1 | 19621 | 4UCONN_19269 | No supported OOMP component family could be inferred. |
 | Y1 | ABM8G-12.288MHZ-4Y-T3 | CRYSTAL_3.2X2.5 | Component family was inferred, but package size was not. |
@@ -80,7 +80,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=307847) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_music_maker_mp3_shield_pcb_adafruit_music_maker_mp3_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0011](../board_pattern_audio/example/example_0011/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0011](../board_pattern_audio/example/example_0011/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Music Maker MP3 Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -257,7 +257,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B50 · 74hc4050 · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=307847&block=B50)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0008](../functional_block_level_translation_integrated_74hc4050/example/example_0008/README.md) | U5 74HC4050D (unmatched) |
+| [B50 · 74hc4050 · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=307847&block=B50)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0008](../functional_block_level_translation_integrated_74hc4050/example/example_0008/README.md) | [U5 74HC4050D](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) |
 
 <a name="circuit-20"></a>
 ### Removable · CN1 · 2908-05WB-M6
@@ -301,7 +301,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B60 · Reset · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=307847&block=B60)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0018](../functional_block_programming_reset/example/example_0018/README.md) | SW2 SPST_TACT-EVQQ2 (unmatched) |
+| [B60 · Reset · SW2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=307847&block=B60)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0018](../functional_block_programming_reset/example/example_0018/README.md) | [SW2 SPST_TACT-EVQQ2](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) (candidate) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

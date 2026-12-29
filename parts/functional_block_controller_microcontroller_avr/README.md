@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Avr
+# AVR
 
 [functional_block](../functional_block/README.md) / [controller](../functional_block_controller/README.md) / [microcontroller](../functional_block_controller_microcontroller/README.md) / [avr](../functional_block_controller_microcontroller_avr/README.md)
 

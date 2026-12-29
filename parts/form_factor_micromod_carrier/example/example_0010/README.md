@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # MicroMod carrier · Micro Mod ATP Carrier Board
 
-[Atlas](../../../../navigation/atlas/README.md) / [Form factor](../../../form_factor/README.md) / [MicroMod](../../../form_factor_micromod/README.md) / [MicroMod carrier](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Form factor](../../../form_factor/README.md) / [MicroMod](../../../form_factor_micromod/README.md) / [MicroMod carrier](../../README.md)
 
 form_factor_micromod_carrier · example_0010 · b48389
 
 The carrier accepts a MicroMod card and routes its signals to peripherals.
 
-[Board overview](../../../oomp_project_github_sparkfun_micro_mod_atp_carrier_board_micro_mod_atp_carrier_board_current/README.md) · [Board pattern](../../../board_pattern_carrier_micromod/example/example_0009/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_mod_atp_carrier_board_micro_mod_atp_carrier_board_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_micro_mod_atp_carrier_board_micro_mod_atp_carrier_board_current/README.md) · [Board pattern](../../../board_pattern_adapter_carrier/example/example_0013/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_micro_mod_atp_carrier_board_micro_mod_atp_carrier_board_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 86.36 × 55.88 mm. The outline follows the saved PCB geometry.
 

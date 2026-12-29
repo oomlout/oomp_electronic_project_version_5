@@ -1,5 +1,5 @@
 {
-  "count": 33,
+  "count": 19,
   "components": [
     {
       "reference": "BOOT0",
@@ -29,35 +29,6 @@
         "candidates": []
       },
       "generated_directory": "components/BOOT0"
-    },
-    {
-      "reference": "ESD0",
-      "fields": {
-        "reference": "ESD0",
-        "value": "USBLC6-2SC6",
-        "footprint": "SOT23_6L_ST",
-        "library_id": "working-eagle-import:ESDDIODEARRAY_USBLC6-2SC6",
-        "mpn": "USBLC6-2SC6",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "USBLC6-2SC6",
-          "mpn": "USBLC6-2SC6"
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/ESD0"
     },
     {
       "reference": "J1",
@@ -347,6 +318,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+            "score": 0.1636,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
             "score": 0.1622,
             "reasons": [
@@ -368,15 +346,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_inductor_0603_30_ohm",
-            "score": 0.1083,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_inductor_0603_470_ohm",
-            "score": 0.1068,
+            "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+            "score": 0.1565,
             "reasons": [
               "same component family"
             ]
@@ -711,35 +682,6 @@
       "generated_directory": "components/MH4"
     },
     {
-      "reference": "POWER0",
-      "fields": {
-        "reference": "POWER0",
-        "value": "SSSS811101",
-        "footprint": "SPDT_SMT_SSSS811101",
-        "library_id": "working-eagle-import:SWITCH_SPDT",
-        "mpn": "SSSS811101",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "SSSS811101",
-          "mpn": "SSSS811101"
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/POWER0"
-    },
-    {
       "reference": "RESET0",
       "fields": {
         "reference": "RESET0",
@@ -798,267 +740,6 @@
       "generated_directory": "components/SD0"
     },
     {
-      "reference": "TOUCH1",
-      "fields": {
-        "reference": "TOUCH1",
-        "value": "TOUCH",
-        "footprint": "CAPTOUCH_6X9MM_GOLD",
-        "library_id": "working-eagle-import:CAPTOUCH_MONOPAD_6X9_GOLD",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TOUCH",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TOUCH1"
-    },
-    {
-      "reference": "TOUCH2",
-      "fields": {
-        "reference": "TOUCH2",
-        "value": "TOUCH",
-        "footprint": "CAPTOUCH_6X9MM_GOLD",
-        "library_id": "working-eagle-import:CAPTOUCH_MONOPAD_6X9_GOLD",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TOUCH",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TOUCH2"
-    },
-    {
-      "reference": "TOUCH3",
-      "fields": {
-        "reference": "TOUCH3",
-        "value": "TOUCH",
-        "footprint": "CAPTOUCH_6X9MM_GOLD",
-        "library_id": "working-eagle-import:CAPTOUCH_MONOPAD_6X9_GOLD",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TOUCH",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TOUCH3"
-    },
-    {
-      "reference": "TOUCH4",
-      "fields": {
-        "reference": "TOUCH4",
-        "value": "TOUCH",
-        "footprint": "CAPTOUCH_6X9MM_GOLD",
-        "library_id": "working-eagle-import:CAPTOUCH_MONOPAD_6X9_GOLD",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TOUCH",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TOUCH4"
-    },
-    {
-      "reference": "TOUCH5",
-      "fields": {
-        "reference": "TOUCH5",
-        "value": "TOUCH",
-        "footprint": "CAPTOUCH_6X9MM_GOLD",
-        "library_id": "working-eagle-import:CAPTOUCH_MONOPAD_6X9_GOLD",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TOUCH",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TOUCH5"
-    },
-    {
-      "reference": "TOUCH6",
-      "fields": {
-        "reference": "TOUCH6",
-        "value": "TOUCH",
-        "footprint": "CAPTOUCH_6X9MM_GOLD",
-        "library_id": "working-eagle-import:CAPTOUCH_MONOPAD_6X9_GOLD",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TOUCH",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TOUCH6"
-    },
-    {
-      "reference": "TOUCH7",
-      "fields": {
-        "reference": "TOUCH7",
-        "value": "TOUCH",
-        "footprint": "CAPTOUCH_6X9MM_GOLD",
-        "library_id": "working-eagle-import:CAPTOUCH_MONOPAD_6X9_GOLD",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TOUCH",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TOUCH7"
-    },
-    {
-      "reference": "TOUCH8",
-      "fields": {
-        "reference": "TOUCH8",
-        "value": "TOUCH",
-        "footprint": "CAPTOUCH_6X9MM_GOLD",
-        "library_id": "working-eagle-import:CAPTOUCH_MONOPAD_6X9_GOLD",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TOUCH",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TOUCH8"
-    },
-    {
-      "reference": "TOUCH9",
-      "fields": {
-        "reference": "TOUCH9",
-        "value": "TOUCH",
-        "footprint": "CAPTOUCH_6X9MM_GOLD",
-        "library_id": "working-eagle-import:CAPTOUCH_MONOPAD_6X9_GOLD",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TOUCH",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TOUCH9"
-    },
-    {
       "reference": "U1",
       "fields": {
         "reference": "U1",
@@ -1086,129 +767,6 @@
         "candidates": []
       },
       "generated_directory": "components/U1"
-    },
-    {
-      "reference": "U2",
-      "fields": {
-        "reference": "U2",
-        "value": "TLV62569",
-        "footprint": "SOT23-5",
-        "library_id": "working-eagle-import:VREG_BUCK_5PIN_AP3429/A",
-        "mpn": "TLV62569DBVR",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TLV62569",
-          "mpn": "TLV62569DBVR"
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U2"
-    },
-    {
-      "reference": "U3",
-      "fields": {
-        "reference": "U3",
-        "value": "MPR121",
-        "footprint": "QFN20_3MM_NOTHERMAL",
-        "library_id": "working-eagle-import:MPR121Q",
-        "mpn": "MPR121QR2",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "MPR121",
-          "mpn": "MPR121QR2"
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U3"
-    },
-    {
-      "reference": "USB0",
-      "fields": {
-        "reference": "USB0",
-        "value": "USB-C",
-        "footprint": "USB_C_CUSB31-CFM2AX-01-X",
-        "library_id": "working-eagle-import:USB_C",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
-        "inferred": {
-          "kind": "connector",
-          "package_size": null,
-          "value": "USB-C",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
-            "score": 0.4019,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-            "score": 0.3637,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-            "score": 0.3582,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
-            "score": 0.3273,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_sma_edge_mount",
-            "score": 0.3025,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/USB0"
     }
   ]
 }

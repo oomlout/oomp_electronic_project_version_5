@@ -1,3 +1,127 @@
+connector_overrides:
+  CB1:
+    include: true
+    pins:
+      '1':
+        description: Host GPIO0, net IO0 to JP4.1
+        name: IO0
+      '10':
+        description: Host GPIO7, net D2N to JP4.10
+        name: D2N
+      '11':
+        description: Host GPIO8, net D1P to JP4.11
+        name: D1P
+      '12':
+        description: Host GPIO9, net D1N to JP4.12
+        name: D1N
+      '13':
+        description: Ground return
+        name: GND
+      '14':
+        description: Host GPIO10, net D0P to JP4.14
+        name: D0P
+      '15':
+        description: Host GPIO11, net D0N to JP4.15
+        name: D0N
+      '16':
+        description: Host GPIO12, net CKP to JP4.16
+        name: CKP
+      '17':
+        description: Host GPIO13, net CKN to JP4.17
+        name: CKN
+      '18':
+        description: Ground return
+        name: GND
+      '19':
+        description: No external pad on this net
+        name: GPIO14
+      '2':
+        description: Host GPIO1, net IO1 to JP4.2
+        name: IO1
+      '20':
+        description: No external pad on this net
+        name: GPIO15
+      '21':
+        description: No external pad on this net
+        name: GPIO16
+      '22':
+        description: No external pad on this net
+        name: GPIO17
+      '23':
+        description: Ground return
+        name: GND
+      '24':
+        description: Host GPIO18, net SCK to JP3.17
+        name: SCK
+      '25':
+        description: Host GPIO19, net MOSI to JP3.16
+        name: MOSI
+      '26':
+        description: Host GPIO20, net IO20 to JP3.15
+        name: IO20
+      '27':
+        description: Host GPIO21, net IO21 to JP3.14
+        name: IO21
+      '28':
+        description: Ground return
+        name: GND
+      '29':
+        description: Host GPIO22, net IO22 to JP3.12
+        name: IO22
+      '3':
+        description: Ground return
+        name: GND
+      '30':
+        description: Host /RUN, net !RESET to JP3.11
+        name: '!RESET'
+      '31':
+        description: Host GPIO26/AD0, net AD0
+        name: AD0
+      '32':
+        description: Host GPIO27/AD1, net AD1
+        name: AD1
+      '33':
+        description: Ground return
+        name: GND
+      '34':
+        description: Host GPIO28/AD2, net AD2
+        name: AD2
+      '35':
+        description: Host ADC_VREF, net VREF to JP3.6
+        name: VREF
+      '36':
+        description: 3.3 V supply
+        name: 3.3V
+      '37':
+        description: Host 3.3V_EN, net !EN to JP3.4
+        name: '!EN'
+      '38':
+        description: Ground return
+        name: GND
+      '39':
+        description: VSYS to C19.1
+        name: VSYS
+      '4':
+        description: Host GPIO2, net IO2 to JP4.4
+        name: IO2
+      '40':
+        description: VBUS to JP3.1
+        name: VBUS
+      '5':
+        description: Host GPIO3, net IO3 to JP4.5
+        name: IO3
+      '6':
+        description: Host GPIO4, net SDA to CONN1.3
+        name: SDA
+      '7':
+        description: Host GPIO5, net SCL to CONN1.4
+        name: SCL
+      '8':
+        description: Ground return
+        name: GND
+      '9':
+        description: Host GPIO6, net D2P to JP4.9
+        name: D2P
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_adafruit_adafruit_pi_cowbell_dvi_output_adafruit_pi_cowbell_dvi_output_for_pico_current
 id: oomp_project_github_adafruit_adafruit_pi_cowbell_dvi_output_adafruit_pi_cowbell_dvi_output_for_pico_current
@@ -43,7 +167,8 @@ project_products:
   provider: adafruit
   title: Adafruit PiCowbell DVI Output for Pico - Works with HDMI Display
 project_review_notes:
-- CB1 uses the PICOWBELL_THM footprint. The Eagle board and schematic agree on 40 mapped lands.
+- CB1 uses the PICOWBELL_THM footprint. The Eagle board and schematic agree on 40
+  mapped lands.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -63,128 +188,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_pi_cowbell_dvi_output
 taxonomy_6: adafruit_pi_cowbell_dvi_output_for_pico
 taxonomy_7: current
-connector_overrides:
-  CB1:
-    include: true
-    pins:
-      '1':
-        name: IO0
-        description: Host GPIO0, net IO0 to JP4.1
-      '2':
-        name: IO1
-        description: Host GPIO1, net IO1 to JP4.2
-      '3':
-        name: GND
-        description: Ground return
-      '4':
-        name: IO2
-        description: Host GPIO2, net IO2 to JP4.4
-      '5':
-        name: IO3
-        description: Host GPIO3, net IO3 to JP4.5
-      '6':
-        name: SDA
-        description: Host GPIO4, net SDA to CONN1.3
-      '7':
-        name: SCL
-        description: Host GPIO5, net SCL to CONN1.4
-      '8':
-        name: GND
-        description: Ground return
-      '9':
-        name: D2P
-        description: Host GPIO6, net D2P to JP4.9
-      '10':
-        name: D2N
-        description: Host GPIO7, net D2N to JP4.10
-      '11':
-        name: D1P
-        description: Host GPIO8, net D1P to JP4.11
-      '12':
-        name: D1N
-        description: Host GPIO9, net D1N to JP4.12
-      '13':
-        name: GND
-        description: Ground return
-      '14':
-        name: D0P
-        description: Host GPIO10, net D0P to JP4.14
-      '15':
-        name: D0N
-        description: Host GPIO11, net D0N to JP4.15
-      '16':
-        name: CKP
-        description: Host GPIO12, net CKP to JP4.16
-      '17':
-        name: CKN
-        description: Host GPIO13, net CKN to JP4.17
-      '18':
-        name: GND
-        description: Ground return
-      '19':
-        name: GPIO14
-        description: No external pad on this net
-      '20':
-        name: GPIO15
-        description: No external pad on this net
-      '21':
-        name: GPIO16
-        description: No external pad on this net
-      '22':
-        name: GPIO17
-        description: No external pad on this net
-      '23':
-        name: GND
-        description: Ground return
-      '24':
-        name: SCK
-        description: Host GPIO18, net SCK to JP3.17
-      '25':
-        name: MOSI
-        description: Host GPIO19, net MOSI to JP3.16
-      '26':
-        name: IO20
-        description: Host GPIO20, net IO20 to JP3.15
-      '27':
-        name: IO21
-        description: Host GPIO21, net IO21 to JP3.14
-      '28':
-        name: GND
-        description: Ground return
-      '29':
-        name: IO22
-        description: Host GPIO22, net IO22 to JP3.12
-      '30':
-        name: '!RESET'
-        description: Host /RUN, net !RESET to JP3.11
-      '31':
-        name: AD0
-        description: Host GPIO26/AD0, net AD0
-      '32':
-        name: AD1
-        description: Host GPIO27/AD1, net AD1
-      '33':
-        name: GND
-        description: Ground return
-      '34':
-        name: AD2
-        description: Host GPIO28/AD2, net AD2
-      '35':
-        name: VREF
-        description: Host ADC_VREF, net VREF to JP3.6
-      '36':
-        name: 3.3V
-        description: 3.3 V supply
-      '37':
-        name: '!EN'
-        description: Host 3.3V_EN, net !EN to JP3.4
-      '38':
-        name: GND
-        description: Ground return
-      '39':
-        name: VSYS
-        description: VSYS to C19.1
-      '40':
-        name: VBUS
-        description: VBUS to JP3.1
-

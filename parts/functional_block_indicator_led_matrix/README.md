@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Led matrix
+# LED matrix
 
 [functional_block](../functional_block/README.md) / [indicator](../functional_block_indicator/README.md) / [led_matrix](../functional_block_indicator_led_matrix/README.md)
 

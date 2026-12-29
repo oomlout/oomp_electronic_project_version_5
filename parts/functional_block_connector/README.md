@@ -36,7 +36,7 @@
 - [Flex](../functional_block_connector_flex/README.md)
 - [Floppy](../functional_block_connector_floppy/README.md)
 - [Fpc](../functional_block_connector_fpc/README.md)
-- [Hdmi](../functional_block_connector_hdmi/README.md)
+- [HDMI](../functional_block_connector_hdmi/README.md)
 - [Header](../functional_block_connector_header/README.md)
 - [Host](../functional_block_connector_host/README.md)
 - [I²C](../functional_block_connector_i2c/README.md)

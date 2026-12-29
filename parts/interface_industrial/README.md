@@ -1,7 +1,7 @@
 <!-- atlas-category:start -->
 # Field buses
 
-[Atlas](../../navigation/atlas/README.md) / [Interface](../interface/README.md) / [Field buses](README.md)
+[Navigation](../../navigation/README.md) / [Interface](../interface/README.md) / [Field buses](README.md)
 
 Compare differential communications links between devices.
 

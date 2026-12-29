@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "3b486312f2f7c00b58aba64d07f94f1f133d7704afb119feea3cae8038021084",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "5fa331063b474097034aaec45a800401043b0ee7553edbb1d6d5e70d4489d5ff",
   "pcb_sha256": "503f323422298ce6d6347f6a2e9f72be5479bcf12d921b685260fe02700d4601",
   "references": {
     "#U$1": {
@@ -411,8 +411,22 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_diodes_incorporated_dmg3415u_7",
+          "score": 0.1442,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
           "score": 0.1042,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7",
+          "score": 0.1036,
           "reasons": [
             "same component family"
           ]
@@ -425,22 +439,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_to_220ab_mosfet_n_channel_enhancement_mode_150_volt_43_amp_infineon_technologies_irf3415pbf",
-          "score": 0.097,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_to_247ac_mosfet_n_channel_enhancement_mode_150_volt_43_amp_infineon_technologies_irfp3415pbf",
-          "score": 0.0967,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_30_volt_alpha_omega_semicon_ao3400a",
-          "score": 0.0921,
+          "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_diodes_incorporated_dmg2305ux_7",
+          "score": 0.0973,
           "reasons": [
             "same component family"
           ]
@@ -448,10 +448,10 @@
       ]
     },
     "R1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_0_2_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_1206_0_2_ohm",
       "inferred": {
         "kind": "resistor",
@@ -460,57 +460,15 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_1206_0_1_ohm",
-          "score": 0.7877,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_2512_0_2_ohm",
-          "score": 0.7469,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1210_0_1_ohm",
-          "score": 0.5362,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_1_ohm_5_percent",
-          "score": 0.3903,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_1000_ohm_5_percent",
-          "score": 0.3883,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_0_2_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_1206_0_2_ohm",
       "inferred": {
         "kind": "resistor",
@@ -519,51 +477,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_1206_0_1_ohm",
-          "score": 0.7877,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_2512_0_2_ohm",
-          "score": 0.7469,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1210_0_1_ohm",
-          "score": 0.5362,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_1_ohm_5_percent",
-          "score": 0.3903,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_1000_ohm_5_percent",
-          "score": 0.3883,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "SJ1": {
       "status": "not_applicable",
@@ -600,21 +516,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_driver_dual_h_bridge_motor_htssop_16_texas_instruments_drv8833pwpr",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_driver_dual_h_bridge_motor_htssop_16_texas_instruments_drv8833pwpr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "DRV8833PWPR",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U$13": {
       "status": "matched",

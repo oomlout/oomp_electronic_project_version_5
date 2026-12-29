@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "aa198d059931ce8a93d182aec7ee9aeee6174b697c822901f3c1a43c2af46ee4",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "45e2ab9a2e7f6291854686e0cfb50f22ab5bf0ecfb46c63b64fc26056eb878d6",
   "pcb_sha256": "0b2eb024a28470b9dbad637627620dc23eb6a49f4e45d44b71af26730cc77501",
   "references": {
     "#FRAME1": {
@@ -344,21 +344,22 @@
       "candidates": []
     },
     "X1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "LM66200",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     }
   }
 }

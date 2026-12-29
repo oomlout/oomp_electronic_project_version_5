@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **20 of 22 eligible references (90.9%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 36 other references. The PCB contains 30 footprints. The last render placed 13 component models. Check model coverage for D2, Q2, U1, U$21, Q3. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **21 of 22 eligible references (95.5%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 36 other references. The PCB contains 30 footprints. The last render placed 13 component models. Check model coverage for D2, Q2, U1, U$21, Q3. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -54,13 +54,13 @@ OOMP matched **20 of 22 eligible references (90.9%)**. Those matches cover 12 di
 | R2 | 1 | [`electronic_resistor_array_4_x_0603_convex_4700_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_4700_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | placed |
 | R3 | 1 | [`electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | placed |
 | R4 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_microchip_mic5225_1_8ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_microchip_mic5225_1_8ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U$38, U$39, U$41, U$42 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| U1 | MIC5225-1.8V | SOT23-5 | No supported OOMP component family could be inferred. |
 | U$21 | MPU-9250_ICM20948 | QFN24_3MM_NOEP | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -81,7 +81,7 @@ The last fabrication report lists **229 DRC violations** (77 errors and 152 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bc601f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_icm20948_pcb_adafruit_icm20948_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0253](../board_pattern_sensor_breakout_i2c/example/example_0253/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [motion](../../navigation/board_pattern/sensor/motion/README.md) / [imu](../../navigation/board_pattern/sensor/motion/imu/README.md) / [nine_axis](../../navigation/board_pattern/sensor/motion/imu/nine_axis/README.md) / [example_0016](../board_pattern_sensor_motion_imu_nine_axis/example/example_0016/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit ICM20948 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -139,7 +139,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bc601f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522518](../../navigation/functional_block/power_supply/linear_regulator/mic522518/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_mic522518/example/example_0001/README.md)<br>↳ Input bypass · C5 10uF · VIN to GND<br>↳ Output bypass · C6 10uF · 1.8V to GND<br>↳ Output bypass · C7 0.1uF · 1.8V to GND (inferred, 3.26 mm) | U1 MIC5225-1.8V (unmatched) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B6 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bc601f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522518](../../navigation/functional_block/power_supply/linear_regulator/mic522518/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_mic522518/example/example_0001/README.md)<br>↳ Input bypass · C5 10uF · VIN to GND<br>↳ Output bypass · C6 10uF · 1.8V to GND<br>↳ Output bypass · C7 0.1uF · 1.8V to GND (inferred, 3.26 mm) | [U1 MIC5225-1.8V](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_microchip_mic5225_1_8ym5_tr) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 | [B14 · Local bypass for U1 (inferred) · C7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bc601f&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0678](../functional_block_power_supply_bypass/example/example_0678/README.md) | [C7 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-6"></a>

@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# USB uart
+# USB to UART
 
 [functional_block](../functional_block/README.md) / [communication](../functional_block_communication/README.md) / [usb_uart](../functional_block_communication_usb_uart/README.md)
 

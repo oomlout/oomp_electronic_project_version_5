@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **45 of 66 eligible references (68.2%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 65 other references. The PCB contains 81 footprints. The last render placed 40 component models. Check model coverage for D1, U1, X5, RESET0, X4, TR1, PC2, FB2, TXLED0, X3, ON0, U3, PC1, JP1, ICSP0, X1, T2, X2, L1, L0, IC3, SW1, LED1, U$1, JP2, RXLED0.
+OOMP matched **49 of 66 eligible references (74.2%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 65 other references. The PCB contains 81 footprints. The last render placed 40 component models. Check model coverage for D1, U1, X5, RESET0, X4, TR1, PC2, FB2, TXLED0, X3, ON0, U3, PC1, JP1, ICSP0, X1, T2, X2, L1, L0, IC3, SW1, LED1, U$1, JP2, RXLED0.
 
 ### Matched parts
 
@@ -58,8 +58,12 @@ OOMP matched **45 of 66 eligible references (68.2%)**. Those matches cover 17 di
 | R3, R5, R7 | 3 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R11 | 1 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| RESET0 | 1 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, probable geometry. Representative family only. | unmatched |
 | RXLED0, TXLED0 | 2 | [`electronic_led_0805_yellow`](https://oom.lt/electronic_led_0805_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| SW1 | 1 | [`electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101`](https://oom.lt/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U3 | 1 | [`electronic_ic_memory_serial_nor_flash_64_megabit_soic_8_208_mil_gigadevice_gd25q64csigr`](https://oom.lt/electronic_ic_memory_serial_nor_flash_64_megabit_soic_8_208_mil_gigadevice_gd25q64csigr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| X3 | 1 | [`electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329`](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) | 4UCONN-20329 contact map consistent, probable geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
@@ -74,16 +78,12 @@ OOMP matched **45 of 66 eligible references (68.2%)**. Those matches cover 17 di
 | LED1 | WS2812B3535 | LED3535 | Component family was inferred, but package size was not. |
 | PC1 | 47uF/25V | PANASONIC_D | No supported OOMP component family could be inferred. |
 | PC2 | 47uF+/6.3V+ | PANASONIC_D | No supported OOMP component family could be inferred. |
-| RESET0 | EVQQ 6mm | EVQ-Q2_SMALLER | PCB pad count or mounting type conflicts with the inferred part. |
-| SW1 | SWITCH_SPDT | SPDT_SMT_SSSS811101 | No supported OOMP component family could be inferred. |
 | T2 | DMP3098L-7 | SOT-23 | No supported OOMP component family could be inferred. |
 | TR1 | DMP3098L-7 | SOT-23 | No supported OOMP component family could be inferred. |
 | U1 | NCP1117ST50T3G | SOT223-R | No supported OOMP component family could be inferred. |
-| U3 | GD25Q64 | SOIC8_208MIL | No supported OOMP component family could be inferred. |
 | U$1 | SAMD51PXXA | SQFP-S-14X14-128 | No supported OOMP component family could be inferred. |
 | X1 | microsd | MICROSD | No supported OOMP component family could be inferred. |
 | X2 | 2x5 0.05" SWD | 2X05_1.27MM_BOX_POSTS | No supported OOMP component family could be inferred. |
-| X3 | 20329 | 4UCONN_20329_V2 | No supported OOMP component family could be inferred. |
 | X4 | 32.768 | XTAL3215 | No supported OOMP component family could be inferred. |
 | X5 | 2.1mm | DCJACK_2MM_PTH | No supported OOMP component family could be inferred. |
 
@@ -105,7 +105,7 @@ The last fabrication report lists **745 DRC violations** (368 errors and 377 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f63960) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_grand_central_pcb_adafruit_grand_central_m4_express_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [example_0019](../board_pattern_mcu_breakout/example/example_0019/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [samd](../../navigation/board_pattern/mcu/samd/README.md) / [example_0028](../board_pattern_mcu_samd/example/example_0028/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Grand Central M4 Express modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -122,7 +122,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Input · T2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f63960&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input](../../navigation/functional_block/power_supply/input/README.md) / [example_0002](../functional_block_power_supply_input/example/example_0002/README.md) | T2 DMP3098L-7 (unmatched) · D1 MBR120 (unmatched) · [R7 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · SW1 SWITCH_SPDT (unmatched) · PC1 47uF/25V (unmatched) |
+| [B1 · Input · T2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f63960&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input](../../navigation/functional_block/power_supply/input/README.md) / [example_0002](../functional_block_power_supply_input/example/example_0002/README.md) | T2 DMP3098L-7 (unmatched) · D1 MBR120 (unmatched) · [R7 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [SW1 SWITCH_SPDT](https://oom.lt/electronic_switch_slide_surface_mount_spdt_alps_alpine_ssss811101) · PC1 47uF/25V (unmatched) |
 | [B2 · Input · TR1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f63960&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input](../../navigation/functional_block/power_supply/input/README.md) / [example_0003](../functional_block_power_supply_input/example/example_0003/README.md) | TR1 DMP3098L-7 (unmatched) · [F2 500mA](https://oom.lt/electronic_fuse_1206_resettable) · IC3 74LVC1G125D (unmatched) · [R1 100K](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin) · [R11 330R](https://oom.lt/electronic_resistor_0603_330_ohm) |
 
 <a name="circuit-2"></a>
@@ -130,7 +130,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Reset · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f63960&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0094](../functional_block_programming_reset/example/example_0094/README.md) | RESET0 EVQQ 6mm (unmatched) · [R3 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C17 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B3 · Reset · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f63960&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0094](../functional_block_programming_reset/example/example_0094/README.md) | [RESET0 EVQQ 6mm](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) · [R3 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [C17 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-3"></a>
 ### Indicator network · ON0 · GREEN
@@ -263,7 +263,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B28 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f63960&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0164](../functional_block_connector_usb/example/example_0164/README.md) | X3 20329 (unmatched) |
+| [B28 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f63960&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0164](../functional_block_connector_usb/example/example_0164/README.md) | [X3 20329](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) |
 
 <a name="circuit-20"></a>
 ### Addressable LED · LED1 · WS2812B3535
@@ -279,7 +279,7 @@ The LED receives colour and brightness data through its control input.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B30 · Flash · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f63960&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [flash](../../navigation/functional_block/memory/flash/README.md) / [example_0034](../functional_block_memory_flash/example/example_0034/README.md) | U3 GD25Q64 (unmatched) |
+| [B30 · Flash · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f63960&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [flash](../../navigation/functional_block/memory/flash/README.md) / [example_0034](../functional_block_memory_flash/example/example_0034/README.md) | [U3 GD25Q64](https://oom.lt/electronic_ic_memory_serial_nor_flash_64_megabit_soic_8_208_mil_gigadevice_gd25q64csigr) |
 
 <a name="circuit-22"></a>
 ### Removable · X1 · microsd

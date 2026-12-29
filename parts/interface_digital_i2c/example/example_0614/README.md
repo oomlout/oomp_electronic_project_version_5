@@ -1,13 +1,13 @@
 <!-- atlas-category:start -->
 # I²C · Spark Fun HTU21 D Breakout
 
-[Atlas](../../../../navigation/atlas/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
+[Navigation](../../../../navigation/README.md) / [Interface](../../../interface/README.md) / [Digital buses](../../../interface_digital/README.md) / [I²C](../../README.md)
 
 interface_digital_i2c · example_0614 · 973ab4
 
 SDA carries data and SCL supplies the clock. Check the pull-ups, voltage domains and address selection.
 
-[Board overview](../../../oomp_project_github_sparkfun_htu21_d_breakout_spark_fun_htu21_d_breakout_current/README.md) · [Board pattern](../../../board_pattern_sensor_breakout_i2c/example/example_0195/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_htu21_d_breakout_spark_fun_htu21_d_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
+[Board overview](../../../oomp_project_github_sparkfun_htu21_d_breakout_spark_fun_htu21_d_breakout_current/README.md) · [Board pattern](../../../board_pattern_sensor_environmental_humidity/example/example_0013/README.md) · [Source pins and placement](../../../oomp_project_github_sparkfun_htu21_d_breakout_spark_fun_htu21_d_breakout_current/oomp_normalized/analysis/functional_blocks.yaml) · [Compare examples](../README.md)
 
 Board bounds 15.24 × 15.24 mm. Red marks show the listed references in front view. The outline follows the saved PCB geometry.
 

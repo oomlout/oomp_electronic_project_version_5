@@ -1,5 +1,5 @@
 <!-- block-examples:start -->
-# Addressable led examples
+# Addressable LED examples
 
 [Parent function](../README.md) · 206 distinct designs · 323 occurrences
 

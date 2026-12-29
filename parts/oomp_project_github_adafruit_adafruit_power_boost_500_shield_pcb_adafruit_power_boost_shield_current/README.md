@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **21 of 32 eligible references (65.6%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 38 other references. The PCB contains 44 footprints. Assembly placement coverage is unavailable.
+OOMP matched **25 of 32 eligible references (78.1%)**. Those matches cover 19 distinct catalogue entries. The matcher excluded 38 other references. The PCB contains 44 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -38,6 +38,10 @@ OOMP matched **21 of 32 eligible references (65.6%)**. Those matches cover 15 di
 | R9, R14 | 2 | [`electronic_resistor_0805_1870000_ohm`](https://oom.lt/electronic_resistor_0805_1870000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R10 | 1 | [`electronic_resistor_0805_200000_ohm`](https://oom.lt/electronic_resistor_0805_200000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R11, R23 | 2 | [`electronic_resistor_0805_340000_ohm`](https://oom.lt/electronic_resistor_0805_340000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | awaiting render |
+| T1 | 1 | [`electronic_transistor_sot_23_bipolar_pnp_bias_resistor_50_volt_100_milliamp_onsemi_mmun2133lt1g`](https://oom.lt/electronic_transistor_sot_23_bipolar_pnp_bias_resistor_50_volt_100_milliamp_onsemi_mmun2133lt1g) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
+| U3 | 1 | [`electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot`](https://oom.lt/electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
+| X1 | 1 | [`electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329`](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) | 4UCONN-20329 contact map consistent, probable geometry. Representative family only. | awaiting render |
 
 ### Unmatched parts
 
@@ -48,12 +52,8 @@ OOMP matched **21 of 32 eligible references (65.6%)**. Those matches cover 15 di
 | D1 | MBR120 | SOD-123 | Component family was inferred, but package size was not. |
 | L1 | VLC5045-6.8uH | INDUCTOR_5X5MM_TDK_VLC5045 | No supported OOMP component family could be inferred. |
 | S1 | OS102011MA1Q | OS102011MA1Q | No supported OOMP component family could be inferred. |
-| SW1 | SPST_TACT-KMR2 | KMR2 | No supported OOMP component family could be inferred. |
-| T1 | MMUN2133LT1G | SC59-BEC | No supported OOMP component family could be inferred. |
 | U2 | ARDUINOR3-NOSILK | ARDUINOR3-NOSILK | No supported OOMP component family could be inferred. |
-| U3 | MCP73831T-2ACI/OT | SOT23-5 | No supported OOMP component family could be inferred. |
 | U4 | TPS61030RSAR | PVQFN-16 | No supported OOMP component family could be inferred. |
-| X1 | MicroUSB | 4UCONN_20329 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -69,7 +69,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a69ce1) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_power_boost_500_shield_pcb_adafruit_power_boost_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_shield](../../navigation/board_pattern/power_shield/README.md) / [boost](../../navigation/board_pattern/power_shield/boost/README.md) / [example_0001](../board_pattern_power_shield_boost/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [boost](../../navigation/board_pattern/power/converter/boost/README.md) / [example_0012](../board_pattern_power_converter_boost/example/example_0012/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Power Boost Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -86,7 +86,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Charger · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a69ce1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0022](../functional_block_battery_charger_mcp73831/example/example_0022/README.md)<br>↳ Local bypass · C4 10µF · VBUS to GND (inferred, 1.98 mm) | U3 MCP73831T-2ACI/OT (unmatched) · [R4 2K](https://oom.lt/electronic_resistor_0805_2000_ohm) |
+| [B1 · Charger · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a69ce1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0022](../functional_block_battery_charger_mcp73831/example/example_0022/README.md)<br>↳ Local bypass · C4 10µF · VBUS to GND (inferred, 1.98 mm) | [U3 MCP73831T-2ACI/OT](https://oom.lt/electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot) · [R4 2K](https://oom.lt/electronic_resistor_0805_2000_ohm) |
 | [B26 · Local bypass for U3 (inferred) · C4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a69ce1&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0579](../functional_block_power_supply_bypass/example/example_0579/README.md) | [C4 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-2"></a>
@@ -128,7 +128,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Transistor · T1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a69ce1&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0054](../functional_block_analog_transistor/example/example_0054/README.md) | T1 MMUN2133LT1G (unmatched) |
+| [B10 · Transistor · T1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a69ce1&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0054](../functional_block_analog_transistor/example/example_0054/README.md) | [T1 MMUN2133LT1G](https://oom.lt/electronic_transistor_sot_23_bipolar_pnp_bias_resistor_50_volt_100_milliamp_onsemi_mmun2133lt1g) |
 
 <a name="circuit-7"></a>
 ### Address · 2 × SOLDERJUMPER
@@ -176,7 +176,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B20 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a69ce1&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0117](../functional_block_connector_usb/example/example_0117/README.md) | X1 MicroUSB (unmatched) |
+| [B20 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a69ce1&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0117](../functional_block_connector_usb/example/example_0117/README.md) | [X1 MicroUSB](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) |
 
 <a name="circuit-13"></a>
 ### Switch · OS102011MA1Q · SPST_TACT-KMR2
@@ -184,7 +184,7 @@ The connector carries power.
 | Circuit and taxonomy | Components |
 |---|---|
 | [B21 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a69ce1&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0304](../functional_block_input_switch/example/example_0304/README.md) | S1 OS102011MA1Q (unmatched) |
-| [B22 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a69ce1&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0274](../functional_block_input_switch/example/example_0274/README.md) | SW1 SPST_TACT-KMR2 (unmatched) |
+| [B22 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a69ce1&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0274](../functional_block_input_switch/example/example_0274/README.md) | [SW1 SPST_TACT-KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-14"></a>
 ### VBAT rail bypass · 0.1uF · 10uF
