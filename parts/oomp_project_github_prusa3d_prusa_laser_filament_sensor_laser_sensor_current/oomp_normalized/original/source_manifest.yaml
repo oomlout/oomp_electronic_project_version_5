@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/prusa3d/PRUSA_Laser_filament_sensor.git
+upstream_commit: b1083ae588b8c3baaa18a6c739257f3e0e32fd73
+upstream_ref: b1083ae588b8c3baaa18a6c739257f3e0e32fd73
+upstream_design: rev.02/laser-sensor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/prusa3d/PRUSA_Laser_filament_sensor/b1083ae588b8c3baaa18a6c739257f3e0e32fd73/rev.02/laser-sensor.kicad_pcb
+  sha256: fd9d44949c6d18d24d949899bc09658f62aa298ae19f5c3f0fbc8f84f0116b15
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/prusa3d/PRUSA_Laser_filament_sensor/b1083ae588b8c3baaa18a6c739257f3e0e32fd73/rev.02/laser-sensor.sch
+  sha256: 61fe203e2a6107af97c667489d4560000cdbc467e302875387d6b2d1278dcb39
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/prusa3d/PRUSA_Laser_filament_sensor/b1083ae588b8c3baaa18a6c739257f3e0e32fd73/rev.02/laser-sensor.pro
+  sha256: 94ab5c1ed518e8ae65aaaf88cffd26472047623748f4e9ca5bfcf0e765e19240
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/prusa3d/PRUSA_Laser_filament_sensor/b1083ae588b8c3baaa18a6c739257f3e0e32fd73/rev.02/laser-sensor-cache.lib
+  sha256: aef3112cd3e24ac247dd34af23075ae1f4238e79b01479585513f735f4adf23e
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/prusa3d/PRUSA_Laser_filament_sensor/b1083ae588b8c3baaa18a6c739257f3e0e32fd73/README.md
+  sha256: 507acc8eb507fd56e0acf435d606e543fedbb3dfe118e563a5eb81c9e053d1a3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,23 @@
+(version 1)
+
+#---------------------- 100 Ohm ----------------------
+
+(rule "(100_ohm_inner"
+	(layer inner)
+	(condition "(A.NetClass == '100Ohm-diff*')")
+	(constraint track_width (opt 0.125mm))
+	(constraint diff_pair_gap  (opt 0.10mm))
+)
+(rule "(100_ohm_outer"
+	(layer outer)
+	(condition "(A.NetClass == '100Ohm-diff*')")
+	(constraint track_width (opt 0.14mm))
+	(constraint diff_pair_gap  (opt 0.19mm))
+)
+
+#-------------- HS - Zone clearance --------------
+
+(rule "(hs_zone_clearance"
+	(condition "(A.NetClass == '*diff*')&&(B.Type == 'Zone')&&(A.Layer == B.Layer)&&(A.NetName != '*USB*')")
+	(constraint clearance (min 0.125mm))
+)

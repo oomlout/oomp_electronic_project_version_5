@@ -5,7 +5,7 @@ import argparse, json, time, shutil, traceback
 from boards.ingestion.collect.catalogue import ROOT,CONFIG,read,checksum,require,load
 from boards.ingestion.collect.transfer import utc,authored
 from boards.ingestion.source_check.working import inspect
-from kicad_agents.work_queue import queue_lock
+from kicad_agents.work_queue import activity, queue_lock
 from .intake import RUN,cohort,put,sha
 
 
@@ -16,8 +16,10 @@ def prepare(row):
     board=ROOT/'parts'/name
     cfg=ROOT/CONFIG/name
     require(sha(authored(cfg))==row['authored'] and checksum(cfg/'original/source_manifest.yaml')==row['manifest'],'Changed inputs')
-    inspect(ROOT,name)
-    populate(ROOT,ROOT/'parts',records=[read(cfg/'working.yaml')])
+    with activity('Verifying source files and schematic references', indent=4):
+        inspect(ROOT,name)
+    with activity('Populating board metadata and original files', indent=4):
+        populate(ROOT,ROOT/'parts',records=[read(cfg/'working.yaml')])
     run_action(board,'convert')
     require(conversion_is_current(board,conversion_inputs(board)),'Conversion not current')
     run_action(board,'match')

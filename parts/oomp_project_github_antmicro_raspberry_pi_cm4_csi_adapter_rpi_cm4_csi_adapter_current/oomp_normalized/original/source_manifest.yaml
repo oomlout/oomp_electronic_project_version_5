@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/raspberry-pi-cm4-csi-adapter.git
+upstream_commit: c69ae13fbcd7c879f9e21386e9785ea9e6c029dc
+upstream_ref: c69ae13fbcd7c879f9e21386e9785ea9e6c029dc
+upstream_design: rpi-cm4-csi-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/raspberry-pi-cm4-csi-adapter/c69ae13fbcd7c879f9e21386e9785ea9e6c029dc/rpi-cm4-csi-adapter.kicad_pcb
+  sha256: a6d6f66b2d87f9e4cd6a32723ee2d004df981a21942543e543b2265aeb45ccea
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/antmicro/raspberry-pi-cm4-csi-adapter/c69ae13fbcd7c879f9e21386e9785ea9e6c029dc/rpi-cm4-csi-adapter.sch
+  sha256: b5c0b0ad2c139225f42c170125ae1a06eb7461104047480bfa507dc3d6ab67c3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/antmicro/raspberry-pi-cm4-csi-adapter/c69ae13fbcd7c879f9e21386e9785ea9e6c029dc/rpi-cm4-csi-adapter.pro
+  sha256: ee22808a355554aba196881dbe7348b36bb8d812cac34b07ab136d268e0accbc
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/antmicro/raspberry-pi-cm4-csi-adapter/c69ae13fbcd7c879f9e21386e9785ea9e6c029dc/rpi-cm4-csi-adapter-cache.lib
+  sha256: 5c2b31af7e6e64bb6fa96e28415fba3ca7aaeb780e86f6ced6c45bff24009814
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/antmicro/raspberry-pi-cm4-csi-adapter/c69ae13fbcd7c879f9e21386e9785ea9e6c029dc/rpi-cm4-csi-adapter.kicad_pro
+  sha256: 83781d9e5a74c179b602bb68d50e0829bbb8f9dcf50d029353462e4178d3c017
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/raspberry-pi-cm4-csi-adapter/c69ae13fbcd7c879f9e21386e9785ea9e6c029dc/LICENSE
+  sha256: 13e993e5d0bc88c93c64d5dac18224e481ddf0789d370c7477940d33555292cd
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/raspberry-pi-cm4-csi-adapter/c69ae13fbcd7c879f9e21386e9785ea9e6c029dc/README.md
+  sha256: c4ad64987b5a863fc1484b8c74a709a03c260618f16db21d9a3417de60dc9274
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

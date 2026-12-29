@@ -1,0 +1,67 @@
+(version 1)
+
+# for JLCPCB stackup JLC081611-2116A (1oz inner copper)
+
+(rule "50OHM_SE_outer" 
+	(constraint track_width (opt 0.192mm))
+	(condition "(A.NetClass == '50Ohm-se_SDIO') || (A.NetClass == '50Ohm-se_RMII')|| (A.NetClass == '50Ohm-se_FMC')|| (A.NetClass == 'Default')")
+	(layer outer)
+)
+
+(rule "50OHM_SE_inner" 
+	(constraint track_width (opt 0.115mm))
+	(condition "(A.NetClass == '50Ohm-se_SDIO') || (A.NetClass == '50Ohm-se_RMII')|| (A.NetClass == '50Ohm-se_FMC')|| (A.NetClass == 'Default')")
+	(layer inner)
+)
+
+(rule "100OHM_diff_inner" 
+	(constraint track_width (opt 0.105mm))
+	(constraint diff_pair_gap (opt 0.2mm))
+	(condition "(A.NetClass == '100Ohm-diff_HDMI') || (A.NetClass == '100Ohm-diff_DSI') || (A.NetClass == '100Ohm-diff_ETH')")
+	(layer inner)
+)
+
+(rule "100OHM_diff_outer" 
+	(constraint track_width (opt 0.148mm))
+	(constraint diff_pair_gap (opt 0.164mm))
+	(condition "(A.NetClass == '100Ohm-diff_HDMI') || (A.NetClass == '100Ohm-diff_DSI') || (A.NetClass == '100Ohm-diff_ETH')")
+	(layer outer)
+)
+
+(rule "100OHM_diff_outer_POE" 
+	(constraint track_width (opt 0.135mm))
+	(constraint diff_pair_gap (opt 0.215mm))
+	(condition "(A.NetClass == 'POE')")
+	(layer outer)
+)
+
+(rule "90OHM_diff_inner" 
+	(constraint track_width (opt 0.125mm))
+	(constraint diff_pair_gap (opt 0.16mm))
+	(condition "(A.NetClass == '90Ohm-diff_USB') ")
+	(layer inner)
+)
+
+(rule "90OHM_diff_outer" 
+	(constraint track_width (opt 0.162mm))
+	(constraint diff_pair_gap (opt 0.124mm))
+	(condition "(A.NetClass == '90Ohm-diff_USB') ")
+	(layer outer)
+)
+
+(rule "ADV7535_AREA"
+  (constraint clearance (min 0.075mm))
+  (constraint track_width (min 0.075mm))
+  (condition "(A.intersectsArea('ADV7535_AREA'))")
+)
+
+(rule "POE_clearance" 
+	(constraint clearance (min 0.35mm))
+	(condition "(A.NetClass == 'POE' && B.NetClass != 'POE')")
+)
+
+(rule "TP_clearance_top"
+	(constraint courtyard_clearance (min 1.34mm))
+	(condition "(A.Reference == 'TP*' && B.Reference == 'TP*')")
+	(layer "B.Cu")
+)

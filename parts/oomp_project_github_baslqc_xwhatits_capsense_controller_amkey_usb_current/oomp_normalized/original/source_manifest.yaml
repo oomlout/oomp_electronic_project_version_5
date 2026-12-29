@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/BASLQC/xwhatits-capsense-controller.git
+upstream_commit: 115a5b8784a7cec06940153b103a289916364fb5
+upstream_ref: 115a5b8784a7cec06940153b103a289916364fb5
+upstream_design: schem/amkey-usb
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/schem/amkey-usb.kicad_pcb
+  sha256: 858c44e1974165c4fbe1512a3928845f400304459f6c0f8e381491ca47d6d3f0
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/schem/amkey-usb.sch
+  sha256: 2ba906ddc8d79b0d744942fdeacfd512ed544bab16e59f95786f5b6aa8ed4601
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/schem/amkey-usb.pro
+  sha256: 21475302e39b365638721e9d9e1fbce31f5cac828aa60b3b8510bdfc9f31c294
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/schem/amkey-usb-cache.lib
+  sha256: 95c1084809081fda5e9ce82edc7d1fbf6e0209a28d35346096d492e0b3edc833
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/README.md
+  sha256: 8cab748792f39e2db966c8bbc0cca110cf4f5cd98b08194bbda3af32a2455a8a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

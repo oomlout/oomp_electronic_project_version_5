@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/mfhepp/gobox-audio.git
+upstream_commit: 36024df0f8d04fac5b4197176c3e60dd82d41a39
+upstream_ref: 36024df0f8d04fac5b4197176c3e60dd82d41a39
+upstream_design: hardware/go-box-audio
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mfhepp/gobox-audio/36024df0f8d04fac5b4197176c3e60dd82d41a39/hardware/go-box-audio.kicad_pcb
+  sha256: b913e53c740b7a257a6a5645e96c8e743bcb2240f0f45988ae6c08df34050f16
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mfhepp/gobox-audio/36024df0f8d04fac5b4197176c3e60dd82d41a39/hardware/go-box-audio.sch
+  sha256: 2ecd65597f34251cbc911be1dd600bb03e96dd57618322a0c76201f8433adbfd
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mfhepp/gobox-audio/36024df0f8d04fac5b4197176c3e60dd82d41a39/hardware/go-box-audio.pro
+  sha256: cd246d4fdc52b564f7d246383cffcfabb80eb7ae8893f87a7e05f18e97445096
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mfhepp/gobox-audio/36024df0f8d04fac5b4197176c3e60dd82d41a39/hardware/go-box-audio-cache.lib
+  sha256: e7c1adcaecf202cb1b660c80f0f9b0e6d7000da32768df7263931ba19f87dc38
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mfhepp/gobox-audio/36024df0f8d04fac5b4197176c3e60dd82d41a39/README.md
+  sha256: 1122b7407663ddfdb0e28c845cfb9dca99c4071e04b803863fc28f4782d96211
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

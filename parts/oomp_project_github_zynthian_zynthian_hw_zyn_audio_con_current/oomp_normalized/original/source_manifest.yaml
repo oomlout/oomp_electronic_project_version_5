@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/zynthian/zynthian-hw.git
+upstream_commit: abb16c46f5a5c519314c7e7731b5fdb82c2a1b97
+upstream_ref: abb16c46f5a5c519314c7e7731b5fdb82c2a1b97
+upstream_design: ZynAuCon/ZynAudioCon
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/ZynAuCon/ZynAudioCon.kicad_pcb
+  sha256: 2928513ff2c1e412f7b7b75da644231ed55ae7d47ed07d4a44b64ef94175cbbf
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/ZynAuCon/ZynAudioCon.sch
+  sha256: 6f6f88b9446ee365bbaf62946bf86f58a76f5bff0f833c5faf649ace0fd38aa2
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/ZynAuCon/ZynAudioCon.pro
+  sha256: 7bd3286b24f7693f6c108241780b776db0cdfc1ffe9a0b1867e09bfaf5f935e6
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/ZynAuCon/ZynAudioCon-cache.lib
+  sha256: 51967491950c1f44bd324afaee6a1a0a9da26d43e789798700962bb41e33e97d
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/README.md
+  sha256: a0cf54aa10d2ad5eb127e17ec39d074441362a432f487a67078920c980a7f929
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/ZynAuCon/README.md
+  sha256: 67fa793f2335c2de0f7751365bfc383996c256c132330e49d53660ca86c62518
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

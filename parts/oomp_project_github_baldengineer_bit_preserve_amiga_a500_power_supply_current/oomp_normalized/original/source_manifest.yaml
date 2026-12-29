@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/baldengineer/bit-preserve.git
+upstream_commit: 4aa6498587234fc2db62ca5c24188e3d340d881b
+upstream_ref: 4aa6498587234fc2db62ca5c24188e3d340d881b
+upstream_design: Amiga/A500.PSU.312503-03/Amiga A500 Power Supply
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/Amiga/A500.PSU.312503-03/Amiga%20A500%20Power%20Supply.kicad_pcb
+  sha256: 512c46c9d404aba1886045f67e3bc5f2ec775cff6dfa0da22384a8bc80e9e7f1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/Amiga/A500.PSU.312503-03/Amiga%20A500%20Power%20Supply.sch
+  sha256: e37a8e481400c31acaa79fdc494d2ade38b59746607968e5f6eee7dc98d43320
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/Amiga/A500.PSU.312503-03/Amiga%20A500%20Power%20Supply.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/Amiga/A500.PSU.312503-03/Amiga%20A500%20Power%20Supply-cache.lib
+  sha256: fd9de1b38fe519a473d0b3917667746e8b6409355090f99c1ddada8b10c39251
+- path: upstream/1-readme.md
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/Amiga/A500.PSU.312503-03/readme.md
+  sha256: 355abbaab68541317f1dd5fa6425f20b375465fa25a0ba76f1370fecfb72c961
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/Amiga/readme.md
+  sha256: 1ad5208ce6c6f736cba49ddeb35c546862e1d11fc34a4cc263ad2a63159d35b8
+- path: upstream/3-LICENSE.md
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/LICENSE.md
+  sha256: 05d712141cda7a280193145ce1ecb0a5ee7806b60070b524c363c1623187434f
+- path: upstream/4-readme.md
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/readme.md
+  sha256: b4dce08a4ed1c8b95244c921a78272b58cd0f36fed81f32fc2cf9f518db4d43e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

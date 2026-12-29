@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ide/usb-c-to-c-power-mod.git
+upstream_commit: 992bbaa7a01f77e0044924a3afb811cc0fa41910
+upstream_ref: 992bbaa7a01f77e0044924a3afb811cc0fa41910
+upstream_design: USB-C-to-C Power Mod
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ide/usb-c-to-c-power-mod/992bbaa7a01f77e0044924a3afb811cc0fa41910/USB-C-to-C%20Power%20Mod.kicad_pcb
+  sha256: d8e3860e692f8505433ce502b1a49cd46d485b66693c632ad2e687b9360c736d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ide/usb-c-to-c-power-mod/992bbaa7a01f77e0044924a3afb811cc0fa41910/USB-C-to-C%20Power%20Mod.sch
+  sha256: b7f0be850343237d978241b18c786b54ebe8a0ec38cbea1d665ce49f777f9e9b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ide/usb-c-to-c-power-mod/992bbaa7a01f77e0044924a3afb811cc0fa41910/USB-C-to-C%20Power%20Mod.pro
+  sha256: 67eacdada69099eb04954f50b0ab9e07d53c12585f91271fb0372dead16ac388
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ide/usb-c-to-c-power-mod/992bbaa7a01f77e0044924a3afb811cc0fa41910/USB-C-to-C%20Power%20Mod-cache.lib
+  sha256: b7286265d4211ccd063470790dd692ca6d5fabe1263e4c7a82e7ae15a468069a
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ide/usb-c-to-c-power-mod/992bbaa7a01f77e0044924a3afb811cc0fa41910/LICENSE
+  sha256: b308a8908134951ff130d3bd343b0167a132090e5a9f0d3c0fbd3ccb072151cf
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ide/usb-c-to-c-power-mod/992bbaa7a01f77e0044924a3afb811cc0fa41910/README.md
+  sha256: 8ba97db85e0a8fe42e49900ecd31dde2b7c96f21bb42c32be3c3aee9c1fe1643
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/antonjan/USB_L_Band_TX.git
+upstream_commit: c34c40abd22ca8ef928957ec9932174147ef778d
+upstream_ref: c34c40abd22ca8ef928957ec9932174147ef778d
+upstream_design: usb_audio
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antonjan/USB_L_Band_TX/c34c40abd22ca8ef928957ec9932174147ef778d/usb_audio.kicad_pcb
+  sha256: fc5c2a52d12b5fdcdee874e3e0c69e4be5d78ff037a053a00ddee4f4e858b2b8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/antonjan/USB_L_Band_TX/c34c40abd22ca8ef928957ec9932174147ef778d/usb_audio.sch
+  sha256: f626e8ce939e88abfddf4300ce136541ef99ba025b3b11ef1585565223f0d0fc
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/antonjan/USB_L_Band_TX/c34c40abd22ca8ef928957ec9932174147ef778d/usb_audio.pro
+  sha256: b9c78b96b9ab62eaa820943dc45b503f7778247acf13b56d8beeaec4913b0a88
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/antonjan/USB_L_Band_TX/c34c40abd22ca8ef928957ec9932174147ef778d/usb_audio-cache.lib
+  sha256: c8666de635a47b851c44432752e0d775705acd0ff5165a51c24b5c15a6f68885
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antonjan/USB_L_Band_TX/c34c40abd22ca8ef928957ec9932174147ef778d/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antonjan/USB_L_Band_TX/c34c40abd22ca8ef928957ec9932174147ef778d/README.md
+  sha256: efacd8bd48924a8ec3e49e899f3ba9848b73b4a4ccb4bce15386ae1fab894e39
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/PaddyCube/WirelessWeather.git
+upstream_commit: c176d9e1abd2ace49c59aa5a890336bd03bc2a0f
+upstream_ref: c176d9e1abd2ace49c59aa5a890336bd03bc2a0f
+upstream_design: Schematics/PCB_ESP32/PCB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/PaddyCube/WirelessWeather/c176d9e1abd2ace49c59aa5a890336bd03bc2a0f/Schematics/PCB_ESP32/PCB.kicad_pcb
+  sha256: f14d6e3ff38017e537d446de57bcf3200b6682b3672b87885dc50091360f20cd
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/PaddyCube/WirelessWeather/c176d9e1abd2ace49c59aa5a890336bd03bc2a0f/Schematics/PCB_ESP32/PCB.sch
+  sha256: 80099872745128eead75091cf560eaab7ee8f6b5945bdb365ba50a669e4f4d1e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/PaddyCube/WirelessWeather/c176d9e1abd2ace49c59aa5a890336bd03bc2a0f/Schematics/PCB_ESP32/PCB.pro
+  sha256: 11a034a8d45743a941e3cd399eef93d824f9f7ddf92b91bb775b094cbaf2e928
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/PaddyCube/WirelessWeather/c176d9e1abd2ace49c59aa5a890336bd03bc2a0f/Schematics/PCB_ESP32/PCB-cache.lib
+  sha256: 676b32de584f69fcaf61b8462c5902e1febb00661af1321a703f9b78e225dbbc
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/PaddyCube/WirelessWeather/c176d9e1abd2ace49c59aa5a890336bd03bc2a0f/README.md
+  sha256: 2b781d88c39465974fd16d724d03108662f7012e9eb80c2f10f79fa2e584e30c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -2,7 +2,8 @@
 param(
     [int]$BatchSize = 10000,
     [string]$Remote = "origin",
-    [string]$StopFile = ""
+    [string]$StopFile = "",
+    [string]$BoardList = ""
 )
 
 $ErrorActionPreference = "Stop"
@@ -35,6 +36,22 @@ if ((Test-Path "$GitDir/MERGE_HEAD") -or
     throw "Finish the current merge or rebase first."
 }
 
+# An explicit list is the local board processor's narrow mode. Preserve the
+# default repository-wide behaviour for existing callers.
+if ($BoardList) {
+    if ($Branch -ne 'main' -or $Remote -ne 'origin') {
+        throw "Board processing expects origin/main."
+    }
+    $Boards = @(Get-Content -LiteralPath $BoardList -Encoding UTF8)
+    if (!$Boards.Count -or $Boards.Count -gt 100) { throw "Invalid sync batch size." }
+    $Selected = @{}
+    foreach ($Board in $Boards) {
+        if ($Board -cnotmatch '^oomp_project_github_[a-z0-9_]+$') { throw "Invalid board ID." }
+        $Selected[$Board] = $true
+    }
+    Write-Host "Scoped sync of $($Boards.Count) boards and the matching index."
+}
+
 # Push existing commits first, so batching starts
 # from a clean remote state.
 Test-BatchStop
@@ -49,22 +66,37 @@ if ($LASTEXITCODE -ne 0) {
 $PreviousEncoding = [Console]::OutputEncoding
 try {
     [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
-    $Raw = git ls-files --modified --deleted --others --exclude-standard -z
-    if ($LASTEXITCODE -ne 0) {
-        throw "Failed to list changed files."
-    }
-
-    # Both sides of a staged rename must be included after the index reset.
-    $StagedRaw = git diff --cached --no-renames --name-only -z
-    if ($LASTEXITCODE -ne 0) {
-        throw "Failed to list staged files."
+    # Bound the command line on Windows and avoid enumerating all the other
+    # boards for each milestone. Keep the path allowlist below as a second check.
+    $Groups = 1
+    if ($BoardList) { $Groups = [math]::Ceiling($Boards.Count / 25) }
+    $Changes = for ($Group = 0; $Group -lt $Groups; $Group++) {
+        $Paths = @()
+        if ($BoardList) {
+            if ($Group -eq 0) { $Paths += 'report/matching_coverage.md' }
+            foreach ($Id in ($Boards | Select-Object -Skip ($Group * 25) -First 25)) {
+                $Paths += "config/part_details/$Id/"
+                $Paths += "parts/$Id/"
+            }
+        }
+        git ls-files --modified --deleted --others --exclude-standard -z -- @Paths
+        if ($LASTEXITCODE -ne 0) { throw "Failed to list changed files." }
+        git diff --cached --no-renames --name-only -z -- @Paths
+        if ($LASTEXITCODE -ne 0) { throw "Failed to list staged files." }
     }
 }
 finally {
     [Console]::OutputEncoding = $PreviousEncoding
 }
 
-$Files = @(($Raw, $StagedRaw) -split "`0" | Where-Object { $_ -ne "" } | Sort-Object -Unique)
+$Files = @($Changes -split "`0" | Where-Object { $_ -ne "" } | Sort-Object -Unique)
+if ($BoardList) {
+    $Files = @($Files | Where-Object {
+        $_ -eq 'report/matching_coverage.md' -or
+        ($_ -cmatch '^(?:config/part_details/(oomp_project_github_[a-z0-9_]+)/(?:working\.yaml$|original/)|parts/(oomp_project_github_[a-z0-9_]+)/(?:working\.yaml$|README(?:_AI)?\.md$|oomp_normalized/))' -and
+            $Selected.ContainsKey("$($Matches[1])$($Matches[2])"))
+    })
+}
 
 $Total = $Files.Count
 
@@ -82,9 +114,11 @@ Write-Host "Processing $TotalBatches batches of up to $BatchSize files (commit +
 # Ensure batching is strict even if something was already staged before running.
 # This only resets the index (staging area), not working-tree file contents.
 Test-BatchStop
-git reset
-if ($LASTEXITCODE -ne 0) {
-    throw "Failed to reset index before batch processing."
+if (!$BoardList) {
+    git reset
+    if ($LASTEXITCODE -ne 0) {
+        throw "Failed to reset index before batch processing."
+    }
 }
 
 for ($Start = 0; $Start -lt $Total; $Start += $BatchSize) {
@@ -147,6 +181,16 @@ for ($Start = 0; $Start -lt $Total; $Start += $BatchSize) {
 
         if ($LASTEXITCODE -ne 0) {
             throw "Git add failed while staging batch $BatchNumber of $TotalBatches."
+        }
+        if ($BoardList) {
+            Test-BatchStop
+            git commit --only --pathspec-from-file="$TempFile" --pathspec-file-nul -m "Process boards - batch $BatchNumber of $TotalBatches"
+            if ($LASTEXITCODE -ne 0) { throw "Scoped commit failed in batch $BatchNumber." }
+            Test-BatchStop
+            git push $Remote $Branch
+            if ($LASTEXITCODE -ne 0) { throw "Scoped push failed in batch $BatchNumber." }
+            $CommittedBatches++
+            continue
         }
     }
     finally {

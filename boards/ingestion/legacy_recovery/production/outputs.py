@@ -8,6 +8,7 @@ from boards.functional_blocks.catalogue.partition.working import partition
 from mcp_server.generate.working import build as generate,build_schematic
 from mcp_server.schematic.verification.working import audit
 from mcp_server.verification.working import verify as verify_layers
+from kicad_agents.work_queue import activity
 from .intake import RUN,put,sha
 import traceback
 
@@ -27,8 +28,9 @@ def finish(row,receipt,*,proposals=True):
     report=dict(validation=checksum(n/'oomp/validation.json'),models=load(n/'oomp/model_references.json')['counts'],
                 pending=True,issues=[])
     def attempt(label,fn):
-        print('Checking',label,flush=True)
-        try:report[label]=fn()
+        try:
+            with activity('Checking '+label, indent=4):
+                report[label]=fn()
         except Exception as exc:
             report['issues'].append(label+' '+str(exc)[:256])
             traceback.print_exc()
@@ -57,4 +59,6 @@ def finish(row,receipt,*,proposals=True):
         put(RUN/'proposals'/(row['key']+'.json'),doc)
         return dict(terminals=doc['terminal_count'],issues=doc['issues'],blocks=len(doc['blocks']))
     for label,fn in [('reference',docs),('pcb',pcb),('schematic',sheet),('modules',modules)]:
-        if label=='modules'
+        if label=='modules' and not proposals:continue
+        attempt(label,fn)
+    return report

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/MakerMeik/Window-Sensor.git
+upstream_commit: 841fc4fb54e52a65f9568f2336f561e0d366f7fd
+upstream_ref: 841fc4fb54e52a65f9568f2336f561e0d366f7fd
+upstream_design: KiCad/window-sensor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/MakerMeik/Window-Sensor/841fc4fb54e52a65f9568f2336f561e0d366f7fd/KiCad/window-sensor.kicad_pcb
+  sha256: 99555a32240a181272c9582239a84090a63eb29fdaee96c2eab8d5269c5ccb66
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/MakerMeik/Window-Sensor/841fc4fb54e52a65f9568f2336f561e0d366f7fd/KiCad/window-sensor.sch
+  sha256: a316e3b55ad2b2fe149e194356988e1a208f7f6815b23045179abd5b57733297
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/MakerMeik/Window-Sensor/841fc4fb54e52a65f9568f2336f561e0d366f7fd/KiCad/window-sensor.pro
+  sha256: db3b878ced56a09066d487485ed5fb47858165929edf5a6299b6f57ab06a1cbb
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/MakerMeik/Window-Sensor/841fc4fb54e52a65f9568f2336f561e0d366f7fd/KiCad/window-sensor-cache.lib
+  sha256: 7d3b7f9932eadafd0a8157e31f5fa9479fbe5e492b71ba334d8bd22a77ff89ac
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/MakerMeik/Window-Sensor/841fc4fb54e52a65f9568f2336f561e0d366f7fd/README.md
+  sha256: 1551b1f3018e943fc41170dee4788a9460c0cf4ba04d7b71a5ab4765e890c1c5
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4
