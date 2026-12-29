@@ -64,7 +64,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7aa9d2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lu_mini_1_inch_lu_mini_1_inch_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [addressable](../../navigation/board_pattern/lighting/addressable/README.md) / [example_0004](../board_pattern_lighting_addressable/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [addressable_led](../../navigation/board_pattern/lighting/addressable_led/README.md) / [example_0022](../board_pattern_lighting_addressable_led/example/example_0022/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lu Mini 1 Inch modules">](oomp_normalized/presentation/module_square.svg)
 

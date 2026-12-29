@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "5af68c3091d2b814d2c148a3a06ad9035a046390a3cceae67e7f78ef04879d76",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "adb3eadc005fb5ad95c15ac2b5b0c8608d164ab8285e13b9655af7642581a803",
   "pcb_sha256": "ba582fbf5ac89a2e470b7c56b5763e0adac357ace3843433631eaf11f487c3ae",
   "references": {
     "#+VS0": {
@@ -551,6 +551,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.206,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
           "score": 0.1869,
           "reasons": [
@@ -574,13 +581,6 @@
         {
           "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
           "score": 0.1533,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-          "score": 0.1365,
           "reasons": [
             "same component family"
           ]
@@ -639,10 +639,10 @@
       "candidates": []
     },
     "R1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_6490_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_6490_ohm",
       "inferred": {
         "kind": "resistor",
@@ -651,50 +651,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_6800_ohm",
-          "score": 0.7168,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_5600_ohm",
-          "score": 0.6862,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_7500_ohm",
-          "score": 0.6859,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_8200_ohm",
-          "score": 0.6588,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_5100_ohm",
-          "score": 0.6566,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R2": {
       "status": "matched",

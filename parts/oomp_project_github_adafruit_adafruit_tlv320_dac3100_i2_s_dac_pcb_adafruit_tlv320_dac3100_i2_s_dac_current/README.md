@@ -37,12 +37,13 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **20 of 27 eligible references (74.1%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 64 other references. The PCB contains 60 footprints. The last render placed 17 component models. Check model coverage for U3, X3, X1, E$1, U1, C2, C1. The match total includes 3 mounting holes. The component BOM excludes them.
+OOMP matched **22 of 27 eligible references (81.5%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 64 other references. The PCB contains 60 footprints. The last render placed 17 component models. Check model coverage for U3, X3, X1, E$1, U1, C2, C1. The match total includes 3 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
+| C1, C2 | 2 | [`electronic_capacitor_1210_100_micro_farad`](https://oom.lt/electronic_capacitor_1210_100_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | C3, C4, C11, C12, C19, C22 | 6 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C15, C16, C20, C21 | 4 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -56,8 +57,6 @@ OOMP matched **20 of 27 eligible references (74.1%)**. Those matches cover 8 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C1 | 100uF/6.3V | C1210 | The exact normalized component is not present in the OOMP parts directory. |
-| C2 | 100uF/6.3V | C1210 | The exact normalized component is not present in the OOMP parts directory. |
 | E$1 | — | SYMBOL_MINUS | No supported OOMP component family could be inferred. |
 | U1 | TLV320DAC3100 | TLV320DAC3100 | No supported OOMP component family could be inferred. |
 | U3 | AP2127K-1.8 | SOT23-5 | No supported OOMP component family could be inferred. |
@@ -82,7 +81,7 @@ The last fabrication report lists **254 DRC violations** (27 errors and 227 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d9dc20) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tlv320_dac3100_i2_s_dac_pcb_adafruit_tlv320_dac3100_i2_s_dac_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0043](../board_pattern_audio/example/example_0043/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0043](../board_pattern_audio/example/example_0043/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit TLV320 DAC3100 I2 S DAC modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -100,7 +99,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · DAC · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d9dc20&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [dac](../../navigation/functional_block/audio/dac/README.md) / [example_0005](../functional_block_audio_dac/example/example_0005/README.md)<br>↳ Local bypass · C16 0.1uF · 1.8V to AGND (inferred, 2.04 mm)<br>↳ Local bypass · C22 10uF · 3.3V to AGND (inferred, 2.51 mm) | U1 TLV320DAC3100 (unmatched) · C1 100uF/6.3V (unmatched) · C2 100uF/6.3V (unmatched) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B1 · DAC · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d9dc20&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [dac](../../navigation/functional_block/audio/dac/README.md) / [example_0005](../functional_block_audio_dac/example/example_0005/README.md)<br>↳ Local bypass · C16 0.1uF · 1.8V to AGND (inferred, 2.04 mm)<br>↳ Local bypass · C22 10uF · 3.3V to AGND (inferred, 2.51 mm) | U1 TLV320DAC3100 (unmatched) · [C1 100uF/6.3V](https://oom.lt/electronic_capacitor_1210_100_micro_farad) · [C2 100uF/6.3V](https://oom.lt/electronic_capacitor_1210_100_micro_farad) · [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 | [B10 · Local bypass for U1 (inferred) · C16](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d9dc20&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0720](../functional_block_power_supply_bypass/example/example_0720/README.md) | [C16 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 | [B14 · Local bypass for U1 (inferred) · C22](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d9dc20&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0099](../functional_block_power_supply_bypass/example/example_0099/README.md) | [C22 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 

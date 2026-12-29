@@ -33,37 +33,34 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 25 eligible references (40.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 36 footprints. The last render placed 8 component models. Check model coverage for S2, S1, J1, D1, J2, S3, U1, J3, U2, S4, S5, SJ7, SJ6, SJ4, SJ5. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **10 of 21 eligible references (47.6%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 32 other references. The PCB contains 36 footprints. The last render placed 8 component models. Check model coverage for S2, S1, J1, D1, J2, S3, U1, J3, U2, S4, S5, SJ7, SJ6, SJ4, SJ5.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
+| D1 | 1 | [`electronic_diode_schottky_sma_onsemi_mbra140t3g`](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | LED1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | LED2 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2, R3, R4 | 4 | [`electronic_resistor_0603_220_ohm`](https://oom.lt/electronic_resistor_0603_220_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R6 | 2 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| RV1, RV2 | 2 | [`mechanical_mounting_hole_1_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| U2 | 1 | [`electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125`](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D1 | MBRA140 | SMA-DIODE | Component family was inferred, but package size was not. |
 | J1 | MIDI IN | 5-PIN-DIN-RA-PCB-NEW | No supported OOMP component family could be inferred. |
 | J2 | MIDI OUT | 5-PIN-DIN-RA-PCB-NEW | No supported OOMP component family could be inferred. |
 | J3 | UNO_R3_SHIELD | UNO_R3_SHIELD | No supported OOMP component family could be inferred. |
+| RV1 | 10k | ALPS_POT | PCB pad count or mounting type conflicts with the inferred part. |
+| RV2 | 10k | ALPS_POT | PCB pad count or mounting type conflicts with the inferred part. |
 | S1 | Reset | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
-| S2 | RUN/PROGRAM | AYZ0202 | No supported OOMP component family could be inferred. |
+| S2 | RUN/PROGRAM | AYZ0202 | check pole mapping |
 | S3 | SWITCH-MOMENTARY-212MM | TACTILE-PTH-12MM | No supported OOMP component family could be inferred. |
 | S4 | SWITCH-MOMENTARY-212MM | TACTILE-PTH-12MM | No supported OOMP component family could be inferred. |
 | S5 | SWITCH-MOMENTARY-212MM | TACTILE-PTH-12MM | No supported OOMP component family could be inferred. |
-| SJ4 | JUMPER-PAD-2-NOYES_SILK | PAD-JUMPER-2-NO_YES_SILK | No supported OOMP component family could be inferred. |
-| SJ5 | JUMPER-PAD-2-NOYES_SILK | PAD-JUMPER-2-NO_YES_SILK | No supported OOMP component family could be inferred. |
-| SJ6 | JUMPER-PAD-2-NOYES_SILK | PAD-JUMPER-2-NO_YES_SILK | No supported OOMP component family could be inferred. |
-| SJ7 | JUMPER-PAD-2-NOYES_SILK | PAD-JUMPER-2-NO_YES_SILK | No supported OOMP component family could be inferred. |
 | U1 | 6N138M | 8-SMD | No supported OOMP component family could be inferred. |
-| U2 | 74AHC1G125 | SOT23-5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -79,7 +76,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2528e1) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_midi_shield_spark_fun_midi_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [midi](../../navigation/board_pattern/interface/midi/README.md) / [example_0001](../board_pattern_interface_midi/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [midi](../../navigation/board_pattern/interface/midi/README.md) / [example_0001](../board_pattern_interface_midi/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun MIDI Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -96,14 +93,14 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Optocoupler · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2528e1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [isolation](../../navigation/functional_block/isolation/README.md) / [optocoupler](../../navigation/functional_block/isolation/optocoupler/README.md) / [example_0002](../functional_block_isolation_optocoupler/example/example_0002/README.md) | U1 6N138M (unmatched) · [R1 220](https://oom.lt/electronic_resistor_0603_220_ohm) · D1 MBRA140 (unmatched) · [R2 220](https://oom.lt/electronic_resistor_0603_220_ohm) |
+| [B1 · Optocoupler · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2528e1&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [isolation](../../navigation/functional_block/isolation/README.md) / [optocoupler](../../navigation/functional_block/isolation/optocoupler/README.md) / [example_0002](../functional_block_isolation_optocoupler/example/example_0002/README.md) | U1 6N138M (unmatched) · [R1 220](https://oom.lt/electronic_resistor_0603_220_ohm) · [D1 MBRA140](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) · [R2 220](https://oom.lt/electronic_resistor_0603_220_ohm) |
 
 <a name="circuit-2"></a>
 ### Buffer · U2 · 74AHC1G125
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Buffer · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2528e1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74ahc1g125](../../navigation/functional_block/communication/buffer/74ahc1g125/README.md) / [example_0003](../functional_block_communication_buffer_74ahc1g125/example/example_0003/README.md) | U2 74AHC1G125 (unmatched) · [R4 220](https://oom.lt/electronic_resistor_0603_220_ohm) · [R3 220](https://oom.lt/electronic_resistor_0603_220_ohm) |
+| [B2 · Buffer · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2528e1&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74ahc1g125](../../navigation/functional_block/communication/buffer/74ahc1g125/README.md) / [example_0003](../functional_block_communication_buffer_74ahc1g125/example/example_0003/README.md) | [U2 74AHC1G125](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125) · [R4 220](https://oom.lt/electronic_resistor_0603_220_ohm) · [R3 220](https://oom.lt/electronic_resistor_0603_220_ohm) |
 
 <a name="circuit-3"></a>
 ### Activity · GREEN · RED
@@ -118,8 +115,8 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Potentiometer · RV1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2528e1&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0009](../functional_block_analog_potentiometer/example/example_0009/README.md) | [RV1 10k](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
-| [B6 · Potentiometer · RV2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2528e1&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0010](../functional_block_analog_potentiometer/example/example_0010/README.md) | [RV2 10k](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
+| [B5 · Potentiometer · RV1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2528e1&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0009](../functional_block_analog_potentiometer/example/example_0009/README.md) | RV1 10k (unmatched) |
+| [B6 · Potentiometer · RV2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2528e1&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [potentiometer](../../navigation/functional_block/analog/potentiometer/README.md) / [example_0010](../functional_block_analog_potentiometer/example/example_0010/README.md) | RV2 10k (unmatched) |
 
 <a name="circuit-5"></a>
 ### Uart · RX sel · TX sel + 1 more
@@ -135,7 +132,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Uart · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2528e1&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [uart](../../navigation/functional_block/communication/uart/README.md) / [switch](../../navigation/functional_block/communication/uart/switch/README.md) / [example_0001](../functional_block_communication_uart_switch/example/example_0001/README.md) | S2 RUN/PROGRAM (unmatched) |
+| [B10 · Uart · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2528e1&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [uart](../../navigation/functional_block/communication/uart/README.md) / [switch](../../navigation/functional_block/communication/uart/switch/README.md) / [example_0001](../functional_block_communication_uart_switch/example/example_0001/README.md) | [S2 RUN/PROGRAM](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 
 <a name="circuit-7"></a>
 ### Strap · 4 × JUMPER-PAD-2-NOYES_SILK

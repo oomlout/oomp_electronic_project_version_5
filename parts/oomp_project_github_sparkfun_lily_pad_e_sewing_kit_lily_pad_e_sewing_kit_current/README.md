@@ -31,9 +31,9 @@ OOMP matched **6 of 10 eligible references (60.0%)**. Those matches cover 2 dist
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | BAT1 | 20mm coincell | BATTCON_20MM_4LEGS | No supported OOMP component family could be inferred. |
-| S1 | S1 | AYZ0202 | No supported OOMP component family could be inferred. |
+| S1 | S1 | AYZ0202 | check pole mapping |
 | S2 | SWITCH-MOMENTARY-2SMD | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
-| S3 | S3 | AYZ0202 | No supported OOMP component family could be inferred. |
+| S3 | S3 | AYZ0202 | check pole mapping |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -49,7 +49,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d5501) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pad_e_sewing_kit_lily_pad_e_sewing_kit_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [sewable](../../navigation/board_pattern/lighting/sewable/README.md) / [example_0004](../board_pattern_lighting_sewable/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0022](../board_pattern_lighting/example/example_0022/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lily Pad E Sewing Kit modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -105,7 +105,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B18 · Switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d5501&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0597](../functional_block_input_switch/example/example_0597/README.md) | S3 S3 (unmatched) |
+| [B18 · Switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d5501&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0597](../functional_block_input_switch/example/example_0597/README.md) | [S3 S3](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 | [B19 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d5501&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0598](../functional_block_input_switch/example/example_0598/README.md) | S2 SWITCH-MOMENTARY-2SMD (unmatched) |
 
 <a name="circuit-6"></a>
@@ -113,7 +113,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B20 · Input switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d5501&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0033](../functional_block_power_supply_input_switch/example/example_0033/README.md) | S1 S1 (unmatched) |
+| [B20 · Input switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8d5501&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0033](../functional_block_power_supply_input_switch/example/example_0033/README.md) | [S1 S1](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

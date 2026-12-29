@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **73 of 101 eligible references (72.3%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 76 footprints. The last render placed 33 component models. Check model coverage for SW4, CON1, SJ3, MOD1, D1, SJ4, ANT1, SW3, LED1, SW1, C9, IC3, IC1, SW7, P1, SW6, SW2, L1, IC2, SJ1, J1, C8, SW5, XT1, SJ2.
+OOMP matched **73 of 97 eligible references (75.3%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 57 other references. The PCB contains 76 footprints. The last render placed 33 component models. Check model coverage for SW4, CON1, SJ3, MOD1, D1, SJ4, ANT1, SW3, LED1, SW1, C9, IC3, IC1, SW7, P1, SW6, SW2, L1, IC2, SJ1, J1, C8, SW5, XT1, SJ2.
 
 ### Matched parts
 
@@ -102,10 +102,6 @@ OOMP matched **73 of 101 eligible references (72.3%)**. Those matches cover 21 d
 | C22 | TBD | _PKG_C_0402_NOTHERMALS | The component value could not be normalized into an OOMP ID. |
 | L1 | TBD | _PKG_L_0402 | No supported OOMP component family could be inferred. |
 | L2 | TBD | _PKG_L_0402 | No supported OOMP component family could be inferred. |
-| SJ1 | SJ-SHORT | SJ-SHORT | No supported OOMP component family could be inferred. |
-| SJ2 | SJ-SHORT | SJ-SHORT | No supported OOMP component family could be inferred. |
-| SJ3 | SJ-SHORT | SJ-SHORT | No supported OOMP component family could be inferred. |
-| SJ4 | SJ-SHORT | SJ-SHORT | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -125,7 +121,7 @@ The last fabrication report lists **485 DRC violations** (152 errors and 333 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a3356) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_electrolama_oshcamp23_badge_oshcamp23_badge_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [badge](../../navigation/board_pattern/controller/badge/README.md) / [example_0001](../board_pattern_controller_badge/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [badge](../../navigation/board_pattern/controller/badge/README.md) / [example_0001](../board_pattern_controller_badge/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="OSHCamp 2023 Badge modules">](oomp_normalized/presentation/module_square.svg)
 

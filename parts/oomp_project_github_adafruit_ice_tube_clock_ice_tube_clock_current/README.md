@@ -33,13 +33,13 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **1 of 41 eligible references (2.4%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 36 other references. The PCB contains 33 footprints. The last render placed 0 component models. Check model coverage for C8, R4, JP2, D4, F1, JP1, C10, R1, S1, Q1, Q2, CT1, Q4, D5, BATT0, CT0, R3, S2, D2, C9, IC3, ISP0, R2, C7, DIS1, IC1, S3, R5, SW1, IC2. The match total includes 1 mounting hole. The component BOM excludes them.
+OOMP matched **0 of 41 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 36 other references. The PCB contains 33 footprints. The last render placed 0 component models. Check model coverage for C8, R4, JP2, D4, F1, JP1, C10, R1, S1, Q1, Q2, CT1, Q4, D5, BATT0, CT0, R3, S2, D2, C9, IC3, ISP0, R2, C7, DIS1, IC1, S3, R5, SW1, IC2.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
-| SPK0 | 1 | [`mechanical_mounting_hole_1_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| — | 0 | — | No accepted matches | — |
 
 ### Unmatched parts
 
@@ -84,6 +84,7 @@ OOMP matched **1 of 41 eligible references (2.4%)**. Those matches cover 1 disti
 | S1 | 31-XX | B3F-31XX | No supported OOMP component family could be inferred. |
 | S2 | 31-XX | B3F-31XX | No supported OOMP component family could be inferred. |
 | S3 | 31-XX | B3F-31XX | No supported OOMP component family could be inferred. |
+| SPK0 | PS1240 | PS12 | No supported OOMP component family could be inferred. |
 | SW1 | ALARM | OS102011MA1Q | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -104,7 +105,7 @@ The last fabrication report lists **597 DRC violations** (459 errors and 138 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c3db2e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_ice_tube_clock_ice_tube_clock_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [vfd](../../navigation/board_pattern/display/vfd/README.md) / [example_0001](../board_pattern_display_vfd/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [vfd](../../navigation/board_pattern/display/vfd/README.md) / [example_0001](../board_pattern_display_vfd/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Ice Tube Clock modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -192,7 +193,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B14 · Speaker · SPK0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c3db2e&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [speaker](../../navigation/functional_block/audio/speaker/README.md) / [example_0010](../functional_block_audio_speaker/example/example_0010/README.md) | [SPK0 PS1240](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
+| [B14 · Speaker · SPK0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c3db2e&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [speaker](../../navigation/functional_block/audio/speaker/README.md) / [example_0010](../functional_block_audio_speaker/example/example_0010/README.md) | SPK0 PS1240 (unmatched) |
 
 <a name="circuit-11"></a>
 ### Coin cell · BATT0 · CR1220

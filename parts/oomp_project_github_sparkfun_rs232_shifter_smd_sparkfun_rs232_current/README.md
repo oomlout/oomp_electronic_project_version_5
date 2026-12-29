@@ -17,12 +17,14 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **7 of 11 eligible references (63.6%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 16 footprints. Assembly placement coverage is unavailable.
+OOMP matched **9 of 11 eligible references (81.8%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 16 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
+| C4 | 1 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| D1 | 1 | [`electronic_diode_switching_sod_323_vishay_bas16ws_e3_08`](https://oom.lt/electronic_diode_switching_sod_323_vishay_bas16ws_e3_08) | BAS16 contact map consistent, probable geometry. Representative family only. | awaiting render |
 | D4 | 1 | [`electronic_led_1206_red`](https://oom.lt/electronic_led_1206_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D5 | 1 | [`electronic_led_1206_green`](https://oom.lt/electronic_led_1206_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -33,8 +35,6 @@ OOMP matched **7 of 11 eligible references (63.6%)**. Those matches cover 5 dist
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C4 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
-| D1 | BAS16 | SOD-323 | Component family was inferred, but package size was not. |
 | JP1 | DB9 | DB9 | No supported OOMP component family could be inferred. |
 | U2 | XN04312 | SOT23-6 | No supported OOMP component family could be inferred. |
 
@@ -52,7 +52,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef25de) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_rs232_shifter_smd_sparkfun_rs232_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [rs232](../../navigation/board_pattern/interface/rs232/README.md) / [example_0004](../board_pattern_interface_rs232/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [rs232](../../navigation/board_pattern/interface/rs232/README.md) / [example_0004](../board_pattern_interface_rs232/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Sparkfun RS232 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -68,7 +68,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Rs232 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef25de&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [rs232](../../navigation/functional_block/communication/rs232/README.md) / [transistor_pair](../../navigation/functional_block/communication/rs232/transistor_pair/README.md) / [example_0001](../functional_block_communication_rs232_transistor_pair/example/example_0001/README.md) | U2 XN04312 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · D1 BAS16 (unmatched) · C4 10uF (unmatched) |
+| [B1 · Rs232 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef25de&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [rs232](../../navigation/functional_block/communication/rs232/README.md) / [transistor_pair](../../navigation/functional_block/communication/rs232/transistor_pair/README.md) / [example_0001](../functional_block_communication_rs232_transistor_pair/example/example_0001/README.md) | U2 XN04312 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [D1 BAS16](https://oom.lt/electronic_diode_switching_sod_323_vishay_bas16ws_e3_08) · [C4 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 
 <a name="circuit-2"></a>
 ### Activity · Grn · Red

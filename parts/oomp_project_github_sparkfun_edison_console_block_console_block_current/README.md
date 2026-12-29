@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 39 other references. The PCB contains 47 footprints. Assembly placement coverage is unavailable.
+OOMP matched **25 of 30 eligible references (83.3%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 39 other references. The PCB contains 47 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -38,6 +38,8 @@ OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 15 di
 | R9 | 1 | [`electronic_resistor_0603_22_ohm`](https://oom.lt/electronic_resistor_0603_22_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R13 | 1 | [`electronic_resistor_0603_680000_ohm`](https://oom.lt/electronic_resistor_0603_680000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R14 | 1 | [`electronic_resistor_0603_120000_ohm`](https://oom.lt/electronic_resistor_0603_120000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U4 | 1 | [`electronic_ic_power_management_buck_converter_adjustable_wson_8_2x2_mm_texas_instruments_tps62065dsgt`](https://oom.lt/electronic_ic_power_management_buck_converter_adjustable_wson_8_2x2_mm_texas_instruments_tps62065dsgt) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| U$3 | 1 | [`electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51`](https://oom.lt/electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -48,8 +50,6 @@ OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 15 di
 | L1 | 1.0uH | INDUCTOR-SRP4020 | Component family was inferred, but package size was not. |
 | S1 | POWER | TACTILE_SWITCH-SMD-RIGHT-ANGLE | No supported OOMP component family could be inferred. |
 | U2 | FT231XS-U | SSOP20_L | No supported OOMP component family could be inferred. |
-| U4 | TPS62065 | WSON-8-PAD | No supported OOMP component family could be inferred. |
-| U$3 | EDISON_CONNECTOR_FULLHEADER | DF40C-70DP-0.4(51) | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -65,7 +65,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82a277) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_edison_console_block_console_block_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_uart](../../navigation/board_pattern/interface/usb_uart/README.md) / [example_0006](../board_pattern_interface_usb_uart/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_uart](../../navigation/board_pattern/interface/usb_uart/README.md) / [example_0006](../board_pattern_interface_usb_uart/example/example_0006/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Console Block modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -83,7 +83,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Switching converter · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82a277&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [tps62065](../../navigation/functional_block/power_supply/switching_converter/buck/tps62065/README.md) / [example_0004](../functional_block_power_supply_switching_converter_buck_tps62065/example/example_0004/README.md) | U4 TPS62065 (unmatched) · L1 1.0uH (unmatched) · [R13 680k](https://oom.lt/electronic_resistor_0603_680000_ohm) · [R14 120k](https://oom.lt/electronic_resistor_0603_120000_ohm) · [C9 47pF](https://oom.lt/electronic_capacitor_0603_47_pico_farad) · [C8 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C10 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
+| [B1 · Switching converter · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82a277&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [tps62065](../../navigation/functional_block/power_supply/switching_converter/buck/tps62065/README.md) / [example_0004](../functional_block_power_supply_switching_converter_buck_tps62065/example/example_0004/README.md) | [U4 TPS62065](https://oom.lt/electronic_ic_power_management_buck_converter_adjustable_wson_8_2x2_mm_texas_instruments_tps62065dsgt) · L1 1.0uH (unmatched) · [R13 680k](https://oom.lt/electronic_resistor_0603_680000_ohm) · [R14 120k](https://oom.lt/electronic_resistor_0603_120000_ohm) · [C9 47pF](https://oom.lt/electronic_capacitor_0603_47_pico_farad) · [C8 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C10 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Switch · Q1 · BSS138
@@ -122,7 +122,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · GPIO header · U$3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82a277&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [edison](../../navigation/functional_block/connector/header/edison/README.md) / [example_0001](../functional_block_connector_header_edison/example/example_0001/README.md)<br>U$3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [0_4_mm](../../navigation/functional_block/connector/gpio/header/0_4_mm/README.md) / [dual_row](../../navigation/functional_block/connector/gpio/header/0_4_mm/dual_row/README.md) | U$3 EDISON_CONNECTOR_FULLHEADER (unmatched) |
+| [B8 · GPIO header · U$3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82a277&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [edison](../../navigation/functional_block/connector/header/edison/README.md) / [example_0001](../functional_block_connector_header_edison/example/example_0001/README.md)<br>U$3 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [0_4_mm](../../navigation/functional_block/connector/gpio/header/0_4_mm/README.md) / [dual_row](../../navigation/functional_block/connector/gpio/header/0_4_mm/dual_row/README.md) | [U$3 EDISON_CONNECTOR_FULLHEADER](https://oom.lt/electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51) |
 
 <a name="circuit-7"></a>
 ### Edison · E1 · EDISON_CONNECTOR_FULLMOUNTING_HOLES

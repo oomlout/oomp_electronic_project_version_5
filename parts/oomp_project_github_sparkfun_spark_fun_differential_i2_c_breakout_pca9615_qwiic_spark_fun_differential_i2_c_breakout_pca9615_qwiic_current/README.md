@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **21 of 23 eligible references (91.3%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 40 other references. The PCB contains 35 footprints. The last render placed 14 component models. Check model coverage for J1, J3, J2, J5, U1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **22 of 23 eligible references (95.7%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 40 other references. The PCB contains 35 footprints. The last render placed 14 component models. Check model coverage for J1, J3, J2, J5, U1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,13 +49,13 @@ OOMP matched **21 of 23 eligible references (91.3%)**. Those matches cover 10 di
 | R1, R3, R4, R6 | 4 | [`electronic_resistor_0603_390_ohm`](https://oom.lt/electronic_resistor_0603_390_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2, R5 | 2 | [`electronic_resistor_0603_100_ohm`](https://oom.lt/electronic_resistor_0603_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7, R8 | 2 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | [`electronic_ic_interface_differential_i2c_buffer_tssop_10_nxp_pca9615dpz`](https://oom.lt/electronic_ic_interface_differential_i2c_buffer_tssop_10_nxp_pca9615dpz) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | J3 | RJ45 | RJ45-8 | No supported OOMP component family could be inferred. |
-| U1 | PCA9615 | TSSOP10 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -71,7 +71,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=090baa) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_differential_i2_c_breakout_pca9615_qwiic_spark_fun_differential_i2_c_breakout_pca9615_qwiic_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [differential_i2c](../../navigation/board_pattern/interface/differential_i2c/README.md) / [example_0001](../board_pattern_interface_differential_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [differential_i2c](../../navigation/board_pattern/interface/differential_i2c/README.md) / [example_0001](../board_pattern_interface_differential_i2c/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Differential I2 C Breakout PCA9615 Qwiic modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -87,7 +87,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Buffer · I²C · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=090baa&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [buffer](../../navigation/functional_block/communication/i2c/buffer/README.md) / [pca9615](../../navigation/functional_block/communication/i2c/buffer/pca9615/README.md) / [example_0001](../functional_block_communication_i2c_buffer_pca9615/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · VDD_A to GND<br>↳ Local bypass · C3 1.0uF · VDD_A to GND | U1 PCA9615 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Buffer · I²C · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=090baa&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [buffer](../../navigation/functional_block/communication/i2c/buffer/README.md) / [pca9615](../../navigation/functional_block/communication/i2c/buffer/pca9615/README.md) / [example_0001](../functional_block_communication_i2c_buffer_pca9615/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · VDD_A to GND<br>↳ Local bypass · C3 1.0uF · VDD_A to GND | [U1 PCA9615](https://oom.lt/electronic_ic_interface_differential_i2c_buffer_tssop_10_nxp_pca9615dpz) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C4 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Termination · I²C · 2 × 100

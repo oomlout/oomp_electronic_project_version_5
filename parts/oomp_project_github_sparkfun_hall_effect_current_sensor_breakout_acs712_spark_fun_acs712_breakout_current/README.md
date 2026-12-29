@@ -46,8 +46,8 @@ OOMP matched **2 of 4 eligible references (50.0%)**. Those matches cover 2 disti
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| JP1 | M01-SMTSO-256-ET | SMTSO-256-ET | Component family was inferred, but package size was not. |
-| JP2 | M01-SMTSO-256-ET | SMTSO-256-ET | Component family was inferred, but package size was not. |
+| JP1 | M01-SMTSO-256-ET | SMTSO-256-ET | No supported OOMP component family could be inferred. |
+| JP2 | M01-SMTSO-256-ET | SMTSO-256-ET | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -63,7 +63,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d2d359) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_hall_effect_current_sensor_breakout_acs712_spark_fun_acs712_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0062](../board_pattern_sensor_breakout/example/example_0062/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [current](../../navigation/board_pattern/sensor/current/README.md) / [example_0018](../board_pattern_sensor_current/example/example_0018/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun ACS712 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

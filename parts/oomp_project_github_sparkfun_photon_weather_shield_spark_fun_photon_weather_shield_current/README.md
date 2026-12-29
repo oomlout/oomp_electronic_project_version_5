@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **20 of 36 eligible references (55.6%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 50 other references. The PCB contains 46 footprints. Assembly placement coverage is unavailable.
+OOMP matched **22 of 36 eligible references (61.1%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 50 other references. The PCB contains 46 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -25,6 +25,7 @@ OOMP matched **20 of 36 eligible references (55.6%)**. Those matches cover 7 dis
 | --- | ---: | --- | --- | --- |
 | C1, C8 | 2 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C2, C5, C6, C7 | 4 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| C13, C14 | 2 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | JP1, JP4 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP2, JP3 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R17 | 2 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -35,8 +36,6 @@ OOMP matched **20 of 36 eligible references (55.6%)**. Those matches cover 7 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C13 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
-| C14 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
 | D5 | 250mA/100V | SOD-323 | Component family was inferred, but package size was not. |
 | D6 | 250mA/100V | SOD-323 | Component family was inferred, but package size was not. |
 | D7 | 250mA/100V | SOD-323 | Component family was inferred, but package size was not. |
@@ -66,7 +65,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6d244f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_photon_weather_shield_spark_fun_photon_weather_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_shield](../../navigation/board_pattern/sensor_shield/README.md) / [i2c](../../navigation/board_pattern/sensor_shield/i2c/README.md) / [example_0006](../board_pattern_sensor_shield_i2c/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [environmental](../../navigation/board_pattern/sensor/environmental/README.md) / [weather](../../navigation/board_pattern/sensor/environmental/weather/README.md) / [example_0003](../board_pattern_sensor_environmental_weather/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Photon Weather Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -102,7 +101,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6d244f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5205](../../navigation/functional_block/power_supply/linear_regulator/mic5205/README.md) / [example_0010](../functional_block_power_supply_linear_regulator_mic5205/example/example_0010/README.md)<br>↳ Output bypass · C1 1.0uF · 3.3V to GND<br>↳ Output bypass · C14 10uF · 3.3V to GND<br>↳ Output bypass · C2 0.1uF · 3.3V to GND | U1 3.3V MIC5205 (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · C14 10uF (unmatched) |
+| [B5 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6d244f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5205](../../navigation/functional_block/power_supply/linear_regulator/mic5205/README.md) / [example_0010](../functional_block_power_supply_linear_regulator_mic5205/example/example_0010/README.md)<br>↳ Output bypass · C1 1.0uF · 3.3V to GND<br>↳ Output bypass · C14 10uF · 3.3V to GND<br>↳ Output bypass · C2 0.1uF · 3.3V to GND | U1 3.3V MIC5205 (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C14 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 
 <a name="circuit-4"></a>
 ### Environmental sensor · U2 · HTU21D
@@ -129,7 +128,7 @@ The sensor measures environmental conditions and makes the readings available to
 | Circuit and taxonomy | Components |
 |---|---|
 | [B8 · Capacitor · C6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6d244f&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1185](../functional_block_analog_capacitor/example/example_1185/README.md) | [C6 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B9 · Capacitor · C13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6d244f&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1186](../functional_block_analog_capacitor/example/example_1186/README.md) | C13 10uF (unmatched) |
+| [B9 · Capacitor · C13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6d244f&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1186](../functional_block_analog_capacitor/example/example_1186/README.md) | [C13 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 
 <a name="circuit-7"></a>
 ### Rail bias · 3 × 1K · 2 × 4.7K

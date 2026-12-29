@@ -43,7 +43,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa7c6e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_proto_board_wombat_pth_spark_fun_protoboard_pth_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [example_0003](../board_pattern_unclassified/example/example_0003/README.md)
+Pattern awaiting review · [board_pattern](../../navigation/board_pattern/README.md) / [example_0045](../board_pattern/example/example_0045/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Protoboard PTH modules">](oomp_normalized/presentation/module_square.svg)
 

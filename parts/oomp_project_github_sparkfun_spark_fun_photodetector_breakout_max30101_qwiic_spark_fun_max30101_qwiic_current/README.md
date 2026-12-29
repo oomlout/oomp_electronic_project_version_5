@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **26 of 32 eligible references (81.2%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 65 other references. The PCB contains 65 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **27 of 32 eligible references (84.4%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 65 other references. The PCB contains 65 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -36,6 +36,7 @@ OOMP matched **26 of 32 eligible references (81.2%)**. Those matches cover 13 di
 | R5 | 1 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R14, R15, R16, R17 | 4 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U3 | 1 | [`electronic_ic_power_management_boost_converter_msop_8_diodes_incorporated_pam2401scadj`](https://oom.lt/electronic_ic_power_management_boost_converter_msop_8_diodes_incorporated_pam2401scadj) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -46,7 +47,6 @@ OOMP matched **26 of 32 eligible references (81.2%)**. Those matches cover 13 di
 | Q8 | 20V/0.2A/8MHz/1.2Ω/1Vth | SOT-416FL | Component family was inferred, but package size was not. |
 | U1 | 1.8V/100mA | SC70 | No supported OOMP component family could be inferred. |
 | U2 | MAX30101EFD | 14_PIN_OESIP | No supported OOMP component family could be inferred. |
-| U3 | PAM2401 | MSOP8 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -62,7 +62,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=733f16) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_photodetector_breakout_max30101_qwiic_spark_fun_max30101_qwiic_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0142](../board_pattern_sensor_breakout_i2c/example/example_0142/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [heart_rate](../../navigation/board_pattern/sensor/heart_rate/README.md) / [optical](../../navigation/board_pattern/sensor/heart_rate/optical/README.md) / [example_0002](../board_pattern_sensor_heart_rate_optical/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun MAX30101 Qwiic modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -83,7 +83,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Switching converter · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=733f16&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [pam2401](../../navigation/functional_block/power_supply/switching_converter/boost/pam2401/README.md) / [example_0002](../functional_block_power_supply_switching_converter_boost_pam2401/example/example_0002/README.md)<br>↳ Input bypass · C2 10uF · 3.3V to GND (inferred, 2.56 mm)<br>↳ Input bypass · C5 10uF · 3.3V to GND<br>↳ Output bypass · C6 22uF · 5V to GND<br>↳ Output bypass · C7 10uF · 5V to GND | U3 PAM2401 (unmatched) · L1 2.2μH (unmatched) · [R1 750K](https://oom.lt/electronic_resistor_0603_750000_ohm) · [R4 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [C5 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) · [C6 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C7 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) |
+| [B1 · Switching converter · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=733f16&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [pam2401](../../navigation/functional_block/power_supply/switching_converter/boost/pam2401/README.md) / [example_0002](../functional_block_power_supply_switching_converter_boost_pam2401/example/example_0002/README.md)<br>↳ Input bypass · C2 10uF · 3.3V to GND (inferred, 2.56 mm)<br>↳ Input bypass · C5 10uF · 3.3V to GND<br>↳ Output bypass · C6 22uF · 5V to GND<br>↳ Output bypass · C7 10uF · 5V to GND | [U3 PAM2401](https://oom.lt/electronic_ic_power_management_boost_converter_msop_8_diodes_incorporated_pam2401scadj) · L1 2.2μH (unmatched) · [R1 750K](https://oom.lt/electronic_resistor_0603_750000_ohm) · [R4 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [C5 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) · [C6 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C7 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) |
 | [B11 · Local bypass for U3 (inferred) · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=733f16&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1020](../functional_block_power_supply_bypass/example/example_1020/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) |
 
 <a name="circuit-2"></a>

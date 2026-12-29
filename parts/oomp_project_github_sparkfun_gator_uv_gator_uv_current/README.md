@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 15 eligible references (66.7%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 49 other references. The PCB contains 53 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **11 of 15 eligible references (73.3%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 49 other references. The PCB contains 53 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -26,6 +26,7 @@ OOMP matched **10 of 15 eligible references (66.7%)**. Those matches cover 6 dis
 | C4 | 1 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP3, JP4 | 2 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| Q1 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | R1, R2, R4, R5 | 4 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R6 | 1 | [`electronic_resistor_0603_300000_ohm`](https://oom.lt/electronic_resistor_0603_300000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -37,7 +38,6 @@ OOMP matched **10 of 15 eligible references (66.7%)**. Those matches cover 6 dis
 | D2 | 3.6V | SOD-323 | Component family was inferred, but package size was not. |
 | D3 | 3.6V | SOD-323 | Component family was inferred, but package size was not. |
 | D4 | 3.6V | SOD-323 | Component family was inferred, but package size was not. |
-| Q1 | 2.5A/30V/105mΩ | SOT23-3 | Component family was inferred, but package size was not. |
 | U1 | VEML6070 | VEML6070 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -54,7 +54,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c5865a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_gator_uv_gator_uv_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0268](../board_pattern_sensor_breakout_i2c/example/example_0268/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [optical](../../navigation/board_pattern/sensor/optical/README.md) / [ultraviolet](../../navigation/board_pattern/sensor/optical/ultraviolet/README.md) / [example_0010](../board_pattern_sensor_optical_ultraviolet/example/example_0010/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="gator UV modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -111,7 +111,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c5865a&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0305](../functional_block_analog_transistor/example/example_0305/README.md) | Q1 2.5A/30V/105mΩ (unmatched) |
+| [B10 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c5865a&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0305](../functional_block_analog_transistor/example/example_0305/README.md) | [Q1 2.5A/30V/105mΩ](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) |
 
 <a name="circuit-7"></a>
 ### Contact · 8 × GATORGATOR_MINI

@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 50 other references. The PCB contains 54 footprints. Assembly placement coverage is unavailable.
+OOMP matched **24 of 30 eligible references (80.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 50 other references. The PCB contains 54 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -30,6 +30,7 @@ OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 10 di
 | JP1, JP3 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | PWR0 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| Q1 | 1 | [`electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7`](https://oom.lt/electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | Q2 | 1 | [`electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138`](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R3 | 2 | [`electronic_resistor_0402_22_ohm`](https://oom.lt/electronic_resistor_0402_22_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2, R4, R5, R6, R7 | 5 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -39,7 +40,6 @@ OOMP matched **23 of 30 eligible references (76.7%)**. Those matches cover 10 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | PTC1 | 500mA | 0805-NO | No supported OOMP component family could be inferred. |
-| Q1 | DMG3415UFY | DFN2015-3 | Component family was inferred, but package size was not. |
 | U1 | MAX3421E | PQFP32_5X5MM | No supported OOMP component family could be inferred. |
 | X3 | MicroUSB | SHOU_MICROXNJ073 | No supported OOMP component family could be inferred. |
 | Y1 | 12MHz/12pF | CRYSTAL_2.5X2 | Component family was inferred, but package size was not. |
@@ -60,7 +60,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bb6eef) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_usb_host_bff_pcb_adafruit_usb_host_bff_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [usb_host](../../navigation/board_pattern/usb_host/README.md) / [spi](../../navigation/board_pattern/usb_host/spi/README.md) / [example_0001](../board_pattern_usb_host_spi/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_host](../../navigation/board_pattern/interface/usb_host/README.md) / [example_0003](../board_pattern_interface_usb_host/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit USB Host BFF modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -85,7 +85,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Load switch · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bb6eef&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0012](../functional_block_power_supply_load_switch/example/example_0012/README.md) | Q1 DMG3415UFY (unmatched) · [Q2 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R4 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R7 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · SJ1 SOLDERJUMPER (unmatched) · SJ2 SOLDERJUMPER (unmatched) |
+| [B2 · Load switch · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bb6eef&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0012](../functional_block_power_supply_load_switch/example/example_0012/README.md) | [Q1 DMG3415UFY](https://oom.lt/electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7) · [Q2 BSS138](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) · [R4 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R7 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · SJ1 SOLDERJUMPER (unmatched) · SJ2 SOLDERJUMPER (unmatched) |
 
 <a name="circuit-3"></a>
 ### USB · Z3 · PGB1010402

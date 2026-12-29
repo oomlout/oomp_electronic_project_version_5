@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **42 of 49 eligible references (85.7%)**. Those matches cover 28 distinct catalogue entries. The matcher excluded 146 other references. The PCB contains 147 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **42 of 44 eligible references (95.5%)**. Those matches cover 28 distinct catalogue entries. The matcher excluded 151 other references. The PCB contains 147 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -57,11 +57,6 @@ OOMP matched **42 of 49 eligible references (85.7%)**. Those matches cover 28 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | J8 | JST_Locking_4 | SparkFun-Connector:JST_1x04_P1.25mm_Locking_Horizontal_SMD | Component family was inferred, but package size was not. |
-| TP1 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP2 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP3 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP4 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP5 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
 | U3 | mosaic-G5 P3 | SparkFun-GNSS:Septentrio_mosaic-G5_LGA54 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -78,7 +73,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ce13b9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_gnss_mosaic_g5_p3_spark_fun_gnss_mosaic_g5_p3_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [breakout](../../navigation/board_pattern/gnss/breakout/README.md) / [example_0008](../board_pattern_gnss_breakout/example/example_0008/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0033](../board_pattern_gnss/example/example_0033/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun Allband GNSS RTK Breakout - mosaic-G5 P3 modules">](oomp_normalized/presentation/module_square.svg)
 

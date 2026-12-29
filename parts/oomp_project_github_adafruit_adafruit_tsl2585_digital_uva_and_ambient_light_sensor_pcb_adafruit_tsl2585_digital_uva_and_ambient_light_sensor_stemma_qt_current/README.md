@@ -55,7 +55,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b5e3d2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tsl2585_digital_uva_and_ambient_light_sensor_pcb_adafruit_tsl2585_digital_uva_and_ambient_light_sensor_stemma_qt_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0240](../board_pattern_sensor_breakout_i2c/example/example_0240/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [optical](../../navigation/board_pattern/sensor/optical/README.md) / [ultraviolet](../../navigation/board_pattern/sensor/optical/ultraviolet/README.md) / [example_0009](../board_pattern_sensor_optical_ultraviolet/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit TSL2585 Digital UVA and Ambient Light Sensor - STEMMA QT modules">](oomp_normalized/presentation/module_square.svg)
 

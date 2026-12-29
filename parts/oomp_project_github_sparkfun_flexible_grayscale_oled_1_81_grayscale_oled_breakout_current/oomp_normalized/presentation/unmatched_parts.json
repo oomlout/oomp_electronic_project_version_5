@@ -1,5 +1,5 @@
 {
-  "count": 5,
+  "count": 3,
   "components": [
     {
       "reference": "D1",
@@ -56,8 +56,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.4461,
+            "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+            "score": 0.4512,
             "reasons": [
               "same component family"
             ]
@@ -93,6 +93,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_diode_zener_sod_123_onsemi_mmsz5231bt1g",
+            "score": 0.15,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_diode_rectifier_r_1_mdd_microdiode_semiconductor_1a7g",
             "score": 0.1483,
             "reasons": [
@@ -114,15 +121,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_bridge_rectifier_kbpc_8_mdd_microdiode_semiconductor_kbpc1010",
-            "score": 0.1407,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_tvs_array_sot_143_littelfuse_sp0503bahtg",
-            "score": 0.1368,
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.1422,
             "reasons": [
               "same component family"
             ]
@@ -165,6 +165,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_inductor_0402_4_7_nano_henry",
+            "score": 0.1326,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
             "score": 0.1318,
             "reasons": [
@@ -184,75 +191,10 @@
             "reasons": [
               "same component family"
             ]
-          },
-          {
-            "oomp_id": "electronic_inductor_1206_2_2_micro_henry",
-            "score": 0.0977,
-            "reasons": [
-              "same component family"
-            ]
           }
         ]
       },
       "generated_directory": "components/L1"
-    },
-    {
-      "reference": "U1",
-      "fields": {
-        "reference": "U1",
-        "value": "AP3012",
-        "footprint": "SOT23-5",
-        "library_id": "working-eagle-import:AP3012",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "AP3012",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U1"
-    },
-    {
-      "reference": "U3",
-      "fields": {
-        "reference": "U3",
-        "value": "TXB0104",
-        "footprint": "SO14",
-        "library_id": "working-eagle-import:TXB0104PWRSOIC14",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TXB0104",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U3"
     }
   ]
 }

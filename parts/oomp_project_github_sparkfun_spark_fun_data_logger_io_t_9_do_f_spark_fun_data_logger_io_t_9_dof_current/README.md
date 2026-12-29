@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **65 of 80 eligible references (81.2%)**. Those matches cover 20 distinct catalogue entries. The matcher excluded 195 other references. The PCB contains 158 footprints. The last render placed 60 component models. Check model coverage for U5, U10, D4, U7, J4, U9, U4, D6, U2, U1, D5, S1, D2, J2, S2, Q1, J1, D7, U8, J3.
+OOMP matched **66 of 80 eligible references (82.5%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 195 other references. The PCB contains 158 footprints. The last render placed 60 component models. Check model coverage for U5, U10, D4, U7, J4, U9, U4, D6, U2, U1, D5, S1, D2, J2, S2, Q1, J1, D7, U8, J3.
 
 ### Matched parts
 
@@ -59,6 +59,7 @@ OOMP matched **65 of 80 eligible references (81.2%)**. Those matches cover 20 di
 | R16, R19 | 2 | [`electronic_resistor_0402_2200_ohm`](https://oom.lt/electronic_resistor_0402_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U2 | 1 | [`electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c`](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | U3, U6 | 2 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U4 | 1 | [`electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10`](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -73,7 +74,6 @@ OOMP matched **65 of 80 eligible references (81.2%)**. Those matches cover 20 di
 | S1 | RESET | TACTILE_SWITCH_SMD_RIGHT_ANGLE | No supported OOMP component family could be inferred. |
 | S2 | BOOT | TACTILE_SWITCH_SMD_RIGHT_ANGLE | No supported OOMP component family could be inferred. |
 | U1 | ESP-WROOM-32E | ESP-WROOM-32D-NARROW | No supported OOMP component family could be inferred. |
-| U4 | MAX17048 | DFN-8 | No supported OOMP component family could be inferred. |
 | U5 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U7 | ISM330DHCX | LGA-14L | No supported OOMP component family could be inferred. |
 | U8 | MMC5983MA_QFN16 | LGA-16-3X3MM-4X4PINS | No supported OOMP component family could be inferred. |
@@ -94,7 +94,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b4395f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_data_logger_io_t_9_do_f_spark_fun_data_logger_io_t_9_dof_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [esp32](../../navigation/board_pattern/data_logger/esp32/README.md) / [example_0002](../board_pattern_data_logger_esp32/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [example_0007](../board_pattern_data_logger/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Data Logger Io T 9 DOF modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -251,7 +251,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B35 · Fuel gauge · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b4395f&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0012](../functional_block_battery_fuel_gauge/example/example_0012/README.md) | U4 MAX17048 (unmatched) |
+| [B35 · Fuel gauge · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b4395f&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0012](../functional_block_battery_fuel_gauge/example/example_0012/README.md) | [U4 MAX17048](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) |
 
 <a name="circuit-18"></a>
 ### Usb uart · U2 · CH340C

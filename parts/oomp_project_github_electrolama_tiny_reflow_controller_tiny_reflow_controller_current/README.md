@@ -95,7 +95,7 @@ The last fabrication report lists **221 DRC violations** (118 errors and 103 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72705e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_electrolama_tiny_reflow_controller_tiny_reflow_controller_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [reflow](../../navigation/board_pattern/controller/reflow/README.md) / [example_0001](../board_pattern_controller_reflow/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [reflow](../../navigation/board_pattern/controller/reflow/README.md) / [example_0001](../board_pattern_controller_reflow/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Tiny Reflow Controller modules">](oomp_normalized/presentation/module_square.svg)
 

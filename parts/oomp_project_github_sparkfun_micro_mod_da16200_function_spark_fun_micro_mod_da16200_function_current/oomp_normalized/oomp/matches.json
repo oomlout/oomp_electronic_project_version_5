@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "1af94f7cdbe435744c1d195b0c5d9a526a7cc8d0a9f8c5ab31a48477cf5f0ec7",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "522865c865d169257fb38ab1417f455d8ed717fc8c5a5772fbfcd2277933e473",
   "pcb_sha256": "5627697f4d9b3a0b55d19166a380fa40d440bf609f2a9206fbc90b2c179c227e",
   "references": {
     "#GND1": {
@@ -874,15 +874,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4928,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.5019,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4841,
+          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+          "score": 0.4928,
           "reasons": [
             "same component family"
           ]
@@ -927,15 +927,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4928,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.5019,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4841,
+          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+          "score": 0.4928,
           "reasons": [
             "same component family"
           ]
@@ -1123,8 +1123,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.2994,
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.3107,
           "reasons": [
             "same component family"
           ]
@@ -1178,7 +1178,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -1547,21 +1547,22 @@
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "CH340E_MSOP10",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U3": {
       "status": "matched",

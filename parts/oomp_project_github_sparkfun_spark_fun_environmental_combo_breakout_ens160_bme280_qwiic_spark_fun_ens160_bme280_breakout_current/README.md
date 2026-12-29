@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **23 of 26 eligible references (88.5%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 72 other references. The PCB contains 67 footprints. The last render placed 18 component models. Check model coverage for INT0, U3, U1, U2. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **25 of 26 eligible references (96.2%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 72 other references. The PCB contains 67 footprints. The last render placed 18 component models. Check model coverage for INT0, U3, U1, U2. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -51,14 +51,14 @@ OOMP matched **23 of 26 eligible references (88.5%)**. Those matches cover 12 di
 | R2 | 1 | [`electronic_resistor_0402_4700_ohm`](https://oom.lt/electronic_resistor_0402_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0402_100000_ohm`](https://oom.lt/electronic_resistor_0402_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R13, R14 | 2 | [`electronic_resistor_0402_2200_ohm`](https://oom.lt/electronic_resistor_0402_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| U3 | 1 | [`electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280`](https://oom.lt/electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| U1 | AP2127K-1.8V | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | ENS160 | LGA-9 | No supported OOMP component family could be inferred. |
-| U3 | BME280 | LGA-8-2.5X2.5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -74,7 +74,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=91f4a3) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_environmental_combo_breakout_ens160_bme280_qwiic_spark_fun_ens160_bme280_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0181](../board_pattern_sensor_breakout_i2c/example/example_0181/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [environmental](../../navigation/board_pattern/sensor/environmental/README.md) / [multi_parameter](../../navigation/board_pattern/sensor/environmental/multi_parameter/README.md) / [example_0005](../board_pattern_sensor_environmental_multi_parameter/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun ENS160 BME280 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -120,7 +120,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=91f4a3&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2127](../../navigation/functional_block/power_supply/linear_regulator/ap2127/README.md) / [example_0030](../functional_block_power_supply_linear_regulator_ap2127/example/example_0030/README.md)<br>↳ Input bypass · C2 1.0uF · 3.3V to GND<br>↳ Output bypass · C5 1.0uF · 1.8V to GND | U1 AP2127K-1.8V (unmatched) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C5 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
+| [B4 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=91f4a3&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2127](../../navigation/functional_block/power_supply/linear_regulator/ap2127/README.md) / [example_0030](../functional_block_power_supply_linear_regulator_ap2127/example/example_0030/README.md)<br>↳ Input bypass · C2 1.0uF · 3.3V to GND<br>↳ Output bypass · C5 1.0uF · 1.8V to GND | [U1 AP2127K-1.8V](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C5 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
 
 <a name="circuit-5"></a>
 ### Environmental sensor · U3 · BME280
@@ -129,7 +129,7 @@ The sensor measures environmental conditions and makes the readings available to
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Environmental sensor · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=91f4a3&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bme280](../../navigation/functional_block/sensor/environmental/bme280/README.md) / [example_0014](../functional_block_sensor_environmental_bme280/example/example_0014/README.md)<br>↳ Local bypass · C1 0.1uF · 3.3V to GND<br>↳ Local bypass · C6 0.1uF · 3.3V to GND | U3 BME280 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B5 · Environmental sensor · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=91f4a3&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bme280](../../navigation/functional_block/sensor/environmental/bme280/README.md) / [example_0014](../functional_block_sensor_environmental_bme280/example/example_0014/README.md)<br>↳ Local bypass · C1 0.1uF · 3.3V to GND<br>↳ Local bypass · C6 0.1uF · 3.3V to GND | [U3 BME280](https://oom.lt/electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
 
 <a name="circuit-6"></a>
 ### Environmental sensor · U2 · ENS160

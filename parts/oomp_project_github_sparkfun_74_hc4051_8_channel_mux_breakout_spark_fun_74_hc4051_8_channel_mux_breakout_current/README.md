@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **6 of 8 eligible references (75.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 15 other references. The PCB contains 14 footprints. The last render placed 4 component models. Check model coverage for JP1, U1. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **6 of 7 eligible references (85.7%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 14 footprints. The last render placed 4 component models. Check model coverage for JP1, U1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,7 +49,6 @@ OOMP matched **6 of 8 eligible references (75.0%)**. Those matches cover 5 disti
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| JP1 | VEE-GND | PAD-JUMPER-2-NC_BY_PASTE_NO_SILK | No supported OOMP component family could be inferred. |
 | U1 | 744051BQHC | DHVQFN-16-2.5X3.5MM | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -66,7 +65,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=88112e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_74_hc4051_8_channel_mux_breakout_spark_fun_74_hc4051_8_channel_mux_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog_multiplexer](../../navigation/board_pattern/analog_multiplexer/README.md) / [example_0002](../board_pattern_analog_multiplexer/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [multiplexer](../../navigation/board_pattern/analog/multiplexer/README.md) / [example_0002](../board_pattern_analog_multiplexer/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun 74 HC4051 8 Channel Mux Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

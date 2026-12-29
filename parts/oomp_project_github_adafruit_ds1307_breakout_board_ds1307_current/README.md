@@ -37,12 +37,13 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **1 of 7 eligible references (14.3%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 10 footprints. The last render placed 1 component model. Check model coverage for R2, Q1, BAT0, IC3, R1, C1.
+OOMP matched **2 of 7 eligible references (28.6%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 10 footprints. The last render placed 1 component model. Check model coverage for R2, Q1, BAT0, IC3, R1, C1.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
+| IC3 | 1 | [`electronic_ic_clock_management_real_time_clock_calendar_dip_8_maxim_integrated_ds1307n_plus`](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_dip_8_maxim_integrated_ds1307n_plus) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_5_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
@@ -51,7 +52,6 @@ OOMP matched **1 of 7 eligible references (14.3%)**. Those matches cover 1 disti
 | --- | --- | --- | --- |
 | BAT0 | CR1220 | CR1220-THM | No supported OOMP component family could be inferred. |
 | C1 | 0.1uF | C025-025X050 | Component family was inferred, but package size was not. |
-| IC3 | DS1307 | DIL08 | No supported OOMP component family could be inferred. |
 | Q1 | 32.768 | TC38H | Component family was inferred, but package size was not. |
 | R1 | 2.2k | 0207_10 | Component family was inferred, but package size was not. |
 | R2 | 2.2K | 0207_10 | Component family was inferred, but package size was not. |
@@ -74,7 +74,7 @@ The last fabrication report lists **58 DRC violations** (1 errors and 57 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_ds1307_breakout_board_ds1307_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [realtime](../../navigation/board_pattern/clock/realtime/README.md) / [i2c](../../navigation/board_pattern/clock/realtime/i2c/README.md) / [example_0001](../board_pattern_clock_realtime_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [realtime](../../navigation/board_pattern/clock/realtime/README.md) / [example_0003](../board_pattern_clock_realtime/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="DS1307 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -97,7 +97,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Realtime · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds1307](../../navigation/functional_block/clock/realtime/ds1307/README.md) / [example_0001](../functional_block_clock_realtime_ds1307/example/example_0001/README.md) | IC3 DS1307 (unmatched) |
+| [B2 · Realtime · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fbea0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds1307](../../navigation/functional_block/clock/realtime/ds1307/README.md) / [example_0001](../functional_block_clock_realtime_ds1307/example/example_0001/README.md) | [IC3 DS1307](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_dip_8_maxim_integrated_ds1307n_plus) |
 
 <a name="circuit-3"></a>
 ### Coin cell · BAT0 · CR1220

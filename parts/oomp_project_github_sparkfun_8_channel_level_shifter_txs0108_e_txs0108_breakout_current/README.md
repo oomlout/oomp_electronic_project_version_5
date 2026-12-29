@@ -49,7 +49,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee0387) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_8_channel_level_shifter_txs0108_e_txs0108_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [level_translation](../../navigation/board_pattern/interface/level_translation/README.md) / [example_0008](../board_pattern_interface_level_translation/example/example_0008/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [level_translation](../../navigation/board_pattern/interface/level_translation/README.md) / [example_0008](../board_pattern_interface_level_translation/example/example_0008/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="TXS0108 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "54232e1f443a0cb9e1339a4cc082bb65f6335730225f6e607760d9d7cb26c0fe",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "9ea9c316470233dbc7333082ee5a41005715e55097a2bad8f13ac1515b988b09",
   "pcb_sha256": "5c1c602430d2a45561bc5a5e89d0113cb6e54d84bcdb035a2b96e1df4d6cdf27",
   "references": {
     "#GND1": {
@@ -1116,7 +1116,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -1133,7 +1133,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -1189,10 +1189,10 @@
       "candidates": []
     },
     "L1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_inductor_0402_3_9_nano_henry",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_inductor_0402_3_9_nano_henry",
       "inferred": {
         "kind": "inductor",
@@ -1201,45 +1201,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_inductor_0603_33_nano_henry",
-          "score": 0.3723,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0603_10_micro_henry",
-          "score": 0.3413,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
-          "score": 0.3377,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
-          "score": 0.3377,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0805_1_micro_henry",
-          "score": 0.336,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "LOGO1": {
       "status": "not_applicable",
@@ -1373,7 +1337,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1390,7 +1354,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },

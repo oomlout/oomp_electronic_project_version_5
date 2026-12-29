@@ -48,7 +48,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b2ff66) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_infrared_proximity_breakout_vcnl4000_spark_fun_infrared_proximity_breakout_vcnl4000_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0234](../board_pattern_sensor_breakout_i2c/example/example_0234/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [optical](../../navigation/board_pattern/sensor/optical/README.md) / [proximity](../../navigation/board_pattern/sensor/optical/proximity/README.md) / [example_0011](../board_pattern_sensor_optical_proximity/example/example_0011/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Infrared Proximity Breakout VCNL4000 modules">](oomp_normalized/presentation/module_square.svg)
 

@@ -71,7 +71,7 @@ The last fabrication report lists **49 DRC violations** (1 errors and 48 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=79e3a5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_electrolama_tpm_modules_tpm_module_14pin_lpc_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [security](../../navigation/board_pattern/security/README.md) / [lpc](../../navigation/board_pattern/security/lpc/README.md) / [example_0001](../board_pattern_security_lpc/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [security](../../navigation/board_pattern/security/README.md) / [tpm](../../navigation/board_pattern/security/tpm/README.md) / [example_0001](../board_pattern_security_tpm/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="TPM Module 14 Pin LPC modules">](oomp_normalized/presentation/module_square.svg)
 

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "fe1f36818b11dbe2b6e0f3e76ef9ea2d1a85610934a553a8f5d64c4ccac3916e",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "c41a6ba1138ed9df410a20d9112fa193151f4afdd249a41ca9358d2234e52507",
   "pcb_sha256": "dc006aea448f17875eba424c74935b58c7fda4ff153c90737045b0f40bb07c4d",
   "references": {
     "#GND1": {
@@ -191,21 +191,22 @@
       "candidates": []
     },
     "IC1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MPR121",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "JP1": {
       "status": "not_applicable",
@@ -429,7 +430,7 @@
       "candidates": []
     },
     "SJ1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -441,7 +442,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper formed by exposed copper pads."
       ],
       "candidates": []
     },

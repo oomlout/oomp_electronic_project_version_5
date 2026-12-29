@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 14 eligible references (78.6%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 38 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **12 of 14 eligible references (85.7%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 38 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -27,6 +27,7 @@ OOMP matched **11 of 14 eligible references (78.6%)**. Those matches cover 9 dis
 | C2 | 1 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D2 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| D3 | 1 | [`electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g`](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | JP1, JP3 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -37,7 +38,6 @@ OOMP matched **11 of 14 eligible references (78.6%)**. Those matches cover 9 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D3 | NSR0320 | SOD-323 | Component family was inferred, but package size was not. |
 | X1 | MAX4544 | SOT23-6 | No supported OOMP component family could be inferred. |
 | X4 | JST PH 3 | JSTPH3 | No supported OOMP component family could be inferred. |
 
@@ -55,7 +55,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8776b1) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_stemma_analog_spdt_switch_pcb_adafruit_stemma_analog_spdt_switch_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog_switch](../../navigation/board_pattern/analog_switch/README.md) / [example_0002](../board_pattern_analog_switch/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [switch](../../navigation/board_pattern/analog/switch/README.md) / [example_0002](../board_pattern_analog_switch/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit STEMMA Analog SPDT Switch modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -86,7 +86,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Diode · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8776b1&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0160](../functional_block_analog_diode/example/example_0160/README.md) | D3 NSR0320 (unmatched) |
+| [B3 · Diode · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8776b1&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0160](../functional_block_analog_diode/example/example_0160/README.md) | [D3 NSR0320](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g) |
 
 <a name="circuit-4"></a>
 ### Switch · X1 · MAX4544

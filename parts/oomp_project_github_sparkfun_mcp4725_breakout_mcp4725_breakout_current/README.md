@@ -50,7 +50,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ee3a4c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mcp4725_breakout_mcp4725_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_converter](../../navigation/board_pattern/data_converter/README.md) / [example_0004](../board_pattern_data_converter/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [dac](../../navigation/board_pattern/analog/dac/README.md) / [example_0009](../board_pattern_analog_dac/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="MCP4725 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

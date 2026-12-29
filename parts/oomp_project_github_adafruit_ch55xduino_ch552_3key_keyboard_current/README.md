@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **6 of 10 eligible references (60.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 11 other references. The PCB contains 11 footprints. Assembly placement coverage is unavailable.
+OOMP matched **7 of 10 eligible references (70.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 11 other references. The PCB contains 11 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -26,6 +26,7 @@ OOMP matched **6 of 10 eligible references (60.0%)**. Those matches cover 4 dist
 | C1, C2 | 2 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | LED2 | 1 | [`electronic_led_0805`](https://oom.lt/electronic_led_0805) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R3 | 2 | [`electronic_resistor_0805_20000_ohm`](https://oom.lt/electronic_resistor_0805_20000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g`](https://oom.lt/electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 | USB1 | 1 | [`electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb`](https://oom.lt/electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -35,7 +36,6 @@ OOMP matched **6 of 10 eligible references (60.0%)**. Those matches cover 4 dist
 | KEY1 | KEYSWITCH-SMDLED-MXHSPCB-1U-SMDLED | MXHSPCB-1U-SMDLED | Component family was inferred, but package size was not. |
 | KEY2 | KEYSWITCH-SMDLED-MXHSPCB-1U-SMDLED | MXHSPCB-1U-SMDLED | Component family was inferred, but package size was not. |
 | KEY3 | KEYSWITCH-SMDLED-MXHSPCB-1U-SMDLED | MXHSPCB-1U-SMDLED | Component family was inferred, but package size was not. |
-| U2 | CH552G | MY_IC_SO16 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -51,7 +51,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1846ab) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_ch55xduino_ch552_3key_keyboard_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [keyboard](../../navigation/board_pattern/keyboard/README.md) / [example_0001](../board_pattern_keyboard/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [keyboard](../../navigation/board_pattern/input/keyboard/README.md) / [example_0001](../board_pattern_input_keyboard/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ch552 3key keyboard modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -74,7 +74,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1846ab&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [ch552g](../../navigation/functional_block/controller/microcontroller/ch552g/README.md) / [example_0001](../functional_block_controller_microcontroller_ch552g/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · +5V to GND | U2 CH552G (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B2 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1846ab&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [ch552g](../../navigation/functional_block/controller/microcontroller/ch552g/README.md) / [example_0001](../functional_block_controller_microcontroller_ch552g/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · +5V to GND | [U2 CH552G](https://oom.lt/electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
 <a name="circuit-3"></a>
 ### Resistor · R1 · 20K

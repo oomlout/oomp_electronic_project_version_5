@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **62 of 75 eligible references (82.7%)**. Those matches cover 20 distinct catalogue entries. The matcher excluded 166 other references. The PCB contains 179 footprints. The last render placed 58 component models. Check model coverage for USB-NEO0, USB-ZED0, U6, D6, U5, J1, U4, D5, D1, BT1, U1, U7, D3. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **63 of 75 eligible references (84.0%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 166 other references. The PCB contains 179 footprints. The last render placed 58 component models. Check model coverage for USB-NEO0, USB-ZED0, U6, D6, U5, J1, U4, D5, D1, BT1, U1, U7, D3. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -42,6 +42,7 @@ OOMP matched **62 of 75 eligible references (82.7%)**. Those matches cover 20 di
 | C1, C7 | 2 | [`electronic_capacitor_0603_47_pico_farad`](https://oom.lt/electronic_capacitor_0603_47_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C2, C3, C4, C6, C8, C9 | 6 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C5, C10, C11 | 3 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1 | 1 | [`electronic_diode_esd_0402_littelfuse_pesd0402`](https://oom.lt/electronic_diode_esd_0402_littelfuse_pesd0402) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | FB1 | 1 | [`electronic_ferrite_bead_0603_600_ohm_500_milliamp`](https://oom.lt/electronic_ferrite_bead_0603_600_ohm_500_milliamp) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J2, J4 | 2 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Right-angle Qwiic footprint matches four JST SH contacts and both mounting tabs. | placed |
 | J5 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -65,8 +66,7 @@ OOMP matched **62 of 75 eligible references (82.7%)**. Those matches cover 20 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | BT1 | RELOWABLE_BATTERY_MS421R | MS421R_IV03E | No supported OOMP component family could be inferred. |
-| D1 | PESD0402-0402 | 0402 | The component value could not be normalized into an OOMP ID. |
-| D3 | 0.5A/40V/420mV | SOD-323 | Component family was inferred, but package size was not. |
+| D3 | 0.5A/40V/420mV | SOD-323 | different land dimensions; net conflict |
 | D5 | 1A/23V/620mV | SOD-323 | Component family was inferred, but package size was not. |
 | D6 | 1A/23V/620mV | SOD-323 | Component family was inferred, but package size was not. |
 | J1 | ANTENNA-SMA-GROUNDEDEDGE_SMA | SMA-EDGE | No supported OOMP component family could be inferred. |
@@ -92,7 +92,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38c0df) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_gnss_combo_breakout_zed_f9_p_neo_d9_s_zed_f9_p_neo_d9_s_combo_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [dual_receiver](../../navigation/board_pattern/gnss/dual_receiver/README.md) / [example_0001](../board_pattern_gnss_dual_receiver/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [dual_receiver](../../navigation/board_pattern/gnss/dual_receiver/README.md) / [example_0001](../board_pattern_gnss_dual_receiver/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ZED F9 P NEO D9 S Combo modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -152,7 +152,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Diode · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38c0df&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0381](../functional_block_analog_diode/example/example_0381/README.md) | D3 0.5A/40V/420mV (unmatched) |
+| [B8 · Diode · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38c0df&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0381](../functional_block_analog_diode/example/example_0381/README.md) | [D3 0.5A/40V/420mV](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) |
 | [B9 · Diode · D5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38c0df&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0383](../functional_block_analog_diode/example/example_0383/README.md) | D5 1A/23V/620mV (unmatched) |
 | [B10 · Diode · D6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38c0df&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0382](../functional_block_analog_diode/example/example_0382/README.md) | D6 1A/23V/620mV (unmatched) |
 
@@ -301,7 +301,7 @@ A bypass capacitor sits between a rail and its return.
 |---|---|
 | [B67 · Transient suppression · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38c0df&block=B67)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [transient_suppression](../../navigation/functional_block/protection/transient_suppression/README.md) / [example_0042](../functional_block_protection_transient_suppression/example/example_0042/README.md) | U5 ESD Diode (unmatched) |
 | [B68 · Transient suppression · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38c0df&block=B68)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [transient_suppression](../../navigation/functional_block/protection/transient_suppression/README.md) / [example_0043](../functional_block_protection_transient_suppression/example/example_0043/README.md) | U6 ESD Diode (unmatched) |
-| [B69 · Transient suppression · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38c0df&block=B69)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [transient_suppression](../../navigation/functional_block/protection/transient_suppression/README.md) / [example_0026](../functional_block_protection_transient_suppression/example/example_0026/README.md) | D1 PESD0402-0402 (unmatched) |
+| [B69 · Transient suppression · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=38c0df&block=B69)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [transient_suppression](../../navigation/functional_block/protection/transient_suppression/README.md) / [example_0026](../functional_block_protection_transient_suppression/example/example_0026/README.md) | [D1 PESD0402-0402](https://oom.lt/electronic_diode_esd_0402_littelfuse_pesd0402) |
 
 <a name="circuit-21"></a>
 ### Test contacts · 2 × TEST-POINTPOGO_PTH · TEST-POINT3X5

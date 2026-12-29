@@ -1,5 +1,5 @@
 {
-  "count": 14,
+  "count": 12,
   "components": [
     {
       "reference": "D2",
@@ -56,8 +56,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.4461,
+            "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+            "score": 0.4512,
             "reasons": [
               "same component family"
             ]
@@ -273,8 +273,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100",
-            "score": 0.3011,
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+            "score": 0.3107,
             "reasons": [
               "same component family"
             ]
@@ -339,6 +339,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7",
+            "score": 0.157,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_1000_volt_3_1_amp_vishay_intertech_irfbg30pbf",
             "score": 0.1443,
             "reasons": [
@@ -365,13 +372,6 @@
             "reasons": [
               "same component family"
             ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-            "score": 0.1334,
-            "reasons": [
-              "same component family"
-            ]
           }
         ]
       },
@@ -392,17 +392,40 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
         "inferred": {
-          "kind": null,
+          "kind": "switch",
           "package_size": null,
           "value": "SWITCH-SPDT-SMD-AYZ0202",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "check pole mapping"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
+            "score": 0.9,
+            "reasons": [
+              "check pole mapping"
+            ]
+          }
+        ],
+        "variant_review": {
+          "decision": "review",
+          "geometry": "fc453f2f2c25",
+          "wiring": "9bc2ce22c0ba",
+          "footprint": "probable",
+          "deviations": {
+            "x_mm": 0.0,
+            "y_mm": 0.0,
+            "w_percent": 0.0,
+            "h_percent": 0.0
+          },
+          "contacts": "check pole mapping",
+          "order_confirmed": false,
+          "reason": "check pole mapping"
+        }
       },
       "generated_directory": "components/S1"
     },
@@ -465,35 +488,6 @@
       "generated_directory": "components/U1"
     },
     {
-      "reference": "U2",
-      "fields": {
-        "reference": "U2",
-        "value": "CH340E_MSOP10",
-        "footprint": "MSOP10",
-        "library_id": "working-eagle-import:CH340E_MSOP10",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "CH340E_MSOP10",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U2"
-    },
-    {
       "reference": "U3",
       "fields": {
         "reference": "U3",
@@ -521,35 +515,6 @@
         "candidates": []
       },
       "generated_directory": "components/U3"
-    },
-    {
-      "reference": "U7",
-      "fields": {
-        "reference": "U7",
-        "value": "XC6222B331MR-G",
-        "footprint": "SOT23-5",
-        "library_id": "working-eagle-import:XC6222B331MR-G",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "XC6222B331MR-G",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U7"
     }
   ]
 }

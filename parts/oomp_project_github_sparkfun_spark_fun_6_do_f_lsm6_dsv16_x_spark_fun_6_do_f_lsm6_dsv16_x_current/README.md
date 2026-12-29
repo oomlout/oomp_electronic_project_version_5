@@ -33,13 +33,14 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **15 of 20 eligible references (75.0%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 90 other references. The PCB contains 87 footprints. The last render placed 15 component models. Check model coverage for C5, P1, C6, P2, U1.
+OOMP matched **17 of 20 eligible references (85.0%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 90 other references. The PCB contains 87 footprints. The last render placed 15 component models. Check model coverage for C5, P1, C6, P2, U1.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
 | C3, C4 | 2 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C5, C6 | 2 | [`electronic_capacitor_0603_110_pico_farad`](https://oom.lt/electronic_capacitor_0603_110_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J1, J2 | 2 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Right-angle Qwiic footprint matches four JST SH contacts and both mounting tabs. | placed |
 | JP1, JP3 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -52,8 +53,6 @@ OOMP matched **15 of 20 eligible references (75.0%)**. Those matches cover 8 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C5 | 110pF | 0603 | The exact normalized component is not present in the OOMP parts directory. |
-| C6 | 110pF | 0603 | The exact normalized component is not present in the OOMP parts directory. |
 | P1 | 110pF | 0603 | No supported OOMP component family could be inferred. |
 | P2 | 110pF | 0603 | No supported OOMP component family could be inferred. |
 | U1 | LSM6DSV16X | LGA-14L | No supported OOMP component family could be inferred. |
@@ -72,7 +71,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=be9a0e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_6_do_f_lsm6_dsv16_x_spark_fun_6_do_f_lsm6_dsv16_x_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0259](../board_pattern_sensor_breakout_i2c/example/example_0259/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [motion](../../navigation/board_pattern/sensor/motion/README.md) / [imu](../../navigation/board_pattern/sensor/motion/imu/README.md) / [six_axis](../../navigation/board_pattern/sensor/motion/imu/six_axis/README.md) / [example_0016](../board_pattern_sensor_motion_imu_six_axis/example/example_0016/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun 6 Do F LSM6 DSV16 X modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -124,8 +123,8 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Capacitor · C5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=be9a0e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1504](../functional_block_analog_capacitor/example/example_1504/README.md) | C5 110pF (unmatched) |
-| [B6 · Capacitor · C6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=be9a0e&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1505](../functional_block_analog_capacitor/example/example_1505/README.md) | C6 110pF (unmatched) |
+| [B5 · Capacitor · C5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=be9a0e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1504](../functional_block_analog_capacitor/example/example_1504/README.md) | [C5 110pF](https://oom.lt/electronic_capacitor_0603_110_pico_farad) |
+| [B6 · Capacitor · C6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=be9a0e&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1505](../functional_block_analog_capacitor/example/example_1505/README.md) | [C6 110pF](https://oom.lt/electronic_capacitor_0603_110_pico_farad) |
 | [B7 · Capacitor · P1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=be9a0e&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1506](../functional_block_analog_capacitor/example/example_1506/README.md) | P1 110pF (unmatched) |
 | [B8 · Capacitor · P2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=be9a0e&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1507](../functional_block_analog_capacitor/example/example_1507/README.md) | P2 110pF (unmatched) |
 

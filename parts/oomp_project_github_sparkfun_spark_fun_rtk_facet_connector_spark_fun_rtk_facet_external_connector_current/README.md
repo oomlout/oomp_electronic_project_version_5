@@ -70,7 +70,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8bb00f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_connector_spark_fun_rtk_facet_external_connector_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [rtk_adapter](../../navigation/board_pattern/interface/rtk_adapter/README.md) / [example_0002](../board_pattern_interface_rtk_adapter/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [rtk_adapter](../../navigation/board_pattern/interface/rtk_adapter/README.md) / [example_0002](../board_pattern_interface_rtk_adapter/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun RTK Facet External Connector modules">](oomp_normalized/presentation/module_square.svg)
 

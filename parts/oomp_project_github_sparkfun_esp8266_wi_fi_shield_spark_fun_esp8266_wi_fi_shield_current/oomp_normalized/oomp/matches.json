@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "229d35581904d6c3ff80c05530d1a57b1c5b507e75560d999614c1c7e1137a33",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "caa8eb933ca8cdab60da0c426aa3c66d535a93de57b39270d4136b91867ea614",
   "pcb_sha256": "e81a719d1404b0590a5a75132f2c7daca275b8acfb44084ba45fdf0bbeb90123",
   "references": {
     "#GND1": {
@@ -752,11 +752,11 @@
       "candidates": []
     },
     "D3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_diode_schottky_sod_323",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_switching_sod_323_vishay_bas16ws_e3_08",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_switching_sod_323_vishay_bas16ws_e3_08",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -764,45 +764,25 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "BAS16 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.4937,
-          "reasons": [
-            "same component family"
-          ]
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "c2ae58e9e694",
+        "wiring": "0387059463ac",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.05,
+          "y_mm": 0,
+          "w_percent": 21.25,
+          "h_percent": 38.33333333
         },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.4442,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.4442,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4238,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4152,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "BAS16 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "E1": {
       "status": "not_applicable",
@@ -1298,21 +1278,37 @@
       "candidates": []
     },
     "S1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "DPDT",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "AYZ0202 contact map consistent, nominal geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "704d69d6f7fe",
+        "wiring": "26141719eb30",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "AYZ0202 contact map consistent, nominal geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "S2": {
       "status": "unmatched",

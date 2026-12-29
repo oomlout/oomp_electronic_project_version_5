@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **35 of 50 eligible references (70.0%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 66 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **37 of 50 eligible references (74.0%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 66 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -35,6 +35,7 @@ OOMP matched **35 of 50 eligible references (70.0%)**. Those matches cover 12 di
 | LED1, LED4 | 2 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | LED2, LED3 | 2 | [`electronic_led_0603_yellow`](https://oom.lt/electronic_led_0603_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2, R3, R4, R5, R6, R7, R8 | 8 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U5, U6 | 2 | [`electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125`](https://oom.lt/electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -53,8 +54,6 @@ OOMP matched **35 of 50 eligible references (70.0%)**. Those matches cover 12 di
 | J10 | — | SCREWTERMINAL-3.5MM-2 | No supported OOMP component family could be inferred. |
 | U1 | ARDUINO | UNO_R3_SHIELD_NOLABELS | No supported OOMP component family could be inferred. |
 | U2 | L298 | POWERSO20_L298_PAD | No supported OOMP component family could be inferred. |
-| U5 | 74HC1G04 | SOT353 | No supported OOMP component family could be inferred. |
-| U6 | 74HC1G04 | SOT353 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -70,7 +69,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6efdcc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [motor](../../navigation/board_pattern/driver/motor/README.md) / [example_0003](../board_pattern_driver_motor/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [motor](../../navigation/board_pattern/drive/motor/README.md) / [example_0012](../board_pattern_drive_motor/example/example_0012/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Ardumoto modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -87,8 +86,8 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Inverter · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6efdcc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [inverter](../../navigation/functional_block/logic/inverter/README.md) / [example_0007](../functional_block_logic_inverter/example/example_0007/README.md) | U5 74HC1G04 (unmatched) · JP5 2NCT (unmatched) · JP6 2NCT (unmatched) |
-| [B2 · Inverter · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6efdcc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [inverter](../../navigation/functional_block/logic/inverter/README.md) / [example_0008](../functional_block_logic_inverter/example/example_0008/README.md) | U6 74HC1G04 (unmatched) · JP8 2NCT (unmatched) · JP7 2NCT (unmatched) |
+| [B1 · Inverter · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6efdcc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [inverter](../../navigation/functional_block/logic/inverter/README.md) / [example_0007](../functional_block_logic_inverter/example/example_0007/README.md) | [U5 74HC1G04](https://oom.lt/electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125) · JP5 2NCT (unmatched) · JP6 2NCT (unmatched) |
+| [B2 · Inverter · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6efdcc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [inverter](../../navigation/functional_block/logic/inverter/README.md) / [example_0008](../functional_block_logic_inverter/example/example_0008/README.md) | [U6 74HC1G04](https://oom.lt/electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125) · JP8 2NCT (unmatched) · JP7 2NCT (unmatched) |
 
 <a name="circuit-2"></a>
 ### Flyback · 4 × 1A/40V/500mV

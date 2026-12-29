@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "baea7d9fa0622268707d9838440f66b22b0aabe17b1b58a8a607cc45d0279a2f",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "15fee34ed5d5ff5bbe0de96ae9e7a1e8876d01d9528f1df7c8895702309f8915",
   "pcb_sha256": "2c9c0034f4122eedcdc060ffecd78b165e473bae34c1a384d75f693beb9dd951",
   "references": {
     "#GND1": {
@@ -380,21 +380,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_clock_management_real_time_clock_calendar_soic_8_maxim_integrated_ds1307z_plus_t_and_r",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_clock_management_real_time_clock_calendar_soic_8_maxim_integrated_ds1307z_plus_t_and_r",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "DS1307",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$1": {
       "status": "matched",

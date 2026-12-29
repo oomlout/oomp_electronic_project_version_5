@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "23fab984e2ed535d314f671bda7f7d64d49f7dac4df90654cbb5d72321dfea3c",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "a9bb95749aa3d111e66c8cd81b067d730d07f08dbec74a29967443fb2f2b9302",
   "pcb_sha256": "a574db92ef271a1b4ac83662f29ccfe35ed3bed19a408035adc24e56a244f7e1",
   "references": {
     "#+3V1": {
@@ -972,36 +972,36 @@
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_5_pin_jst_b5b_xh_a",
-          "score": 0.1465,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_2_pin_white_jst_phr_2",
+          "score": 0.165,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_3_pin_jst_b3b_xh_a",
-          "score": 0.1437,
+          "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_i2c_7_position_4_contact",
+          "score": 0.163,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_4_pin_jst_b4b_xh_a",
-          "score": 0.1437,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_3_pin_white_jst_phr_3",
+          "score": 0.1616,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_6_pin_jst_b6b_xh_a",
-          "score": 0.1437,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_4_pin_white_jst_phr_4",
+          "score": 0.1616,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_7_pin_jst_b7b_xh_a",
-          "score": 0.1437,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_5_pin_white_jst_phr_5",
+          "score": 0.1616,
           "reasons": [
             "same component family"
           ]
@@ -1013,7 +1013,7 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "electronic_diode_schottky_sod_323",
+      "proposed_oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -1021,45 +1021,32 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "different land dimensions"
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-          "score": 0.4789,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.9,
           "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.4317,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.4317,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4155,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4068,
-          "reasons": [
-            "same component family"
+            "different land dimensions"
           ]
         }
-      ]
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "4ee5d44182cb",
+        "wiring": "e92ee591246f",
+        "footprint": "different land dimensions",
+        "deviations": {
+          "x_mm": 0.04,
+          "y_mm": 0,
+          "w_percent": 42.85714286,
+          "h_percent": 3.61445783
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "different land dimensions"
+      }
     },
     "IC2": {
       "status": "matched",
@@ -1095,6 +1082,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_led_1515_rgb_sk6805_opsco_sk6805_ec15",
+          "score": 0.3026,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_led_1010_rgb_ws2812b_xinglight_1010rgbc",
           "score": 0.2199,
           "reasons": [
@@ -1109,22 +1103,15 @@
           ]
         },
         {
+          "oomp_id": "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6",
+          "score": 0.1921,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_led_0805_red",
           "score": 0.1483,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1205_rgb",
-          "score": 0.1483,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0805_blue",
-          "score": 0.1464,
           "reasons": [
             "same component family"
           ]

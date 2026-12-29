@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "2fc9c67502ef883905886c96ad13f84e219e67c83294c571c00ca8c480554b05",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "92c7bef3b4617cb12247214709f8e6c1aa51cc94226b145a25facc8bb08b470e",
   "pcb_sha256": "91800d92175b1893c80dfa8f850d72eec88c3049b562f0e90da99aabf5a1253a",
   "references": {
     "#GND1": {
@@ -509,7 +509,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -526,7 +526,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -546,6 +546,14 @@
         "Component family was inferred, but package size was not."
       ],
       "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+          "score": 0.7035,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
         {
           "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_16_volt",
           "score": 0.7035,
@@ -572,14 +580,6 @@
         },
         {
           "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
-          "score": 0.7034,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej",
           "score": 0.7034,
           "reasons": [
             "same component family",
@@ -718,8 +718,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4461,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4512,
           "reasons": [
             "same component family"
           ]
@@ -750,6 +750,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
+          "score": 0.1975,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_sod_123_ss14",
           "score": 0.192,
           "reasons": [
@@ -757,22 +764,15 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f",
+          "score": 0.1705,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
           "score": 0.1673,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss16",
-          "score": 0.1673,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.1583,
           "reasons": [
             "same component family"
           ]
@@ -841,8 +841,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4461,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4512,
           "reasons": [
             "same component family"
           ]
@@ -894,8 +894,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4461,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4512,
           "reasons": [
             "same component family"
           ]
@@ -964,8 +964,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4461,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4512,
           "reasons": [
             "same component family"
           ]
@@ -1034,8 +1034,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4461,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4512,
           "reasons": [
             "same component family"
           ]
@@ -1651,14 +1651,14 @@
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0603_33_nano_henry",
+          "oomp_id": "electronic_inductor_0402_68_nano_henry",
           "score": 0.0924,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0805_1_micro_henry",
+          "oomp_id": "electronic_inductor_0603_33_nano_henry",
           "score": 0.0924,
           "reasons": [
             "same component family"
@@ -1762,8 +1762,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_to_204_bipolar_npn_250_volt_16_amp_onsemi_mj15024g",
-          "score": 0.0878,
+          "oomp_id": "electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g",
+          "score": 0.0885,
           "reasons": [
             "same component family"
           ]
@@ -1815,8 +1815,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_to_204_bipolar_npn_250_volt_16_amp_onsemi_mj15024g",
-          "score": 0.0878,
+          "oomp_id": "electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g",
+          "score": 0.0885,
           "reasons": [
             "same component family"
           ]
@@ -1868,8 +1868,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_to_204_bipolar_npn_250_volt_16_amp_onsemi_mj15024g",
-          "score": 0.0878,
+          "oomp_id": "electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g",
+          "score": 0.0885,
           "reasons": [
             "same component family"
           ]
@@ -1921,8 +1921,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_to_204_bipolar_npn_250_volt_16_amp_onsemi_mj15024g",
-          "score": 0.0878,
+          "oomp_id": "electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g",
+          "score": 0.0885,
           "reasons": [
             "same component family"
           ]

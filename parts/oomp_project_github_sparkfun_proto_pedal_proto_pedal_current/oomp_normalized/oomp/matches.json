@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "953e47394ad3fde76757d7ed8ce4ea1b150d24a00d11a4d217ccada0347f0425",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "9d6754b098cdc740fca8b8e3a0718e216357668a21c22be768d6a8cca3fb3117",
   "pcb_sha256": "a12790d2926ae2350460314ca69dfe888fd23ff7ce1cf3dab3fa5cb8a1b938b7",
   "references": {
     "#GND1": {
@@ -1824,11 +1824,11 @@
       "candidates": []
     },
     "Q1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
       "inferred": {
         "kind": "transistor",
         "package_size": null,
@@ -1836,45 +1836,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf",
-          "score": 0.1217,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_523_mosfet_p_channel_enhancement_mode_20_volt_2_8_amp_cbi_bc2301t_2_8a",
-          "score": 0.1184,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-          "score": 0.1181,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_30_volt_1_2_amp_infineon_technologies_irlml2803trpbf",
-          "score": 0.1178,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_600_volt_2_amp_vishay_intertech_irfrc20trlpbf",
-          "score": 0.1175,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "R1": {
       "status": "matched",
@@ -1944,6 +1909,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_resistor_0805_0_3_ohm",
+          "score": 0.2025,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_resistor_0201_0_ohm",
           "score": 0.1508,
           "reasons": [
@@ -1966,13 +1938,6 @@
         },
         {
           "oomp_id": "electronic_resistor_0805_0_ohm",
-          "score": 0.1508,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_3_ohm",
           "score": 0.1508,
           "reasons": [
             "same component family"

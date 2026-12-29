@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **21 of 28 eligible references (75.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 73 other references. The PCB contains 72 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **23 of 27 eligible references (85.2%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 74 other references. The PCB contains 72 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -26,26 +26,25 @@ OOMP matched **21 of 28 eligible references (75.0%)**. Those matches cover 11 di
 | C1, C2 | 2 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C3, C4, C5 | 3 | [`electronic_capacitor_0603_4_7_micro_farad`](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
-| D2 | 1 | [`electronic_diode_schottky_sod_323_bat54w`](https://oom.lt/electronic_diode_schottky_sod_323_bat54w) | Generic value, symbol and footprint agree with the populated matching rule; no manufacturer or MPN was supplied. | awaiting render |
 | J1, J2 | 2 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb) | Generic value, symbol and footprint agree with the populated matching rule; no manufacturer or MPN was supplied. | awaiting render |
 | J5 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1 | 1 | [`electronic_resistor_0603_18000_ohm`](https://oom.lt/electronic_resistor_0603_18000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R2 | 1 | [`electronic_resistor_0603_2100_ohm`](https://oom.lt/electronic_resistor_0603_2100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3 | 1 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4, R5 | 2 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R6 | 1 | [`electronic_resistor_0603_549000_ohm`](https://oom.lt/electronic_resistor_0603_549000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R7, R10, R11 | 3 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | ST1, ST2, ST3, ST4 | 4 | [`mechanical_mounting_hole_3_1_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_1_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U5 | 1 | [`electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1`](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
+| D2 | PMEG4005EJ | SparkFun-Semiconductor-Standard:SOD-323 | different land dimensions; check diode polarity |
 | J4 | Conn_01x24_FPC | SparkFun-Connector:FPC_0.5mm-24 | Component family was inferred, but package size was not. |
 | L1 | 10uH | SparkFun-Capacitor:C_0805_2012Metric | The exact normalized component is not present in the OOMP parts directory. |
-| R2 | 2.1k | SparkFun-Resistor:R_0603_1608Metric | The exact normalized component is not present in the OOMP parts directory. |
-| R6 | 549k | SparkFun-Resistor:R_0603_1608Metric | The exact normalized component is not present in the OOMP parts directory. |
-| TP1 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
 | U2 | WEO128128ASAP3N00000 | SparkFun-Display:OLED_1.5in_128x128-Folded | Component family was inferred, but package size was not. |
-| U5 | AP3012 | SparkFun-Semiconductor-Standard:SOT23-5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -61,7 +60,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e95960) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_oled_1_5in_spark_fun_qwiic_oled_1_5in_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [spi_i2c](../../navigation/board_pattern/display_breakout/spi_i2c/README.md) / [example_0004](../board_pattern_display_breakout_spi_i2c/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [oled](../../navigation/board_pattern/display/oled/README.md) / [example_0023](../board_pattern_display_oled/example/example_0023/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun Qwiic OLED Display (1.5 in., 128x128) modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -90,7 +89,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Switching converter · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e95960&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0016](../functional_block_power_supply_switching_converter_boost/example/example_0016/README.md)<br>↳ Input bypass · C1 1.0uF · 3.3V to GND (inferred, 1.88 mm) | U5 AP3012 (unmatched) · L1 10uH (unmatched) · [D2 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323_bat54w) · [R1 18k](https://oom.lt/electronic_resistor_0603_18000_ohm) · R2 2.1k (unmatched) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C5 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
+| [B3 · Switching converter · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e95960&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0016](../functional_block_power_supply_switching_converter_boost/example/example_0016/README.md)<br>↳ Input bypass · C1 1.0uF · 3.3V to GND (inferred, 1.88 mm) | [U5 AP3012](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1) · L1 10uH (unmatched) · [D2 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) · [R1 18k](https://oom.lt/electronic_resistor_0603_18000_ohm) · [R2 2.1k](https://oom.lt/electronic_resistor_0603_2100_ohm) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C5 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
 | [B12 · Local bypass for U5 (inferred) · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e95960&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1075](../functional_block_power_supply_bypass/example/example_1075/README.md) | [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-3"></a>
@@ -131,7 +130,7 @@ The indicator makes the state of a supply or signal visible.
 | Circuit and taxonomy | Components |
 |---|---|
 | [B8 · Rail bias · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e95960&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1997](../functional_block_analog_rail_bias/example/example_1997/README.md) | [R7 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-| [B9 · Rail bias · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e95960&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1998](../functional_block_analog_rail_bias/example/example_1998/README.md) | R6 549k (unmatched) |
+| [B9 · Rail bias · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e95960&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1998](../functional_block_analog_rail_bias/example/example_1998/README.md) | [R6 549k](https://oom.lt/electronic_resistor_0603_549000_ohm) |
 
 <a name="circuit-8"></a>
 ### Strap · JP3 · ADR

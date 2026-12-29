@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **21 of 34 eligible references (61.8%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 40 footprints. The last render placed 21 component models. Check model coverage for U3, C8, U2, Y1, L3, C9, C4, L1, D1, L2, C3, U1, SJ2.
+OOMP matched **21 of 33 eligible references (63.6%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 40 footprints. The last render placed 21 component models. Check model coverage for U3, C8, U2, Y1, L3, C9, C4, L1, D1, L2, C3, U1, SJ2.
 
 ### Matched parts
 
@@ -63,7 +63,6 @@ OOMP matched **21 of 34 eligible references (61.8%)**. Those matches cover 11 di
 | L1 | 56nH | 0603 | The exact normalized component is not present in the OOMP parts directory. |
 | L2 | Ferrite 2.5k | C0402 | The component value could not be normalized into an OOMP ID. |
 | L3 | Ferrite 2.5k | C0402 | The component value could not be normalized into an OOMP ID. |
-| SJ2 | SOLDERJUMPER_2WAYS | SJ_3 | No supported OOMP component family could be inferred. |
 | U1 | SI4707 | SI470X | No supported OOMP component family could be inferred. |
 | U2 | AUDIO-JACKSMD2 | AUDIO-JACK-3.5MM-SMD | No supported OOMP component family could be inferred. |
 | U3 | TPA6111 | SPARKFUN_SO08 | No supported OOMP component family could be inferred. |
@@ -83,7 +82,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55f248) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_si4707_breakout_spark_fun_si4707_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [receiver](../../navigation/board_pattern/radio/receiver/README.md) / [example_0001](../board_pattern_radio_receiver/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [fm](../../navigation/board_pattern/radio/fm/README.md) / [example_0003](../board_pattern_radio_fm/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Si4707 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

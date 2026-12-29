@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 12 eligible references (83.3%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 32 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **10 of 11 eligible references (90.9%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 32 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -32,7 +32,6 @@ OOMP matched **10 of 12 eligible references (83.3%)**. Those matches cover 4 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| I2C0 | JUMPER-SMT_3_NO_NO-SILK | SMT-JUMPER_3_NO_NO-SILK | No supported OOMP component family could be inferred. |
 | J5 | THING_PLUS | THING_PLUS | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -49,7 +48,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c3628b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_shield_for_thing_plus_qwiic_shield_for_thing_plus_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [i2c](../../navigation/board_pattern/passive_adapter/i2c/README.md) / [example_0009](../board_pattern_passive_adapter_i2c/example/example_0009/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [i2c](../../navigation/board_pattern/adapter/i2c/README.md) / [example_0010](../board_pattern_adapter_i2c/example/example_0010/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic Shield for Thing Plus modules">](oomp_normalized/presentation/module_square.svg)
 

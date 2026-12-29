@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **17 of 28 eligible references (60.7%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 39 other references. The PCB contains 37 footprints. The last render placed 14 component models. Check model coverage for R2, C4, R10, X1, X2, D1, CN1, R5, R12, L1, U1, R6. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **23 of 28 eligible references (82.1%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 39 other references. The PCB contains 37 footprints. The last render placed 14 component models. Check model coverage for R2, C4, R10, X1, X2, D1, CN1, R5, R12, L1, U1, R6. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -45,28 +45,25 @@ OOMP matched **17 of 28 eligible references (60.7%)**. Those matches cover 11 di
 | --- | ---: | --- | --- | --- |
 | C1, C2 | 2 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C3 | 1 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C4 | 1 | [`electronic_capacitor_0805_10_pico_farad`](https://oom.lt/electronic_capacitor_0805_10_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | C5, C6, C7 | 3 | [`electronic_capacitor_0805_22_micro_farad`](https://oom.lt/electronic_capacitor_0805_22_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C8 | 1 | [`electronic_capacitor_0805_1_micro_farad`](https://oom.lt/electronic_capacitor_0805_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D1 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | Q1 | 1 | [`electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138`](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R3 | 2 | [`electronic_resistor_0805_1000000_ohm`](https://oom.lt/electronic_resistor_0805_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R2, R5, R6 | 3 | [`electronic_resistor_0805_105000_ohm`](https://oom.lt/electronic_resistor_0805_105000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R4 | 1 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R9, R11 | 2 | [`electronic_resistor_0805_75000_ohm`](https://oom.lt/electronic_resistor_0805_75000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R10, R12 | 2 | [`electronic_resistor_0805_49900_ohm`](https://oom.lt/electronic_resistor_0805_49900_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | U$15, U$17 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C4 | 10pF | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
 | CN1 | USBA_FEMALE | USB_HOST-PTH | Component family was inferred, but package size was not. |
 | L1 | NRS5030T1R0NMGJ | INDUCTOR_5X5MM_TDK_VLC5045 | No supported OOMP component family could be inferred. |
-| R2 | 105K | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R5 | 105K | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R6 | 105K | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R10 | 49.9K 1% | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R12 | 49.9K 1% | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | TPS63060 | PWSON-N10 | No supported OOMP component family could be inferred. |
 | X1 | TERMBLOCK_1X2 | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 | X2 | TERMBLOCK_1X2 | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
@@ -89,7 +86,7 @@ The last fabrication report lists **245 DRC violations** (12 errors and 233 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35dcd4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_verter_pcb_adafruit_verter_tps63060_2_a_boost_buck_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck_boost](../../navigation/board_pattern/power_converter/buck_boost/README.md) / [example_0001](../board_pattern_power_converter_buck_boost/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [buck_boost](../../navigation/board_pattern/power/converter/buck_boost/README.md) / [example_0001](../board_pattern_power_converter_buck_boost/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Verter TPS63060 2 A Boost Buck modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -116,7 +113,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Feedback · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35dcd4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [example_0002](../functional_block_power_supply_feedback_divider/example/example_0002/README.md) | [R1 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) · R2 105K (unmatched) · C4 10pF (unmatched) |
+| [B2 · Feedback · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35dcd4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [example_0002](../functional_block_power_supply_feedback_divider/example/example_0002/README.md) | [R1 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) · [R2 105K](https://oom.lt/electronic_resistor_0805_105000_ohm) · [C4 10pF](https://oom.lt/electronic_capacitor_0805_10_pico_farad) |
 
 <a name="circuit-3"></a>
 ### Power good · Q1 · BSS138
@@ -132,14 +129,14 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · USB · R11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35dcd4&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [data_bias](../../navigation/functional_block/communication/usb/data_bias/README.md) / [example_0001](../functional_block_communication_usb_data_bias/example/example_0001/README.md) | [R11 75K 1%](https://oom.lt/electronic_resistor_0805_75000_ohm) · R12 49.9K 1% (unmatched) · [R9 75K 1%](https://oom.lt/electronic_resistor_0805_75000_ohm) · R10 49.9K 1% (unmatched) |
+| [B4 · USB · R11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35dcd4&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [data_bias](../../navigation/functional_block/communication/usb/data_bias/README.md) / [example_0001](../functional_block_communication_usb_data_bias/example/example_0001/README.md) | [R11 75K 1%](https://oom.lt/electronic_resistor_0805_75000_ohm) · [R12 49.9K 1%](https://oom.lt/electronic_resistor_0805_49900_ohm) · [R9 75K 1%](https://oom.lt/electronic_resistor_0805_75000_ohm) · [R10 49.9K 1%](https://oom.lt/electronic_resistor_0805_49900_ohm) |
 
 <a name="circuit-5"></a>
 ### Mode bias · R6 · 105K
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Mode bias · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35dcd4&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode_bias](../../navigation/functional_block/configuration/mode_bias/README.md) / [example_0001](../functional_block_configuration_mode_bias/example/example_0001/README.md) | R6 105K (unmatched) |
+| [B5 · Mode bias · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35dcd4&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [mode_bias](../../navigation/functional_block/configuration/mode_bias/README.md) / [example_0001](../functional_block_configuration_mode_bias/example/example_0001/README.md) | [R6 105K](https://oom.lt/electronic_resistor_0805_105000_ohm) |
 
 <a name="circuit-6"></a>
 ### Power and data header · JP1 · 7 pads · 2.54 mm
@@ -168,7 +165,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Enable · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35dcd4&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [example_0005](../functional_block_power_supply_enable/example/example_0005/README.md) | R5 105K (unmatched) |
+| [B10 · Enable · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=35dcd4&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [enable](../../navigation/functional_block/power_supply/enable/README.md) / [example_0005](../functional_block_power_supply_enable/example/example_0005/README.md) | [R5 105K](https://oom.lt/electronic_resistor_0805_105000_ohm) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

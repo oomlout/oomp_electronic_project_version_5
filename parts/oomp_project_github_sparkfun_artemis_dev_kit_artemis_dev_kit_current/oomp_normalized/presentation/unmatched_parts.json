@@ -1,5 +1,5 @@
 {
-  "count": 17,
+  "count": 14,
   "components": [
     {
       "reference": "D6",
@@ -81,17 +81,25 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_sensor_microphone_digital_pdm_bottom_port_lga_5_knowles_sph0641lm4h_1",
         "inferred": {
-          "kind": null,
+          "kind": "sensor",
           "package_size": null,
           "value": "SPH0641LM4H-1",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_sensor_microphone_digital_pdm_bottom_port_lga_5_knowles_sph0641lm4h_1",
+            "score": 0.9,
+            "reasons": [
+              "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
+            ]
+          }
+        ]
       },
       "generated_directory": "components/E1"
     },
@@ -150,8 +158,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_connector_sma_edge_mount",
-            "score": 0.3061,
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+            "score": 0.3172,
             "reasons": [
               "same component family"
             ]
@@ -364,64 +372,6 @@
       "generated_directory": "components/S2"
     },
     {
-      "reference": "TP1",
-      "fields": {
-        "reference": "TP1",
-        "value": "INTFC_SWDIO",
-        "footprint": "PAD.03X.03",
-        "library_id": "working-eagle-import:TEST-POINT3",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "INTFC_SWDIO",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TP1"
-    },
-    {
-      "reference": "TP2",
-      "fields": {
-        "reference": "TP2",
-        "value": "INTFC_SWDCLK",
-        "footprint": "PAD.03X.03",
-        "library_id": "working-eagle-import:TEST-POINT3",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "INTFC_SWDCLK",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TP2"
-    },
-    {
       "reference": "U1",
       "fields": {
         "reference": "U1",
@@ -507,35 +457,6 @@
         "candidates": []
       },
       "generated_directory": "components/U3"
-    },
-    {
-      "reference": "U4",
-      "fields": {
-        "reference": "U4",
-        "value": "AP2127K-1.8V",
-        "footprint": "SOT23-5",
-        "library_id": "working-eagle-import:V_REG_AP2127K-1.8V",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "AP2127K-1.8V",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U4"
     },
     {
       "reference": "X1",

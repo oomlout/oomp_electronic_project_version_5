@@ -50,8 +50,8 @@ OOMP matched **39 of 51 eligible references (76.5%)**. Those matches cover 19 di
 | BT1 | BATTERY-20MM_SMD_4LEGS_OVERPASTE_INNER | BATTCON_20MM_4LEGS_OVERPASTE_INNER | No supported OOMP component family could be inferred. |
 | D1 | 1A/23V/620mV | SOD-323 | Component family was inferred, but package size was not. |
 | D2 | 1A/23V/620mV | SOD-323 | Component family was inferred, but package size was not. |
-| E1 | SPH0641LM4H-1 | SPH0641LM4H-1_MICROPHONE | No supported OOMP component family could be inferred. |
-| E2 | SPH0641LM4H-1 | SPH0641LM4H-1_MICROPHONE | No supported OOMP component family could be inferred. |
+| E1 | SPH0641LM4H-1 | SPH0641LM4H-1_MICROPHONE | Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads. |
+| E2 | SPH0641LM4H-1 | SPH0641LM4H-1_MICROPHONE | Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads. |
 | J2 | 6_PIN_SERIAL_TARGETSMD | 1X06-SMD_RA_MALE | PCB pad count or mounting type conflicts with the inferred part. |
 | J5 | CORTEX_DEBUG | 2X5-PTH-1.27MM | No supported OOMP component family could be inferred. |
 | J7 | CAMERA-HIMAX | FPC-24-AMPHENOL-SFV24R-1STE1HLF | No supported OOMP component family could be inferred. |
@@ -74,7 +74,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ab76dc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_edge_spark_fun_tensor_flow_ambiq_apollo3_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [machine_learning](../../navigation/board_pattern/controller/machine_learning/README.md) / [example_0001](../board_pattern_controller_machine_learning/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [machine_learning](../../navigation/board_pattern/controller/machine_learning/README.md) / [example_0001](../board_pattern_controller_machine_learning/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Tensor Flow Ambiq Apollo3 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -176,8 +176,8 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B22 · Microphone · E1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ab76dc&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0027](../functional_block_audio_microphone/example/example_0027/README.md) | E1 SPH0641LM4H-1 (unmatched) |
-| [B23 · Microphone · E2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ab76dc&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0028](../functional_block_audio_microphone/example/example_0028/README.md) | E2 SPH0641LM4H-1 (unmatched) |
+| [B22 · Microphone · E1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ab76dc&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0027](../functional_block_audio_microphone/example/example_0027/README.md) | [E1 SPH0641LM4H-1](https://oom.lt/electronic_sensor_microphone_digital_pdm_bottom_port_lga_5_knowles_sph0641lm4h_1) (candidate) |
+| [B23 · Microphone · E2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ab76dc&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0028](../functional_block_audio_microphone/example/example_0028/README.md) | [E2 SPH0641LM4H-1](https://oom.lt/electronic_sensor_microphone_digital_pdm_bottom_port_lga_5_knowles_sph0641lm4h_1) (candidate) |
 
 <a name="circuit-12"></a>
 ### Holder · BT1 · BATTERY-20MM_SMD_4LEGS_OVERPASTE_INNER

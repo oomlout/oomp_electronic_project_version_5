@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **45 of 55 eligible references (81.8%)**. Those matches cover 25 distinct catalogue entries. The matcher excluded 156 other references. The PCB contains 139 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **46 of 53 eligible references (86.8%)**. Those matches cover 26 distinct catalogue entries. The matcher excluded 158 other references. The PCB contains 139 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -48,6 +48,7 @@ OOMP matched **45 of 55 eligible references (81.8%)**. Those matches cover 25 di
 | ST1, ST3 | 2 | [`mechanical_mounting_hole_3_1_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_1_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U1, U6 | 2 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U2 | 1 | [`electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so`](https://oom.lt/electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U4 | 1 | [`electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10`](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -57,10 +58,7 @@ OOMP matched **45 of 55 eligible references (81.8%)**. Those matches cover 25 di
 | J3 | JST_2mm_LiPo | SparkFun-Connector:JST_SMD_2.0mm-2 | Component family was inferred, but package size was not. |
 | SW1 | SMD_4.6x2.8mm_h2.5mm | SparkFun-Switch:Push_SMD_4.6x2.8mm_h2.5mm | No supported OOMP component family could be inferred. |
 | SW2 | SMD_4.6x2.8mm_h2.5mm | SparkFun-Switch:Push_SMD_4.6x2.8mm_h2.5mm | No supported OOMP component family could be inferred. |
-| TP1 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP2 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
 | U3 | ESP32-S3-MINI | SparkFun-RF:ESP32-MINI | No supported OOMP component family could be inferred. |
-| U4 | MAX17048 | SparkFun-Semiconductor-Standard:DFN-8 | No supported OOMP component family could be inferred. |
 | U5 | MCP73831 | SparkFun-Semiconductor-Standard:SOT23-5 | No supported OOMP component family could be inferred. |
 | U10 | ThingPlus | SparkFun-Board:ThingPlus | No supported OOMP component family could be inferred. |
 
@@ -78,7 +76,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdaea9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_s3_spark_fun_thing_plus_esp32_s3_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [esp32](../../navigation/board_pattern/mcu_breakout/esp32/README.md) / [example_0011](../board_pattern_mcu_breakout_esp32/example/example_0011/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [esp32](../../navigation/board_pattern/mcu/esp32/README.md) / [example_0031](../board_pattern_mcu_esp32/example/example_0031/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun Thing Plus - ESP32-S3 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -206,7 +204,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B26 · Fuel gauge · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdaea9&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0026](../functional_block_battery_fuel_gauge/example/example_0026/README.md) | U4 MAX17048 (unmatched) |
+| [B26 · Fuel gauge · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdaea9&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0026](../functional_block_battery_fuel_gauge/example/example_0026/README.md) | [U4 MAX17048](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) |
 
 <a name="circuit-15"></a>
 ### Strap · JP2 · ~

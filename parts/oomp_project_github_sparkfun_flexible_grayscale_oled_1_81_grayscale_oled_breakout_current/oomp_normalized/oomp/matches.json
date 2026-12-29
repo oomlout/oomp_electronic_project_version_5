@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "3e676c99066183a7021e5fa67bc620a5f9b63de2effb3fe968dd10ac2fe9c554",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "78c20ea4c8d57a3d1c35ea310eaedb8671ff0e4dbe317edda74633e564138381",
   "pcb_sha256": "54c2fabc015562d85e375036bdc9262f044fb4aea464770c5d0346560be6f562",
   "references": {
     "#GND1": {
@@ -728,8 +728,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4461,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4512,
           "reasons": [
             "same component family"
           ]
@@ -753,6 +753,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_diode_zener_sod_123_onsemi_mmsz5231bt1g",
+          "score": 0.15,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_rectifier_r_1_mdd_microdiode_semiconductor_1a7g",
           "score": 0.1483,
           "reasons": [
@@ -774,15 +781,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_bridge_rectifier_kbpc_8_mdd_microdiode_semiconductor_kbpc1010",
-          "score": 0.1407,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_tvs_array_sot_143_littelfuse_sp0503bahtg",
-          "score": 0.1368,
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.1422,
           "reasons": [
             "same component family"
           ]
@@ -932,6 +932,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_inductor_0402_4_7_nano_henry",
+          "score": 0.1326,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
           "score": 0.1318,
           "reasons": [
@@ -948,13 +955,6 @@
         {
           "oomp_id": "electronic_inductor_1206_10_micro_henry",
           "score": 0.0988,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_1206_2_2_micro_henry",
-          "score": 0.0977,
           "reasons": [
             "same component family"
           ]
@@ -1076,7 +1076,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1093,7 +1093,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1110,7 +1110,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1127,7 +1127,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1144,7 +1144,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1161,7 +1161,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1178,26 +1178,27 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "AP3012",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U2": {
       "status": "matched",
@@ -1217,21 +1218,22 @@
       "candidates": []
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "TXB0104",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     }
   }
 }

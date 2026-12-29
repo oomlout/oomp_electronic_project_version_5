@@ -1,5 +1,5 @@
 {
-  "count": 12,
+  "count": 11,
   "components": [
     {
       "reference": "C2",
@@ -70,71 +70,6 @@
         ]
       },
       "generated_directory": "components/C2"
-    },
-    {
-      "reference": "D1",
-      "fields": {
-        "reference": "D1",
-        "value": "3A/40V/500mV",
-        "footprint": "SMA-DIODE",
-        "library_id": "working-eagle-import:DIODE-SCHOTTKY-B340A",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "diode",
-          "package_size": null,
-          "value": "3A/40V/500mV",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
-            "score": 0.1673,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss16",
-            "score": 0.1673,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.1602,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_0402",
-            "score": 0.1583,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
-            "score": 0.158,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/D1"
     },
     {
       "reference": "F1",
@@ -527,17 +462,25 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "LM1117",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "LM1117 needs evidence for adjustable output and feedback"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb",
+            "score": 0.9,
+            "reasons": [
+              "LM1117 needs evidence for adjustable output and feedback"
+            ]
+          }
+        ]
       },
       "generated_directory": "components/U2"
     },

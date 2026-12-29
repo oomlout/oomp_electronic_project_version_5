@@ -58,7 +58,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a89e9f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_led_matrix_serial_interface_rgb_rgb_matrix_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [matrix](../../navigation/board_pattern/lighting/matrix/README.md) / [example_0006](../board_pattern_lighting_matrix/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [matrix](../../navigation/board_pattern/lighting/matrix/README.md) / [example_0006](../board_pattern_lighting_matrix/example/example_0006/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="RGB Matrix modules">](oomp_normalized/presentation/module_square.svg)
 

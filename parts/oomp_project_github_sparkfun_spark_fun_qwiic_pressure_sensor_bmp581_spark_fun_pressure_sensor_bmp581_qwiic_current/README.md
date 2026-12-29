@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 14 eligible references (92.9%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 52 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **14 of 14 eligible references (100.0%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 52 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -31,12 +31,11 @@ OOMP matched **13 of 14 eligible references (92.9%)**. Those matches cover 8 dis
 | R1, R2 | 2 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R4, R6 | 3 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U1 | 1 | [`electronic_ic_sensor_barometric_pressure_lga_10_bosch_sensortec_bmp581`](https://oom.lt/electronic_ic_sensor_barometric_pressure_lga_10_bosch_sensortec_bmp581) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 
 ### Unmatched parts
 
-| Reference | Source value | Footprint | Why the match failed |
-| --- | --- | --- | --- |
-| U1 | BMP581 | BMP581 | No supported OOMP component family could be inferred. |
+Every eligible reference has an accepted OOMP match.
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -52,7 +51,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5b026) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_pressure_sensor_bmp581_spark_fun_pressure_sensor_bmp581_qwiic_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0316](../board_pattern_sensor_breakout_i2c/example/example_0316/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [environmental](../../navigation/board_pattern/sensor/environmental/README.md) / [atmospheric_pressure](../../navigation/board_pattern/sensor/environmental/atmospheric_pressure/README.md) / [example_0028](../board_pattern_sensor_environmental_atmospheric_pressure/example/example_0028/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Pressure Sensor BMP581 Qwiic modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -96,7 +95,7 @@ The sensor measures environmental conditions and makes the readings available to
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Environmental sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5b026&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bmp581](../../navigation/functional_block/sensor/environmental/bmp581/README.md) / [example_0003](../functional_block_sensor_environmental_bmp581/example/example_0003/README.md)<br>↳ Local bypass · C1 0.1uF · VDD to GND | U1 BMP581 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B4 · Environmental sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f5b026&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bmp581](../../navigation/functional_block/sensor/environmental/bmp581/README.md) / [example_0003](../functional_block_sensor_environmental_bmp581/example/example_0003/README.md)<br>↳ Local bypass · C1 0.1uF · VDD to GND | [U1 BMP581](https://oom.lt/electronic_ic_sensor_barometric_pressure_lga_10_bosch_sensortec_bmp581) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-5"></a>
 ### Rail bias · 3 × 10k

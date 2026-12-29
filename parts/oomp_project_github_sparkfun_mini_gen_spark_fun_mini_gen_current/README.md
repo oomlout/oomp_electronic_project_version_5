@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **20 of 29 eligible references (69.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 31 other references. The PCB contains 34 footprints. The last render placed 19 component models. Check model coverage for U2, J1, U3, R8, C2, C1, U1, U4, R5, SJ1.
+OOMP matched **22 of 28 eligible references (78.6%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 32 other references. The PCB contains 34 footprints. The last render placed 19 component models. Check model coverage for U2, J1, U3, R8, C2, C1, U1, U4, R5, SJ1.
 
 ### Matched parts
 
@@ -49,7 +49,9 @@ OOMP matched **20 of 29 eligible references (69.0%)**. Those matches cover 11 di
 | LED1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1 | 1 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4, R9, R10 | 3 | [`electronic_resistor_0603_1800_ohm`](https://oom.lt/electronic_resistor_0603_1800_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R5 | 1 | [`electronic_resistor_0603_2550_ohm`](https://oom.lt/electronic_resistor_0603_2550_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R6, R7 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R8 | 1 | [`electronic_resistor_0603_787_ohm`](https://oom.lt/electronic_resistor_0603_787_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 
 ### Unmatched parts
 
@@ -57,9 +59,6 @@ OOMP matched **20 of 29 eligible references (69.0%)**. Those matches cover 11 di
 | --- | --- | --- | --- |
 | C1 | 10uF | EIA3528 | Component family was inferred, but package size was not. |
 | C2 | 10uF | EIA3528 | Component family was inferred, but package size was not. |
-| R5 | 2.55K | 0603-RES | The exact normalized component is not present in the OOMP parts directory. |
-| R8 | 787 | 0603-RES | The exact normalized component is not present in the OOMP parts directory. |
-| SJ1 | SOLDERJUMPER_2WAYT | SJ_2 | No supported OOMP component family could be inferred. |
 | U1 | 16MHz | CRYSTAL-SMD-7X5 | No supported OOMP component family could be inferred. |
 | U2 | 3.3V | SOT23-5 | No supported OOMP component family could be inferred. |
 | U3 | AD9837 | AD9837 | No supported OOMP component family could be inferred. |
@@ -79,7 +78,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mini_gen_spark_fun_mini_gen_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [signal_generator](../../navigation/board_pattern/signal_generator/README.md) / [dds](../../navigation/board_pattern/signal_generator/dds/README.md) / [example_0001](../board_pattern_signal_generator_dds/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [signal_generator](../../navigation/board_pattern/analog/signal_generator/README.md) / [example_0001](../board_pattern_analog_signal_generator/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Mini Gen modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -104,7 +103,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Amplifier · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [example_0027](../functional_block_analog_amplifier/example/example_0027/README.md)<br>↳ Local bypass · C11 0.1uF · VCC to DGND (inferred, 3.09 mm) | U4 ADC8045 (unmatched) · [C4 10uF, 6.3V](https://oom.lt/electronic_capacitor_0603_10_micro_farad) · [C9 18pF](https://oom.lt/electronic_capacitor_0603_18_pico_farad) · [C10 18pF](https://oom.lt/electronic_capacitor_0603_18_pico_farad) · [R4 1.8K](https://oom.lt/electronic_resistor_0603_1800_ohm) · R5 2.55K (unmatched) · [R6 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R7 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · R8 787 (unmatched) · [R9 1.8K](https://oom.lt/electronic_resistor_0603_1800_ohm) · [R10 1.8K](https://oom.lt/electronic_resistor_0603_1800_ohm) |
+| [B2 · Amplifier · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [example_0027](../functional_block_analog_amplifier/example/example_0027/README.md)<br>↳ Local bypass · C11 0.1uF · VCC to DGND (inferred, 3.09 mm) | U4 ADC8045 (unmatched) · [C4 10uF, 6.3V](https://oom.lt/electronic_capacitor_0603_10_micro_farad) · [C9 18pF](https://oom.lt/electronic_capacitor_0603_18_pico_farad) · [C10 18pF](https://oom.lt/electronic_capacitor_0603_18_pico_farad) · [R4 1.8K](https://oom.lt/electronic_resistor_0603_1800_ohm) · [R5 2.55K](https://oom.lt/electronic_resistor_0603_2550_ohm) · [R6 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R7 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R8 787](https://oom.lt/electronic_resistor_0603_787_ohm) · [R9 1.8K](https://oom.lt/electronic_resistor_0603_1800_ohm) · [R10 1.8K](https://oom.lt/electronic_resistor_0603_1800_ohm) |
 | [B11 · Local bypass for U4 (inferred) · C11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76a106&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1164](../functional_block_power_supply_bypass/example/example_1164/README.md) | [C11 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-3"></a>

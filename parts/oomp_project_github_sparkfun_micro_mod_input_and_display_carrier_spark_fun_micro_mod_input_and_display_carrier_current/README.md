@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **28 of 53 eligible references (52.8%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 93 other references. The PCB contains 107 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **29 of 53 eligible references (54.7%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 93 other references. The PCB contains 107 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -35,12 +35,13 @@ OOMP matched **28 of 53 eligible references (52.8%)**. Those matches cover 12 di
 | R7, R8 | 2 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R11, R13 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R12 | 1 | [`electronic_resistor_1206_10_ohm`](https://oom.lt/electronic_resistor_1206_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U5 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_u_dfn_8_diodes_incorporated_ap7361c_33fge_7`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_u_dfn_8_diodes_incorporated_ap7361c_33fge_7) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C2 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
+| C2 | 10uF | EIA3216 | Need 16 V, 10% and tantalum evidence beyond case size and capacitance. |
 | D1 | 3.3V | SOD-323 | Component family was inferred, but package size was not. |
 | D3 | APA102-5050 | APA102-5050 | The component value could not be normalized into an OOMP ID. |
 | D4 | APA102-5050 | APA102-5050 | The component value could not be normalized into an OOMP ID. |
@@ -63,8 +64,7 @@ OOMP matched **28 of 53 eligible references (52.8%)**. Those matches cover 12 di
 | S3 | MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | S4 | MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | S6 | Joystick | JOYSTICK_MINI | No supported OOMP component family could be inferred. |
-| U2 | ATTINY84 | SO14 | No supported OOMP component family could be inferred. |
-| U5 | AP7361C-33FGE | UDFN-8 | No supported OOMP component family could be inferred. |
+| U2 | ATTINY84 | SO14 | Check microcontroller revision |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -80,7 +80,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eaa3a9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_micro_mod_input_and_display_carrier_spark_fun_micro_mod_input_and_display_carrier_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [spi](../../navigation/board_pattern/display/spi/README.md) / [example_0007](../board_pattern_display_spi/example/example_0007/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [example_0023](../board_pattern_display/example/example_0023/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Micro Mod Input and Display Carrier modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -125,7 +125,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Linear regulator · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eaa3a9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap7361c](../../navigation/functional_block/power_supply/linear_regulator/ap7361c/README.md) / [example_0003](../functional_block_power_supply_linear_regulator_ap7361c/example/example_0003/README.md)<br>↳ Input bypass · C1 0.1uF · VIN to GND<br>↳ Input bypass · C13 0.22uF · VIN to GND (inferred, 3.39 mm)<br>↳ Input bypass · C2 10uF · VIN to GND | U5 AP7361C-33FGE (unmatched) · [R5 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · D1 3.3V (unmatched) · MEAS0 JUMPER-COMBO_2_NC_TRACE (unmatched) · UNK3V3_EN0 JUMPER-SMT_2_NO_SILK (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · C2 10uF (unmatched) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B4 · Linear regulator · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eaa3a9&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap7361c](../../navigation/functional_block/power_supply/linear_regulator/ap7361c/README.md) / [example_0003](../functional_block_power_supply_linear_regulator_ap7361c/example/example_0003/README.md)<br>↳ Input bypass · C1 0.1uF · VIN to GND<br>↳ Input bypass · C13 0.22uF · VIN to GND (inferred, 3.39 mm)<br>↳ Input bypass · C2 10uF · VIN to GND | [U5 AP7361C-33FGE](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_u_dfn_8_diodes_incorporated_ap7361c_33fge_7) · [R5 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · D1 3.3V (unmatched) · MEAS0 JUMPER-COMBO_2_NC_TRACE (unmatched) · UNK3V3_EN0 JUMPER-SMT_2_NO_SILK (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) (candidate) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 | [B27 · Local bypass for U5 (inferred) · C13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eaa3a9&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0963](../functional_block_power_supply_bypass/example/example_0963/README.md) | [C13 0.22uF](https://oom.lt/electronic_capacitor_0603_220_nano_farad) |
 
 <a name="circuit-5"></a>
@@ -158,7 +158,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eaa3a9&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny84](../../navigation/functional_block/controller/microcontroller/attiny84/README.md) / [example_0011](../functional_block_controller_microcontroller_attiny84/example/example_0011/README.md)<br>↳ Local bypass · C12 0.1uF · 3.3V to GND (inferred, 2.73 mm) | U2 ATTINY84 (unmatched) |
+| [B8 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eaa3a9&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny84](../../navigation/functional_block/controller/microcontroller/attiny84/README.md) / [example_0011](../functional_block_controller_microcontroller_attiny84/example/example_0011/README.md)<br>↳ Local bypass · C12 0.1uF · 3.3V to GND (inferred, 2.73 mm) | [U2 ATTINY84](https://oom.lt/electronic_ic_microcontroller_avr_8_bit_soic_14_microchip_attiny84a_ssu) (candidate) |
 | [B25 · Local bypass for U2 (inferred) · C12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eaa3a9&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1051](../functional_block_power_supply_bypass/example/example_1051/README.md) | [C12 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-9"></a>

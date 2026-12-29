@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **40 of 85 eligible references (47.1%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 93 other references. The PCB contains 130 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **40 of 77 eligible references (51.9%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 101 other references. The PCB contains 130 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -61,8 +61,6 @@ OOMP matched **40 of 85 eligible references (47.1%)**. Those matches cover 17 di
 | J6 | CON-SIM-104224-0820 | MOLEX_104224-0820 | No supported OOMP component family could be inferred. |
 | J7 | CON-1909763-1 | TE_1909763-1 | No supported OOMP component family could be inferred. |
 | J8 | CON-FTSH-105-XX-X-DV | SAMTEC_FTSH-105-XX-X-DV | No supported OOMP component family could be inferred. |
-| JMP1 | JUMPER-NC | JUMPER-ROUND-NC | No supported OOMP component family could be inferred. |
-| JMP2 | JUMPER-3/1 | JUMPER-ROUND-3-NO-R | No supported OOMP component family could be inferred. |
 | L1 | 39n | IND0402_22N_TAI | No supported OOMP component family could be inferred. |
 | L2 | 1.5u | IND-2P0X2P0X1P2 | No supported OOMP component family could be inferred. |
 | L4 | 68n | IND0402_22N_TAI | No supported OOMP component family could be inferred. |
@@ -74,12 +72,6 @@ OOMP matched **40 of 85 eligible references (47.1%)**. Those matches cover 17 di
 | Q5 | MOSFET-N-SC89 | DIO_RB558WMF-L | Component family was inferred, but package size was not. |
 | SW1 | — | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | SW2 | — | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
-| TP1 | TP-1SIDE-1P0 | TP-1P0 | No supported OOMP component family could be inferred. |
-| TP2 | TP-1SIDE-1P0 | TP-1P0 | No supported OOMP component family could be inferred. |
-| TP3 | TP-1SIDE-1P0 | TP-1P0 | No supported OOMP component family could be inferred. |
-| TP4 | TP-1SIDE-1P0 | TP-1P0 | No supported OOMP component family could be inferred. |
-| TP5 | TP-1SIDE-1P0 | TP-1P0 | No supported OOMP component family could be inferred. |
-| TP6 | TP-1SIDE-1P0 | TP-1P0 | No supported OOMP component family could be inferred. |
 | U1 | MOD-NRF9160-SICA-R | NORDIC_NRF9160-SICA-R | No supported OOMP component family could be inferred. |
 | U2 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U3 | IC-TPS63031DSKR | DSK0010A | No supported OOMP component family could be inferred. |
@@ -105,7 +97,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c3fda1) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_n_rf9160_thing_plus_n_rf9160_thing_plus_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [cellular](../../navigation/board_pattern/radio/cellular/README.md) / [example_0003](../board_pattern_radio_cellular/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [cellular](../../navigation/board_pattern/radio/cellular/README.md) / [example_0003](../board_pattern_radio_cellular/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="n RF9160 Thing Plus modules">](oomp_normalized/presentation/module_square.svg)
 

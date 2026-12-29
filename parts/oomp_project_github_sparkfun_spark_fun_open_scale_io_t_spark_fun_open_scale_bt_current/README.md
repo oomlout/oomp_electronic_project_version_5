@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **67 of 83 eligible references (80.7%)**. Those matches cover 30 distinct catalogue entries. The matcher excluded 158 other references. The PCB contains 195 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **68 of 79 eligible references (86.1%)**. Those matches cover 31 distinct catalogue entries. The matcher excluded 162 other references. The PCB contains 195 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -50,6 +50,7 @@ OOMP matched **67 of 83 eligible references (80.7%)**. Those matches cover 30 di
 | R12 | 1 | [`electronic_resistor_0603_20000_ohm`](https://oom.lt/electronic_resistor_0603_20000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R19, R20 | 2 | [`electronic_resistor_0603_5100_ohm`](https://oom.lt/electronic_resistor_0603_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | ST1, ST2, ST3, ST4 | 4 | [`mechanical_mounting_hole_3_1_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_1_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_sensor_temperature_sot_563_texas_instruments_tmp102aidrlr`](https://oom.lt/electronic_ic_sensor_temperature_sot_563_texas_instruments_tmp102aidrlr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U3 | 1 | [`electronic_ic_converter_load_cell_amplifier_sop_16_avia_semiconductor_hx711`](https://oom.lt/electronic_ic_converter_load_cell_amplifier_sop_16_avia_semiconductor_hx711) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U4 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U5 | 1 | [`electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c`](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -68,11 +69,6 @@ OOMP matched **67 of 83 eligible references (80.7%)**. Those matches cover 30 di
 | Q6 | RE1C002UNTCL | SparkFun-Semiconductor-Standard:SC-89 SOT-490 | Component family was inferred, but package size was not. |
 | SW4 | SMD_5.2x5.2mm_h2.5mm | SparkFun-Switch:Push_SMD_5.2x5.2mm_h2.5mm | No supported OOMP component family could be inferred. |
 | SW5 | SMD_4.6x2.8mm_h2.5mm | SparkFun-Switch:Push_SMD_4.6x2.8mm_h2.5mm | No supported OOMP component family could be inferred. |
-| TP1 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP2 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP3 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP4 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| U2 | TMP102 | SparkFun-Semiconductor-Standard:SOT-563 | No supported OOMP component family could be inferred. |
 | U6 | ESP32-PICO-V3-02 | SparkFun-RF:ESP32-PICO-MINI | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -89,7 +85,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b49130) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_open_scale_io_t_spark_fun_open_scale_bt_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [load_cell](../../navigation/board_pattern/sensor_breakout/load_cell/README.md) / [example_0002](../board_pattern_sensor_breakout_load_cell/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [load_cell](../../navigation/board_pattern/sensor/load_cell/README.md) / [example_0008](../board_pattern_sensor_load_cell/example/example_0008/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun OpenScale - IoT modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -185,7 +181,7 @@ The sensor measures environmental conditions and makes the readings available to
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Environmental sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b49130&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [tmp102](../../navigation/functional_block/sensor/environmental/tmp102/README.md) / [example_0004](../functional_block_sensor_environmental_tmp102/example/example_0004/README.md) | U2 TMP102 (unmatched) · [C9 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B12 · Environmental sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b49130&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [tmp102](../../navigation/functional_block/sensor/environmental/tmp102/README.md) / [example_0004](../functional_block_sensor_environmental_tmp102/example/example_0004/README.md) | [U2 TMP102](https://oom.lt/electronic_ic_sensor_temperature_sot_563_texas_instruments_tmp102aidrlr) · [C9 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-11"></a>
 ### Capacitor · 3 × 0.1uF · 1.0uF + 2 more

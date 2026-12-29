@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **25 of 29 eligible references (86.2%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 92 other references. The PCB contains 89 footprints. The last render placed 21 component models. Check model coverage for U2, J2, J4, Y1, SJ1, J5. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **25 of 28 eligible references (89.3%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 93 other references. The PCB contains 89 footprints. The last render placed 21 component models. Check model coverage for U2, J2, J4, Y1, SJ1, J5. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -60,7 +60,6 @@ OOMP matched **25 of 29 eligible references (86.2%)**. Those matches cover 14 di
 | --- | --- | --- | --- |
 | J2 | SMD | 1X04_1MM_RA | JST SH match requires a compatible mating direction, signal pads and mounting tabs. |
 | J4 | SMD | 1X04_1MM_RA | JST SH match requires a compatible mating direction, signal pads and mounting tabs. |
-| SJ1 | JUMPER-SMT_3_2-NC_PASTE_SILK | SMT-JUMPER_3_2-NC_PASTE_SILK | No supported OOMP component family could be inferred. |
 | U2 | BNO080 | LGA-28 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -77,7 +76,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b7dc4d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_imu_bno080_qwiic_imu_bonobo_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0245](../board_pattern_sensor_breakout_i2c/example/example_0245/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [motion](../../navigation/board_pattern/sensor/motion/README.md) / [orientation](../../navigation/board_pattern/sensor/motion/orientation/README.md) / [example_0005](../board_pattern_sensor_motion_orientation/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic IMU Bonobo modules">](oomp_normalized/presentation/module_square.svg)
 

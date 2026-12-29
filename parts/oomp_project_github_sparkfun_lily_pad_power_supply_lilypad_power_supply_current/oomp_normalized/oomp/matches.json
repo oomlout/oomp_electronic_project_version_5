@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "964f51abc6702c52c08d640c64b347ac8571d88c54fce36f40643e1603f441fc",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "ec35efe752cd5902f2349b64cb4ead4f26be5cc71cc1c3d27cfca28b1ef200e3",
   "pcb_sha256": "fd0fce0290d9d9bef0ac940bb720a6974fb6b37a69c7f53afc90c463163609d5",
   "references": {
     "#FRAME1": {
@@ -283,11 +283,11 @@
       "candidates": []
     },
     "D2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -295,45 +295,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_rectifier_sma_m4",
-          "score": 0.1825,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
-          "score": 0.14,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss110",
-          "score": 0.1394,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss210",
-          "score": 0.1394,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
-          "score": 0.13,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "F1": {
       "status": "unmatched",
@@ -383,22 +348,22 @@
           ]
         },
         {
+          "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+          "score": 0.0988,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_inductor_0402_4_7_nano_henry",
+          "score": 0.0988,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
           "score": 0.0977,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_1206_4_7_micro_henry",
-          "score": 0.0977,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0603_33_nano_henry",
-          "score": 0.0875,
           "reasons": [
             "same component family"
           ]
@@ -440,21 +405,37 @@
       "candidates": []
     },
     "S1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "AYZ0202",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "AYZ0202 contact map consistent, nominal geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "704d69d6f7fe",
+        "wiring": "1155ec58a776",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "AYZ0202 contact map consistent, nominal geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "TP1": {
       "status": "not_applicable",

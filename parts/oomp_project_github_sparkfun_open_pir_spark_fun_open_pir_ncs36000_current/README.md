@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **18 of 26 eligible references (69.2%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 35 footprints. The last render placed 13 component models. Check model coverage for U1, R7, D1, S1, SJ1, R5, J2, R4, U2. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **19 of 25 eligible references (76.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 35 footprints. The last render placed 13 component models. Check model coverage for U1, R7, D1, S1, SJ1, R5, J2, R4, U2. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -47,6 +47,7 @@ OOMP matched **18 of 26 eligible references (69.2%)**. Those matches cover 10 di
 | J8 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R3 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2 | 1 | [`electronic_resistor_0603_560000_ohm`](https://oom.lt/electronic_resistor_0603_560000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R5 | 1 | [`electronic_resistor_0603_43000_ohm`](https://oom.lt/electronic_resistor_0603_43000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R6 | 1 | [`electronic_resistor_0603_51000_ohm`](https://oom.lt/electronic_resistor_0603_51000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R8 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
@@ -56,10 +57,8 @@ OOMP matched **18 of 26 eligible references (69.2%)**. Those matches cover 10 di
 | --- | --- | --- | --- |
 | J2 | CONN_04JST-PTH-VERT-NS | JST-4-PTH-VERT-NS | Component family was inferred, but package size was not. |
 | R4 | 1M | TRIMPOT-TC33X | PCB pad count or mounting type conflicts with the inferred part. |
-| R5 | 43k | 0603 | The exact normalized component is not present in the OOMP parts directory. |
 | R7 | 1M | TRIMPOT-TC33X | PCB pad count or mounting type conflicts with the inferred part. |
 | S1 | SWITCH-SPDT-SMD-A | SWITCH-SPST-SMD-A | No supported OOMP component family could be inferred. |
-| SJ1 | LED-EN | SJ_2S | Component family was inferred, but package size was not. |
 | U1 | NCS36000 | SO14 | No supported OOMP component family could be inferred. |
 | U2 | PIR | PIR | No supported OOMP component family could be inferred. |
 
@@ -77,7 +76,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_open_pir_spark_fun_open_pir_ncs36000_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [analog](../../navigation/board_pattern/sensor_breakout/analog/README.md) / [example_0006](../board_pattern_sensor_breakout_analog/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [motion](../../navigation/board_pattern/sensor/motion/README.md) / [presence](../../navigation/board_pattern/sensor/motion/presence/README.md) / [example_0003](../board_pattern_sensor_motion_presence/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Open PIR NCS36000 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -92,7 +91,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Motion sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [pir](../../navigation/functional_block/sensor/motion/pir/README.md) / [example_0001](../functional_block_sensor_motion_pir/example/example_0001/README.md) | U2 PIR (unmatched) · R5 43k (unmatched) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Motion sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=994c76&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [pir](../../navigation/functional_block/sensor/motion/pir/README.md) / [example_0001](../functional_block_sensor_motion_pir/example/example_0001/README.md) | U2 PIR (unmatched) · [R5 43k](https://oom.lt/electronic_resistor_0603_43000_ohm) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-2"></a>
 ### Motion sensor · U1 · NCS36000

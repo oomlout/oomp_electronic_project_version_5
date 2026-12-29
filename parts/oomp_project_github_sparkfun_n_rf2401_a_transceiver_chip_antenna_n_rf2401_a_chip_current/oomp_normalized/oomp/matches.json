@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "fbb6581657032c8c4243e3fa2f57fd7c9f4f140cc189e9ba63cfb905e59e4dc8",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "7d323b553183a45d49319dad8bfb08b9ba143abc51d507feae26725c99e0b095",
   "pcb_sha256": "d34f3ef4567e995cc5938519c2361640ea8cd699d4ac844e4a998920e18bffa4",
   "references": {
     "#FRAME1": {
@@ -310,10 +310,10 @@
       "candidates": []
     },
     "C3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0402_33_nano_farad",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_capacitor_0402_33_nano_farad",
       "inferred": {
         "kind": "capacitor",
@@ -322,53 +322,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_capacitor_0402_6_8_nano_farad",
-          "score": 0.5166,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0402_5_6_nano_farad",
-          "score": 0.4576,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0402_4_7_nano_farad",
-          "score": 0.4043,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_100_nano_farad_35_volt_avx_taja104k035rnej",
-          "score": 0.3908,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0603_8_2_nano_farad",
-          "score": 0.321,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "C4": {
       "status": "matched",
@@ -524,10 +480,10 @@
       "candidates": []
     },
     "L1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_inductor_0402_3_3_nano_henry",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_inductor_0402_3_3_nano_henry",
       "inferred": {
         "kind": "inductor",
@@ -536,45 +492,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_inductor_0603_33_nano_henry",
-          "score": 0.3737,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0603_10_micro_henry",
-          "score": 0.3336,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0603_30_ohm",
-          "score": 0.33,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
-          "score": 0.33,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
-          "score": 0.33,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "L2": {
       "status": "unmatched",
@@ -593,38 +513,43 @@
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_inductor_0603_33_nano_henry",
-          "score": 0.3816,
+          "oomp_id": "electronic_inductor_0402_3_3_nano_henry",
+          "score": 0.4538,
           "reasons": [
-            "same component family"
+            "same component family",
+            "same package size"
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
-          "score": 0.3372,
+          "oomp_id": "electronic_inductor_0402_68_nano_henry",
+          "score": 0.4399,
           "reasons": [
-            "same component family"
+            "same component family",
+            "same package size"
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
-          "score": 0.3372,
+          "oomp_id": "electronic_inductor_0402_3_9_nano_henry",
+          "score": 0.4364,
           "reasons": [
-            "same component family"
+            "same component family",
+            "same package size"
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0805_1_micro_henry",
-          "score": 0.3355,
+          "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+          "score": 0.4356,
           "reasons": [
-            "same component family"
+            "same component family",
+            "same package size"
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0603_10_micro_henry",
-          "score": 0.3318,
+          "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+          "score": 0.4273,
           "reasons": [
-            "same component family"
+            "same component family",
+            "same package size"
           ]
         }
       ]

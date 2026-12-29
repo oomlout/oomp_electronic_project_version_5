@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 14 eligible references (57.1%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 38 other references. The PCB contains 39 footprints. Assembly placement coverage is unavailable.
+OOMP matched **9 of 14 eligible references (64.3%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 38 other references. The PCB contains 39 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -26,6 +26,7 @@ OOMP matched **8 of 14 eligible references (57.1%)**. Those matches cover 3 dist
 | C1, C3 | 2 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C2 | 1 | [`electronic_capacitor_0603_4_7_micro_farad`](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R7, R8, R9, R10 | 5 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -36,7 +37,6 @@ OOMP matched **8 of 14 eligible references (57.1%)**. Those matches cover 3 dist
 | Q1 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
 | Q2 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
 | U1 | MMA8452Q | QFN-16 | No supported OOMP component family could be inferred. |
-| U2 | MIC5205-3.3V | SOT23-5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -52,7 +52,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=517830) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_red_bot_accelerometer_red_bot_accelerometer_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0090](../board_pattern_sensor_breakout_i2c/example/example_0090/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [motion](../../navigation/board_pattern/sensor/motion/README.md) / [acceleration](../../navigation/board_pattern/sensor/motion/acceleration/README.md) / [example_0015](../board_pattern_sensor_motion_acceleration/example/example_0015/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Red Bot Accelerometer modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -87,7 +87,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=517830&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic520533](../../navigation/functional_block/power_supply/linear_regulator/mic520533/README.md) / [example_0004](../functional_block_power_supply_linear_regulator_mic520533/example/example_0004/README.md)<br>↳ Output bypass · C2 4.7uF · 3.3V to GND | U2 MIC5205-3.3V (unmatched) · [C2 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
+| [B4 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=517830&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic520533](../../navigation/functional_block/power_supply/linear_regulator/mic520533/README.md) / [example_0004](../functional_block_power_supply_linear_regulator_mic520533/example/example_0004/README.md)<br>↳ Output bypass · C2 4.7uF · 3.3V to GND | [U2 MIC5205-3.3V](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr) · [C2 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
 
 <a name="circuit-4"></a>
 ### Motion sensor · U1 · MMA8452Q

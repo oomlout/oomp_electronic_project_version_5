@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 23 eligible references (69.6%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 23 other references. The PCB contains 29 footprints. The last render placed 12 component models. Check model coverage for Q1, U2, S1, LED1, C19, C13, SJ1, U1, D3, R1, R3.
+OOMP matched **16 of 22 eligible references (72.7%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 24 other references. The PCB contains 29 footprints. The last render placed 12 component models. Check model coverage for Q1, U2, S1, LED1, C19, C13, SJ1, U1, D3, R1, R3.
 
 ### Matched parts
 
@@ -57,7 +57,6 @@ OOMP matched **16 of 23 eligible references (69.6%)**. Those matches cover 9 dis
 | R1 | RESISTOR0603-RES | 0603-RES | The component value could not be normalized into an OOMP ID. |
 | R3 | RESISTOR0603-RES | 0603-RES | The component value could not be normalized into an OOMP ID. |
 | S1 | Reset | TACTILE-SWITCH-SMD-ALT01 | No supported OOMP component family could be inferred. |
-| SJ1 | SOLDERJUMPERNC | SJ_2S | No supported OOMP component family could be inferred. |
 | U1 | ATMEGA328 | TQFP32-08 | No supported OOMP component family could be inferred. |
 | U2 | MIC5205 | SOT23-5 | No supported OOMP component family could be inferred. |
 
@@ -75,7 +74,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59779d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_arduino_pro_mini_328_arduino_pro_mini_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [spi](../../navigation/board_pattern/mcu_breakout/spi/README.md) / [example_0001](../board_pattern_mcu_breakout_spi/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0024](../board_pattern_mcu_avr/example/example_0024/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun Arduino Pro Mini 328 modules">](oomp_normalized/presentation/module_square.svg)
 

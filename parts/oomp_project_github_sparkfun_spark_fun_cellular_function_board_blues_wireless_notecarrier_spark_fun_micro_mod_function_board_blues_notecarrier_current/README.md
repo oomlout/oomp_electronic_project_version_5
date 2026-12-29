@@ -46,8 +46,8 @@ OOMP matched **30 of 50 eligible references (60.0%)**. Those matches cover 15 di
 | C3 | 100uF | PANASONIC_D | Component family was inferred, but package size was not. |
 | C4 | 100uF | PANASONIC_D | Component family was inferred, but package size was not. |
 | D4 | PRTR5V0U2F | SOT886 | Component family was inferred, but package size was not. |
-| D7 | 0.5A/40V/420mV | SOD-323 | Component family was inferred, but package size was not. |
-| D8 | 0.5A/40V/420mV | SOD-323 | Component family was inferred, but package size was not. |
+| D7 | 0.5A/40V/420mV | SOD-323 | different land dimensions |
+| D8 | 0.5A/40V/420mV | SOD-323 | different land dimensions |
 | D9 | SMBJP6KE-DNP | DO-214AA | Component family was inferred, but package size was not. |
 | D10 | WS2812_2020 | WS2812-2020 | Component family was inferred, but package size was not. |
 | H1 | STAND-OFF-REFLOW-M2.5_2.5MM_TALL | STAND-OFF-REFLOW-M2.5 | No supported OOMP component family could be inferred. |
@@ -78,7 +78,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=02d549) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_cellular_function_board_blues_wireless_notecarrier_spark_fun_micro_mod_function_board_blues_notecarrier_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [carrier](../../navigation/board_pattern/carrier/README.md) / [notecard](../../navigation/board_pattern/carrier/notecard/README.md) / [example_0001](../board_pattern_carrier_notecard/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [carrier](../../navigation/board_pattern/adapter/carrier/README.md) / [example_0001](../board_pattern_adapter_carrier/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Micro Mod Function Board Blues Notecarrier modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -140,8 +140,8 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Diode · D7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=02d549&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0333](../functional_block_analog_diode/example/example_0333/README.md) | D7 0.5A/40V/420mV (unmatched) |
-| [B11 · Diode · D8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=02d549&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0334](../functional_block_analog_diode/example/example_0334/README.md) | D8 0.5A/40V/420mV (unmatched) |
+| [B10 · Diode · D7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=02d549&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0333](../functional_block_analog_diode/example/example_0333/README.md) | [D7 0.5A/40V/420mV](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) |
+| [B11 · Diode · D8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=02d549&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0334](../functional_block_analog_diode/example/example_0334/README.md) | [D8 0.5A/40V/420mV](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) |
 | [B12 · Diode · D5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=02d549&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0335](../functional_block_analog_diode/example/example_0335/README.md) | [D5 3A/10V/280mV](https://oom.lt/electronic_diode_schottky_sod_323_infineon_bat60a) |
 | [B13 · Diode · D6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=02d549&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0336](../functional_block_analog_diode/example/example_0336/README.md) | [D6 3A/10V/280mV](https://oom.lt/electronic_diode_schottky_sod_323_infineon_bat60a) |
 | [B14 · Diode · D9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=02d549&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0337](../functional_block_analog_diode/example/example_0337/README.md) | D9 SMBJP6KE-DNP (unmatched) |

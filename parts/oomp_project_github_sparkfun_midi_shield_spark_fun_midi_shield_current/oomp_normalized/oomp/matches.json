@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "6f6d1e8b7329342a63c9f79081ee2b5e81d6cb168d837a3b11c5cd0844dec054",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "02a8eee880007fea7f8ee515109af2bcf642141e41d1d5def849e998a2abe50a",
   "pcb_sha256": "83919c9d41167b4137da13154f8a712ad2a8daee3a66a3da8217f3b9afaf87c2",
   "references": {
     "#GND1": {
@@ -293,11 +293,11 @@
       "candidates": []
     },
     "D1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -305,45 +305,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_rectifier_sma_m4",
-          "score": 0.1969,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
-          "score": 0.1483,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss110",
-          "score": 0.1478,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss210",
-          "score": 0.1478,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
-          "score": 0.1383,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "FID1": {
       "status": "not_applicable",
@@ -652,36 +617,36 @@
       "candidates": []
     },
     "RV1": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_mm_round_plated",
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "10k",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "PCB pad count or mounting type conflicts with the inferred part."
       ],
       "candidates": []
     },
     "RV2": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_mm_round_plated",
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "10k",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "PCB pad count or mounting type conflicts with the inferred part."
       ],
       "candidates": []
     },
@@ -707,17 +672,40 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "RUN/PROGRAM",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "check pole mapping"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
+          "score": 0.9,
+          "reasons": [
+            "check pole mapping"
+          ]
+        }
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "704d69d6f7fe",
+        "wiring": "08b5defde5c2",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "check pole mapping",
+        "order_confirmed": false,
+        "reason": "check pole mapping"
+      }
     },
     "S3": {
       "status": "unmatched",
@@ -822,7 +810,7 @@
       "candidates": []
     },
     "SJ4": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -834,12 +822,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper formed by exposed copper pads."
       ],
       "candidates": []
     },
     "SJ5": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -851,12 +839,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper formed by exposed copper pads."
       ],
       "candidates": []
     },
     "SJ6": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -868,12 +856,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper formed by exposed copper pads."
       ],
       "candidates": []
     },
     "SJ7": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -885,7 +873,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper formed by exposed copper pads."
       ],
       "candidates": []
     },
@@ -907,21 +895,22 @@
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "74AHC1G125",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$1": {
       "status": "not_applicable",

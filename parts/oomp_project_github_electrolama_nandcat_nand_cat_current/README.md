@@ -75,7 +75,7 @@ The last fabrication report lists **58 DRC violations** (1 errors and 57 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4512f5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_electrolama_nandcat_nand_cat_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md) / [example_0014](../board_pattern_unclassified_pcb_only/example/example_0014/README.md)
+Pattern awaiting review · [board_pattern](../../navigation/board_pattern/README.md) / [example_0016](../board_pattern/example/example_0016/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="NAND Cat modules">](oomp_normalized/presentation/module_square.svg)
 

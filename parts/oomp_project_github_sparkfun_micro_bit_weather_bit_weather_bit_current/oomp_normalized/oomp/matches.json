@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "a405ab96650b7d567bb3015c09070f0b8d485bcbab09acaeac83741120c57f48",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "7966e588617d74924d8230bc6ccef4f991d80daafc0656ace2db1b4a3a39f081",
   "pcb_sha256": "88046e7fd4877146a5a7ce969db9402e0415d53daaa07a00e35cb6160a3a9809",
   "references": {
     "#GND1": {
@@ -592,8 +592,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4068,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4155,
           "reasons": [
             "same component family"
           ]
@@ -645,8 +645,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4068,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4155,
           "reasons": [
             "same component family"
           ]
@@ -698,8 +698,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4068,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4155,
           "reasons": [
             "same component family"
           ]
@@ -751,8 +751,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4068,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4155,
           "reasons": [
             "same component family"
           ]
@@ -804,8 +804,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4068,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4155,
           "reasons": [
             "same component family"
           ]
@@ -857,8 +857,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4068,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4155,
           "reasons": [
             "same component family"
           ]
@@ -1529,7 +1529,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1546,7 +1546,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1597,7 +1597,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1614,7 +1614,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1631,7 +1631,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1682,7 +1682,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1738,21 +1738,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "BME280",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U2": {
       "status": "unmatched",

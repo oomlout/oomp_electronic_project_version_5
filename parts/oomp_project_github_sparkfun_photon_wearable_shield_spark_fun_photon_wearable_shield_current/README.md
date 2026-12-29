@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 50 eligible references (48.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 11 other references. The PCB contains 57 footprints. Assembly placement coverage is unavailable.
+OOMP matched **24 of 26 eligible references (92.3%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 57 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -29,30 +29,6 @@ OOMP matched **24 of 50 eligible references (48.0%)**. Those matches cover 1 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| J1 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J2 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J3 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J4 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J5 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J6 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J7 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J8 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J9 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J10 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J11 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J12 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J13 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J14 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J15 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J16 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J17 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J18 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J19 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J20 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J21 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J22 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J23 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
-| J24 | PAD | PAD-LONG-2-SIDED | No supported OOMP component family could be inferred. |
 | JP25 | M12SMD_COMBINED | 1X12_SMD_COMBINED | PCB pad count or mounting type conflicts with the inferred part. |
 | JP26 | M12SMD_COMBINED | 1X12_SMD_COMBINED | PCB pad count or mounting type conflicts with the inferred part. |
 
@@ -70,7 +46,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8b4d23) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_photon_wearable_shield_spark_fun_photon_wearable_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0028](../board_pattern_passive_adapter/example/example_0028/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [example_0040](../board_pattern_adapter/example/example_0040/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Photon Wearable Shield modules">](oomp_normalized/presentation/module_square.svg)
 

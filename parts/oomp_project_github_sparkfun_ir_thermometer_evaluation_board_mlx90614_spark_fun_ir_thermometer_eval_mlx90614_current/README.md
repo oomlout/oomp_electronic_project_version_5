@@ -56,7 +56,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d48ffd) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ir_thermometer_evaluation_board_mlx90614_spark_fun_ir_thermometer_eval_mlx90614_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_evaluation](../../navigation/board_pattern/sensor_evaluation/README.md) / [infrared](../../navigation/board_pattern/sensor_evaluation/infrared/README.md) / [example_0001](../board_pattern_sensor_evaluation_infrared/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [temperature](../../navigation/board_pattern/sensor/temperature/README.md) / [infrared](../../navigation/board_pattern/sensor/temperature/infrared/README.md) / [example_0004](../board_pattern_sensor_temperature_infrared/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun IR Thermometer Eval MLX90614 modules">](oomp_normalized/presentation/module_square.svg)
 

@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **19 of 29 eligible references (65.5%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 33 other references. The PCB contains 32 footprints. Assembly placement coverage is unavailable.
+OOMP matched **20 of 29 eligible references (69.0%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 33 other references. The PCB contains 32 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -30,6 +30,7 @@ OOMP matched **19 of 29 eligible references (65.5%)**. Those matches cover 8 dis
 | LED1, LED2 | 2 | [`electronic_led_0805`](https://oom.lt/electronic_led_0805) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2, R3, R4 | 4 | [`electronic_resistor_0805_20000_ohm`](https://oom.lt/electronic_resistor_0805_20000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g`](https://oom.lt/electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 | USB1, USB2, USB4 | 3 | [`electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb`](https://oom.lt/electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -43,7 +44,6 @@ OOMP matched **19 of 29 eligible references (65.5%)**. Those matches cover 8 dis
 | T1 | PMOSSOT23 | SOT-23 | No supported OOMP component family could be inferred. |
 | T2 | PMOSSOT23 | SOT-23 | No supported OOMP component family could be inferred. |
 | T3 | PMOSSOT23 | SOT-23 | No supported OOMP component family could be inferred. |
-| U2 | CH552G | MY_IC_SO16 | No supported OOMP component family could be inferred. |
 | USB3 | 292303-1 | 292303-1 | No supported OOMP component family could be inferred. |
 | USB5 | 292303-1 | 292303-1 | No supported OOMP component family could be inferred. |
 
@@ -61,7 +61,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3cfcf5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_ch55xduino_ch55x_reboot_tool_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programmer](../../navigation/board_pattern/programmer/README.md) / [usb](../../navigation/board_pattern/programmer/usb/README.md) / [example_0001](../board_pattern_programmer_usb/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programming](../../navigation/board_pattern/programming/README.md) / [example_0001](../board_pattern_programming/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ch55x Reboot Tool modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -100,7 +100,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3cfcf5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [ch552](../../navigation/functional_block/controller/microcontroller/ch552/README.md) / [example_0001](../functional_block_controller_microcontroller_ch552/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND | U2 CH552G (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B4 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3cfcf5&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [ch552](../../navigation/functional_block/controller/microcontroller/ch552/README.md) / [example_0001](../functional_block_controller_microcontroller_ch552/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND | [U2 CH552G](https://oom.lt/electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
 <a name="circuit-5"></a>
 ### Capacitor · C4 · DNP

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "6492d41f75fcc0ce28769c372b66c6f7fab21e3b118da1e1792cf8860f0a7b82",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "18d948a576c03e70a4e87969be2ff29f2f008140196e04d4edc0c7f42410180f",
   "pcb_sha256": "dc43d4a92efb688a19f608e51f5737f7ba00967131c8effe5a984aaa35f38908",
   "references": {
     "#GND1": {
@@ -310,7 +310,7 @@
       "candidates": []
     },
     "BUTTON1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -322,12 +322,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Capacitive sensing electrode formed in the PCB."
       ],
       "candidates": []
     },
     "BUTTON2": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -339,7 +339,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Capacitive sensing electrode formed in the PCB."
       ],
       "candidates": []
     },
@@ -475,7 +475,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed solder jumper lands formed in the board."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -492,7 +492,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed solder jumper lands formed in the board."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -509,7 +509,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed solder jumper lands formed in the board."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -526,7 +526,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed solder jumper lands formed in the board."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -543,7 +543,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed solder jumper lands formed in the board."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -560,7 +560,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed solder jumper lands formed in the board."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -577,7 +577,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed solder jumper lands formed in the board."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -594,7 +594,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed solder jumper lands formed in the board."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -905,38 +905,40 @@
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "74LVC4066",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "74LVC4066",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$1": {
       "status": "not_applicable",

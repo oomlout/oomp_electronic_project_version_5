@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 16 eligible references (62.5%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 30 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **11 of 16 eligible references (68.8%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 30 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -28,6 +28,7 @@ OOMP matched **10 of 16 eligible references (62.5%)**. Those matches cover 5 dis
 | Q1 | 1 | [`electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138`](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4, R5 | 2 | [`electronic_resistor_0402_100000_ohm`](https://oom.lt/electronic_resistor_0402_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | ST1, ST2, ST3, ST4 | 4 | [`mechanical_mounting_hole_3_1_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_1_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U1 | 1 | [`electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1`](https://oom.lt/electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -38,7 +39,6 @@ OOMP matched **10 of 16 eligible references (62.5%)**. Those matches cover 5 dis
 | R1 | 10k | SparkFun-Resistor:R_1206_Array_Convex | PCB pad count or mounting type conflicts with the inferred part. |
 | R2 | 220 | SparkFun-Resistor:R_0804_Array_Convex | PCB pad count or mounting type conflicts with the inferred part. |
 | R3 | 220 | SparkFun-Resistor:R_0804_Array_Convex | PCB pad count or mounting type conflicts with the inferred part. |
-| U1 | AP3602 | SparkFun-Semiconductor-Standard:SOT23-6 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -54,7 +54,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_hstx_to_dvi_breakout_spark_fun_hstx_to_dvi_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [dvi](../../navigation/board_pattern/interface/dvi/README.md) / [example_0004](../board_pattern_interface_dvi/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [dvi](../../navigation/board_pattern/display/dvi/README.md) / [example_0007](../board_pattern_display_dvi/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun HSTX to DVI Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -72,7 +72,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Charge pump · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [example_0021](../functional_block_power_supply_charge_pump/example/example_0021/README.md)<br>↳ Output bypass · C3 10uF · 5V to GND (inferred, 2.12 mm) | U1 AP3602 (unmatched) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Charge pump · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [charge_pump](../../navigation/functional_block/power_supply/charge_pump/README.md) / [example_0021](../functional_block_power_supply_charge_pump/example/example_0021/README.md)<br>↳ Output bypass · C3 10uF · 5V to GND (inferred, 2.12 mm) | [U1 AP3602](https://oom.lt/electronic_ic_power_management_charge_pump_regulated_converter_sot_23_6_diodes_incorporated_ap3602aktr_g1) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 | [B11 · Local bypass for U1 (inferred) · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dcd7eb&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1370](../functional_block_power_supply_bypass/example/example_1370/README.md) | [C3 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) |
 
 <a name="circuit-2"></a>

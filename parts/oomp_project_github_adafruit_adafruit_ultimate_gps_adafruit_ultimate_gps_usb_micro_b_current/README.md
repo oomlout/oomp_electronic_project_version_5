@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **19 of 26 eligible references (73.1%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 31 footprints. The last render placed 11 component models. Check model coverage for LED1, X1, FB1, U2, D2, U1, U$20, U3, D4, D3, B1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **21 of 26 eligible references (80.8%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 31 footprints. The last render placed 11 component models. Check model coverage for LED1, X1, FB1, U2, D2, U1, U$20, U3, D4, D3, B1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,8 +49,10 @@ OOMP matched **19 of 26 eligible references (73.1%)**. Those matches cover 8 dis
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | LED1 | 1 | [`electronic_led_0805_red`](https://oom.lt/electronic_led_0805_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | R1, R4, R5 | 3 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U3 | 1 | [`electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2104_f03_gmr`](https://oom.lt/electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2104_f03_gmr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U$8, U$9, U$35, U$36 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | U$20 | 1 | [`electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1`](https://oom.lt/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
+| X1 | 1 | [`electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329`](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) | 4UCONN-20329 contact map consistent, probable geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
@@ -61,8 +63,6 @@ OOMP matched **19 of 26 eligible references (73.1%)**. Those matches cover 8 dis
 | FB1 | Ferrite | 0805-NO | The component value could not be normalized into an OOMP ID. |
 | U1 | FGPMMOPA6H | FGPMMOPA6H | No supported OOMP component family could be inferred. |
 | U2 | AP2112-3.3K | SOT23-5 | No supported OOMP component family could be inferred. |
-| U3 | CP2104 | QFN24_4MM_SMSC | No supported OOMP component family could be inferred. |
-| X1 | 20329 | 4UCONN_20329_V2 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -82,7 +82,7 @@ The last fabrication report lists **121 DRC violations** (22 errors and 99 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=300ec9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_usb_micro_b_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [usb](../../navigation/board_pattern/gnss/usb/README.md) / [example_0003](../board_pattern_gnss_usb/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0008](../board_pattern_gnss/example/example_0008/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Ultimate GPS USB Micro B modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -144,7 +144,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Usb uart · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=300ec9&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [cp2104](../../navigation/functional_block/communication/usb_uart/cp2104/README.md) / [example_0002](../functional_block_communication_usb_uart_cp2104/example/example_0002/README.md) | U3 CP2104 (unmatched) |
+| [B9 · Usb uart · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=300ec9&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [cp2104](../../navigation/functional_block/communication/usb_uart/cp2104/README.md) / [example_0002](../functional_block_communication_usb_uart_cp2104/example/example_0002/README.md) | [U3 CP2104](https://oom.lt/electronic_ic_interface_usb_to_uart_qfn_24_silicon_labs_cp2104_f03_gmr) |
 
 <a name="circuit-7"></a>
 ### Coaxial · U$20 · U.FL
@@ -165,7 +165,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=300ec9&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0028](../functional_block_connector_usb/example/example_0028/README.md) | X1 20329 (unmatched) |
+| [B12 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=300ec9&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0028](../functional_block_connector_usb/example/example_0028/README.md) | [X1 20329](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) |
 
 <a name="circuit-10"></a>
 ### VBUS rail bypass · C5 · 10uF

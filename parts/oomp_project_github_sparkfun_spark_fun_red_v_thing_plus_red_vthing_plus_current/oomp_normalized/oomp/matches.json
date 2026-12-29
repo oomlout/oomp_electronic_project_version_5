@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "5dc3b1b063ac60cf53a96a3a3eef1c17ce92947347f5f73e2314f199fc0e1efe",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "f8330741ec8c97dfd602c9fb842c0fe5794868aea3f154eb49791621ccb69666",
   "pcb_sha256": "4379d8bc8f1cc85d737423b62519bcacf79837c4e6c7ffcb34246054e399bffd",
   "references": {
     "#GND6": {
@@ -735,11 +735,11 @@
       "candidates": []
     },
     "C15": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
       "inferred": {
         "kind": "capacitor",
         "package_size": "3216",
@@ -747,55 +747,10 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
-          "score": 0.9925,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_6_8_micro_farad_16_volt_avx_taja685k016rnej",
-          "score": 0.8743,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt",
-          "score": 0.7685,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt_avx_taja475k016rnej",
-          "score": 0.762,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_20_volt_avx_taja475k020rnej",
-          "score": 0.7606,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "C16": {
       "status": "matched",
@@ -1029,8 +984,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4461,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4512,
           "reasons": [
             "same component family"
           ]
@@ -1082,7 +1037,7 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_tvs_smb_brightking_p6smb6_8ca_tr13",
+          "oomp_id": "electronic_diode_tvs_array_sot_363_onsemi_smf05ct1g",
           "score": 0.113,
           "reasons": [
             "same component family"
@@ -1152,7 +1107,7 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_tvs_smb_brightking_p6smb6_8ca_tr13",
+          "oomp_id": "electronic_diode_tvs_array_sot_363_onsemi_smf05ct1g",
           "score": 0.113,
           "reasons": [
             "same component family"
@@ -1212,7 +1167,7 @@
       "candidates": []
     },
     "FUSE0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1224,12 +1179,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
     "I2C0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1241,12 +1196,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
     "J1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1258,7 +1213,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Six plated programming test contacts with 0.508 mm drills."
       ],
       "candidates": []
     },
@@ -1307,8 +1262,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.2994,
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.3107,
           "reasons": [
             "same component family"
           ]
@@ -1487,7 +1442,7 @@
       "candidates": []
     },
     "NC/GND0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1499,16 +1454,16 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
     "Q1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
       "inferred": {
         "kind": "transistor",
         "package_size": null,
@@ -1516,45 +1471,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-          "score": 0.1293,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_to_220_3_mosfet_n_channel_enhancement_mode_100_volt_127_amp_infineon_technologies_irfb4310zpbf",
-          "score": 0.128,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf",
-          "score": 0.1268,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-          "score": 0.1223,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_10_amp_infineon_technologies_irf7416trpbf",
-          "score": 0.1167,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "R1": {
       "status": "matched",
@@ -1863,21 +1783,22 @@
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "AP2127K-1.8V",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U3": {
       "status": "matched",

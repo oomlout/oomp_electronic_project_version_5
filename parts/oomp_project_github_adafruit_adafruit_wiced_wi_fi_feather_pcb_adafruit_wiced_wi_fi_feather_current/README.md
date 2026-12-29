@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **23 of 31 eligible references (74.2%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 41 footprints. The last render placed 18 component models. Check model coverage for SW1, U1, X2, U4, L0, D1, X3, CHG0, X1, JP2, U3. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **26 of 31 eligible references (83.9%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 41 footprints. The last render placed 18 component models. Check model coverage for SW1, U1, X2, U4, L0, D1, X3, CHG0, X1, JP2, U3. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -55,21 +55,21 @@ OOMP matched **23 of 31 eligible references (74.2%)**. Those matches cover 14 di
 | R2 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7 | 1 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R8 | 1 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | unmatched |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U3 | 1 | [`electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot`](https://oom.lt/electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 | U$31, U$32 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| X3 | 1 | [`electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329`](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) | 4UCONN-20329 contact map consistent, probable geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | D1 | MBR120 | SOD-123 | Component family was inferred, but package size was not. |
-| SW1 | SWITCH_TACT_SMT4.6X2.8 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | U1 | USI_WM-N-BM-09 | USI_WM-N-BM-09 | No supported OOMP component family could be inferred. |
-| U3 | MCP73831T-2ACI/OT | SOT23-5 | No supported OOMP component family could be inferred. |
 | U4 | S25FL216K | SOIC8_150MIL | No supported OOMP component family could be inferred. |
 | X1 | JSTPH | JSTPH2 | No supported OOMP component family could be inferred. |
 | X2 | 2500AT44M0400 | ANT_2500AT44M0400 | No supported OOMP component family could be inferred. |
-| X3 | 20329 | 4UCONN_20329_V2 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -89,7 +89,7 @@ The last fabrication report lists **456 DRC violations** (189 errors and 267 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761f00) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_wiced_wi_fi_feather_pcb_adafruit_wiced_wi_fi_feather_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [wifi](../../navigation/board_pattern/mcu_breakout/wifi/README.md) / [example_0002](../board_pattern_mcu_breakout_wifi/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [example_0014](../board_pattern_mcu/example/example_0014/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit WICED Wi Fi Feather modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -122,7 +122,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Charger · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761f00&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0013](../functional_block_battery_charger_mcp73831/example/example_0013/README.md)<br>↳ Local bypass · C3 10µF · VBAT to GND (inferred, 2.32 mm) | U3 MCP73831T-2ACI/OT (unmatched) · [R8 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) |
+| [B3 · Charger · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761f00&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0013](../functional_block_battery_charger_mcp73831/example/example_0013/README.md)<br>↳ Local bypass · C3 10µF · VBAT to GND (inferred, 2.32 mm) | [U3 MCP73831T-2ACI/OT](https://oom.lt/electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot) · [R8 4.7K](https://oom.lt/electronic_resistor_0603_4700_ohm) |
 | [B19 · Local bypass for U3 (inferred) · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761f00&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0578](../functional_block_power_supply_bypass/example/example_0578/README.md) | [C3 10µF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-4"></a>
@@ -205,7 +205,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B15 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761f00&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0028](../functional_block_connector_usb/example/example_0028/README.md) | X3 20329 (unmatched) |
+| [B15 · USB · X3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761f00&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0028](../functional_block_connector_usb/example/example_0028/README.md) | [X3 20329](https://oom.lt/electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329) |
 
 <a name="circuit-15"></a>
 ### +3V3 rail bypass · 2 × 10µF · 0.1uF
@@ -232,7 +232,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B21 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761f00&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0047](../functional_block_programming_reset/example/example_0047/README.md) | SW1 SWITCH_TACT_SMT4.6X2.8 (unmatched) |
+| [B21 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=761f00&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0047](../functional_block_programming_reset/example/example_0047/README.md) | [SW1 SWITCH_TACT_SMT4.6X2.8](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -70,7 +70,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=03080f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_ultrasonic_sensor_with_easy_c_hardware_design_sensor_ultrasonic_easyc_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_interface](../../navigation/board_pattern/sensor_interface/README.md) / [ultrasonic](../../navigation/board_pattern/sensor_interface/ultrasonic/README.md) / [example_0001](../board_pattern_sensor_interface_ultrasonic/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [ultrasonic](../../navigation/board_pattern/sensor/ultrasonic/README.md) / [example_0001](../board_pattern_sensor_ultrasonic/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Ultrasonic Sensor easyC modules">](oomp_normalized/presentation/module_square.svg)
 

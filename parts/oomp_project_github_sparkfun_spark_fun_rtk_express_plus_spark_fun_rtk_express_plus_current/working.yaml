@@ -1,3 +1,22 @@
+connector_overrides:
+  E1:
+    include: true
+    pins:
+      GND@0:
+        description: SMA shell ground
+        name: GND
+      GND@1:
+        description: SMA shell ground
+        name: GND
+      GND@2:
+        description: SMA shell ground
+        name: GND
+      GND@3:
+        description: SMA shell ground
+        name: GND
+      SIG:
+        description: Centre to D10.1, FB1.1
+        name: GPS_ANT1
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_sparkfun_spark_fun_rtk_express_plus_spark_fun_rtk_express_plus_current
 id: oomp_project_github_sparkfun_spark_fun_rtk_express_plus_spark_fun_rtk_express_plus_current
@@ -43,7 +62,8 @@ project_products:
   provider: sparkfun
   title: SparkFun RTK Express Plus
 project_review_notes:
-- E1 is an edge SMA connector. The centre pad carries GPS_ANT1. All 4 shell pads connect to ground.
+- E1 is an edge SMA connector. The centre pad carries GPS_ANT1. All 4 shell pads connect
+  to ground.
 project_source_format: eagle
 project_sparse_checkout: true
 project_version: current
@@ -63,23 +83,3 @@ taxonomy_4: sparkfun
 taxonomy_5: spark_fun_rtk_express_plus
 taxonomy_6: spark_fun_rtk_express_plus
 taxonomy_7: current
-connector_overrides:
-  E1:
-    include: true
-    pins:
-      GND@0:
-        name: GND
-        description: SMA shell ground
-      SIG:
-        name: GPS_ANT1
-        description: Centre to D10.1, FB1.1
-      GND@1:
-        name: GND
-        description: SMA shell ground
-      GND@2:
-        name: GND
-        description: SMA shell ground
-      GND@3:
-        name: GND
-        description: SMA shell ground
-

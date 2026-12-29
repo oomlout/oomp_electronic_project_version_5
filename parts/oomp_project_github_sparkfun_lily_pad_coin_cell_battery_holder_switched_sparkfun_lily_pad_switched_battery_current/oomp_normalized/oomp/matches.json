@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "f1103a3bdf4d4daa24b17b15b5724c849e79683c06be8460e588aee6180f5173",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "0c9b5191886bf6ec4608caace10f38169596b0035c84452e4d95810736ec8a1b",
   "pcb_sha256": "8add124a07c3ff10704a0064d66a002b1f103b32a20ec33c654d29ed9d8b98c2",
   "references": {
     "BAT1": {
@@ -33,7 +33,7 @@
         "mpn": null
       },
       "reasons": [
-        "Plated sewing contact formed in the board."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -50,7 +50,7 @@
         "mpn": null
       },
       "reasons": [
-        "Plated sewing contact formed in the board."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -67,7 +67,7 @@
         "mpn": null
       },
       "reasons": [
-        "Plated sewing contact formed in the board."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -84,7 +84,7 @@
         "mpn": null
       },
       "reasons": [
-        "Plated sewing contact formed in the board."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -178,17 +178,40 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "SWITCH-SPDTSMD",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "check pole mapping"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
+          "score": 0.9,
+          "reasons": [
+            "check pole mapping"
+          ]
+        }
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "ec10eddfe31a",
+        "wiring": "6d9cd5d393f3",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "check pole mapping",
+        "order_confirmed": false,
+        "reason": "check pole mapping"
+      }
     },
     "U$1": {
       "status": "not_applicable",

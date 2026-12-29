@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **33 of 43 eligible references (76.7%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 117 other references. The PCB contains 120 footprints. The last render placed 28 component models. Check model coverage for D2, U3, L1, J6, Y1, S1, U1, Q1, U4, J4, U2. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **34 of 43 eligible references (79.1%)**. Those matches cover 19 distinct catalogue entries. The matcher excluded 117 other references. The PCB contains 120 footprints. The last render placed 28 component models. Check model coverage for D2, U3, L1, J6, Y1, S1, U1, Q1, U4, J4, U2. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -51,6 +51,7 @@ OOMP matched **33 of 43 eligible references (76.7%)**. Those matches cover 18 di
 | J1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_12_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_16_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J3 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Right-angle Qwiic footprint matches four JST SH contacts and both mounting tabs. | placed |
+| Q1 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | R1, R2, R4, R7 | 4 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R9 | 2 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -66,7 +67,6 @@ OOMP matched **33 of 43 eligible references (76.7%)**. Those matches cover 18 di
 | J4 | JST_2MM_MALE | JST-2-SMD | No supported OOMP component family could be inferred. |
 | J6 | AMP FCI 10103594-0001LF | USB-MICROB-PTH-MILL | No supported OOMP component family could be inferred. |
 | L1 | FB - 30Ohm | 0603 | No supported OOMP component family could be inferred. |
-| Q1 | 2.5A/30V | SOT23-3@1 | Component family was inferred, but package size was not. |
 | S1 | RESET | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | U1 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | ATSAMD51J20A-A | TQFP64 | No supported OOMP component family could be inferred. |
@@ -87,7 +87,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a8012a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_samd51_thing_plus_samd51_thing_plus_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [thing_plus](../../navigation/board_pattern/mcu_breakout/thing_plus/README.md) / [example_0002](../board_pattern_mcu_breakout_thing_plus/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [samd](../../navigation/board_pattern/mcu/samd/README.md) / [example_0015](../board_pattern_mcu_samd/example/example_0015/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SAMD51 Thing Plus modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -179,7 +179,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B18 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a8012a&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0165](../functional_block_analog_transistor/example/example_0165/README.md) | Q1 2.5A/30V (unmatched) |
+| [B18 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a8012a&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0165](../functional_block_analog_transistor/example/example_0165/README.md) | [Q1 2.5A/30V](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) |
 
 <a name="circuit-11"></a>
 ### Crystal · Y1 · 32.768kHz

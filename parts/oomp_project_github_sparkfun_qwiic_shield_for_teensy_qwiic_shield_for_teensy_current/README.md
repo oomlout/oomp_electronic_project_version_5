@@ -50,7 +50,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6327b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_shield_for_teensy_qwiic_shield_for_teensy_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [i2c](../../navigation/board_pattern/passive_adapter/i2c/README.md) / [example_0012](../board_pattern_passive_adapter_i2c/example/example_0012/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [i2c](../../navigation/board_pattern/adapter/i2c/README.md) / [example_0013](../board_pattern_adapter_i2c/example/example_0013/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic Shield for Teensy modules">](oomp_normalized/presentation/module_square.svg)
 

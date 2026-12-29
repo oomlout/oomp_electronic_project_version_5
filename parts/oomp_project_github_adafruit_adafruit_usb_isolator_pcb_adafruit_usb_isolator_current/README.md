@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 25 eligible references (64.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 30 footprints. The last render placed 11 component models. Check model coverage for X2, D1, U2, R3, R4, R1, U1, R2, SW1, X3. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **21 of 25 eligible references (84.0%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 30 footprints. The last render placed 11 component models. Check model coverage for X2, D1, U2, R3, R4, R1, U1, R2, SW1, X3. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -46,18 +46,15 @@ OOMP matched **16 of 25 eligible references (64.0%)**. Those matches cover 5 dis
 | C1, C2, C3, C4, C5, C7, C8, C10 | 8 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C6, C9 | 2 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D1 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| R1, R2, R3, R4 | 4 | [`electronic_resistor_0805_24_ohm`](https://oom.lt/electronic_resistor_0805_24_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R5 | 1 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1 | 1 | [`electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) | EG1390 contact map consistent, nominal geometry. Representative family only. | unmatched |
 | U$7, U$8, U$9, U$10 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| R1 | 24 | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R2 | 24 | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R3 | 24 | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R4 | 24 | _0805MP | The exact normalized component is not present in the OOMP parts directory. |
-| SW1 | SWITCH_DPDTEG1390 | EG1390 | No supported OOMP component family could be inferred. |
 | U1 | ADuM4160 | SOIC16WIDE | No supported OOMP component family could be inferred. |
 | U2 | ADuM5000 | SOIC16WIDE | No supported OOMP component family could be inferred. |
 | X2 | 05241 | USB_HOST-PTH | No supported OOMP component family could be inferred. |
@@ -81,7 +78,7 @@ The last fabrication report lists **61 DRC violations** (4 errors and 57 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5b8893) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_usb_isolator_pcb_adafruit_usb_isolator_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [usb_isolator](../../navigation/board_pattern/usb_isolator/README.md) / [example_0001](../board_pattern_usb_isolator/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_isolator](../../navigation/board_pattern/interface/usb_isolator/README.md) / [example_0001](../board_pattern_interface_usb_isolator/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit USB Isolator modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -105,10 +102,10 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · USB · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5b8893&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [series](../../navigation/functional_block/communication/usb/series/README.md) / [example_0001](../functional_block_communication_usb_series/example/example_0001/README.md) | R1 24 (unmatched) |
-| [B3 · USB · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5b8893&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [series](../../navigation/functional_block/communication/usb/series/README.md) / [example_0002](../functional_block_communication_usb_series/example/example_0002/README.md) | R2 24 (unmatched) |
-| [B4 · USB · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5b8893&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [series](../../navigation/functional_block/communication/usb/series/README.md) / [example_0003](../functional_block_communication_usb_series/example/example_0003/README.md) | R3 24 (unmatched) |
-| [B5 · USB · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5b8893&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [series](../../navigation/functional_block/communication/usb/series/README.md) / [example_0004](../functional_block_communication_usb_series/example/example_0004/README.md) | R4 24 (unmatched) |
+| [B2 · USB · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5b8893&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [series](../../navigation/functional_block/communication/usb/series/README.md) / [example_0001](../functional_block_communication_usb_series/example/example_0001/README.md) | [R1 24](https://oom.lt/electronic_resistor_0805_24_ohm) |
+| [B3 · USB · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5b8893&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [series](../../navigation/functional_block/communication/usb/series/README.md) / [example_0002](../functional_block_communication_usb_series/example/example_0002/README.md) | [R2 24](https://oom.lt/electronic_resistor_0805_24_ohm) |
+| [B4 · USB · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5b8893&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [series](../../navigation/functional_block/communication/usb/series/README.md) / [example_0003](../functional_block_communication_usb_series/example/example_0003/README.md) | [R3 24](https://oom.lt/electronic_resistor_0805_24_ohm) |
+| [B5 · USB · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5b8893&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb](../../navigation/functional_block/communication/usb/README.md) / [series](../../navigation/functional_block/communication/usb/series/README.md) / [example_0004](../functional_block_communication_usb_series/example/example_0004/README.md) | [R4 24](https://oom.lt/electronic_resistor_0805_24_ohm) |
 
 <a name="circuit-3"></a>
 ### Usb isolator · U1 · ADuM4160
@@ -132,7 +129,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5b8893&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0157](../functional_block_input_switch/example/example_0157/README.md) | SW1 SWITCH_DPDTEG1390 (unmatched) |
+| [B9 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5b8893&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0157](../functional_block_input_switch/example/example_0157/README.md) | [SW1 SWITCH_DPDTEG1390](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) |
 
 <a name="circuit-6"></a>
 ### VCC rail bypass · 0.1uF · 10uF

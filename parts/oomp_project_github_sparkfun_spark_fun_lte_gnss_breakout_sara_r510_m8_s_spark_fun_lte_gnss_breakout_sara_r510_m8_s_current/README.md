@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **89 of 118 eligible references (75.4%)**. Those matches cover 37 distinct catalogue entries. The matcher excluded 250 other references. The PCB contains 256 footprints. The last render placed 76 component models. Check model coverage for J13, Q1, D6, Q9, U5, Q3, IC1, F1, D10, E3, S3, F2, U4, S1, Q2, J2, U7, D8, F4, U8, Q8, L2, J17, D5, F3, E4, U1, J1, D3, Q7, IC2, J19, Q5, D11, D1, J3, Q4, U2. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **96 of 118 eligible references (81.4%)**. Those matches cover 43 distinct catalogue entries. The matcher excluded 250 other references. The PCB contains 256 footprints. The last render placed 76 component models. Check model coverage for J13, Q1, D6, Q9, U5, Q3, IC1, F1, D10, E3, S3, F2, U4, S1, Q2, J2, U7, D8, F4, U8, Q8, L2, J17, D5, F3, E4, U1, J1, D3, Q7, IC2, J19, Q5, D11, D1, J3, Q4, U2. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -59,9 +59,11 @@ OOMP matched **89 of 118 eligible references (75.4%)**. Those matches cover 37 d
 | D14 | 1 | [`electronic_led_0603_white`](https://oom.lt/electronic_led_0603_white) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | FB1 | 1 | [`electronic_ferrite_bead_0603_600_ohm_500_milliamp`](https://oom.lt/electronic_ferrite_bead_0603_600_ohm_500_milliamp) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | H1, H2, H3, H4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| IC1, IC2 | 2 | [`electronic_ic_logic_quad_bus_transceiver_level_shifter_tssop_16_texas_instruments_sn74avc4t774pw`](https://oom.lt/electronic_ic_logic_quad_bus_transceiver_level_shifter_tssop_16_texas_instruments_sn74avc4t774pw) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 | J5 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J13, J19 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | J14 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| L2 | 1 | [`electronic_inductor_0402_68_nano_henry`](https://oom.lt/electronic_inductor_0402_68_nano_henry) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R1, R4, R29, R30 | 4 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2, R3, R7, R8, R9, R10, R16 | 7 | [`electronic_resistor_0603_5100_ohm`](https://oom.lt/electronic_resistor_0603_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R15, R17, R18, R19, R25, R38, R39, R45 | 9 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -76,6 +78,10 @@ OOMP matched **89 of 118 eligible references (75.4%)**. Those matches cover 37 d
 | SERIAL0 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_10_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U2 | 1 | [`electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c`](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | U3 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U4 | 1 | [`electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e`](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| U5 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_u_dfn_8_diodes_incorporated_ap7361c_33fge_7`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_u_dfn_8_diodes_incorporated_ap7361c_33fge_7) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| U7 | 1 | [`electronic_ic_interface_bidirectional_i2c_level_translator_vssop_8_texas_instruments_pca9306dcur`](https://oom.lt/electronic_ic_interface_bidirectional_i2c_level_translator_vssop_8_texas_instruments_pca9306dcur) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| U8 | 1 | [`electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125`](https://oom.lt/electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -88,13 +94,10 @@ OOMP matched **89 of 118 eligible references (75.4%)**. Those matches cover 37 d
 | F2 | 6V/2A | 1210 | No supported OOMP component family could be inferred. |
 | F3 | 6V/2A | 1210 | No supported OOMP component family could be inferred. |
 | F4 | 6V/2A | 1210 | No supported OOMP component family could be inferred. |
-| IC1 | SN74AVC4T774PW | SOP65P640X120-16N | No supported OOMP component family could be inferred. |
-| IC2 | SN74AVC4T774PW | SOP65P640X120-16N | No supported OOMP component family could be inferred. |
 | J1 | USB_C_4-LAYER_PADS | USB-C-16P_4LAYER-PADS | Component family was inferred, but package size was not. |
 | J2 | USB_C_4-LAYER_PADS | USB-C-16P_4LAYER-PADS | Component family was inferred, but package size was not. |
 | J3 | USB_C_4-LAYER_PADS | USB-C-16P_4LAYER-PADS | Component family was inferred, but package size was not. |
 | J17 | NANO_SIM | NANO_SIM_WURTH_693043020611 | No supported OOMP component family could be inferred. |
-| L2 | 68nH | 0402_COILCRAFT | The exact normalized component is not present in the OOMP parts directory. |
 | Q1 | 310mA/60V/1.6Ω | SOT323 | Component family was inferred, but package size was not. |
 | Q2 | 310mA/60V/1.6Ω | SOT323 | Component family was inferred, but package size was not. |
 | Q3 | 310mA/60V/1.6Ω | SOT323 | Component family was inferred, but package size was not. |
@@ -106,10 +109,6 @@ OOMP matched **89 of 118 eligible references (75.4%)**. Those matches cover 37 d
 | S1 | RESET | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | S3 | SARA_PWR | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | U1 | SARA-R510M8S | SARA-LGA | No supported OOMP component family could be inferred. |
-| U4 | CH340E_MSOP10 | MSOP10 | No supported OOMP component family could be inferred. |
-| U5 | AP7361C-33FGE | UDFN-8 | No supported OOMP component family could be inferred. |
-| U7 | PCA9306 | VSSOP_8PIN | No supported OOMP component family could be inferred. |
-| U8 | 74HC1G04 | SOT353 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -125,7 +124,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_lte_gnss_breakout_sara_r510_m8_s_spark_fun_lte_gnss_breakout_sara_r510_m8_s_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [cellular](../../navigation/board_pattern/radio/cellular/README.md) / [example_0002](../board_pattern_radio_cellular/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [cellular](../../navigation/board_pattern/radio/cellular/README.md) / [example_0002](../board_pattern_radio_cellular/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun LTE GNSS Breakout SARA R510 M8 S modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -182,7 +181,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Linear regulator · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0055](../functional_block_power_supply_linear_regulator/example/example_0055/README.md)<br>↳ Input bypass · C1 0.1uF · VIN to GND<br>↳ Input bypass · C13 0.22uF · VIN to GND<br>↳ Input bypass · C26 10uF · VIN to GND | U5 AP7361C-33FGE (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C13 0.22uF](https://oom.lt/electronic_capacitor_0603_220_nano_farad) · [C26 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B12 · Linear regulator · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0055](../functional_block_power_supply_linear_regulator/example/example_0055/README.md)<br>↳ Input bypass · C1 0.1uF · VIN to GND<br>↳ Input bypass · C13 0.22uF · VIN to GND<br>↳ Input bypass · C26 10uF · VIN to GND | [U5 AP7361C-33FGE](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_u_dfn_8_diodes_incorporated_ap7361c_33fge_7) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C13 0.22uF](https://oom.lt/electronic_capacitor_0603_220_nano_farad) · [C26 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-6"></a>
 ### Linear regulator · U3 · 3.3V
@@ -295,7 +294,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 |---|---|
 | [B67 · Usb uart · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B67)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ch340](../../navigation/functional_block/communication/usb_uart/ch340/README.md) / [example_0014](../functional_block_communication_usb_uart_ch340/example/example_0014/README.md)<br>↳ Local bypass · C6 0.1uF · 3.3V to GND (inferred, 3.18 mm) | [U2 CH340C](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c) |
 | [B101 · Local bypass for U2 (inferred) · C6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B101)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1321](../functional_block_power_supply_bypass/example/example_1321/README.md) | [C6 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B68 · Usb uart · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B68)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ch340](../../navigation/functional_block/communication/usb_uart/ch340/README.md) / [example_0015](../functional_block_communication_usb_uart_ch340/example/example_0015/README.md)<br>↳ Local bypass · C25 0.1uF · 3.3V to GND (inferred, 2.39 mm) | U4 CH340E_MSOP10 (unmatched) |
+| [B68 · Usb uart · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B68)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ch340](../../navigation/functional_block/communication/usb_uart/ch340/README.md) / [example_0015](../functional_block_communication_usb_uart_ch340/example/example_0015/README.md)<br>↳ Local bypass · C25 0.1uF · 3.3V to GND (inferred, 2.39 mm) | [U4 CH340E_MSOP10](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e) |
 | [B100 · Local bypass for U4 (inferred) · C25](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B100)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1321](../functional_block_power_supply_bypass/example/example_1321/README.md) | [C25 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-14"></a>
@@ -379,22 +378,22 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B95 · Integrated · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B95)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [example_0007](../functional_block_level_translation_integrated/example/example_0007/README.md) | IC1 SN74AVC4T774PW (unmatched) |
-| [B96 · Integrated · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B96)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [example_0008](../functional_block_level_translation_integrated/example/example_0008/README.md) | IC2 SN74AVC4T774PW (unmatched) |
+| [B95 · Integrated · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B95)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [example_0007](../functional_block_level_translation_integrated/example/example_0007/README.md) | [IC1 SN74AVC4T774PW](https://oom.lt/electronic_ic_logic_quad_bus_transceiver_level_shifter_tssop_16_texas_instruments_sn74avc4t774pw) |
+| [B96 · Integrated · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B96)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [example_0008](../functional_block_level_translation_integrated/example/example_0008/README.md) | [IC2 SN74AVC4T774PW](https://oom.lt/electronic_ic_logic_quad_bus_transceiver_level_shifter_tssop_16_texas_instruments_sn74avc4t774pw) |
 
 <a name="circuit-23"></a>
 ### Pca9306 · U7 · PCA9306
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B97 · Pca9306 · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B97)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [pca9306](../../navigation/functional_block/level_translation/integrated/pca9306/README.md) / [example_0004](../functional_block_level_translation_integrated_pca9306/example/example_0004/README.md) | U7 PCA9306 (unmatched) |
+| [B97 · Pca9306 · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B97)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [pca9306](../../navigation/functional_block/level_translation/integrated/pca9306/README.md) / [example_0004](../functional_block_level_translation_integrated_pca9306/example/example_0004/README.md) | [U7 PCA9306](https://oom.lt/electronic_ic_interface_bidirectional_i2c_level_translator_vssop_8_texas_instruments_pca9306dcur) |
 
 <a name="circuit-24"></a>
 ### Inverter · U8 · 74HC1G04
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B98 · Inverter · U8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B98)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [inverter](../../navigation/functional_block/logic/inverter/README.md) / [example_0006](../functional_block_logic_inverter/example/example_0006/README.md) | U8 74HC1G04 (unmatched) |
+| [B98 · Inverter · U8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B98)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [inverter](../../navigation/functional_block/logic/inverter/README.md) / [example_0006](../functional_block_logic_inverter/example/example_0006/README.md) | [U8 74HC1G04](https://oom.lt/electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125) |
 
 <a name="circuit-25"></a>
 ### Ferrite · FB1 · 30Ω/1.8A
@@ -408,7 +407,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B106 · Inductor · L2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B106)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [inductor](../../navigation/functional_block/power_supply/inductor/README.md) / [example_0050](../functional_block_power_supply_inductor/example/example_0050/README.md) | L2 68nH (unmatched) |
+| [B106 · Inductor · L2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B106)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [inductor](../../navigation/functional_block/power_supply/inductor/README.md) / [example_0050](../functional_block_power_supply_inductor/example/example_0050/README.md) | [L2 68nH](https://oom.lt/electronic_inductor_0402_68_nano_henry) |
 | [B107 · Inductor · L1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3c01c2&block=B107)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [inductor](../../navigation/functional_block/power_supply/inductor/README.md) / [example_0051](../functional_block_power_supply_inductor/example/example_0051/README.md) | L1 DNP (unmatched) |
 
 <a name="circuit-27"></a>

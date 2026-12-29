@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **12 of 17 eligible references (70.6%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 22 footprints. The last render placed 7 component models. Check model coverage for U1, U2, U$20, FB1, LED1, D2, D1, B1. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **13 of 17 eligible references (76.5%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 22 footprints. The last render placed 7 component models. Check model coverage for U1, U2, U$20, FB1, LED1, D2, D1, B1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -50,6 +50,7 @@ OOMP matched **12 of 17 eligible references (70.6%)**. Those matches cover 9 dis
 | LED1 | 1 | [`electronic_led_0805_red`](https://oom.lt/electronic_led_0805_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | R1 | 1 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2, R3 | 2 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U$8, U$9 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | U$20 | 1 | [`electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1`](https://oom.lt/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
 
@@ -61,7 +62,6 @@ OOMP matched **12 of 17 eligible references (70.6%)**. Those matches cover 9 dis
 | D2 | CUS520 | SOD-323 | Component family was inferred, but package size was not. |
 | FB1 | Ferrite | 0805-NO | The component value could not be normalized into an OOMP ID. |
 | U1 | FGPMMOPA6H | FGPMMOPA6H | No supported OOMP component family could be inferred. |
-| U2 | MIC5225-3.3 | SOT23-5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -81,7 +81,7 @@ The last fabrication report lists **71 DRC violations** (5 errors and 66 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f05798) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [uart](../../navigation/board_pattern/gnss/uart/README.md) / [example_0003](../board_pattern_gnss_uart/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0039](../board_pattern_gnss/example/example_0039/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Ultimate GPS modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -113,7 +113,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f05798&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0033](../functional_block_power_supply_linear_regulator_mic522533/example/example_0033/README.md)<br>↳ Input bypass · C3 10uF · VIN to GND | U2 MIC5225-3.3 (unmatched) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B3 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f05798&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0033](../functional_block_power_supply_linear_regulator_mic522533/example/example_0033/README.md)<br>↳ Input bypass · C3 10uF · VIN to GND | [U2 MIC5225-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) · [C3 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-4"></a>
 ### Diode · D1 · 1N4148

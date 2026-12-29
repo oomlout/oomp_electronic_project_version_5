@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "a100d221c1604f1193c9ff08f8cc4861743050b89d971c0907fe38011764e346",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "2fd098a5fa4cc1736b9a8efd8ec04ec7641b5a8cac333756645e223b1cff113e",
   "pcb_sha256": "1a884eaec52feee1b421881a99e50e584f6e7e09babb940515be0255de21c6ad",
   "references": {
     "#GND1": {
@@ -548,11 +548,11 @@
       "candidates": []
     },
     "C7": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
       "inferred": {
         "kind": "capacitor",
         "package_size": "3216",
@@ -560,55 +560,10 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
-          "score": 0.9925,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_6_8_micro_farad_16_volt_avx_taja685k016rnej",
-          "score": 0.8743,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt",
-          "score": 0.7685,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt_avx_taja475k016rnej",
-          "score": 0.762,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_20_volt_avx_taja475k020rnej",
-          "score": 0.7606,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "C8": {
       "status": "matched",
@@ -1312,17 +1267,25 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_ic_power_management_adjustable_boost_converter_vson_10_texas_instruments_tps61200drcr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "TPS61200",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_ic_power_management_adjustable_boost_converter_vson_10_texas_instruments_tps61200drcr",
+          "score": 0.9,
+          "reasons": [
+            "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
+          ]
+        }
+      ]
     },
     "U3": {
       "status": "unmatched",
@@ -1359,21 +1322,22 @@
       "candidates": []
     },
     "VREG0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MIC5205-3.3V",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     }
   }
 }

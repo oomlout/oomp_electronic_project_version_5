@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 15 eligible references (73.3%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 57 other references. The PCB contains 51 footprints. Assembly placement coverage is unavailable.
+OOMP matched **13 of 15 eligible references (86.7%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 57 other references. The PCB contains 51 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -30,6 +30,8 @@ OOMP matched **11 of 15 eligible references (73.3%)**. Those matches cover 7 dis
 | R1, R2 | 2 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R4 | 2 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U1 | 1 | [`electronic_ic_converter_analog_to_digital_12_bit_vssop_10_texas_instruments_ads1015idgsr`](https://oom.lt/electronic_ic_converter_analog_to_digital_12_bit_vssop_10_texas_instruments_ads1015idgsr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| U4 | 1 | [`electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt`](https://oom.lt/electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -37,8 +39,6 @@ OOMP matched **11 of 15 eligible references (73.3%)**. Those matches cover 7 dis
 | --- | --- | --- | --- |
 | R6 | FLEX_SENSOR-4.5{dblquote} | FLEX_SENSOR | Component family was inferred, but package size was not. |
 | R7 | FLEX_SENSOR-4.5{dblquote} | FLEX_SENSOR | Component family was inferred, but package size was not. |
-| U1 | ADS1015 | MSOP10 | No supported OOMP component family could be inferred. |
-| U4 | LMV358 | SO08 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -54,7 +54,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7f454c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_flex_glove_controller_qwiic_flex_glove_controller_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0159](../board_pattern_sensor_breakout_i2c/example/example_0159/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [example_0007](../board_pattern_sensor/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic Flex Glove Controller modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -71,7 +71,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Amplifier · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7f454c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [lmv358](../../navigation/functional_block/analog/amplifier/lmv358/README.md) / [example_0001](../functional_block_analog_amplifier_lmv358/example/example_0001/README.md) | U4 LMV358 (unmatched) · R6 FLEX_SENSOR-4.5" (unmatched) · [R4 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · R7 FLEX_SENSOR-4.5" (unmatched) · [R3 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · TP1 TEST-POINT3 (unmatched) · TP2 TEST-POINT3 (unmatched) |
+| [B1 · Amplifier · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7f454c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [lmv358](../../navigation/functional_block/analog/amplifier/lmv358/README.md) / [example_0001](../functional_block_analog_amplifier_lmv358/example/example_0001/README.md) | [U4 LMV358](https://oom.lt/electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt) · R6 FLEX_SENSOR-4.5" (unmatched) · [R4 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · R7 FLEX_SENSOR-4.5" (unmatched) · [R3 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · TP1 TEST-POINT3 (unmatched) · TP2 TEST-POINT3 (unmatched) |
 
 <a name="circuit-2"></a>
 ### Qwiic · I²C · J1 · QWIIC_CONNECTORJS-1MM
@@ -103,7 +103,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7f454c&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [converter](../../navigation/functional_block/analog/converter/README.md) / [ads1015](../../navigation/functional_block/analog/converter/ads1015/README.md) / [example_0005](../functional_block_analog_converter_ads1015/example/example_0005/README.md) | U1 ADS1015 (unmatched) |
+| [B5 · Converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7f454c&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [converter](../../navigation/functional_block/analog/converter/README.md) / [ads1015](../../navigation/functional_block/analog/converter/ads1015/README.md) / [example_0005](../functional_block_analog_converter_ads1015/example/example_0005/README.md) | [U1 ADS1015](https://oom.lt/electronic_ic_converter_analog_to_digital_12_bit_vssop_10_texas_instruments_ads1015idgsr) |
 
 <a name="circuit-6"></a>
 ### Address · JUMPER-SMT_3_1-NC_TRACE_NO-SILK · JUMPER-SMT_3_NO_NO_SILK

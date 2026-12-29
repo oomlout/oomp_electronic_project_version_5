@@ -41,7 +41,7 @@ OOMP matched **40 of 48 eligible references (83.3%)**. Those matches cover 9 dis
 | JP19 | SCREW | SCREWTERMINAL-3.5MM-2-NS | No supported OOMP component family could be inferred. |
 | JP20 | JST | JST-2-PTH | No supported OOMP component family could be inferred. |
 | R2 | R2 | AXIAL-0.3 | Component family was inferred, but package size was not. |
-| S1 | DPDT | AYZ0202 | No supported OOMP component family could be inferred. |
+| S1 | DPDT | AYZ0202 | check pole mapping |
 | U1 | ARDUINO_SHIELDNOLABELS | DUEMILANOVE_SHIELD_NOLABELS | No supported OOMP component family could be inferred. |
 | U2 | V_REG_LD1085D2 | D2PACK_A | No supported OOMP component family could be inferred. |
 | U3 | TLC5940-RHB | QFN-32 | No supported OOMP component family could be inferred. |
@@ -60,7 +60,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=97870e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_pwm_shield_spark_fun_pwm_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver_shield](../../navigation/board_pattern/driver_shield/README.md) / [pwm](../../navigation/board_pattern/driver_shield/pwm/README.md) / [example_0001](../board_pattern_driver_shield_pwm/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [pwm](../../navigation/board_pattern/drive/pwm/README.md) / [example_0003](../board_pattern_drive_pwm/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun PWM Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -179,7 +179,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B45 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=97870e&block=B45)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0615](../functional_block_input_switch/example/example_0615/README.md) | S1 DPDT (unmatched) |
+| [B45 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=97870e&block=B45)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0615](../functional_block_input_switch/example/example_0615/README.md) | [S1 DPDT](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 
 <a name="circuit-11"></a>
 ### VIN rail bypass · C1 · 10uF

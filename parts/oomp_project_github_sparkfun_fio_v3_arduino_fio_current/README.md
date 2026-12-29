@@ -47,12 +47,12 @@ OOMP matched **39 of 52 eligible references (75.0%)**. Those matches cover 19 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C1 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
-| C13 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
+| C1 | 10uF | EIA3216 | Need 16 V, 10% and tantalum evidence beyond case size and capacitance. |
+| C13 | 10uF | EIA3216 | Need 16 V, 10% and tantalum evidence beyond case size and capacitance. |
 | F1 | PTCSMD | PTC-1206 | No supported OOMP component family could be inferred. |
 | JP3 | — | JST-2-SMD | No supported OOMP component family could be inferred. |
 | JP4 | AVR_SPI | 2X3 | No supported OOMP component family could be inferred. |
-| S2 | Power Switch | AYZ0202 | No supported OOMP component family could be inferred. |
+| S2 | Power Switch | AYZ0202 | missing schematic pins |
 | S3 | Reset | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
 | U1 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U4 | XBEE | XBEE-SMD | No supported OOMP component family could be inferred. |
@@ -75,7 +75,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82f4ff) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_fio_v3_arduino_fio_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [example_0015](../board_pattern_mcu_breakout/example/example_0015/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0035](../board_pattern_mcu_avr/example/example_0035/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Arduino Fio modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -99,7 +99,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Charger · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82f4ff&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0056](../functional_block_battery_charger_mcp73831/example/example_0056/README.md)<br>↳ Local bypass · C1 10uF · VBATT to GND | U1 MCP73831 (unmatched) · [R5 2K](https://oom.lt/electronic_resistor_0603_2000_ohm) · C1 10uF (unmatched) · [C9 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
+| [B2 · Charger · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82f4ff&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0056](../functional_block_battery_charger_mcp73831/example/example_0056/README.md)<br>↳ Local bypass · C1 10uF · VBATT to GND | U1 MCP73831 (unmatched) · [R5 2K](https://oom.lt/electronic_resistor_0603_2000_ohm) · [C1 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) (candidate) · [C9 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
 
 <a name="circuit-3"></a>
 ### Divider · R14 · 1k
@@ -143,7 +143,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Linear regulator · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82f4ff&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic521933](../../navigation/functional_block/power_supply/linear_regulator/mic521933/README.md) / [example_0003](../functional_block_power_supply_linear_regulator_mic521933/example/example_0003/README.md)<br>↳ Output bypass · C13 10uF · 3.3V to GND | U6 MIC5219-3.3 (unmatched) · C13 10uF (unmatched) |
+| [B12 · Linear regulator · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82f4ff&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic521933](../../navigation/functional_block/power_supply/linear_regulator/mic521933/README.md) / [example_0003](../functional_block_power_supply_linear_regulator_mic521933/example/example_0003/README.md)<br>↳ Output bypass · C13 10uF · 3.3V to GND | U6 MIC5219-3.3 (unmatched) · [C13 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) (candidate) |
 
 <a name="circuit-8"></a>
 ### Capacitor · 3 × 1uF · 2 × 0.1uF
@@ -241,7 +241,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B34 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82f4ff&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switch](../../navigation/functional_block/power_supply/switch/README.md) / [example_0007](../functional_block_power_supply_switch/example/example_0007/README.md) | S2 Power Switch (unmatched) |
+| [B34 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=82f4ff&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switch](../../navigation/functional_block/power_supply/switch/README.md) / [example_0007](../functional_block_power_supply_switch/example/example_0007/README.md) | [S2 Power Switch](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 
 <a name="circuit-20"></a>
 ### Debug port · JP4 · AVR_SPI

@@ -82,7 +82,7 @@ The last fabrication report lists **21 DRC violations** (16 errors and 5 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b2b6b3) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_hanqaqa_easyduino_esp32s3_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [esp32](../../navigation/board_pattern/mcu_breakout/esp32/README.md) / [example_0010](../board_pattern_mcu_breakout_esp32/example/example_0010/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [esp32](../../navigation/board_pattern/mcu/esp32/README.md) / [example_0029](../board_pattern_mcu_esp32/example/example_0029/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ESP32S3 modules">](oomp_normalized/presentation/module_square.svg)
 

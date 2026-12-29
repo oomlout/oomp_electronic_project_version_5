@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "f4bfa9c14b4a0af767e1cd473effc8cc82c1dda8eb1ddc64590603b9f80efab9",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "77690ff5036925984658b9aef114c1146847947055cc5b7fefdf8906b4b2896c",
   "pcb_sha256": "529855319e66a30c548904904996c8ccaed1dc01bd0ded4344ad1733c8b73489",
   "references": {
     "#GND1": {
@@ -1129,15 +1129,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4337,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4428,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.425,
+          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+          "score": 0.4337,
           "reasons": [
             "same component family"
           ]
@@ -1253,6 +1253,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.1201,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_connector_micro_sd_push_push_micro_sd_external_pin",
           "score": 0.0983,
           "reasons": [
@@ -1269,13 +1276,6 @@
         {
           "oomp_id": "electronic_connector_micro_sd_friction_fit_micro_sd_friction_fit",
           "score": 0.0917,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-          "score": 0.0847,
           "reasons": [
             "same component family"
           ]
@@ -1453,11 +1453,11 @@
       "candidates": []
     },
     "Q1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
       "inferred": {
         "kind": "transistor",
         "package_size": null,
@@ -1465,45 +1465,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf",
-          "score": 0.1217,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_523_mosfet_p_channel_enhancement_mode_20_volt_2_8_amp_cbi_bc2301t_2_8a",
-          "score": 0.1184,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-          "score": 0.1181,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_30_volt_1_2_amp_infineon_technologies_irlml2803trpbf",
-          "score": 0.1178,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_600_volt_2_amp_vishay_intertech_irfrc20trlpbf",
-          "score": 0.1175,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "R1": {
       "status": "matched",
@@ -1812,7 +1777,7 @@
       "candidates": []
     },
     "SJ3": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1824,12 +1789,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Normally closed jumper with a copper link on the underside."
       ],
       "candidates": []
     },
     "SJ4": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1841,7 +1806,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper formed by exposed copper pads."
       ],
       "candidates": []
     },
@@ -1926,7 +1891,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Single exposed probe pad."
       ],
       "candidates": []
     },
@@ -1943,7 +1908,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Single exposed probe pad."
       ],
       "candidates": []
     },
@@ -1960,7 +1925,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Single exposed probe pad."
       ],
       "candidates": []
     },
@@ -1977,7 +1942,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Single exposed probe pad."
       ],
       "candidates": []
     },
@@ -1994,7 +1959,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Single exposed probe pad."
       ],
       "candidates": []
     },
@@ -2011,7 +1976,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Single exposed probe pad."
       ],
       "candidates": []
     },
@@ -2028,7 +1993,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Single exposed probe pad."
       ],
       "candidates": []
     },

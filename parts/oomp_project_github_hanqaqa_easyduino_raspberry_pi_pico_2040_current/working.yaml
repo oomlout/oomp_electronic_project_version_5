@@ -86,6 +86,21 @@ project_review_notes: []
 project_sparse_checkout: true
 project_version: current
 regenerate_pngs: false
+source:
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - fp-lib-table
+  - sym-lib-table
+  - References.kicad_sch
+  folder: original
+  format: kicad
+  warnings:
+  - Legacy source acquisition recorded an error; see archived data/error.txt.
+  - 'fp-lib-table: unavailable local dependency RP2040.pretty'
+  - 'fp-lib-table: unavailable local dependency RP2040.pretty/rp2040_lib.pretty'
+  - 'sym-lib-table: unavailable local dependency RP2040.pretty/rp2040_lib.kicad_sym'
 taxonomy_1: oomp
 taxonomy_10: ''
 taxonomy_11: ''

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "4c62f79fad1bf67f15007b98011558f3aca2cb3736b5a9311d3dc323963939b3",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "13de2149380dc460cc6dc7b861d4eedfc99be2b1d7b3af5f6d98e3d2468c7cd8",
   "pcb_sha256": "106e535ab1fe73f2971b85fd22cffb9f9be31ab209c550fe5b168951ab733011",
   "references": {
     "#FRAME1": {
@@ -967,8 +967,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_switching_sod_123_onsemi_1n4148w",
-          "score": 0.0973,
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.0983,
           "reasons": [
             "same component family"
           ]
@@ -1027,21 +1027,22 @@
       "candidates": []
     },
     "IC3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_clock_management_real_time_clock_calendar_dip_8_maxim_integrated_ds1307n_plus",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_clock_management_real_time_clock_calendar_dip_8_maxim_integrated_ds1307n_plus",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "DS1307",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "ISP0": {
       "status": "unmatched",
@@ -1325,6 +1326,14 @@
           ]
         },
         {
+          "oomp_id": "electronic_resistor_0402_82_5_ohm",
+          "score": 0.6471,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
           "oomp_id": "electronic_resistor_quarter_watt_through_hole_82_ohm",
           "score": 0.6397,
           "reasons": [
@@ -1335,14 +1344,6 @@
         {
           "oomp_id": "electronic_resistor_quarter_watt_through_hole_75_ohm",
           "score": 0.6125,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_68_ohm",
-          "score": 0.5828,
           "reasons": [
             "same component family",
             "nearby normalized value"
@@ -1383,6 +1384,14 @@
           ]
         },
         {
+          "oomp_id": "electronic_resistor_0402_82_5_ohm",
+          "score": 0.6471,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
           "oomp_id": "electronic_resistor_quarter_watt_through_hole_82_ohm",
           "score": 0.6397,
           "reasons": [
@@ -1393,14 +1402,6 @@
         {
           "oomp_id": "electronic_resistor_quarter_watt_through_hole_75_ohm",
           "score": 0.6125,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_68_ohm",
-          "score": 0.5828,
           "reasons": [
             "same component family",
             "nearby normalized value"
@@ -1924,19 +1925,19 @@
       "candidates": []
     },
     "SP1": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_1_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_mm_round_plated",
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": null,
         "package_size": null,
         "value": "SPEAKER/PS12",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "No supported OOMP component family could be inferred."
       ],
       "candidates": []
     },

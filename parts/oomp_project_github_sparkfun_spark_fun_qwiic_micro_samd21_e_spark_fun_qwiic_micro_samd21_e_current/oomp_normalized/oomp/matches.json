@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "4d42f869240d8f8bad3ea8a9abe49cd235a461e3046c86437b367ae0118329e6",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "9c3a2d27220f4f4837cf7c9c02daf57ca6de7d0a11580633bce61f236496fb4e",
   "pcb_sha256": "6df048f07ac64ceabab40b1e3d0bed356342409f1223ae4ae3fc8d98e1d74857",
   "references": {
     "#GND1": {
@@ -558,8 +558,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4461,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4512,
           "reasons": [
             "same component family"
           ]
@@ -942,11 +942,11 @@
       "candidates": []
     },
     "Q1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
       "inferred": {
         "kind": "transistor",
         "package_size": null,
@@ -954,45 +954,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
-          "score": 0.1351,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-          "score": 0.1293,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_to_220_3_mosfet_n_channel_enhancement_mode_100_volt_127_amp_infineon_technologies_irfb4310zpbf",
-          "score": 0.128,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf",
-          "score": 0.1268,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-          "score": 0.1223,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "R1": {
       "status": "matched",
@@ -1186,17 +1151,40 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_ic_memory_serial_flash_32_megabit_soic_8_wide_winbond_w25q32fvssig",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "W25Q32FV",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "different contact centres; verify mirrored pin numbering"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_ic_memory_serial_flash_32_megabit_soic_8_wide_winbond_w25q32fvssig",
+          "score": 0.9,
+          "reasons": [
+            "different contact centres; verify mirrored pin numbering"
+          ]
+        }
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "48b7e8d2537e",
+        "wiring": "c22194c81ace",
+        "footprint": "different contact centres",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.3363,
+          "w_percent": 6.21538462,
+          "h_percent": 4.72615385
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "different contact centres; verify mirrored pin numbering"
+      }
     },
     "U3": {
       "status": "unmatched",

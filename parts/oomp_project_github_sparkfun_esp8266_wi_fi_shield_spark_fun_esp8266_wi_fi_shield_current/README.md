@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **32 of 42 eligible references (76.2%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 62 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **34 of 42 eligible references (81.0%)**. Those matches cover 20 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 62 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -32,6 +32,7 @@ OOMP matched **32 of 42 eligible references (76.2%)**. Those matches cover 18 di
 | C8 | 1 | [`electronic_capacitor_0603_5_6_pico_farad`](https://oom.lt/electronic_capacitor_0603_5_6_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D2 | 1 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| D3 | 1 | [`electronic_diode_switching_sod_323_vishay_bas16ws_e3_08`](https://oom.lt/electronic_diode_switching_sod_323_vishay_bas16ws_e3_08) | BAS16 contact map consistent, probable geometry. Representative family only. | awaiting render |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_11_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP4 | 1 | [`electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1`](https://oom.lt/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | Q1, Q2 | 2 | [`electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138`](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -40,16 +41,15 @@ OOMP matched **32 of 42 eligible references (76.2%)**. Those matches cover 18 di
 | R3, R5, R7, R8, R9, R12, R13 | 7 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R10 | 1 | [`electronic_resistor_0603_0_ohm`](https://oom.lt/electronic_resistor_0603_0_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R14 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| S1 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | awaiting render |
 | STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D3 | BAS16 | SOD-323 | Component family was inferred, but package size was not. |
 | JP2 | FTDI_BASICPTH | FTDI_BASIC | No supported OOMP component family could be inferred. |
 | JP3 | ARDUINO_R3_SHIELDNOLABELS | UNO_R3_SHIELD_NOLABELS | No supported OOMP component family could be inferred. |
-| S1 | DPDT | AYZ0202 | No supported OOMP component family could be inferred. |
 | S2 | Reset | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
 | SJ2 | JUMPER-PTH-2-NO | PTH-JUMPER-2-NO_NO_SILK | No supported OOMP component family could be inferred. |
 | U1 | AP2112K-3.3V | SOT23-5 | No supported OOMP component family could be inferred. |
@@ -71,7 +71,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14ee5a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_esp8266_wi_fi_shield_spark_fun_esp8266_wi_fi_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio_shield](../../navigation/board_pattern/radio_shield/README.md) / [uart](../../navigation/board_pattern/radio_shield/uart/README.md) / [example_0001](../board_pattern_radio_shield_uart/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [example_0003](../board_pattern_radio/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun ESP8266 Wi Fi Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -139,7 +139,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Diode · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14ee5a&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0349](../functional_block_analog_diode/example/example_0349/README.md) | D3 BAS16 (unmatched) |
+| [B9 · Diode · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14ee5a&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0349](../functional_block_analog_diode/example/example_0349/README.md) | [D3 BAS16](https://oom.lt/electronic_diode_switching_sod_323_vishay_bas16ws_e3_08) |
 
 <a name="circuit-8"></a>
 ### Rail bias · 2 × 10K · 12k + 1 more
@@ -217,7 +217,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B27 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14ee5a&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0457](../functional_block_input_switch/example/example_0457/README.md) | S1 DPDT (unmatched) |
+| [B27 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14ee5a&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0457](../functional_block_input_switch/example/example_0457/README.md) | [S1 DPDT](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 
 <a name="circuit-18"></a>
 ### Flash · U3 · AT25SF041-SOIC8

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "7cdd0b093a58a9d49cc3e40b2bccf75608482739ff0e52715faa157e7259db1d",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "a9884983a74b8d05a37e8dbad45138ed54f04b326b0a3b2b922735c3f86d422b",
   "pcb_sha256": "7e1407c96b387c880d44ebfcb31d711ad7dd26bd346d561fe48b8d92c47345d9",
   "references": {
     "#GND1": {
@@ -565,21 +565,22 @@
       "candidates": []
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51",
       "inferred": {
-        "kind": null,
+        "kind": "connector",
         "package_size": null,
         "value": "EDISON_CONNECTOR_FULLHEADER",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U4": {
       "status": "unmatched",

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "3bf96071ff8b90437d214d86993c21601f77f897d17d78bb323e646abd20a5dd",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "9b70cc6eb589bdb54619dda425743bdde4480f56698f5a4b9421d56daad868c1",
   "pcb_sha256": "1625d6e9867de42ab704d907db5848fe67e9f8fdd6cb096787a34efb39061202",
   "references": {
     "#FRAME1": {
@@ -964,10 +964,10 @@
       "candidates": []
     },
     "R9": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_0_27_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0402_0_27_ohm",
       "inferred": {
         "kind": "resistor",
@@ -976,50 +976,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_2512_0_2_ohm",
-          "score": 0.6534,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_0_1_ohm",
-          "score": 0.4411,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1210_0_1_ohm",
-          "score": 0.4411,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0402_convex_27_ohm_8_pin",
-          "score": 0.3722,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_82000_ohm_5_percent",
-          "score": 0.3656,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "S1": {
       "status": "unmatched",

@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **46 of 78 eligible references (59.0%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 138 other references. The PCB contains 185 footprints. Assembly placement coverage is unavailable.
+OOMP matched **48 of 73 eligible references (65.8%)**. Those matches cover 19 distinct catalogue entries. The matcher excluded 143 other references. The PCB contains 185 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -39,6 +39,8 @@ OOMP matched **46 of 78 eligible references (59.0%)**. Those matches cover 17 di
 | R8, R14, R16 | 3 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R9, R11, R12 | 3 | [`electronic_resistor_0402_4700_ohm`](https://oom.lt/electronic_resistor_0402_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R10 | 1 | [`electronic_resistor_0402_1000000_ohm`](https://oom.lt/electronic_resistor_0402_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U7 | 1 | [`electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10`](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| U8 | 1 | [`electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr`](https://oom.lt/electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | Y2 | 1 | [`electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf`](https://oom.lt/electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -53,8 +55,6 @@ OOMP matched **46 of 78 eligible references (59.0%)**. Those matches cover 17 di
 | FB2 | 120-OHM | 0402-TIGHT | The component value could not be normalized into an OOMP ID. |
 | J1 | USB Female Type C Connector | USB-C-16P-6LAYER-ISOLATED | Component family was inferred, but package size was not. |
 | J2 | THING_PLUS_LOGICAL | THING_PLUS | No supported OOMP component family could be inferred. |
-| J4 | CONN_03X2 | PAD_05_03X2_TP | Component family was inferred, but package size was not. |
-| J5 | — | PAD_05_03X2_TP_NO4 | No supported OOMP component family could be inferred. |
 | J6 | — | JST-2-SMD | No supported OOMP component family could be inferred. |
 | J7 | MICRO-SDFRICTION | MICROSD_TINY | No supported OOMP component family could be inferred. |
 | Q1 | 20V/4.2A/52mΩ/1.4W | SOT23-3 | Component family was inferred, but package size was not. |
@@ -65,17 +65,12 @@ OOMP matched **46 of 78 eligible references (59.0%)**. Those matches cover 17 di
 | RN5 | 10K | 2506_AR | Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance. |
 | S1 | USER | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | S2 | RESET | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
-| SUPPLYTIE1 | 2PT_GND_TIESMALL | 2PT_GND_TIE_SMALL | No supported OOMP component family could be inferred. |
-| SUPPLYTIE2 | 2PT_GND_TIESMALL | 2PT_GND_TIE_SMALL | No supported OOMP component family could be inferred. |
-| SUPPLYTIE3 | 2PT_GND_TIESMALL | 2PT_GND_TIE_SMALL | No supported OOMP component family could be inferred. |
 | U1 | R7FA6M5 | P-LQFP100-14X14-0.50 | No supported OOMP component family could be inferred. |
 | U2 | DA14531MOD | DA14531MOD | No supported OOMP component family could be inferred. |
 | U3 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U4 | RT9080-33GJ5 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U5 | MX25L12833F 128Mb | WSON-8-6X5 | No supported OOMP component family could be inferred. |
 | U6 | RT9080-33GJ5 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U7 | MAX17048 | DFN-8 | No supported OOMP component family could be inferred. |
-| U8 | LM66200 | SOT8 | No supported OOMP component family could be inferred. |
 | Y1 | 24.000MHz | 4-SMD,32X25 | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -92,7 +87,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6430b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_ra6_m5_spark_fun_thing_plus_ra6_m5_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [ra6m5](../../navigation/board_pattern/mcu_breakout/ra6m5/README.md) / [example_0001](../board_pattern_mcu_breakout_ra6m5/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [example_0018](../board_pattern_mcu/example/example_0018/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun Thing Plus - RA6M5 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -234,7 +229,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B33 · Fuel gauge · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6430b&block=B33)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0027](../functional_block_battery_fuel_gauge/example/example_0027/README.md) | U7 MAX17048 (unmatched) |
+| [B33 · Fuel gauge · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6430b&block=B33)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0027](../functional_block_battery_fuel_gauge/example/example_0027/README.md) | [U7 MAX17048](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) |
 
 <a name="circuit-15"></a>
 ### Crystal · 24.000MHz · 32.768kHz
@@ -387,7 +382,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B69 · Polarity · U8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6430b&block=B69)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [polarity](../../navigation/functional_block/protection/polarity/README.md) / [example_0002](../functional_block_protection_polarity/example/example_0002/README.md) | U8 LM66200 (unmatched) |
+| [B69 · Polarity · U8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6430b&block=B69)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [polarity](../../navigation/functional_block/protection/polarity/README.md) / [example_0002](../functional_block_protection_polarity/example/example_0002/README.md) | [U8 LM66200](https://oom.lt/electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr) |
 
 <a name="circuit-34"></a>
 ### Transient suppression · D1 · PRTR5V0U2F

@@ -1,3 +1,91 @@
+connector_overrides:
+  J1:
+    include: true
+    pins:
+      '1':
+        description: Jack signal to JP1.13
+        name: P1
+      '10':
+        description: Yellow LED cathode to JP1.4
+        name: Y-
+      '11':
+        description: Green LED anode to JP1.3
+        name: G+
+      '12':
+        description: Green LED cathode to JP1.2
+        name: G-
+      '2':
+        description: Jack signal to JP1.12
+        name: P2
+      '3':
+        description: Jack signal to JP1.11
+        name: P3
+      '4':
+        description: Jack signal to JP1.10
+        name: P4
+      '5':
+        description: Jack signal to JP1.9
+        name: P5
+      '6':
+        description: Jack signal to JP1.8
+        name: P6
+      '7':
+        description: Jack signal to JP1.7
+        name: P7
+      '8':
+        description: Jack signal to JP1.6
+        name: P8
+      '9':
+        description: Yellow LED anode to JP1.5
+        name: Y+
+      M1:
+        description: Jack shield to JP1.1
+        name: SH
+      M2:
+        description: Jack shield to JP1.1
+        name: SH
+  JP1:
+    include: true
+    pins:
+      '1':
+        description: Jack shield to J1.M1/M2
+        name: SH
+      '10':
+        description: Jack signal to J1.4
+        name: P4
+      '11':
+        description: Jack signal to J1.3
+        name: P3
+      '12':
+        description: Jack signal to J1.2
+        name: P2
+      '13':
+        description: Jack signal to J1.1
+        name: P1
+      '2':
+        description: Green LED cathode to J1.12
+        name: G-
+      '3':
+        description: Green LED anode to J1.11
+        name: G+
+      '4':
+        description: Yellow LED cathode to J1.10
+        name: Y-
+      '5':
+        description: Yellow LED anode to J1.9
+        name: Y+
+      '6':
+        description: Jack signal to J1.8
+        name: P8
+      '7':
+        description: Jack signal to J1.7
+        name: P7
+      '8':
+        description: Jack signal to J1.6
+        name: P6
+      '9':
+        description: Jack signal to J1.5
+        name: P5
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_sparkfun_mag_jack_breakout_mag_jack_breakout_current
 id: oomp_project_github_sparkfun_mag_jack_breakout_mag_jack_breakout_current
@@ -39,9 +127,9 @@ project_products:
   provider: sparkfun
   title: SparkFun RJ45 MagJack Breakout
 project_review_notes:
-- JP1 pad 1 ties both jack shield contacts together. Pads 2–5 expose the green and yellow LED pairs. Pads 6–13 reach
-  J1 pads 8–1 in reverse order. These are footprint connections. Verify the jack pinout separately before inferring
-  cable signals.
+- JP1 pad 1 ties both jack shield contacts together. Pads 2–5 expose the green and
+  yellow LED pairs. Pads 6–13 reach J1 pads 8–1 in reverse order. These are footprint
+  connections. Verify the jack pinout separately before inferring cable signals.
 project_source_format: eagle
 project_sparse_checkout: true
 project_version: current
@@ -61,92 +149,3 @@ taxonomy_4: sparkfun
 taxonomy_5: mag_jack_breakout
 taxonomy_6: mag_jack_breakout
 taxonomy_7: current
-connector_overrides:
-  JP1:
-    include: true
-    pins:
-      '1':
-        name: SH
-        description: Jack shield to J1.M1/M2
-      '2':
-        name: G-
-        description: Green LED cathode to J1.12
-      '3':
-        name: G+
-        description: Green LED anode to J1.11
-      '4':
-        name: Y-
-        description: Yellow LED cathode to J1.10
-      '5':
-        name: Y+
-        description: Yellow LED anode to J1.9
-      '6':
-        name: P8
-        description: Jack signal to J1.8
-      '7':
-        name: P7
-        description: Jack signal to J1.7
-      '8':
-        name: P6
-        description: Jack signal to J1.6
-      '9':
-        name: P5
-        description: Jack signal to J1.5
-      '10':
-        name: P4
-        description: Jack signal to J1.4
-      '11':
-        name: P3
-        description: Jack signal to J1.3
-      '12':
-        name: P2
-        description: Jack signal to J1.2
-      '13':
-        name: P1
-        description: Jack signal to J1.1
-  J1:
-    include: true
-    pins:
-      '8':
-        name: P8
-        description: Jack signal to JP1.6
-      '7':
-        name: P7
-        description: Jack signal to JP1.7
-      '6':
-        name: P6
-        description: Jack signal to JP1.8
-      '4':
-        name: P4
-        description: Jack signal to JP1.10
-      '2':
-        name: P2
-        description: Jack signal to JP1.12
-      '5':
-        name: P5
-        description: Jack signal to JP1.9
-      '3':
-        name: P3
-        description: Jack signal to JP1.11
-      '1':
-        name: P1
-        description: Jack signal to JP1.13
-      M1:
-        name: SH
-        description: Jack shield to JP1.1
-      M2:
-        name: SH
-        description: Jack shield to JP1.1
-      '9':
-        name: Y+
-        description: Yellow LED anode to JP1.5
-      '12':
-        name: G-
-        description: Green LED cathode to JP1.2
-      '11':
-        name: G+
-        description: Green LED anode to JP1.3
-      '10':
-        name: Y-
-        description: Yellow LED cathode to JP1.4
-

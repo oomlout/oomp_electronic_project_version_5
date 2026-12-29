@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 13 eligible references (76.9%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 11 other references. The PCB contains 18 footprints. The last render placed 8 component models. Check model coverage for SJ1, U1, SJ2. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **10 of 11 eligible references (90.9%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 18 footprints. The last render placed 8 component models. Check model coverage for SJ1, U1, SJ2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,8 +49,6 @@ OOMP matched **10 of 13 eligible references (76.9%)**. Those matches cover 5 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| SJ1 | JUMPER-PAD-2-NC_BY_PASTEFULL-BOX-SILK | PAD-JUMPER-2-NC_BY_PASTE_YES_SILK_FULL_BOX | No supported OOMP component family could be inferred. |
-| SJ2 | JUMPER_PAD-3-1&2_NC_BY_PASTE | PAD-HUMPER-3-1&2_NC_BY_PASTE_YES_SILK_FULL_BOX | No supported OOMP component family could be inferred. |
 | U1 | MPU-9250 | QFN24_PAD | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -67,7 +65,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bcf978) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mpu_9250_breakout_spark_fun_mpu_9250_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0255](../board_pattern_sensor_breakout_i2c/example/example_0255/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [motion](../../navigation/board_pattern/sensor/motion/README.md) / [imu](../../navigation/board_pattern/sensor/motion/imu/README.md) / [nine_axis](../../navigation/board_pattern/sensor/motion/imu/nine_axis/README.md) / [example_0017](../board_pattern_sensor_motion_imu_nine_axis/example/example_0017/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun MPU 9250 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

@@ -52,7 +52,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9c2947) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_h2_oh_no_h2_oh_no_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [water](../../navigation/board_pattern/sensor_breakout/water/README.md) / [example_0001](../board_pattern_sensor_breakout_water/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [moisture](../../navigation/board_pattern/sensor/moisture/README.md) / [example_0002](../board_pattern_sensor_moisture/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="H2 Oh No modules">](oomp_normalized/presentation/module_square.svg)
 

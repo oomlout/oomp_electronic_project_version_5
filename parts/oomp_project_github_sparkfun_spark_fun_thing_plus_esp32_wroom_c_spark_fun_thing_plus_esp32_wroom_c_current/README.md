@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **29 of 41 eligible references (70.7%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 123 other references. The PCB contains 110 footprints. The last render placed 27 component models. Check model coverage for D4, J4, U1, S4, S3, U4, U2, D5, Q3, Q2, J5, J1, U7, J2.
+OOMP matched **31 of 41 eligible references (75.6%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 123 other references. The PCB contains 110 footprints. The last render placed 27 component models. Check model coverage for D4, J4, U1, S4, S3, U4, U2, D5, Q3, Q2, J5, J1, U7, J2.
 
 ### Matched parts
 
@@ -49,11 +49,13 @@ OOMP matched **29 of 41 eligible references (70.7%)**. Those matches cover 16 di
 | D4 | 1 | [`electronic_diode_schottky_sod_323_infineon_bat60a`](https://oom.lt/electronic_diode_schottky_sod_323_infineon_bat60a) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | D12 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J3 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Right-angle Qwiic footprint matches four JST SH contacts and both mounting tabs. | placed |
+| Q2 | 1 | [`electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g`](https://oom.lt/electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | R2, R7, R8, R17, R18 | 5 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3, R4, R34 | 3 | [`electronic_resistor_0402_1000_ohm`](https://oom.lt/electronic_resistor_0402_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6 | 1 | [`electronic_resistor_0603_2000_ohm`](https://oom.lt/electronic_resistor_0603_2000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R9, R10 | 2 | [`electronic_resistor_0402_5100_ohm`](https://oom.lt/electronic_resistor_0402_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U3, U5 | 2 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U4 | 1 | [`electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10`](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U7 | 1 | [`electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c`](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 
 ### Unmatched parts
@@ -65,13 +67,11 @@ OOMP matched **29 of 41 eligible references (70.7%)**. Those matches cover 16 di
 | J2 | MICRO-SDFRICTION | MICROSD_TINY | No supported OOMP component family could be inferred. |
 | J4 | JST_2MM_MALE | JST-2-SMD | No supported OOMP component family could be inferred. |
 | J5 | THING_PLUS_LOGICAL | THING_PLUS | No supported OOMP component family could be inferred. |
-| Q2 | MBT3904DW1T1 | SC70-6 | Component family was inferred, but package size was not. |
 | Q3 | 20V/4.2A/52mΩ/1.4W | SOT23-3 | Component family was inferred, but package size was not. |
 | S3 | Boot | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | S4 | Reset | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | U1 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | ESP-WROOM-3232D-NARROW | ESP-WROOM-32D-NARROW | No supported OOMP component family could be inferred. |
-| U4 | MAX17048 | DFN-8 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -87,7 +87,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=feec75) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_wroom_c_spark_fun_thing_plus_esp32_wroom_c_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [esp32](../../navigation/board_pattern/mcu_breakout/esp32/README.md) / [example_0013](../board_pattern_mcu_breakout_esp32/example/example_0013/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [esp32](../../navigation/board_pattern/mcu/esp32/README.md) / [example_0037](../board_pattern_mcu_esp32/example/example_0037/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Thing Plus ESP32 WROOM C modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -112,7 +112,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Auto reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=feec75&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [auto_reset](../../navigation/functional_block/programming/auto_reset/README.md) / [example_0018](../functional_block_programming_auto_reset/example/example_0018/README.md) | Q2 MBT3904DW1T1 (unmatched) · [R17 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R18 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B2 · Auto reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=feec75&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [auto_reset](../../navigation/functional_block/programming/auto_reset/README.md) / [example_0018](../functional_block_programming_auto_reset/example/example_0018/README.md) | [Q2 MBT3904DW1T1](https://oom.lt/electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g) · [R17 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R18 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 
 <a name="circuit-3"></a>
 ### Charger · U1 · MCP73831
@@ -209,7 +209,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B19 · Fuel gauge · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=feec75&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0034](../functional_block_battery_fuel_gauge/example/example_0034/README.md) | U4 MAX17048 (unmatched) |
+| [B19 · Fuel gauge · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=feec75&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0034](../functional_block_battery_fuel_gauge/example/example_0034/README.md) | [U4 MAX17048](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) |
 
 <a name="circuit-15"></a>
 ### Usb uart · U7 · CH340C

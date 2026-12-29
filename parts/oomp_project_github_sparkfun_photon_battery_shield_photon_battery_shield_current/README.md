@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 18 eligible references (55.6%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 23 other references. The PCB contains 25 footprints. The last render placed 10 component models. Check model coverage for JP2, D3, U2, U1, D1, JP3, SJ1, JP1.
+OOMP matched **12 of 17 eligible references (70.6%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 24 other references. The PCB contains 25 footprints. The last render placed 10 component models. Check model coverage for JP2, D3, U2, U1, D1, JP3, SJ1, JP1.
 
 ### Matched parts
 
@@ -41,6 +41,7 @@ OOMP matched **10 of 18 eligible references (55.6%)**. Those matches cover 7 dis
 | --- | ---: | --- | --- | --- |
 | C1, C3 | 2 | [`electronic_capacitor_0603_4_7_micro_farad`](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C2 | 1 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1, D3 | 2 | [`electronic_diode_schottky_sma_onsemi_mbra140t3g`](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | D2 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R4 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2 | 1 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -51,12 +52,9 @@ OOMP matched **10 of 18 eligible references (55.6%)**. Those matches cover 7 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D1 | MBRA140 | SMA-DIODE | Component family was inferred, but package size was not. |
-| D3 | MBRA140 | SMA-DIODE | Component family was inferred, but package size was not. |
 | JP1 | 5.5x2.1mm Barrel | POWER_JACK_SMD | No supported OOMP component family could be inferred. |
 | JP2 | M02-JST-2MM-SMT | JST-2-SMD | No supported OOMP component family could be inferred. |
 | JP3 | SPARK_PHOTONTEMPLATE_WIDE | SPARK_PHOTON_TEMPLATE_WIDE | No supported OOMP component family could be inferred. |
-| SJ1 | alert | PAD-JUMPER-2-NO_YES_SILK | No supported OOMP component family could be inferred. |
 | U1 | MAX1704X | TDFN-8 | No supported OOMP component family could be inferred. |
 | U2 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 
@@ -74,7 +72,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3523b4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_photon_battery_shield_photon_battery_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery_shield](../../navigation/board_pattern/battery_shield/README.md) / [i2c](../../navigation/board_pattern/battery_shield/i2c/README.md) / [example_0001](../board_pattern_battery_shield_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [battery](../../navigation/board_pattern/power/battery/README.md) / [example_0002](../board_pattern_power_battery/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Photon Battery Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -100,7 +98,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Diode or · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3523b4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [diode_or](../../navigation/functional_block/power_supply/diode_or/README.md) / [example_0029](../functional_block_power_supply_diode_or/example/example_0029/README.md) | D1 MBRA140 (unmatched) · D3 MBRA140 (unmatched) |
+| [B2 · Diode or · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3523b4&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [diode_or](../../navigation/functional_block/power_supply/diode_or/README.md) / [example_0029](../functional_block_power_supply_diode_or/example/example_0029/README.md) | [D1 MBRA140](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) · [D3 MBRA140](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) |
 
 <a name="circuit-3"></a>
 ### Pullups · I²C · R5 · 10K

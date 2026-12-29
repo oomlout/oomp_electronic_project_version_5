@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **7 of 11 eligible references (63.6%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 17 footprints. The last render placed 4 component models. Check model coverage for D1, VR1, U2, SW1, Q1. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **8 of 11 eligible references (72.7%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 17 footprints. The last render placed 4 component models. Check model coverage for D1, VR1, U2, SW1, Q1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -48,6 +48,7 @@ OOMP matched **7 of 11 eligible references (63.6%)**. Those matches cover 6 dist
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_5_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1 | 1 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2 | 1 | [`electronic_resistor_0805_1000000_ohm`](https://oom.lt/electronic_resistor_0805_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, probable geometry. Representative family only. | unmatched |
 | U$7, U$8 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -55,7 +56,6 @@ OOMP matched **7 of 11 eligible references (63.6%)**. Those matches cover 6 dist
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | Q1 | DMG3415 | SOT23-WIDE | Component family was inferred, but package size was not. |
-| SW1 | EVQQ | EVQ-Q2_SMALLER | No supported OOMP component family could be inferred. |
 | U2 | TPL5110 | SOT23-6 | No supported OOMP component family could be inferred. |
 | VR1 | 200k | TRIMPOT_BOURNS_TC33X-2 | No supported OOMP component family could be inferred. |
 
@@ -77,7 +77,7 @@ The last fabrication report lists **51 DRC violations** (20 errors and 31 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=adfaa1) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tpl5110_power_timer_breakout_pcb_adafruit_tpl5110_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [timer](../../navigation/board_pattern/timer/README.md) / [example_0001](../board_pattern_timer/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [timer](../../navigation/board_pattern/clock/timer/README.md) / [example_0004](../board_pattern_clock_timer/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit TPL5110 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -141,7 +141,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=adfaa1&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0286](../functional_block_input_switch/example/example_0286/README.md) | SW1 EVQQ (unmatched) |
+| [B8 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=adfaa1&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0286](../functional_block_input_switch/example/example_0286/README.md) | [SW1 EVQQ](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
 
 <a name="circuit-9"></a>
 ### VDD rail bypass · C1 · 1uF

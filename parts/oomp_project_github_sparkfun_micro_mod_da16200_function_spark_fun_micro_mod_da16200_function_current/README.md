@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **21 of 32 eligible references (65.6%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 65 other references. The PCB contains 57 footprints. Assembly placement coverage is unavailable.
+OOMP matched **22 of 32 eligible references (68.8%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 65 other references. The PCB contains 57 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -32,6 +32,7 @@ OOMP matched **21 of 32 eligible references (65.6%)**. Those matches cover 10 di
 | R8, R9 | 2 | [`electronic_resistor_0402_5100_ohm`](https://oom.lt/electronic_resistor_0402_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R11 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R12 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e`](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U3 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -47,7 +48,6 @@ OOMP matched **21 of 32 eligible references (65.6%)**. Those matches cover 10 di
 | S1 | WPS | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | S2 | FACTORY_RESET | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | U1 | DA16200MOD | XCVR_DA16200MOD-AAC4WA32 | No supported OOMP component family could be inferred. |
-| U2 | CH340E_MSOP10 | MSOP10 | No supported OOMP component family could be inferred. |
 | U4 | EEPROM | SO08 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -64,7 +64,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1c50ce) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_micro_mod_da16200_function_spark_fun_micro_mod_da16200_function_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [wifi](../../navigation/board_pattern/radio/wifi/README.md) / [example_0001](../board_pattern_radio_wifi/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [wifi](../../navigation/board_pattern/radio/wifi/README.md) / [example_0001](../board_pattern_radio_wifi/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Micro Mod DA16200 Function modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -150,7 +150,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B15 · Usb uart · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1c50ce&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ch340](../../navigation/functional_block/communication/usb_uart/ch340/README.md) / [example_0009](../functional_block_communication_usb_uart_ch340/example/example_0009/README.md)<br>↳ Local bypass · C8 0.1uF · 3.3V to GND (inferred, 3.23 mm) | U2 CH340E_MSOP10 (unmatched) |
+| [B15 · Usb uart · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1c50ce&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ch340](../../navigation/functional_block/communication/usb_uart/ch340/README.md) / [example_0009](../functional_block_communication_usb_uart_ch340/example/example_0009/README.md)<br>↳ Local bypass · C8 0.1uF · 3.3V to GND (inferred, 3.23 mm) | [U2 CH340E_MSOP10](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e) |
 | [B21 · Local bypass for U2 (inferred) · C8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1c50ce&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1051](../functional_block_power_supply_bypass/example/example_1051/README.md) | [C8 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-10"></a>

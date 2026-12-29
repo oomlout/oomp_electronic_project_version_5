@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "caca10380dc0e2de90bf485ca847c9cbb05a329329c666b7869513eb741841c3",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "83c50faaa90c8c6e2543320fd007cb38815f5ce2eb176ff4aa7f99f557bb40b6",
   "pcb_sha256": "2257cb5ab5b355398e636e7c6f9f9d4077532381d128e4e99255e9abd3597c2a",
   "references": {
     "#GND1": {
@@ -1956,8 +1956,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100",
-          "score": 0.3011,
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.3107,
           "reasons": [
             "same component family"
           ]
@@ -1982,7 +1982,7 @@
       "candidates": []
     },
     "J3": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1994,45 +1994,9 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Programming fixture contact pads formed in the PCB."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.1485,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
-          "score": 0.1269,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
-          "score": 0.1251,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_6_pin",
-          "score": 0.1251,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_micro_sd_push_push_micro_sd_external_pin",
-          "score": 0.1163,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "J4": {
       "status": "unmatched",
@@ -2222,6 +2186,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7",
+          "score": 0.157,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_1000_volt_3_1_amp_vishay_intertech_irfbg30pbf",
           "score": 0.1443,
           "reasons": [
@@ -2245,13 +2216,6 @@
         {
           "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_12_volt_4_3_amp_infineon_technologies_irlml6401trpbf",
           "score": 0.1363,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-          "score": 0.1334,
           "reasons": [
             "same component family"
           ]
@@ -2667,21 +2631,22 @@
       "candidates": []
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "XC6222B331MR-G",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U4": {
       "status": "unmatched",
@@ -2701,21 +2666,22 @@
       "candidates": []
     },
     "U5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MAX17048",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U6": {
       "status": "unmatched",
@@ -2735,21 +2701,22 @@
       "candidates": []
     },
     "U7": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "BME280",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U$1": {
       "status": "not_applicable",

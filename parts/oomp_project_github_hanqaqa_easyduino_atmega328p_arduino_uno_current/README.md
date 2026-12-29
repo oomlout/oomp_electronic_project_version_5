@@ -88,7 +88,7 @@ The last fabrication report lists **8 DRC violations** (8 errors and 0 warnings)
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c82784) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_hanqaqa_easyduino_atmega328p_arduino_uno_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [atmega328p](../../navigation/board_pattern/mcu_breakout/atmega328p/README.md) / [example_0001](../board_pattern_mcu_breakout_atmega328p/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0049](../board_pattern_mcu_avr/example/example_0049/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ATmega328P Arduino Uno modules">](oomp_normalized/presentation/module_square.svg)
 

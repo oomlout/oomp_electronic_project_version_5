@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "4e54d16141d4b0e2f79ee2a61dc10869befb2677eff7a0db6da7709011bda1fe",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "dbffff88b87bb1aa0ab7601c127ddb2b4c546f5ddaa0c0255bd45087e9fa6013",
   "pcb_sha256": "f677ef7607bb87b3d16896788dcea3c90a482ad7e1fafcfd3630d3487f7ef154",
   "references": {
     "#GND1": {
@@ -437,6 +437,15 @@
           ]
         },
         {
+          "oomp_id": "electronic_capacitor_0402_33_nano_farad",
+          "score": 0.9886,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
           "oomp_id": "electronic_capacitor_0402_100_nano_farad",
           "score": 0.9882,
           "reasons": [
@@ -457,15 +466,6 @@
         {
           "oomp_id": "electronic_capacitor_0402_220_nano_farad",
           "score": 0.9881,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0402_15_nano_farad",
-          "score": 0.9875,
           "reasons": [
             "same component family",
             "same package size",
@@ -500,6 +500,15 @@
           ]
         },
         {
+          "oomp_id": "electronic_capacitor_0402_33_nano_farad",
+          "score": 0.9886,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
           "oomp_id": "electronic_capacitor_0402_100_nano_farad",
           "score": 0.9882,
           "reasons": [
@@ -520,15 +529,6 @@
         {
           "oomp_id": "electronic_capacitor_0402_220_nano_farad",
           "score": 0.9881,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0402_15_nano_farad",
-          "score": 0.9875,
           "reasons": [
             "same component family",
             "same package size",
@@ -745,6 +745,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
+          "score": 0.107,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_0402",
           "score": 0.1039,
           "reasons": [
@@ -760,13 +767,6 @@
         },
         {
           "oomp_id": "electronic_diode_zener_do_27_onsemi_1n5339brlg",
-          "score": 0.1038,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_zener_do_27_onsemi_1n5350brlg",
           "score": 0.1038,
           "reasons": [
             "same component family"
@@ -1279,7 +1279,7 @@
       "candidates": []
     },
     "SJ2": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1291,7 +1291,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper formed by exposed copper pads."
       ],
       "candidates": []
     },

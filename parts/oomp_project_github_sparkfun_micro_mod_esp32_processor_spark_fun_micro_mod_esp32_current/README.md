@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **28 of 37 eligible references (75.7%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 55 other references. The PCB contains 53 footprints. The last render placed 27 component models. Check model coverage for Y2, Y1, U2, C27, A1, J1, L1, Q2, U1, U4.
+OOMP matched **29 of 37 eligible references (78.4%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 55 other references. The PCB contains 53 footprints. The last render placed 27 component models. Check model coverage for Y2, Y1, U2, C27, A1, J1, L1, Q2, U1, U4.
 
 ### Matched parts
 
@@ -49,6 +49,7 @@ OOMP matched **28 of 37 eligible references (75.7%)**. Those matches cover 17 di
 | C22 | 1 | [`electronic_capacitor_0402_10_micro_farad`](https://oom.lt/electronic_capacitor_0402_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C24 | 1 | [`electronic_capacitor_0402_1_micro_farad`](https://oom.lt/electronic_capacitor_0402_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D4 | 1 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| Q2 | 1 | [`electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g`](https://oom.lt/electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | R1, R9, R17, R18 | 4 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2 | 1 | [`electronic_resistor_0402_20000_ohm`](https://oom.lt/electronic_resistor_0402_20000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0402_22000_ohm`](https://oom.lt/electronic_resistor_0402_22000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -65,7 +66,6 @@ OOMP matched **28 of 37 eligible references (75.7%)**. Those matches cover 17 di
 | C27 | 3.0nF | 0402-TIGHT | The exact normalized component is not present in the OOMP parts directory. |
 | J1 | MICROMOD-2222 | M.2-CARD-E-22 | No supported OOMP component family could be inferred. |
 | L1 | 0 | 0402-TIGHT | No supported OOMP component family could be inferred. |
-| Q2 | MBT3904DW1T1 | SC70-6 | Component family was inferred, but package size was not. |
 | U1 | W25QXX128MBIT-6X5 | WSON-8-6X5 | No supported OOMP component family could be inferred. |
 | U2 | ESP32 | QFN48-0.4MM | No supported OOMP component family could be inferred. |
 | U4 | CP210X | QFN24 | No supported OOMP component family could be inferred. |
@@ -85,7 +85,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14e1bf) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_micro_mod_esp32_processor_spark_fun_micro_mod_esp32_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_module](../../navigation/board_pattern/mcu_module/README.md) / [esp32](../../navigation/board_pattern/mcu_module/esp32/README.md) / [example_0001](../board_pattern_mcu_module_esp32/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [esp32](../../navigation/board_pattern/mcu/esp32/README.md) / [example_0006](../board_pattern_mcu_esp32/example/example_0006/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Micro Mod ESP32 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -103,7 +103,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Auto reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14e1bf&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [auto_reset](../../navigation/functional_block/programming/auto_reset/README.md) / [example_0005](../functional_block_programming_auto_reset/example/example_0005/README.md) | Q2 MBT3904DW1T1 (unmatched) · [R17 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R18 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B1 · Auto reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14e1bf&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [auto_reset](../../navigation/functional_block/programming/auto_reset/README.md) / [example_0005](../functional_block_programming_auto_reset/example/example_0005/README.md) | [Q2 MBT3904DW1T1](https://oom.lt/electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g) · [R17 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R18 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 
 <a name="circuit-2"></a>
 ### Crystal · 40MHz · 32.768kHz

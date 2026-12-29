@@ -81,7 +81,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d70410) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_el_escudo_dos_spark_fun_el_escudo_dos_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_shield](../../navigation/board_pattern/host_shield/README.md) / [arduino](../../navigation/board_pattern/host_shield/arduino/README.md) / [el](../../navigation/board_pattern/host_shield/arduino/el/README.md) / [example_0001](../board_pattern_host_shield_arduino_el/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0029](../board_pattern_lighting/example/example_0029/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun EL Escudo Dos modules">](oomp_normalized/presentation/module_square.svg)
 

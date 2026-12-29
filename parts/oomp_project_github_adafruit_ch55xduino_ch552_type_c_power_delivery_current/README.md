@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 29 eligible references (55.2%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 17 other references. The PCB contains 30 footprints. Assembly placement coverage is unavailable.
+OOMP matched **18 of 29 eligible references (62.1%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 17 other references. The PCB contains 30 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -28,8 +28,10 @@ OOMP matched **16 of 29 eligible references (55.2%)**. Those matches cover 7 dis
 | J4, J5 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | LED1, LED2 | 2 | [`electronic_led_0805`](https://oom.lt/electronic_led_0805) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2, R3 | 3 | [`electronic_resistor_0805_20000_ohm`](https://oom.lt/electronic_resistor_0805_20000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R4 | 1 | [`electronic_resistor_0805_14700_ohm`](https://oom.lt/electronic_resistor_0805_14700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5 | 1 | [`electronic_resistor_0805_2000_ohm`](https://oom.lt/electronic_resistor_0805_2000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R6, R7 | 2 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g`](https://oom.lt/electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 
 ### Unmatched parts
 
@@ -44,10 +46,8 @@ OOMP matched **16 of 29 eligible references (55.2%)**. Those matches cover 7 dis
 | D7 | DIODE-SOD123 | SOD123 | Component family was inferred, but package size was not. |
 | D8 | DIODE-SOD123 | SOD123 | Component family was inferred, but package size was not. |
 | J3 | 629722000214 | 629722000214 | No supported OOMP component family could be inferred. |
-| R4 | 14.7K | R0805 | The exact normalized component is not present in the OOMP parts directory. |
 | S1 | MOMENTARY-SWITCH-SPST-SMD-6.2MM-TALL | TACTILE_SWITCH_SMD_6.2MM_TALL | No supported OOMP component family could be inferred. |
 | U1 | MCP1703CB | SOT23 | No supported OOMP component family could be inferred. |
-| U2 | CH552G | MY_IC_SO16 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -63,7 +63,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52a5d4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_ch55xduino_ch552_type_c_power_delivery_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [usb_c](../../navigation/board_pattern/mcu_breakout/usb_c/README.md) / [example_0001](../board_pattern_mcu_breakout_usb_c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [ch55](../../navigation/board_pattern/mcu/ch55/README.md) / [example_0001](../board_pattern_mcu_ch55/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="CH552 type C Power Delivery modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -94,7 +94,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Voltage divider · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52a5d4&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [voltage_divider](../../navigation/functional_block/power_supply/voltage_divider/README.md) / [example_0002](../functional_block_power_supply_voltage_divider/example/example_0002/README.md) | R4 14.7K (unmatched) · [R5 2K](https://oom.lt/electronic_resistor_0805_2000_ohm) |
+| [B4 · Voltage divider · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52a5d4&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [voltage_divider](../../navigation/functional_block/power_supply/voltage_divider/README.md) / [example_0002](../functional_block_power_supply_voltage_divider/example/example_0002/README.md) | [R4 14.7K](https://oom.lt/electronic_resistor_0805_14700_ohm) · [R5 2K](https://oom.lt/electronic_resistor_0805_2000_ohm) |
 
 <a name="circuit-4"></a>
 ### Activity · LED2 · P3.3
@@ -117,7 +117,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52a5d4&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [ch552g](../../navigation/functional_block/controller/microcontroller/ch552g/README.md) / [example_0002](../functional_block_controller_microcontroller_ch552g/example/example_0002/README.md) | U2 CH552G (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B7 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52a5d4&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [ch552g](../../navigation/functional_block/controller/microcontroller/ch552g/README.md) / [example_0002](../functional_block_controller_microcontroller_ch552g/example/example_0002/README.md) | [U2 CH552G](https://oom.lt/electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
 <a name="circuit-7"></a>
 ### Linear regulator · U1 · MCP1703CB

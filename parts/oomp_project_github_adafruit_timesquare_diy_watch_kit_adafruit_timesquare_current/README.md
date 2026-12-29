@@ -61,7 +61,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=573d45) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_timesquare_diy_watch_kit_adafruit_timesquare_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [realtime_clock](../../navigation/board_pattern/realtime_clock/README.md) / [matrix](../../navigation/board_pattern/realtime_clock/matrix/README.md) / [example_0001](../board_pattern_realtime_clock_matrix/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [clock_display](../../navigation/board_pattern/clock/clock_display/README.md) / [example_0001](../board_pattern_clock_clock_display/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit TIMESQUARE modules">](oomp_normalized/presentation/module_square.svg)
 

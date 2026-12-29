@@ -43,7 +43,7 @@ OOMP matched **13 of 24 eligible references (54.2%)**. Those matches cover 9 dis
 | J1 | AVR_SPI_PRG_6PTH | 2X3 | No supported OOMP component family could be inferred. |
 | JP1 | FTDI_BASICPTH | FTDI_BASIC | No supported OOMP component family could be inferred. |
 | S1 | TAC_SWITCHSMD | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
-| S2 | SWITCH-SPDTSMD | AYZ0202 | No supported OOMP component family could be inferred. |
+| S2 | SWITCH-SPDTSMD | AYZ0202 | check pole mapping |
 | SG1 | BUZZERSMD2 | BUZZER-CCV | No supported OOMP component family could be inferred. |
 | U1 | ATMEGA328P | TQFP32-08 | No supported OOMP component family could be inferred. |
 | U$1 | LED-TRICOLOR-NO-COMPLCC-6-SMD | PLCC-6-LED | Component family was inferred, but package size was not. |
@@ -63,7 +63,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6b1106) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_interactive_badges_interactive_spark_fun_badge_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [wearable](../../navigation/board_pattern/wearable/README.md) / [badge](../../navigation/board_pattern/wearable/badge/README.md) / [example_0001](../board_pattern_wearable_badge/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [badge](../../navigation/board_pattern/controller/badge/README.md) / [example_0002](../board_pattern_controller_badge/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Interactive Spark Fun Badge modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -175,7 +175,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B15 · Input switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6b1106&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0028](../functional_block_power_supply_input_switch/example/example_0028/README.md) | S2 SWITCH-SPDTSMD (unmatched) |
+| [B15 · Input switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6b1106&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0028](../functional_block_power_supply_input_switch/example/example_0028/README.md) | [S2 SWITCH-SPDTSMD](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 | [B16 · Input switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6b1106&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0029](../functional_block_power_supply_input_switch/example/example_0029/README.md) | S1 TAC_SWITCHSMD (unmatched) |
 
 <a name="circuit-15"></a>

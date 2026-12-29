@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "1c84748ea9c4774d894d47925c718fd1f456251ba0de1b0663fce1abfa738cb8",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "0e2569d603d0f08c59be77f9e604ee0362a7766cb043dc1238a5d1903959419b",
   "pcb_sha256": "18cba59d08cc117ce7818cb9b58b31018c09a66b763d78d3f29d525cd7af3898",
   "references": {
     "#GND1": {
@@ -1347,10 +1347,10 @@
       "candidates": []
     },
     "C35": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0603_390_nano_farad",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_capacitor_0603_390_nano_farad",
       "inferred": {
         "kind": "capacitor",
@@ -1359,55 +1359,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_capacitor_0603_39_nano_farad",
-          "score": 0.8667,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0603_330_nano_farad",
-          "score": 0.8661,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0603_3_nano_farad",
-          "score": 0.8661,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0603_10_nano_farad",
-          "score": 0.8656,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_0603_20_nano_farad",
-          "score": 0.8655,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "C36": {
       "status": "matched",
@@ -2164,6 +2118,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
+          "score": 0.1975,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_sod_123_ss14",
           "score": 0.192,
           "reasons": [
@@ -2171,22 +2132,15 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f",
+          "score": 0.1705,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
           "score": 0.1673,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss16",
-          "score": 0.1673,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.1583,
           "reasons": [
             "same component family"
           ]
@@ -2217,6 +2171,20 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
+          "score": 0.1919,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f",
+          "score": 0.1569,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_rectifier_sma_mdd_microdiode_semiconductor_m7",
           "score": 0.156,
           "reasons": [
@@ -2226,20 +2194,6 @@
         {
           "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
           "score": 0.1555,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss16",
-          "score": 0.1555,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
-          "score": 0.1462,
           "reasons": [
             "same component family"
           ]
@@ -2772,13 +2726,6 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_2_pin",
-          "score": 0.0986,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
           "oomp_id": "electronic_connector_coin_cell_holder_through_hole_cr1220",
           "score": 0.0971,
           "reasons": [
@@ -2795,6 +2742,13 @@
         {
           "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
           "score": 0.09,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_12_pin",
+          "score": 0.0872,
           "reasons": [
             "same component family"
           ]
@@ -2950,8 +2904,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100",
-          "score": 0.3011,
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.3107,
           "reasons": [
             "same component family"
           ]
@@ -3100,11 +3054,11 @@
       "candidates": []
     },
     "Q1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
       "inferred": {
         "kind": "transistor",
         "package_size": null,
@@ -3112,45 +3066,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-          "score": 0.1293,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_to_220_3_mosfet_n_channel_enhancement_mode_100_volt_127_amp_infineon_technologies_irfb4310zpbf",
-          "score": 0.128,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf",
-          "score": 0.1268,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-          "score": 0.1223,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_10_amp_infineon_technologies_irf7416trpbf",
-          "score": 0.1167,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "R1": {
       "status": "matched",
@@ -3323,10 +3242,10 @@
       "candidates": []
     },
     "R11": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_240_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_240_ohm",
       "inferred": {
         "kind": "resistor",
@@ -3335,61 +3254,15 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0603_20_ohm",
-          "score": 0.719,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_2400_ohm",
-          "score": 0.719,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_24_ohm",
-          "score": 0.719,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_0_ohm",
-          "score": 0.7183,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_120_ohm",
-          "score": 0.7183,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R12": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_240_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_240_ohm",
       "inferred": {
         "kind": "resistor",
@@ -3398,55 +3271,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0603_20_ohm",
-          "score": 0.719,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_2400_ohm",
-          "score": 0.719,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_24_ohm",
-          "score": 0.719,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_0_ohm",
-          "score": 0.7183,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_120_ohm",
-          "score": 0.7183,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R14": {
       "status": "matched",
@@ -3500,10 +3327,10 @@
       "candidates": []
     },
     "R17": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_5620_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_5620_ohm",
       "inferred": {
         "kind": "resistor",
@@ -3512,50 +3339,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_5600_ohm",
-          "score": 0.7311,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_5100_ohm",
-          "score": 0.7015,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
-          "score": 0.6755,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_6800_ohm",
-          "score": 0.6719,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_7500_ohm",
-          "score": 0.6422,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R18": {
       "status": "matched",
@@ -4429,17 +4215,25 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "LM1117",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "LM1117 needs evidence for adjustable output and feedback"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb",
+          "score": 0.9,
+          "reasons": [
+            "LM1117 needs evidence for adjustable output and feedback"
+          ]
+        }
+      ]
     },
     "U3": {
       "status": "unmatched",
@@ -4480,17 +4274,25 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "LM1117",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "LM1117 needs evidence for adjustable output and feedback"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb",
+          "score": 0.9,
+          "reasons": [
+            "LM1117 needs evidence for adjustable output and feedback"
+          ]
+        }
+      ]
     },
     "U6": {
       "status": "unmatched",
@@ -6817,7 +6619,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },

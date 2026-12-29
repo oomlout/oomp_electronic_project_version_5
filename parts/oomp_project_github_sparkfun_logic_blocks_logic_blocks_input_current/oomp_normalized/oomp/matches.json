@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "0cdcddcbccf75913a8ed52251060ce6e78f6dc95d7d822bdfd388467196ec131",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "82e83e1ef0f8567948f8609b2cb61a444ed23351f483b863ca098f635515c374",
   "pcb_sha256": "77c0eac83616df9e0bc77214d00f667aceceb773beae28db269f541b47ab048b",
   "references": {
     "#FRAME1": {
@@ -297,17 +297,40 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "SWITCH-SPSTSMD",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "check pole mapping"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
+          "score": 0.9,
+          "reasons": [
+            "check pole mapping"
+          ]
+        }
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "704d69d6f7fe",
+        "wiring": "c7cf2f2c3ffc",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "check pole mapping",
+        "order_confirmed": false,
+        "reason": "check pole mapping"
+      }
     },
     "U$2": {
       "status": "not_applicable",

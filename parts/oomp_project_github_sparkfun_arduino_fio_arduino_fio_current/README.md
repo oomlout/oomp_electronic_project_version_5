@@ -46,7 +46,7 @@ OOMP matched **24 of 35 eligible references (68.6%)**. Those matches cover 14 di
 | JP3 | M02-JST-2MM-SMT | JST-2-SMD | No supported OOMP component family could be inferred. |
 | JP4 | AVR_SPI | 2X3 | No supported OOMP component family could be inferred. |
 | S1 | TAC_SWITCHSMD | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
-| S2 | SWITCH-SPSTSMD | AYZ0202 | No supported OOMP component family could be inferred. |
+| S2 | SWITCH-SPSTSMD | AYZ0202 | check pole mapping |
 | U1 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | 3.3V | SOT23-5 | No supported OOMP component family could be inferred. |
 | U3 | ATMEGA328 | TQFP32-08 | No supported OOMP component family could be inferred. |
@@ -68,7 +68,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=683280) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_arduino_fio_arduino_fio_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [xbee](../../navigation/board_pattern/mcu_breakout/xbee/README.md) / [example_0001](../board_pattern_mcu_breakout_xbee/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0028](../board_pattern_mcu_avr/example/example_0028/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Arduino Fio modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -232,7 +232,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B25 · Input switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=683280&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0027](../functional_block_power_supply_input_switch/example/example_0027/README.md) | S2 SWITCH-SPSTSMD (unmatched) |
+| [B25 · Input switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=683280&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0027](../functional_block_power_supply_input_switch/example/example_0027/README.md) | [S2 SWITCH-SPSTSMD](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 
 <a name="circuit-21"></a>
 ### Isp · JP4 · AVR_SPI

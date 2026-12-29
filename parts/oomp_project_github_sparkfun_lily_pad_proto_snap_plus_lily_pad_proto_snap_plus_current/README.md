@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **50 of 74 eligible references (67.6%)**. Those matches cover 19 distinct catalogue entries. The matcher excluded 309 other references. The PCB contains 352 footprints. Assembly placement coverage is unavailable.
+OOMP matched **53 of 74 eligible references (71.6%)**. Those matches cover 22 distinct catalogue entries. The matcher excluded 309 other references. The PCB contains 352 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -26,6 +26,7 @@ OOMP matched **50 of 74 eligible references (67.6%)**. Those matches cover 19 di
 | C2, C3, C4 | 3 | [`electronic_capacitor_0402_100_nano_farad`](https://oom.lt/electronic_capacitor_0402_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C5 | 1 | [`electronic_capacitor_0402_1_micro_farad`](https://oom.lt/electronic_capacitor_0402_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C6, C7, C8 | 3 | [`electronic_capacitor_0603_4_7_micro_farad`](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| D1 | 1 | [`electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f`](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | D2, D7 | 2 | [`electronic_led_1206_green`](https://oom.lt/electronic_led_1206_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D3, D4 | 2 | [`electronic_led_1206_yellow`](https://oom.lt/electronic_led_1206_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D5, D6 | 2 | [`electronic_led_1206_red`](https://oom.lt/electronic_led_1206_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -42,26 +43,25 @@ OOMP matched **50 of 74 eligible references (67.6%)**. Those matches cover 19 di
 | R17 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R25, R26, R29, R30 | 4 | [`electronic_resistor_0603_100_ohm`](https://oom.lt/electronic_resistor_0603_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R27, R28, R31, R32 | 4 | [`electronic_resistor_0603_150_ohm`](https://oom.lt/electronic_resistor_0603_150_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| S1 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | awaiting render |
+| U3 | 1 | [`electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8`](https://oom.lt/electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | B1 | Buzzer | BUZZER-CCV | No supported OOMP component family could be inferred. |
-| D1 | 3A/40V/500mV | SMA-DIODE | Component family was inferred, but package size was not. |
 | D10 | XZM2CRKM2DGFBB45SCCB | PLCC4SMDLED | Component family was inferred, but package size was not. |
 | J15 | AMP FCI 10103594-0001LF | USB-MICROB-PTH | No supported OOMP component family could be inferred. |
 | J16 | JST_2MM_MALE | JST-2-SMD | No supported OOMP component family could be inferred. |
-| S1 | SWITCH-DPDT-SMD-AYZ0202 | SWITCH_DPDT_SMD_AYZ0202 | No supported OOMP component family could be inferred. |
 | S2 | !RESET | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
-| S3 | — | SWITCH_DPDT_SMD_AYZ0202 | No supported OOMP component family could be inferred. |
+| S3 | — | SWITCH_DPDT_SMD_AYZ0202 | missing schematic pins |
 | S4 | MOMENTARY-SWITCH-SPST-SMD-5.2-REDUNDANT | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | ST1 | SEWTAP-NOHOLE_SM_NH | PETAL-SMALL-NOHOLE | No supported OOMP component family could be inferred. |
 | ST2 | SEWTAP-NOHOLE_SM_NH | PETAL-SMALL-NOHOLE | No supported OOMP component family could be inferred. |
 | ST3 | SEWTAP-NOHOLE_SM_NH | PETAL-SMALL-NOHOLE | No supported OOMP component family could be inferred. |
 | U1 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | 3.3V | SOT23-5 | No supported OOMP component family could be inferred. |
-| U3 | ALS-PT19 | ALS-PT19 | No supported OOMP component family could be inferred. |
 | U5 | 32U4 | QFN-44-PAD_1_1-LESS_PASTE | No supported OOMP component family could be inferred. |
 | U$41 | GATOR_HOLE_PAIR | GATOR_HOLES | No supported OOMP component family could be inferred. |
 | U$42 | GATOR_HOLE_PAIR | GATOR_HOLES | No supported OOMP component family could be inferred. |
@@ -86,7 +86,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=30d43c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pad_proto_snap_plus_lily_pad_proto_snap_plus_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [wearable](../../navigation/board_pattern/controller/wearable/README.md) / [example_0002](../board_pattern_controller_wearable/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [example_0002](../board_pattern_controller/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lily Pad Proto Snap Plus modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -104,7 +104,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Light · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=30d43c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [light](../../navigation/functional_block/sensor/light/README.md) / [example_0009](../functional_block_sensor_light/example/example_0009/README.md) | U3 ALS-PT19 (unmatched) · [R24 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B1 · Light · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=30d43c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [light](../../navigation/functional_block/sensor/light/README.md) / [example_0009](../functional_block_sensor_light/example/example_0009/README.md) | [U3 ALS-PT19](https://oom.lt/electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8) · [R24 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
 <a name="circuit-2"></a>
 ### Rgb · D10 · XZM2CRKM2DGFBB45SCCB
@@ -179,7 +179,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B25 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=30d43c&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0507](../functional_block_analog_diode/example/example_0507/README.md) | D1 3A/40V/500mV (unmatched) |
+| [B25 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=30d43c&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0507](../functional_block_analog_diode/example/example_0507/README.md) | [D1 3A/40V/500mV](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) |
 
 <a name="circuit-10"></a>
 ### Rail bias · R17 · 1k
@@ -245,8 +245,8 @@ The connector carries power.
 | Circuit and taxonomy | Components |
 |---|---|
 | [B40 · Switch · S4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=30d43c&block=B40)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0501](../functional_block_input_switch/example/example_0501/README.md) | S4 MOMENTARY-SWITCH-SPST-SMD-5.2-REDUNDANT (unmatched) |
-| [B41 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=30d43c&block=B41)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0636](../functional_block_input_switch/example/example_0636/README.md) | S1 SWITCH-DPDT-SMD-AYZ0202 (unmatched) |
-| [B42 · Switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=30d43c&block=B42)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0502](../functional_block_input_switch/example/example_0502/README.md) | S3 SWITCH-DPDT-SMD-AYZ0202 (unmatched) |
+| [B41 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=30d43c&block=B41)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0636](../functional_block_input_switch/example/example_0636/README.md) | [S1 SWITCH-DPDT-SMD-AYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
+| [B42 · Switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=30d43c&block=B42)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0502](../functional_block_input_switch/example/example_0502/README.md) | [S3 SWITCH-DPDT-SMD-AYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 
 <a name="circuit-18"></a>
 ### VCC_1 rail bypass · C7 · 4.7uF

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "e27a120ce3783313233b2760bc632fb1f630a37490c8a462349eac147bad0095",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "32d0eedcfbe41e208715694d09aba8caa963bf46c691f100a4a0f4af03012efe",
   "pcb_sha256": "36451d826cf60c8b2c97d534ba1f4336c2df5731bd977be6151cc2486aff0257",
   "references": {
     "#GND1": {
@@ -679,7 +679,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -705,7 +705,7 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt",
+      "proposed_oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
       "inferred": {
         "kind": "capacitor",
         "package_size": "3216",
@@ -713,52 +713,14 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Need 16 V, 10% and tantalum evidence beyond case size and capacitance."
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
-          "score": 0.9925,
+          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+          "score": 0.9,
           "reasons": [
-            "same component family",
-            "same package size",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_6_8_micro_farad_16_volt_avx_taja685k016rnej",
-          "score": 0.8743,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt",
-          "score": 0.7685,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt_avx_taja475k016rnej",
-          "score": 0.762,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_20_volt_avx_taja475k020rnej",
-          "score": 0.7606,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
+            "Need 16 V, 10% and tantalum evidence beyond case size and capacitance."
           ]
         }
       ]
@@ -920,15 +882,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4599,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4822,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_switching_sod_323_onsemi_1n4148ws",
-          "score": 0.4528,
+          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+          "score": 0.4599,
           "reasons": [
             "same component family"
           ]
@@ -969,6 +931,20 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.1254,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.1219,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
           "score": 0.1216,
           "reasons": [
@@ -976,29 +952,15 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.1208,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so",
           "score": 0.117,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.114,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.1064,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_tvs_array_sot_23_6_protek_srv054pt7",
-          "score": 0.102,
           "reasons": [
             "same component family"
           ]
@@ -1022,6 +984,20 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.1254,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.1219,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
           "score": 0.1216,
           "reasons": [
@@ -1029,29 +1005,15 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.1208,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so",
           "score": 0.117,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.114,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.1064,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_tvs_array_sot_23_6_protek_srv054pt7",
-          "score": 0.102,
           "reasons": [
             "same component family"
           ]
@@ -1075,6 +1037,20 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.1254,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.1219,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
           "score": 0.1216,
           "reasons": [
@@ -1082,29 +1058,15 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.1208,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so",
           "score": 0.117,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.114,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.1064,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_tvs_array_sot_23_6_protek_srv054pt7",
-          "score": 0.102,
           "reasons": [
             "same component family"
           ]
@@ -1128,6 +1090,20 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.1254,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.1219,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
           "score": 0.1216,
           "reasons": [
@@ -1135,29 +1111,15 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.1208,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so",
           "score": 0.117,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.114,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.1064,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_tvs_array_sot_23_6_protek_srv054pt7",
-          "score": 0.102,
           "reasons": [
             "same component family"
           ]
@@ -1181,6 +1143,20 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.1254,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.1219,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
           "score": 0.1216,
           "reasons": [
@@ -1188,29 +1164,15 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.1208,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so",
           "score": 0.117,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.114,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.1064,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_tvs_array_sot_23_6_protek_srv054pt7",
-          "score": 0.102,
           "reasons": [
             "same component family"
           ]
@@ -1234,6 +1196,20 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.1254,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.1219,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
           "score": 0.1216,
           "reasons": [
@@ -1241,29 +1217,15 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.1208,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so",
           "score": 0.117,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.114,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.1064,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_tvs_array_sot_23_6_protek_srv054pt7",
-          "score": 0.102,
           "reasons": [
             "same component family"
           ]
@@ -1570,8 +1532,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.3152,
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.3252,
           "reasons": [
             "same component family"
           ]
@@ -2191,7 +2153,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -2200,34 +2162,43 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_ic_microcontroller_avr_8_bit_soic_14_microchip_attiny84a_ssu",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "ATTINY84",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Check microcontroller revision"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_ic_microcontroller_avr_8_bit_soic_14_microchip_attiny84a_ssu",
+          "score": 0.9,
+          "reasons": [
+            "Check microcontroller revision"
+          ]
+        }
+      ]
     },
     "U5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_u_dfn_8_diodes_incorporated_ap7361c_33fge_7",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_u_dfn_8_diodes_incorporated_ap7361c_33fge_7",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "AP7361C-33FGE",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$1": {
       "status": "not_applicable",
@@ -2888,7 +2859,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     }

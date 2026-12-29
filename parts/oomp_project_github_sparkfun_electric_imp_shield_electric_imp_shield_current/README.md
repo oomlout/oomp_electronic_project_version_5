@@ -33,13 +33,14 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **22 of 30 eligible references (73.3%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 39 footprints. The last render placed 22 component models. Check model coverage for U1, C5, U3, C3, U2, U4, SJ2, SJ1.
+OOMP matched **24 of 28 eligible references (85.7%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 39 footprints. The last render placed 22 component models. Check model coverage for U1, C5, U3, C3, U2, U4, SJ2, SJ1.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
 | C1 | 1 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C3, C5 | 2 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | C4 | 1 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP1, JP2 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP3, JP4 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -58,10 +59,6 @@ OOMP matched **22 of 30 eligible references (73.3%)**. Those matches cover 14 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C3 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
-| C5 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
-| SJ1 | SOLDERJUMPER_2WAYS | SJ_3 | No supported OOMP component family could be inferred. |
-| SJ2 | SOLDERJUMPER_2WAYS | SJ_3 | No supported OOMP component family could be inferred. |
 | U1 | ELECTRIC_IMP | SD_1_1 | No supported OOMP component family could be inferred. |
 | U2 | ARDUINO_SHIELD | DUEMILANOVE_SHIELD_NOHOLES_NOLABELS | No supported OOMP component family could be inferred. |
 | U3 | MIC5219-3.3 | SOT23-5 | No supported OOMP component family could be inferred. |
@@ -81,7 +78,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ba2ca5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_electric_imp_shield_electric_imp_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio_shield](../../navigation/board_pattern/radio_shield/README.md) / [uart](../../navigation/board_pattern/radio_shield/uart/README.md) / [example_0004](../board_pattern_radio_shield_uart/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [example_0014](../board_pattern_radio/example/example_0014/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="electric imp shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -126,7 +123,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Linear regulator · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ba2ca5&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5219](../../navigation/functional_block/power_supply/linear_regulator/mic5219/README.md) / [example_0009](../functional_block_power_supply_linear_regulator_mic5219/example/example_0009/README.md)<br>↳ Input bypass · C3 10uF · 5V to GND<br>↳ Output bypass · C5 10uF · 3.3V to GND | U3 MIC5219-3.3 (unmatched) · C3 10uF (unmatched) · C5 10uF (unmatched) |
+| [B6 · Linear regulator · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ba2ca5&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5219](../../navigation/functional_block/power_supply/linear_regulator/mic5219/README.md) / [example_0009](../functional_block_power_supply_linear_regulator_mic5219/example/example_0009/README.md)<br>↳ Input bypass · C3 10uF · 5V to GND<br>↳ Output bypass · C5 10uF · 3.3V to GND | U3 MIC5219-3.3 (unmatched) · [C3 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) · [C5 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 
 <a name="circuit-5"></a>
 ### Rail bias · R1 · 100k

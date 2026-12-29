@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 23 eligible references (69.6%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 29 footprints. Assembly placement coverage is unavailable.
+OOMP matched **17 of 23 eligible references (73.9%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 29 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -31,6 +31,7 @@ OOMP matched **16 of 23 eligible references (69.6%)**. Those matches cover 8 dis
 | R1 | 1 | [`electronic_resistor_0603_240_ohm`](https://oom.lt/electronic_resistor_0603_240_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2 | 1 | [`electronic_resistor_0603_390_ohm`](https://oom.lt/electronic_resistor_0603_390_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R4 | 2 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| S1 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | awaiting render |
 
 ### Unmatched parts
 
@@ -40,8 +41,7 @@ OOMP matched **16 of 23 eligible references (69.6%)**. Those matches cover 8 dis
 | D1 | 1N4001 | SMA-DIODE-TYLERALT1 | Component family was inferred, but package size was not. |
 | F1 | PTCSMD-W | PTC-1206-WIDE | No supported OOMP component family could be inferred. |
 | J1 | POWER_JACKSMD | POWER_JACK_SMD | No supported OOMP component family could be inferred. |
-| S1 | On/Off | AYZ0202 | No supported OOMP component family could be inferred. |
-| S2 | Voltage | AYZ0202 | No supported OOMP component family could be inferred. |
+| S2 | Voltage | AYZ0202 | check pole mapping |
 | U1 | V_REG_317SMD | SOT223 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -58,7 +58,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15c374) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_breadboard_power_supply_stick_5_v_3_3_v_spark_fun_breadboard_power_supply_5v_3_v_smd_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [linear](../../navigation/board_pattern/power_converter/linear/README.md) / [example_0002](../board_pattern_power_converter_linear/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [linear](../../navigation/board_pattern/power/converter/linear/README.md) / [example_0002](../board_pattern_power_converter_linear/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Breadboard Power Supply 5v 3 V SMD modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -82,7 +82,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Feedback · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15c374&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [switched](../../navigation/functional_block/power_supply/feedback/divider/switched/README.md) / [example_0001](../functional_block_power_supply_feedback_divider_switched/example/example_0001/README.md) | [R1 240](https://oom.lt/electronic_resistor_0603_240_ohm) · [R2 390](https://oom.lt/electronic_resistor_0603_390_ohm) · [R3 330](https://oom.lt/electronic_resistor_0603_330_ohm) · S2 Voltage (unmatched) |
+| [B2 · Feedback · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15c374&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [switched](../../navigation/functional_block/power_supply/feedback/divider/switched/README.md) / [example_0001](../functional_block_power_supply_feedback_divider_switched/example/example_0001/README.md) | [R1 240](https://oom.lt/electronic_resistor_0603_240_ohm) · [R2 390](https://oom.lt/electronic_resistor_0603_390_ohm) · [R3 330](https://oom.lt/electronic_resistor_0603_330_ohm) · [S2 Voltage](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 
 <a name="circuit-3"></a>
 ### Indicator · LED2 · Power
@@ -138,7 +138,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B14 · Input switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15c374&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0023](../functional_block_power_supply_input_switch/example/example_0023/README.md) | S1 On/Off (unmatched) |
+| [B14 · Input switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=15c374&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0023](../functional_block_power_supply_input_switch/example/example_0023/README.md) | [S1 On/Off](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 
 <a name="circuit-9"></a>
 ### Overcurrent · F1 · PTCSMD-W

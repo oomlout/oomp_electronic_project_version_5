@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "697f7e72f0fd55f4616ebfa9d5c0c0e9766c8474729b7a3a01b11bbee8dda632",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "4009e11f805724fe8bf75d9dd9af6ca2fb6a057d3f199a9f73dfa73bbbda6808",
   "pcb_sha256": "5684880099073a0efa36044a7e33a44c213cbdf4bb23e1b04e029f0fc460afdf",
   "references": {
     "#GND1": {
@@ -622,6 +622,20 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
+          "score": 0.1919,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f",
+          "score": 0.1569,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_rectifier_sma_mdd_microdiode_semiconductor_m7",
           "score": 0.156,
           "reasons": [
@@ -631,20 +645,6 @@
         {
           "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
           "score": 0.1555,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss16",
-          "score": 0.1555,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
-          "score": 0.1462,
           "reasons": [
             "same component family"
           ]
@@ -857,7 +857,7 @@
       "candidates": []
     },
     "JP9": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -869,7 +869,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -938,6 +938,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_inductor_0402_68_nano_henry",
+          "score": 0.1154,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_inductor_0603_33_nano_henry",
           "score": 0.1154,
           "reasons": [
@@ -947,13 +954,6 @@
         {
           "oomp_id": "electronic_inductor_0805_1_micro_henry",
           "score": 0.1154,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0603_10_micro_henry",
-          "score": 0.1146,
           "reasons": [
             "same component family"
           ]
@@ -1284,55 +1284,58 @@
       "candidates": []
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "74HC4050",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U4": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_interface_bidirectional_i2c_level_translator_vssop_8_texas_instruments_pca9306dcur",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_interface_bidirectional_i2c_level_translator_vssop_8_texas_instruments_pca9306dcur",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "PCA9306",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_buck_converter_adjustable_wson_8_2x2_mm_texas_instruments_tps62065dsgt",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_buck_converter_adjustable_wson_8_2x2_mm_texas_instruments_tps62065dsgt",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "TPS62065",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     }
   }
 }

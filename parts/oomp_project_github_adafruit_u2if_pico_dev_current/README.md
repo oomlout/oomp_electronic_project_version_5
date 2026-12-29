@@ -105,7 +105,7 @@ The last fabrication report lists **117 DRC violations** (7 errors and 110 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e556e4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_u2if_pico_dev_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md) / [example_0032](../board_pattern_unclassified_pcb_only/example/example_0032/README.md)
+Pattern awaiting review · [board_pattern](../../navigation/board_pattern/README.md) / [example_0038](../board_pattern/example/example_0038/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="pico dev modules">](oomp_normalized/presentation/module_square.svg)
 

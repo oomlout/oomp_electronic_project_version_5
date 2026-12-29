@@ -33,13 +33,14 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **9 of 11 eligible references (81.8%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 19 footprints. The last render placed 5 component models. Check model coverage for SJ1, IC1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **10 of 10 eligible references (100.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 17 other references. The PCB contains 19 footprints. The last render placed 5 component models. Check model coverage for SJ1, IC1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
 | C1, C2 | 2 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC1 | 1 | [`electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2`](https://oom.lt/electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | JP3, JP4, JP7, JP8 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | JP9 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_5_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1 | 1 | [`electronic_resistor_0603_75000_ohm`](https://oom.lt/electronic_resistor_0603_75000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -47,10 +48,7 @@ OOMP matched **9 of 11 eligible references (81.8%)**. Those matches cover 5 dist
 
 ### Unmatched parts
 
-| Reference | Source value | Footprint | Why the match failed |
-| --- | --- | --- | --- |
-| IC1 | MPR121 | QFN-20-0.4MM-V2 | No supported OOMP component family could be inferred. |
-| SJ1 | SOLDERJUMPER_2WAYPASTE1&2 | SJ_3_PASTE1&2 | No supported OOMP component family could be inferred. |
+Every eligible reference has an accepted OOMP match.
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -66,7 +64,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94dbeb) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mpr121_capacitive_touch_keypad_mpr121_cap_touch_keypad_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [i2c](../../navigation/board_pattern/input/i2c/README.md) / [example_0001](../board_pattern_input_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [keypad](../../navigation/board_pattern/input/keypad/README.md) / [example_0006](../board_pattern_input_keypad/example/example_0006/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="MPR121 Cap Touch Keypad modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -118,7 +116,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Touch · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94dbeb&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [example_0011](../functional_block_input_touch/example/example_0011/README.md) | IC1 MPR121 (unmatched) |
+| [B6 · Touch · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=94dbeb&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [touch](../../navigation/functional_block/input/touch/README.md) / [example_0011](../functional_block_input_touch/example/example_0011/README.md) | [IC1 MPR121](https://oom.lt/electronic_ic_capacitive_touch_controller_12_channel_qfn_20_3x3_mm_nxp_mpr121qr2) |
 
 <a name="circuit-7"></a>
 ### VCC rail bypass · C2 · 0.1uF

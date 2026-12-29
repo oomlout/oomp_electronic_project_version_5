@@ -37,13 +37,14 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **17 of 27 eligible references (63.0%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 33 other references. The PCB contains 34 footprints. The last render placed 13 component models. Check model coverage for D2, RX0, C6, IC1, S1, D1, C5, JP3, X1, C2, IC2, L1, TX0, USB0.
+OOMP matched **20 of 27 eligible references (74.1%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 33 other references. The PCB contains 34 footprints. The last render placed 13 component models. Check model coverage for D2, RX0, C6, IC1, S1, D1, C5, JP3, X1, C2, IC2, L1, TX0, USB0.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
 | C1, C3, C4 | 3 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C5, C6 | 2 | [`electronic_capacitor_0805_15_pico_farad`](https://oom.lt/electronic_capacitor_0805_15_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | D1 | 1 | [`electronic_led_0805`](https://oom.lt/electronic_led_0805) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | D2, RX0, TX0 | 3 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | JA1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -51,19 +52,17 @@ OOMP matched **17 of 27 eligible references (63.0%)**. Those matches cover 8 dis
 | JP4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2, R3, R4, R5, R6 | 5 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| S1 | 1 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, minimum met geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | C2 | 100/6VuF | B_3528-21R | Component family was inferred, but package size was not. |
-| C5 | 15pF | C0805K | The exact normalized component is not present in the OOMP parts directory. |
-| C6 | 15pF | C0805K | The exact normalized component is not present in the OOMP parts directory. |
 | IC1 | ATMEGA168P | DIL28_3 | No supported OOMP component family could be inferred. |
 | IC2 | FT232R | TSSOP28 | No supported OOMP component family could be inferred. |
 | JP3 | PINHD-2X3 | 2X03 | No supported OOMP component family could be inferred. |
 | L1 | PTC1206 | 1206 | No supported OOMP component family could be inferred. |
-| S1 | EVQQ2 | EVQ-Q2 | No supported OOMP component family could be inferred. |
 | USB0 | USBMINIB | USB-MINIB | No supported OOMP component family could be inferred. |
 | X1 | XTALNX5032 | NX5032 | No supported OOMP component family could be inferred. |
 
@@ -85,7 +84,7 @@ The last fabrication report lists **313 DRC violations** (37 errors and 276 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0a443d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_usb_boarduino_pcb_usb_boarduino_20_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [avr](../../navigation/board_pattern/mcu_breakout/avr/README.md) / [example_0001](../board_pattern_mcu_breakout_avr/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0003](../board_pattern_mcu_avr/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="USB Boarduino 2.0 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -101,14 +100,14 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Reset · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0a443d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0005](../functional_block_programming_reset/example/example_0005/README.md) | S1 EVQQ2 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
+| [B1 · Reset · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0a443d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0005](../functional_block_programming_reset/example/example_0005/README.md) | [S1 EVQQ2](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) · [R1 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) |
 
 <a name="circuit-2"></a>
 ### Crystal · X1 · XTALNX5032
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Crystal · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0a443d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0005](../functional_block_clock_crystal/example/example_0005/README.md) | X1 XTALNX5032 (unmatched) · C5 15pF (unmatched) · C6 15pF (unmatched) |
+| [B2 · Crystal · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0a443d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal](../../navigation/functional_block/clock/crystal/README.md) / [example_0005](../functional_block_clock_crystal/example/example_0005/README.md) | X1 XTALNX5032 (unmatched) · [C5 15pF](https://oom.lt/electronic_capacitor_0805_15_pico_farad) · [C6 15pF](https://oom.lt/electronic_capacitor_0805_15_pico_farad) |
 
 <a name="circuit-3"></a>
 ### Activity · 3 × Green

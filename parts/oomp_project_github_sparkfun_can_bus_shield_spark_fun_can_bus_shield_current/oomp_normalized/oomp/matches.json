@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "5cb3734bbbc7a95f855f00ad3a2b2f9608b312852e4dc8fd9b621134696a2754",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "b3a89604ca5e01eddd39f1aa75c3b7b74d7009f01da542652269e8e2880e0103",
   "pcb_sha256": "ada7e36e37d8bb69bc9f5d896fc2b204560067b179c4e4304dabea40c1fb434b",
   "references": {
     "#GND2": {
@@ -378,11 +378,11 @@
       "candidates": []
     },
     "D1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -390,45 +390,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_rectifier_sma_m4",
-          "score": 0.1969,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
-          "score": 0.1483,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss110",
-          "score": 0.1478,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss210",
-          "score": 0.1478,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
-          "score": 0.1383,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "D2": {
       "status": "matched",
@@ -519,14 +484,14 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
           "score": 0.1125,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
+          "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.1125,
           "reasons": [
             "same component family"
@@ -974,7 +939,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Single exposed probe pad."
       ],
       "candidates": []
     },
@@ -991,7 +956,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Single exposed probe pad."
       ],
       "candidates": []
     },

@@ -37,7 +37,7 @@ OOMP matched **32 of 44 eligible references (72.7%)**. Those matches cover 9 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| AES1 | ATAES132 | SOIC8 | No supported OOMP component family could be inferred. |
+| AES1 | ATAES132 | SOIC8 | Check device revision |
 | BAT1 | 3V | BATTCON_12MM | No supported OOMP component family could be inferred. |
 | ECC1 | ATECC108 | SOIC8 | No supported OOMP component family could be inferred. |
 | J1 | AVR_SPI_PRG_6PTH | 2X3 | No supported OOMP component family could be inferred. |
@@ -64,7 +64,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5ced6c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_crypto_cape_cryptocape_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [security](../../navigation/board_pattern/shield/security/README.md) / [example_0001](../board_pattern_shield_security/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [security](../../navigation/board_pattern/security/README.md) / [example_0001](../board_pattern_security/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="cryptocape modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -221,7 +221,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B39 · Authentication · AES1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5ced6c&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [security](../../navigation/functional_block/security/README.md) / [authentication](../../navigation/functional_block/security/authentication/README.md) / [example_0005](../functional_block_security_authentication/example/example_0005/README.md) | AES1 ATAES132 (unmatched) |
+| [B39 · Authentication · AES1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5ced6c&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [security](../../navigation/functional_block/security/README.md) / [authentication](../../navigation/functional_block/security/authentication/README.md) / [example_0005](../functional_block_security_authentication/example/example_0005/README.md) | [AES1 ATAES132](https://oom.lt/electronic_ic_memory_secure_serial_eeprom_soic_8_microchip_technology_ataes132a_sheq_b) (candidate) |
 | [B40 · Authentication · ECC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5ced6c&block=B40)<br>[functional_block](../../navigation/functional_block/README.md) / [security](../../navigation/functional_block/security/README.md) / [authentication](../../navigation/functional_block/security/authentication/README.md) / [example_0006](../functional_block_security_authentication/example/example_0006/README.md) | ECC1 ATECC108 (unmatched) |
 | [B41 · Authentication · SHA1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5ced6c&block=B41)<br>[functional_block](../../navigation/functional_block/README.md) / [security](../../navigation/functional_block/security/README.md) / [authentication](../../navigation/functional_block/security/authentication/README.md) / [example_0007](../functional_block_security_authentication/example/example_0007/README.md) | SHA1 ATSHA204 (unmatched) |
 

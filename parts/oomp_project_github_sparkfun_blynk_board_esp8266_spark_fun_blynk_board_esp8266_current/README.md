@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **46 of 64 eligible references (71.9%)**. Those matches cover 22 distinct catalogue entries. The matcher excluded 106 other references. The PCB contains 104 footprints. The last render placed 41 component models. Check model coverage for JP29, Q2, U2, F1, JP15, Y1, Q3, U1, U4, JP14, D2, U5, U3, U6, Q1, S1, D4, JP1, IC1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **48 of 64 eligible references (75.0%)**. Those matches cover 24 distinct catalogue entries. The matcher excluded 106 other references. The PCB contains 104 footprints. The last render placed 41 component models. Check model coverage for JP29, Q2, U2, F1, JP15, Y1, Q3, U1, U4, JP14, D2, U5, U3, U6, Q1, S1, D4, JP1, IC1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -51,6 +51,8 @@ OOMP matched **46 of 64 eligible references (71.9%)**. Those matches cover 22 di
 | D2 | 1 | [`electronic_diode_schottky_sod_323_infineon_bat20j`](https://oom.lt/electronic_diode_schottky_sod_323_infineon_bat20j) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | D3 | 1 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D5 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC1 | 1 | [`electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt`](https://oom.lt/electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| Q1 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | R1 | 1 | [`electronic_resistor_0603_12000_ohm`](https://oom.lt/electronic_resistor_0603_12000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2, R12 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0603_22000_ohm`](https://oom.lt/electronic_resistor_0603_22000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -68,12 +70,10 @@ OOMP matched **46 of 64 eligible references (71.9%)**. Those matches cover 22 di
 | --- | --- | --- | --- |
 | D4 | WS2812 | WS2812B | Component family was inferred, but package size was not. |
 | F1 | 500mA | PTC-1206 | No supported OOMP component family could be inferred. |
-| IC1 | LMV358 | SO08 | No supported OOMP component family could be inferred. |
 | JP1 | JST_2 | JST-2-PTH | No supported OOMP component family could be inferred. |
 | JP14 | JST-3 | JST-3-PTH-VERT | No supported OOMP component family could be inferred. |
 | JP15 | USB | USB-B-MICRO-SMD_V03 | Component family was inferred, but package size was not. |
 | JP29 | JST-4 | JST-4-PTH-VERT | No supported OOMP component family could be inferred. |
-| Q1 | 2.5A/30V | SOT23-3 | Component family was inferred, but package size was not. |
 | Q2 | MMBT2222A | SOT23-3@1 | Component family was inferred, but package size was not. |
 | Q3 | MMBT2222A | SOT23-3@1 | Component family was inferred, but package size was not. |
 | S1 | GP0 | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
@@ -99,7 +99,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73e883) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_blynk_board_esp8266_spark_fun_blynk_board_esp8266_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [wireless](../../navigation/board_pattern/mcu_breakout/wireless/README.md) / [example_0003](../board_pattern_mcu_breakout_wireless/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [esp8266](../../navigation/board_pattern/mcu/esp8266/README.md) / [example_0001](../board_pattern_mcu_esp8266/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Blynk Board ESP8266 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -180,7 +180,7 @@ The sensor measures environmental conditions and makes the readings available to
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Amplifier · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73e883&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [example_0023](../functional_block_analog_amplifier/example/example_0023/README.md) | IC1 LMV358 (unmatched) |
+| [B10 · Amplifier · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73e883&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [example_0023](../functional_block_analog_amplifier/example/example_0023/README.md) | [IC1 LMV358](https://oom.lt/electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt) |
 
 <a name="circuit-10"></a>
 ### Capacitor · 3 × 4.7uF · 2 × 47pF + 2 more
@@ -231,7 +231,7 @@ The sensor measures environmental conditions and makes the readings available to
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B31 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73e883&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0165](../functional_block_analog_transistor/example/example_0165/README.md) | Q1 2.5A/30V (unmatched) |
+| [B31 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73e883&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0165](../functional_block_analog_transistor/example/example_0165/README.md) | [Q1 2.5A/30V](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) |
 | [B32 · Transistor · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73e883&block=B32)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0236](../functional_block_analog_transistor/example/example_0236/README.md) | Q2 MMBT2222A (unmatched) |
 | [B33 · Transistor · Q3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73e883&block=B33)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0237](../functional_block_analog_transistor/example/example_0237/README.md) | Q3 MMBT2222A (unmatched) |
 

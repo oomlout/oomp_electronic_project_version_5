@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **59 of 98 eligible references (60.2%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 39 other references. The PCB contains 106 footprints. The last render placed 53 component models. Check model coverage for S1, U6, J9, J3, U18, J7, U11, U10, JP5, J5, R2, U1, S2, U13, C3, U9, J1, SJ1, J10, U19, Y1, J8, J11, U17, C2, U8, J6, U20, J2, U3, U4-DNP0, U7, U16, U12, U5, U15, J4, U2, U14. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **61 of 97 eligible references (62.9%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 40 other references. The PCB contains 106 footprints. The last render placed 53 component models. Check model coverage for S1, U6, J9, J3, U18, J7, U11, U10, JP5, J5, R2, U1, S2, U13, C3, U9, J1, SJ1, J10, U19, Y1, J8, J11, U17, C2, U8, J6, U20, J2, U3, U4-DNP0, U7, U16, U12, U5, U15, J4, U2, U14. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -46,11 +46,13 @@ OOMP matched **59 of 98 eligible references (60.2%)**. Those matches cover 13 di
 | JP3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | LED1, LED2 | 2 | [`electronic_led_0603`](https://oom.lt/electronic_led_0603) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1 | 1 | [`electronic_resistor_0603_390_ohm`](https://oom.lt/electronic_resistor_0603_390_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R2 | 1 | [`electronic_resistor_0603_240_ohm`](https://oom.lt/electronic_resistor_0603_240_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R3, R5, R7, R9 | 4 | [`electronic_resistor_0402_1000_ohm`](https://oom.lt/electronic_resistor_0402_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4, R6 | 2 | [`electronic_resistor_0402_2000_ohm`](https://oom.lt/electronic_resistor_0402_2000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R8 | 1 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R10, R11, R12, R13, R22, R23, R24, R25 | 8 | [`electronic_resistor_0402_390_ohm`](https://oom.lt/electronic_resistor_0402_390_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R14, R15, R16, R17, R18, R19, R20, R21, R26, R27, R28, R29, R30, R31, R32, R33 | 16 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| S1 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | unmatched |
 | U$5, U$6, U$7, U$8 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -69,12 +71,9 @@ OOMP matched **59 of 98 eligible references (60.2%)**. Those matches cover 13 di
 | J10 | — | JST-2-SMD | No supported OOMP component family could be inferred. |
 | J11 | — | JST-2-SMD | No supported OOMP component family could be inferred. |
 | JP5 | PROG | 2X3 | No supported OOMP component family could be inferred. |
-| R2 | 240 | 0603-RES | The exact normalized component is not present in the OOMP parts directory. |
 | RA0 | A | AXIAL-0.4 | Component family was inferred, but package size was not. |
 | RB0 | B | AXIAL-0.4 | Component family was inferred, but package size was not. |
-| S1 | POWER | AYZ0202 | No supported OOMP component family could be inferred. |
 | S2 | RESET | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
-| SJ1 | SOLDERJUMPERROUND | SJ_ROUND | No supported OOMP component family could be inferred. |
 | U1 | LM317 | V-REG_DPACK | No supported OOMP component family could be inferred. |
 | U2 | MIC5219-3.3 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U3 | ATMEGA328P | TQFP32-08 | No supported OOMP component family could be inferred. |
@@ -111,7 +110,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5cf2a6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_el_sequencer_el_sequencer_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0002](../board_pattern_lighting/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0002](../board_pattern_lighting/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="EL Sequencer modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -130,7 +129,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5cf2a6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [lm317](../../navigation/functional_block/power_supply/linear_regulator/lm317/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_lm317/example/example_0001/README.md) | U1 LM317 (unmatched) · [R1 390](https://oom.lt/electronic_resistor_0603_390_ohm) · R2 240 (unmatched) · RA0 A (unmatched) · RB0 B (unmatched) · SJ1 SOLDERJUMPERROUND (unmatched) |
+| [B1 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5cf2a6&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [lm317](../../navigation/functional_block/power_supply/linear_regulator/lm317/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_lm317/example/example_0001/README.md) | U1 LM317 (unmatched) · [R1 390](https://oom.lt/electronic_resistor_0603_390_ohm) · [R2 240](https://oom.lt/electronic_resistor_0603_240_ohm) · RA0 A (unmatched) · RB0 B (unmatched) · SJ1 SOLDERJUMPERROUND (unmatched) |
 
 <a name="circuit-2"></a>
 ### Triac · 8 × Z0103MN
@@ -295,7 +294,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B50 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5cf2a6&block=B50)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0530](../functional_block_input_switch/example/example_0530/README.md) | S1 POWER (unmatched) |
+| [B50 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5cf2a6&block=B50)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0530](../functional_block_input_switch/example/example_0530/README.md) | [S1 POWER](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 
 <a name="circuit-20"></a>
 ### VCC rail bypass · C7 · 0.1uF

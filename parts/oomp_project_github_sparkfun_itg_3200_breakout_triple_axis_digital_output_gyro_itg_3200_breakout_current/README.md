@@ -49,7 +49,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b69e0c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_itg_3200_breakout_triple_axis_digital_output_gyro_itg_3200_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0243](../board_pattern_sensor_breakout_i2c/example/example_0243/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [motion](../../navigation/board_pattern/sensor/motion/README.md) / [angular_velocity](../../navigation/board_pattern/sensor/motion/angular_velocity/README.md) / [example_0003](../board_pattern_sensor_motion_angular_velocity/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Triple axis digital output gyro ITG 3200 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

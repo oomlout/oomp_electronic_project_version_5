@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "a6257dba7ae645acb15161bfa0cf08056d9c3cd5bc7cca778cd81e3e0fd44faa",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "892287c8e67e7993a685b3f88bb9d0ae7b2bc25de0b6f5c149076e95c10ecaf1",
   "pcb_sha256": "d240218b1e19e00097941cd5a2c087be7b6823cda346a3f28b6ae7af52b13afe",
   "references": {
     "#GND1": {
@@ -904,13 +904,6 @@
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_3_pin",
-          "score": 0.2009,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
           "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
           "score": 0.1919,
           "reasons": [
@@ -932,8 +925,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_ph_2_mm_pitch_through_hole_2_pin",
-          "score": 0.1734,
+          "oomp_id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_3_pin",
+          "score": 0.1754,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_6_pin",
+          "score": 0.1729,
           "reasons": [
             "same component family"
           ]
@@ -992,57 +992,21 @@
       "candidates": []
     },
     "R1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_9_mm_round_plated",
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "DNP",
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Component is marked do-not-fit / do-not-populate and has no purchased OOMP part requirement."
       ],
-      "candidates": [
-        {
-          "oomp_id": "mechanical_mounting_hole_0_7_mm_round_plated",
-          "score": 0.4447,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-          "score": 0.4447,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_1_mm_round_plated",
-          "score": 0.4421,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_0_65_mm_round_plated",
-          "score": 0.4408,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_0_7_mm_round_unplated",
-          "score": 0.4371,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R2": {
       "status": "matched",
@@ -1193,7 +1157,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1210,7 +1174,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1227,7 +1191,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1244,7 +1208,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1266,21 +1230,22 @@
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_interface_bidirectional_level_translator_4_bit_tssop_14_texas_instruments_txb0104pwr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_interface_bidirectional_level_translator_4_bit_tssop_14_texas_instruments_txb0104pwr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "TXB0104",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U3": {
       "status": "unmatched",

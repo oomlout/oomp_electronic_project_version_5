@@ -70,7 +70,7 @@ The last fabrication report lists **38 DRC violations** (6 errors and 32 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=daddf8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_5050_led_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mixed](../../navigation/board_pattern/mixed/README.md) / [example_0003](../board_pattern_mixed/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0030](../board_pattern_lighting/example/example_0030/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="5050 LED modules">](oomp_normalized/presentation/module_square.svg)
 

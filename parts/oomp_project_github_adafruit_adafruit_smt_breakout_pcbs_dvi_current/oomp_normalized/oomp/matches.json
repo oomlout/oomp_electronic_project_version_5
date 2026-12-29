@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "e43ec0d28328b46b2b223198993038345a8c598b04c91afdc7b4b99c8ffb74ca",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "18c2d3283ad121c12c284c0880a53ce6bc15caa3e3800ea1a4e545f5c917c1e9",
   "pcb_sha256": "7c45521347ecfc3b5b1d2f4d08a6ead02c9946077c659376afd16d3212c154e5",
   "references": {
     "#FRAME1": {
@@ -344,10 +344,10 @@
       "candidates": []
     },
     "R2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin",
       "inferred": {
         "kind": "resistor_array",
@@ -356,56 +356,15 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Four isolated resistor pairs, eight SMD pad positions, package and resistance agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_270_ohm_8_pin",
-          "score": 0.452,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_0_ohm_8_pin",
-          "score": 0.4519,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_30_ohm_8_pin",
-          "score": 0.4487,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_330_ohm_8_pin",
-          "score": 0.4456,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_510_ohm_8_pin",
-          "score": 0.4456,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin",
       "inferred": {
         "kind": "resistor_array",
@@ -414,67 +373,27 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Four isolated resistor pairs, eight SMD pad positions, package and resistance agree."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_270_ohm_8_pin",
-          "score": 0.452,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_0_ohm_8_pin",
-          "score": 0.4519,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_30_ohm_8_pin",
-          "score": 0.4487,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_330_ohm_8_pin",
-          "score": 0.4456,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_array_4_x_0603_convex_510_ohm_8_pin",
-          "score": 0.4456,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_memory_serial_eeprom_2_kilobit_sot_23_5_microchip_24lc02bt_i_ot",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_memory_serial_eeprom_2_kilobit_sot_23_5_microchip_24lc02bt_i_ot",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "24LC02BT-I/OT",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U$6": {
       "status": "not_applicable",

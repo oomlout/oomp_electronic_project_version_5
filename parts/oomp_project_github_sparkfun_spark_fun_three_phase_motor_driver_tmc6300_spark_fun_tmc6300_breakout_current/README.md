@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **17 of 19 eligible references (89.5%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 56 other references. The PCB contains 56 footprints. The last render placed 17 component models. Check model coverage for R15, U1.
+OOMP matched **18 of 19 eligible references (94.7%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 56 other references. The PCB contains 56 footprints. The last render placed 17 component models. Check model coverage for R15, U1.
 
 ### Matched parts
 
@@ -49,12 +49,12 @@ OOMP matched **17 of 19 eligible references (89.5%)**. Those matches cover 10 di
 | R3 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R6, R7, R8, R9, R10 | 6 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R14 | 1 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R15 | 1 | [`electronic_resistor_1206_0_12_ohm`](https://oom.lt/electronic_resistor_1206_0_12_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| R15 | 0.12 | 1206 | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | TMC6300 | QFN-20 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -71,7 +71,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_three_phase_motor_driver_tmc6300_spark_fun_tmc6300_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [motor](../../navigation/board_pattern/driver/motor/README.md) / [example_0004](../board_pattern_driver_motor/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [motor](../../navigation/board_pattern/drive/motor/README.md) / [example_0015](../board_pattern_drive_motor/example/example_0015/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun TMC6300 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -110,7 +110,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Current sense · R15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0016](../functional_block_analog_current_sense/example/example_0016/README.md) | R15 0.12 (unmatched) |
+| [B5 · Current sense · R15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a13824&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0016](../functional_block_analog_current_sense/example/example_0016/README.md) | [R15 0.12](https://oom.lt/electronic_resistor_1206_0_12_ohm) |
 
 <a name="circuit-5"></a>
 ### Rail bias · 6 × 100k

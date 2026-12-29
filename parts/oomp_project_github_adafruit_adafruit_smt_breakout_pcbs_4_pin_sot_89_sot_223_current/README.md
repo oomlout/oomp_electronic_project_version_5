@@ -67,7 +67,7 @@ The last fabrication report lists **22 DRC violations** (11 errors and 11 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d78236) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_4_pin_sot_89_sot_223_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0050](../board_pattern_passive_adapter/example/example_0050/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [example_0065](../board_pattern_adapter/example/example_0065/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="4 pin SOT 89+SOT 223 modules">](oomp_normalized/presentation/module_square.svg)
 

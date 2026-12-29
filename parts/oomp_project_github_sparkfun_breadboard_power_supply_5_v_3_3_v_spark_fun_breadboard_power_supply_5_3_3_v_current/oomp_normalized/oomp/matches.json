@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "f58f178177bd02e985ee33aad84fcbf1a0496196d5dba8b489a29090cb7232d1",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "77f4a2e1d40ec7d84b0a38ba2ec5a98d836776f925e0bfa804923eea7f319cbd",
   "pcb_sha256": "02ff6feaec2790c0c55aa3a49232fec693b787a66318b6b89ecece37448f8a45",
   "references": {
     "#FRAME1": {
@@ -265,6 +265,14 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+          "score": 0.7035,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
           "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_16_volt",
           "score": 0.7035,
           "reasons": [
@@ -290,14 +298,6 @@
         },
         {
           "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
-          "score": 0.7034,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej",
           "score": 0.7034,
           "reasons": [
             "same component family",
@@ -409,8 +409,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
-          "score": 0.1049,
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.1078,
           "reasons": [
             "same component family"
           ]
@@ -418,19 +418,19 @@
       ]
     },
     "F1": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": null,
         "package_size": null,
         "value": "500mA",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "No supported OOMP component family could be inferred."
       ],
       "candidates": []
     },
@@ -594,9 +594,9 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_9_mm_round_plated",
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "240",
         "mpn": null
@@ -606,38 +606,43 @@
       ],
       "candidates": [
         {
-          "oomp_id": "mechanical_mounting_hole_3_mm_round_plated",
-          "score": 0.473,
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_220_ohm",
+          "score": 0.6771,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_7_mm_round_plated",
-          "score": 0.472,
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_270_ohm",
+          "score": 0.6678,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-          "score": 0.472,
+          "oomp_id": "electronic_resistor_0201_470_ohm",
+          "score": 0.6554,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_65_mm_round_plated",
-          "score": 0.4682,
+          "oomp_id": "electronic_resistor_0201_4700_ohm",
+          "score": 0.6551,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_3_mm_round_unplated",
-          "score": 0.4654,
+          "oomp_id": "electronic_resistor_0201_47000_ohm",
+          "score": 0.6549,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         }
       ]
@@ -647,9 +652,9 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_9_mm_round_plated",
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "390",
         "mpn": null
@@ -659,38 +664,43 @@
       ],
       "candidates": [
         {
-          "oomp_id": "mechanical_mounting_hole_3_mm_round_plated",
-          "score": 0.473,
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_390_ohm",
+          "score": 0.7054,
           "reasons": [
-            "same component family"
+            "same component family",
+            "same normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_7_mm_round_plated",
-          "score": 0.472,
+          "oomp_id": "electronic_resistor_0402_390_ohm",
+          "score": 0.6991,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-          "score": 0.472,
+          "oomp_id": "electronic_resistor_0402_3900_ohm",
+          "score": 0.6988,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_65_mm_round_plated",
-          "score": 0.4682,
+          "oomp_id": "electronic_resistor_0402_39000_ohm",
+          "score": 0.6986,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_3_mm_round_unplated",
-          "score": 0.4654,
+          "oomp_id": "electronic_resistor_0402_390000_ohm",
+          "score": 0.6984,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         }
       ]
@@ -700,9 +710,9 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_9_mm_round_plated",
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "330",
         "mpn": null
@@ -712,38 +722,43 @@
       ],
       "candidates": [
         {
-          "oomp_id": "mechanical_mounting_hole_3_mm_round_plated",
-          "score": 0.473,
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_330_ohm",
+          "score": 0.7054,
           "reasons": [
-            "same component family"
+            "same component family",
+            "same normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_7_mm_round_plated",
-          "score": 0.472,
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_300_ohm",
+          "score": 0.6746,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-          "score": 0.472,
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_390_ohm",
+          "score": 0.6528,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_65_mm_round_plated",
-          "score": 0.4682,
+          "oomp_id": "electronic_resistor_0402_330_ohm",
+          "score": 0.6483,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_3_mm_round_unplated",
-          "score": 0.4654,
+          "oomp_id": "electronic_resistor_0402_3300_ohm",
+          "score": 0.6481,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         }
       ]
@@ -753,9 +768,9 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_9_mm_round_plated",
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "330",
         "mpn": null
@@ -765,38 +780,43 @@
       ],
       "candidates": [
         {
-          "oomp_id": "mechanical_mounting_hole_3_mm_round_plated",
-          "score": 0.473,
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_330_ohm",
+          "score": 0.7054,
           "reasons": [
-            "same component family"
+            "same component family",
+            "same normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_7_mm_round_plated",
-          "score": 0.472,
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_300_ohm",
+          "score": 0.6746,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-          "score": 0.472,
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_390_ohm",
+          "score": 0.6528,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_65_mm_round_plated",
-          "score": 0.4682,
+          "oomp_id": "electronic_resistor_0402_330_ohm",
+          "score": 0.6483,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_3_mm_round_unplated",
-          "score": 0.4654,
+          "oomp_id": "electronic_resistor_0402_3300_ohm",
+          "score": 0.6481,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         }
       ]

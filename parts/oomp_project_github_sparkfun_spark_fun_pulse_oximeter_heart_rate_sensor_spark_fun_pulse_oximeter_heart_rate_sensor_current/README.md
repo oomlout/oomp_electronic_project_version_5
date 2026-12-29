@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **19 of 24 eligible references (79.2%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 52 other references. The PCB contains 50 footprints. The last render placed 17 component models. Check model coverage for L1, U$2, U2, Y1, J4, U1, U3.
+OOMP matched **20 of 24 eligible references (83.3%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 52 other references. The PCB contains 50 footprints. The last render placed 17 component models. Check model coverage for L1, U$2, U2, Y1, J4, U1, U3.
 
 ### Matched parts
 
@@ -50,6 +50,7 @@ OOMP matched **19 of 24 eligible references (79.2%)**. Those matches cover 12 di
 | R1, R2, R5, R6, R7 | 5 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0603_750000_ohm`](https://oom.lt/electronic_resistor_0603_750000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4 | 1 | [`electronic_resistor_0402_100000_ohm`](https://oom.lt/electronic_resistor_0402_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U$2 | 1 | [`electronic_ic_power_management_boost_converter_msop_8_diodes_incorporated_pam2401scadj`](https://oom.lt/electronic_ic_power_management_boost_converter_msop_8_diodes_incorporated_pam2401scadj) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | Y1 | 1 | [`electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf`](https://oom.lt/electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 
 ### Unmatched parts
@@ -60,7 +61,6 @@ OOMP matched **19 of 24 eligible references (79.2%)**. Those matches cover 12 di
 | U1 | MAX30101EFD | 14_PIN_OESIP | No supported OOMP component family could be inferred. |
 | U2 | MAX32664GWEA | 16_PIN_WLP | No supported OOMP component family could be inferred. |
 | U3 | 1.8V/100mA | SC70 | No supported OOMP component family could be inferred. |
-| U$2 | PAM2401 | MSOP8 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -76,7 +76,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=381743) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_pulse_oximeter_heart_rate_sensor_spark_fun_pulse_oximeter_heart_rate_sensor_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0068](../board_pattern_sensor_breakout_i2c/example/example_0068/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [heart_rate](../../navigation/board_pattern/sensor/heart_rate/README.md) / [optical](../../navigation/board_pattern/sensor/heart_rate/optical/README.md) / [example_0001](../board_pattern_sensor_heart_rate_optical/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Pulse Oximeter Heart Rate Sensor modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -187,7 +187,7 @@ A bypass capacitor sits between a rail and its return.
 |---|---|
 | [B16 · Device · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=381743&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [unresolved](../../navigation/functional_block/unresolved/README.md) / [device](../../navigation/functional_block/unresolved/device/README.md) / [example_0124](../functional_block_unresolved_device/example/example_0124/README.md)<br>↳ Local bypass · C6 1.0uF · 1.8V to GND (inferred, 2.21 mm) | U2 MAX32664GWEA (unmatched) |
 | [B12 · Local bypass for U2 (inferred) · C6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=381743&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1019](../functional_block_power_supply_bypass/example/example_1019/README.md) | [C6 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) |
-| [B17 · Device · U$2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=381743&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [unresolved](../../navigation/functional_block/unresolved/README.md) / [device](../../navigation/functional_block/unresolved/device/README.md) / [example_0125](../functional_block_unresolved_device/example/example_0125/README.md) | U$2 PAM2401 (unmatched) |
+| [B17 · Device · U$2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=381743&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [unresolved](../../navigation/functional_block/unresolved/README.md) / [device](../../navigation/functional_block/unresolved/device/README.md) / [example_0125](../functional_block_unresolved_device/example/example_0125/README.md) | [U$2 PAM2401](https://oom.lt/electronic_ic_power_management_boost_converter_msop_8_diodes_incorporated_pam2401scadj) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

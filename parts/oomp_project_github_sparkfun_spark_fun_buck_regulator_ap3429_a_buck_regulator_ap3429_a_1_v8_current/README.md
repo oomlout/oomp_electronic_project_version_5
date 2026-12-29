@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **12 of 16 eligible references (75.0%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 58 other references. The PCB contains 55 footprints. The last render placed 12 component models. Check model coverage for J1, J2, U1, L1.
+OOMP matched **13 of 16 eligible references (81.2%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 58 other references. The PCB contains 55 footprints. The last render placed 12 component models. Check model coverage for J1, J2, U1, L1.
 
 ### Matched parts
 
@@ -49,6 +49,7 @@ OOMP matched **12 of 16 eligible references (75.0%)**. Those matches cover 10 di
 | R2 | 1 | [`electronic_resistor_0603_150000_ohm`](https://oom.lt/electronic_resistor_0603_150000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0603_100_ohm`](https://oom.lt/electronic_resistor_0603_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | [`electronic_ic_power_management_adjustable_buck_converter_tsot_23_5_diodes_incorporated_ap3429akttr_g1`](https://oom.lt/electronic_ic_power_management_adjustable_buck_converter_tsot_23_5_diodes_incorporated_ap3429akttr_g1) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -57,7 +58,6 @@ OOMP matched **12 of 16 eligible references (75.0%)**. Those matches cover 10 di
 | J1 | Screw Terminal | SCREWTERMINAL-3.5MM-4 | Component family was inferred, but package size was not. |
 | J2 | POWER_JACKPOWER_JACK_SLOT_COMBO | POWER_JACK_PTH_SLOT_BOTH | No supported OOMP component family could be inferred. |
 | L1 | 2.2μH | INDUCTOR_4X4MM | Component family was inferred, but package size was not. |
-| U1 | AP3429/A | SOT23-5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -73,7 +73,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a74c23) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_buck_regulator_ap3429_a_buck_regulator_ap3429_a_1_v8_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck](../../navigation/board_pattern/power_converter/buck/README.md) / [example_0009](../board_pattern_power_converter_buck/example/example_0009/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [buck](../../navigation/board_pattern/power/converter/buck/README.md) / [example_0009](../board_pattern_power_converter_buck/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Buck Regulator AP3429 A 1 V8 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -90,7 +90,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a74c23&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [ap3429](../../navigation/functional_block/power_supply/switching_converter/buck/ap3429/README.md) / [example_0003](../functional_block_power_supply_switching_converter_buck_ap3429/example/example_0003/README.md)<br>↳ Input bypass · C1 22uF · VIN to GND | U1 AP3429/A (unmatched) · L1 2.2μH (unmatched) · [C1 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C4 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a74c23&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [ap3429](../../navigation/functional_block/power_supply/switching_converter/buck/ap3429/README.md) / [example_0003](../functional_block_power_supply_switching_converter_buck_ap3429/example/example_0003/README.md)<br>↳ Input bypass · C1 22uF · VIN to GND | [U1 AP3429/A](https://oom.lt/electronic_ic_power_management_adjustable_buck_converter_tsot_23_5_diodes_incorporated_ap3429akttr_g1) · L1 2.2μH (unmatched) · [C1 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C4 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Feedback · R1 · 300k

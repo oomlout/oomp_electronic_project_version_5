@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **23 of 29 eligible references (79.3%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 81 other references. The PCB contains 80 footprints. The last render placed 19 component models. Check model coverage for C4, L1, D1, U2, U1, R2. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **25 of 29 eligible references (86.2%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 81 other references. The PCB contains 80 footprints. The last render placed 19 component models. Check model coverage for C4, L1, D1, U2, U1, R2. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -50,21 +50,21 @@ OOMP matched **23 of 29 eligible references (79.3%)**. Those matches cover 15 di
 | J3, J5 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1 | 1 | [`electronic_resistor_0603_47000_ohm`](https://oom.lt/electronic_resistor_0603_47000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R2 | 1 | [`electronic_resistor_0603_5620_ohm`](https://oom.lt/electronic_resistor_0603_5620_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R3 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4, R5 | 2 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6 | 1 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U2 | 1 | [`electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1`](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | C4 | 47uF | PANASONIC_D | Component family was inferred, but package size was not. |
-| D1 | 0.5A/40V/420mV | SOD-323 | Component family was inferred, but package size was not. |
+| D1 | 0.5A/40V/420mV | SOD-323 | different land dimensions |
 | L1 | 10uH | 0805 | The exact normalized component is not present in the OOMP parts directory. |
-| R2 | 5.62k | 0603 | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | PASCO2V01BUMA1 | LG-MLGA-14-1_Z8B00206105 | No supported OOMP component family could be inferred. |
-| U2 | AP3012 | SOT95P280X145-5M | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -80,7 +80,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c686ca) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_co2_sensor_xensiv_pas_spark_fun_qwiic_co2_sensor_xensiv_pas_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0269](../board_pattern_sensor_breakout_i2c/example/example_0269/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [environmental](../../navigation/board_pattern/sensor/environmental/README.md) / [carbon_dioxide](../../navigation/board_pattern/sensor/environmental/carbon_dioxide/README.md) / [example_0009](../board_pattern_sensor_environmental_carbon_dioxide/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Qwiic CO2 Sensor XENSIV PAS modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -140,7 +140,7 @@ The sensor measures environmental conditions and makes the readings available to
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c686ca&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0548](../functional_block_analog_diode/example/example_0548/README.md) | D1 0.5A/40V/420mV (unmatched) |
+| [B6 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c686ca&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0548](../functional_block_analog_diode/example/example_0548/README.md) | [D1 0.5A/40V/420mV](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) |
 
 <a name="circuit-7"></a>
 ### Rail bias · 100k · 10k + 2 more
@@ -150,7 +150,7 @@ The sensor measures environmental conditions and makes the readings available to
 | [B7 · Rail bias · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c686ca&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1850](../functional_block_analog_rail_bias/example/example_1850/README.md) | [R3 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
 | [B8 · Rail bias · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c686ca&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1851](../functional_block_analog_rail_bias/example/example_1851/README.md) | [R7 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 | [B9 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c686ca&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1852](../functional_block_analog_rail_bias/example/example_1852/README.md) | [R1 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) |
-| [B10 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c686ca&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1849](../functional_block_analog_rail_bias/example/example_1849/README.md) | R2 5.62k (unmatched) |
+| [B10 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c686ca&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1849](../functional_block_analog_rail_bias/example/example_1849/README.md) | [R2 5.62k](https://oom.lt/electronic_resistor_0603_5620_ohm) |
 
 <a name="circuit-8"></a>
 ### Strap · JUMPER-SMT_2_NO_SILK · JUMPER-SMT_3_1-NC_TRACE_SILK
@@ -209,7 +209,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B23 · Device · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c686ca&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [unresolved](../../navigation/functional_block/unresolved/README.md) / [device](../../navigation/functional_block/unresolved/device/README.md) / [example_0135](../functional_block_unresolved_device/example/example_0135/README.md) | U2 AP3012 (unmatched) |
+| [B23 · Device · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c686ca&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [unresolved](../../navigation/functional_block/unresolved/README.md) / [device](../../navigation/functional_block/unresolved/device/README.md) / [example_0135](../functional_block_unresolved_device/example/example_0135/README.md) | [U2 AP3012](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

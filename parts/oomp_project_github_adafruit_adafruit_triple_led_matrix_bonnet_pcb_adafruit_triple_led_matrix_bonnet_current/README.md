@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **2 of 11 eligible references (18.2%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 99 other references. The PCB contains 88 footprints. The last render placed 2 component models. Check model coverage for M1, RPI1, SW1, M2, M3, U1, U2, U5, U3.
+OOMP matched **6 of 11 eligible references (54.5%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 99 other references. The PCB contains 88 footprints. The last render placed 2 component models. Check model coverage for M1, RPI1, SW1, M2, M3, U1, U2, U5, U3.
 
 ### Matched parts
 
@@ -45,6 +45,7 @@ OOMP matched **2 of 11 eligible references (18.2%)**. Those matches cover 2 dist
 | --- | ---: | --- | --- | --- |
 | CONN1 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1, U2, U3, U5 | 4 | [`electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118`](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -55,10 +56,6 @@ OOMP matched **2 of 11 eligible references (18.2%)**. Those matches cover 2 dist
 | M3 | 2x8 IDC | 2X08_SHROUDED | No supported OOMP component family could be inferred. |
 | RPI1 | RASPBERRYPI_BPLUS_2X20_THMSMT | RASPI_2X20_THMSMT | PCB pad count or mounting type conflicts with the inferred part. |
 | SW1 | SPDT | EG1390 | No supported OOMP component family could be inferred. |
-| U1 | 74AHCT245 | TSSOP20 | No supported OOMP component family could be inferred. |
-| U2 | 74AHCT245 | TSSOP20 | No supported OOMP component family could be inferred. |
-| U3 | 74AHCT245 | TSSOP20 | No supported OOMP component family could be inferred. |
-| U5 | 74AHCT245 | TSSOP20 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -78,7 +75,7 @@ The last fabrication report lists **138 DRC violations** (38 errors and 100 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dbeb55) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_triple_led_matrix_bonnet_pcb_adafruit_triple_led_matrix_bonnet_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [matrix](../../navigation/board_pattern/display_shield/matrix/README.md) / [example_0003](../board_pattern_display_shield_matrix/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [led_matrix](../../navigation/board_pattern/display/led_matrix/README.md) / [example_0010](../board_pattern_display_led_matrix/example/example_0010/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Triple LED Matrix Bonnet modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -136,10 +133,10 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Bus transceiver · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dbeb55&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0009](../functional_block_logic_bus_transceiver/example/example_0009/README.md) | U1 74AHCT245 (unmatched) |
-| [B9 · Bus transceiver · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dbeb55&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0012](../functional_block_logic_bus_transceiver/example/example_0012/README.md) | U2 74AHCT245 (unmatched) |
-| [B10 · Bus transceiver · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dbeb55&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0010](../functional_block_logic_bus_transceiver/example/example_0010/README.md) | U3 74AHCT245 (unmatched) |
-| [B11 · Bus transceiver · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dbeb55&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0011](../functional_block_logic_bus_transceiver/example/example_0011/README.md) | U5 74AHCT245 (unmatched) |
+| [B8 · Bus transceiver · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dbeb55&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0009](../functional_block_logic_bus_transceiver/example/example_0009/README.md) | [U1 74AHCT245](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118) |
+| [B9 · Bus transceiver · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dbeb55&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0012](../functional_block_logic_bus_transceiver/example/example_0012/README.md) | [U2 74AHCT245](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118) |
+| [B10 · Bus transceiver · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dbeb55&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0010](../functional_block_logic_bus_transceiver/example/example_0010/README.md) | [U3 74AHCT245](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118) |
+| [B11 · Bus transceiver · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dbeb55&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [bus_transceiver](../../navigation/functional_block/logic/bus_transceiver/README.md) / [example_0011](../functional_block_logic_bus_transceiver/example/example_0011/README.md) | [U5 74AHCT245](https://oom.lt/electronic_ic_logic_octal_bus_transceiver_tri_state_tssop_20_nexperia_74ahct245pw_118) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **22 of 30 eligible references (73.3%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 34 footprints. The last render placed 18 component models. Check model coverage for LED2, LED3, Y1, U4, LED1, U2, RESET0, U$2, B1, LED4, U3, U1.
+OOMP matched **24 of 30 eligible references (80.0%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 34 footprints. The last render placed 18 component models. Check model coverage for LED2, LED3, Y1, U4, LED1, U2, RESET0, U$2, B1, LED4, U3, U1.
 
 ### Matched parts
 
@@ -55,17 +55,17 @@ OOMP matched **22 of 30 eligible references (73.3%)**. Those matches cover 12 di
 | R1, R2 | 2 | [`electronic_resistor_0805_2200_ohm`](https://oom.lt/electronic_resistor_0805_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3, R4, R6, R7 | 4 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| RESET0 | 1 | [`electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w`](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) | EVQ-Q2 contact map consistent, minimum met geometry. Representative family only. | unmatched |
+| U4 | 1 | [`electronic_ic_clock_management_real_time_clock_calendar_soic_8_maxim_integrated_ds1307z_plus_t_and_r`](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_soic_8_maxim_integrated_ds1307z_plus_t_and_r) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | B1 | CR1220 | CR1220 | No supported OOMP component family could be inferred. |
-| RESET0 | Reset | EVQ-Q2 | PCB pad count or mounting type conflicts with the inferred part. |
 | U1 | ARDUINOR3-DIMENSION | ARDUINOR3 | No supported OOMP component family could be inferred. |
 | U2 | 4050 | SOIC16 | No supported OOMP component family could be inferred. |
 | U3 | RT9193-33 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U4 | DS1307 | SOIC8_150MIL | No supported OOMP component family could be inferred. |
 | U$2 | SDMMC06132 | 06132 | No supported OOMP component family could be inferred. |
 | Y1 | 32.768kHz | CRYSTAL_8X3.8 | Component family was inferred, but package size was not. |
 
@@ -87,7 +87,7 @@ The last fabrication report lists **495 DRC violations** (11 errors and 484 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3337b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [rtc](../../navigation/board_pattern/data_logger/rtc/README.md) / [example_0004](../board_pattern_data_logger_rtc/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [rtc](../../navigation/board_pattern/data_logger/rtc/README.md) / [example_0004](../board_pattern_data_logger_rtc/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SMT Datalogger Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -103,7 +103,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Realtime · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3337b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds1307](../../navigation/functional_block/clock/realtime/ds1307/README.md) / [example_0006](../functional_block_clock_realtime_ds1307/example/example_0006/README.md) | U4 DS1307 (unmatched) · Y1 32.768kHz (unmatched) · B1 CR1220 (unmatched) |
+| [B1 · Realtime · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3337b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds1307](../../navigation/functional_block/clock/realtime/ds1307/README.md) / [example_0006](../functional_block_clock_realtime_ds1307/example/example_0006/README.md) | [U4 DS1307](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_soic_8_maxim_integrated_ds1307z_plus_t_and_r) · Y1 32.768kHz (unmatched) · B1 CR1220 (unmatched) |
 
 <a name="circuit-2"></a>
 ### Activity · 2 × red · green
@@ -214,7 +214,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B20 · Reset · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3337b&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0061](../functional_block_programming_reset/example/example_0061/README.md) | RESET0 Reset (unmatched) |
+| [B20 · Reset · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e3337b&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0061](../functional_block_programming_reset/example/example_0061/README.md) | [RESET0 Reset](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "d156c9681158308abadc37dad28888cd4cfae53de22b016e7f7322d92810bd8b",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "6f642333fd26935841cdcf7e02d2f4445d6064da907ebd2bf179dd81bbd0b09d",
   "pcb_sha256": "1df68fada383af3b633c03a157fe24b3d0993c07736cdd555a0e01009e0ff54c",
   "references": {
     "#SUPPLY1": {
@@ -405,8 +405,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.3732,
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.3852,
           "reasons": [
             "same component family"
           ]
@@ -817,10 +817,10 @@
       "candidates": []
     },
     "R5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_2_1_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_2_1_ohm",
       "inferred": {
         "kind": "resistor",
@@ -829,54 +829,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0603_2_2_ohm",
-          "score": 0.9843,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_2_7_ohm",
-          "score": 0.922,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_4_3_ohm",
-          "score": 0.779,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_4_7_ohm",
-          "score": 0.752,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_2_2_ohm",
-          "score": 0.7312,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R7": {
       "status": "matched",
@@ -913,21 +868,22 @@
       "candidates": []
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_driver_boost_white_led_sc_70_5_texas_instruments_tps61169dckr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_driver_boost_white_led_sc_70_5_texas_instruments_tps61169dckr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "TPS61169",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$7": {
       "status": "matched",

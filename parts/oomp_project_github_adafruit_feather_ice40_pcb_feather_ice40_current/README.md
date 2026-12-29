@@ -51,7 +51,7 @@ OOMP matched **22 of 43 eligible references (51.2%)**. Those matches cover 9 dis
 | J8 | Conn_01x04 | Pin_Headers:Pin_Header_Straight_1x04_Pitch2.54mm | Component family was inferred, but package size was not. |
 | J9 | FeatherBottom | Pin_Headers:Pin_Header_Straight_1x16_Pitch2.54mm | Component family was inferred, but package size was not. |
 | J10 | FeatherTop | Pin_Headers:Pin_Header_Straight_1x12_Pitch2.54mm | Component family was inferred, but package size was not. |
-| SW1 | SW_SPST | Buttons_Switches_SMD:SW_SPST_KMR2 | No supported OOMP component family could be inferred. |
+| SW1 | SW_SPST | Buttons_Switches_SMD:SW_SPST_KMR2 | missing schematic pins |
 | U1 | ICE40UP5K-SG48 | Housings_DFN_QFN:QFN-48-1EP_7x7mm_Pitch0.5mm | No supported OOMP component family could be inferred. |
 | U2 | IS25LPXXX | Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm | No supported OOMP component family could be inferred. |
 | U3 | SPX3819M5-L-3-3/TR | TO_SOT_Packages_SMD:SOT-23-5 | No supported OOMP component family could be inferred. |
@@ -73,7 +73,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26a310) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_feather_ice40_pcb_feather_ice40_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md) / [example_0009](../board_pattern_unclassified_pcb_only/example/example_0009/README.md)
+Pattern awaiting review · [board_pattern](../../navigation/board_pattern/README.md) / [example_0010](../board_pattern/example/example_0010/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="feather ice40 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -215,7 +215,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B31 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26a310&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0078](../functional_block_input_switch/example/example_0078/README.md) | SW1 SW_SPST (unmatched) |
+| [B31 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=26a310&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0078](../functional_block_input_switch/example/example_0078/README.md) | [SW1 SW_SPST](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) (candidate) |
 
 <a name="circuit-16"></a>
 ### Programmable logic · U1 · ICE40UP5K-SG48

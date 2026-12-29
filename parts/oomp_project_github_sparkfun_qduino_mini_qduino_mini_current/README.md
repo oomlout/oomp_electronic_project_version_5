@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **19 of 32 eligible references (59.4%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 41 footprints. Assembly placement coverage is unavailable.
+OOMP matched **20 of 32 eligible references (62.5%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 41 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -35,6 +35,7 @@ OOMP matched **19 of 32 eligible references (59.4%)**. Those matches cover 12 di
 | R6 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R7, R8 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R11, R12 | 2 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U3 | 1 | [`electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10`](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -50,7 +51,6 @@ OOMP matched **19 of 32 eligible references (59.4%)**. Those matches cover 12 di
 | S1 | POWER | SWITCH-SPST-SMD-A | No supported OOMP component family could be inferred. |
 | U1 | ATMEGA32U41:1-LESS_PASTE | QFN-44-NOPAD_1_1-LESS_PASTE | No supported OOMP component family could be inferred. |
 | U2 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U3 | MAX17048 | DFN-8 | No supported OOMP component family could be inferred. |
 | U4 | AP2112K-3.3TRG-1 | SOT23-5 | No supported OOMP component family could be inferred. |
 | Y1 | 8MHZ | RESONATOR-SMD | No supported OOMP component family could be inferred. |
 
@@ -68,7 +68,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8cdc26) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qduino_mini_qduino_mini_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [avr](../../navigation/board_pattern/mcu_breakout/avr/README.md) / [example_0017](../board_pattern_mcu_breakout_avr/example/example_0017/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0038](../board_pattern_mcu_avr/example/example_0038/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qduino Mini modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -152,7 +152,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B13 · Fuel gauge · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8cdc26&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0021](../functional_block_battery_fuel_gauge/example/example_0021/README.md) | U3 MAX17048 (unmatched) |
+| [B13 · Fuel gauge · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8cdc26&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0021](../functional_block_battery_fuel_gauge/example/example_0021/README.md) | [U3 MAX17048](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) |
 
 <a name="circuit-11"></a>
 ### Resonator · Y1 · 8MHZ

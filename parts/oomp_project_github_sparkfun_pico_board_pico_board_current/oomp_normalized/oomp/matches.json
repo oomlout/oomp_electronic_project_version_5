@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "c69d5d6d66783fa2e3f22b398cd7c1dcde4a7525e467da047500124e0e3902d0",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "acda664a1adac7ecb55c04e60fd48503a7d20dc53587e5ce3b2f294a6b685851",
   "pcb_sha256": "d587c080155cb712b9a1a52309050efc41266f787bec657abcdabbaae3a0aeb5",
   "references": {
     "#GND1": {
@@ -820,11 +820,11 @@
       "candidates": []
     },
     "D1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -832,45 +832,10 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_rectifier_sma_m4",
-          "score": 0.1825,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
-          "score": 0.14,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss110",
-          "score": 0.1394,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss210",
-          "score": 0.1394,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
-          "score": 0.13,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "FID1": {
       "status": "not_applicable",
@@ -1247,21 +1212,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "FT232RLSSOP",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U2": {
       "status": "unmatched",
@@ -1366,21 +1332,22 @@
       "candidates": []
     },
     "U8": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "LMV358",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U9": {
       "status": "unmatched",

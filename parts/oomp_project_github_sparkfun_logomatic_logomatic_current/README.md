@@ -62,13 +62,13 @@ OOMP matched **48 of 61 eligible references (78.7%)**. Those matches cover 18 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C6 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
+| C6 | 10uF | EIA3216 | Need 16 V, 10% and tantalum evidence beyond case size and capacitance. |
 | J1 | USD_CONNECTOR | MICRO-SD-SOCKET-PP | No supported OOMP component family could be inferred. |
 | JP2 | LiPo | JST-2-SMD | No supported OOMP component family could be inferred. |
 | Q1 | 12MHz | CRYSTAL-SMD-5X3 | Component family was inferred, but package size was not. |
 | Q2 | 32kHz | CRYSTAL-32KHZ-SMD | Component family was inferred, but package size was not. |
 | Q4 | TRANSISTOR_PNPSMD | SOT23-3 | Component family was inferred, but package size was not. |
-| S1 | — | AYZ0202 | No supported OOMP component family could be inferred. |
+| S1 | — | AYZ0202 | missing schematic pins |
 | S2 | Stop | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
 | S3 | Reset | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
 | U1 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
@@ -90,7 +90,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=510205) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_logomatic_logomatic_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [storage](../../navigation/board_pattern/data_logger/storage/README.md) / [example_0001](../board_pattern_data_logger_storage/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [example_0004](../board_pattern_data_logger/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Logomatic modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -142,7 +142,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=510205&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0066](../functional_block_power_supply_linear_regulator/example/example_0066/README.md)<br>↳ Output bypass · C12 0.1uF · VCC to GND<br>↳ Output bypass · C6 10uF · VCC to GND | U2 3.3V (unmatched) · [C12 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · C6 10uF (unmatched) |
+| [B9 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=510205&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0066](../functional_block_power_supply_linear_regulator/example/example_0066/README.md)<br>↳ Output bypass · C12 0.1uF · VCC to GND<br>↳ Output bypass · C6 10uF · VCC to GND | U2 3.3V (unmatched) · [C12 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) (candidate) |
 
 <a name="circuit-6"></a>
 ### Capacitor · 2 × 0.1uF · 2 × 18pF + 1 more
@@ -239,7 +239,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B38 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=510205&block=B38)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0519](../functional_block_input_switch/example/example_0519/README.md) | S1 SWITCH-SPSTSMD (unmatched) |
+| [B38 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=510205&block=B38)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0519](../functional_block_input_switch/example/example_0519/README.md) | [S1 SWITCH-SPSTSMD](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 | [B39 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=510205&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0520](../functional_block_input_switch/example/example_0520/README.md) | S2 Stop (unmatched) |
 
 <a name="circuit-17"></a>

@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **14 of 16 eligible references (87.5%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 8 other references. The PCB contains 19 footprints. Assembly placement coverage is unavailable.
+OOMP matched **15 of 16 eligible references (93.8%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 8 other references. The PCB contains 19 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -26,6 +26,7 @@ OOMP matched **14 of 16 eligible references (87.5%)**. Those matches cover 6 dis
 | C1, C3 | 2 | [`electronic_capacitor_0402_100_pico_farad`](https://oom.lt/electronic_capacitor_0402_100_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C2 | 1 | [`electronic_capacitor_0402_100_nano_farad`](https://oom.lt/electronic_capacitor_0402_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C5, C6 | 2 | [`electronic_capacitor_0402_1_micro_farad`](https://oom.lt/electronic_capacitor_0402_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| IC1 | 1 | [`electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt`](https://oom.lt/electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R4 | 2 | [`electronic_resistor_0402_100000_ohm`](https://oom.lt/electronic_resistor_0402_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2, R3, R5, R6, R8, R9 | 6 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -34,7 +35,6 @@ OOMP matched **14 of 16 eligible references (87.5%)**. Those matches cover 6 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| IC1 | LMV358 | SO08 | No supported OOMP component family could be inferred. |
 | R7 | 100K | TRIMPOT-3MM | PCB pad count or mounting type conflicts with the inferred part. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -51,7 +51,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f718d0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_op_amp_breakout_lmv358_spark_fun_op_amp_breakout_lmv358_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [amplifier](../../navigation/board_pattern/analog/amplifier/README.md) / [example_0002](../board_pattern_analog_amplifier/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [amplifier](../../navigation/board_pattern/analog/amplifier/README.md) / [example_0002](../board_pattern_analog_amplifier/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Op Amp Breakout LMV358 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -62,7 +62,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Amplifier · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f718d0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [lmv358](../../navigation/functional_block/analog/amplifier/lmv358/README.md) / [example_0002](../functional_block_analog_amplifier_lmv358/example/example_0002/README.md) | IC1 LMV358 (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [R2 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R1 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · [C1 100pF](https://oom.lt/electronic_capacitor_0402_100_pico_farad) · [R3 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R8 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · R7 100K (unmatched) · [C6 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [R5 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R4 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · [C3 100pF](https://oom.lt/electronic_capacitor_0402_100_pico_farad) · [R6 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R9 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
+| [B1 · Amplifier · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f718d0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [lmv358](../../navigation/functional_block/analog/amplifier/lmv358/README.md) / [example_0002](../functional_block_analog_amplifier_lmv358/example/example_0002/README.md) | [IC1 LMV358](https://oom.lt/electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C5 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [R2 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R1 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · [C1 100pF](https://oom.lt/electronic_capacitor_0402_100_pico_farad) · [R3 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R8 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · R7 100K (unmatched) · [C6 1uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [R5 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R4 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) · [C3 100pF](https://oom.lt/electronic_capacitor_0402_100_pico_farad) · [R6 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R9 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 
 <a name="circuit-2"></a>
 ### Power and data header · JP1 · 4 pads · 2.54 mm

@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **47 of 47 eligible references (100.0%)**. Those matches cover 28 distinct catalogue entries. The matcher excluded 107 other references. The PCB contains 112 footprints. The last render placed 30 component models. Check model coverage for J1, D7, D5, D2, L2, U8, J5, D8, D3, BT1, L1, D6, U3. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **44 of 47 eligible references (93.6%)**. Those matches cover 27 distinct catalogue entries. The matcher excluded 107 other references. The PCB contains 112 footprints. The last render placed 30 component models. Check model coverage for J1, D7, D5, D2, L2, U8, J5, D8, D3, BT1, L1, D6, U3. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -46,7 +46,6 @@ OOMP matched **47 of 47 eligible references (100.0%)**. Those matches cover 28 d
 | D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D2, D3 | 2 | [`electronic_diode_esd_array_sot_353_nexperia_pesd3v3l4ug`](https://oom.lt/electronic_diode_esd_array_sot_353_nexperia_pesd3v3l4ug) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
 | D4 | 1 | [`electronic_led_0603_yellow`](https://oom.lt/electronic_led_0603_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| D5, D7, D8 | 3 | [`electronic_diode_schottky_sod_323_bat54w`](https://oom.lt/electronic_diode_schottky_sod_323_bat54w) | Generic value, symbol and footprint agree with the populated matching rule; no manufacturer or MPN was supplied. | placement_review |
 | D6 | 1 | [`electronic_diode_esd_0402_littelfuse_pesd0402`](https://oom.lt/electronic_diode_esd_0402_littelfuse_pesd0402) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
 | J1 | 1 | [`electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073`](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073) | Generic value, symbol and footprint agree with the populated matching rule; no manufacturer or MPN was supplied. | missing_model |
 | J2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_9_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -70,7 +69,11 @@ OOMP matched **47 of 47 eligible references (100.0%)**. Those matches cover 28 d
 
 ### Unmatched parts
 
-Every eligible reference has an accepted OOMP match.
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| D5 | PMEG4005EJ | SparkFun-Semiconductor-Standard:SOD-323 | different land dimensions |
+| D7 | PMEG4005EJ | SparkFun-Semiconductor-Standard:SOD-323 | different land dimensions |
+| D8 | PMEG4005EJ | SparkFun-Semiconductor-Standard:SOD-323 | different land dimensions |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -86,7 +89,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3053ef) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_f10_n_ublox_neo_f10n_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [communication](../../navigation/board_pattern/communication/README.md) / [gnss](../../navigation/board_pattern/communication/gnss/README.md) / [example_0001](../board_pattern_communication_gnss/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0009](../board_pattern_gnss/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="u-blox NEO-F10N modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -111,7 +114,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Backup · BT1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3053ef&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0009](../functional_block_battery_backup/example/example_0009/README.md) | [BT1 6.8mm_ML414H](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h) · [R7 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · [D5 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323_bat54w) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B2 · Backup · BT1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3053ef&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0009](../functional_block_battery_backup/example/example_0009/README.md) | [BT1 6.8mm_ML414H](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h) · [R7 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · [D5 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-3"></a>
 ### Gnss · U3 · NEO-F10N
@@ -150,8 +153,8 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Diode · D7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3053ef&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0374](../functional_block_analog_diode/example/example_0374/README.md) | [D7 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323_bat54w) |
-| [B8 · Diode · D8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3053ef&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0375](../functional_block_analog_diode/example/example_0375/README.md) | [D8 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323_bat54w) |
+| [B7 · Diode · D7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3053ef&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0374](../functional_block_analog_diode/example/example_0374/README.md) | [D7 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) |
+| [B8 · Diode · D8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3053ef&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0375](../functional_block_analog_diode/example/example_0375/README.md) | [D8 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) |
 
 <a name="circuit-8"></a>
 ### Rail bias · 2 × 5.1k

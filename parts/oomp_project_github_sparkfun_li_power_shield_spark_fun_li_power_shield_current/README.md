@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **27 of 37 eligible references (73.0%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 41 other references. The PCB contains 52 footprints. Assembly placement coverage is unavailable.
+OOMP matched **29 of 37 eligible references (78.4%)**. Those matches cover 19 distinct catalogue entries. The matcher excluded 41 other references. The PCB contains 52 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -28,6 +28,7 @@ OOMP matched **27 of 37 eligible references (73.0%)**. Those matches cover 17 di
 | C3 | 1 | [`electronic_capacitor_0805_22_micro_farad`](https://oom.lt/electronic_capacitor_0805_22_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C4 | 1 | [`electronic_capacitor_1206_10_micro_farad`](https://oom.lt/electronic_capacitor_1206_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C5, C6 | 2 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| C7 | 1 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | C8, C9 | 2 | [`electronic_capacitor_0603_4_7_micro_farad`](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D1, D2 | 2 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP1, JP4 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -40,21 +41,20 @@ OOMP matched **27 of 37 eligible references (73.0%)**. Those matches cover 17 di
 | R5, R8, R11 | 3 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R6 | 1 | [`electronic_resistor_0603_220000_ohm`](https://oom.lt/electronic_resistor_0603_220000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R9 | 1 | [`electronic_resistor_0603_200000_ohm`](https://oom.lt/electronic_resistor_0603_200000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| VREG0 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C7 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
 | JP11 | USBSMD | USB-MINIB | No supported OOMP component family could be inferred. |
 | JP13 | JST_2MM_MALE | JST-2-SMD | No supported OOMP component family could be inferred. |
 | L1 | 4.7uH, 1.2A | INDUCTOR_4.7UH | No supported OOMP component family could be inferred. |
 | S2 | SWITCH-SPDT-SMD-A | SWITCH-SPST-SMD-A | No supported OOMP component family could be inferred. |
 | U1 | MAX17043G+U | TDFN-8 | No supported OOMP component family could be inferred. |
-| U2 | TPS61200 | QFN-10_PAD | No supported OOMP component family could be inferred. |
+| U2 | TPS61200 | QFN-10_PAD | Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads. |
 | U3 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U4 | ARDUINO_R3_SHIELD | UNO_R3_SHIELD | No supported OOMP component family could be inferred. |
-| VREG0 | MIC5205-3.3V | SOT23-5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -70,7 +70,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=319c6a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_li_power_shield_spark_fun_li_power_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [battery](../../navigation/board_pattern/shield/battery/README.md) / [example_0001](../board_pattern_shield_battery/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [battery](../../navigation/board_pattern/power/battery/README.md) / [example_0001](../board_pattern_power_battery/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Li Power Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -106,7 +106,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Linear regulator · VREG0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=319c6a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic520533](../../navigation/functional_block/power_supply/linear_regulator/mic520533/README.md) / [example_0002](../functional_block_power_supply_linear_regulator_mic520533/example/example_0002/README.md) | VREG0 MIC5205-3.3V (unmatched) · C7 10uF (unmatched) |
+| [B3 · Linear regulator · VREG0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=319c6a&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic520533](../../navigation/functional_block/power_supply/linear_regulator/mic520533/README.md) / [example_0002](../functional_block_power_supply_linear_regulator_mic520533/example/example_0002/README.md) | [VREG0 MIC5205-3.3V](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr) · [C7 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 
 <a name="circuit-4"></a>
 ### Capacitor · 2 × 0.1uF · 10uF + 2 more
@@ -270,7 +270,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B39 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=319c6a&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [tps61200](../../navigation/functional_block/power_supply/switching_converter/tps61200/README.md) / [example_0001](../functional_block_power_supply_switching_converter_tps61200/example/example_0001/README.md) | U2 TPS61200 (unmatched) |
+| [B39 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=319c6a&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [tps61200](../../navigation/functional_block/power_supply/switching_converter/tps61200/README.md) / [example_0001](../functional_block_power_supply_switching_converter_tps61200/example/example_0001/README.md) | [U2 TPS61200](https://oom.lt/electronic_ic_power_management_adjustable_boost_converter_vson_10_texas_instruments_tps61200drcr) (candidate) |
 
 <a name="circuit-23"></a>
 ### Test contacts · 2 × TEST-POINT3X5

@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **28 of 43 eligible references (65.1%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 106 other references. The PCB contains 98 footprints. The last render placed 22 component models. Check model coverage for H6, Q2, H5, U1, Q1, D1, U2, Q3, F1, J1, E2, GPS0, VHF0, E1, Q4, C5, C4. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **29 of 43 eligible references (67.4%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 106 other references. The PCB contains 98 footprints. The last render placed 22 component models. Check model coverage for H6, Q2, H5, U1, Q1, D1, U2, Q3, F1, J1, E2, GPS0, VHF0, E1, Q4, C5, C4. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -53,6 +53,7 @@ OOMP matched **28 of 43 eligible references (65.1%)**. Those matches cover 15 di
 | R4 | 1 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R6, R21, R23 | 4 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R22, R24 | 2 | [`electronic_resistor_0603_1000000_ohm`](https://oom.lt/electronic_resistor_0603_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | [`electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e`](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U3 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
@@ -72,7 +73,6 @@ OOMP matched **28 of 43 eligible references (65.1%)**. Those matches cover 15 di
 | Q2 | 20V/4.2A/52mΩ/1.4W | SOT23-3 | Component family was inferred, but package size was not. |
 | Q3 | TRANS_PNP_DUALSOT-363 | SOT363_PHILIPS | Component family was inferred, but package size was not. |
 | Q4 | 20V/4.2A/52mΩ/1.4W | SOT23-3 | Component family was inferred, but package size was not. |
-| U1 | CH340E_MSOP10 | MSOP10 | No supported OOMP component family could be inferred. |
 | U2 | SWARM_M138_TRANSCEIVER_MAIN | M.2-SWARM-M138-A | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -89,7 +89,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e8a91b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_satellite_transceiver_swarm_m138_satellite_transceiver_breakout_swarm_m138_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [satellite](../../navigation/board_pattern/interface/satellite/README.md) / [example_0001](../board_pattern_interface_satellite/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [satellite](../../navigation/board_pattern/radio/satellite/README.md) / [example_0002](../board_pattern_radio_satellite/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Satellite Transceiver Breakout Swarm M138 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -107,7 +107,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Usb uart · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e8a91b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ch340](../../navigation/functional_block/communication/usb_uart/ch340/README.md) / [example_0031](../functional_block_communication_usb_uart_ch340/example/example_0031/README.md)<br>↳ Local bypass · C1 0.1uF · V_USB_2 to GND | U1 CH340E_MSOP10 (unmatched) · [C9 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · F1 6V/2A (unmatched) · D1 PRTR5V0U2F (unmatched) |
+| [B1 · Usb uart · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e8a91b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ch340](../../navigation/functional_block/communication/usb_uart/ch340/README.md) / [example_0031](../functional_block_communication_usb_uart_ch340/example/example_0031/README.md)<br>↳ Local bypass · C1 0.1uF · V_USB_2 to GND | [U1 CH340E_MSOP10](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e) · [C9 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · F1 6V/2A (unmatched) · D1 PRTR5V0U2F (unmatched) |
 
 <a name="circuit-2"></a>
 ### Activity · GREEN · Yellow

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "89edd932a6f9806ca257f0891b24b497e773f2fcac2e6005ddbe0fdc5a881434",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "4cd348a0b56dd1cd4ccc1b6df4c73c26c89250a437d6d3ff2f436c17cd4c91e1",
   "pcb_sha256": "0d7b4e5cf2feb95d47e783ec89d5b4633b80edce94d6a523a5b5b9f799784f60",
   "references": {
     "#GND1": {
@@ -1504,17 +1504,25 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_ic_memory_secure_serial_eeprom_soic_8_microchip_technology_ataes132a_sheq_b",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "ATAES132",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Check device revision"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_ic_memory_secure_serial_eeprom_soic_8_microchip_technology_ataes132a_sheq_b",
+          "score": 0.9,
+          "reasons": [
+            "Check device revision"
+          ]
+        }
+      ]
     },
     "U6": {
       "status": "unmatched",

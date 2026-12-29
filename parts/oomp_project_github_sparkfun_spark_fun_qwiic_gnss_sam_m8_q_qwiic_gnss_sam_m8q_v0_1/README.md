@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **33 of 35 eligible references (94.3%)**. Those matches cover 22 distinct catalogue entries. The matcher excluded 71 other references. The PCB contains 73 footprints. The last render placed 21 component models. Check model coverage for D2, BT1, TP3, J1, J4, J2, D7, D3, TP1, U1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **32 of 33 eligible references (97.0%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 73 other references. The PCB contains 73 footprints. The last render placed 21 component models. Check model coverage for D2, BT1, TP3, J1, J4, J2, D7, D3, TP1, U1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -46,7 +46,6 @@ OOMP matched **33 of 35 eligible references (94.3%)**. Those matches cover 22 di
 | D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D2 | 1 | [`electronic_led_1206_bottom_green`](https://oom.lt/electronic_led_1206_bottom_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
 | D3 | 1 | [`electronic_diode_esd_0402_littelfuse_pesd0402`](https://oom.lt/electronic_diode_esd_0402_littelfuse_pesd0402) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
-| D5 | 1 | [`electronic_diode_schottky_sod_323_bat54w`](https://oom.lt/electronic_diode_schottky_sod_323_bat54w) | Generic value, symbol and footprint agree with the populated matching rule; no manufacturer or MPN was supplied. | placed |
 | D7 | 1 | [`electronic_diode_esd_array_sot_353_nexperia_pesd3v3l4ug`](https://oom.lt/electronic_diode_esd_array_sot_353_nexperia_pesd3v3l4ug) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
 | J1, J2 | 2 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb) | Generic value, symbol and footprint agree with the populated matching rule; no manufacturer or MPN was supplied. | placement_review |
 | J4 | 1 | [`electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073`](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073) | Generic value, symbol and footprint agree with the populated matching rule; no manufacturer or MPN was supplied. | missing_model |
@@ -66,8 +65,7 @@ OOMP matched **33 of 35 eligible references (94.3%)**. Those matches cover 22 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| TP1 | TestPoint_0.75mm | SparkFun-Connector:TestPoint-0.75mm | No supported OOMP component family could be inferred. |
-| TP3 | 0.75mm | SparkFun-Connector:TestPoint-0.75mm | No supported OOMP component family could be inferred. |
+| D5 | PMEG4005EJ | SparkFun-Semiconductor-Standard:SOD-323 | different land dimensions; check diode polarity |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -83,7 +81,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=caa9fc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_gnss_sam_m8_q_qwiic_gnss_sam_m8q_v0_1/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [usb](../../navigation/board_pattern/gnss/usb/README.md) / [example_0007](../board_pattern_gnss_usb/example/example_0007/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0032](../board_pattern_gnss/example/example_0032/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic GNSS SAM-M8Q modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -100,7 +98,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Backup · BT1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=caa9fc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0007](../functional_block_battery_backup/example/example_0007/README.md) | [BT1 ML414H](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h) · [D5 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323_bat54w) · [R7 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · [C9 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Backup · BT1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=caa9fc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0007](../functional_block_battery_backup/example/example_0007/README.md) | [BT1 ML414H](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h) · [D5 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) · [R7 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · [C9 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-2"></a>
 ### I²C · JST · J1 · 4 pads · 1 mm

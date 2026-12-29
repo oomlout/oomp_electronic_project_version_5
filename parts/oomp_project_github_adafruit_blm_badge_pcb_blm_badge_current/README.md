@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 40 eligible references (60.0%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 66 other references. The PCB contains 47 footprints. The last render placed 19 component models. Check model coverage for IC3, R3, BATT1, LED2, LED3, LED5, LED6, X6, LED4, LED7, SW1, Q2, IC1, L1, IC2, U2. The match total includes 5 mounting holes. The component BOM excludes them.
+OOMP matched **23 of 36 eligible references (63.9%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 70 other references. The PCB contains 47 footprints. The last render placed 19 component models. Check model coverage for IC3, R3, BATT1, LED2, LED3, LED5, LED6, X6, LED4, LED7, SW1, Q2, IC1, L1, IC2, U2. The match total includes 1 mounting hole. The component BOM excludes them.
 
 ### Matched parts
 
@@ -46,13 +46,15 @@ OOMP matched **24 of 40 eligible references (60.0%)**. Those matches cover 12 di
 | C1, C2, C4, C5, C6, C7, C8, C9 | 8 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C3 | 1 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | CONN1 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC1 | 1 | [`electronic_ic_power_management_boost_converter_adjustable_sot_563_texas_instruments_tps61023drlr`](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_563_texas_instruments_tps61023drlr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | L0 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | PWR0 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| Q2 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | unmatched |
 | R2, R4 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R6 | 2 | [`electronic_resistor_0603_5100_ohm`](https://oom.lt/electronic_resistor_0603_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R9 | 1 | [`electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | placed |
-| TP1, TP2, TP3, TP4 | 4 | [`mechanical_mounting_hole_3_2_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| SW1 | 1 | [`electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) | EG1390 contact map consistent, nominal geometry. Representative family only. | unmatched |
 | U1 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$33 | 1 | [`mechanical_mounting_hole_3_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_3_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
@@ -61,9 +63,8 @@ OOMP matched **24 of 40 eligible references (60.0%)**. Those matches cover 12 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | BATT1 | BATTERYHOLDER_2XAAA | 2XAAA | No supported OOMP component family could be inferred. |
-| IC1 | TPS61023 | SOT563 | No supported OOMP component family could be inferred. |
 | IC2 | MIC_PDM | SPK0415HM4H | No supported OOMP component family could be inferred. |
-| IC3 | ATSAMD21E | QFN32_5MM | No supported OOMP component family could be inferred. |
+| IC3 | ATSAMD21E | QFN32_5MM | Flash size and revision unspecified |
 | L1 | 1uH | INDUCTOR_5X5MM_TDK_VLC5045 | Component family was inferred, but package size was not. |
 | LED2 | WS2812B_4020 | WS2812B_4020 | Component family was inferred, but package size was not. |
 | LED3 | WS2812B_4020 | WS2812B_4020 | Component family was inferred, but package size was not. |
@@ -71,11 +72,9 @@ OOMP matched **24 of 40 eligible references (60.0%)**. Those matches cover 12 di
 | LED5 | WS2812B_4020 | WS2812B_4020 | Component family was inferred, but package size was not. |
 | LED6 | WS2812B_4020 | WS2812B_4020 | Component family was inferred, but package size was not. |
 | LED7 | WS2812B_4020 | WS2812B_4020 | Component family was inferred, but package size was not. |
-| Q2 | reset | BTN_KMR2_4.6X2.8 | Component family was inferred, but package size was not. |
 | R3 | 450K | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
-| SW1 | SWITCH_DPDTEG1390 | EG1390 | No supported OOMP component family could be inferred. |
 | U2 | ALS-PT26-21C | ALS-PT26-21C | Component family was inferred, but package size was not. |
-| X6 | USB C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
+| X6 | USB C | USB_C_CUSB31-CFM2AX-01-X | Confirm the C165948 supplier code and shield contacts. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -95,7 +94,7 @@ The last fabrication report lists **299 DRC violations** (149 errors and 150 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_blm_badge_pcb_blm_badge_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [wearable](../../navigation/board_pattern/wearable/README.md) / [badge](../../navigation/board_pattern/wearable/badge/README.md) / [example_0002](../board_pattern_wearable_badge/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [badge](../../navigation/board_pattern/controller/badge/README.md) / [example_0003](../board_pattern_controller_badge/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="BLM Badge modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -123,7 +122,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Switching converter · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps61023](../../navigation/functional_block/power_supply/switching_converter/boost/tps61023/README.md) / [example_0004](../functional_block_power_supply_switching_converter_boost_tps61023/example/example_0004/README.md)<br>↳ Input bypass · C5 10uF · VBAT to GND (inferred, 1.91 mm)<br>↳ Input bypass · C7 10uF · VBAT to GND (inferred, 2.74 mm)<br>↳ Output bypass · C6 10uF · 3.3V to GND (inferred, 1.79 mm) | IC1 TPS61023 (unmatched) · L1 1uH (unmatched) · R3 450K (unmatched) · [R7 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B2 · Switching converter · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps61023](../../navigation/functional_block/power_supply/switching_converter/boost/tps61023/README.md) / [example_0004](../functional_block_power_supply_switching_converter_boost_tps61023/example/example_0004/README.md)<br>↳ Input bypass · C5 10uF · VBAT to GND (inferred, 1.91 mm)<br>↳ Input bypass · C7 10uF · VBAT to GND (inferred, 2.74 mm)<br>↳ Output bypass · C6 10uF · 3.3V to GND (inferred, 1.79 mm) | [IC1 TPS61023](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_563_texas_instruments_tps61023drlr) · L1 1uH (unmatched) · R3 450K (unmatched) · [R7 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) |
 | [B18 · Local bypass for IC1 (inferred) · C5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0240](../functional_block_power_supply_bypass/example/example_0240/README.md) | [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 | [B20 · Local bypass for IC1 (inferred) · C7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0240](../functional_block_power_supply_bypass/example/example_0240/README.md) | [C7 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 | [B19 · Local bypass for IC1 (inferred) · C6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0671](../functional_block_power_supply_bypass/example/example_0671/README.md) | [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
@@ -158,7 +157,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Sew tabs · TP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0023](../functional_block_connector_sew_tab/example/example_0023/README.md) | [TP1 SEWTAPPCB_ALLIGATOR](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_plated) · [TP2 SEWTAPPCB_ALLIGATOR](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_plated) · [TP3 SEWTAPPCB_ALLIGATOR](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_plated) · [TP4 SEWTAPPCB_ALLIGATOR](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_plated) |
+| [B6 · Sew tabs · TP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [sew_tab](../../navigation/functional_block/connector/sew_tab/README.md) / [example_0023](../functional_block_connector_sew_tab/example/example_0023/README.md) | TP1 SEWTAPPCB_ALLIGATOR (unmatched) · TP2 SEWTAPPCB_ALLIGATOR (unmatched) · TP3 SEWTAPPCB_ALLIGATOR (unmatched) · TP4 SEWTAPPCB_ALLIGATOR (unmatched) |
 
 <a name="circuit-7"></a>
 ### Resistor network · R9 · 10K
@@ -181,7 +180,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Microcontroller · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21e](../../navigation/functional_block/controller/microcontroller/atsamd21e/README.md) / [example_0012](../functional_block_controller_microcontroller_atsamd21e/example/example_0012/README.md) | IC3 ATSAMD21E (unmatched) · [C3 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B9 · Microcontroller · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21e](../../navigation/functional_block/controller/microcontroller/atsamd21e/README.md) / [example_0012](../functional_block_controller_microcontroller_atsamd21e/example/example_0012/README.md) | [IC3 ATSAMD21E](https://oom.lt/electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_32_microchip_atsamd21e18a_mu) (candidate) · [C3 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-10"></a>
 ### Linear regulator · U1 · AP2112K-3.3
@@ -212,7 +211,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B13 · USB · X6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0154](../functional_block_connector_usb/example/example_0154/README.md) | X6 USB C (unmatched) |
+| [B13 · USB · X6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0154](../functional_block_connector_usb/example/example_0154/README.md) | [X6 USB C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) (candidate) |
 
 <a name="circuit-14"></a>
 ### Status · L0 · red
@@ -228,7 +227,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B15 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0378](../functional_block_input_switch/example/example_0378/README.md) | SW1 SWITCH_DPDTEG1390 (unmatched) |
+| [B15 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0378](../functional_block_input_switch/example/example_0378/README.md) | [SW1 SWITCH_DPDTEG1390](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) |
 
 <a name="circuit-16"></a>
 ### 3.3V rail bypass · 3 × 10uF
@@ -246,7 +245,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B23 · Reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0054](../functional_block_programming_reset/example/example_0054/README.md) | Q2 reset (unmatched) |
+| [B23 · Reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e2dc2f&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0054](../functional_block_programming_reset/example/example_0054/README.md) | [Q2 reset](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-18"></a>
 ### Test contacts · 3 × TPTP17R

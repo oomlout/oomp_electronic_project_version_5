@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "be3800109516a9ddd559384ed1e936808137f8cf7ca78dc9f5c583505f2dd3e5",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "f68b2489d3155fc03871a5f9c6e46a8b2c552725c4dd38494df3853dd05246b6",
   "pcb_sha256": "687bc53a1027765a1e754da5ef98861b27b94621379f43f432fd6ee2e61b77b6",
   "references": {
     "#GND1": {
@@ -922,11 +922,11 @@
       "candidates": []
     },
     "C13": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
       "inferred": {
         "kind": "capacitor",
         "package_size": "3216",
@@ -934,55 +934,10 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
-          "score": 0.9925,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_6_8_micro_farad_16_volt_avx_taja685k016rnej",
-          "score": 0.8743,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt",
-          "score": 0.7685,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt_avx_taja475k016rnej",
-          "score": 0.762,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_20_volt_avx_taja475k020rnej",
-          "score": 0.7606,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "C14": {
       "status": "matched",
@@ -1205,6 +1160,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.206,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
           "score": 0.1869,
           "reasons": [
@@ -1228,13 +1190,6 @@
         {
           "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
           "score": 0.1533,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-          "score": 0.1365,
           "reasons": [
             "same component family"
           ]
@@ -1858,7 +1813,7 @@
       "candidates": []
     },
     "SJ3": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1870,15 +1825,15 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper formed by exposed copper pads."
       ],
       "candidates": []
     },
     "SJ4": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1",
-      "confidence": 1.0,
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
       "proposed_oomp_id": "electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1",
       "inferred": {
         "kind": null,
@@ -1887,7 +1842,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "Solder jumper formed by exposed copper pads."
       ],
       "candidates": []
     },

@@ -1,5 +1,5 @@
 {
-  "count": 18,
+  "count": 17,
   "components": [
     {
       "reference": "A1",
@@ -449,81 +449,6 @@
       "generated_directory": "components/JP9"
     },
     {
-      "reference": "R3",
-      "fields": {
-        "reference": "R3",
-        "value": "240",
-        "footprint": "0402-RES",
-        "library_id": "working-eagle-import:RESISTOR0402-RES",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_resistor_0402_240_ohm",
-        "inferred": {
-          "kind": "resistor",
-          "package_size": "0402",
-          "value": "240",
-          "mpn": null
-        },
-        "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_resistor_0402_2400_ohm",
-            "score": 0.8422,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0402_0_ohm",
-            "score": 0.8416,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0402_120_ohm",
-            "score": 0.8415,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0402_200_ohm",
-            "score": 0.8415,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0402_220_ohm",
-            "score": 0.8415,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/R3"
-    },
-    {
       "reference": "S1",
       "fields": {
         "reference": "S1",
@@ -625,17 +550,25 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "LM1117",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "LM1117 needs evidence for adjustable output and feedback"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb",
+            "score": 0.9,
+            "reasons": [
+              "LM1117 needs evidence for adjustable output and feedback"
+            ]
+          }
+        ]
       },
       "generated_directory": "components/U2"
     },

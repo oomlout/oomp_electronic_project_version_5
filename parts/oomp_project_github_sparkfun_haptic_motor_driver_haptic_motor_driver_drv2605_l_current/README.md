@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 10 eligible references (80.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 15 footprints. The last render placed 6 component models. Check model coverage for I2C0, U1. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **8 of 9 eligible references (88.9%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 15 footprints. The last render placed 6 component models. Check model coverage for I2C0, U1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,7 +49,6 @@ OOMP matched **8 of 10 eligible references (80.0%)**. Those matches cover 5 dist
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| I2C0 | JUMPER-PAD-3-NC_BY_PASTE | PAD-JUMPER-3-NC_BY_PASTE_YES_SILK_FULL_BOX | No supported OOMP component family could be inferred. |
 | U1 | DRV2605L | VSSOP-10 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -66,7 +65,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a6bc7e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_haptic_motor_driver_haptic_motor_driver_drv2605_l_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [example_0008](../board_pattern_driver/example/example_0008/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [motor](../../navigation/board_pattern/drive/motor/README.md) / [example_0016](../board_pattern_drive_motor/example/example_0016/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Haptic Motor Driver DRV2605 L modules">](oomp_normalized/presentation/module_square.svg)
 

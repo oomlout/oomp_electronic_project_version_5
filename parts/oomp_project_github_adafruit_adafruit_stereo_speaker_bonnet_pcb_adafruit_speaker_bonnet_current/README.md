@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **12 of 22 eligible references (54.5%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 36 other references. The PCB contains 32 footprints. Assembly placement coverage is unavailable.
+OOMP matched **14 of 22 eligible references (63.6%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 36 other references. The PCB contains 32 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -27,6 +27,7 @@ OOMP matched **12 of 22 eligible references (54.5%)**. Those matches cover 6 dis
 | C2, C3 | 2 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | CONN1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_25_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_25_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP2, JP4, JP5 | 3 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| LEFT0, RIGHT0 | 2 | [`electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t`](https://oom.lt/electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | R1 | 1 | [`electronic_resistor_0805_220000_ohm`](https://oom.lt/electronic_resistor_0805_220000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2 | 1 | [`electronic_resistor_0805_100000_ohm`](https://oom.lt/electronic_resistor_0805_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
@@ -38,8 +39,6 @@ OOMP matched **12 of 22 eligible references (54.5%)**. Those matches cover 6 dis
 | FB2 | Ferrite | 0805-NO | The component value could not be normalized into an OOMP ID. |
 | FB3 | Ferrite | 0805-NO | The component value could not be normalized into an OOMP ID. |
 | FB4 | Ferrite | 0805-NO | The component value could not be normalized into an OOMP ID. |
-| LEFT0 | MAX98357A | QFN16_3MM | No supported OOMP component family could be inferred. |
-| RIGHT0 | MAX98357A | QFN16_3MM | PCB pad count or mounting type conflicts with the inferred part. |
 | RPI1 | RASPBERRYPI_BPLUS_BONNET_THMSMT | PI_BONNET_THMSMT | PCB pad count or mounting type conflicts with the inferred part. |
 | X1 | 3.5mm | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 | X2 | 3.5mm | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
@@ -59,7 +58,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9e0caa) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_stereo_speaker_bonnet_pcb_adafruit_speaker_bonnet_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [amplifier](../../navigation/board_pattern/audio/amplifier/README.md) / [example_0002](../board_pattern_audio_amplifier/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [amplifier](../../navigation/board_pattern/audio/amplifier/README.md) / [example_0002](../board_pattern_audio_amplifier/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Speaker Bonnet modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -75,8 +74,8 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Amplifier · LEFT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9e0caa&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [max98357a](../../navigation/functional_block/audio/amplifier/max98357a/README.md) / [example_0002](../functional_block_audio_amplifier_max98357a/example/example_0002/README.md) | LEFT0 MAX98357A (unmatched) · FB3 Ferrite (unmatched) · FB4 Ferrite (unmatched) · C7 DNP (unmatched) · C8 DNP (unmatched) |
-| [B2 · Amplifier · RIGHT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9e0caa&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [max98357a](../../navigation/functional_block/audio/amplifier/max98357a/README.md) / [example_0003](../functional_block_audio_amplifier_max98357a/example/example_0003/README.md) | RIGHT0 MAX98357A (unmatched) · FB1 Ferrite (unmatched) · FB2 Ferrite (unmatched) · C4 DNP (unmatched) · C5 DNP (unmatched) |
+| [B1 · Amplifier · LEFT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9e0caa&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [max98357a](../../navigation/functional_block/audio/amplifier/max98357a/README.md) / [example_0002](../functional_block_audio_amplifier_max98357a/example/example_0002/README.md) | [LEFT0 MAX98357A](https://oom.lt/electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t) · FB3 Ferrite (unmatched) · FB4 Ferrite (unmatched) · C7 DNP (unmatched) · C8 DNP (unmatched) |
+| [B2 · Amplifier · RIGHT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9e0caa&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [max98357a](../../navigation/functional_block/audio/amplifier/max98357a/README.md) / [example_0003](../functional_block_audio_amplifier_max98357a/example/example_0003/README.md) | [RIGHT0 MAX98357A](https://oom.lt/electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t) · FB1 Ferrite (unmatched) · FB2 Ferrite (unmatched) · C4 DNP (unmatched) · C5 DNP (unmatched) |
 
 <a name="circuit-2"></a>
 ### Rail bias · R2 · 100K

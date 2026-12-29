@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **20 of 30 eligible references (66.7%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 41 other references. The PCB contains 47 footprints. The last render placed 20 component models. Check model coverage for S2, Y1, JP1, A4, U3, U5, S1, D1, U1, U2.
+OOMP matched **22 of 29 eligible references (75.9%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 42 other references. The PCB contains 47 footprints. The last render placed 20 component models. Check model coverage for S2, Y1, JP1, A4, U3, U5, S1, D1, U1, U2.
 
 ### Matched parts
 
@@ -44,19 +44,18 @@ OOMP matched **20 of 30 eligible references (66.7%)**. Those matches cover 9 dis
 | C5 | 1 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C6 | 1 | [`electronic_capacitor_0603_4_7_micro_farad`](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C7, C8 | 2 | [`electronic_capacitor_1206_4_7_micro_farad`](https://oom.lt/electronic_capacitor_1206_4_7_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1 | 1 | [`electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f`](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | LED1, LED2, LED3, LED4 | 4 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R6, R7, R8 | 4 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2, R3 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4, R5 | 2 | [`electronic_resistor_0603_22_ohm`](https://oom.lt/electronic_resistor_0603_22_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| S1 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| A4 | SEWTAP9 | PETAL-LONG-1-2SIDE | No supported OOMP component family could be inferred. |
-| D1 | B340A | SMA-DIODE | Component family was inferred, but package size was not. |
 | JP1 | JST-2 | JST-2-SMD | No supported OOMP component family could be inferred. |
-| S1 | SWITCH-DPDTAYZ0202 | AYZ0202 | No supported OOMP component family could be inferred. |
 | S2 | !RESET | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
 | U1 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | MIC5219 | SOT23-5 | No supported OOMP component family could be inferred. |
@@ -78,7 +77,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b730e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pad_arduino_usb_lilypad_arduino_usb_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [wearable](../../navigation/board_pattern/mcu_breakout/wearable/README.md) / [example_0003](../board_pattern_mcu_breakout_wearable/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0015](../board_pattern_mcu_avr/example/example_0015/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lilypad Arduino USB modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -152,7 +151,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B15 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b730e&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0388](../functional_block_analog_diode/example/example_0388/README.md) | D1 B340A (unmatched) |
+| [B15 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b730e&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0388](../functional_block_analog_diode/example/example_0388/README.md) | [D1 B340A](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) |
 
 <a name="circuit-9"></a>
 ### Resonator · Y1 · 8MHz
@@ -208,7 +207,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B23 · Input switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b730e&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0025](../functional_block_power_supply_input_switch/example/example_0025/README.md) | S1 SWITCH-DPDTAYZ0202 (unmatched) |
+| [B23 · Input switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b730e&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0025](../functional_block_power_supply_input_switch/example/example_0025/README.md) | [S1 SWITCH-DPDTAYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

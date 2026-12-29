@@ -70,7 +70,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f3be7c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_roshamglo_spark_fun_roshamglo_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [game_controller](../../navigation/board_pattern/game_controller/README.md) / [infrared](../../navigation/board_pattern/game_controller/infrared/README.md) / [example_0001](../board_pattern_game_controller_infrared/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0039](../board_pattern_input/example/example_0039/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Roshamglo modules">](oomp_normalized/presentation/module_square.svg)
 

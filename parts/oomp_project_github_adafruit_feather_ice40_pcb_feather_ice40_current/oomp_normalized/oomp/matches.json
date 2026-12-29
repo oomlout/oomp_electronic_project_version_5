@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "fae38fb2c27f04e4589c379a6374a9437d6013d9d9fc84b4590a98335a20b2b3",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "2e2cf09935030f64536cbc633e970ea58a692b09a1cd57750cee054ad238098e",
   "pcb_sha256": "40994505a0a5daa8034593cc3dc1f24785a674ab516030b0bba5be5bf8c35f1a",
   "references": {
     "C1": {
@@ -231,29 +231,29 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.4625,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+          "score": 0.4523,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+          "score": 0.449,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.425,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.425,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_onsemi_1n4148w",
-          "score": 0.4163,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_switching_sod_123_st_semtech_1n4148w",
-          "score": 0.3904,
           "reasons": [
             "same component family"
           ]
@@ -305,8 +305,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.3023,
+          "oomp_id": "electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f",
+          "score": 0.3178,
           "reasons": [
             "same component family"
           ]
@@ -358,8 +358,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.3023,
+          "oomp_id": "electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f",
+          "score": 0.3178,
           "reasons": [
             "same component family"
           ]
@@ -1088,17 +1088,40 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "SW_SPST",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "missing schematic pins"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_switch_tactile_surface_mount_ck_kmr221nglfs",
+          "score": 0.9,
+          "reasons": [
+            "missing schematic pins"
+          ]
+        }
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "77346f4b93e5",
+        "wiring": "da5f3b995932",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 11.11111111,
+          "h_percent": 10.0
+        },
+        "contacts": "missing schematic pins",
+        "order_confirmed": false,
+        "reason": "missing schematic pins"
+      }
     },
     "U1": {
       "status": "unmatched",

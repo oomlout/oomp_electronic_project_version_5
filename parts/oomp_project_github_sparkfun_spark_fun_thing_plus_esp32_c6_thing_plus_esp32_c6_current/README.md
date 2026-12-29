@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **29 of 43 eligible references (67.4%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 135 other references. The PCB contains 125 footprints. The last render placed 25 component models. Check model coverage for RESET0, U1, J1, Q1, J2, Q2, U4, BOOT0, U2, J3, D5, U3, D3, J5. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **30 of 43 eligible references (69.8%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 135 other references. The PCB contains 125 footprints. The last render placed 25 component models. Check model coverage for RESET0, U1, J1, Q1, J2, Q2, U4, BOOT0, U2, J3, D5, U3, D3, J5. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -50,6 +50,7 @@ OOMP matched **29 of 43 eligible references (67.4%)**. Those matches cover 11 di
 | R2, R3 | 2 | [`electronic_resistor_0603_5100_ohm`](https://oom.lt/electronic_resistor_0603_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4, R9, R10 | 3 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6, R12 | 2 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U4 | 1 | [`electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10`](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -68,7 +69,6 @@ OOMP matched **29 of 43 eligible references (67.4%)**. Those matches cover 11 di
 | U1 | ESP32-C6-WROOM-1-NARROW | ESP32-C6-WROOM-1-NARROW | No supported OOMP component family could be inferred. |
 | U2 | RT9080-33GJ5 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U3 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U4 | MAX17048 | DFN-8 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -84,7 +84,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=073941) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_esp32_c6_thing_plus_esp32_c6_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [esp32](../../navigation/board_pattern/mcu_breakout/esp32/README.md) / [example_0001](../board_pattern_mcu_breakout_esp32/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [esp32](../../navigation/board_pattern/mcu/esp32/README.md) / [example_0001](../board_pattern_mcu_esp32/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Thing Plus ESP32 C6 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -203,7 +203,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B25 · Fuel gauge · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=073941&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0010](../functional_block_battery_fuel_gauge/example/example_0010/README.md) | U4 MAX17048 (unmatched) |
+| [B25 · Fuel gauge · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=073941&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0010](../functional_block_battery_fuel_gauge/example/example_0010/README.md) | [U4 MAX17048](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) |
 
 <a name="circuit-14"></a>
 ### Strap · 4 × JUMPER-SMT_2_NC_TRACE_SILK · JUMPER-COMBO_2_NC_TRACE + 2 more

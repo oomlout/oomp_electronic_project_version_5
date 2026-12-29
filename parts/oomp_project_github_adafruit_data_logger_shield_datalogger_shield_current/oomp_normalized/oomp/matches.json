@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "980d86f55d209cceb06b5e1f0874955d812d087f84b29d0ac187de8912039117",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "62a8990bc0f0ca0815a26094be9b1107901ad877921841c9a3b1c916ffd18293",
   "pcb_sha256": "313683b38b6fab6aaf35a04a021f4d887ffe03860c69347961ebec9131d32eb8",
   "references": {
     "#+3V1": {
@@ -814,21 +814,22 @@
       "candidates": []
     },
     "IC2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_clock_management_real_time_clock_calendar_dip_8_maxim_integrated_ds1307n_plus",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_clock_management_real_time_clock_calendar_dip_8_maxim_integrated_ds1307n_plus",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "DS1307",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "IC3": {
       "status": "unmatched",

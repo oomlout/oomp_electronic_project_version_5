@@ -69,7 +69,7 @@ OOMP matched **3 of 23 eligible references (13.0%)**. Those matches cover 1 dist
 | R3 | 10K | 0207_10 | Component family was inferred, but package size was not. |
 | R5 | 1K | 0207_10 | Component family was inferred, but package size was not. |
 | S1 | 10-XX | B3F-10XX | No supported OOMP component family could be inferred. |
-| XTL1 | 8.0MHz | CERM_OSC | Component family was inferred, but package size was not. |
+| XTL1 | 8.0MHz | CERM_OSC | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -89,7 +89,7 @@ The last fabrication report lists **140 DRC violations** (76 errors and 64 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=99532e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_tv_b_gone_kit_tv_b_gone_3_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [remote_control](../../navigation/board_pattern/remote_control/README.md) / [infrared](../../navigation/board_pattern/remote_control/infrared/README.md) / [example_0002](../board_pattern_remote_control_infrared/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [infrared](../../navigation/board_pattern/interface/infrared/README.md) / [example_0005](../board_pattern_interface_infrared/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="TV-B-Gone 3 modules">](oomp_normalized/presentation/module_square.svg)
 

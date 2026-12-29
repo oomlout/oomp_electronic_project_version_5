@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **18 of 20 eligible references (90.0%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 44 other references. The PCB contains 37 footprints. The last render placed 15 component models. Check model coverage for X2, X1, SW1. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **19 of 20 eligible references (95.0%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 44 other references. The PCB contains 37 footprints. The last render placed 15 component models. Check model coverage for X2, X1, SW1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -56,13 +56,13 @@ OOMP matched **18 of 20 eligible references (90.0%)**. Those matches cover 13 di
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$18, U$19 | 2 | [`mechanical_mounting_hole_2_2_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_2_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | X1 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_3_pin_jst_sm03b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_3_pin_jst_sm03b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| X2 | 1 | [`electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12`](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | SW1 | MSS12C02LS | SPDT_SMT_SSSS811101 | No supported OOMP component family could be inferred. |
-| X2 | USB TYPE C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -82,7 +82,7 @@ The last fabrication report lists **122 DRC violations** (20 errors and 102 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4261b2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_updi_friend_pcb_adafruit_updi_friend_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programmer](../../navigation/board_pattern/programmer/README.md) / [updi](../../navigation/board_pattern/programmer/updi/README.md) / [example_0001](../board_pattern_programmer_updi/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programming](../../navigation/board_pattern/programming/README.md) / [updi](../../navigation/board_pattern/programming/updi/README.md) / [example_0001](../board_pattern_programming_updi/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit UPDI Friend modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -154,7 +154,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · USB · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4261b2&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0049](../functional_block_connector_usb/example/example_0049/README.md) | X2 USB TYPE C (unmatched) |
+| [B9 · USB · X2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4261b2&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0049](../functional_block_connector_usb/example/example_0049/README.md) | [X2 USB TYPE C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) |
 
 <a name="circuit-9"></a>
 ### Switch · SW1 · MSS12C02LS

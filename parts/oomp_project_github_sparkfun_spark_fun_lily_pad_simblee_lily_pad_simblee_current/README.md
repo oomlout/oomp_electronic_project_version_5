@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 21 eligible references (61.9%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 40 other references. The PCB contains 37 footprints. Assembly placement coverage is unavailable.
+OOMP matched **14 of 21 eligible references (66.7%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 40 other references. The PCB contains 37 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -32,6 +32,7 @@ OOMP matched **13 of 21 eligible references (61.9%)**. Those matches cover 9 dis
 | R1, R9 | 2 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2, R3 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4, R5 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| S2 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | awaiting render |
 
 ### Unmatched parts
 
@@ -40,7 +41,6 @@ OOMP matched **13 of 21 eligible references (61.9%)**. Those matches cover 9 dis
 | D1 | BAT20JFILM | SOD-323 | Component family was inferred, but package size was not. |
 | JP1 | LiPo | JST-2-SMD | No supported OOMP component family could be inferred. |
 | JP2 | ARDUINO_SERIAL_PROGRAMSMD | 1X06-SMD | PCB pad count or mounting type conflicts with the inferred part. |
-| S2 | DPDT | AYZ0202 | No supported OOMP component family could be inferred. |
 | S3 | Reset | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
 | U1 | ADP160 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
@@ -60,7 +60,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00c071) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_lily_pad_simblee_lily_pad_simblee_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [simblee](../../navigation/board_pattern/mcu_breakout/simblee/README.md) / [example_0001](../board_pattern_mcu_breakout_simblee/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [example_0001](../board_pattern_mcu/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lily Pad Simblee modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -153,7 +153,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Enable · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00c071&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [enable](../../navigation/functional_block/configuration/enable/README.md) / [example_0003](../functional_block_configuration_enable/example/example_0003/README.md) | S2 DPDT (unmatched) |
+| [B11 · Enable · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=00c071&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [enable](../../navigation/functional_block/configuration/enable/README.md) / [example_0003](../functional_block_configuration_enable/example/example_0003/README.md) | [S2 DPDT](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 
 <a name="circuit-12"></a>
 ### Power · JST · JP1 · 2 pads · 2 mm

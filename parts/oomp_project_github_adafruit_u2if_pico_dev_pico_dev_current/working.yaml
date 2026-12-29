@@ -84,6 +84,19 @@ project_review_notes: []
 project_sparse_checkout: true
 project_version: current
 regenerate_pngs: false
+source:
+  files:
+  - working.kicad_pcb
+  - fp-lib-table
+  - sym-lib-table
+  folder: original
+  format: kicad
+  warnings:
+  - No saved schematic.
+  - 'fp-lib-table: unavailable local dependency footprint/MCU_RaspberryPi_and_Boards.pretty'
+  - 'fp-lib-table: unavailable local dependency footprint/oled_ssd1306.pretty'
+  - 'sym-lib-table: unavailable local dependency lib/MCU_RaspberryPi_and_Boards.lib'
+  - 'sym-lib-table: unavailable local dependency lib/oled_ssd1306.lib'
 taxonomy_1: oomp
 taxonomy_10: ''
 taxonomy_11: ''

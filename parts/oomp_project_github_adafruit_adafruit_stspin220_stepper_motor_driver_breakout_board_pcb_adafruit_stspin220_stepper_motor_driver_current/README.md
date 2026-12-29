@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 30 eligible references (80.0%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 61 other references. The PCB contains 62 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **25 of 30 eligible references (83.3%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 61 other references. The PCB contains 62 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -35,6 +35,7 @@ OOMP matched **24 of 30 eligible references (80.0%)**. Those matches cover 17 di
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1 | 1 | [`electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | awaiting render |
 | R2, R3 | 2 | [`electronic_resistor_0603_20000_ohm`](https://oom.lt/electronic_resistor_0603_20000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R4 | 1 | [`electronic_resistor_0603_60000_ohm`](https://oom.lt/electronic_resistor_0603_60000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5 | 1 | [`electronic_resistor_0603_33000_ohm`](https://oom.lt/electronic_resistor_0603_33000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R11, R12 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | RCOFF0 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -46,7 +47,6 @@ OOMP matched **24 of 30 eligible references (80.0%)**. Those matches cover 17 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | C4 | 47uF/16V | PANASONIC_C | Component family was inferred, but package size was not. |
-| R4 | 60K | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
 | RSNSA0 | 0.5Ω/1W | _1206 | The exact normalized component is not present in the OOMP parts directory. |
 | RSNSB0 | 0.5Ω/1W | _1206 | The exact normalized component is not present in the OOMP parts directory. |
 | VR1 | 10Ktrimmer | RTRIM3314J | No supported OOMP component family could be inferred. |
@@ -66,7 +66,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6a1dc0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_stspin220_stepper_motor_driver_breakout_board_pcb_adafruit_stspin220_stepper_motor_driver_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [stepper](../../navigation/board_pattern/driver/stepper/README.md) / [example_0004](../board_pattern_driver_stepper/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [stepper](../../navigation/board_pattern/drive/stepper/README.md) / [example_0004](../board_pattern_drive_stepper/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit STSPIN220 Stepper Motor Driver modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -81,7 +81,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Trimmer · VR1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6a1dc0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [trimmer](../../navigation/functional_block/analog/trimmer/README.md) / [example_0001](../functional_block_analog_trimmer/example/example_0001/README.md) | VR1 10Ktrimmer (unmatched) · R4 60K (unmatched) |
+| [B1 · Trimmer · VR1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6a1dc0&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [trimmer](../../navigation/functional_block/analog/trimmer/README.md) / [example_0001](../functional_block_analog_trimmer/example/example_0001/README.md) | VR1 10Ktrimmer (unmatched) · [R4 60K](https://oom.lt/electronic_resistor_0603_60000_ohm) |
 
 <a name="circuit-2"></a>
 ### Timing · ROFF0 · 47K

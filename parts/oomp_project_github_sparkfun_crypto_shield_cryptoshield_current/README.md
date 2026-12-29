@@ -46,7 +46,7 @@ OOMP matched **27 of 39 eligible references (69.2%)**. Those matches cover 11 di
 | U2 | 33mhz | CRYSTAL-OSC-SMD-5X3.2 | No supported OOMP component family could be inferred. |
 | U3 | ID-12/20SMD | ID-12_SMD | No supported OOMP component family could be inferred. |
 | U4 | ARDUINO_R3_SHIELD | UNO_R3_SHIELD | No supported OOMP component family could be inferred. |
-| U5 | ATAES132 | SOIC8 | No supported OOMP component family could be inferred. |
+| U5 | ATAES132 | SOIC8 | Check device revision |
 | U6 | AT97SC3204T | TSSOP28 | No supported OOMP component family could be inferred. |
 | U7 | DS3231M | SOIC8 | No supported OOMP component family could be inferred. |
 | U8 | ATSHA204_SOIC8 | SOIC8 | No supported OOMP component family could be inferred. |
@@ -66,7 +66,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a87b0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_crypto_shield_cryptoshield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [security_shield](../../navigation/board_pattern/security_shield/README.md) / [i2c](../../navigation/board_pattern/security_shield/i2c/README.md) / [example_0001](../board_pattern_security_shield_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [security](../../navigation/board_pattern/security/README.md) / [example_0002](../board_pattern_security/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="cryptoshield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -211,7 +211,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B22 · Eeprom · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a87b0&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [ataes132](../../navigation/functional_block/memory/eeprom/ataes132/README.md) / [example_0001](../functional_block_memory_eeprom_ataes132/example/example_0001/README.md)<br>↳ Local bypass · C7 0.1uF · 3.3V to GND (inferred, 2.60 mm) | U5 ATAES132 (unmatched) |
+| [B22 · Eeprom · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a87b0&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [ataes132](../../navigation/functional_block/memory/eeprom/ataes132/README.md) / [example_0001](../functional_block_memory_eeprom_ataes132/example/example_0001/README.md)<br>↳ Local bypass · C7 0.1uF · 3.3V to GND (inferred, 2.60 mm) | [U5 ATAES132](https://oom.lt/electronic_ic_memory_secure_serial_eeprom_soic_8_microchip_technology_ataes132a_sheq_b) (candidate) |
 | [B28 · Local bypass for U5 (inferred) · C7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7a87b0&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1169](../functional_block_power_supply_bypass/example/example_1169/README.md) | [C7 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-18"></a>

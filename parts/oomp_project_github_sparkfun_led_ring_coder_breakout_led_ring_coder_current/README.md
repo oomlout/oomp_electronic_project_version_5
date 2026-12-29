@@ -54,7 +54,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=45de4d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_led_ring_coder_breakout_led_ring_coder_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [led_ring](../../navigation/board_pattern/lighting/led_ring/README.md) / [example_0001](../board_pattern_lighting_led_ring/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0019](../board_pattern_lighting/example/example_0019/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="LED Ring Coder modules">](oomp_normalized/presentation/module_square.svg)
 

@@ -1,5 +1,5 @@
 {
-  "count": 11,
+  "count": 8,
   "components": [
     {
       "reference": "C8",
@@ -257,6 +257,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7",
+            "score": 0.157,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_1000_volt_3_1_amp_vishay_intertech_irfbg30pbf",
             "score": 0.1443,
             "reasons": [
@@ -271,22 +278,15 @@
             ]
           },
           {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_diodes_incorporated_dmg2305ux_7",
+            "score": 0.1365,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_12_volt_4_3_amp_infineon_technologies_irlml6401trpbf",
             "score": 0.1363,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-            "score": 0.1334,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_400_volt_3_1_amp_vishay_intertech_irfr320trpbf",
-            "score": 0.1331,
             "reasons": [
               "same component family"
             ]
@@ -294,146 +294,6 @@
         ]
       },
       "generated_directory": "components/Q5"
-    },
-    {
-      "reference": "R2",
-      "fields": {
-        "reference": "R2",
-        "value": "49.9 1/2W",
-        "footprint": "1206",
-        "library_id": "working-eagle-import:49.9OHM-1206-1/2W-1%",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_resistor_1206_49_9_ohm",
-        "inferred": {
-          "kind": "resistor",
-          "package_size": "1206",
-          "value": "49.9 1/2W",
-          "mpn": null
-        },
-        "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_resistor_0603_49_9_ohm",
-            "score": 0.747,
-            "reasons": [
-              "same component family",
-              "same normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0402_49_9_ohm",
-            "score": 0.7455,
-            "reasons": [
-              "same component family",
-              "same normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0805_49_9_ohm",
-            "score": 0.7455,
-            "reasons": [
-              "same component family",
-              "same normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_47_ohm",
-            "score": 0.7124,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_56_ohm",
-            "score": 0.6944,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/R2"
-    },
-    {
-      "reference": "R8",
-      "fields": {
-        "reference": "R8",
-        "value": "12.4k",
-        "footprint": "0603",
-        "library_id": "working-eagle-import:12.4KOHM-0603-1/10W-1%",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_resistor_0603_12400_ohm",
-        "inferred": {
-          "kind": "resistor",
-          "package_size": "0603",
-          "value": "12.4k",
-          "mpn": null
-        },
-        "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_12000_ohm",
-            "score": 0.7226,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_15000_ohm",
-            "score": 0.6736,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
-            "score": 0.6661,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_18000_ohm",
-            "score": 0.6182,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_8200_ohm",
-            "score": 0.6061,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/R8"
     },
     {
       "reference": "U1",
@@ -463,35 +323,6 @@
         "candidates": []
       },
       "generated_directory": "components/U1"
-    },
-    {
-      "reference": "U3",
-      "fields": {
-        "reference": "U3",
-        "value": "W5500",
-        "footprint": "LQFP-48",
-        "library_id": "working-eagle-import:W5500",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "W5500",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U3"
     },
     {
       "reference": "U5",

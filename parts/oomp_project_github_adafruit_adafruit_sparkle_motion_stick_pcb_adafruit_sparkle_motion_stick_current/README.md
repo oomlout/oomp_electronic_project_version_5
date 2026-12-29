@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **21 of 32 eligible references (65.6%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 65 other references. The PCB contains 59 footprints. Assembly placement coverage is unavailable.
+OOMP matched **22 of 32 eligible references (68.8%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 65 other references. The PCB contains 59 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -28,6 +28,7 @@ OOMP matched **21 of 32 eligible references (65.6%)**. Those matches cover 10 di
 | C4, C10 | 2 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D3 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D4 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| IC5 | 1 | [`electronic_ic_logic_dual_buffer_tssop_6_nexperia_74lvc2g34gw_125`](https://oom.lt/electronic_ic_logic_dual_buffer_tssop_6_nexperia_74lvc2g34gw_125) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R5, R6, R7, R8 | 5 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R9 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -41,7 +42,6 @@ OOMP matched **21 of 32 eligible references (65.6%)**. Those matches cover 10 di
 | E$1 | — | ADAFRUIT_5MM | No supported OOMP component family could be inferred. |
 | IC1 | CH343P | QFN16_3MM | No supported OOMP component family could be inferred. |
 | IC2 | ICS-43434 | SPH0645LM4H | No supported OOMP component family could be inferred. |
-| IC5 | 74LVC2G34GW | SC70-6L | No supported OOMP component family could be inferred. |
 | LED1 | WS2812B_SK6805_1515 | SK6805_1515 | Component family was inferred, but package size was not. |
 | O1 | GENERIC_IR_RECV_IRM-H6XXT | IRM-H6XXT | No supported OOMP component family could be inferred. |
 | PTC1 | 6V 2A | 0805-NO | No supported OOMP component family could be inferred. |
@@ -64,7 +64,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6a95c0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_sparkle_motion_stick_pcb_adafruit_sparkle_motion_stick_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting_controller](../../navigation/board_pattern/lighting_controller/README.md) / [wifi](../../navigation/board_pattern/lighting_controller/wifi/README.md) / [example_0001](../board_pattern_lighting_controller_wifi/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [controller](../../navigation/board_pattern/lighting/controller/README.md) / [example_0008](../board_pattern_lighting_controller/example/example_0008/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Sparkle Motion Stick modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -91,7 +91,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Buffer · IC5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6a95c0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [example_0005](../functional_block_communication_buffer/example/example_0005/README.md) | IC5 74LVC2G34GW (unmatched) · [R13 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R14 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+| [B2 · Buffer · IC5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6a95c0&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [example_0005](../functional_block_communication_buffer/example/example_0005/README.md) | [IC5 74LVC2G34GW](https://oom.lt/electronic_ic_logic_dual_buffer_tssop_6_nexperia_74lvc2g34gw_125) · [R13 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [R14 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
 
 <a name="circuit-3"></a>
 ### Indicator · D4 · GREEN

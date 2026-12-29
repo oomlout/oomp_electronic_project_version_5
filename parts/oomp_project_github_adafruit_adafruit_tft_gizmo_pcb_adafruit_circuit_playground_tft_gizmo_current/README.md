@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 34 eligible references (38.2%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 41 other references. The PCB contains 46 footprints. Assembly placement coverage is unavailable.
+OOMP matched **14 of 34 eligible references (41.2%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 41 other references. The PCB contains 46 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -30,6 +30,7 @@ OOMP matched **13 of 34 eligible references (38.2%)**. Those matches cover 7 dis
 | R2, R5 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R4 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R12, R13 | 2 | [`electronic_resistor_0603_100_ohm`](https://oom.lt/electronic_resistor_0603_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U5 | 1 | [`electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr`](https://oom.lt/electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 
 ### Unmatched parts
 
@@ -53,7 +54,6 @@ OOMP matched **13 of 34 eligible references (38.2%)**. Those matches cover 7 dis
 | TP11 | SEWTAP_SMTNUTM3 | SMT_NUT_3MM | Component family was inferred, but package size was not. |
 | TP12 | SEWTAP_SMTNUTM3 | SMT_NUT_3MM | Component family was inferred, but package size was not. |
 | TP13 | SEWTAP_SMTNUTM3 | SMT_NUT_3MM | Component family was inferred, but package size was not. |
-| U5 | PAM8302AASCR | MSOP8_0.65MM | No supported OOMP component family could be inferred. |
 | U$1 | CON_MOLEX_2P | 53398-0271 | No supported OOMP component family could be inferred. |
 | VR2 | 10K trim | TRIMPOT_BOURNS_3303W | No supported OOMP component family could be inferred. |
 
@@ -71,7 +71,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b2ad74) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tft_gizmo_pcb_adafruit_circuit_playground_tft_gizmo_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_shield](../../navigation/board_pattern/host_shield/README.md) / [display](../../navigation/board_pattern/host_shield/display/README.md) / [example_0001](../board_pattern_host_shield_display/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [tft](../../navigation/board_pattern/display/tft/README.md) / [example_0033](../board_pattern_display_tft/example/example_0033/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Circuit Playground TFT Gizmo modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -103,7 +103,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Amplifier · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b2ad74&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0029](../functional_block_audio_amplifier/example/example_0029/README.md) | U5 PAM8302AASCR (unmatched) · VR2 10K trim (unmatched) · [C13 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R13 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C9 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R12 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
+| [B3 · Amplifier · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b2ad74&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0029](../functional_block_audio_amplifier/example/example_0029/README.md) | [U5 PAM8302AASCR](https://oom.lt/electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr) · VR2 10K trim (unmatched) · [C13 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R13 100](https://oom.lt/electronic_resistor_0603_100_ohm) · [C9 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [R12 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
 
 <a name="circuit-4"></a>
 ### Clamp · 2 × 3.6V

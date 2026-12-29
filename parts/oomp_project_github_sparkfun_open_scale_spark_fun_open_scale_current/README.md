@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **49 of 67 eligible references (73.1%)**. Those matches cover 20 distinct catalogue entries. The matcher excluded 59 other references. The PCB contains 75 footprints. The last render placed 39 component models. Check model coverage for J1, Q3, JP9, D2, D3, Y2, Q4, JP4, U1, F1, U6, L1, Q2, JP7, U4, JP5, C9, S2, D1, JP6, U3, SJ2, JP11, Q1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **52 of 65 eligible references (80.0%)**. Those matches cover 23 distinct catalogue entries. The matcher excluded 61 other references. The PCB contains 75 footprints. The last render placed 39 component models. Check model coverage for J1, Q3, JP9, D2, D3, Y2, Q4, JP4, U1, F1, U6, L1, Q2, JP7, U4, JP5, C9, S2, D1, JP6, U3, SJ2, JP11, Q1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -42,6 +42,7 @@ OOMP matched **49 of 67 eligible references (73.1%)**. Those matches cover 20 di
 | C1, C3, C6, C7, C8, C10, C11, C14, C16 | 9 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C2, C5 | 2 | [`electronic_capacitor_0603_47_pico_farad`](https://oom.lt/electronic_capacitor_0603_47_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C4, C12, C13 | 3 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C9 | 1 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | D1 | 1 | [`electronic_led_1206_yellow`](https://oom.lt/electronic_led_1206_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | D2 | 1 | [`electronic_led_1206_green`](https://oom.lt/electronic_led_1206_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | D3 | 1 | [`electronic_led_1206_blue`](https://oom.lt/electronic_led_1206_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
@@ -59,16 +60,16 @@ OOMP matched **49 of 67 eligible references (73.1%)**. Those matches cover 20 di
 | R17 | 1 | [`electronic_resistor_0603_8200_ohm`](https://oom.lt/electronic_resistor_0603_8200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | U1 | 1 | [`electronic_ic_converter_load_cell_amplifier_sop_16_avia_semiconductor_hx711`](https://oom.lt/electronic_ic_converter_load_cell_amplifier_sop_16_avia_semiconductor_hx711) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
+| U3 | 1 | [`electronic_ic_sensor_temperature_sot_563_texas_instruments_tmp102aidrlr`](https://oom.lt/electronic_ic_sensor_temperature_sot_563_texas_instruments_tmp102aidrlr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| U6 | 1 | [`electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r`](https://oom.lt/electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C9 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
 | F1 | PTCSMD | PTC-1206 | No supported OOMP component family could be inferred. |
 | JP4 | Screw | SCREWTERMINAL-3.5MM-3_LOCK.007S | No supported OOMP component family could be inferred. |
 | JP5 | AVR_PRG | 2X3 | No supported OOMP component family could be inferred. |
-| JP6 | JUMPER-PAD-3-2OF3_NC_BY_PASTE | PAD-JUMPER-3-2OF3_NC_BY_PASTE_YES_SILK_FULL_BOX | No supported OOMP component family could be inferred. |
 | JP7 | USBSMD | USB-MINIB | No supported OOMP component family could be inferred. |
 | JP9 | FTDI_BASIC | FTDI_BASIC | No supported OOMP component family could be inferred. |
 | JP11 | Screw Terminals | SCREWTERMINAL-3.5MM-5 | No supported OOMP component family could be inferred. |
@@ -77,10 +78,7 @@ OOMP matched **49 of 67 eligible references (73.1%)**. Those matches cover 20 di
 | Q2 | 200mA/50V | SOT23-3 | Component family was inferred, but package size was not. |
 | Q4 | MOSFET-NCHANNEL2N7002PW | SOT323 | Component family was inferred, but package size was not. |
 | S2 | Reset | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
-| SJ2 | JUMPER-PAD-2-NC_BY_PASTE | PAD-JUMPER-2-NC_BY_PASTE_YES_SILK | No supported OOMP component family could be inferred. |
-| U3 | TMP102 | SOT563 | No supported OOMP component family could be inferred. |
 | U4 | ATMEGA328P_TQFP | TQFP32-08 | No supported OOMP component family could be inferred. |
-| U6 | FT231XS | SSOP20_L | No supported OOMP component family could be inferred. |
 | Y2 | 16MHZ | RESONATOR-SMD | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -97,7 +95,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3bf145) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_open_scale_spark_fun_open_scale_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [load_cell](../../navigation/board_pattern/sensor_breakout/load_cell/README.md) / [example_0001](../board_pattern_sensor_breakout_load_cell/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [load_cell](../../navigation/board_pattern/sensor/load_cell/README.md) / [example_0003](../board_pattern_sensor_load_cell/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun open Scale modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -153,7 +151,7 @@ The sensor measures environmental conditions and makes the readings available to
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Environmental sensor · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3bf145&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [tmp102](../../navigation/functional_block/sensor/environmental/tmp102/README.md) / [example_0001](../functional_block_sensor_environmental_tmp102/example/example_0001/README.md)<br>↳ Local bypass · C3 0.1uF · 3.3V to GND | U3 TMP102 (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B8 · Environmental sensor · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3bf145&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [tmp102](../../navigation/functional_block/sensor/environmental/tmp102/README.md) / [example_0001](../functional_block_sensor_environmental_tmp102/example/example_0001/README.md)<br>↳ Local bypass · C3 0.1uF · 3.3V to GND | [U3 TMP102](https://oom.lt/electronic_ic_sensor_temperature_sot_563_texas_instruments_tmp102aidrlr) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-6"></a>
 ### Capacitor · 4 × 0.1uF · 2 × 47pF
@@ -212,7 +210,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B29 · Usb uart · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3bf145&block=B29)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ft231](../../navigation/functional_block/communication/usb_uart/ft231/README.md) / [example_0004](../functional_block_communication_usb_uart_ft231/example/example_0004/README.md)<br>↳ Local bypass · C7 0.1uF · 5V to GND (inferred, 1.68 mm) | U6 FT231XS (unmatched) |
+| [B29 · Usb uart · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3bf145&block=B29)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ft231](../../navigation/functional_block/communication/usb_uart/ft231/README.md) / [example_0004](../functional_block_communication_usb_uart_ft231/example/example_0004/README.md)<br>↳ Local bypass · C7 0.1uF · 5V to GND (inferred, 1.68 mm) | [U6 FT231XS](https://oom.lt/electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r) |
 | [B47 · Local bypass for U6 (inferred) · C7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3bf145&block=B47)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1170](../functional_block_power_supply_bypass/example/example_1170/README.md) | [C7 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-12"></a>
@@ -305,7 +303,7 @@ A bypass capacitor sits between a rail and its return.
 | Circuit and taxonomy | Components |
 |---|---|
 | [B49 · 5V rail bypass · C13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3bf145&block=B49)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1044](../functional_block_power_supply_bypass/example/example_1044/README.md) | [C13 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
-| [B51 · 5V rail bypass · C9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3bf145&block=B51)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1182](../functional_block_power_supply_bypass/example/example_1182/README.md) | C9 10uF (unmatched) |
+| [B51 · 5V rail bypass · C9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3bf145&block=B51)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1182](../functional_block_power_supply_bypass/example/example_1182/README.md) | [C9 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 
 <a name="circuit-23"></a>
 ### Inductor · L1 · 3.3uH

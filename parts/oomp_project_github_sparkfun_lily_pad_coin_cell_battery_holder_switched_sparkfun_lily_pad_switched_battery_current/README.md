@@ -30,7 +30,7 @@ OOMP matched **0 of 2 eligible references (0.0%)**. Those matches cover 0 distin
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | BAT1 | 20mm coincell | BATTCON_20MM_4LEGS | No supported OOMP component family could be inferred. |
-| S1 | SWITCH-SPDTSMD | AYZ0202 | No supported OOMP component family could be inferred. |
+| S1 | SWITCH-SPDTSMD | AYZ0202 | check pole mapping |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -46,7 +46,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f085c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pad_coin_cell_battery_holder_switched_sparkfun_lily_pad_switched_battery_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [coin_cell](../../navigation/board_pattern/battery/coin_cell/README.md) / [switched](../../navigation/board_pattern/battery/coin_cell/switched/README.md) / [example_0001](../board_pattern_battery_coin_cell_switched/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [battery](../../navigation/board_pattern/power/battery/README.md) / [holder](../../navigation/board_pattern/power/battery/holder/README.md) / [example_0003](../board_pattern_power_battery_holder/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Sparkfun Lily Pad Switched Battery modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -71,7 +71,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Load switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f085c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0017](../functional_block_power_supply_load_switch/example/example_0017/README.md) | S1 SWITCH-SPDTSMD (unmatched) |
+| [B3 · Load switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f085c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0017](../functional_block_power_supply_load_switch/example/example_0017/README.md) | [S1 SWITCH-SPDTSMD](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

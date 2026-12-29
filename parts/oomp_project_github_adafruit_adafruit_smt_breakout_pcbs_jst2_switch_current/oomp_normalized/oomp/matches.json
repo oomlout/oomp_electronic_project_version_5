@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "fa110ee812b8373a6e00ed513cb5c001cac2289544e303485d35e6ab49a1ce28",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "92e9863f7f2fa78d1146dc84a71c847178cd4d8659832bd5e91d72ffdf946408",
   "pcb_sha256": "4a68471eee55aee9581b46d2040e76c7bc4f54fa536357b5c3817476951efaff",
   "references": {
     "FID1": {
@@ -42,17 +42,40 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "DPDT-EG1390",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "missing net corroboration"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b",
+          "score": 0.9,
+          "reasons": [
+            "missing net corroboration"
+          ]
+        }
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "569339354bf3",
+        "wiring": "0429af422f19",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "missing net corroboration",
+        "order_confirmed": false,
+        "reason": "missing net corroboration"
+      }
     },
     "U$1": {
       "status": "not_applicable",

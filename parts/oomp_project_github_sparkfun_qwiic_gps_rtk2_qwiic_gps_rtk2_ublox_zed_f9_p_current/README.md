@@ -64,7 +64,7 @@ OOMP matched **48 of 55 eligible references (87.3%)**. Those matches cover 20 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D2 | 0.5A/40V/420mV | SOD-323 | Component family was inferred, but package size was not. |
+| D2 | 0.5A/40V/420mV | SOD-323 | different land dimensions |
 | D6 | PRTR5V0U2F | SOT886 | Component family was inferred, but package size was not. |
 | E1 | SMA | SMA-EDGE | No supported OOMP component family could be inferred. |
 | E2 | SMA | SMA-EDGE | No supported OOMP component family could be inferred. |
@@ -86,7 +86,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f2213) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_gps_rtk2_qwiic_gps_rtk2_ublox_zed_f9_p_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [breakout](../../navigation/board_pattern/gnss/breakout/README.md) / [example_0005](../board_pattern_gnss_breakout/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0017](../board_pattern_gnss/example/example_0017/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic GPS RTK2 ublox ZED-F9P modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -161,7 +161,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Diode · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f2213&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0481](../functional_block_analog_diode/example/example_0481/README.md) | D2 0.5A/40V/420mV (unmatched) |
+| [B11 · Diode · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6f2213&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0481](../functional_block_analog_diode/example/example_0481/README.md) | [D2 0.5A/40V/420mV](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) |
 
 <a name="circuit-9"></a>
 ### Rail bias · R15 · 100k

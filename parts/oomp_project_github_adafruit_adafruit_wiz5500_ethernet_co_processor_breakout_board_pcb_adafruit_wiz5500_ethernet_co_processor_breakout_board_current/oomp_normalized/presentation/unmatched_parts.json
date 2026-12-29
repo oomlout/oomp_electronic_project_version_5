@@ -1,105 +1,6 @@
 {
-  "count": 6,
+  "count": 3,
   "components": [
-    {
-      "reference": "IC1",
-      "fields": {
-        "reference": "IC1",
-        "value": "74AHC1G125",
-        "footprint": "SOT23-5L",
-        "library_id": "working-eagle-import:74AHC1G125",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "74AHC1G125",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/IC1"
-    },
-    {
-      "reference": "R1",
-      "fields": {
-        "reference": "R1",
-        "value": "12.4K",
-        "footprint": "_0402NO",
-        "library_id": "working-eagle-import:RESISTOR_0402NO",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_resistor_0402_12400_ohm",
-        "inferred": {
-          "kind": "resistor",
-          "package_size": "0402",
-          "value": "12.4K",
-          "mpn": null
-        },
-        "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_12000_ohm",
-            "score": 0.7226,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_15000_ohm",
-            "score": 0.6736,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
-            "score": 0.6661,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_18000_ohm",
-            "score": 0.6182,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_8200_ohm",
-            "score": 0.605,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/R1"
-    },
     {
       "reference": "U1",
       "fields": {
@@ -115,48 +16,27 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_logic_hex_buffer_level_shifter_tssop_16_nexperia_74hc4050pw_118",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "74HC4050PWR",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "Check the package and manufacturer suffix."
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_logic_hex_buffer_level_shifter_tssop_16_nexperia_74hc4050pw_118",
+            "score": 0.9,
+            "reasons": [
+              "Check the package and manufacturer suffix."
+            ]
+          }
+        ]
       },
       "generated_directory": "components/U1"
-    },
-    {
-      "reference": "U$1",
-      "fields": {
-        "reference": "U$1",
-        "value": "W5500",
-        "footprint": "LQFP48",
-        "library_id": "working-eagle-import:WIZNET_W5500",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "W5500",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U_1"
     },
     {
       "reference": "X1",

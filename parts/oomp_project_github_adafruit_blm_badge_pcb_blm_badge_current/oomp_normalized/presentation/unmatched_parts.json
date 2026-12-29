@@ -1,5 +1,5 @@
 {
-  "count": 16,
+  "count": 13,
   "components": [
     {
       "reference": "BATT1",
@@ -29,35 +29,6 @@
         "candidates": []
       },
       "generated_directory": "components/BATT1"
-    },
-    {
-      "reference": "IC1",
-      "fields": {
-        "reference": "IC1",
-        "value": "TPS61023",
-        "footprint": "SOT563",
-        "library_id": "working-eagle-import:TPS61023",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TPS61023",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/IC1"
     },
     {
       "reference": "IC2",
@@ -103,17 +74,25 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_32_microchip_atsamd21e18a_mu",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "ATSAMD21E",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "Flash size and revision unspecified"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_32_microchip_atsamd21e18a_mu",
+            "score": 0.9,
+            "reasons": [
+              "Flash size and revision unspecified"
+            ]
+          }
+        ]
       },
       "generated_directory": "components/IC3"
     },
@@ -158,6 +137,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_inductor_0402_68_nano_henry",
+            "score": 0.0806,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_inductor_0603_33_nano_henry",
             "score": 0.0806,
             "reasons": [
@@ -167,13 +153,6 @@
           {
             "oomp_id": "electronic_inductor_0805_1_micro_henry",
             "score": 0.0806,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_inductor_0603_10_micro_henry",
-            "score": 0.0798,
             "reasons": [
               "same component family"
             ]
@@ -223,6 +202,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6",
+            "score": 0.1996,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_led_0201",
             "score": 0.1716,
             "reasons": [
@@ -232,13 +218,6 @@
           {
             "oomp_id": "electronic_led_0402",
             "score": 0.1716,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_led_0201_red",
-            "score": 0.1522,
             "reasons": [
               "same component family"
             ]
@@ -288,6 +267,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6",
+            "score": 0.1996,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_led_0201",
             "score": 0.1716,
             "reasons": [
@@ -297,13 +283,6 @@
           {
             "oomp_id": "electronic_led_0402",
             "score": 0.1716,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_led_0201_red",
-            "score": 0.1522,
             "reasons": [
               "same component family"
             ]
@@ -353,6 +332,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6",
+            "score": 0.1996,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_led_0201",
             "score": 0.1716,
             "reasons": [
@@ -362,13 +348,6 @@
           {
             "oomp_id": "electronic_led_0402",
             "score": 0.1716,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_led_0201_red",
-            "score": 0.1522,
             "reasons": [
               "same component family"
             ]
@@ -418,6 +397,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6",
+            "score": 0.1996,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_led_0201",
             "score": 0.1716,
             "reasons": [
@@ -427,13 +413,6 @@
           {
             "oomp_id": "electronic_led_0402",
             "score": 0.1716,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_led_0201_red",
-            "score": 0.1522,
             "reasons": [
               "same component family"
             ]
@@ -483,6 +462,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6",
+            "score": 0.1996,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_led_0201",
             "score": 0.1716,
             "reasons": [
@@ -492,13 +478,6 @@
           {
             "oomp_id": "electronic_led_0402",
             "score": 0.1716,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_led_0201_red",
-            "score": 0.1522,
             "reasons": [
               "same component family"
             ]
@@ -548,6 +527,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_led_3535_rgb_ws2812b_worldsemi_ws2812b_mini_v6",
+            "score": 0.1996,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_led_0201",
             "score": 0.1716,
             "reasons": [
@@ -560,82 +546,10 @@
             "reasons": [
               "same component family"
             ]
-          },
-          {
-            "oomp_id": "electronic_led_0201_red",
-            "score": 0.1522,
-            "reasons": [
-              "same component family"
-            ]
           }
         ]
       },
       "generated_directory": "components/LED7"
-    },
-    {
-      "reference": "Q2",
-      "fields": {
-        "reference": "Q2",
-        "value": "reset",
-        "footprint": "BTN_KMR2_4.6X2.8",
-        "library_id": "working-eagle-import:SWITCH_TACT_SMT4.6X2.8",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "transistor",
-          "package_size": null,
-          "value": "reset",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_transistor_to_252_bipolar_pnp_80_volt_8_amp_onsemi_mjd45h11g",
-            "score": 0.0842,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
-            "score": 0.0828,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
-            "score": 0.0828,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_251_bipolar_npn_80_volt_8_amp_onsemi_mjd44h11_1g",
-            "score": 0.0811,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_251_bipolar_pnp_80_volt_8_amp_onsemi_mjd45h11_1g",
-            "score": 0.0811,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/Q2"
     },
     {
       "reference": "R3",
@@ -706,35 +620,6 @@
         ]
       },
       "generated_directory": "components/R3"
-    },
-    {
-      "reference": "SW1",
-      "fields": {
-        "reference": "SW1",
-        "value": "SWITCH_DPDTEG1390",
-        "footprint": "EG1390",
-        "library_id": "working-eagle-import:SWITCH_DPDTEG1390",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "SWITCH_DPDTEG1390",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SW1"
     },
     {
       "reference": "U2",
@@ -816,7 +701,7 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
         "inferred": {
           "kind": "connector",
           "package_size": null,
@@ -824,42 +709,14 @@
           "mpn": null
         },
         "reasons": [
-          "Component family was inferred, but package size was not."
+          "Confirm the C165948 supplier code and shield contacts."
         ],
         "candidates": [
           {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
-            "score": 0.4019,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
             "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-            "score": 0.3637,
+            "score": 0.9,
             "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-            "score": 0.3582,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
-            "score": 0.3273,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_sma_edge_mount",
-            "score": 0.3025,
-            "reasons": [
-              "same component family"
+              "Confirm the C165948 supplier code and shield contacts."
             ]
           }
         ]

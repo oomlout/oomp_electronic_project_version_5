@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "3c0951d1ba973fd557ea963ebc3ceab75e1efee64be42256558f74ed91a6617d",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "0896cd951de4d1fbe843ccbfb87e6df30166788c959bd3a1fd96dd8b3a2b376c",
   "pcb_sha256": "aa3b380ef78b86dfcabb790233c1b346d869da9ff7bd65ca9e81ca37b719618c",
   "references": {
     "#GND1": {
@@ -462,6 +462,14 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+          "score": 0.7035,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
           "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_16_volt",
           "score": 0.7035,
           "reasons": [
@@ -487,14 +495,6 @@
         },
         {
           "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
-          "score": 0.7034,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej",
           "score": 0.7034,
           "reasons": [
             "same component family",
@@ -520,6 +520,14 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+          "score": 0.7035,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
           "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_16_volt",
           "score": 0.7035,
           "reasons": [
@@ -545,14 +553,6 @@
         },
         {
           "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
-          "score": 0.7034,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej",
           "score": 0.7034,
           "reasons": [
             "same component family",
@@ -902,10 +902,10 @@
       "candidates": []
     },
     "R5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_2550_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_2550_ohm",
       "inferred": {
         "kind": "resistor",
@@ -914,50 +914,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_2700_ohm",
-          "score": 0.7137,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_2400_ohm",
-          "score": 0.7126,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_2200_ohm",
-          "score": 0.6862,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_2000_ohm",
-          "score": 0.6572,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_3300_ohm",
-          "score": 0.6515,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R6": {
       "status": "matched",
@@ -994,10 +953,10 @@
       "candidates": []
     },
     "R8": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_787_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_787_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1006,55 +965,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0603_82_ohm",
-          "score": 0.9171,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_68_ohm",
-          "score": 0.917,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_75_ohm",
-          "score": 0.917,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_47_ohm",
-          "score": 0.9169,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_27_ohm",
-          "score": 0.9168,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R9": {
       "status": "matched",
@@ -1091,7 +1004,7 @@
       "candidates": []
     },
     "SJ1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1103,7 +1016,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper formed by exposed copper pads."
       ],
       "candidates": []
     },

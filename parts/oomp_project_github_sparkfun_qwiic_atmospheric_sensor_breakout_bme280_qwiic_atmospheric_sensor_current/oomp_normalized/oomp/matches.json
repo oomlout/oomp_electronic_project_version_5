@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "889c5bf233a58a19874a211efb870c08dce698bedf943511030ff33fe4070dde",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "d5a5917ed3d785c2aa18081a60768c67fb5d8bd84b677178d464a22e586f578f",
   "pcb_sha256": "3e459634dff7d0a13878f8db3237cf6802bd23b5c5b5d28d6e9538bb24613876",
   "references": {
     "#GND1": {
@@ -769,21 +769,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "BME280",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U$1": {
       "status": "not_applicable",

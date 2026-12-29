@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "39174b7f259c9b3a3a78719e16dfaab6f1c624dee849824806f9f79ba3aca240",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "75d59de1733a1bbfbb57be9391518ce6e11c8e875d002ce2be5c1fa98f1c8842",
   "pcb_sha256": "12f8f02a86b1cacce7cf785566538e0c76d6a842d95081e61fcbb42f84d024f0",
   "references": {
     "#GND1": {
@@ -568,15 +568,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_4_pin_jst_b4b_xh_a",
-          "score": 0.2078,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_4_pin_white_jst_phr_4",
+          "score": 0.2142,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_through_hole_right_angle_4_pin_jst_s4b_ph_k_s",
-          "score": 0.2067,
+          "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_4_pin_jst_b4b_xh_a",
+          "score": 0.2078,
           "reasons": [
             "same component family"
           ]
@@ -720,10 +720,10 @@
       "candidates": []
     },
     "R5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_43000_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_43000_ohm",
       "inferred": {
         "kind": "resistor",
@@ -732,50 +732,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_47000_ohm",
-          "score": 0.7055,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_39000_ohm",
-          "score": 0.7018,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_53600_ohm",
-          "score": 0.6633,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_33000_ohm",
-          "score": 0.6521,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_56000_ohm",
-          "score": 0.6512,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R6": {
       "status": "matched",
@@ -846,7 +805,7 @@
       "candidates": []
     },
     "SJ1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -858,45 +817,9 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Two exposed solder-jumper lands."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_led_0201_green",
-          "score": 0.1946,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0402_green",
-          "score": 0.1946,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0603_green",
-          "score": 0.1946,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0805_green",
-          "score": 0.1946,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1206_green",
-          "score": 0.1946,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "TP1": {
       "status": "not_applicable",
@@ -911,7 +834,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Single exposed probe pad."
       ],
       "candidates": []
     },
@@ -928,7 +851,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Single exposed probe pad."
       ],
       "candidates": []
     },

@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 11 eligible references (72.7%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 9 other references. The PCB contains 17 footprints. Assembly placement coverage is unavailable.
+OOMP matched **10 of 11 eligible references (90.9%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 9 other references. The PCB contains 17 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -25,6 +25,7 @@ OOMP matched **8 of 11 eligible references (72.7%)**. Those matches cover 3 dist
 | --- | ---: | --- | --- | --- |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R1, R2 | 2 | [`electronic_resistor_0402_82_5_ohm`](https://oom.lt/electronic_resistor_0402_82_5_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R4, R5, R6, R7, R8 | 6 | [`electronic_resistor_0402_270_ohm`](https://oom.lt/electronic_resistor_0402_270_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -32,8 +33,6 @@ OOMP matched **8 of 11 eligible references (72.7%)**. Those matches cover 3 dist
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | JP3 | DB15 | DB15 | No supported OOMP component family could be inferred. |
-| R1 | 82.5 | 0402-RES | The exact normalized component is not present in the OOMP parts directory. |
-| R2 | 82.5 | 0402-RES | The exact normalized component is not present in the OOMP parts directory. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -49,7 +48,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_papilio_vga_wing_papilio_vga_wing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [video](../../navigation/board_pattern/passive_adapter/video/README.md) / [example_0001](../board_pattern_passive_adapter_video/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [video](../../navigation/board_pattern/adapter/video/README.md) / [example_0001](../board_pattern_adapter_video/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Papilio VGA Wing modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -69,8 +68,8 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Series resistor · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0042](../functional_block_analog_series_resistor/example/example_0042/README.md) | R1 82.5 (unmatched) |
-| [B5 · Series resistor · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0043](../functional_block_analog_series_resistor/example/example_0043/README.md) | R2 82.5 (unmatched) |
+| [B4 · Series resistor · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0042](../functional_block_analog_series_resistor/example/example_0042/README.md) | [R1 82.5](https://oom.lt/electronic_resistor_0402_82_5_ohm) |
+| [B5 · Series resistor · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a2c27&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [series_resistor](../../navigation/functional_block/analog/series_resistor/README.md) / [example_0043](../functional_block_analog_series_resistor/example/example_0043/README.md) | [R2 82.5](https://oom.lt/electronic_resistor_0402_82_5_ohm) |
 
 <a name="circuit-3"></a>
 ### D sub · JP3 · DB15

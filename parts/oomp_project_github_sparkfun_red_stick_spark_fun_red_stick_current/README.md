@@ -17,16 +17,19 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **19 of 32 eligible references (59.4%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 42 other references. The PCB contains 42 footprints. Assembly placement coverage is unavailable.
+OOMP matched **23 of 32 eligible references (71.9%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 42 other references. The PCB contains 42 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
 | C3, C4, C5, C6, C7, C8, C11 | 7 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| C9 | 1 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| D1, D4 | 2 | [`electronic_diode_schottky_sma_onsemi_mbra140t3g`](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | D2 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D3 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP5, JP6 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| Q1 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | R1 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2 | 1 | [`electronic_resistor_0603_6800_ohm`](https://oom.lt/electronic_resistor_0603_6800_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R7, R8 | 3 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -37,13 +40,9 @@ OOMP matched **19 of 32 eligible references (59.4%)**. Those matches cover 9 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C9 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
 | C10 | 68uF | EIA3528 | Component family was inferred, but package size was not. |
-| D1 | MBRA140 | SMA-DIODE | Component family was inferred, but package size was not. |
-| D4 | MBRA140 | SMA-DIODE | Component family was inferred, but package size was not. |
 | JP1 | USBPCB_NOPASTE | USB-A-PCB-NOPASTE | No supported OOMP component family could be inferred. |
 | L1 | 47uH | CR54 | Component family was inferred, but package size was not. |
-| Q1 | DMG2307L | SOT23-3 | Component family was inferred, but package size was not. |
 | Q2 | MOSFET-NCHANNEL2N7002PW | SOT323 | Component family was inferred, but package size was not. |
 | S1 | SWITCH-MOMENTARY-2SMD-REDUNDANT | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
 | U1 | FTS31XS-U | SSOP20_L | No supported OOMP component family could be inferred. |
@@ -65,7 +64,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdf6ac) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_red_stick_spark_fun_red_stick_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [avr](../../navigation/board_pattern/mcu_breakout/avr/README.md) / [example_0026](../board_pattern_mcu_breakout_avr/example/example_0026/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0051](../board_pattern_mcu_avr/example/example_0051/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Red Stick modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -87,7 +86,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Switching converter · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdf6ac&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [ncp1400](../../navigation/functional_block/power_supply/switching_converter/boost/ncp1400/README.md) / [example_0001](../functional_block_power_supply_switching_converter_boost_ncp1400/example/example_0001/README.md)<br>↳ Output bypass · C10 68uF · VCC to GND (inferred, 2.90 mm) | U3 5.0v (unmatched) · L1 47uH (unmatched) · D4 MBRA140 (unmatched) |
+| [B1 · Switching converter · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdf6ac&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [ncp1400](../../navigation/functional_block/power_supply/switching_converter/boost/ncp1400/README.md) / [example_0001](../functional_block_power_supply_switching_converter_boost_ncp1400/example/example_0001/README.md)<br>↳ Output bypass · C10 68uF · VCC to GND (inferred, 2.90 mm) | U3 5.0v (unmatched) · L1 47uH (unmatched) · [D4 MBRA140](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) |
 | [B26 · Local bypass for U3 (inferred) · C10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdf6ac&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1343](../functional_block_power_supply_bypass/example/example_1343/README.md) | C10 68uF (unmatched) |
 
 <a name="circuit-2"></a>
@@ -95,7 +94,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Source selection · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdf6ac&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [source_selection](../../navigation/functional_block/power_supply/source_selection/README.md) / [example_0011](../functional_block_power_supply_source_selection/example/example_0011/README.md) | Q1 DMG2307L (unmatched) · D1 MBRA140 (unmatched) |
+| [B2 · Source selection · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdf6ac&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [source_selection](../../navigation/functional_block/power_supply/source_selection/README.md) / [example_0011](../functional_block_power_supply_source_selection/example/example_0011/README.md) | [Q1 DMG2307L](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) · [D1 MBRA140](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) |
 
 <a name="circuit-3"></a>
 ### MOSFET · Q2 · MOSFET-NCHANNEL2N7002PW
@@ -254,7 +253,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B25 · VCC_1 rail bypass · C9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdf6ac&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1342](../functional_block_power_supply_bypass/example/example_1342/README.md) | C9 10uF (unmatched) |
+| [B25 · VCC_1 rail bypass · C9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cdf6ac&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1342](../functional_block_power_supply_bypass/example/example_1342/README.md) | [C9 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

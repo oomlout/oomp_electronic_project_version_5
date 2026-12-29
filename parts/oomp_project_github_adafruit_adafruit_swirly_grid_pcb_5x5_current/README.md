@@ -63,7 +63,7 @@ The last fabrication report lists **0 DRC violations** (0 errors and 0 warnings)
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8cc394) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_swirly_grid_pcb_5x5_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [non_electrical](../../navigation/board_pattern/non_electrical/README.md) / [artwork](../../navigation/board_pattern/non_electrical/artwork/README.md) / [example_0004](../board_pattern_non_electrical_artwork/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [non_electrical](../../navigation/board_pattern/non_electrical/README.md) / [artwork](../../navigation/board_pattern/non_electrical/artwork/README.md) / [example_0004](../board_pattern_non_electrical_artwork/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="5x5 modules">](oomp_normalized/presentation/module_square.svg)
 

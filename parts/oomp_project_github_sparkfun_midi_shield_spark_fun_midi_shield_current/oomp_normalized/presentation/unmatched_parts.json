@@ -1,71 +1,6 @@
 {
-  "count": 15,
+  "count": 11,
   "components": [
-    {
-      "reference": "D1",
-      "fields": {
-        "reference": "D1",
-        "value": "MBRA140",
-        "footprint": "SMA-DIODE",
-        "library_id": "working-eagle-import:MBRA140",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "diode",
-          "package_size": null,
-          "value": "MBRA140",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_diode_rectifier_sma_m4",
-            "score": 0.1969,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
-            "score": 0.1483,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss110",
-            "score": 0.1478,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss210",
-            "score": 0.1478,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
-            "score": 0.1383,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/D1"
-    },
     {
       "reference": "J1",
       "fields": {
@@ -154,6 +89,64 @@
       "generated_directory": "components/J3"
     },
     {
+      "reference": "RV1",
+      "fields": {
+        "reference": "RV1",
+        "value": "10k",
+        "footprint": "ALPS_POT",
+        "library_id": "working-eagle-import:POT",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": null,
+          "value": "10k",
+          "mpn": null
+        },
+        "reasons": [
+          "PCB pad count or mounting type conflicts with the inferred part."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/RV1"
+    },
+    {
+      "reference": "RV2",
+      "fields": {
+        "reference": "RV2",
+        "value": "10k",
+        "footprint": "ALPS_POT",
+        "library_id": "working-eagle-import:POT",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": null,
+          "value": "10k",
+          "mpn": null
+        },
+        "reasons": [
+          "PCB pad count or mounting type conflicts with the inferred part."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/RV2"
+    },
+    {
       "reference": "S1",
       "fields": {
         "reference": "S1",
@@ -197,17 +190,40 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
         "inferred": {
-          "kind": null,
+          "kind": "switch",
           "package_size": null,
           "value": "RUN/PROGRAM",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "check pole mapping"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
+            "score": 0.9,
+            "reasons": [
+              "check pole mapping"
+            ]
+          }
+        ],
+        "variant_review": {
+          "decision": "review",
+          "geometry": "704d69d6f7fe",
+          "wiring": "08b5defde5c2",
+          "footprint": "nominal",
+          "deviations": {
+            "x_mm": 0.0,
+            "y_mm": 0.0,
+            "w_percent": 0.0,
+            "h_percent": 0.0
+          },
+          "contacts": "check pole mapping",
+          "order_confirmed": false,
+          "reason": "check pole mapping"
+        }
       },
       "generated_directory": "components/S2"
     },
@@ -299,122 +315,6 @@
       "generated_directory": "components/S5"
     },
     {
-      "reference": "SJ4",
-      "fields": {
-        "reference": "SJ4",
-        "value": "JUMPER-PAD-2-NOYES_SILK",
-        "footprint": "PAD-JUMPER-2-NO_YES_SILK",
-        "library_id": "working-eagle-import:JUMPER-PAD-2-NOYES_SILK",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "JUMPER-PAD-2-NOYES_SILK",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SJ4"
-    },
-    {
-      "reference": "SJ5",
-      "fields": {
-        "reference": "SJ5",
-        "value": "JUMPER-PAD-2-NOYES_SILK",
-        "footprint": "PAD-JUMPER-2-NO_YES_SILK",
-        "library_id": "working-eagle-import:JUMPER-PAD-2-NOYES_SILK",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "JUMPER-PAD-2-NOYES_SILK",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SJ5"
-    },
-    {
-      "reference": "SJ6",
-      "fields": {
-        "reference": "SJ6",
-        "value": "JUMPER-PAD-2-NOYES_SILK",
-        "footprint": "PAD-JUMPER-2-NO_YES_SILK",
-        "library_id": "working-eagle-import:JUMPER-PAD-2-NOYES_SILK",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "JUMPER-PAD-2-NOYES_SILK",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SJ6"
-    },
-    {
-      "reference": "SJ7",
-      "fields": {
-        "reference": "SJ7",
-        "value": "JUMPER-PAD-2-NOYES_SILK",
-        "footprint": "PAD-JUMPER-2-NO_YES_SILK",
-        "library_id": "working-eagle-import:JUMPER-PAD-2-NOYES_SILK",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "JUMPER-PAD-2-NOYES_SILK",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SJ7"
-    },
-    {
       "reference": "U1",
       "fields": {
         "reference": "U1",
@@ -442,35 +342,6 @@
         "candidates": []
       },
       "generated_directory": "components/U1"
-    },
-    {
-      "reference": "U2",
-      "fields": {
-        "reference": "U2",
-        "value": "74AHC1G125",
-        "footprint": "SOT23-5",
-        "library_id": "working-eagle-import:74AHC1G125",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "74AHC1G125",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U2"
     }
   ]
 }

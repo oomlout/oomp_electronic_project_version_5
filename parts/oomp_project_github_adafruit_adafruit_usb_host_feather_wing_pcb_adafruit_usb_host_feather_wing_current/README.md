@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **23 of 37 eligible references (62.2%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 60 other references. The PCB contains 65 footprints. Assembly placement coverage is unavailable.
+OOMP matched **25 of 37 eligible references (67.6%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 60 other references. The PCB contains 65 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -27,6 +27,7 @@ OOMP matched **23 of 37 eligible references (62.2%)**. Those matches cover 11 di
 | C2, C3, C5, C17, C18, C24 | 6 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C4, C6, C7 | 3 | [`electronic_capacitor_0805_22_micro_farad`](https://oom.lt/electronic_capacitor_0805_22_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C19, C20 | 2 | [`electronic_capacitor_0603_22_pico_farad`](https://oom.lt/electronic_capacitor_0603_22_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| IC1 | 1 | [`electronic_ic_power_management_boost_converter_adjustable_sot_563_texas_instruments_tps61023drlr`](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_563_texas_instruments_tps61023drlr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | JP1, JP2 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_12_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_12_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | PWR0 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -34,6 +35,7 @@ OOMP matched **23 of 37 eligible references (62.2%)**. Those matches cover 11 di
 | R2, R5 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4, R7 | 2 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R6 | 1 | [`electronic_resistor_0603_732000_ohm`](https://oom.lt/electronic_resistor_0603_732000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | awaiting render |
 
 ### Unmatched parts
 
@@ -43,11 +45,9 @@ OOMP matched **23 of 37 eligible references (62.2%)**. Those matches cover 11 di
 | D2 | MBR120 | SOD-123 | Component family was inferred, but package size was not. |
 | FB1 | Ferrite | 0805-NO | The component value could not be normalized into an OOMP ID. |
 | FB2 | Ferrite | 0805-NO | The component value could not be normalized into an OOMP ID. |
-| IC1 | TPS61023 | SOT563 | No supported OOMP component family could be inferred. |
 | L1 | 1uH | INDUCTOR_5045_SMALLTABS | Component family was inferred, but package size was not. |
 | MS1 | FEATHERWING_NODIM | FEATHERWING_NODIM | No supported OOMP component family could be inferred. |
 | PTC1 | 500mA | 0805-NO | No supported OOMP component family could be inferred. |
-| SW1 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | U1 | MAX3421E | PQFP32_5X5MM | No supported OOMP component family could be inferred. |
 | X2 | USB Type A | USB_HOST-SMT | No supported OOMP component family could be inferred. |
 | Y1 | 12MHz/12pF | CRYSTAL_2.5X2 | Component family was inferred, but package size was not. |
@@ -68,7 +68,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa5936) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_host](../../navigation/board_pattern/interface/usb_host/README.md) / [example_0002](../board_pattern_interface_usb_host/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_host](../../navigation/board_pattern/interface/usb_host/README.md) / [example_0002](../board_pattern_interface_usb_host/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit USB Host Feather Wing modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -101,7 +101,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Switching converter · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa5936&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps61023](../../navigation/functional_block/power_supply/switching_converter/boost/tps61023/README.md) / [example_0005](../functional_block_power_supply_switching_converter_boost_tps61023/example/example_0005/README.md)<br>↳ Input bypass · C1 10uF · VIN to GND<br>↳ Input bypass · C5 0.1uF · VIN to GND<br>↳ Input bypass · C6 22uF · VIN to GND<br>↳ Output bypass · C4 22uF · 5.0V to GND<br>↳ Output bypass · C7 22uF · 5.0V to GND | IC1 TPS61023 (unmatched) · L1 1uH (unmatched) · [R4 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R6 732K](https://oom.lt/electronic_resistor_0603_732000_ohm) · [R7 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C7 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · SJ1 SOLDERJUMPER (unmatched) |
+| [B3 · Switching converter · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa5936&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps61023](../../navigation/functional_block/power_supply/switching_converter/boost/tps61023/README.md) / [example_0005](../functional_block_power_supply_switching_converter_boost_tps61023/example/example_0005/README.md)<br>↳ Input bypass · C1 10uF · VIN to GND<br>↳ Input bypass · C5 0.1uF · VIN to GND<br>↳ Input bypass · C6 22uF · VIN to GND<br>↳ Output bypass · C4 22uF · 5.0V to GND<br>↳ Output bypass · C7 22uF · 5.0V to GND | [IC1 TPS61023](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_563_texas_instruments_tps61023drlr) · L1 1uH (unmatched) · [R4 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · [R6 732K](https://oom.lt/electronic_resistor_0603_732000_ohm) · [R7 100K](https://oom.lt/electronic_resistor_0603_100000_ohm) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C4 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C7 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · SJ1 SOLDERJUMPER (unmatched) |
 
 <a name="circuit-4"></a>
 ### Diode or · D1 · MBR120
@@ -167,7 +167,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B13 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa5936&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0096](../functional_block_programming_reset/example/example_0096/README.md) | SW1 KMR2 (unmatched) |
+| [B13 · Reset · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa5936&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0096](../functional_block_programming_reset/example/example_0096/README.md) | [SW1 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-13"></a>
 ### Transient suppression · 2 × PGB1010603

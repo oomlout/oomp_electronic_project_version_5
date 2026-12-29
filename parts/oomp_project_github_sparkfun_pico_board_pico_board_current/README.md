@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **26 of 41 eligible references (63.4%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 42 other references. The PCB contains 46 footprints. Assembly placement coverage is unavailable.
+OOMP matched **29 of 41 eligible references (70.7%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 42 other references. The PCB contains 46 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -26,28 +26,28 @@ OOMP matched **26 of 41 eligible references (63.4%)**. Those matches cover 9 dis
 | C1, C2, C3, C4, C6, C8, C9, C10, C11 | 9 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C5 | 1 | [`electronic_capacitor_1206_10_micro_farad`](https://oom.lt/electronic_capacitor_1206_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C7 | 1 | [`electronic_capacitor_0603_220_nano_farad`](https://oom.lt/electronic_capacitor_0603_220_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| D1 | 1 | [`electronic_diode_schottky_sma_onsemi_mbra140t3g`](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | LED1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | LED2 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R5, R6, R10, R11, R12, R13 | 7 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4, R8, R9 | 3 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R7 | 1 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U1 | 1 | [`electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel`](https://oom.lt/electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| U8 | 1 | [`electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt`](https://oom.lt/electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D1 | MBRA140 | SMA-DIODE | Component family was inferred, but package size was not. |
 | J1 | AVR Prog. | 2X3 | No supported OOMP component family could be inferred. |
 | S2 | 12mm Button | TACTILE-SMD-12MM | No supported OOMP component family could be inferred. |
-| U1 | FT232RLSSOP | SSOP28DB | No supported OOMP component family could be inferred. |
 | U2 | ATMEGA328 | TQFP32-08 | No supported OOMP component family could be inferred. |
 | U3 | 2.5mm | STEREOJACK2.5MM | No supported OOMP component family could be inferred. |
 | U4 | 2.5mm | STEREOJACK2.5MM | No supported OOMP component family could be inferred. |
 | U5 | 2.5mm | STEREOJACK2.5MM | No supported OOMP component family could be inferred. |
 | U6 | 2.5mm | STEREOJACK2.5MM | No supported OOMP component family could be inferred. |
 | U7 | TEMT6000 | TEMT6000-SEN | No supported OOMP component family could be inferred. |
-| U8 | LMV358 | SO08 | No supported OOMP component family could be inferred. |
 | U9 | MIC9.7MM | MIC-9.7MM | No supported OOMP component family could be inferred. |
 | U10 | SLIDER60MM | SLIDER | No supported OOMP component family could be inferred. |
 | X1 | USBSMD | USB-MINIB | No supported OOMP component family could be inferred. |
@@ -67,7 +67,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05fc76) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_pico_board_pico_board_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_interface](../../navigation/board_pattern/sensor_interface/README.md) / [usb](../../navigation/board_pattern/sensor_interface/usb/README.md) / [example_0001](../board_pattern_sensor_interface_usb/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [optical](../../navigation/board_pattern/sensor/optical/README.md) / [example_0004](../board_pattern_sensor_optical/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Pico Board modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -83,7 +83,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Amplifier · U8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05fc76&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0038](../functional_block_audio_amplifier/example/example_0038/README.md) | U8 LMV358 (unmatched) · U9 MIC9.7MM (unmatched) · [C8 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R5 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R6 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R7 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · [R8 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · D1 MBRA140 (unmatched) · [C9 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C10 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R9 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B1 · Amplifier · U8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05fc76&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [amplifier](../../navigation/functional_block/audio/amplifier/README.md) / [example_0038](../functional_block_audio_amplifier/example/example_0038/README.md) | [U8 LMV358](https://oom.lt/electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt) · U9 MIC9.7MM (unmatched) · [C8 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R5 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R6 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R7 2.2k](https://oom.lt/electronic_resistor_0603_2200_ohm) · [R8 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) · [D1 MBRA140](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) · [C9 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C10 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R9 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
 
 <a name="circuit-2"></a>
 ### Optical sensor · U7 · TEMT6000
@@ -148,7 +148,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · Usb uart · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05fc76&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ft232](../../navigation/functional_block/communication/usb_uart/ft232/README.md) / [example_0004](../functional_block_communication_usb_uart_ft232/example/example_0004/README.md) | U1 FT232RLSSOP (unmatched) |
+| [B16 · Usb uart · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=05fc76&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ft232](../../navigation/functional_block/communication/usb_uart/ft232/README.md) / [example_0004](../functional_block_communication_usb_uart_ft232/example/example_0004/README.md) | [U1 FT232RLSSOP](https://oom.lt/electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel) |
 
 <a name="circuit-10"></a>
 ### USB · X1 · USBSMD

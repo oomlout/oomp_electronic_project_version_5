@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "5af4fb76914e04cb69c29a1d5269fbd71d04408bd24043d4a9f7acd1d7dbc4b9",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "d20a709b02f9de69b95b505eb478b6e6d7bb39bb5e5dfc3cc2828f81c5a1a443",
   "pcb_sha256": "6b715e0667b00d5c3a7299fa75739accccd4bd4af49a9b7aff46128bc7ee02c9",
   "references": {
     "#FRAME1": {
@@ -728,6 +728,14 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+          "score": 0.7035,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
           "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_16_volt",
           "score": 0.7035,
           "reasons": [
@@ -753,14 +761,6 @@
         },
         {
           "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
-          "score": 0.7034,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej",
           "score": 0.7034,
           "reasons": [
             "same component family",
@@ -1086,9 +1086,9 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_9_mm_round_plated",
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "1K",
         "mpn": null
@@ -1098,141 +1098,146 @@
       ],
       "candidates": [
         {
-          "oomp_id": "mechanical_mounting_hole_3_mm_round_plated",
-          "score": 0.473,
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_1000_ohm",
+          "score": 0.7018,
           "reasons": [
-            "same component family"
+            "same component family",
+            "same normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_7_mm_round_plated",
-          "score": 0.472,
+          "oomp_id": "electronic_resistor_quarter_watt_through_hole_1200_ohm",
+          "score": 0.6464,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-          "score": 0.472,
+          "oomp_id": "electronic_resistor_1206_0_ohm",
+          "score": 0.6462,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_65_mm_round_plated",
-          "score": 0.4682,
+          "oomp_id": "electronic_resistor_1206_1_ohm",
+          "score": 0.6462,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_3_mm_round_unplated",
-          "score": 0.4654,
+          "oomp_id": "electronic_resistor_1206_10_ohm",
+          "score": 0.6461,
           "reasons": [
-            "same component family"
+            "same component family",
+            "nearby normalized value"
           ]
         }
       ]
     },
     "R2": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "330",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "PCB pad count or mounting type conflicts with the inferred part."
       ],
       "candidates": []
     },
     "R3": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "330",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "PCB pad count or mounting type conflicts with the inferred part."
       ],
       "candidates": []
     },
     "R4": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "330",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "PCB pad count or mounting type conflicts with the inferred part."
       ],
       "candidates": []
     },
     "R5": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "330",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "PCB pad count or mounting type conflicts with the inferred part."
       ],
       "candidates": []
     },
     "R6": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "330",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "PCB pad count or mounting type conflicts with the inferred part."
       ],
       "candidates": []
     },
     "R7": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-      "confidence": 1.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "330",
         "mpn": null
       },
       "reasons": [
-        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+        "PCB pad count or mounting type conflicts with the inferred part."
       ],
       "candidates": []
     },

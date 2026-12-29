@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "9a3ed9dcb0a68ad5183c9556599118704fe33556eb6e7ae609c9fb1ec1fed185",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "28467191de2dd1953c5355520a08108af2fe6a8ea36c2b319238b0b002e469c9",
   "pcb_sha256": "200108607a7454b5f2012a8fd55c2309e1b77d73c333c590cc3fc3d15e4c494a",
   "references": {
     "#GND1": {
@@ -735,11 +735,11 @@
       "candidates": []
     },
     "D1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
       "inferred": {
         "kind": "diode",
         "package_size": "0402",
@@ -747,46 +747,10 @@
         "mpn": null
       },
       "reasons": [
-        "The component value could not be normalized into an OOMP ID."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
-          "score": 0.3132,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.2765,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.1383,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so",
-          "score": 0.1241,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.114,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "D2": {
       "status": "unmatched",
@@ -888,7 +852,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -972,8 +936,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.2994,
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.3107,
           "reasons": [
             "same component family"
           ]
@@ -1572,7 +1536,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },

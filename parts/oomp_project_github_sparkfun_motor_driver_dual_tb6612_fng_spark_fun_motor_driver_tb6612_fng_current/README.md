@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **4 of 6 eligible references (66.7%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 18 other references. The PCB contains 14 footprints. The last render placed 4 component models. Check model coverage for C3, U1.
+OOMP matched **5 of 6 eligible references (83.3%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 18 other references. The PCB contains 14 footprints. The last render placed 4 component models. Check model coverage for C3, U1.
 
 ### Matched parts
 
@@ -41,13 +41,13 @@ OOMP matched **4 of 6 eligible references (66.7%)**. Those matches cover 2 disti
 | --- | ---: | --- | --- | --- |
 | C1, C2 | 2 | [`electronic_capacitor_0402_100_nano_farad`](https://oom.lt/electronic_capacitor_0402_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP1, JP2 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | [`electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el`](https://oom.lt/electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | C3 | 10uF | EIA3528 | Component family was inferred, but package size was not. |
-| U1 | TB6612FNG | SSOP24 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -63,7 +63,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69ca77) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_motor_driver_dual_tb6612_fng_spark_fun_motor_driver_tb6612_fng_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [motor_driver](../../navigation/board_pattern/motor_driver/README.md) / [example_0001](../board_pattern_motor_driver/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [motor](../../navigation/board_pattern/drive/motor/README.md) / [example_0011](../board_pattern_drive_motor/example/example_0011/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun TB6612FNG v11 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -81,7 +81,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Motor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69ca77&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [dual_h_bridge](../../navigation/functional_block/drive/motor/dual_h_bridge/README.md) / [tb6612fng](../../navigation/functional_block/drive/motor/dual_h_bridge/tb6612fng/README.md) / [example_0001](../functional_block_drive_motor_dual_h_bridge_tb6612fng/example/example_0001/README.md) | U1 TB6612FNG (unmatched) |
+| [B2 · Motor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=69ca77&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [dual_h_bridge](../../navigation/functional_block/drive/motor/dual_h_bridge/README.md) / [tb6612fng](../../navigation/functional_block/drive/motor/dual_h_bridge/tb6612fng/README.md) / [example_0001](../functional_block_drive_motor_dual_h_bridge_tb6612fng/example/example_0001/README.md) | [U1 TB6612FNG](https://oom.lt/electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el) |
 
 <a name="circuit-3"></a>
 ### Motor header · JP1 · 8 pads · 2.54 mm

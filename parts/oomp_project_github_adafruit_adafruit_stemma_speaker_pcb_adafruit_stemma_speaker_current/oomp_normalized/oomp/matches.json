@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "8e801cd39047469283fcf786d14d08100b77fad27a57f3963a2e26f491ebeab7",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "9bdc7091a23fc9eefeea66dead64c680310444e51302c463f33b8c72d330a733",
   "pcb_sha256": "7b49af7a1eb7b409bf4dc5b25ca945cb06aad586399bf47a0e98b240e7146918",
   "references": {
     "#FRAME1": {
@@ -310,21 +310,22 @@
       "candidates": []
     },
     "U5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "PAM8302AASCR",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U$1": {
       "status": "not_applicable",

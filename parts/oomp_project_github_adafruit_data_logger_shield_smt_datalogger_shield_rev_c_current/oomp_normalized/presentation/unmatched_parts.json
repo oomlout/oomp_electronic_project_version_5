@@ -1,5 +1,5 @@
 {
-  "count": 8,
+  "count": 6,
   "components": [
     {
       "reference": "B1",
@@ -29,35 +29,6 @@
         "candidates": []
       },
       "generated_directory": "components/B1"
-    },
-    {
-      "reference": "IC1",
-      "fields": {
-        "reference": "IC1",
-        "value": "PCF8523T",
-        "footprint": "SOIC8_150MIL",
-        "library_id": "working-eagle-import:RTC_PCF8523T",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "PCF8523T",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/IC1"
     },
     {
       "reference": "M1",
@@ -103,17 +74,40 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
         "inferred": {
-          "kind": "resistor",
+          "kind": "switch",
           "package_size": null,
           "value": "Reset",
           "mpn": null
         },
         "reasons": [
-          "PCB pad count or mounting type conflicts with the inferred part."
+          "net conflict"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
+            "score": 0.9,
+            "reasons": [
+              "net conflict"
+            ]
+          }
+        ],
+        "variant_review": {
+          "decision": "conflict",
+          "geometry": "029de0b650ad",
+          "wiring": "25cec0dc9170",
+          "footprint": "probable",
+          "deviations": {
+            "x_mm": 0.3,
+            "y_mm": 0.0,
+            "w_percent": 37.5,
+            "h_percent": 20.0
+          },
+          "contacts": "net conflict",
+          "order_confirmed": false,
+          "reason": "net conflict"
+        }
       },
       "generated_directory": "components/RESET0"
     },
@@ -145,35 +139,6 @@
         "candidates": []
       },
       "generated_directory": "components/U2"
-    },
-    {
-      "reference": "U3",
-      "fields": {
-        "reference": "U3",
-        "value": "MIC5225-3.3",
-        "footprint": "SOT23-5",
-        "library_id": "working-eagle-import:VREG_SOT23-5",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "MIC5225-3.3",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U3"
     },
     {
       "reference": "U$2",

@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 20 eligible references (65.0%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 49 other references. The PCB contains 48 footprints. The last render placed 10 component models. Check model coverage for J5, U4, S1, JP5, JP7, JP4, JP1, J7. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **13 of 15 eligible references (86.7%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 54 other references. The PCB contains 48 footprints. The last render placed 10 component models. Check model coverage for J5, U4, S1, JP5, JP7, JP4, JP1, J7. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -53,11 +53,6 @@ OOMP matched **13 of 20 eligible references (65.0%)**. Those matches cover 9 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| J7 | ISP | 2X3_TEST_POINTS | No supported OOMP component family could be inferred. |
-| JP1 | JUMPER-SMT_2_NO_NO-SILK | SMT-JUMPER_2_NO_NO-SILK | No supported OOMP component family could be inferred. |
-| JP4 | JUMPER-SMT_2_NO_NO-SILK | SMT-JUMPER_2_NO_NO-SILK | No supported OOMP component family could be inferred. |
-| JP5 | JUMPER-SMT_2_NO_NO-SILK | SMT-JUMPER_2_NO_NO-SILK | No supported OOMP component family could be inferred. |
-| JP7 | JUMPER-SMT_2_NO_NO-SILK | SMT-JUMPER_2_NO_NO-SILK | No supported OOMP component family could be inferred. |
 | S1 | Button | TACTILE_SWITCH_LED_PTH_12MM | Component family was inferred, but package size was not. |
 | U4 | ATTINY84-ARDUINO | SO14 | No supported OOMP component family could be inferred. |
 
@@ -75,7 +70,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=27913e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_button_qwiic_button_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [button](../../navigation/board_pattern/input/button/README.md) / [i2c](../../navigation/board_pattern/input/button/i2c/README.md) / [example_0001](../board_pattern_input_button_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [button](../../navigation/board_pattern/input/button/README.md) / [example_0002](../board_pattern_input_button/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic Button modules">](oomp_normalized/presentation/module_square.svg)
 

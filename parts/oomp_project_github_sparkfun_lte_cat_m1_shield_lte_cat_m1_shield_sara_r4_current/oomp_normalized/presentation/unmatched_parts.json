@@ -1,5 +1,5 @@
 {
-  "count": 23,
+  "count": 17,
   "components": [
     {
       "reference": "B1",
@@ -197,6 +197,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_diode_tvs_array_sot_886_nexperia_prtr5v0u2f_115",
+            "score": 0.2029,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x",
             "score": 0.1568,
             "reasons": [
@@ -220,13 +227,6 @@
           {
             "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
             "score": 0.1151,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_tvs_array_sot_23_6_protek_srv054pt7",
-            "score": 0.1142,
             "reasons": [
               "same component family"
             ]
@@ -290,8 +290,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.4461,
+            "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+            "score": 0.4512,
             "reasons": [
               "same component family"
             ]
@@ -482,35 +482,6 @@
       "generated_directory": "components/J9"
     },
     {
-      "reference": "JP8",
-      "fields": {
-        "reference": "JP8",
-        "value": "J-U.FL",
-        "footprint": "SMT-JUMPER_2_NO_NO-SILK",
-        "library_id": "",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "J-U.FL",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/JP8"
-    },
-    {
       "reference": "L1",
       "fields": {
         "reference": "L1",
@@ -581,71 +552,6 @@
       "generated_directory": "components/L1"
     },
     {
-      "reference": "Q1",
-      "fields": {
-        "reference": "Q1",
-        "value": "2.5A/30V/105mΩ",
-        "footprint": "SOT23-3",
-        "library_id": "working-eagle-import:MOSFET_PCH-DMG2307L",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "transistor",
-          "package_size": null,
-          "value": "2.5A/30V/105mΩ",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-            "score": 0.1462,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_30_volt_1_2_amp_infineon_technologies_irlml2803trpbf",
-            "score": 0.1257,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf",
-            "score": 0.1238,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_1000_volt_3_1_amp_vishay_intertech_irfbg30pbf",
-            "score": 0.123,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_220ab_mosfet_n_channel_enhancement_mode_400_volt_2_amp_vishay_intertech_irf710pbf",
-            "score": 0.1209,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/Q1"
-    },
-    {
       "reference": "Q2",
       "fields": {
         "reference": "Q2",
@@ -711,64 +617,6 @@
       "generated_directory": "components/Q2"
     },
     {
-      "reference": "S1",
-      "fields": {
-        "reference": "S1",
-        "value": "SWITCH-DPDT-SMD-AYZ0202",
-        "footprint": "SWITCH_DPDT_SMD_AYZ0202",
-        "library_id": "working-eagle-import:SWITCH-DPDT-SMD-AYZ0202",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "SWITCH-DPDT-SMD-AYZ0202",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/S1"
-    },
-    {
-      "reference": "S2",
-      "fields": {
-        "reference": "S2",
-        "value": "SWITCH-DPDT-SMD-AYZ0202",
-        "footprint": "SWITCH_DPDT_SMD_AYZ0202",
-        "library_id": "working-eagle-import:SWITCH-DPDT-SMD-AYZ0202",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "SWITCH-DPDT-SMD-AYZ0202",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/S2"
-    },
-    {
       "reference": "S3",
       "fields": {
         "reference": "S3",
@@ -827,35 +675,6 @@
       "generated_directory": "components/S4"
     },
     {
-      "reference": "U1",
-      "fields": {
-        "reference": "U1",
-        "value": "TXB0104",
-        "footprint": "TSSOP14",
-        "library_id": "working-eagle-import:TXB0104PWR",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TXB0104",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U1"
-    },
-    {
       "reference": "U3",
       "fields": {
         "reference": "U3",
@@ -912,35 +731,6 @@
         "candidates": []
       },
       "generated_directory": "components/U4"
-    },
-    {
-      "reference": "U5",
-      "fields": {
-        "reference": "U5",
-        "value": "AP7361C-33FGE",
-        "footprint": "8-UDFN",
-        "library_id": "working-eagle-import:AP7361C-33FGE",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "AP7361C-33FGE",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U5"
     },
     {
       "reference": "U6",

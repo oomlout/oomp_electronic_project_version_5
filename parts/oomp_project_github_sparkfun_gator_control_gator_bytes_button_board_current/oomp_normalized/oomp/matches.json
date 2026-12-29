@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "2fd5a0480a0a431b647adc26ba592326c171144dde51e933e772797a6fc185f8",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "2476f5caa690cf1b19656b5526dbdc095bf85d8c4b09b2b145664e85a6d336bb",
   "pcb_sha256": "0ec6c58e325b0208ac1c0687560f0a9eefd4a8323f6001a06f85d43502be5e06",
   "references": {
     "FD1": {
@@ -280,17 +280,40 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "SWITCH-SPDT-SMD-AYZ0202",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "check pole mapping"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
+          "score": 0.9,
+          "reasons": [
+            "check pole mapping"
+          ]
+        }
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "d550b58df6dd",
+        "wiring": "81f8a7c44258",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "check pole mapping",
+        "order_confirmed": false,
+        "reason": "check pole mapping"
+      }
     },
     "S4": {
       "status": "unmatched",

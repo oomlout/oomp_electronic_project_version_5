@@ -71,7 +71,7 @@ The last fabrication report lists **47 DRC violations** (4 errors and 43 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=af098b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_electrolama_tpm_modules_tpm_module_12pin_spi_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [security_module](../../navigation/board_pattern/security_module/README.md) / [spi](../../navigation/board_pattern/security_module/spi/README.md) / [example_0001](../board_pattern_security_module_spi/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [security](../../navigation/board_pattern/security/README.md) / [tpm](../../navigation/board_pattern/security/tpm/README.md) / [example_0002](../board_pattern_security_tpm/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Electrolama 12-pin SPI TPM A1 modules">](oomp_normalized/presentation/module_square.svg)
 

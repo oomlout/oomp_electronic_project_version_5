@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 17 eligible references (64.7%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 23 other references. The PCB contains 27 footprints. The last render placed 11 component models. Check model coverage for D4, D3, JP4, R1, U1, U2.
+OOMP matched **12 of 17 eligible references (70.6%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 23 other references. The PCB contains 27 footprints. The last render placed 11 component models. Check model coverage for D4, D3, JP4, R1, U1, U2.
 
 ### Matched parts
 
@@ -48,6 +48,7 @@ OOMP matched **11 of 17 eligible references (64.7%)**. Those matches cover 8 dis
 | D2 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP1, JP2 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1 | 1 | [`electronic_resistor_0603_6490_ohm`](https://oom.lt/electronic_resistor_0603_6490_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R2 | 1 | [`electronic_resistor_0603_7500_ohm`](https://oom.lt/electronic_resistor_0603_7500_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3, R5 | 2 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -59,7 +60,6 @@ OOMP matched **11 of 17 eligible references (64.7%)**. Those matches cover 8 dis
 | D3 | SMA-B500 | LED_BAR_SMD | Component family was inferred, but package size was not. |
 | D4 | SMA-B500 | LED_BAR_SMD | Component family was inferred, but package size was not. |
 | JP4 | USB_MICROB_PLUGCONN-11752 | USB-B-MICRO-SMD_V03 | Component family was inferred, but package size was not. |
-| R1 | 6.49k | R0603 | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | LM391V4 | PLCC20S | No supported OOMP component family could be inferred. |
 
@@ -81,7 +81,7 @@ The last fabrication report lists **101 DRC violations** (43 errors and 58 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_myo_ware_led_shield_myo_ware_led_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_shield](../../navigation/board_pattern/display_shield/README.md) / [analog](../../navigation/board_pattern/display_shield/analog/README.md) / [example_0001](../board_pattern_display_shield_analog/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [example_0009](../board_pattern_display/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Myo Ware LED Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -97,7 +97,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Led driver · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [led_driver](../../navigation/functional_block/display/led_driver/README.md) / [lm3914](../../navigation/functional_block/display/led_driver/lm3914/README.md) / [example_0001](../functional_block_display_led_driver_lm3914/example/example_0001/README.md) | U2 LM3914V (unmatched) · R1 6.49k (unmatched) · [R2 7.5k](https://oom.lt/electronic_resistor_0603_7500_ohm) · MODE0 JUMPER-PAD-2-NC_BY_TRACE (unmatched) |
+| [B1 · Led driver · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=444351&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [display](../../navigation/functional_block/display/README.md) / [led_driver](../../navigation/functional_block/display/led_driver/README.md) / [lm3914](../../navigation/functional_block/display/led_driver/lm3914/README.md) / [example_0001](../functional_block_display_led_driver_lm3914/example/example_0001/README.md) | U2 LM3914V (unmatched) · [R1 6.49k](https://oom.lt/electronic_resistor_0603_6490_ohm) · [R2 7.5k](https://oom.lt/electronic_resistor_0603_7500_ohm) · MODE0 JUMPER-PAD-2-NC_BY_TRACE (unmatched) |
 
 <a name="circuit-2"></a>
 ### Charger · U1 · MCP73831

@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **17 of 26 eligible references (65.4%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 33 footprints. The last render placed 11 component models. Check model coverage for U2, Q1, Q3, U1, S1, JP7, C4, R9, Q4, JP6, JP1, C2, Q2. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **18 of 26 eligible references (69.2%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 33 footprints. The last render placed 11 component models. Check model coverage for U2, Q1, Q3, U1, S1, JP7, C4, R9, Q4, JP6, JP1, C2, Q2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -46,6 +46,7 @@ OOMP matched **17 of 26 eligible references (65.4%)**. Those matches cover 7 dis
 | JP2, JP3 | 2 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | LED1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2, R3, R4, R5, R6, R7, R8 | 8 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R9 | 1 | [`electronic_resistor_0402_0_27_ohm`](https://oom.lt/electronic_resistor_0402_0_27_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 
 ### Unmatched parts
 
@@ -56,7 +57,6 @@ OOMP matched **17 of 26 eligible references (65.4%)**. Those matches cover 7 dis
 | Q2 | MOSFET-NCHANNELSMD | SOT23-3 | Component family was inferred, but package size was not. |
 | Q3 | MOSFET-NCHANNELSMD | SOT23-3 | Component family was inferred, but package size was not. |
 | Q4 | MOSFET-NCHANNELSMD | SOT23-3 | Component family was inferred, but package size was not. |
-| R9 | 0.27 | 0402-RES | The exact normalized component is not present in the OOMP parts directory. |
 | S1 | SWITCH-MOMENTARY-2SMD | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
 | U1 | GP-2106 | GP-2106 | No supported OOMP component family could be inferred. |
 | U2 | V_REG_LDOSMD2 | SC70 | No supported OOMP component family could be inferred. |
@@ -75,7 +75,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55b93e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_gps_evaluation_board_gp_2106_spark_fun_gps_evaluation_board_gp_2106_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [uart](../../navigation/board_pattern/gnss/uart/README.md) / [example_0001](../board_pattern_gnss_uart/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0015](../board_pattern_gnss/example/example_0015/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun GPS Evaluation Board GP 2106 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -103,7 +103,7 @@ The MOSFET circuit connects signals that use different logic voltages.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Activity · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55b93e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0554](../functional_block_indicator_activity/example/example_0554/README.md) | [LED1 red](https://oom.lt/electronic_led_0603_red) · R9 0.27 (unmatched) · SJ1 SOLDERJUMPERTRACE (unmatched) |
+| [B5 · Activity · LED1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=55b93e&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0554](../functional_block_indicator_activity/example/example_0554/README.md) | [LED1 red](https://oom.lt/electronic_led_0603_red) · [R9 0.27](https://oom.lt/electronic_resistor_0402_0_27_ohm) · SJ1 SOLDERJUMPERTRACE (unmatched) |
 
 <a name="circuit-3"></a>
 ### Linear regulator · U2 · V_REG_LDOSMD2

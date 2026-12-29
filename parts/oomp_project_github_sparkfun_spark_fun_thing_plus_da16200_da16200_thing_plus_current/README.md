@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **30 of 44 eligible references (68.2%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 138 other references. The PCB contains 133 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **32 of 44 eligible references (72.7%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 138 other references. The PCB contains 133 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -39,6 +39,8 @@ OOMP matched **30 of 44 eligible references (68.2%)**. Those matches cover 16 di
 | R11, R12 | 2 | [`electronic_resistor_0402_27_ohm`](https://oom.lt/electronic_resistor_0402_27_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R13, R14, R15, R16, R20 | 5 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R18 | 1 | [`electronic_resistor_0402_100_ohm`](https://oom.lt/electronic_resistor_0402_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e`](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| U7 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 
 ### Unmatched parts
 
@@ -52,12 +54,10 @@ OOMP matched **30 of 44 eligible references (68.2%)**. Those matches cover 16 di
 | J5 | USB C | USB-C-16P-4LAYER-ISOLATED | Component family was inferred, but package size was not. |
 | J7 | CORTEX_JTAG_DEBUG_PTH_NS | 2X5-PTH-1.27MM-NO_SILK | No supported OOMP component family could be inferred. |
 | Q1 | 20V/4.2A/52mΩ/1.4W | SOT23-3 | Component family was inferred, but package size was not. |
-| S1 | SWITCH-SPDT-SMD-AYZ0202 | SWITCH_DPDT_SMD_AYZ0202 | No supported OOMP component family could be inferred. |
+| S1 | SWITCH-SPDT-SMD-AYZ0202 | SWITCH_DPDT_SMD_AYZ0202 | check pole mapping |
 | S2 | MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | U1 | DA16200MOD | XCVR_DA16200MOD-AAC4WA32 | No supported OOMP component family could be inferred. |
-| U2 | CH340E_MSOP10 | MSOP10 | No supported OOMP component family could be inferred. |
 | U3 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U7 | XC6222B331MR-G | SOT23-5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -73,7 +73,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d1a3bf) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_da16200_da16200_thing_plus_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [wireless](../../navigation/board_pattern/mcu_breakout/wireless/README.md) / [example_0007](../board_pattern_mcu_breakout_wireless/example/example_0007/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [example_0020](../board_pattern_mcu/example/example_0020/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="DA16200 Thing Plus modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -132,7 +132,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Linear regulator · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d1a3bf&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [xc6222](../../navigation/functional_block/power_supply/linear_regulator/xc6222/README.md) / [example_0010](../functional_block_power_supply_linear_regulator_xc6222/example/example_0010/README.md)<br>↳ Output bypass · C1 0.1uF · 3.3V to GND<br>↳ Output bypass · C9 2.2uF · 3.3V to GND | U7 XC6222B331MR-G (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C9 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) |
+| [B7 · Linear regulator · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d1a3bf&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [xc6222](../../navigation/functional_block/power_supply/linear_regulator/xc6222/README.md) / [example_0010](../functional_block_power_supply_linear_regulator_xc6222/example/example_0010/README.md)<br>↳ Output bypass · C1 0.1uF · 3.3V to GND<br>↳ Output bypass · C9 2.2uF · 3.3V to GND | [U7 XC6222B331MR-G](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C9 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) |
 
 <a name="circuit-7"></a>
 ### Capacitor · 2 × 0.1uF · 2 × 4.7uF + 1 more
@@ -197,7 +197,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B28 · Usb uart · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d1a3bf&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ch340](../../navigation/functional_block/communication/usb_uart/ch340/README.md) / [example_0029](../functional_block_communication_usb_uart_ch340/example/example_0029/README.md) | U2 CH340E_MSOP10 (unmatched) |
+| [B28 · Usb uart · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d1a3bf&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ch340](../../navigation/functional_block/communication/usb_uart/ch340/README.md) / [example_0029](../functional_block_communication_usb_uart_ch340/example/example_0029/README.md) | [U2 CH340E_MSOP10](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e) |
 
 <a name="circuit-14"></a>
 ### Strap · 4 × JUMPER-SMT_2_NC_TRACE_SILK · JUMPER-COMBO_2_NC_TRACE + 1 more
@@ -247,7 +247,7 @@ The connector carries power.
 | Circuit and taxonomy | Components |
 |---|---|
 | [B39 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d1a3bf&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0686](../functional_block_input_switch/example/example_0686/README.md) | S2 MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL (unmatched) |
-| [B40 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d1a3bf&block=B40)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0687](../functional_block_input_switch/example/example_0687/README.md) | S1 SWITCH-SPDT-SMD-AYZ0202 (unmatched) |
+| [B40 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d1a3bf&block=B40)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0687](../functional_block_input_switch/example/example_0687/README.md) | [S1 SWITCH-SPDT-SMD-AYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 
 <a name="circuit-20"></a>
 ### Reset bias · R13 · 10k

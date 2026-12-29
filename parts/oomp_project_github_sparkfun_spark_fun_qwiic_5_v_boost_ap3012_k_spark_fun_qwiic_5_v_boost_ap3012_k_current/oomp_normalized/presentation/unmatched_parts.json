@@ -1,6 +1,58 @@
 {
-  "count": 4,
+  "count": 2,
   "components": [
+    {
+      "reference": "D2",
+      "fields": {
+        "reference": "D2",
+        "value": "PMEG4005EJ",
+        "footprint": "SparkFun-Semiconductor-Standard:SOD-323",
+        "library_id": "SparkFun-DiscreteSemi:D_Schottky_0.5A_40V_0.42V",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115",
+        "inferred": {
+          "kind": "diode",
+          "package_size": null,
+          "value": "PMEG4005EJ",
+          "mpn": null
+        },
+        "reasons": [
+          "different land dimensions; check diode polarity"
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115",
+            "score": 0.9,
+            "reasons": [
+              "different land dimensions; check diode polarity"
+            ]
+          }
+        ],
+        "variant_review": {
+          "decision": "review",
+          "geometry": "b78ddd3e1d55",
+          "wiring": "1cab4138542b",
+          "footprint": "different land dimensions",
+          "deviations": {
+            "x_mm": 0.05,
+            "y_mm": 0,
+            "w_percent": 26.0,
+            "h_percent": 66.0
+          },
+          "contacts": "check diode polarity",
+          "order_confirmed": false,
+          "reason": "different land dimensions; check diode polarity"
+        }
+      },
+      "generated_directory": "components/D2"
+    },
     {
       "reference": "L1",
       "fields": {
@@ -68,93 +120,6 @@
         ]
       },
       "generated_directory": "components/L1"
-    },
-    {
-      "reference": "TP1",
-      "fields": {
-        "reference": "TP1",
-        "value": "1.0mm",
-        "footprint": "SparkFun-Connector:TestPoint-1.0mm",
-        "library_id": "SparkFun-Connector:TestPoint_1.0mm",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "1.0mm",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TP1"
-    },
-    {
-      "reference": "TP2",
-      "fields": {
-        "reference": "TP2",
-        "value": "1.0mm",
-        "footprint": "SparkFun-Connector:TestPoint-1.0mm",
-        "library_id": "SparkFun-Connector:TestPoint_1.0mm",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "1.0mm",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TP2"
-    },
-    {
-      "reference": "U5",
-      "fields": {
-        "reference": "U5",
-        "value": "AP3012",
-        "footprint": "SparkFun-Semiconductor-Standard:SOT23-5",
-        "library_id": "SparkFun-IC-Power:AP3012",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "AP3012",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U5"
     }
   ]
 }

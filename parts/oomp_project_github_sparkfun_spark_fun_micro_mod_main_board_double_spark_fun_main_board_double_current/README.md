@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **36 of 62 eligible references (58.1%)**. Those matches cover 20 distinct catalogue entries. The matcher excluded 147 other references. The PCB contains 136 footprints. The last render placed 33 component models. Check model coverage for J5, S2, D5, J13, U5, H4, S1, Q1, H8, J1, S7, Q2, U3, J2, U2, J8, J7, F2, D1, H3, U1, S3, J3, S8, J10, J6, J9, U4, H2.
+OOMP matched **38 of 62 eligible references (61.3%)**. Those matches cover 22 distinct catalogue entries. The matcher excluded 147 other references. The PCB contains 136 footprints. The last render placed 33 component models. Check model coverage for J5, S2, D5, J13, U5, H4, S1, Q1, H8, J1, S7, Q2, U3, J2, U2, J8, J7, F2, D1, H3, U1, S3, J3, S8, J10, J6, J9, U4, H2.
 
 ### Matched parts
 
@@ -46,10 +46,12 @@ OOMP matched **36 of 62 eligible references (58.1%)**. Those matches cover 20 di
 | C7 | 1 | [`electronic_capacitor_0603_10_micro_farad`](https://oom.lt/electronic_capacitor_0603_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D2, D3, D8 | 3 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D4 | 1 | [`electronic_led_0603_yellow`](https://oom.lt/electronic_led_0603_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D5 | 1 | [`electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f`](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | J2 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_4_pin_jst_bm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_4_pin_jst_bm04b_srss_tb) | Vertical Qwiic footprint matches four JST SH contacts and both mounting tabs. | placement_review |
 | J4 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Right-angle Qwiic footprint matches four JST SH contacts and both mounting tabs. | placed |
 | J9, J13 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | J11 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| Q1 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | R1, R2 | 2 | [`electronic_resistor_0603_5100_ohm`](https://oom.lt/electronic_resistor_0603_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0603_2000_ohm`](https://oom.lt/electronic_resistor_0603_2000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4, R9, R12, R13, R19 | 5 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -65,7 +67,6 @@ OOMP matched **36 of 62 eligible references (58.1%)**. Those matches cover 20 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | D1 | 3.3V | SOD-323 | Component family was inferred, but package size was not. |
-| D5 | 3A/40V/500mV | SMA-DIODE | Component family was inferred, but package size was not. |
 | F2 | 6V/2A | 1210 | No supported OOMP component family could be inferred. |
 | H2 | STAND-OFF-REFLOW-M2.5_2.5MM_TALL | STAND-OFF-REFLOW-M2.5 | No supported OOMP component family could be inferred. |
 | H3 | STAND-OFF-REFLOW-M2.5_2.5MM_TALL | STAND-OFF-REFLOW-M2.5 | No supported OOMP component family could be inferred. |
@@ -78,7 +79,6 @@ OOMP matched **36 of 62 eligible references (58.1%)**. Those matches cover 20 di
 | J7 | MICROMOD_FUNCTION_MAIN | M.2-CONNECTOR-E-FUNCTION-STANDARD | No supported OOMP component family could be inferred. |
 | J8 | JST_2MM_MALE | JST-2-SMD | No supported OOMP component family could be inferred. |
 | J10 | MICRO-SD-PUSH-PUSH-EXT-PIN | MICROSD-EXTERNALPIN | No supported OOMP component family could be inferred. |
-| Q1 | 3.1A/30V/105mΩ | SOT23-3 | Component family was inferred, but package size was not. |
 | Q2 | 20V/4.2A/52mΩ/1.4W | SOT23-3 | Component family was inferred, but package size was not. |
 | S1 | Reset | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | S2 | BOOT | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
@@ -105,7 +105,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2ba73a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_main_board_double_spark_fun_main_board_double_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [carrier](../../navigation/board_pattern/carrier/README.md) / [micromod](../../navigation/board_pattern/carrier/micromod/README.md) / [example_0004](../board_pattern_carrier_micromod/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [carrier](../../navigation/board_pattern/adapter/carrier/README.md) / [example_0005](../board_pattern_adapter_carrier/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Main Board Double modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -198,7 +198,7 @@ A linear regulator reduces an input voltage to a regulated output.
 | Circuit and taxonomy | Components |
 |---|---|
 | [B13 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2ba73a&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0372](../functional_block_analog_diode/example/example_0372/README.md) | D1 3.3V (unmatched) |
-| [B14 · Diode · D5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2ba73a&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0373](../functional_block_analog_diode/example/example_0373/README.md) | D5 3A/40V/500mV (unmatched) |
+| [B14 · Diode · D5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2ba73a&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0373](../functional_block_analog_diode/example/example_0373/README.md) | [D5 3A/40V/500mV](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) |
 
 <a name="circuit-11"></a>
 ### Rail bias · 4 × 100k · 2 × 10k + 1 more
@@ -233,7 +233,7 @@ A linear regulator reduces an input voltage to a regulated output.
 | Circuit and taxonomy | Components |
 |---|---|
 | [B24 · Transistor · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2ba73a&block=B24)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0186](../functional_block_analog_transistor/example/example_0186/README.md) | Q2 20V/4.2A/52mΩ/1.4W (unmatched) |
-| [B25 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2ba73a&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0187](../functional_block_analog_transistor/example/example_0187/README.md) | Q1 3.1A/30V/105mΩ (unmatched) |
+| [B25 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2ba73a&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0187](../functional_block_analog_transistor/example/example_0187/README.md) | [Q1 3.1A/30V/105mΩ](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) |
 
 <a name="circuit-15"></a>
 ### Strap · 2 × JUMPER-COMBO_2_NC_TRACE · 2 × JUMPER-SMT_2_NC_TRACE_SILK + 1 more

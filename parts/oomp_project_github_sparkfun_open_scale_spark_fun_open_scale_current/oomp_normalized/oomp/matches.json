@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "68bbddfd644279f0cac9881a74dcc92bfd674d17f87234102f8b90144b9a83f4",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "8058d6bb49d7c4acaaddb5fa572af554a0d0ba0c515ce779f643b9d01c124d63",
   "pcb_sha256": "4d4c519ac63684e7d4ace36bc38dafd683d178ec882719664bd2c7acbd5ad35b",
   "references": {
     "#GND1": {
@@ -1007,11 +1007,11 @@
       "candidates": []
     },
     "C9": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
       "inferred": {
         "kind": "capacitor",
         "package_size": "3216",
@@ -1019,55 +1019,10 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
-          "score": 0.9925,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_6_8_micro_farad_16_volt_avx_taja685k016rnej",
-          "score": 0.8743,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt",
-          "score": 0.7685,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt_avx_taja475k016rnej",
-          "score": 0.762,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_20_volt_avx_taja475k020rnej",
-          "score": 0.7606,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "C10": {
       "status": "matched",
@@ -1461,7 +1416,7 @@
       "candidates": []
     },
     "JP6": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1473,7 +1428,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper formed by exposed copper pads."
       ],
       "candidates": []
     },
@@ -1569,15 +1524,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
-          "score": 0.3702,
+          "oomp_id": "electronic_inductor_0402_3_3_nano_henry",
+          "score": 0.4013,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0603_10_micro_henry",
-          "score": 0.3654,
+          "oomp_id": "electronic_inductor_0402_3_9_nano_henry",
+          "score": 0.3853,
           "reasons": [
             "same component family"
           ]
@@ -1714,8 +1669,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-          "score": 0.1159,
+          "oomp_id": "electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7",
+          "score": 0.1198,
           "reasons": [
             "same component family"
           ]
@@ -1767,8 +1722,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-          "score": 0.1159,
+          "oomp_id": "electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7",
+          "score": 0.1198,
           "reasons": [
             "same component family"
           ]
@@ -1830,15 +1785,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138",
-          "score": 0.1955,
+          "oomp_id": "electronic_transistor_sot_363_dual_mosfet_n_channel_enhancement_mode_60_volt_onsemi_2n7002dw",
+          "score": 0.2023,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_300_milliamp_cbi_mmbt7002k",
-          "score": 0.1817,
+          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138",
+          "score": 0.1955,
           "reasons": [
             "same component family"
           ]
@@ -2169,7 +2124,7 @@
       "candidates": []
     },
     "SJ2": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2181,7 +2136,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper formed by exposed copper pads."
       ],
       "candidates": []
     },
@@ -2271,21 +2226,22 @@
       "candidates": []
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_sensor_temperature_sot_563_texas_instruments_tmp102aidrlr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_sensor_temperature_sot_563_texas_instruments_tmp102aidrlr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "TMP102",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U4": {
       "status": "unmatched",
@@ -2305,21 +2261,22 @@
       "candidates": []
     },
     "U6": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "FT231XS",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "Y2": {
       "status": "unmatched",

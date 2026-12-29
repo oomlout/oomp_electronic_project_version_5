@@ -78,7 +78,7 @@ The last fabrication report lists **145 DRC violations** (72 errors and 73 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=30c6a1) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_scd_4x_pcb_adafruit_scd43_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0060](../board_pattern_sensor_breakout_i2c/example/example_0060/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [environmental](../../navigation/board_pattern/sensor/environmental/README.md) / [carbon_dioxide](../../navigation/board_pattern/sensor/environmental/carbon_dioxide/README.md) / [example_0002](../board_pattern_sensor_environmental_carbon_dioxide/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit SCD43 modules">](oomp_normalized/presentation/module_square.svg)
 

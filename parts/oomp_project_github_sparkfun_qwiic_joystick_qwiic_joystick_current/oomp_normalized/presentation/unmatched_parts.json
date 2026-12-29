@@ -1,35 +1,6 @@
 {
-  "count": 3,
+  "count": 2,
   "components": [
-    {
-      "reference": "J6",
-      "fields": {
-        "reference": "J6",
-        "value": "AVR_SPI_PROG_3X2TESTPOINTS",
-        "footprint": "2X3_TEST_POINTS",
-        "library_id": "working-eagle-import:AVR_SPI_PROG_3X2TESTPOINTS",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "AVR_SPI_PROG_3X2TESTPOINTS",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/J6"
-    },
     {
       "reference": "S1",
       "fields": {
@@ -74,17 +45,25 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_microcontroller_avr_8_bit_soic_8_wide_microchip_attiny85_20su",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "ATTINY85",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "Verify wide-body package and revision"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_microcontroller_avr_8_bit_soic_8_wide_microchip_attiny85_20su",
+            "score": 0.9,
+            "reasons": [
+              "Verify wide-body package and revision"
+            ]
+          }
+        ]
       },
       "generated_directory": "components/U2"
     }

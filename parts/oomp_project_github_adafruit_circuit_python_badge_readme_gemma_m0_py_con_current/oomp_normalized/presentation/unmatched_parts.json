@@ -1,5 +1,5 @@
 {
-  "count": 8,
+  "count": 6,
   "components": [
     {
       "reference": "CN1",
@@ -121,8 +121,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-            "score": 0.4504,
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.4625,
             "reasons": [
               "same component family"
             ]
@@ -186,8 +186,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-            "score": 0.4504,
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.4625,
             "reasons": [
               "same component family"
             ]
@@ -211,17 +211,25 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_32_microchip_atsamd21e18a_mu",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "ATSAMD21E",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "Flash size and revision unspecified"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_qfn_32_microchip_atsamd21e18a_mu",
+            "score": 0.9,
+            "reasons": [
+              "Flash size and revision unspecified"
+            ]
+          }
+        ]
       },
       "generated_directory": "components/IC1"
     },
@@ -291,71 +299,6 @@
       "generated_directory": "components/LED1"
     },
     {
-      "reference": "Q1",
-      "fields": {
-        "reference": "Q1",
-        "value": "reset",
-        "footprint": "BTN_KMR2_4.6X2.8",
-        "library_id": "working-eagle-import:SWITCH_TACT_SMT4.6X2.8",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "transistor",
-          "package_size": null,
-          "value": "reset",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_transistor_to_252_bipolar_pnp_80_volt_8_amp_onsemi_mjd45h11g",
-            "score": 0.0842,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
-            "score": 0.0828,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
-            "score": 0.0828,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_251_bipolar_npn_80_volt_8_amp_onsemi_mjd44h11_1g",
-            "score": 0.0811,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_251_bipolar_pnp_80_volt_8_amp_onsemi_mjd45h11_1g",
-            "score": 0.0811,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/Q1"
-    },
-    {
       "reference": "SW1",
       "fields": {
         "reference": "SW1",
@@ -383,35 +326,6 @@
         "candidates": []
       },
       "generated_directory": "components/SW1"
-    },
-    {
-      "reference": "X2",
-      "fields": {
-        "reference": "X2",
-        "value": "MicroUSB",
-        "footprint": "4UCONN_20329_V2",
-        "library_id": "working-eagle-import:USB_MICRO_20329_V2",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "MicroUSB",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/X2"
     }
   ]
 }

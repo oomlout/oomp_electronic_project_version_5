@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **42 of 51 eligible references (82.4%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 55 footprints. The last render placed 39 component models. Check model coverage for U$2, U1, Q1, U2, R9, C6, JP4, C1, U$12, R6, C11, C4.
+OOMP matched **45 of 50 eligible references (90.0%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 55 footprints. The last render placed 39 component models. Check model coverage for U$2, U1, Q1, U2, R9, C6, JP4, C1, U$12, R6, C11, C4.
 
 ### Matched parts
 
@@ -43,11 +43,13 @@ OOMP matched **42 of 51 eligible references (82.4%)**. Those matches cover 12 di
 | C2, C5, C7, C9, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22 | 14 | [`electronic_capacitor_0402_100_nano_farad`](https://oom.lt/electronic_capacitor_0402_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C3, C8 | 2 | [`electronic_capacitor_0402_18_pico_farad`](https://oom.lt/electronic_capacitor_0402_18_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C10, C12, C23, C24 | 4 | [`electronic_capacitor_0402_10_nano_farad`](https://oom.lt/electronic_capacitor_0402_10_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C11 | 1 | [`electronic_capacitor_0402_47_nano_farad`](https://oom.lt/electronic_capacitor_0402_47_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | JP1, JP2 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_10_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | LED1 | 1 | [`electronic_led_0603`](https://oom.lt/electronic_led_0603) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1 | 1 | [`electronic_resistor_0402_1000000_ohm`](https://oom.lt/electronic_resistor_0402_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2, R3, R4, R5, R10, R11, R14, R15, R16, R17 | 10 | [`electronic_resistor_0402_100000_ohm`](https://oom.lt/electronic_resistor_0402_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R6, R9 | 2 | [`electronic_resistor_0402_20_ohm`](https://oom.lt/electronic_resistor_0402_20_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R7 | 1 | [`electronic_resistor_0402_10_ohm`](https://oom.lt/electronic_resistor_0402_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R8 | 1 | [`electronic_resistor_0402_330_ohm`](https://oom.lt/electronic_resistor_0402_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R12, R13 | 2 | [`electronic_resistor_0402_470_ohm`](https://oom.lt/electronic_resistor_0402_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -56,11 +58,7 @@ OOMP matched **42 of 51 eligible references (82.4%)**. Those matches cover 12 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C11 | 47nF | 0402-CAP | The exact normalized component is not present in the OOMP parts directory. |
-| JP4 | JUMPER-2SMD-NC | SJ_2S | No supported OOMP component family could be inferred. |
 | Q1 | 12.288MHz | CRYSTAL-SMD-5X3 | Component family was inferred, but package size was not. |
-| R6 | 20 | 0402-RES | The exact normalized component is not present in the OOMP parts directory. |
-| R9 | 20 | 0402-RES | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | 3.3V | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | VS1053 | LQFP-48 | No supported OOMP component family could be inferred. |
 | U$2 | 2.8 | SC70 | No supported OOMP component family could be inferred. |
@@ -80,7 +78,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=22d015) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mp3_breakout_vs1063_spark_fun_mp3_breakout_vs1063_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0007](../board_pattern_audio/example/example_0007/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0007](../board_pattern_audio/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun MP3 Breakout VS1063 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -125,9 +123,9 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Output filter · R9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=22d015&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0020](../functional_block_audio_output_filter/example/example_0020/README.md) | R9 20 (unmatched) · [C12 10nF](https://oom.lt/electronic_capacitor_0402_10_nano_farad) |
-| [B6 · Output filter · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=22d015&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0021](../functional_block_audio_output_filter/example/example_0021/README.md) | R6 20 (unmatched) · [C10 10nF](https://oom.lt/electronic_capacitor_0402_10_nano_farad) |
-| [B7 · Output filter · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=22d015&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0022](../functional_block_audio_output_filter/example/example_0022/README.md) | [R7 10](https://oom.lt/electronic_resistor_0402_10_ohm) · C11 47nF (unmatched) |
+| [B5 · Output filter · R9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=22d015&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0020](../functional_block_audio_output_filter/example/example_0020/README.md) | [R9 20](https://oom.lt/electronic_resistor_0402_20_ohm) · [C12 10nF](https://oom.lt/electronic_capacitor_0402_10_nano_farad) |
+| [B6 · Output filter · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=22d015&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0021](../functional_block_audio_output_filter/example/example_0021/README.md) | [R6 20](https://oom.lt/electronic_resistor_0402_20_ohm) · [C10 10nF](https://oom.lt/electronic_capacitor_0402_10_nano_farad) |
+| [B7 · Output filter · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=22d015&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0022](../functional_block_audio_output_filter/example/example_0022/README.md) | [R7 10](https://oom.lt/electronic_resistor_0402_10_ohm) · [C11 47nF](https://oom.lt/electronic_capacitor_0402_47_nano_farad) |
 
 <a name="circuit-5"></a>
 ### Indicator · LED1 · Power

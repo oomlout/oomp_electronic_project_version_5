@@ -1,5 +1,5 @@
 {
-  "count": 8,
+  "count": 6,
   "components": [
     {
       "reference": "JP3",
@@ -86,6 +86,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+            "score": 0.172,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
             "score": 0.1706,
             "reasons": [
@@ -107,15 +114,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_inductor_0603_30_ohm",
-            "score": 0.1125,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_inductor_0603_470_ohm",
-            "score": 0.1109,
+            "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+            "score": 0.1636,
             "reasons": [
               "same component family"
             ]
@@ -123,100 +123,6 @@
         ]
       },
       "generated_directory": "components/L1"
-    },
-    {
-      "reference": "Q1",
-      "fields": {
-        "reference": "Q1",
-        "value": "DMG2307L-7",
-        "footprint": "SOT23-3",
-        "library_id": "working-eagle-import:MOSFET-PCHANNELSMD",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "transistor",
-          "package_size": null,
-          "value": "DMG2307L-7",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
-            "score": 0.1869,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_3_7_amp_infineon_technologies_irlml6402trpbf",
-            "score": 0.141,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_diodes_incorporated_dmg2305ux_7",
-            "score": 0.1386,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_diodes_incorporated_dmg3415u_7",
-            "score": 0.1265,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-            "score": 0.1154,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/Q1"
-    },
-    {
-      "reference": "U2",
-      "fields": {
-        "reference": "U2",
-        "value": "TPS62172",
-        "footprint": "WSON-8-PAD",
-        "library_id": "working-eagle-import:TPS62172",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TPS62172",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U2"
     },
     {
       "reference": "U3",

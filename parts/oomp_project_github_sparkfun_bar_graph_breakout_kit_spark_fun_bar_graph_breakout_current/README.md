@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 26 eligible references (50.0%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 32 other references. The PCB contains 30 footprints. The last render placed 3 component models. Check model coverage for D1, IC4, C3, C4, D2, C1, IC3, C5, IC2, IC1, C2, D3. The match total includes 10 mounting holes. The component BOM excludes them.
+OOMP matched **7 of 26 eligible references (26.9%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 32 other references. The PCB contains 30 footprints. The last render placed 3 component models. Check model coverage for D1, IC4, C3, C4, D2, C1, IC3, C5, IC2, IC1, C2, D3. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -41,7 +41,6 @@ OOMP matched **13 of 26 eligible references (50.0%)**. Those matches cover 4 dis
 | --- | ---: | --- | --- | --- |
 | JP1, JP2 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| R2, R3, R4, R5, R6, R7 | 6 | [`mechanical_mounting_hole_0_8_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_0_8_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | SO1, SO2, SO3, SO4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -61,6 +60,12 @@ OOMP matched **13 of 26 eligible references (50.0%)**. Those matches cover 4 dis
 | IC3 | 74595NLS | DIL16 | No supported OOMP component family could be inferred. |
 | IC4 | 74595NLS | DIL16 | No supported OOMP component family could be inferred. |
 | R1 | 1K | AXIAL-0.3 | Component family was inferred, but package size was not. |
+| R2 | 330 | RPACK-SIP-PTH-5 | PCB pad count or mounting type conflicts with the inferred part. |
+| R3 | 330 | RPACK-SIP-PTH-5 | PCB pad count or mounting type conflicts with the inferred part. |
+| R4 | 330 | RPACK-SIP-PTH-5 | PCB pad count or mounting type conflicts with the inferred part. |
+| R5 | 330 | RPACK-SIP-PTH-5 | PCB pad count or mounting type conflicts with the inferred part. |
+| R6 | 330 | RPACK-SIP-PTH-5 | PCB pad count or mounting type conflicts with the inferred part. |
+| R7 | 330 | RPACK-SIP-PTH-5 | PCB pad count or mounting type conflicts with the inferred part. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -76,7 +81,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_bar_graph_breakout_kit_spark_fun_bar_graph_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [parallel](../../navigation/board_pattern/display_breakout/parallel/README.md) / [example_0003](../board_pattern_display_breakout_parallel/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [example_0005](../board_pattern_display/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Bar Graph Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -101,9 +106,9 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Led matrix · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [led_matrix](../../navigation/functional_block/indicator/led_matrix/README.md) / [example_0002](../functional_block_indicator_led_matrix/example/example_0002/README.md) | D1 LED_BARGRAPH_10 (unmatched) · [R2 330](https://oom.lt/mechanical_mounting_hole_0_8_mm_round_plated) · [R3 330](https://oom.lt/mechanical_mounting_hole_0_8_mm_round_plated) |
-| [B6 · Led matrix · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [led_matrix](../../navigation/functional_block/indicator/led_matrix/README.md) / [example_0003](../functional_block_indicator_led_matrix/example/example_0003/README.md) | D2 LED_BARGRAPH_10 (unmatched) · [R4 330](https://oom.lt/mechanical_mounting_hole_0_8_mm_round_plated) · [R5 330](https://oom.lt/mechanical_mounting_hole_0_8_mm_round_plated) |
-| [B7 · Led matrix · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [led_matrix](../../navigation/functional_block/indicator/led_matrix/README.md) / [example_0004](../functional_block_indicator_led_matrix/example/example_0004/README.md) | D3 LED_BARGRAPH_10 (unmatched) · [R6 330](https://oom.lt/mechanical_mounting_hole_0_8_mm_round_plated) · [R7 330](https://oom.lt/mechanical_mounting_hole_0_8_mm_round_plated) |
+| [B5 · Led matrix · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [led_matrix](../../navigation/functional_block/indicator/led_matrix/README.md) / [example_0002](../functional_block_indicator_led_matrix/example/example_0002/README.md) | D1 LED_BARGRAPH_10 (unmatched) · R2 330 (unmatched) · R3 330 (unmatched) |
+| [B6 · Led matrix · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [led_matrix](../../navigation/functional_block/indicator/led_matrix/README.md) / [example_0003](../functional_block_indicator_led_matrix/example/example_0003/README.md) | D2 LED_BARGRAPH_10 (unmatched) · R4 330 (unmatched) · R5 330 (unmatched) |
+| [B7 · Led matrix · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=29d15f&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [led_matrix](../../navigation/functional_block/indicator/led_matrix/README.md) / [example_0004](../functional_block_indicator_led_matrix/example/example_0004/README.md) | D3 LED_BARGRAPH_10 (unmatched) · R6 330 (unmatched) · R7 330 (unmatched) |
 
 <a name="circuit-3"></a>
 ### Pullup · R1 · 1K

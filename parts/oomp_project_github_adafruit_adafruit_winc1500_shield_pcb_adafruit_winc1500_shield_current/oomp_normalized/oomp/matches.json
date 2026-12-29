@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "23a05a485ec025ba98288621f60f8d16f2e251c7eddcc83f6d4b8b704edc7526",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "6b61c6089fadf599613187cfe890b8479a5e21c674744127513aa4dbe504fbdf",
   "pcb_sha256": "79133bda97f617675a8c00f809d6b62b80c45874ec162b7ee9f01fbd729aa195",
   "references": {
     "#FRAME1": {
@@ -1194,38 +1194,55 @@
       "candidates": []
     },
     "SW2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "Tactile",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "EVQ-Q2 contact map consistent, probable geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "029de0b650ad",
+        "wiring": "25cec0dc9170",
+        "footprint": "probable",
+        "deviations": {
+          "x_mm": 0.3,
+          "y_mm": 0.0,
+          "w_percent": 37.5,
+          "h_percent": 20.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "EVQ-Q2 contact map consistent, probable geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "74HC4050",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$1": {
       "status": "unmatched",

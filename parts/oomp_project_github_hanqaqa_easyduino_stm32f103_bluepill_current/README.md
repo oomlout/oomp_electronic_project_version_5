@@ -82,7 +82,7 @@ The last fabrication report lists **10 DRC violations** (8 errors and 2 warnings
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d245e1) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_hanqaqa_easyduino_stm32f103_bluepill_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [stm32](../../navigation/board_pattern/mcu_breakout/stm32/README.md) / [example_0002](../board_pattern_mcu_breakout_stm32/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [stm32](../../navigation/board_pattern/mcu/stm32/README.md) / [example_0004](../board_pattern_mcu_stm32/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="STM32F103 Bluepill modules">](oomp_normalized/presentation/module_square.svg)
 

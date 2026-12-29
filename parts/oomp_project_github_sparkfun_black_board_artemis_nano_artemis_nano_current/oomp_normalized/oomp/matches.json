@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "95ba93f2376cc01017b35a806fb10ff2fb65de09277930a141bb24d1bb12a195",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "a553cd9e239ee2e123ef97dc104552cb3045ef88411a561009f97eae8c7c46cf",
   "pcb_sha256": "1a378463101814c7983b6b93a413416d3c29584da98ec2321fcc6191dac92f2d",
   "references": {
     "#GND4": {
@@ -915,8 +915,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4461,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4512,
           "reasons": [
             "same component family"
           ]
@@ -968,8 +968,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4461,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4512,
           "reasons": [
             "same component family"
           ]
@@ -1310,8 +1310,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.3373,
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.3416,
           "reasons": [
             "same component family"
           ]
@@ -1761,21 +1761,22 @@
       "candidates": []
     },
     "U6": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "CH340E_MSOP10",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$1": {
       "status": "not_applicable",

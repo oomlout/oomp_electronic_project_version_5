@@ -1,5 +1,5 @@
 {
-  "count": 24,
+  "count": 21,
   "components": [
     {
       "reference": "B1",
@@ -29,71 +29,6 @@
         "candidates": []
       },
       "generated_directory": "components/B1"
-    },
-    {
-      "reference": "D1",
-      "fields": {
-        "reference": "D1",
-        "value": "3A/40V/500mV",
-        "footprint": "SMA-DIODE",
-        "library_id": "working-eagle-import:DIODE-SCHOTTKY-B340A",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "diode",
-          "package_size": null,
-          "value": "3A/40V/500mV",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
-            "score": 0.1673,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss16",
-            "score": 0.1673,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.1602,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_0402",
-            "score": 0.1583,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
-            "score": 0.158,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/D1"
     },
     {
       "reference": "D10",
@@ -219,35 +154,6 @@
       "generated_directory": "components/J16"
     },
     {
-      "reference": "S1",
-      "fields": {
-        "reference": "S1",
-        "value": "SWITCH-DPDT-SMD-AYZ0202",
-        "footprint": "SWITCH_DPDT_SMD_AYZ0202",
-        "library_id": "working-eagle-import:SWITCH-DPDT-SMD-AYZ0202",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "SWITCH-DPDT-SMD-AYZ0202",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/S1"
-    },
-    {
       "reference": "S2",
       "fields": {
         "reference": "S2",
@@ -291,17 +197,40 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
         "inferred": {
-          "kind": null,
+          "kind": "switch",
           "package_size": null,
           "value": null,
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "missing schematic pins"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
+            "score": 0.9,
+            "reasons": [
+              "missing schematic pins"
+            ]
+          }
+        ],
+        "variant_review": {
+          "decision": "review",
+          "geometry": "d550b58df6dd",
+          "wiring": "d8807ee45ccb",
+          "footprint": "nominal",
+          "deviations": {
+            "x_mm": 0.0,
+            "y_mm": 0.0,
+            "w_percent": 0.0,
+            "h_percent": 0.0
+          },
+          "contacts": "missing schematic pins",
+          "order_confirmed": false,
+          "reason": "missing schematic pins"
+        }
       },
       "generated_directory": "components/S3"
     },
@@ -478,35 +407,6 @@
         "candidates": []
       },
       "generated_directory": "components/U2"
-    },
-    {
-      "reference": "U3",
-      "fields": {
-        "reference": "U3",
-        "value": "ALS-PT19",
-        "footprint": "ALS-PT19",
-        "library_id": "",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "ALS-PT19",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U3"
     },
     {
       "reference": "U5",

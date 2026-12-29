@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **50 of 72 eligible references (69.4%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 140 other references. The PCB contains 148 footprints. The last render placed 45 component models. Check model coverage for U1, J1, Q1, S1, U3, C5, F2, J20, J19, Q4, R18, Q6, Q11, Q7, R17, Q12, U2, Q9, Q2, Q3, Q5, Q10, Q8. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **53 of 72 eligible references (73.6%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 140 other references. The PCB contains 148 footprints. The last render placed 45 component models. Check model coverage for U1, J1, Q1, S1, U3, C5, F2, J20, J19, Q4, R18, Q6, Q11, Q7, R17, Q12, U2, Q9, Q2, Q3, Q5, Q10, Q8. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -51,6 +51,8 @@ OOMP matched **50 of 72 eligible references (69.4%)**. Those matches cover 13 di
 | R10, R11 | 2 | [`electronic_resistor_0603_5100_ohm`](https://oom.lt/electronic_resistor_0603_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R12 | 1 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R16 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R17, R18 | 2 | [`electronic_resistor_0603_240_ohm`](https://oom.lt/electronic_resistor_0603_240_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
+| U1 | 1 | [`electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118`](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U3 | 1 | [`electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c`](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 
 ### Unmatched parts
@@ -74,10 +76,7 @@ OOMP matched **50 of 72 eligible references (69.4%)**. Those matches cover 13 di
 | Q10 | TRANS_PNP_DUALSOT-363 | SOT363_PHILIPS | Component family was inferred, but package size was not. |
 | Q11 | TRANS_NPN_DUAL-MBT3904DW1T1 | SC70-6 | Component family was inferred, but package size was not. |
 | Q12 | 20V/4.2A/52mΩ/1.4W | SOT23-3 | Component family was inferred, but package size was not. |
-| R17 | 240 | 0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R18 | 240 | 0603 | The exact normalized component is not present in the OOMP parts directory. |
 | S1 | SWITCH-SPDT-SMD-RIGHT-ANGLE | SWITCH_SPST_SMD_A | No supported OOMP component family could be inferred. |
-| U1 | PCA9685 | TSSOP-28_4MM | No supported OOMP component family could be inferred. |
 | U2 | SN74LVC1G32DCKR | SOT353 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -94,7 +93,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0a0dcc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_pi_servo_hat_pi_servo_p_hat_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [servo](../../navigation/board_pattern/driver/servo/README.md) / [example_0001](../board_pattern_driver_servo/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [servo](../../navigation/board_pattern/drive/servo/README.md) / [example_0001](../board_pattern_drive_servo/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Pi Servo p HAT modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -143,7 +142,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Pwm · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0a0dcc&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [pwm](../../navigation/functional_block/controller/pwm/README.md) / [pca9685](../../navigation/functional_block/controller/pwm/pca9685/README.md) / [example_0005](../functional_block_controller_pwm_pca9685/example/example_0005/README.md) | U1 PCA9685 (unmatched) |
+| [B6 · Pwm · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0a0dcc&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [pwm](../../navigation/functional_block/controller/pwm/README.md) / [pca9685](../../navigation/functional_block/controller/pwm/pca9685/README.md) / [example_0005](../functional_block_controller_pwm_pca9685/example/example_0005/README.md) | [U1 PCA9685](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118) |
 
 <a name="circuit-6"></a>
 ### Capacitor · 3 × 0.1uF · 100uF + 1 more
@@ -180,8 +179,8 @@ This connector exposes the I²C clock and data lines.
 | [B22 · Resistor · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0a0dcc&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0467](../functional_block_analog_resistor/example/example_0467/README.md) | [R1 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 | [B23 · Resistor · R19](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0a0dcc&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0468](../functional_block_analog_resistor/example/example_0468/README.md) | [R19 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 | [B24 · Resistor · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0a0dcc&block=B24)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0469](../functional_block_analog_resistor/example/example_0469/README.md) | [R2 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
-| [B25 · Resistor · R17](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0a0dcc&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0470](../functional_block_analog_resistor/example/example_0470/README.md) | R17 240 (unmatched) |
-| [B26 · Resistor · R18](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0a0dcc&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0471](../functional_block_analog_resistor/example/example_0471/README.md) | R18 240 (unmatched) |
+| [B25 · Resistor · R17](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0a0dcc&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0470](../functional_block_analog_resistor/example/example_0470/README.md) | [R17 240](https://oom.lt/electronic_resistor_0603_240_ohm) |
+| [B26 · Resistor · R18](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0a0dcc&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0471](../functional_block_analog_resistor/example/example_0471/README.md) | [R18 240](https://oom.lt/electronic_resistor_0603_240_ohm) |
 
 <a name="circuit-9"></a>
 ### Transistor · 5 × 20V/4.2A/52mΩ/1.4W · 4 × TRANS_PNP_DUALSOT-363 + 2 more

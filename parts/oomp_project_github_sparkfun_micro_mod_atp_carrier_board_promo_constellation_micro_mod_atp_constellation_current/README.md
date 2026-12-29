@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **35 of 56 eligible references (62.5%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 211 other references. The PCB contains 221 footprints. The last render placed 27 component models. Check model coverage for BT1, U5, J6, D6, D4, J25, J24, D1, H5, J1, F2, J21, D7, J10, S1, J8, C2, S2, J2, J12, J17, J14, J4. The match total includes 6 mounting holes. The component BOM excludes them.
+OOMP matched **36 of 56 eligible references (64.3%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 211 other references. The PCB contains 221 footprints. The last render placed 27 component models. Check model coverage for BT1, U5, J6, D6, D4, J25, J24, D1, H5, J1, F2, J21, D7, J10, S1, J8, C2, S2, J2, J12, J17, J14, J4. The match total includes 6 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -41,6 +41,7 @@ OOMP matched **35 of 56 eligible references (62.5%)**. Those matches cover 16 di
 | --- | ---: | --- | --- | --- |
 | BT1 | 1 | [`electronic_battery_coin_cell_6_8_mm_maxell_ml414h`](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
 | C1, C6 | 2 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C2 | 1 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | C5 | 1 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C7, C13 | 2 | [`electronic_capacitor_0603_220_nano_farad`](https://oom.lt/electronic_capacitor_0603_220_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D2, D3 | 2 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -60,7 +61,6 @@ OOMP matched **35 of 56 eligible references (62.5%)**. Those matches cover 16 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C2 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
 | D1 | 3.3V | SOD-323 | Component family was inferred, but package size was not. |
 | D4 | 1A/15V/220mV | DO-214BA | Component family was inferred, but package size was not. |
 | D7 | 1A/23V/620mV | SOD-323 | Component family was inferred, but package size was not. |
@@ -96,7 +96,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=847aee) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_micro_mod_atp_carrier_board_promo_constellation_micro_mod_atp_constellation_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [carrier](../../navigation/board_pattern/carrier/README.md) / [micromod](../../navigation/board_pattern/carrier/micromod/README.md) / [example_0008](../board_pattern_carrier_micromod/example/example_0008/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [carrier](../../navigation/board_pattern/adapter/carrier/README.md) / [example_0010](../board_pattern_adapter_carrier/example/example_0010/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Micro Mod ATP Constellation modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -144,7 +144,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Linear regulator · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=847aee&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0102](../functional_block_power_supply_linear_regulator/example/example_0102/README.md)<br>↳ Input bypass · C1 0.1uF · VIN to GND<br>↳ Input bypass · C13 0.22uF · VIN to GND<br>↳ Input bypass · C2 10uF · VIN to GND | U5 AP7361C-33 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C13 0.22uF](https://oom.lt/electronic_capacitor_0603_220_nano_farad) · C2 10uF (unmatched) |
+| [B6 · Linear regulator · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=847aee&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0102](../functional_block_power_supply_linear_regulator/example/example_0102/README.md)<br>↳ Input bypass · C1 0.1uF · VIN to GND<br>↳ Input bypass · C13 0.22uF · VIN to GND<br>↳ Input bypass · C2 10uF · VIN to GND | U5 AP7361C-33 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C13 0.22uF](https://oom.lt/electronic_capacitor_0603_220_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 
 <a name="circuit-5"></a>
 ### Diode · 1A/15V/220mV · 1A/23V/620mV + 2 more

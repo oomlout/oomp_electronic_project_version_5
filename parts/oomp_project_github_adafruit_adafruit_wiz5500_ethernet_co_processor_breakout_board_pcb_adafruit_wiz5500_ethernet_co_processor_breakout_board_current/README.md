@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **38 of 44 eligible references (86.4%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 80 other references. The PCB contains 71 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **41 of 44 eligible references (93.2%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 80 other references. The PCB contains 71 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -29,23 +29,23 @@ OOMP matched **38 of 44 eligible references (86.4%)**. Those matches cover 14 di
 | C7, C8, C9, C10, C13, C15 | 6 | [`electronic_capacitor_0402_100_nano_farad`](https://oom.lt/electronic_capacitor_0402_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C11, C12, C14, C16 | 4 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | FB1, FB2 | 2 | [`electronic_ferrite_bead_0603_600_ohm_500_milliamp`](https://oom.lt/electronic_ferrite_bead_0603_600_ohm_500_milliamp) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| IC1 | 1 | [`electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125`](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_9_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R1 | 1 | [`electronic_resistor_0402_12400_ohm`](https://oom.lt/electronic_resistor_0402_12400_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2 | 1 | [`electronic_resistor_0402_1000000_ohm`](https://oom.lt/electronic_resistor_0402_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R5, R6, R7, R8, R15 | 6 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4, R9, R10, R11 | 4 | [`electronic_resistor_0402_49_9_ohm`](https://oom.lt/electronic_resistor_0402_49_9_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R12 | 1 | [`electronic_resistor_0402_10_ohm`](https://oom.lt/electronic_resistor_0402_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R13, R14 | 2 | [`electronic_resistor_0402_470_ohm`](https://oom.lt/electronic_resistor_0402_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U$1 | 1 | [`electronic_ic_interface_ethernet_controller_lqfp_48_wiznet_w5500`](https://oom.lt/electronic_ic_interface_ethernet_controller_lqfp_48_wiznet_w5500) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 | U$48, U$50, U$51, U$52 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| IC1 | 74AHC1G125 | SOT23-5L | No supported OOMP component family could be inferred. |
-| R1 | 12.4K | _0402NO | The exact normalized component is not present in the OOMP parts directory. |
-| U1 | 74HC4050PWR | TSSOP16 | No supported OOMP component family could be inferred. |
-| U$1 | W5500 | LQFP48 | No supported OOMP component family could be inferred. |
+| U1 | 74HC4050PWR | TSSOP16 | Check the package and manufacturer suffix. |
 | X1 | RB1-125BAG1A | RJ45_PULSEJACK | Component family was inferred, but package size was not. |
 | Y1 | 25MHz 8pF | CRYSTAL_2X1.6 | Component family was inferred, but package size was not. |
 
@@ -63,7 +63,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e20dae) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_wiz5500_ethernet_co_processor_breakout_board_pcb_adafruit_wiz5500_ethernet_co_processor_breakout_board_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [ethernet](../../navigation/board_pattern/ethernet/README.md) / [spi](../../navigation/board_pattern/ethernet/spi/README.md) / [example_0001](../board_pattern_ethernet_spi/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [ethernet](../../navigation/board_pattern/interface/ethernet/README.md) / [example_0004](../board_pattern_interface_ethernet/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Wiz5500 Ethernet Co Processor Breakout Board modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -126,7 +126,7 @@ A linear regulator reduces an input voltage to a regulated output.
 | [B10 · Rail bias · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e20dae&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0626](../functional_block_analog_rail_bias/example/example_0626/README.md) | [R6 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 | [B11 · Rail bias · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e20dae&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0627](../functional_block_analog_rail_bias/example/example_0627/README.md) | [R7 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 | [B12 · Rail bias · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e20dae&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0628](../functional_block_analog_rail_bias/example/example_0628/README.md) | [R8 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) |
-| [B13 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e20dae&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0629](../functional_block_analog_rail_bias/example/example_0629/README.md) | R1 12.4K (unmatched) |
+| [B13 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e20dae&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0629](../functional_block_analog_rail_bias/example/example_0629/README.md) | [R1 12.4K](https://oom.lt/electronic_resistor_0402_12400_ohm) |
 
 <a name="circuit-7"></a>
 ### Resistor · 2 × 470
@@ -141,7 +141,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · Buffer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e20dae&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74ahc1g125](../../navigation/functional_block/communication/buffer/74ahc1g125/README.md) / [example_0002](../functional_block_communication_buffer_74ahc1g125/example/example_0002/README.md)<br>↳ Local bypass · C15 0.1uF · 3.3V to GND (inferred, 1.34 mm) | IC1 74AHC1G125 (unmatched) |
+| [B16 · Buffer · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e20dae&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [buffer](../../navigation/functional_block/communication/buffer/README.md) / [74ahc1g125](../../navigation/functional_block/communication/buffer/74ahc1g125/README.md) / [example_0002](../functional_block_communication_buffer_74ahc1g125/example/example_0002/README.md)<br>↳ Local bypass · C15 0.1uF · 3.3V to GND (inferred, 1.34 mm) | [IC1 74AHC1G125](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125) |
 | [B25 · Local bypass for IC1 (inferred) · C15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e20dae&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0674](../functional_block_power_supply_bypass/example/example_0674/README.md) | [C15 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
 
 <a name="circuit-9"></a>
@@ -149,7 +149,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B17 · Ethernet · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e20dae&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [ethernet](../../navigation/functional_block/communication/ethernet/README.md) / [example_0003](../functional_block_communication_ethernet/example/example_0003/README.md) | U$1 W5500 (unmatched) |
+| [B17 · Ethernet · U$1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e20dae&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [ethernet](../../navigation/functional_block/communication/ethernet/README.md) / [example_0003](../functional_block_communication_ethernet/example/example_0003/README.md) | [U$1 W5500](https://oom.lt/electronic_ic_interface_ethernet_controller_lqfp_48_wiznet_w5500) |
 
 <a name="circuit-10"></a>
 ### Strap · 3 × SOLDERJUMPERREFLOW_NOPASTE
@@ -179,7 +179,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B23 · 74hc4050 · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e20dae&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0031](../functional_block_level_translation_integrated_74hc4050/example/example_0031/README.md) | U1 74HC4050PWR (unmatched) |
+| [B23 · 74hc4050 · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e20dae&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0031](../functional_block_level_translation_integrated_74hc4050/example/example_0031/README.md) | [U1 74HC4050PWR](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_tssop_16_nexperia_74hc4050pw_118) (candidate) |
 
 <a name="circuit-14"></a>
 ### AVDD rail bypass · 4 × 0.1uF · 10uF

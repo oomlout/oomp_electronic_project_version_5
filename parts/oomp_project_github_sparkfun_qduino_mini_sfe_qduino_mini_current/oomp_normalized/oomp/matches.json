@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "cea6b9f4f6c4b088673f7879dcec1257c0a3eec0405009f22e658464a3ffc1d0",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "2b543c3710660272087b6c4d548ebb95191320e1c4ebf670c3ed8c3b9f273b08",
   "pcb_sha256": "1056f95801a043d2bdd660252b85b0b9b10b690b0de4cde4ae0c99970126678e",
   "references": {
     "#GND1": {
@@ -806,6 +806,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.206,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
           "score": 0.1869,
           "reasons": [
@@ -829,13 +836,6 @@
         {
           "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
           "score": 0.1533,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-          "score": 0.1365,
           "reasons": [
             "same component family"
           ]
@@ -944,6 +944,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7",
+          "score": 0.1288,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_1000_volt_3_1_amp_vishay_intertech_irfbg30pbf",
           "score": 0.1142,
           "reasons": [
@@ -967,13 +974,6 @@
         {
           "oomp_id": "electronic_transistor_to_252_mosfet_p_channel_enhancement_mode_200_volt_3_6_amp_vishay_intertech_irfr9220trpbf",
           "score": 0.1137,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_to_220ab_mosfet_n_channel_enhancement_mode_200_volt_9_3_amp_infineon_technologies_irf630npbf",
-          "score": 0.1128,
           "reasons": [
             "same component family"
           ]
@@ -1219,21 +1219,22 @@
       "candidates": []
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MAX17048",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U4": {
       "status": "unmatched",

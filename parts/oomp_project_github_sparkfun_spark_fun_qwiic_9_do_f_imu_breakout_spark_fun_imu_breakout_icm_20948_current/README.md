@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **30 of 41 eligible references (73.2%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 94 other references. The PCB contains 104 footprints. The last render placed 26 component models. Check model coverage for Q10, Q12, Q2, U3, Q8, Q4, Q6, U2, Q16, Q14, TP1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **30 of 40 eligible references (75.0%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 95 other references. The PCB contains 104 footprints. The last render placed 26 component models. Check model coverage for Q10, Q12, Q2, U3, Q8, Q4, Q6, U2, Q16, Q14, TP1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -60,7 +60,6 @@ OOMP matched **30 of 41 eligible references (73.2%)**. Those matches cover 8 dis
 | Q12 | 20V/0.2A/8MHz/1.2Ω/1Vth | SOT-416FL | Component family was inferred, but package size was not. |
 | Q14 | 20V/0.2A/8MHz/1.2Ω/1Vth | SOT-416FL | Component family was inferred, but package size was not. |
 | Q16 | 20V/0.2A/8MHz/1.2Ω/1Vth | SOT-416FL | Component family was inferred, but package size was not. |
-| TP1 | 1.8V | PAD.03X.03 | No supported OOMP component family could be inferred. |
 | U2 | 9DoF IMU | QFN24-3X3 | No supported OOMP component family could be inferred. |
 | U3 | 1.8V/100mA | SC70 | No supported OOMP component family could be inferred. |
 
@@ -78,7 +77,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=97405e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_9_do_f_imu_breakout_spark_fun_imu_breakout_icm_20948_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0196](../board_pattern_sensor_breakout_i2c/example/example_0196/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [motion](../../navigation/board_pattern/sensor/motion/README.md) / [imu](../../navigation/board_pattern/sensor/motion/imu/README.md) / [nine_axis](../../navigation/board_pattern/sensor/motion/imu/nine_axis/README.md) / [example_0014](../board_pattern_sensor_motion_imu_nine_axis/example/example_0014/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun IMU Breakout ICM 20948 modules">](oomp_normalized/presentation/module_square.svg)
 

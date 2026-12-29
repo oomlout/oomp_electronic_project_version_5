@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **14 of 19 eligible references (73.7%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 27 footprints. The last render placed 10 component models. Check model coverage for U1, U2, Q2, TP1, Q1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **14 of 18 eligible references (77.8%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 27 footprints. The last render placed 10 component models. Check model coverage for U1, U2, Q2, TP1, Q1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -52,7 +52,6 @@ OOMP matched **14 of 19 eligible references (73.7%)**. Those matches cover 6 dis
 | --- | --- | --- | --- |
 | Q1 | 200mA/50V | SOT23-3 | Component family was inferred, but package size was not. |
 | Q2 | 200mA/50V | SOT23-3 | Component family was inferred, but package size was not. |
-| TP1 | 1.8V Test | PAD.03X.04 | No supported OOMP component family could be inferred. |
 | U1 | 1.8V/100mA | SC70 | No supported OOMP component family could be inferred. |
 | U2 | MAX30105 | OLGA-14 | No supported OOMP component family could be inferred. |
 
@@ -70,7 +69,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7adc1c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_max30105_particle_sensor_breakout_max30105_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0155](../board_pattern_sensor_breakout_i2c/example/example_0155/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [optical](../../navigation/board_pattern/sensor/optical/README.md) / [example_0050](../board_pattern_sensor_optical/example/example_0050/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="MAX30105 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

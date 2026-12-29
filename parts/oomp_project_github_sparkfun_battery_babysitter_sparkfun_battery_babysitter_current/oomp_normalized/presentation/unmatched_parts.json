@@ -1,5 +1,5 @@
 {
-  "count": 15,
+  "count": 13,
   "components": [
     {
       "reference": "JP1",
@@ -35,6 +35,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+            "score": 0.1943,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_connector_micro_sd_friction_fit_micro_sd_friction_fit",
             "score": 0.1783,
             "reasons": [
@@ -51,13 +58,6 @@
           {
             "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
             "score": 0.1648,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-            "score": 0.1468,
             "reasons": [
               "same component family"
             ]
@@ -237,7 +237,7 @@
             ]
           },
           {
-            "oomp_id": "electronic_resistor_0603_5_1_ohm",
+            "oomp_id": "electronic_resistor_0603_2_1_ohm",
             "score": 0.1278,
             "reasons": [
               "same component family"
@@ -367,7 +367,7 @@
             ]
           },
           {
-            "oomp_id": "electronic_resistor_0603_5_1_ohm",
+            "oomp_id": "electronic_resistor_0603_2_1_ohm",
             "score": 0.145,
             "reasons": [
               "same component family"
@@ -432,7 +432,7 @@
             ]
           },
           {
-            "oomp_id": "electronic_resistor_0603_5_1_ohm",
+            "oomp_id": "electronic_resistor_0603_2_1_ohm",
             "score": 0.145,
             "reasons": [
               "same component family"
@@ -441,152 +441,6 @@
         ]
       },
       "generated_directory": "components/R6"
-    },
-    {
-      "reference": "R7",
-      "fields": {
-        "reference": "R7",
-        "value": "1.1k",
-        "footprint": "0603-RES",
-        "library_id": "working-eagle-import:RESISTOR0603-RES",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_resistor_0603_1100_ohm",
-        "inferred": {
-          "kind": "resistor",
-          "package_size": "0603",
-          "value": "1.1k",
-          "mpn": null
-        },
-        "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_resistor_0603_100_ohm",
-            "score": 0.8165,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_9100_ohm",
-            "score": 0.8162,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_5100_ohm",
-            "score": 0.816,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_1000_ohm",
-            "score": 0.8158,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_1200_ohm",
-            "score": 0.8158,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/R7"
-    },
-    {
-      "reference": "R11",
-      "fields": {
-        "reference": "R11",
-        "value": "0.01",
-        "footprint": "1206",
-        "library_id": "working-eagle-import:SparkFun-Resistors_RESISTOR1206",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_resistor_1206_0_01_ohm",
-        "inferred": {
-          "kind": "resistor",
-          "package_size": "1206",
-          "value": "0.01",
-          "mpn": null
-        },
-        "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_resistor_2512_0_015_ohm",
-            "score": 0.623,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_1206_0_05_ohm",
-            "score": 0.5092,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_1206_1_ohm_5_percent",
-            "score": 0.3743,
-            "reasons": [
-              "same component family",
-              "same package size"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_1206_1000_ohm_5_percent",
-            "score": 0.3722,
-            "reasons": [
-              "same component family",
-              "same package size"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_1206_10000_ohm_5_percent",
-            "score": 0.3685,
-            "reasons": [
-              "same component family",
-              "same package size"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/R11"
     },
     {
       "reference": "S1",

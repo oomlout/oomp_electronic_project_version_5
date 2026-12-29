@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "13cab345a06598285bf187aff00fb510ceccb5c77dddc9c1e6ae28cf609a1ced",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "e57e09f8cad83ff71d192c9d5584e6b798893e0e15629dff07fcacd3c05515b0",
   "pcb_sha256": "83d74129f4fb3535940e4cee56202a0bd933799e3a0a15bc22b9bd28f0113715",
   "references": {
     "#GND1": {
@@ -1659,17 +1659,25 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_sensor_microphone_digital_pdm_bottom_port_lga_5_knowles_sph0641lm4h_1",
       "inferred": {
-        "kind": null,
+        "kind": "sensor",
         "package_size": null,
         "value": "SPH0641LM4H-1",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_sensor_microphone_digital_pdm_bottom_port_lga_5_knowles_sph0641lm4h_1",
+          "score": 0.9,
+          "reasons": [
+            "Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads."
+          ]
+        }
+      ]
     },
     "FD1": {
       "status": "not_applicable",
@@ -1801,8 +1809,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.3061,
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.3172,
           "reasons": [
             "same component family"
           ]
@@ -2389,7 +2397,7 @@
       "candidates": []
     },
     "TP1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2401,12 +2409,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
     "TP2": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2418,7 +2426,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -2474,21 +2482,22 @@
       "candidates": []
     },
     "U4": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "AP2127K-1.8V",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U5": {
       "status": "matched",

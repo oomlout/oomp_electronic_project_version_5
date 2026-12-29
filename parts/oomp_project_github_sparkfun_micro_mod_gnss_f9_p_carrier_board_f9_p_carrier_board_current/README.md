@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **42 of 62 eligible references (67.7%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 165 other references. The PCB contains 174 footprints. Assembly placement coverage is unavailable.
+OOMP matched **43 of 62 eligible references (69.4%)**. Those matches cover 22 distinct catalogue entries. The matcher excluded 165 other references. The PCB contains 174 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -25,6 +25,7 @@ OOMP matched **42 of 62 eligible references (67.7%)**. Those matches cover 21 di
 | --- | ---: | --- | --- | --- |
 | BT1, BT2 | 2 | [`electronic_battery_coin_cell_6_8_mm_maxell_ml414h`](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C1, C3, C4, C6 | 4 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| C2 | 1 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | C5 | 1 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C7, C13 | 2 | [`electronic_capacitor_0603_220_nano_farad`](https://oom.lt/electronic_capacitor_0603_220_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C8 | 1 | [`electronic_capacitor_0603_47_pico_farad`](https://oom.lt/electronic_capacitor_0603_47_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -49,11 +50,10 @@ OOMP matched **42 of 62 eligible references (67.7%)**. Those matches cover 21 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C2 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
 | D1 | 3.3V | SOD-323 | Component family was inferred, but package size was not. |
 | D4 | PRTR5V0U2F | SOT886 | Component family was inferred, but package size was not. |
 | D7 | 1A/23V/620mV | SOD-323 | Component family was inferred, but package size was not. |
-| D11 | 0.5A/40V/420mV | SOD-323 | Component family was inferred, but package size was not. |
+| D11 | 0.5A/40V/420mV | SOD-323 | different land dimensions |
 | E1 | ANTENNA-SMA-GROUNDEDEDGE_SMA | SMA-EDGE | No supported OOMP component family could be inferred. |
 | F2 | 6V/2A | 1210 | No supported OOMP component family could be inferred. |
 | FB1 | FERRITE_BEAD-120_OHM-0402T | 0402-TIGHT | The component value could not be normalized into an OOMP ID. |
@@ -84,7 +84,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c66d18) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_micro_mod_gnss_f9_p_carrier_board_f9_p_carrier_board_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [carrier](../../navigation/board_pattern/carrier/README.md) / [gnss](../../navigation/board_pattern/carrier/gnss/README.md) / [example_0001](../board_pattern_carrier_gnss/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [carrier](../../navigation/board_pattern/adapter/carrier/README.md) / [example_0014](../board_pattern_adapter_carrier/example/example_0014/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="F9 P Carrier Board modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -152,7 +152,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Linear regulator · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c66d18&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0105](../functional_block_power_supply_linear_regulator/example/example_0105/README.md)<br>↳ Input bypass · C1 0.1uF · VIN to GND<br>↳ Input bypass · C13 0.22uF · VIN to GND<br>↳ Input bypass · C2 10uF · VIN to GND | U5 AP7361C-33 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C13 0.22uF](https://oom.lt/electronic_capacitor_0603_220_nano_farad) · C2 10uF (unmatched) |
+| [B12 · Linear regulator · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c66d18&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0105](../functional_block_power_supply_linear_regulator/example/example_0105/README.md)<br>↳ Input bypass · C1 0.1uF · VIN to GND<br>↳ Input bypass · C13 0.22uF · VIN to GND<br>↳ Input bypass · C2 10uF · VIN to GND | U5 AP7361C-33 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C13 0.22uF](https://oom.lt/electronic_capacitor_0603_220_nano_farad) · [C2 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 
 <a name="circuit-7"></a>
 ### Capacitor · C8 · 47pF
@@ -166,7 +166,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B14 · Diode · D11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c66d18&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0542](../functional_block_analog_diode/example/example_0542/README.md) | D11 0.5A/40V/420mV (unmatched) |
+| [B14 · Diode · D11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c66d18&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0542](../functional_block_analog_diode/example/example_0542/README.md) | [D11 0.5A/40V/420mV](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) |
 | [B15 · Diode · D7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c66d18&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0543](../functional_block_analog_diode/example/example_0543/README.md) | D7 1A/23V/620mV (unmatched) |
 | [B16 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c66d18&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0544](../functional_block_analog_diode/example/example_0544/README.md) | D1 3.3V (unmatched) |
 | [B17 · Diode · D12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c66d18&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0545](../functional_block_analog_diode/example/example_0545/README.md) | [D12 3A/10V/280mV](https://oom.lt/electronic_diode_schottky_sod_323_infineon_bat60a) |

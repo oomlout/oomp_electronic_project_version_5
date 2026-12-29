@@ -33,12 +33,13 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **31 of 49 eligible references (63.3%)**. Those matches cover 19 distinct catalogue entries. The matcher excluded 159 other references. The PCB contains 163 footprints. The last render placed 31 component models. Check model coverage for D9, Q5, Q3, S2, J2, U2, L1, D7, S1, Q7, Q2, Q4, Q1, C1, S5, S4, UART0, B1.
+OOMP matched **38 of 49 eligible references (77.6%)**. Those matches cover 24 distinct catalogue entries. The matcher excluded 159 other references. The PCB contains 163 footprints. The last render placed 31 component models. Check model coverage for D9, Q5, Q3, S2, J2, U2, L1, D7, S1, Q7, Q2, Q4, Q1, C1, S5, S4, UART0, B1.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
+| C1 | 1 | [`electronic_capacitor_1210_10_micro_farad`](https://oom.lt/electronic_capacitor_1210_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | C2, C4 | 2 | [`electronic_capacitor_0603_22_micro_farad`](https://oom.lt/electronic_capacitor_0603_22_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C3, C9 | 2 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C5 | 1 | [`electronic_capacitor_0603_47_pico_farad`](https://oom.lt/electronic_capacitor_0603_47_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -49,8 +50,10 @@ OOMP matched **31 of 49 eligible references (63.3%)**. Those matches cover 19 di
 | D3 | 1 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D4 | 1 | [`electronic_led_0603_yellow`](https://oom.lt/electronic_led_0603_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D6 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D7, D9 | 2 | [`electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f`](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | J4 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Right-angle Qwiic footprint matches four JST SH contacts and both mounting tabs. | placed |
 | J5, J6 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_10_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| Q3 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | R1, R2, R4, R12, R14, R15 | 6 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3, R6, R9 | 3 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -58,28 +61,23 @@ OOMP matched **31 of 49 eligible references (63.3%)**. Those matches cover 19 di
 | R10 | 1 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R11 | 1 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R17 | 1 | [`electronic_resistor_0603_1000000_ohm`](https://oom.lt/electronic_resistor_0603_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| S4, S5 | 2 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, probable geometry. Representative family only. | unmatched |
+| U2 | 1 | [`electronic_ic_power_management_buck_converter_3_3_volt_tsot_23_6_diodes_incorporated_ap63203wu_7`](https://oom.lt/electronic_ic_power_management_buck_converter_3_3_volt_tsot_23_6_diodes_incorporated_ap63203wu_7) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | B1 | ARDUINO_UNO_R3_SHIELDNOLABELS | UNO_R3_SHIELD_NOLABELS | No supported OOMP component family could be inferred. |
-| C1 | 10uF | 1210 | The exact normalized component is not present in the OOMP parts directory. |
-| D7 | 3A/40V/500mV | SMA-DIODE | Component family was inferred, but package size was not. |
-| D9 | 3A/40V/500mV | SMA-DIODE | Component family was inferred, but package size was not. |
 | J2 | XBEE_UPDATEXBEE_SMD | XBEE3-SMD | No supported OOMP component family could be inferred. |
 | L1 | 3.9UH | INDUCTOR_3.9UH | Component family was inferred, but package size was not. |
 | Q1 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
 | Q2 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
-| Q3 | 3.1A/30V/105mΩ | SOT23-3 | Component family was inferred, but package size was not. |
 | Q4 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
 | Q5 | 20V/4.2A/52mΩ/1.4W | SOT23-3 | Component family was inferred, but package size was not. |
 | Q7 | TRANS_PNP_DUALSOT-363 | SOT363_PHILIPS | Component family was inferred, but package size was not. |
 | S1 | MOMENTARY-SWITCH-SPST-2-SMD-5.2MM-TALL | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | S2 | MOMENTARY-SWITCH-SPST-2-SMD-5.2MM-TALL | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
-| S4 | SWITCH-DPDT-SMD-AYZ0202 | SWITCH_DPDT_SMD_AYZ0202 | No supported OOMP component family could be inferred. |
-| S5 | SWITCH-DPDT-SMD-AYZ0202 | SWITCH_DPDT_SMD_AYZ0202 | No supported OOMP component family could be inferred. |
-| U2 | AP63203 | SOT23-6 | No supported OOMP component family could be inferred. |
 | UART0 | USB Female Type C Connector | USB-C-16P-4LAYER-ISOLATED | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -96,7 +94,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_arduino_shield_usb_c_spark_fun_digi_xbee_arduino_shield_qwiic_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [xbee](../../navigation/board_pattern/shield/xbee/README.md) / [example_0001](../board_pattern_shield_xbee/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [xbee](../../navigation/board_pattern/radio/xbee/README.md) / [example_0006](../board_pattern_radio_xbee/example/example_0006/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Digi XBee Arduino Shield Qwiic modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -160,15 +158,15 @@ The MOSFET circuit connects signals that use different logic voltages.
 |---|---|
 | [B9 · Capacitor · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0841](../functional_block_analog_capacitor/example/example_0841/README.md) | [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 | [B10 · Capacitor · C6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0842](../functional_block_analog_capacitor/example/example_0842/README.md) | [C6 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
-| [B11 · Capacitor · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0843](../functional_block_analog_capacitor/example/example_0843/README.md) | C1 10uF (unmatched) |
+| [B11 · Capacitor · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0843](../functional_block_analog_capacitor/example/example_0843/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_1210_10_micro_farad) |
 
 <a name="circuit-7"></a>
 ### Diode · 2 × 3A/40V/500mV
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Diode · D7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0357](../functional_block_analog_diode/example/example_0357/README.md) | D7 3A/40V/500mV (unmatched) |
-| [B13 · Diode · D9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0358](../functional_block_analog_diode/example/example_0358/README.md) | D9 3A/40V/500mV (unmatched) |
+| [B12 · Diode · D7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0357](../functional_block_analog_diode/example/example_0357/README.md) | [D7 3A/40V/500mV](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) |
+| [B13 · Diode · D9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0358](../functional_block_analog_diode/example/example_0358/README.md) | [D9 3A/40V/500mV](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) |
 
 <a name="circuit-8"></a>
 ### Rail bias · 2 × 100k · 10k + 1 more
@@ -196,7 +194,7 @@ The MOSFET circuit connects signals that use different logic voltages.
 |---|---|
 | [B21 · Transistor · Q5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0167](../functional_block_analog_transistor/example/example_0167/README.md) | Q5 20V/4.2A/52mΩ/1.4W (unmatched) |
 | [B22 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0168](../functional_block_analog_transistor/example/example_0168/README.md) | Q1 220mA/50V/3.5Ω (unmatched) |
-| [B23 · Transistor · Q3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0169](../functional_block_analog_transistor/example/example_0169/README.md) | Q3 3.1A/30V/105mΩ (unmatched) |
+| [B23 · Transistor · Q3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0169](../functional_block_analog_transistor/example/example_0169/README.md) | [Q3 3.1A/30V/105mΩ](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) |
 | [B24 · Transistor · Q7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B24)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0170](../functional_block_analog_transistor/example/example_0170/README.md) | Q7 TRANS_PNP_DUALSOT-363 (unmatched) |
 
 <a name="circuit-11"></a>
@@ -239,8 +237,8 @@ The MOSFET circuit connects signals that use different logic voltages.
 |---|---|
 | [B34 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0465](../functional_block_input_switch/example/example_0465/README.md) | S1 MOMENTARY-SWITCH-SPST-2-SMD-5.2MM-TALL (unmatched) |
 | [B35 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0584](../functional_block_input_switch/example/example_0584/README.md) | S2 MOMENTARY-SWITCH-SPST-2-SMD-5.2MM-TALL (unmatched) |
-| [B36 · Switch · S4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B36)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0466](../functional_block_input_switch/example/example_0466/README.md) | S4 SWITCH-DPDT-SMD-AYZ0202 (unmatched) |
-| [B37 · Switch · S5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B37)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0467](../functional_block_input_switch/example/example_0467/README.md) | S5 SWITCH-DPDT-SMD-AYZ0202 (unmatched) |
+| [B36 · Switch · S4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B36)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0466](../functional_block_input_switch/example/example_0466/README.md) | [S4 SWITCH-DPDT-SMD-AYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
+| [B37 · Switch · S5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B37)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0467](../functional_block_input_switch/example/example_0467/README.md) | [S5 SWITCH-DPDT-SMD-AYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 
 <a name="circuit-16"></a>
 ### 3.3V rail bypass · 0.1uF · 10nF + 3 more
@@ -279,7 +277,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B46 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B46)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [ap63203](../../navigation/functional_block/power_supply/switching_converter/ap63203/README.md) / [example_0001](../functional_block_power_supply_switching_converter_ap63203/example/example_0001/README.md) | U2 AP63203 (unmatched) |
+| [B46 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ac96f&block=B46)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [ap63203](../../navigation/functional_block/power_supply/switching_converter/ap63203/README.md) / [example_0001](../functional_block_power_supply_switching_converter_ap63203/example/example_0001/README.md) | [U2 AP63203](https://oom.lt/electronic_ic_power_management_buck_converter_3_3_volt_tsot_23_6_diodes_incorporated_ap63203wu_7) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

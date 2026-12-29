@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "6d772215cefeda883239c3d283d0340e6997801c6089ad6b9b2c47b51106949b",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "9e4c6368181a5bca456a0952e125965ab99124462ab227967dca94490c0b9d9e",
   "pcb_sha256": "7a7869af493569ed5dca79b5e08f225ced029cce0e478b211febba4099a48efc",
   "references": {
     "#GND1": {
@@ -950,21 +950,22 @@
       "candidates": []
     },
     "LEFT0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MAX98357A",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "R1": {
       "status": "matched",
@@ -1001,21 +1002,22 @@
       "candidates": []
     },
     "RIGHT0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_amplifier_class_d_i2s_mono_tqfn_16_maxim_integrated_max98357aete_t",
       "inferred": {
-        "kind": "resistor",
+        "kind": "ic",
         "package_size": null,
         "value": "MAX98357A",
         "mpn": null
       },
       "reasons": [
-        "PCB pad count or mounting type conflicts with the inferred part."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "RPI1": {
       "status": "unmatched",

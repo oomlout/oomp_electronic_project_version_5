@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **73 of 91 eligible references (80.2%)**. Those matches cover 34 distinct catalogue entries. The matcher excluded 189 other references. The PCB contains 195 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **73 of 78 eligible references (93.6%)**. Those matches cover 34 distinct catalogue entries. The matcher excluded 202 other references. The PCB contains 195 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -64,19 +64,6 @@ OOMP matched **73 of 91 eligible references (80.2%)**. Those matches cover 34 di
 | --- | --- | --- | --- |
 | SW1 | DPDT_Slide_SMD_7.2x3.5mm | SparkFun-Switch:Slide_DPDT_SMD_7.2x3.5mm | No supported OOMP component family could be inferred. |
 | SW2 | SMD_5.2x5.2mm_h2.5mm | SparkFun-Switch:Push_SMD_5.2x5.2mm_h2.5mm | No supported OOMP component family could be inferred. |
-| TP1 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP2 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP3 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP4 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP5 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP6 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP7 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP8 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP9 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP10 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP11 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP12 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP13 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
 | U1 | mosaic-T | SparkFun-GPS:MOSAIC_LGA | No supported OOMP component family could be inferred. |
 | U2 | 74LVC2T45DC | SparkFun-Semiconductor-Standard:VSSOP8_SOT765-1 | No supported OOMP component family could be inferred. |
 | U3 | LMV7219M5 | SparkFun-Semiconductor-Standard:SOT23-5 | No supported OOMP component family could be inferred. |
@@ -95,7 +82,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fbd999) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_gnss_mosaic_t_spark_fun_gnss_mosaic_t_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [timing](../../navigation/board_pattern/gnss/timing/README.md) / [example_0001](../board_pattern_gnss_timing/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [timing](../../navigation/board_pattern/gnss/timing/README.md) / [example_0001](../board_pattern_gnss_timing/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun Timing GNSS Breakout - mosaic-T modules">](oomp_normalized/presentation/module_square.svg)
 

@@ -33,16 +33,18 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 25 eligible references (64.0%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 84 other references. The PCB contains 87 footprints. The last render placed 14 component models. Check model coverage for L1, L2, L3, C11, C1, U1, A1, L4, Y1, J22, J38.
+OOMP matched **18 of 25 eligible references (72.0%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 84 other references. The PCB contains 87 footprints. The last render placed 14 component models. Check model coverage for L1, L2, L3, C11, C1, U1, A1, L4, Y1, J22, J38.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
+| C1 | 1 | [`electronic_capacitor_0402_470_nano_farad`](https://oom.lt/electronic_capacitor_0402_470_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | C2 | 1 | [`electronic_capacitor_0402_4_7_micro_farad`](https://oom.lt/electronic_capacitor_0402_4_7_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C3, C5, C8, C16 | 4 | [`electronic_capacitor_0402_2_2_micro_farad`](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C4, C12, C13, C14, C15 | 5 | [`electronic_capacitor_0402_1_micro_farad`](https://oom.lt/electronic_capacitor_0402_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C6, C7 | 2 | [`electronic_capacitor_0402_6_pico_farad`](https://oom.lt/electronic_capacitor_0402_6_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C11 | 1 | [`electronic_capacitor_0402_47_nano_farad`](https://oom.lt/electronic_capacitor_0402_47_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | C18 | 1 | [`electronic_capacitor_0402_0_5_pico_farad`](https://oom.lt/electronic_capacitor_0402_0_5_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | L1 | 1 | [`electronic_inductor_0805_2_2_micro_henry`](https://oom.lt/electronic_inductor_0805_2_2_micro_henry) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | L2 | 1 | [`electronic_inductor_0805_1_micro_henry`](https://oom.lt/electronic_inductor_0805_1_micro_henry) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
@@ -53,8 +55,6 @@ OOMP matched **16 of 25 eligible references (64.0%)**. Those matches cover 8 dis
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | A1 | 2.4GHZ-3.2X1.6MM | ANT-2.4GHZ-8.0X1.0MM | No supported OOMP component family could be inferred. |
-| C1 | 0.47uF | 0402-TIGHT | The exact normalized component is not present in the OOMP parts directory. |
-| C11 | 47nF | 0402-TIGHT | The exact normalized component is not present in the OOMP parts directory. |
 | J22 | PAD.35X.35 | MODULE_MINI_PAD | No supported OOMP component family could be inferred. |
 | J38 | PAD.35X.35 | MODULE_MINI_PAD | No supported OOMP component family could be inferred. |
 | L3 | 2.7nH/?%/900mA/70mOhm | 0402-TIGHT | No supported OOMP component family could be inferred. |
@@ -76,7 +76,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=67fd51) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_artemis_spark_fun_artemis_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_module](../../navigation/board_pattern/mcu_module/README.md) / [bluetooth](../../navigation/board_pattern/mcu_module/bluetooth/README.md) / [example_0001](../board_pattern_mcu_module_bluetooth/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [apollo3](../../navigation/board_pattern/mcu/apollo3/README.md) / [example_0001](../board_pattern_mcu_apollo3/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Artemis modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -108,14 +108,14 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Microcontroller · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=67fd51&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [apollo3](../../navigation/functional_block/controller/microcontroller/apollo3/README.md) / [example_0001](../functional_block_controller_microcontroller_apollo3/example/example_0001/README.md)<br>↳ Local bypass · C11 47nF · DVDD to GND<br>↳ Local bypass · C12 1.0uF · VDD to GND<br>↳ Local bypass · C13 1.0uF · VDD to GND<br>↳ Local bypass · C14 1.0uF · VDD to GND<br>↳ Local bypass · C15 1.0uF · VDD to GND<br>↳ Local bypass · C16 2.2uF · VDD to GND | U1 AMBIQ-APOLLO3KBR (unmatched) · [C12 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C13 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C14 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C15 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C4 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C16 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) · [C3 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) · [C5 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) · [C8 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) · [C2 4.7uF](https://oom.lt/electronic_capacitor_0402_4_7_micro_farad) · C11 47nF (unmatched) |
+| [B3 · Microcontroller · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=67fd51&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [apollo3](../../navigation/functional_block/controller/microcontroller/apollo3/README.md) / [example_0001](../functional_block_controller_microcontroller_apollo3/example/example_0001/README.md)<br>↳ Local bypass · C11 47nF · DVDD to GND<br>↳ Local bypass · C12 1.0uF · VDD to GND<br>↳ Local bypass · C13 1.0uF · VDD to GND<br>↳ Local bypass · C14 1.0uF · VDD to GND<br>↳ Local bypass · C15 1.0uF · VDD to GND<br>↳ Local bypass · C16 2.2uF · VDD to GND | U1 AMBIQ-APOLLO3KBR (unmatched) · [C12 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C13 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C14 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C15 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C4 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C16 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) · [C3 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) · [C5 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) · [C8 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) · [C2 4.7uF](https://oom.lt/electronic_capacitor_0402_4_7_micro_farad) · [C11 47nF](https://oom.lt/electronic_capacitor_0402_47_nano_farad) |
 
 <a name="circuit-4"></a>
 ### Reference filter · C1 · 0.47uF
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Reference filter · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=67fd51&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [reference_filter](../../navigation/functional_block/analog/reference_filter/README.md) / [example_0013](../functional_block_analog_reference_filter/example/example_0013/README.md) | C1 0.47uF (unmatched) |
+| [B4 · Reference filter · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=67fd51&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [reference_filter](../../navigation/functional_block/analog/reference_filter/README.md) / [example_0013](../functional_block_analog_reference_filter/example/example_0013/README.md) | [C1 0.47uF](https://oom.lt/electronic_capacitor_0402_470_nano_farad) |
 
 <a name="circuit-5"></a>
 ### Resistor · R2 · 0

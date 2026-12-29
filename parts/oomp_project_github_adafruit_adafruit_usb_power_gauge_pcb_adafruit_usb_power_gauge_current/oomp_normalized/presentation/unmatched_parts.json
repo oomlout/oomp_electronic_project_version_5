@@ -1,5 +1,5 @@
 {
-  "count": 5,
+  "count": 3,
   "components": [
     {
       "reference": "IC3",
@@ -29,106 +29,6 @@
         "candidates": []
       },
       "generated_directory": "components/IC3"
-    },
-    {
-      "reference": "RSHUNT0",
-      "fields": {
-        "reference": "RSHUNT0",
-        "value": "0.1/1% 0.1W+",
-        "footprint": "0805-NO",
-        "library_id": "working-eagle-import:RESISTOR0805_NOOUTLINE",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_resistor_0805_0_1_ohm",
-        "inferred": {
-          "kind": "resistor",
-          "package_size": "0805",
-          "value": "0.1/1% 0.1W+",
-          "mpn": null
-        },
-        "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_resistor_0805_0_22_ohm",
-            "score": 0.758,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_1206_0_1_ohm",
-            "score": 0.7453,
-            "reasons": [
-              "same component family",
-              "same normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_1210_0_1_ohm",
-            "score": 0.7453,
-            "reasons": [
-              "same component family",
-              "same normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_1206_0_12_ohm",
-            "score": 0.6892,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_2512_0_2_ohm",
-            "score": 0.533,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/RSHUNT0"
-    },
-    {
-      "reference": "U2",
-      "fields": {
-        "reference": "U2",
-        "value": "INA169",
-        "footprint": "SOT23-5",
-        "library_id": "working-eagle-import:INA169",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "INA169",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U2"
     },
     {
       "reference": "X2",

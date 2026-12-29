@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 9 eligible references (55.6%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 11 other references. The PCB contains 11 footprints. The last render placed 4 component models. Check model coverage for C7, U2, U1, SJ1, SJ2.
+OOMP matched **5 of 7 eligible references (71.4%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 11 footprints. The last render placed 4 component models. Check model coverage for C7, U2, U1, SJ1, SJ2.
 
 ### Matched parts
 
@@ -48,8 +48,6 @@ OOMP matched **5 of 9 eligible references (55.6%)**. Those matches cover 4 disti
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| SJ1 | D1 | SJ_3_PASTE2&3 | No supported OOMP component family could be inferred. |
-| SJ2 | D0 | SJ_3_PASTE1&2 | No supported OOMP component family could be inferred. |
 | U1 | LTC3588 | MSOP-10-GNDPAD | No supported OOMP component family could be inferred. |
 | U2 | 10uH | CDRH3D28 | Component family was inferred, but package size was not. |
 
@@ -67,7 +65,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=66f9ca) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_energy_harvester_breakout_ltc3588_spark_fun_energy_harvester_breakout_ltc3588_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [example_0003](../board_pattern_power_converter/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [example_0003](../board_pattern_power_converter/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Energy Harvester Breakout LTC3588 modules">](oomp_normalized/presentation/module_square.svg)
 

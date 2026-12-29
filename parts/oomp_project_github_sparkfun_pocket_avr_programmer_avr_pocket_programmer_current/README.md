@@ -60,7 +60,7 @@ OOMP matched **24 of 32 eligible references (75.0%)**. Those matches cover 12 di
 | JP2 | AVR_SPI_PRG_6PTH | 2X3 | No supported OOMP component family could be inferred. |
 | JP3 | AVR_SPI_PROG2SHROUDED_SMD | 2X5-SHROUDED_SMD | No supported OOMP component family could be inferred. |
 | Q1 | 12 MHz | CRYSTAL-SMD-5X3 | Component family was inferred, but package size was not. |
-| S1 | Power Select | AYZ0202 | No supported OOMP component family could be inferred. |
+| S1 | Power Select | AYZ0202 | check pole mapping |
 | U1 | ATTINY2313S-20 | SO20L | No supported OOMP component family could be inferred. |
 | U2 | 74ACT125D | SO014 | No supported OOMP component family could be inferred. |
 | X2 | USBSMD | USB-MINIB | No supported OOMP component family could be inferred. |
@@ -79,7 +79,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_pocket_avr_programmer_avr_pocket_programmer_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programmer](../../navigation/board_pattern/programmer/README.md) / [avr](../../navigation/board_pattern/programmer/avr/README.md) / [example_0001](../board_pattern_programmer_avr/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programming](../../navigation/board_pattern/programming/README.md) / [avr](../../navigation/board_pattern/programming/avr/README.md) / [example_0001](../board_pattern_programming_avr/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="AVR Pocket Programmer modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -184,7 +184,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · Input switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0026](../functional_block_power_supply_input_switch/example/example_0026/README.md) | S1 Power Select (unmatched) |
+| [B16 · Input switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=65e460&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0026](../functional_block_power_supply_input_switch/example/example_0026/README.md) | [S1 Power Select](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 
 <a name="circuit-13"></a>
 ### Isp · AVR_SPI_PRG_6PTH · AVR_SPI_PROG2SHROUDED_SMD

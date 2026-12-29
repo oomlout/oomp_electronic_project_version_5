@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **5 of 13 eligible references (38.5%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 22 footprints. Assembly placement coverage is unavailable.
+OOMP matched **6 of 13 eligible references (46.2%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 22 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -27,6 +27,7 @@ OOMP matched **5 of 13 eligible references (38.5%)**. Those matches cover 4 dist
 | D1 | 1 | [`electronic_led_0603_yellow`](https://oom.lt/electronic_led_0603_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3 | 1 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4 | 1 | [`electronic_resistor_0603_2000_ohm`](https://oom.lt/electronic_resistor_0603_2000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| S1 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | awaiting render |
 
 ### Unmatched parts
 
@@ -34,7 +35,6 @@ OOMP matched **5 of 13 eligible references (38.5%)**. Those matches cover 4 dist
 | --- | --- | --- | --- |
 | JP1 | M02-JST-2MM-SMT | JST-2-SMD | No supported OOMP component family could be inferred. |
 | JP4 | USB_MICROB_PLUGCONN-11752 | USB-B-MICRO-SMD_V03 | Component family was inferred, but package size was not. |
-| S1 | DPDT | AYZ0202 | No supported OOMP component family could be inferred. |
 | STANDOFF1 | SEW-HOLE-NO-PAD | SEW-HOLE-NO-PAD | Component family was inferred, but package size was not. |
 | STANDOFF2 | SEW-HOLE-NO-PAD | SEW-HOLE-NO-PAD | Component family was inferred, but package size was not. |
 | STANDOFF3 | SEW-HOLE-NO-PAD | SEW-HOLE-NO-PAD | Component family was inferred, but package size was not. |
@@ -55,7 +55,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pad_simple_power_lily_pad_simple_power_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [example_0013](../board_pattern_battery_charger/example/example_0013/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [battery](../../navigation/board_pattern/power/battery/README.md) / [charger](../../navigation/board_pattern/power/battery/charger/README.md) / [example_0016](../board_pattern_power_battery_charger/example/example_0016/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lily Pad Simple Power modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -114,7 +114,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Load switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0019](../functional_block_power_supply_load_switch/example/example_0019/README.md) | S1 DPDT (unmatched) |
+| [B7 · Load switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=76efbe&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0019](../functional_block_power_supply_load_switch/example/example_0019/README.md) | [S1 DPDT](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

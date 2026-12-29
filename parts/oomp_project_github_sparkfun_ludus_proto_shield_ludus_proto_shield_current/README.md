@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **36 of 44 eligible references (81.8%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 65 footprints. Assembly placement coverage is unavailable.
+OOMP matched **37 of 44 eligible references (84.1%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 65 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -30,6 +30,7 @@ OOMP matched **36 of 44 eligible references (81.8%)**. Those matches cover 7 dis
 | LED3, LED4, LED5 | 3 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2, R3, R4 | 4 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5 | 1 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el`](https://oom.lt/electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -38,11 +39,10 @@ OOMP matched **36 of 44 eligible references (81.8%)**. Those matches cover 7 dis
 | C4 | 10uf , 20V | EIA3528 | Component family was inferred, but package size was not. |
 | F1 | PTCSMD | PTC-1206 | No supported OOMP component family could be inferred. |
 | F2 | PTCSMD | PTC-1206 | No supported OOMP component family could be inferred. |
-| S1 | SWITCH-SPDTSMD | AYZ0202 | No supported OOMP component family could be inferred. |
-| S2 | SWITCH-SPDTSMD | AYZ0202 | No supported OOMP component family could be inferred. |
+| S1 | SWITCH-SPDTSMD | AYZ0202 | check pole mapping |
+| S2 | SWITCH-SPDTSMD | AYZ0202 | check pole mapping |
 | S4 | RESET | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
 | U1 | ARDUINO | UNO_R3_SHIELD_NOLABELS_LOCK | No supported OOMP component family could be inferred. |
-| U2 | TB6612FNG | SSOP24 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -58,7 +58,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59dd1b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ludus_proto_shield_ludus_proto_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [motor_shield](../../navigation/board_pattern/motor_shield/README.md) / [parallel](../../navigation/board_pattern/motor_shield/parallel/README.md) / [example_0003](../board_pattern_motor_shield_parallel/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [motor](../../navigation/board_pattern/drive/motor/README.md) / [example_0010](../board_pattern_drive_motor/example/example_0010/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ludus Proto Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -87,7 +87,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Motor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59dd1b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [tb6612](../../navigation/functional_block/drive/motor/tb6612/README.md) / [example_0012](../functional_block_drive_motor_tb6612/example/example_0012/README.md) | U2 TB6612FNG (unmatched) |
+| [B6 · Motor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59dd1b&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [tb6612](../../navigation/functional_block/drive/motor/tb6612/README.md) / [example_0012](../functional_block_drive_motor_tb6612/example/example_0012/README.md) | [U2 TB6612FNG](https://oom.lt/electronic_ic_driver_dual_h_bridge_ssop_24_toshiba_tb6612fng_o_c_8_el) |
 
 <a name="circuit-3"></a>
 ### Capacitor · 2 × 0.1uF · 10uf , 20V
@@ -168,8 +168,8 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B37 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59dd1b&block=B37)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0528](../functional_block_input_switch/example/example_0528/README.md) | S1 SWITCH-SPDTSMD (unmatched) |
-| [B38 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59dd1b&block=B38)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0529](../functional_block_input_switch/example/example_0529/README.md) | S2 SWITCH-SPDTSMD (unmatched) |
+| [B37 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59dd1b&block=B37)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0528](../functional_block_input_switch/example/example_0528/README.md) | [S1 SWITCH-SPDTSMD](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
+| [B38 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=59dd1b&block=B38)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0529](../functional_block_input_switch/example/example_0529/README.md) | [S2 SWITCH-SPDTSMD](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 
 <a name="circuit-11"></a>
 ### Reset · S4 · RESET

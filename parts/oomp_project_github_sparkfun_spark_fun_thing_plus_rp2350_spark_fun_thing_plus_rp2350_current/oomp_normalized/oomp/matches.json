@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "8046faf95ac71b31ee85fe1adf2b3972133ab38bd80a29556ea7c2f487960b9c",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "a71e62784ee90cc41e3803aa05cc417d6e84a4f976f8150685fef92e3ff7a8c1",
   "pcb_sha256": "6bc6b043e831c2515a8c0467d05e480fb55adc4cba332fbae87607d461d7cd63",
   "references": {
     "#GND1": {
@@ -2623,8 +2623,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100",
-          "score": 0.3011,
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.3107,
           "reasons": [
             "same component family"
           ]
@@ -2682,6 +2682,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_inductor_0402_4_7_nano_henry",
+          "score": 0.1565,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
           "score": 0.1551,
           "reasons": [
@@ -2703,15 +2710,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0603_470_ohm",
-          "score": 0.1068,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0603_33_nano_henry",
-          "score": 0.0953,
+          "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+          "score": 0.107,
           "reasons": [
             "same component family"
           ]
@@ -3367,21 +3367,22 @@
       "candidates": []
     },
     "U4": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "LM66200",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U5": {
       "status": "unmatched",
@@ -3471,21 +3472,22 @@
       ]
     },
     "U8": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MAX17048",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U9": {
       "status": "unmatched",

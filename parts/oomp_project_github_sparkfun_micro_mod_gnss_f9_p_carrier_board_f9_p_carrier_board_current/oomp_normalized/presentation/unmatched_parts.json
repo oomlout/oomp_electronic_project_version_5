@@ -1,81 +1,6 @@
 {
-  "count": 20,
+  "count": 19,
   "components": [
-    {
-      "reference": "C2",
-      "fields": {
-        "reference": "C2",
-        "value": "10uF",
-        "footprint": "EIA3216",
-        "library_id": "working-eagle-import:10UF-POLAR-EIA3216-16V-10%(TANT)",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt",
-        "inferred": {
-          "kind": "capacitor",
-          "package_size": "3216",
-          "value": "10uF",
-          "mpn": null
-        },
-        "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
-            "score": 0.9925,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "same normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_6_8_micro_farad_16_volt_avx_taja685k016rnej",
-            "score": 0.8743,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt",
-            "score": 0.7685,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt_avx_taja475k016rnej",
-            "score": 0.762,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_20_volt_avx_taja475k020rnej",
-            "score": 0.7606,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/C2"
-    },
     {
       "reference": "D1",
       "fields": {
@@ -110,6 +35,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_diode_zener_sod_123_onsemi_mmsz5231bt1g",
+            "score": 0.393,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_diode_switching_sod_323_onsemi_1n4148ws",
             "score": 0.3668,
             "reasons": [
@@ -126,13 +58,6 @@
           {
             "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
             "score": 0.3608,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-            "score": 0.3399,
             "reasons": [
               "same component family"
             ]
@@ -261,8 +186,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.4461,
+            "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+            "score": 0.4512,
             "reasons": [
               "same component family"
             ]
@@ -286,7 +211,7 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": "electronic_diode_schottky_sod_323",
+        "proposed_oomp_id": "electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115",
         "inferred": {
           "kind": "diode",
           "package_size": null,
@@ -294,45 +219,32 @@
           "mpn": null
         },
         "reasons": [
-          "Component family was inferred, but package size was not."
+          "different land dimensions"
         ],
         "candidates": [
           {
-            "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-            "score": 0.5022,
+            "oomp_id": "electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115",
+            "score": 0.9,
             "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-            "score": 0.455,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-            "score": 0.455,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-            "score": 0.4455,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.4368,
-            "reasons": [
-              "same component family"
+              "different land dimensions"
             ]
           }
-        ]
+        ],
+        "variant_review": {
+          "decision": "review",
+          "geometry": "c2ae58e9e694",
+          "wiring": "0387059463ac",
+          "footprint": "different land dimensions",
+          "deviations": {
+            "x_mm": 0.05,
+            "y_mm": 0,
+            "w_percent": 26.0,
+            "h_percent": 66.0
+          },
+          "contacts": "consistent",
+          "order_confirmed": false,
+          "reason": "different land dimensions"
+        }
       },
       "generated_directory": "components/D11"
     },
@@ -543,8 +455,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_connector_sma_edge_mount",
-            "score": 0.2994,
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+            "score": 0.3107,
             "reasons": [
               "same component family"
             ]
@@ -608,8 +520,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_connector_sma_edge_mount",
-            "score": 0.2994,
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+            "score": 0.3107,
             "reasons": [
               "same component family"
             ]

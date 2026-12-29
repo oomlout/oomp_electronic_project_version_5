@@ -45,7 +45,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4c593d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_serial_db9_breakout_spark_fun_serial_db9_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [serial](../../navigation/board_pattern/passive_adapter/serial/README.md) / [example_0001](../board_pattern_passive_adapter_serial/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [serial](../../navigation/board_pattern/adapter/serial/README.md) / [example_0001](../board_pattern_adapter_serial/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Serial DB9 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

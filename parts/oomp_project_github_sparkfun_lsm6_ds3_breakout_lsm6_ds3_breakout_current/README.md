@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 16 eligible references (81.2%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 22 other references. The PCB contains 25 footprints. The last render placed 7 component models. Check model coverage for U2, L1, JP2, JP11, SJ1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **13 of 15 eligible references (86.7%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 23 other references. The PCB contains 25 footprints. The last render placed 7 component models. Check model coverage for U2, L1, JP2, JP11, SJ1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -52,7 +52,6 @@ OOMP matched **13 of 16 eligible references (81.2%)**. Those matches cover 7 dis
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | L1 | RES-07859 | 0603 | No supported OOMP component family could be inferred. |
-| SJ1 | JUMPER-PAD-3-2OF3_NC_BY_PASTE | PAD-JUMPER-3-2OF3_NC_BY_PASTE_YES_SILK_FULL_BOX | No supported OOMP component family could be inferred. |
 | U2 | LSM6DS3 | LGA14L_DOT_INDICATOR | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -69,7 +68,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6b6528) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lsm6_ds3_breakout_lsm6_ds3_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0128](../board_pattern_sensor_breakout_i2c/example/example_0128/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [motion](../../navigation/board_pattern/sensor/motion/README.md) / [imu](../../navigation/board_pattern/sensor/motion/imu/README.md) / [six_axis](../../navigation/board_pattern/sensor/motion/imu/six_axis/README.md) / [example_0010](../board_pattern_sensor_motion_imu_six_axis/example/example_0010/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="LSM6 DS3 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

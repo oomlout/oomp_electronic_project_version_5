@@ -63,7 +63,7 @@ OOMP matched **34 of 40 eligible references (85.0%)**. Those matches cover 19 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D2 | 0.5A/40V/420mV | SOD-323 | Component family was inferred, but package size was not. |
+| D2 | 0.5A/40V/420mV | SOD-323 | different land dimensions |
 | D3 | PRTR5V0U2F | SOT886 | Component family was inferred, but package size was not. |
 | E1 | ANTENNA-GROUNDEDEDGE_SMA_SMD | SMA-EDGE-SMD | No supported OOMP component family could be inferred. |
 | FB1 | FERRITE_BEAD-120_OHM-0402 | 0402 | The component value could not be normalized into an OOMP ID. |
@@ -84,7 +84,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=217bd6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m9_n_spark_fun_gps_neo_m9_n_sma_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [breakout](../../navigation/board_pattern/gnss/breakout/README.md) / [example_0001](../board_pattern_gnss_breakout/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0004](../board_pattern_gnss/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun GPS NEO M9 N SMA modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -157,7 +157,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Diode · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=217bd6&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0481](../functional_block_analog_diode/example/example_0481/README.md) | D2 0.5A/40V/420mV (unmatched) |
+| [B9 · Diode · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=217bd6&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0481](../functional_block_analog_diode/example/example_0481/README.md) | [D2 0.5A/40V/420mV](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) |
 
 <a name="circuit-9"></a>
 ### Rail bias · 100k · 10k + 1 more

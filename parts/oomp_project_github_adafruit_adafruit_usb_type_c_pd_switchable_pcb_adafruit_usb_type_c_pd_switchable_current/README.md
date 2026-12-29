@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **18 of 27 eligible references (66.7%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 53 footprints. The last render placed 14 component models. Check model coverage for X4, Q1, DIP1, X1, X3, R5, R10, R6, R1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **22 of 27 eligible references (81.5%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 35 other references. The PCB contains 53 footprints. The last render placed 14 component models. Check model coverage for X4, Q1, DIP1, X1, X3, R5, R10, R6, R1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -51,8 +51,11 @@ OOMP matched **18 of 27 eligible references (66.7%)**. Those matches cover 10 di
 | R2, R8, R9 | 3 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0402_10_ohm`](https://oom.lt/electronic_resistor_0402_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4 | 1 | [`electronic_resistor_0402_5100_ohm`](https://oom.lt/electronic_resistor_0402_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R5, R10 | 2 | [`electronic_resistor_0402_49900_ohm`](https://oom.lt/electronic_resistor_0402_49900_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
+| R6 | 1 | [`electronic_resistor_0402_14000_ohm`](https://oom.lt/electronic_resistor_0402_14000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R7 | 1 | [`electronic_resistor_0402_18000_ohm`](https://oom.lt/electronic_resistor_0402_18000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$1, U$2, U$13, U$16 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| X1 | 1 | [`electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12`](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 
 ### Unmatched parts
 
@@ -61,10 +64,6 @@ OOMP matched **18 of 27 eligible references (66.7%)**. Those matches cover 10 di
 | DIP1 | DIPSWITCH_6PIN | DIPSWITCH_6PIN_1.27 | Component family was inferred, but package size was not. |
 | Q1 | AONR21307 | POWERDI3333 | Component family was inferred, but package size was not. |
 | R1 | 6K | _0402NO | The exact normalized component is not present in the OOMP parts directory. |
-| R5 | 49.9K | _0402NO | The exact normalized component is not present in the OOMP parts directory. |
-| R6 | 14K | _0402NO | The exact normalized component is not present in the OOMP parts directory. |
-| R10 | 49.9K | _0402NO | The exact normalized component is not present in the OOMP parts directory. |
-| X1 | USB Type C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
 | X3 | HUSB238 | DFN10_3X3MM | No supported OOMP component family could be inferred. |
 | X4 | 3.5mm 2p | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 
@@ -86,7 +85,7 @@ The last fabrication report lists **164 DRC violations** (46 errors and 118 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5be84f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_usb_type_c_pd_switchable_pcb_adafruit_usb_type_c_pd_switchable_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [usb_pd](../../navigation/board_pattern/power_converter/usb_pd/README.md) / [example_0001](../board_pattern_power_converter_usb_pd/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [usb_pd](../../navigation/board_pattern/power/converter/usb_pd/README.md) / [example_0001](../board_pattern_power_converter_usb_pd/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit USB Type C PD Switchable modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -102,14 +101,14 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Voltage select · DIP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5be84f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [voltage_select](../../navigation/functional_block/configuration/voltage_select/README.md) / [example_0002](../functional_block_configuration_voltage_select/example/example_0002/README.md) | DIP1 DIPSWITCH_6PIN (unmatched) · R1 6K (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · R6 14K (unmatched) · [R7 18K](https://oom.lt/electronic_resistor_0402_18000_ohm) |
+| [B1 · Voltage select · DIP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5be84f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [voltage_select](../../navigation/functional_block/configuration/voltage_select/README.md) / [example_0002](../functional_block_configuration_voltage_select/example/example_0002/README.md) | DIP1 DIPSWITCH_6PIN (unmatched) · R1 6K (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0402_10000_ohm) · [R6 14K](https://oom.lt/electronic_resistor_0402_14000_ohm) · [R7 18K](https://oom.lt/electronic_resistor_0402_18000_ohm) |
 
 <a name="circuit-2"></a>
 ### Load switch · Q1 · AONR21307
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Load switch · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5be84f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0006](../functional_block_power_supply_load_switch/example/example_0006/README.md) | Q1 AONR21307 (unmatched) · [R4 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · R5 49.9K (unmatched) |
+| [B2 · Load switch · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5be84f&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0006](../functional_block_power_supply_load_switch/example/example_0006/README.md) | Q1 AONR21307 (unmatched) · [R4 5.1K](https://oom.lt/electronic_resistor_0402_5100_ohm) · [R5 49.9K](https://oom.lt/electronic_resistor_0402_49900_ohm) |
 
 <a name="circuit-3"></a>
 ### I²C · JST SH · CONN1 · 4 pads · 1 mm
@@ -127,7 +126,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Indicator · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5be84f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0045](../functional_block_indicator_status_power/example/example_0045/README.md) | [D1 GREEN](https://oom.lt/electronic_led_0603_green) · R10 49.9K (unmatched) · SJ1 SOLDERJUMPERCLOSED (unmatched) |
+| [B4 · Indicator · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5be84f&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [status](../../navigation/functional_block/indicator/status/README.md) / [power](../../navigation/functional_block/indicator/status/power/README.md) / [example_0045](../functional_block_indicator_status_power/example/example_0045/README.md) | [D1 GREEN](https://oom.lt/electronic_led_0603_green) · [R10 49.9K](https://oom.lt/electronic_resistor_0402_49900_ohm) · SJ1 SOLDERJUMPERCLOSED (unmatched) |
 
 <a name="circuit-5"></a>
 ### Pullups · I²C · R8 · 10K
@@ -190,7 +189,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B13 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5be84f&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0067](../functional_block_connector_usb/example/example_0067/README.md) | X1 USB Type C (unmatched) |
+| [B13 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5be84f&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0067](../functional_block_connector_usb/example/example_0067/README.md) | [X1 USB Type C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) |
 
 <a name="circuit-14"></a>
 ### VOUT rail bypass · 3 × 4.7uF

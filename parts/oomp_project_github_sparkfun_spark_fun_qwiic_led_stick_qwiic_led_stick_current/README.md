@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **20 of 32 eligible references (62.5%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 95 other references. The PCB contains 93 footprints. The last render placed 12 component models. Check model coverage for U2, D2, D8, D7, D9, D3, D5, D1, D4, D6, D0, J6. The match total includes 8 mounting holes. The component BOM excludes them.
+OOMP matched **20 of 31 eligible references (64.5%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 96 other references. The PCB contains 93 footprints. The last render placed 12 component models. Check model coverage for U2, D2, D8, D7, D9, D3, D5, D1, D4, D6, D0, J6. The match total includes 8 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -63,8 +63,7 @@ OOMP matched **20 of 32 eligible references (62.5%)**. Those matches cover 9 dis
 | D7 | APA102-5050 | APA102-5050 | The component value could not be normalized into an OOMP ID. |
 | D8 | APA102-5050 | APA102-5050 | The component value could not be normalized into an OOMP ID. |
 | D9 | APA102-5050 | APA102-5050 | The component value could not be normalized into an OOMP ID. |
-| J6 | AVR_SPI_PROG_3X2TESTPOINTS | 2X3_TEST_POINTS | No supported OOMP component family could be inferred. |
-| U2 | ATTINY85 | ATTINY85 | No supported OOMP component family could be inferred. |
+| U2 | ATTINY85 | ATTINY85 | Verify wide-body package and revision |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -80,7 +79,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4eefaa) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_led_stick_qwiic_led_stick_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting_controller](../../navigation/board_pattern/lighting_controller/README.md) / [i2c](../../navigation/board_pattern/lighting_controller/i2c/README.md) / [example_0001](../board_pattern_lighting_controller_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [addressable_led](../../navigation/board_pattern/lighting/addressable_led/README.md) / [example_0018](../board_pattern_lighting_addressable_led/example/example_0018/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic LED Stick modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -131,7 +130,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4eefaa&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0008](../functional_block_controller_microcontroller_attiny85/example/example_0008/README.md) | U2 ATTINY85 (unmatched) |
+| [B5 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4eefaa&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0008](../functional_block_controller_microcontroller_attiny85/example/example_0008/README.md) | [U2 ATTINY85](https://oom.lt/electronic_ic_microcontroller_avr_8_bit_soic_8_wide_microchip_attiny85_20su) (candidate) |
 
 <a name="circuit-6"></a>
 ### Address · ADDR0 · JUMPER-SMT_2_NO_SILK

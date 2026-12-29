@@ -33,8 +33,8 @@ OOMP matched **10 of 13 eligible references (76.9%)**. Those matches cover 4 dis
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | BAT1 | BATTERY20MM_4LEGS | BATTCON_20MM_4LEGS | No supported OOMP component family could be inferred. |
-| S1 | SWITCH-SPDTSMD | AYZ0202 | No supported OOMP component family could be inferred. |
-| U1 | ATTINY85 | SO08-EIAJ | No supported OOMP component family could be inferred. |
+| S1 | SWITCH-SPDTSMD | AYZ0202 | net conflict |
+| U1 | ATTINY85 | SO08-EIAJ | Verify wide-body package and revision |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -50,7 +50,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_twinkle_proto_snap_spark_fun_proto_snap_lily_twinkle_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [wearable](../../navigation/board_pattern/wearable/README.md) / [indicator](../../navigation/board_pattern/wearable/indicator/README.md) / [example_0002](../board_pattern_wearable_indicator/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [example_0028](../board_pattern_lighting/example/example_0028/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Proto Snap Lily Twinkle modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -82,7 +82,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Microcontroller · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0012](../functional_block_controller_microcontroller_attiny85/example/example_0012/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND | U1 ATTINY85 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B6 · Microcontroller · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0012](../functional_block_controller_microcontroller_attiny85/example/example_0012/README.md)<br>↳ Local bypass · C1 0.1uF · VCC to GND | [U1 ATTINY85](https://oom.lt/electronic_ic_microcontroller_avr_8_bit_soic_8_wide_microchip_attiny85_20su) (candidate) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
 
 <a name="circuit-4"></a>
 ### Coin cell · BAT1 · BATTERY20MM_4LEGS
@@ -96,7 +96,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Input switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0036](../functional_block_power_supply_input_switch/example/example_0036/README.md) | S1 SWITCH-SPDTSMD (unmatched) |
+| [B8 · Input switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6a3c4&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0036](../functional_block_power_supply_input_switch/example/example_0036/README.md) | [S1 SWITCH-SPDTSMD](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 
 <a name="circuit-6"></a>
 ### Reset bias · R5 · 10k

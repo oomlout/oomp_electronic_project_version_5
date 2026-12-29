@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 12 eligible references (83.3%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 24 other references. The PCB contains 20 footprints. Assembly placement coverage is unavailable.
+OOMP matched **11 of 12 eligible references (91.7%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 24 other references. The PCB contains 20 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -27,6 +27,7 @@ OOMP matched **10 of 12 eligible references (83.3%)**. Those matches cover 5 dis
 | C3, C4 | 2 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2, R3, R4 | 4 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U1 | 1 | [`electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d`](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -34,7 +35,6 @@ OOMP matched **10 of 12 eligible references (83.3%)**. Those matches cover 5 dis
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | JP2 | USD_CONNECTOR | MICRO-SD-SOCKET-PP | No supported OOMP component family could be inferred. |
-| U1 | TXB0104 | SO14 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -50,7 +50,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc4543) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_shifting_micro_sd_shifting_micro_sd_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [memory](../../navigation/board_pattern/memory/README.md) / [spi](../../navigation/board_pattern/memory/spi/README.md) / [example_0007](../board_pattern_memory_spi/example/example_0007/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [storage](../../navigation/board_pattern/storage/README.md) / [example_0004](../board_pattern_storage/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Shifting micro SD modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -98,7 +98,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Txb0104 · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc4543&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0104](../../navigation/functional_block/level_translation/integrated/txb0104/README.md) / [example_0010](../functional_block_level_translation_integrated_txb0104/example/example_0010/README.md) | U1 TXB0104 (unmatched) |
+| [B8 · Txb0104 · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc4543&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0104](../../navigation/functional_block/level_translation/integrated/txb0104/README.md) / [example_0010](../functional_block_level_translation_integrated_txb0104/example/example_0010/README.md) | [U1 TXB0104](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d) |
 
 <a name="circuit-6"></a>
 ### VCC rail bypass · C3 · 0.1uF

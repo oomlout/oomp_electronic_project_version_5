@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **34 of 50 eligible references (68.0%)**. Those matches cover 19 distinct catalogue entries. The matcher excluded 153 other references. The PCB contains 149 footprints. Assembly placement coverage is unavailable.
+OOMP matched **37 of 50 eligible references (74.0%)**. Those matches cover 22 distinct catalogue entries. The matcher excluded 153 other references. The PCB contains 149 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -35,11 +35,14 @@ OOMP matched **34 of 50 eligible references (68.0%)**. Those matches cover 19 di
 | D4 | 1 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D5 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | J2 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Right-angle Qwiic footprint matches four JST SH contacts and both mounting tabs. | awaiting render |
+| Q1 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| Q2 | 1 | [`electronic_transistor_sot_323_mosfet_n_channel_enhancement_mode_60_volt_310_milliamp_nexperia_2n7002pw_115`](https://oom.lt/electronic_transistor_sot_323_mosfet_n_channel_enhancement_mode_60_volt_310_milliamp_nexperia_2n7002pw_115) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | R1 | 1 | [`electronic_resistor_0603_3900_ohm`](https://oom.lt/electronic_resistor_0603_3900_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2, R6, R7, R8, R9, R10 | 6 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4, R12 | 2 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5 | 1 | [`electronic_resistor_0603_47000_ohm`](https://oom.lt/electronic_resistor_0603_47000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R11 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125`](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U3 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | Y1 | 1 | [`electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf`](https://oom.lt/electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
@@ -55,14 +58,11 @@ OOMP matched **34 of 50 eligible references (68.0%)**. Those matches cover 19 di
 | JP6 | CORTEX_DEBUGPTH | 2X5-PTH-1.27MM | No supported OOMP component family could be inferred. |
 | JP7 | ARDUINO_UNO_R3LOCK_HOLES | ARDUINO_R3_LOCK_HOLES | No supported OOMP component family could be inferred. |
 | L1 | FB - 30Ohm | 0603 | No supported OOMP component family could be inferred. |
-| Q1 | 2.5A/30V | SOT23-3 | Component family was inferred, but package size was not. |
-| Q2 | 2N7002PW | SOT323 | Component family was inferred, but package size was not. |
 | R3 | PROG | 1_6W-RES | Component family was inferred, but package size was not. |
 | S1 | MOMENTARY-SWITCH-SPST-SMD-5.2-TALL-REDUNDANT | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | U1 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U2 | 74AHC1G125 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U4 | ATSAMD21G-A | TQFP-48 | No supported OOMP component family could be inferred. |
-| U5 | W25Q32FV | SOIC-8 | No supported OOMP component family could be inferred. |
+| U4 | ATSAMD21G-A | TQFP-48 | Verify memory size and revision |
+| U5 | W25Q32FV | SOIC-8 | different contact centres |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -78,7 +78,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639bac) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_red_board_turbo_red_board_turbo_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [arduino](../../navigation/board_pattern/mcu_breakout/arduino/README.md) / [example_0008](../board_pattern_mcu_breakout_arduino/example/example_0008/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [samd](../../navigation/board_pattern/mcu/samd/README.md) / [example_0008](../board_pattern_mcu_samd/example/example_0008/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Red Board Turbo modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -126,7 +126,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Microcontroller · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639bac&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21ga](../../navigation/functional_block/controller/microcontroller/atsamd21ga/README.md) / [example_0002](../functional_block_controller_microcontroller_atsamd21ga/example/example_0002/README.md)<br>↳ Local bypass · C11 0.1uF · 3.3V to GND<br>↳ Local bypass · C12 0.1uF · 3.3V to GND<br>↳ Local bypass · C8 0.1uF · 3.3V to GND | U4 ATSAMD21G-A (unmatched) · [C11 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C12 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C8 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B7 · Microcontroller · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639bac&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21ga](../../navigation/functional_block/controller/microcontroller/atsamd21ga/README.md) / [example_0002](../functional_block_controller_microcontroller_atsamd21ga/example/example_0002/README.md)<br>↳ Local bypass · C11 0.1uF · 3.3V to GND<br>↳ Local bypass · C12 0.1uF · 3.3V to GND<br>↳ Local bypass · C8 0.1uF · 3.3V to GND | [U4 ATSAMD21G-A](https://oom.lt/electronic_ic_microcontroller_arm_cortex_m0_plus_tqfp_48_microchip_atsamd21g18a_au) (candidate) · [C11 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C12 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C8 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-5"></a>
 ### Linear regulator · U3 · 3.3V
@@ -177,8 +177,8 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B20 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639bac&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0228](../functional_block_analog_transistor/example/example_0228/README.md) | Q1 2.5A/30V (unmatched) |
-| [B21 · Transistor · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639bac&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0229](../functional_block_analog_transistor/example/example_0229/README.md) | Q2 2N7002PW (unmatched) |
+| [B20 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639bac&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0228](../functional_block_analog_transistor/example/example_0228/README.md) | [Q1 2.5A/30V](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) |
+| [B21 · Transistor · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639bac&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0229](../functional_block_analog_transistor/example/example_0229/README.md) | [Q2 2N7002PW](https://oom.lt/electronic_transistor_sot_323_mosfet_n_channel_enhancement_mode_60_volt_310_milliamp_nexperia_2n7002pw_115) |
 
 <a name="circuit-11"></a>
 ### Charger · U1 · MCP73831
@@ -253,14 +253,14 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B31 · Buffer · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639bac&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0028](../functional_block_logic_buffer/example/example_0028/README.md) | U2 74AHC1G125 (unmatched) |
+| [B31 · Buffer · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639bac&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [logic](../../navigation/functional_block/logic/README.md) / [buffer](../../navigation/functional_block/logic/buffer/README.md) / [example_0028](../functional_block_logic_buffer/example/example_0028/README.md) | [U2 74AHC1G125](https://oom.lt/electronic_ic_logic_single_buffer_tri_state_sot_23_5_nexperia_74ahc1g125gv_125) |
 
 <a name="circuit-21"></a>
 ### Flash · U5 · W25Q32FV
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B32 · Flash · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639bac&block=B32)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [flash](../../navigation/functional_block/memory/flash/README.md) / [example_0060](../functional_block_memory_flash/example/example_0060/README.md)<br>↳ Local bypass · C13 0.1uF · 3.3V to GND (inferred, 3.07 mm) | U5 W25Q32FV (unmatched) |
+| [B32 · Flash · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639bac&block=B32)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [flash](../../navigation/functional_block/memory/flash/README.md) / [example_0060](../functional_block_memory_flash/example/example_0060/README.md)<br>↳ Local bypass · C13 0.1uF · 3.3V to GND (inferred, 3.07 mm) | [U5 W25Q32FV](https://oom.lt/electronic_ic_memory_serial_flash_32_megabit_soic_8_wide_winbond_w25q32fvssig) (candidate) |
 | [B33 · Local bypass for U5 (inferred) · C13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639bac&block=B33)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1169](../functional_block_power_supply_bypass/example/example_1169/README.md) | [C13 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-22"></a>

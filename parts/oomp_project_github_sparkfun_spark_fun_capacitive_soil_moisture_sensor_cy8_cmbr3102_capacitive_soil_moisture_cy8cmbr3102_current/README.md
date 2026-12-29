@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 20 eligible references (80.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 57 footprints. The last render placed 11 component models. Check model coverage for J2, J1, U1, TP5, TP6, TP4, TP7. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **16 of 16 eligible references (100.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 57 other references. The PCB contains 57 footprints. The last render placed 11 component models. Check model coverage for J2, J1, U1, TP5, TP6, TP4, TP7. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -53,12 +53,7 @@ OOMP matched **16 of 20 eligible references (80.0%)**. Those matches cover 11 di
 
 ### Unmatched parts
 
-| Reference | Source value | Footprint | Why the match failed |
-| --- | --- | --- | --- |
-| TP4 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP5 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP6 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP7 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
+Every eligible reference has an accepted OOMP match.
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -74,7 +69,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4dc7a7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_capacitive_soil_moisture_sensor_cy8_cmbr3102_capacitive_soil_moisture_cy8cmbr3102_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [touch_input](../../navigation/board_pattern/touch_input/README.md) / [i2c](../../navigation/board_pattern/touch_input/i2c/README.md) / [example_0001](../board_pattern_touch_input_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [moisture](../../navigation/board_pattern/sensor/moisture/README.md) / [soil](../../navigation/board_pattern/sensor/moisture/soil/README.md) / [example_0001](../board_pattern_sensor_moisture_soil/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Capacitive Soil Moisture Sensor CY8CMBR3102 modules">](oomp_normalized/presentation/module_square.svg)
 

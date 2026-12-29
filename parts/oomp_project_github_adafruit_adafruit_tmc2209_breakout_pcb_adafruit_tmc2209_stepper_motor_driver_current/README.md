@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **18 of 24 eligible references (75.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 58 other references. The PCB contains 52 footprints. The last render placed 13 component models. Check model coverage for X1, R5, R2, VR1, R1, D1, C4. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **21 of 24 eligible references (87.5%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 58 other references. The PCB contains 52 footprints. The last render placed 13 component models. Check model coverage for X1, R5, R2, VR1, R1, D1, C4. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -47,8 +47,10 @@ OOMP matched **18 of 24 eligible references (75.0%)**. Those matches cover 11 di
 | D3 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_10_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1, R2 | 2 | [`electronic_resistor_0603_0_05_ohm`](https://oom.lt/electronic_resistor_0603_0_05_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R3 | 1 | [`electronic_resistor_0603_20000_ohm`](https://oom.lt/electronic_resistor_0603_20000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4 | 1 | [`electronic_resistor_0603_33000_ohm`](https://oom.lt/electronic_resistor_0603_33000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R5 | 1 | [`electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | unmatched |
 | U$18, U$22, U$26, U$27 | 4 | [`mechanical_mounting_hole_2_2_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_2_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -56,9 +58,6 @@ OOMP matched **18 of 24 eligible references (75.0%)**. Those matches cover 11 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | C4 | 22uF/50V | PANASONIC_C | Component family was inferred, but package size was not. |
-| R1 | 0.05Ω/0.25W | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R2 | 0.05Ω/0.25W | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R5 | 20K Pack | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
 | VR1 | 10K | RTRIM3314J | No supported OOMP component family could be inferred. |
 | X1 | TMC2209_QFN | QFN28_5MM_MICROCHIP | No supported OOMP component family could be inferred. |
 
@@ -76,7 +75,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fbb61) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tmc2209_breakout_pcb_adafruit_tmc2209_stepper_motor_driver_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [stepper](../../navigation/board_pattern/driver/stepper/README.md) / [example_0006](../board_pattern_driver_stepper/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [stepper](../../navigation/board_pattern/drive/stepper/README.md) / [example_0007](../board_pattern_drive_stepper/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit TMC2209 Stepper Motor Driver modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -98,7 +97,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fbb61&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0211](../functional_block_indicator_activity/example/example_0211/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [D2 YELLOW](https://oom.lt/electronic_led_0603_yellow) · [D3 GREEN](https://oom.lt/electronic_led_0603_green) · R5 20K Pack (unmatched) |
+| [B2 · Activity · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fbb61&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [indicator](../../navigation/functional_block/indicator/README.md) / [activity](../../navigation/functional_block/indicator/activity/README.md) / [example_0211](../functional_block_indicator_activity/example/example_0211/README.md) | [D1 RED](https://oom.lt/electronic_led_0603_red) · [D2 YELLOW](https://oom.lt/electronic_led_0603_yellow) · [D3 GREEN](https://oom.lt/electronic_led_0603_green) · [R5 20K Pack](https://oom.lt/electronic_resistor_array_4_x_0603_convex_20000_ohm_8_pin) |
 
 <a name="circuit-3"></a>
 ### Motor · X1 · TMC2209_QFN
@@ -121,8 +120,8 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Current sense · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fbb61&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0003](../functional_block_analog_current_sense/example/example_0003/README.md) | R1 0.05Ω/0.25W (unmatched) |
-| [B8 · Current sense · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fbb61&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0004](../functional_block_analog_current_sense/example/example_0004/README.md) | R2 0.05Ω/0.25W (unmatched) |
+| [B7 · Current sense · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fbb61&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0003](../functional_block_analog_current_sense/example/example_0003/README.md) | [R1 0.05Ω/0.25W](https://oom.lt/electronic_resistor_0603_0_05_ohm) |
+| [B8 · Current sense · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fbb61&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0004](../functional_block_analog_current_sense/example/example_0004/README.md) | [R2 0.05Ω/0.25W](https://oom.lt/electronic_resistor_0603_0_05_ohm) |
 
 <a name="circuit-6"></a>
 ### Rail bias · R3 · 20K

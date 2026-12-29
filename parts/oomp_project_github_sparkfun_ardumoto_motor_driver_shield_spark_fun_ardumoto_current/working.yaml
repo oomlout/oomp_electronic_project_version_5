@@ -1,3 +1,103 @@
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      3.3V:
+        description: Supply on 3.3V
+        name: 3.3V
+      5V:
+        description: Supply on 5V
+        name: 5V
+      A0:
+        description: To J3.1 via N$21
+        name: A0
+      A1:
+        description: To J3.2 via N$22
+        name: A1
+      A2:
+        description: To J3.3 via N$23
+        name: A2
+      A3:
+        description: To J3.4 via N$24
+        name: A3
+      A4:
+        description: To J3.5 via N$25
+        name: A4
+      A5:
+        description: To J3.6 via N$26
+        name: A5
+      AREF:
+        description: To J15.2 via N$10
+        name: AREF
+      D10:
+        description: To J5.3, JP4.1
+        name: D10
+      D11:
+        description: To J5.4, JP4.3
+        name: D11
+      D12:
+        description: To J5.5
+        name: D12
+      D13:
+        description: To J5.6
+        name: D13
+      D2:
+        description: To J1.3, JP1.3
+        name: D2
+      D3:
+        description: To J1.4, JP2.3
+        name: D3
+      D4:
+        description: To J1.5, JP3.3
+        name: D4
+      D5:
+        description: To J1.6
+        name: D5
+      D6:
+        description: To J1.7
+        name: D6
+      D7:
+        description: To J1.8, JP3.1
+        name: D7
+      D8:
+        description: To J5.1, JP1.1
+        name: D8
+      D9:
+        description: To J5.2, JP2.1
+        name: D9
+      GND@0:
+        description: Ground return
+        name: GND
+      GND@1:
+        description: Ground return
+        name: GND
+      GND@2:
+        description: Ground return
+        name: GND
+      IOREF:
+        description: To J4.7
+        name: IOREF
+      NC:
+        description: Reserved position, no symbol pin
+        name: NC
+      RES:
+        description: To J4.6
+        name: RESET
+      RX:
+        description: Board net D0 to J1.1
+        name: RX
+      SCL:
+        description: Unused on this board
+        name: SCL
+      SDA:
+        description: Unused on this board
+        name: SDA
+      TX:
+        description: Board net D1 to J1.2
+        name: TX
+      VIN:
+        description: Supply on VIN
+        name: VIN
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current
 id: oomp_project_github_sparkfun_ardumoto_motor_driver_shield_spark_fun_ardumoto_current
@@ -40,8 +140,8 @@ project_products:
   provider: sparkfun
   title: SparkFun Ardumoto - Motor Driver Shield
 project_review_notes:
-- U1 is the Arduino R3 interface. 29 of its 32 positions have a board net. The reserved NC position has a physical
-  pad and no mapped symbol pin.
+- U1 is the Arduino R3 interface. 29 of its 32 positions have a board net. The reserved
+  NC position has a physical pad and no mapped symbol pin.
 project_source_format: eagle
 project_sparse_checkout: true
 project_version: current
@@ -60,104 +160,3 @@ taxonomy_4: sparkfun
 taxonomy_5: ardumoto_motor_driver_shield
 taxonomy_6: spark_fun_ardumoto
 taxonomy_7: current
-connector_overrides:
-  U1:
-    include: true
-    pins:
-      RES:
-        name: RESET
-        description: To J4.6
-      3.3V:
-        name: 3.3V
-        description: Supply on 3.3V
-      5V:
-        name: 5V
-        description: Supply on 5V
-      GND@0:
-        name: GND
-        description: Ground return
-      GND@1:
-        name: GND
-        description: Ground return
-      VIN:
-        name: VIN
-        description: Supply on VIN
-      A0:
-        name: A0
-        description: To J3.1 via N$21
-      A1:
-        name: A1
-        description: To J3.2 via N$22
-      A2:
-        name: A2
-        description: To J3.3 via N$23
-      A3:
-        name: A3
-        description: To J3.4 via N$24
-      A4:
-        name: A4
-        description: To J3.5 via N$25
-      A5:
-        name: A5
-        description: To J3.6 via N$26
-      RX:
-        name: RX
-        description: Board net D0 to J1.1
-      TX:
-        name: TX
-        description: Board net D1 to J1.2
-      D2:
-        name: D2
-        description: To J1.3, JP1.3
-      D3:
-        name: D3
-        description: To J1.4, JP2.3
-      D4:
-        name: D4
-        description: To J1.5, JP3.3
-      D5:
-        name: D5
-        description: To J1.6
-      D6:
-        name: D6
-        description: To J1.7
-      D7:
-        name: D7
-        description: To J1.8, JP3.1
-      D8:
-        name: D8
-        description: To J5.1, JP1.1
-      D9:
-        name: D9
-        description: To J5.2, JP2.1
-      D10:
-        name: D10
-        description: To J5.3, JP4.1
-      D11:
-        name: D11
-        description: To J5.4, JP4.3
-      D12:
-        name: D12
-        description: To J5.5
-      D13:
-        name: D13
-        description: To J5.6
-      GND@2:
-        name: GND
-        description: Ground return
-      AREF:
-        name: AREF
-        description: To J15.2 via N$10
-      SDA:
-        name: SDA
-        description: Unused on this board
-      SCL:
-        name: SCL
-        description: Unused on this board
-      IOREF:
-        name: IOREF
-        description: To J4.7
-      NC:
-        name: NC
-        description: Reserved position, no symbol pin
-

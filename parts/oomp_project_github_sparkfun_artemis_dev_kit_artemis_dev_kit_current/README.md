@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **49 of 66 eligible references (74.2%)**. Those matches cover 20 distinct catalogue entries. The matcher excluded 233 other references. The PCB contains 229 footprints. Assembly placement coverage is unavailable.
+OOMP matched **50 of 64 eligible references (78.1%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 235 other references. The PCB contains 229 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -41,6 +41,7 @@ OOMP matched **49 of 66 eligible references (74.2%)**. Those matches cover 20 di
 | R11, R12, R13, R20 | 4 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R16, R18 | 2 | [`electronic_resistor_0603_33_ohm`](https://oom.lt/electronic_resistor_0603_33_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R19 | 1 | [`electronic_resistor_0603_5620_ohm`](https://oom.lt/electronic_resistor_0603_5620_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U4 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U5 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | Y1 | 1 | [`electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf`](https://oom.lt/electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
@@ -49,7 +50,7 @@ OOMP matched **49 of 66 eligible references (74.2%)**. Those matches cover 20 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | D6 | PRTR5V0U2F | SOT886 | Component family was inferred, but package size was not. |
-| E1 | SPH0641LM4H-1 | SPH0641LM4H-1_MICROPHONE | No supported OOMP component family could be inferred. |
+| E1 | SPH0641LM4H-1 | SPH0641LM4H-1_MICROPHONE | Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads. |
 | J1 | USB | USB-C-16P | Component family was inferred, but package size was not. |
 | J2 | CORTEX_JTAG_DEBUG_MINIMUM_PTH | 2X5-PTH-1.27MM | No supported OOMP component family could be inferred. |
 | J3 | CORTEX_JTAG_DEBUG_PTH | 2X5-PTH-1.27MM | No supported OOMP component family could be inferred. |
@@ -58,12 +59,9 @@ OOMP matched **49 of 66 eligible references (74.2%)**. Those matches cover 20 di
 | J7 | CAMERA-HIMAXBOTTOM-CONTACT | FPC-24-AMPHENOL-SFV24R-1STE1HLF | No supported OOMP component family could be inferred. |
 | J9 | CONN_12SMD_COMBINED | 1X12_SMD_COMBINED | PCB pad count or mounting type conflicts with the inferred part. |
 | S2 | TGT_RST | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
-| TP1 | INTFC_SWDIO | PAD.03X.03 | No supported OOMP component family could be inferred. |
-| TP2 | INTFC_SWDCLK | PAD.03X.03 | No supported OOMP component family could be inferred. |
 | U1 | DAPLINK_KL26Z128VFM4 | QFN-32-NOPAD | No supported OOMP component family could be inferred. |
 | U2 | ARTEMIS_MODULESMD | ARTEMIS_FP | No supported OOMP component family could be inferred. |
 | U3 | LIS2DH12 | LGA-12-LISDH12 | No supported OOMP component family could be inferred. |
-| U4 | AP2127K-1.8V | SOT23-5 | No supported OOMP component family could be inferred. |
 | X1 | 16MHz | CRYSTAL-SMD-2X2.5MM | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -80,7 +78,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a081ce) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_artemis_dev_kit_artemis_dev_kit_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [artemis](../../navigation/board_pattern/mcu_breakout/artemis/README.md) / [example_0001](../board_pattern_mcu_breakout_artemis/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [example_0016](../board_pattern_mcu/example/example_0016/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Artemis Dev Kit modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -160,7 +158,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B12 · Linear regulator · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a081ce&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2127](../../navigation/functional_block/power_supply/linear_regulator/ap2127/README.md) / [example_0029](../functional_block_power_supply_linear_regulator_ap2127/example/example_0029/README.md)<br>↳ Input bypass · C18 1.0uF · 3.3V to GND<br>↳ Output bypass · C19 1.0uF · 1.8V to GND | U4 AP2127K-1.8V (unmatched) · [C18 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C19 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B12 · Linear regulator · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a081ce&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2127](../../navigation/functional_block/power_supply/linear_regulator/ap2127/README.md) / [example_0029](../functional_block_power_supply_linear_regulator_ap2127/example/example_0029/README.md)<br>↳ Input bypass · C18 1.0uF · 3.3V to GND<br>↳ Output bypass · C19 1.0uF · 1.8V to GND | [U4 AP2127K-1.8V](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_1_8_volt_sot_23_5_diodes_incorporated_ap2127k_1_8trg1) · [C18 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C19 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-9"></a>
 ### Motion sensor · U3 · LIS2DH12
@@ -203,7 +201,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B25 · Microphone · E1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a081ce&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0026](../functional_block_audio_microphone/example/example_0026/README.md) | E1 SPH0641LM4H-1 (unmatched) |
+| [B25 · Microphone · E1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a081ce&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [microphone](../../navigation/functional_block/audio/microphone/README.md) / [example_0026](../functional_block_audio_microphone/example/example_0026/README.md) | [E1 SPH0641LM4H-1](https://oom.lt/electronic_sensor_microphone_digital_pdm_bottom_port_lga_5_knowles_sph0641lm4h_1) (candidate) |
 
 <a name="circuit-14"></a>
 ### Strap · 2 × JUMPER-SMT_2_NC_TRACE_SILK

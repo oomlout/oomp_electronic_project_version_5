@@ -35,7 +35,7 @@ OOMP matched **7 of 11 eligible references (63.6%)**. Those matches cover 6 dist
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | B1 | JSTPH2 | JSTPH2 | No supported OOMP component family could be inferred. |
-| SW1 | MANUAL | EVQ-Q2_SMALLER | No supported OOMP component family could be inferred. |
+| SW1 | MANUAL | EVQ-Q2_SMALLER | net conflict |
 | U1 | TPL5111DDC | SOT23-6 | No supported OOMP component family could be inferred. |
 | VR1 | 200k | TRIMPOT_BOURNS_TC33X-2 | No supported OOMP component family could be inferred. |
 
@@ -53,7 +53,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tpl5111_reset_enable_timer_pcb_adafruit_tpl5111_reset_enable_timer_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [timer](../../navigation/board_pattern/clock/timer/README.md) / [example_0001](../board_pattern_clock_timer/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [timer](../../navigation/board_pattern/clock/timer/README.md) / [example_0001](../board_pattern_clock_timer/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit TPL5111 Reset Enable Timer modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -75,7 +75,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Timing · VR1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [timing](../../navigation/functional_block/configuration/timing/README.md) / [example_0001](../functional_block_configuration_timing/example/example_0001/README.md) | VR1 200k (unmatched) · SJ2 SOLDERJUMPERCLOSED (unmatched) · SW1 MANUAL (unmatched) |
+| [B2 · Timing · VR1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=594594&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [timing](../../navigation/functional_block/configuration/timing/README.md) / [example_0001](../functional_block_configuration_timing/example/example_0001/README.md) | VR1 200k (unmatched) · SJ2 SOLDERJUMPERCLOSED (unmatched) · [SW1 MANUAL](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) (candidate) |
 
 <a name="circuit-3"></a>
 ### Activity · D1 · GREEN

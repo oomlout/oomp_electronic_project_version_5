@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "c2e153bb04583019e702fcc0f3c21956d45726cf15010fecfd41de74891f7354",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "ace6e3e4398867be85b1c859e304957c21b6d5e1ba8df91d44006d1bfc244da5",
   "pcb_sha256": "7a02a77497c5506cb42c00c33e983556eb97be92950127b93f74437ffbabe215",
   "references": {
     "#GND1": {
@@ -690,6 +690,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g",
+          "score": 0.4221,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.4152,
           "reasons": [
@@ -704,15 +711,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.3732,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.3732,
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.3852,
           "reasons": [
             "same component family"
           ]
@@ -743,6 +743,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g",
+          "score": 0.4221,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
           "score": 0.4152,
           "reasons": [
@@ -757,15 +764,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-          "score": 0.3732,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-          "score": 0.3732,
+          "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+          "score": 0.3852,
           "reasons": [
             "same component family"
           ]
@@ -1166,10 +1166,10 @@
       "candidates": []
     },
     "R4": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_59000_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_59000_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1178,50 +1178,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_56000_ohm",
-          "score": 0.7167,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_53600_ohm",
-          "score": 0.7023,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_68000_ohm",
-          "score": 0.6883,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_47000_ohm",
-          "score": 0.6623,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_75000_ohm",
-          "score": 0.6596,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R5": {
       "status": "matched",

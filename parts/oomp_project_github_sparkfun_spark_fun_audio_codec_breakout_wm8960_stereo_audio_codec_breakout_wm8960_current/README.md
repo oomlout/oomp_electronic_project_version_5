@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **42 of 56 eligible references (75.0%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 120 other references. The PCB contains 146 footprints. The last render placed 42 component models. Check model coverage for L4, U3, C30, C28, C29, L3, L1, Y1, C22, C21, U4, L2, J1, C27.
+OOMP matched **49 of 56 eligible references (87.5%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 120 other references. The PCB contains 146 footprints. The last render placed 42 component models. Check model coverage for L4, U3, C30, C28, C29, L3, L1, Y1, C22, C21, U4, L2, J1, C27.
 
 ### Matched parts
 
@@ -46,6 +46,7 @@ OOMP matched **42 of 56 eligible references (75.0%)**. Those matches cover 14 di
 | C13 | 1 | [`electronic_capacitor_0402_10_nano_farad`](https://oom.lt/electronic_capacitor_0402_10_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C14, C31 | 2 | [`electronic_capacitor_0402_10_micro_farad`](https://oom.lt/electronic_capacitor_0402_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C15, C16, C17, C18 | 4 | [`electronic_capacitor_0402_1_nano_farad`](https://oom.lt/electronic_capacitor_0402_1_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C21, C22, C27, C28, C29, C30 | 6 | [`electronic_capacitor_0402_47_nano_farad`](https://oom.lt/electronic_capacitor_0402_47_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J4, J5 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_16_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_16_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R4, R6, R7, R8, R9 | 6 | [`electronic_resistor_0402_100_ohm`](https://oom.lt/electronic_resistor_0402_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -53,23 +54,17 @@ OOMP matched **42 of 56 eligible references (75.0%)**. Those matches cover 14 di
 | R5 | 1 | [`electronic_resistor_0402_1000_ohm`](https://oom.lt/electronic_resistor_0402_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R10, R13, R14, R15, R16, R17 | 6 | [`electronic_resistor_0402_10_ohm`](https://oom.lt/electronic_resistor_0402_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R18 | 1 | [`electronic_resistor_0402_100000_ohm`](https://oom.lt/electronic_resistor_0402_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U3 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C21 | 47nF | 0402-TIGHT | The exact normalized component is not present in the OOMP parts directory. |
-| C22 | 47nF | 0402-TIGHT | The exact normalized component is not present in the OOMP parts directory. |
-| C27 | 47nF | 0402-TIGHT | The exact normalized component is not present in the OOMP parts directory. |
-| C28 | 47nF | 0402-TIGHT | The exact normalized component is not present in the OOMP parts directory. |
-| C29 | 47nF | 0402-TIGHT | The exact normalized component is not present in the OOMP parts directory. |
-| C30 | 47nF | 0402-TIGHT | The exact normalized component is not present in the OOMP parts directory. |
 | J1 | QWIIC | JST04_1MM_RA | JST SH match requires a compatible mating direction, signal pads and mounting tabs. |
 | L1 | 220Ω | 0805 | The component value could not be normalized into an OOMP ID. |
 | L2 | 220Ω | 0805 | The component value could not be normalized into an OOMP ID. |
 | L3 | 220Ω | 0805 | The component value could not be normalized into an OOMP ID. |
 | L4 | 220Ω | 0805 | The component value could not be normalized into an OOMP ID. |
-| U3 | XC6222B331MR-G | SOT23-5 | No supported OOMP component family could be inferred. |
 | U4 | WM8960 | QFN-32 | No supported OOMP component family could be inferred. |
 | Y1 | 24 MHz | RESONATOR-SMD-3.2X2.5 | No supported OOMP component family could be inferred. |
 
@@ -87,7 +82,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_audio_codec_breakout_wm8960_stereo_audio_codec_breakout_wm8960_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0006](../board_pattern_audio/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [codec](../../navigation/board_pattern/audio/codec/README.md) / [example_0003](../board_pattern_audio_codec/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Stereo Audio Codec Breakout WM8960 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -114,12 +109,12 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Input filter · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input_filter](../../navigation/functional_block/audio/input_filter/README.md) / [example_0003](../functional_block_audio_input_filter/example/example_0003/README.md) | [R4 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [C19 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · C22 47nF (unmatched) |
-| [B3 · Input filter · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input_filter](../../navigation/functional_block/audio/input_filter/README.md) / [example_0004](../functional_block_audio_input_filter/example/example_0004/README.md) | [R6 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [C20 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · C21 47nF (unmatched) |
-| [B4 · Input filter · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input_filter](../../navigation/functional_block/audio/input_filter/README.md) / [example_0005](../functional_block_audio_input_filter/example/example_0005/README.md) | [R1 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [C23 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · C27 47nF (unmatched) |
-| [B5 · Input filter · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input_filter](../../navigation/functional_block/audio/input_filter/README.md) / [example_0006](../functional_block_audio_input_filter/example/example_0006/README.md) | [R7 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [C24 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · C28 47nF (unmatched) |
-| [B6 · Input filter · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input_filter](../../navigation/functional_block/audio/input_filter/README.md) / [example_0007](../functional_block_audio_input_filter/example/example_0007/README.md) | [R8 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [C25 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · C29 47nF (unmatched) |
-| [B7 · Input filter · R9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input_filter](../../navigation/functional_block/audio/input_filter/README.md) / [example_0008](../functional_block_audio_input_filter/example/example_0008/README.md) | [R9 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [C26 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · C30 47nF (unmatched) |
+| [B2 · Input filter · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input_filter](../../navigation/functional_block/audio/input_filter/README.md) / [example_0003](../functional_block_audio_input_filter/example/example_0003/README.md) | [R4 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [C19 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C22 47nF](https://oom.lt/electronic_capacitor_0402_47_nano_farad) |
+| [B3 · Input filter · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input_filter](../../navigation/functional_block/audio/input_filter/README.md) / [example_0004](../functional_block_audio_input_filter/example/example_0004/README.md) | [R6 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [C20 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C21 47nF](https://oom.lt/electronic_capacitor_0402_47_nano_farad) |
+| [B4 · Input filter · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input_filter](../../navigation/functional_block/audio/input_filter/README.md) / [example_0005](../functional_block_audio_input_filter/example/example_0005/README.md) | [R1 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [C23 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C27 47nF](https://oom.lt/electronic_capacitor_0402_47_nano_farad) |
+| [B5 · Input filter · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input_filter](../../navigation/functional_block/audio/input_filter/README.md) / [example_0006](../functional_block_audio_input_filter/example/example_0006/README.md) | [R7 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [C24 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C28 47nF](https://oom.lt/electronic_capacitor_0402_47_nano_farad) |
+| [B6 · Input filter · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input_filter](../../navigation/functional_block/audio/input_filter/README.md) / [example_0007](../functional_block_audio_input_filter/example/example_0007/README.md) | [R8 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [C25 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C29 47nF](https://oom.lt/electronic_capacitor_0402_47_nano_farad) |
+| [B7 · Input filter · R9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [input_filter](../../navigation/functional_block/audio/input_filter/README.md) / [example_0008](../functional_block_audio_input_filter/example/example_0008/README.md) | [R9 100](https://oom.lt/electronic_resistor_0402_100_ohm) · [C26 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C30 47nF](https://oom.lt/electronic_capacitor_0402_47_nano_farad) |
 
 <a name="circuit-3"></a>
 ### I²C · JST · J1 · 4 pads · 1 mm
@@ -153,7 +148,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Linear regulator · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [xc6222](../../navigation/functional_block/power_supply/linear_regulator/xc6222/README.md) / [example_0004](../functional_block_power_supply_linear_regulator_xc6222/example/example_0004/README.md)<br>↳ Input bypass · C1 0.1uF · VIN to GND<br>↳ Input bypass · C31 10uF · VIN to GND | U3 XC6222B331MR-G (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C31 10uF](https://oom.lt/electronic_capacitor_0402_10_micro_farad) |
+| [B11 · Linear regulator · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1e04fb&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [xc6222](../../navigation/functional_block/power_supply/linear_regulator/xc6222/README.md) / [example_0004](../functional_block_power_supply_linear_regulator_xc6222/example/example_0004/README.md)<br>↳ Input bypass · C1 0.1uF · VIN to GND<br>↳ Input bypass · C31 10uF · VIN to GND | [U3 XC6222B331MR-G](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C31 10uF](https://oom.lt/electronic_capacitor_0402_10_micro_farad) |
 
 <a name="circuit-7"></a>
 ### Capacitor · 4 × 1nF · 2 × 4.7uF + 2 more

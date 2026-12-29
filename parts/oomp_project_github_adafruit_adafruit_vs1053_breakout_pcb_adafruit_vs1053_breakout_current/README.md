@@ -37,12 +37,13 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **25 of 36 eligible references (69.4%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 40 footprints. The last render placed 20 component models. Check model coverage for C1, FB1, U2, Y1, C2, U3, U1, CN1, D1, FB2, C4, C5. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **28 of 36 eligible references (77.8%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 40 footprints. The last render placed 20 component models. Check model coverage for C1, FB1, U2, Y1, C2, U3, U1, CN1, D1, FB2, C4, C5. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
+| C4, C5 | 2 | [`electronic_capacitor_0805_10_pico_farad`](https://oom.lt/electronic_capacitor_0805_10_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | C6, C7, C19, C20 | 4 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C8, C26 | 2 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C21, C22 | 2 | [`electronic_capacitor_0805_10_nano_farad`](https://oom.lt/electronic_capacitor_0805_10_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -54,6 +55,7 @@ OOMP matched **25 of 36 eligible references (69.4%)**. Those matches cover 12 di
 | R6, R7 | 2 | [`electronic_resistor_0805_100_ohm`](https://oom.lt/electronic_resistor_0805_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R8, R9, R16 | 3 | [`electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_100000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | placed |
 | R10 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U3 | 1 | [`electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653`](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U$50, U$51, U$52, U$53 | 4 | [`mechanical_mounting_hole_3_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_3_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -62,14 +64,11 @@ OOMP matched **25 of 36 eligible references (69.4%)**. Those matches cover 12 di
 | --- | --- | --- | --- |
 | C1 | 220uF | PANASONIC_C | Component family was inferred, but package size was not. |
 | C2 | 220uF | PANASONIC_C | Component family was inferred, but package size was not. |
-| C4 | 10pF | _0805MP | The exact normalized component is not present in the OOMP parts directory. |
-| C5 | 10pF | _0805MP | The exact normalized component is not present in the OOMP parts directory. |
 | CN1 | 2908-05WB-M6 | MICROSD | Component family was inferred, but package size was not. |
 | FB1 | FERITTE | _0805MP | The component value could not be normalized into an OOMP ID. |
 | FB2 | FERITTE | _0805MP | The component value could not be normalized into an OOMP ID. |
 | U1 | VS1053B | LQFP48 | No supported OOMP component family could be inferred. |
 | U2 | AP7312-1833W6-7 | SOT23-6 | No supported OOMP component family could be inferred. |
-| U3 | 74HC4050D | SOIC16 | No supported OOMP component family could be inferred. |
 | Y1 | ABM8G-12.288MHZ-4Y-T3 | CRYSTAL_3.2X2.5 | Component family was inferred, but package size was not. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -90,7 +89,7 @@ The last fabrication report lists **119 DRC violations** (4 errors and 115 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e029f8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_vs1053_breakout_pcb_adafruit_vs1053_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [codec](../../navigation/board_pattern/audio/codec/README.md) / [example_0001](../board_pattern_audio_codec/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [codec](../../navigation/board_pattern/audio/codec/README.md) / [example_0001](../board_pattern_audio_codec/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit VS1053 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -106,7 +105,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Crystal network · Y1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e029f8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal_network](../../navigation/functional_block/clock/crystal_network/README.md) / [example_0010](../functional_block_clock_crystal_network/example/example_0010/README.md) | Y1 ABM8G-12.288MHZ-4Y-T3 (unmatched) · C4 10pF (unmatched) · C5 10pF (unmatched) · [R1 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) |
+| [B1 · Crystal network · Y1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e029f8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [crystal_network](../../navigation/functional_block/clock/crystal_network/README.md) / [example_0010](../functional_block_clock_crystal_network/example/example_0010/README.md) | Y1 ABM8G-12.288MHZ-4Y-T3 (unmatched) · [C4 10pF](https://oom.lt/electronic_capacitor_0805_10_pico_farad) · [C5 10pF](https://oom.lt/electronic_capacitor_0805_10_pico_farad) · [R1 1M](https://oom.lt/electronic_resistor_0805_1000000_ohm) |
 
 <a name="circuit-2"></a>
 ### Output · 2 × 220uF
@@ -182,7 +181,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B15 · 74hc4050 · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e029f8&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0030](../functional_block_level_translation_integrated_74hc4050/example/example_0030/README.md) | U3 74HC4050D (unmatched) |
+| [B15 · 74hc4050 · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e029f8&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0030](../functional_block_level_translation_integrated_74hc4050/example/example_0030/README.md) | [U3 74HC4050D](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) |
 
 <a name="circuit-12"></a>
 ### Removable · CN1 · 2908-05WB-M6

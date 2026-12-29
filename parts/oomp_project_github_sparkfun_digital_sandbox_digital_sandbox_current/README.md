@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **49 of 77 eligible references (63.6%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 62 other references. The PCB contains 80 footprints. The last render placed 39 component models. Check model coverage for LED4, U3, Q1, S2, S1, Q2, LED5, JP3, F1, C9, LED1, U7, LED2, U8, LED3, U6, J1, D5, X1, D4, U5, S5, JP1, U$5, U9, U1, Y1, D2, C3, U4, U2, JP2, F2, S3. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **54 of 77 eligible references (70.1%)**. Those matches cover 20 distinct catalogue entries. The matcher excluded 62 other references. The PCB contains 80 footprints. The last render placed 39 component models. Check model coverage for LED4, U3, Q1, S2, S1, Q2, LED5, JP3, F1, C9, LED1, U7, LED2, U8, LED3, U6, J1, D5, X1, D4, U5, S5, JP1, U$5, U9, U1, Y1, D2, C3, U4, U2, JP2, F2, S3. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -42,6 +42,7 @@ OOMP matched **49 of 77 eligible references (63.6%)**. Those matches cover 16 di
 | C1, C6, C7, C8, C10, C11, C12, C13, C14 | 9 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C2, C5 | 2 | [`electronic_capacitor_0603_4_7_micro_farad`](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C4 | 1 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C9 | 1 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | D1 | 1 | [`electronic_led_0603_yellow`](https://oom.lt/electronic_led_0603_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D2 | 1 | [`electronic_led_1206_red`](https://oom.lt/electronic_led_1206_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | LED1, LED2, LED3, LED4, LED5 | 5 | [`electronic_led_1206_white`](https://oom.lt/electronic_led_1206_white) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
@@ -54,14 +55,16 @@ OOMP matched **49 of 77 eligible references (63.6%)**. Those matches cover 16 di
 | R19, R21 | 2 | [`electronic_resistor_0603_100_ohm`](https://oom.lt/electronic_resistor_0603_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R22 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R25 | 1 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| S2, S3 | 2 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | unmatched |
 | STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| U4 | 1 | [`electronic_ic_sensor_analog_temperature_sot_23_microchip_technology_mcp9700t_e_tt`](https://oom.lt/electronic_ic_sensor_analog_temperature_sot_23_microchip_technology_mcp9700t_e_tt) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| U5 | 1 | [`electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel`](https://oom.lt/electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | C3 | 47uF | EIA3528 | Component family was inferred, but package size was not. |
-| C9 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
 | D4 | DIODESOD | SOD-323 | Component family was inferred, but package size was not. |
 | D5 | DIODESOD | SOD-323 | Component family was inferred, but package size was not. |
 | F1 | PTCSMD | PTC-1206 | No supported OOMP component family could be inferred. |
@@ -73,14 +76,10 @@ OOMP matched **49 of 77 eligible references (63.6%)**. Those matches cover 16 di
 | Q1 | MOSFET-N | SOT23 | Component family was inferred, but package size was not. |
 | Q2 | MOSFET-P | SOT23-3 | Component family was inferred, but package size was not. |
 | S1 | Reset | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
-| S2 | SWITCH-DPDTAYZ0202 | AYZ0202 | No supported OOMP component family could be inferred. |
-| S3 | On/Off | AYZ0202 | No supported OOMP component family could be inferred. |
 | S5 | SWITCH-MOMENTARY-2SMD-4 | TACTILE_SWITCH_TALL | No supported OOMP component family could be inferred. |
 | U1 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | ATMEGA328 | TQFP32-08 | No supported OOMP component family could be inferred. |
 | U3 | 10K_LINEAR_SLIDE_POT_SMALL | C2031N-1A2-B10K-GP | No supported OOMP component family could be inferred. |
-| U4 | MCP9700 | SOT23-3 | No supported OOMP component family could be inferred. |
-| U5 | FT232RLSSOP | SSOP28DB | No supported OOMP component family could be inferred. |
 | U6 | LIGHTSENSORALS | ALS-PT19 | No supported OOMP component family could be inferred. |
 | U7 | V_REG_MIC52053.3V | SOT23-5 | No supported OOMP component family could be inferred. |
 | U8 | LMV358SOIC | SO08 | No supported OOMP component family could be inferred. |
@@ -103,7 +102,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92e5e4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_digital_sandbox_digital_sandbox_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [education](../../navigation/board_pattern/controller/education/README.md) / [example_0001](../board_pattern_controller_education/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [education](../../navigation/board_pattern/controller/education/README.md) / [example_0001](../board_pattern_controller_education/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Digital Sandbox modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -166,7 +165,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B14 · Temperature sensor · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92e5e4&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [temperature](../../navigation/functional_block/sensor/temperature/README.md) / [mcp9700](../../navigation/functional_block/sensor/temperature/mcp9700/README.md) / [example_0001](../functional_block_sensor_temperature_mcp9700/example/example_0001/README.md)<br>↳ Local bypass · C8 0.1uF · VCC to GND | U4 MCP9700 (unmatched) · [C8 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B14 · Temperature sensor · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92e5e4&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [temperature](../../navigation/functional_block/sensor/temperature/README.md) / [mcp9700](../../navigation/functional_block/sensor/temperature/mcp9700/README.md) / [example_0001](../functional_block_sensor_temperature_mcp9700/example/example_0001/README.md)<br>↳ Local bypass · C8 0.1uF · VCC to GND | [U4 MCP9700](https://oom.lt/electronic_ic_sensor_analog_temperature_sot_23_microchip_technology_mcp9700t_e_tt) · [C8 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-7"></a>
 ### Amplifier · U8 · LMV358SOIC
@@ -250,9 +249,9 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B42 · Usb uart · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92e5e4&block=B42)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ft232](../../navigation/functional_block/communication/usb_uart/ft232/README.md) / [example_0015](../functional_block_communication_usb_uart_ft232/example/example_0015/README.md)<br>↳ Local bypass · C7 0.1uF · 5V to GND (inferred, 2.68 mm)<br>↳ Local bypass · C9 10uF · 5V to GND (inferred, 2.70 mm) | U5 FT232RLSSOP (unmatched) |
+| [B42 · Usb uart · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92e5e4&block=B42)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ft232](../../navigation/functional_block/communication/usb_uart/ft232/README.md) / [example_0015](../functional_block_communication_usb_uart_ft232/example/example_0015/README.md)<br>↳ Local bypass · C7 0.1uF · 5V to GND (inferred, 2.68 mm)<br>↳ Local bypass · C9 10uF · 5V to GND (inferred, 2.70 mm) | [U5 FT232RLSSOP](https://oom.lt/electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel) |
 | [B54 · Local bypass for U5 (inferred) · C7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92e5e4&block=B54)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1170](../functional_block_power_supply_bypass/example/example_1170/README.md) | [C7 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B55 · Local bypass for U5 (inferred) · C9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92e5e4&block=B55)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1182](../functional_block_power_supply_bypass/example/example_1182/README.md) | C9 10uF (unmatched) |
+| [B55 · Local bypass for U5 (inferred) · C9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92e5e4&block=B55)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1182](../functional_block_power_supply_bypass/example/example_1182/README.md) | [C9 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 
 <a name="circuit-16"></a>
 ### Power · JST · JP1 · 2 pads · 2 mm
@@ -312,8 +311,8 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B50 · Switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92e5e4&block=B50)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0605](../functional_block_input_switch/example/example_0605/README.md) | S3 On/Off (unmatched) |
-| [B51 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92e5e4&block=B51)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0606](../functional_block_input_switch/example/example_0606/README.md) | S2 SWITCH-DPDTAYZ0202 (unmatched) |
+| [B50 · Switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92e5e4&block=B50)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0605](../functional_block_input_switch/example/example_0605/README.md) | [S3 On/Off](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
+| [B51 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92e5e4&block=B51)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0606](../functional_block_input_switch/example/example_0606/README.md) | [S2 SWITCH-DPDTAYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 | [B52 · Switch · S5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92e5e4&block=B52)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0607](../functional_block_input_switch/example/example_0607/README.md) | S5 SWITCH-MOMENTARY-2SMD-4 (unmatched) |
 
 <a name="circuit-24"></a>

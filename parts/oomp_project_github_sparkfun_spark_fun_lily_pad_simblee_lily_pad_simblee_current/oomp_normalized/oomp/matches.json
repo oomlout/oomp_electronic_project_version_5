@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "895a2d705a02ebdfb16c1465fb19e7069329275322babae1be5fe5b1eee41d59",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "d185737b5ddfff433af2071bf98d7477f20d369d271712e31d5792deb35f059a",
   "pcb_sha256": "f7fabb6b899e85762a3bce40515f916913a901df2ca8fa6dea6598e690616329",
   "references": {
     "#GND1": {
@@ -424,7 +424,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -441,7 +441,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -568,15 +568,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4337,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4428,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.425,
+          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+          "score": 0.4337,
           "reasons": [
             "same component family"
           ]
@@ -839,21 +839,37 @@
       "candidates": []
     },
     "S2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "DPDT",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "AYZ0202 contact map consistent, nominal geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "d550b58df6dd",
+        "wiring": "81f8a7c44258",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "AYZ0202 contact map consistent, nominal geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "S3": {
       "status": "unmatched",
@@ -970,7 +986,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -987,7 +1003,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -1004,7 +1020,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -1021,7 +1037,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -1038,7 +1054,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -1055,7 +1071,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -1072,7 +1088,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     }

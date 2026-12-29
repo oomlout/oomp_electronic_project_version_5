@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 16 eligible references (68.8%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 25 footprints. Assembly placement coverage is unavailable.
+OOMP matched **12 of 16 eligible references (75.0%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 25 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -32,6 +32,7 @@ OOMP matched **11 of 16 eligible references (68.8%)**. Those matches cover 9 dis
 | R2 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3 | 1 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U1 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g`](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 
 ### Unmatched parts
 
@@ -39,7 +40,6 @@ OOMP matched **11 of 16 eligible references (68.8%)**. Those matches cover 9 dis
 | --- | --- | --- | --- |
 | J1 | microB | USB-B-MICRO-SMD_V03 | No supported OOMP component family could be inferred. |
 | J2 | M06SMD-FEMALE-V2 | 1X06-SMD-FEMALE-V2 | PCB pad count or mounting type conflicts with the inferred part. |
-| U2 | CH340G | SO016 | No supported OOMP component family could be inferred. |
 | U4 | 74LVC1G08SE | SOT353 | No supported OOMP component family could be inferred. |
 | Y2 | 12MHz | CRYSTAL-SMD-3.2X2.5 | Component family was inferred, but package size was not. |
 
@@ -56,7 +56,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dac161) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_serial_basic_breakout_ch340_g_serial_basic_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [usb_uart](../../navigation/board_pattern/usb_uart/README.md) / [example_0009](../board_pattern_usb_uart/example/example_0009/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_uart](../../navigation/board_pattern/interface/usb_uart/README.md) / [example_0023](../board_pattern_interface_usb_uart/example/example_0023/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Serial Basic CH340G modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -81,7 +81,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Usb uart · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dac161&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ch340g](../../navigation/functional_block/communication/usb_uart/ch340g/README.md) / [example_0001](../functional_block_communication_usb_uart_ch340g/example/example_0001/README.md)<br>↳ Local bypass · C3 0.1uF · VCC to GND | U2 CH340G (unmatched) · [C6 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B2 · Usb uart · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dac161&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ch340g](../../navigation/functional_block/communication/usb_uart/ch340g/README.md) / [example_0001](../functional_block_communication_usb_uart_ch340g/example/example_0001/README.md)<br>↳ Local bypass · C3 0.1uF · VCC to GND | [U2 CH340G](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g) · [C6 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-3"></a>
 ### UART header · J2 · 6 pads · 2.54 mm

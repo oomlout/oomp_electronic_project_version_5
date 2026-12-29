@@ -29,19 +29,20 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **6 of 56 eligible references (10.7%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 10 other references. The PCB contains 66 footprints. The last render placed 0 component models. Check model coverage for SW1, SW2, SW5, SW4, SW3. The match total includes 6 mounting holes. The component BOM excludes them.
+OOMP matched **4 of 56 eligible references (7.1%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 10 other references. The PCB contains 66 footprints. The last render placed 0 component models. Check model coverage for SW1, SW2, SW5, SW4, SW3. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
-| JP1, JP2 | 2 | [`mechanical_mounting_hole_1_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
+| JP1 | BANANA-JACK | BANANA-JACK | No supported OOMP component family could be inferred. |
+| JP2 | BANANA-JACK | BANANA-JACK | No supported OOMP component family could be inferred. |
 | R1 | 100k | AXIAL-0.1EZ | Component family was inferred, but package size was not. |
 | R2 | 100k | AXIAL-0.1EZ | Component family was inferred, but package size was not. |
 | R3 | 100k | AXIAL-0.1EZ | Component family was inferred, but package size was not. |
@@ -107,7 +108,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14b36f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [resistance_box](../../navigation/board_pattern/resistance_box/README.md) / [example_0001](../board_pattern_resistance_box/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [test](../../navigation/board_pattern/test/README.md) / [resistance_box](../../navigation/board_pattern/test/resistance_box/README.md) / [example_0001](../board_pattern_test_resistance_box/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun decade resistance box modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -169,8 +170,8 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B46 · Contact · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14b36f&block=B46)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0124](../functional_block_connector_contact/example/example_0124/README.md) | [JP1 BANANA-JACK](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) |
-| [B47 · Contact · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14b36f&block=B47)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0125](../functional_block_connector_contact/example/example_0125/README.md) | [JP2 BANANA-JACK](https://oom.lt/mechanical_mounting_hole_1_5_mm_round_plated) |
+| [B46 · Contact · JP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14b36f&block=B46)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0124](../functional_block_connector_contact/example/example_0124/README.md) | JP1 BANANA-JACK (unmatched) |
+| [B47 · Contact · JP2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=14b36f&block=B47)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [contact](../../navigation/functional_block/connector/contact/README.md) / [example_0125](../functional_block_connector_contact/example/example_0125/README.md) | JP2 BANANA-JACK (unmatched) |
 
 <a name="circuit-3"></a>
 ### Rotary switch · 5 × SWITCH_ROTARY_1X10KIT

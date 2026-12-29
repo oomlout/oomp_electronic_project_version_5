@@ -65,7 +65,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e25e9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_pms7003_sensor_adapter_hardware_design_sensor_pms7003_adapter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_adapter](../../navigation/board_pattern/sensor_adapter/README.md) / [uart](../../navigation/board_pattern/sensor_adapter/uart/README.md) / [example_0001](../board_pattern_sensor_adapter_uart/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [environmental](../../navigation/board_pattern/sensor/environmental/README.md) / [particulate_matter](../../navigation/board_pattern/sensor/environmental/particulate_matter/README.md) / [example_0001](../board_pattern_sensor_environmental_particulate_matter/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="PMS7003 Adapter modules">](oomp_normalized/presentation/module_square.svg)
 

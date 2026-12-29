@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 31 eligible references (77.4%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 50 other references. The PCB contains 48 footprints. The last render placed 23 component models. Check model coverage for U2, L1, SW1, C11, SW2, Y1, J5, Y2.
+OOMP matched **25 of 31 eligible references (80.6%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 50 other references. The PCB contains 48 footprints. The last render placed 23 component models. Check model coverage for U2, L1, SW1, C11, SW2, Y1, J5, Y2.
 
 ### Matched parts
 
@@ -53,6 +53,7 @@ OOMP matched **24 of 31 eligible references (77.4%)**. Those matches cover 17 di
 | J1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J3, J4 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_17_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_17_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| L1 | 1 | [`electronic_inductor_0402_3_9_nano_henry`](https://oom.lt/electronic_inductor_0402_3_9_nano_henry) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R1, R2 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U1 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | Y2 | 1 | [`electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf`](https://oom.lt/electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
@@ -63,7 +64,6 @@ OOMP matched **24 of 31 eligible references (77.4%)**. Those matches cover 17 di
 | --- | --- | --- | --- |
 | C11 | 0.8pF | 0402 | The exact normalized component is not present in the OOMP parts directory. |
 | J5 | CORTEX_DEBUGPTH | 2X5-PTH-1.27MM | No supported OOMP component family could be inferred. |
-| L1 | 3.9nH | 0402 | The exact normalized component is not present in the OOMP parts directory. |
 | SW1 | TACTILE_SWITCH_SMD_4_6X2_8MM | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | SW2 | TACTILE_SWITCH_SMD_4_6X2_8MM | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | U2 | NRF52832 | QFN48-6X6MM | No supported OOMP component family could be inferred. |
@@ -83,7 +83,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f552a2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_n_rf52832_breakout_sparkfun_nrf52832_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [bluetooth](../../navigation/board_pattern/mcu_breakout/bluetooth/README.md) / [example_0005](../board_pattern_mcu_breakout_bluetooth/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [nrf52](../../navigation/board_pattern/mcu/nrf52/README.md) / [example_0007](../board_pattern_mcu_nrf52/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="sparkfun nrf52832 breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -114,7 +114,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Antenna · E1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f552a2&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [radio](../../navigation/functional_block/radio/README.md) / [antenna](../../navigation/functional_block/radio/antenna/README.md) / [example_0002](../functional_block_radio_antenna/example/example_0002/README.md) | E1 ANT (unmatched) · C12 DNP (unmatched) · L1 3.9nH (unmatched) · C11 0.8pF (unmatched) |
+| [B3 · Antenna · E1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f552a2&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [radio](../../navigation/functional_block/radio/README.md) / [antenna](../../navigation/functional_block/radio/antenna/README.md) / [example_0002](../functional_block_radio_antenna/example/example_0002/README.md) | E1 ANT (unmatched) · C12 DNP (unmatched) · [L1 3.9nH](https://oom.lt/electronic_inductor_0402_3_9_nano_henry) · C11 0.8pF (unmatched) |
 
 <a name="circuit-4"></a>
 ### Activity · D2 · BLUE

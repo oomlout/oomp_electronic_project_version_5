@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **31 of 60 eligible references (51.7%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 61 other references. The PCB contains 68 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **33 of 57 eligible references (57.9%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 64 other references. The PCB contains 68 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -28,6 +28,7 @@ OOMP matched **31 of 60 eligible references (51.7%)**. Those matches cover 8 dis
 | C7, C8, C9, C10, C11, C17, C18 | 7 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C12, C13, C14 | 3 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | H1, H2, H3, H4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| IC1, IC2 | 2 | [`electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt`](https://oom.lt/electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | R1, R2, R3, R4, R5, R6 | 6 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R7, R8, R9 | 3 | [`electronic_resistor_0603_220_ohm`](https://oom.lt/electronic_resistor_0603_220_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R13 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -50,14 +51,9 @@ OOMP matched **31 of 60 eligible references (51.7%)**. Those matches cover 8 dis
 | D10 | 1N4001 | DIODE-1N4001 | Component family was inferred, but package size was not. |
 | D11 | 1N4001 | DIODE-1N4001 | Component family was inferred, but package size was not. |
 | D12 | 1N4001 | DIODE-1N4001 | Component family was inferred, but package size was not. |
-| IC1 | LMV358 | SO08 | No supported OOMP component family could be inferred. |
-| IC2 | LMV358 | SO08 | No supported OOMP component family could be inferred. |
 | J1 | CONN_063.5MM-6 | SCREWTERMINAL-3.5MM-6 | Component family was inferred, but package size was not. |
 | J2 | POWER_JACKPTH_LOCK | POWER_JACK_PTH_LOCK | No supported OOMP component family could be inferred. |
 | J3 | CONN_03SCREW | SCREWTERMINAL-3.5MM-3 | Component family was inferred, but package size was not. |
-| JP2 | JUMPER-SMT_2_NC_PASTE_NO-SILK | SMT-JUMPER_2_NC_PASTE_NO-SILK | No supported OOMP component family could be inferred. |
-| JP3 | JUMPER-SMT_2_NC_PASTE_NO-SILK | SMT-JUMPER_2_NC_PASTE_NO-SILK | No supported OOMP component family could be inferred. |
-| JP4 | JUMPER-SMT_2_NC_PASTE_NO-SILK | SMT-JUMPER_2_NC_PASTE_NO-SILK | No supported OOMP component family could be inferred. |
 | R10 | 1KOHM-HORIZ-1/4W-1% | AXIAL-0.3 | Component family was inferred, but package size was not. |
 | R11 | 1KOHM-HORIZ-1/4W-1% | AXIAL-0.3 | Component family was inferred, but package size was not. |
 | R12 | 1KOHM-HORIZ-1/4W-1% | AXIAL-0.3 | Component family was inferred, but package size was not. |
@@ -80,7 +76,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=739098) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_esp32_power_control_shield_spark_fun_esp32_power_control_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [power_control](../../navigation/board_pattern/shield/power_control/README.md) / [example_0001](../board_pattern_shield_power_control/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [switch](../../navigation/board_pattern/power/switch/README.md) / [example_0002](../board_pattern_power_switch/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun ESP32 Power Control Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -104,8 +100,8 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Amplifier · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=739098&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [example_0021](../functional_block_analog_amplifier/example/example_0021/README.md) | IC1 LMV358 (unmatched) |
-| [B5 · Amplifier · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=739098&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [example_0022](../functional_block_analog_amplifier/example/example_0022/README.md) | IC2 LMV358 (unmatched) |
+| [B4 · Amplifier · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=739098&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [example_0021](../functional_block_analog_amplifier/example/example_0021/README.md) | [IC1 LMV358](https://oom.lt/electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt) |
+| [B5 · Amplifier · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=739098&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [amplifier](../../navigation/functional_block/analog/amplifier/README.md) / [example_0022](../functional_block_analog_amplifier/example/example_0022/README.md) | [IC2 LMV358](https://oom.lt/electronic_ic_amplifier_dual_operational_amplifier_soic_8_stmicroelectronics_lmv358idt) |
 
 <a name="circuit-3"></a>
 ### Capacitor · 3 × 1.0uF · 3 × 33nF

@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **59 of 92 eligible references (64.1%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 110 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **65 of 92 eligible references (70.7%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 110 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -28,6 +28,7 @@ OOMP matched **59 of 92 eligible references (64.1%)**. Those matches cover 16 di
 | C26, C28 | 2 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C37 | 1 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C38 | 1 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| D1, D2, D3, D4 | 4 | [`electronic_diode_schottky_sma_onsemi_mbra140t3g`](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | D5, D6 | 2 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP5, JP6, JP10 | 3 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -37,6 +38,7 @@ OOMP matched **59 of 92 eligible references (64.1%)**. Those matches cover 16 di
 | R5, R6 | 2 | [`electronic_resistor_0603_20000_ohm`](https://oom.lt/electronic_resistor_0603_20000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R7, R8 | 2 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R9, R10, R20, R21 | 4 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R11, R12 | 2 | [`electronic_resistor_0603_0_27_ohm`](https://oom.lt/electronic_resistor_0603_0_27_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R16, R17, R18, R19 | 4 | [`electronic_resistor_0402_22_ohm`](https://oom.lt/electronic_resistor_0402_22_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
@@ -48,10 +50,6 @@ OOMP matched **59 of 92 eligible references (64.1%)**. Those matches cover 16 di
 | C14 | CAPPTH | CAP-PTH-SMALL | Component family was inferred, but package size was not. |
 | C18 | CAPPTH | CAP-PTH-SMALL | Component family was inferred, but package size was not. |
 | C24 | CAPPTH | CAP-PTH-SMALL | Component family was inferred, but package size was not. |
-| D1 | MBRA140 | SMA-DIODE | Component family was inferred, but package size was not. |
-| D2 | MBRA140 | SMA-DIODE | Component family was inferred, but package size was not. |
-| D3 | MBRA140 | SMA-DIODE | Component family was inferred, but package size was not. |
-| D4 | MBRA140 | SMA-DIODE | Component family was inferred, but package size was not. |
 | JP1 | MicroB | USB-B-MICRO-SMD_V03 | No supported OOMP component family could be inferred. |
 | JP2 | MicroB | USB-B-MICRO-SMD_V03 | No supported OOMP component family could be inferred. |
 | JP3 | — | JST-2-PTH | No supported OOMP component family could be inferred. |
@@ -62,8 +60,6 @@ OOMP matched **59 of 92 eligible references (64.1%)**. Those matches cover 16 di
 | JP13 | M03X22X3_SILK_MALE_PTH | 2X3 | No supported OOMP component family could be inferred. |
 | JP15 | 2X6 FEMALE | 2X6 | No supported OOMP component family could be inferred. |
 | JP18 | POWER_JACKPTH_LOCK | POWER_JACK_PTH_LOCK | No supported OOMP component family could be inferred. |
-| R11 | 0.27 | 0603-RES | The exact normalized component is not present in the OOMP parts directory. |
-| R12 | 0.27 | 0603-RES | The exact normalized component is not present in the OOMP parts directory. |
 | S1 | SPST-MOM | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
 | S2 | SPST-MOM | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
 | S3 | SPDT | SWITCH-SPDT_LOCK.007S | No supported OOMP component family could be inferred. |
@@ -92,7 +88,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c8cbe4) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_free_soc2_spark_fun_free_so_c2_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [psoc5](../../navigation/board_pattern/mcu_breakout/psoc5/README.md) / [example_0001](../board_pattern_mcu_breakout_psoc5/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [psoc](../../navigation/board_pattern/mcu/psoc/README.md) / [example_0002](../board_pattern_mcu_psoc/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Free So C2 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -182,18 +178,18 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B30 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c8cbe4&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0556](../functional_block_analog_diode/example/example_0556/README.md) | D1 MBRA140 (unmatched) |
-| [B31 · Diode · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c8cbe4&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0557](../functional_block_analog_diode/example/example_0557/README.md) | D2 MBRA140 (unmatched) |
-| [B32 · Diode · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c8cbe4&block=B32)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0558](../functional_block_analog_diode/example/example_0558/README.md) | D3 MBRA140 (unmatched) |
-| [B33 · Diode · D4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c8cbe4&block=B33)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0559](../functional_block_analog_diode/example/example_0559/README.md) | D4 MBRA140 (unmatched) |
+| [B30 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c8cbe4&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0556](../functional_block_analog_diode/example/example_0556/README.md) | [D1 MBRA140](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) |
+| [B31 · Diode · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c8cbe4&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0557](../functional_block_analog_diode/example/example_0557/README.md) | [D2 MBRA140](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) |
+| [B32 · Diode · D3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c8cbe4&block=B32)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0558](../functional_block_analog_diode/example/example_0558/README.md) | [D3 MBRA140](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) |
+| [B33 · Diode · D4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c8cbe4&block=B33)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0559](../functional_block_analog_diode/example/example_0559/README.md) | [D4 MBRA140](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) |
 
 <a name="circuit-8"></a>
 ### Rail bias · 2 × 0.27 · 2 × 20k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B34 · Rail bias · R11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c8cbe4&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1866](../functional_block_analog_rail_bias/example/example_1866/README.md) | R11 0.27 (unmatched) |
-| [B35 · Rail bias · R12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c8cbe4&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1867](../functional_block_analog_rail_bias/example/example_1867/README.md) | R12 0.27 (unmatched) |
+| [B34 · Rail bias · R11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c8cbe4&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1866](../functional_block_analog_rail_bias/example/example_1866/README.md) | [R11 0.27](https://oom.lt/electronic_resistor_0603_0_27_ohm) |
+| [B35 · Rail bias · R12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c8cbe4&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1867](../functional_block_analog_rail_bias/example/example_1867/README.md) | [R12 0.27](https://oom.lt/electronic_resistor_0603_0_27_ohm) |
 | [B36 · Rail bias · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c8cbe4&block=B36)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1868](../functional_block_analog_rail_bias/example/example_1868/README.md) | [R5 20k](https://oom.lt/electronic_resistor_0603_20000_ohm) |
 | [B37 · Rail bias · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c8cbe4&block=B37)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1869](../functional_block_analog_rail_bias/example/example_1869/README.md) | [R6 20k](https://oom.lt/electronic_resistor_0603_20000_ohm) |
 

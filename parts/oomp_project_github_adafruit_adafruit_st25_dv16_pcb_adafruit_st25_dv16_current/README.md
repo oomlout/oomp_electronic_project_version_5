@@ -76,7 +76,7 @@ The last fabrication report lists **59 DRC violations** (21 errors and 38 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1a6b8b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_st25_dv16_pcb_adafruit_st25_dv16_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [nfc](../../navigation/board_pattern/radio/nfc/README.md) / [i2c](../../navigation/board_pattern/radio/nfc/i2c/README.md) / [example_0001](../board_pattern_radio_nfc_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [nfc](../../navigation/board_pattern/radio/nfc/README.md) / [example_0001](../board_pattern_radio_nfc/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit ST25 DV16 modules">](oomp_normalized/presentation/module_square.svg)
 

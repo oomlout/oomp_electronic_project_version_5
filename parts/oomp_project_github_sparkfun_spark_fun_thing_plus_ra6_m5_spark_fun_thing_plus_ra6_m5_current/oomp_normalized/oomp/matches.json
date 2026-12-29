@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "cc9e59b619292e0647ffb974333183c83b52c5e96672f57054cb4c6cd4350c9a",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "d569905f68c309ff6d8e65ab0f830045838f369866ee1960e8949573e786e769",
   "pcb_sha256": "70be4787204622a91da772d1702540e6b3b3e8f68a98300c845b82883254536d",
   "references": {
     "#GND13": {
@@ -1610,8 +1610,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.3103,
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.321,
           "reasons": [
             "same component family"
           ]
@@ -1654,7 +1654,7 @@
       "identity_scope": "generic_family"
     },
     "J4": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1666,48 +1666,12 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Programming fixture contact pads formed in the PCB."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.1445,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
-          "score": 0.1199,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_6_pin",
-          "score": 0.1172,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_micro_sd_push_push_micro_sd_external_pin",
-          "score": 0.1142,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_coin_cell_holder_through_hole_cr1220",
-          "score": 0.1136,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "J5": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1719,7 +1683,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Programming fixture contact pads formed in the PCB."
       ],
       "candidates": []
     },
@@ -2340,7 +2304,7 @@
       "candidates": []
     },
     "SUPPLYTIE1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2352,12 +2316,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Copper net tie formed on the PCB."
       ],
       "candidates": []
     },
     "SUPPLYTIE2": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2369,12 +2333,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Copper net tie formed on the PCB."
       ],
       "candidates": []
     },
     "SUPPLYTIE3": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2386,7 +2350,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Copper net tie formed on the PCB."
       ],
       "candidates": []
     },
@@ -2663,38 +2627,40 @@
       "candidates": []
     },
     "U7": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MAX17048",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U8": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "LM66200",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$3": {
       "status": "not_applicable",

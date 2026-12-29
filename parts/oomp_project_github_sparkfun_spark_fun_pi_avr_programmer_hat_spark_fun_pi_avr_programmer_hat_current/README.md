@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **37 of 50 eligible references (74.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 59 other references. The PCB contains 85 footprints. The last render placed 27 component models. Check model coverage for C6, D6, J1, U1, Q1, D3, D1, U2, D2, Q4, S1, D8, Q3, Q2, D9, D4, Q5, D5, C5, J2, D7, D10, JP5.
+OOMP matched **40 of 49 eligible references (81.6%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 60 other references. The PCB contains 85 footprints. The last render placed 27 component models. Check model coverage for C6, D6, J1, U1, Q1, D3, D1, U2, D2, Q4, S1, D8, Q3, Q2, D9, D4, Q5, D5, C5, J2, D7, D10, JP5.
 
 ### Matched parts
 
@@ -41,20 +41,19 @@ OOMP matched **37 of 50 eligible references (74.0%)**. Those matches cover 6 dis
 | --- | ---: | --- | --- | --- |
 | C1, C3, C4, C7 | 4 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C2 | 1 | [`electronic_capacitor_0603_10_nano_farad`](https://oom.lt/electronic_capacitor_0603_10_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C5, C6 | 2 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | D1, D4, D5, D6, D7, D9 | 6 | [`electronic_led_1206_green`](https://oom.lt/electronic_led_1206_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | D2, D3, D8, D10 | 4 | [`electronic_led_1206_red`](https://oom.lt/electronic_led_1206_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | R1, R2, R3, R4, R5, R6, R7, R8, R9, R19, R20 | 11 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R10, R11, R12, R13, R14, R15, R16, R17, R18, R21, R22 | 11 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U2 | 1 | [`electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112`](https://oom.lt/electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C5 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
-| C6 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
 | J1 | RASPBERRYPI-B+-GPIO | 2X20-SHROUDED | No supported OOMP component family could be inferred. |
 | J2 | SPI | 1X06-SMD_RA_MALE | PCB pad count or mounting type conflicts with the inferred part. |
-| JP5 | JUMPER-SMT_2_NC_PASTE_SILK | SMT-JUMPER_2_NC_PASTE_SILK | No supported OOMP component family could be inferred. |
 | Q1 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
 | Q2 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
 | Q3 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
@@ -62,7 +61,6 @@ OOMP matched **37 of 50 eligible references (74.0%)**. Those matches cover 6 dis
 | Q5 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
 | S1 | SWITCH-MOMENTARY-2SMD | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
 | U1 | AT42QT1010 - UDFN | UDFN_USON_8_PAD | No supported OOMP component family could be inferred. |
-| U2 | 74LVC4066 | SO14 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -78,7 +76,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9abf7d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_pi_avr_programmer_hat_spark_fun_pi_avr_programmer_hat_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programmer](../../navigation/board_pattern/programmer/README.md) / [isp](../../navigation/board_pattern/programmer/isp/README.md) / [example_0001](../board_pattern_programmer_isp/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programming](../../navigation/board_pattern/programming/README.md) / [isp](../../navigation/board_pattern/programming/isp/README.md) / [example_0002](../board_pattern_programming_isp/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Pi AVR Programmer HAT modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -192,7 +190,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B26 · 74lvc4066 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9abf7d&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74lvc4066](../../navigation/functional_block/level_translation/integrated/74lvc4066/README.md) / [example_0001](../functional_block_level_translation_integrated_74lvc4066/example/example_0001/README.md)<br>↳ Local bypass · C7 0.1uF · VCC_T_SELECTED to GND (inferred, 2.32 mm) | U2 74LVC4066 (unmatched) |
+| [B26 · 74lvc4066 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9abf7d&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74lvc4066](../../navigation/functional_block/level_translation/integrated/74lvc4066/README.md) / [example_0001](../functional_block_level_translation_integrated_74lvc4066/example/example_0001/README.md)<br>↳ Local bypass · C7 0.1uF · VCC_T_SELECTED to GND (inferred, 2.32 mm) | [U2 74LVC4066](https://oom.lt/electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112) |
 | [B30 · Local bypass for U2 (inferred) · C7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9abf7d&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1234](../functional_block_power_supply_bypass/example/example_1234/README.md) | [C7 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-13"></a>
@@ -203,7 +201,7 @@ A bypass capacitor sits between a rail and its return.
 | Circuit and taxonomy | Components |
 |---|---|
 | [B28 · 3.3V rail bypass · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9abf7d&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1051](../functional_block_power_supply_bypass/example/example_1051/README.md) | [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B32 · 3.3V rail bypass · C6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9abf7d&block=B32)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1236](../functional_block_power_supply_bypass/example/example_1236/README.md) | C6 10uF (unmatched) |
+| [B32 · 3.3V rail bypass · C6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9abf7d&block=B32)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1236](../functional_block_power_supply_bypass/example/example_1236/README.md) | [C6 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 
 <a name="circuit-14"></a>
 ### VCC_T_SELECTED rail bypass · 0.1uF · 10uF
@@ -213,7 +211,7 @@ A bypass capacitor sits between a rail and its return.
 | Circuit and taxonomy | Components |
 |---|---|
 | [B29 · VCC_T_SELECTED rail bypass · C4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9abf7d&block=B29)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1234](../functional_block_power_supply_bypass/example/example_1234/README.md) | [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B31 · VCC_T_SELECTED rail bypass · C5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9abf7d&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1235](../functional_block_power_supply_bypass/example/example_1235/README.md) | C5 10uF (unmatched) |
+| [B31 · VCC_T_SELECTED rail bypass · C5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9abf7d&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1235](../functional_block_power_supply_bypass/example/example_1235/README.md) | [C5 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

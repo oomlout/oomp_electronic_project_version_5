@@ -1,5 +1,5 @@
 {
-  "count": 26,
+  "count": 25,
   "components": [
     {
       "reference": "C4",
@@ -189,15 +189,15 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-            "score": 0.4599,
+            "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+            "score": 0.4822,
             "reasons": [
               "same component family"
             ]
           },
           {
-            "oomp_id": "electronic_diode_switching_sod_323_onsemi_1n4148ws",
-            "score": 0.4528,
+            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+            "score": 0.4599,
             "reasons": [
               "same component family"
             ]
@@ -822,6 +822,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_led_2020_rgb_apa102_led_color_apa102_2020",
+            "score": 0.2099,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_led_0201",
             "score": 0.158,
             "reasons": [
@@ -844,13 +851,6 @@
           },
           {
             "oomp_id": "electronic_led_0805",
-            "score": 0.158,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_led_1206",
             "score": 0.158,
             "reasons": [
               "same component family"
@@ -887,6 +887,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_led_2020_rgb_apa102_led_color_apa102_2020",
+            "score": 0.2099,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_led_0201",
             "score": 0.158,
             "reasons": [
@@ -909,13 +916,6 @@
           },
           {
             "oomp_id": "electronic_led_0805",
-            "score": 0.158,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_led_1206",
             "score": 0.158,
             "reasons": [
               "same component family"
@@ -952,6 +952,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_led_2020_rgb_apa102_led_color_apa102_2020",
+            "score": 0.2099,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_led_0201",
             "score": 0.158,
             "reasons": [
@@ -974,13 +981,6 @@
           },
           {
             "oomp_id": "electronic_led_0805",
-            "score": 0.158,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_led_1206",
             "score": 0.158,
             "reasons": [
               "same component family"
@@ -1150,48 +1150,42 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
         "inferred": {
-          "kind": null,
+          "kind": "switch",
           "package_size": null,
           "value": "EVQQ",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "missing schematic pins"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w",
+            "score": 0.9,
+            "reasons": [
+              "missing schematic pins"
+            ]
+          }
+        ],
+        "variant_review": {
+          "decision": "review",
+          "geometry": "029de0b650ad",
+          "wiring": "25cec0dc9170",
+          "footprint": "probable",
+          "deviations": {
+            "x_mm": 0.3,
+            "y_mm": 0.0,
+            "w_percent": 37.5,
+            "h_percent": 20.0
+          },
+          "contacts": "missing schematic pins",
+          "order_confirmed": false,
+          "reason": "missing schematic pins"
+        }
       },
       "generated_directory": "components/SW1"
-    },
-    {
-      "reference": "SW6",
-      "fields": {
-        "reference": "SW6",
-        "value": "EG1390",
-        "footprint": "EG1390",
-        "library_id": "working-eagle-import:SWITCH_DPDTEG1390",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "EG1390",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SW6"
     },
     {
       "reference": "U3",

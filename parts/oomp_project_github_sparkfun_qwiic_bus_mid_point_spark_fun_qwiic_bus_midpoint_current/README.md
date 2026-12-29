@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 34 eligible references (70.6%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 72 other references. The PCB contains 73 footprints. Assembly placement coverage is unavailable. The match total includes 3 mounting holes. The component BOM excludes them.
+OOMP matched **25 of 34 eligible references (73.5%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 72 other references. The PCB contains 73 footprints. Assembly placement coverage is unavailable. The match total includes 3 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -36,6 +36,7 @@ OOMP matched **24 of 34 eligible references (70.6%)**. Those matches cover 13 di
 | R2 | 1 | [`electronic_resistor_0603_43000_ohm`](https://oom.lt/electronic_resistor_0603_43000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R7, R8 | 2 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R11 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U1 | 1 | [`electronic_ic_interface_differential_i2c_buffer_tssop_10_nxp_pca9615dpz`](https://oom.lt/electronic_ic_interface_differential_i2c_buffer_tssop_10_nxp_pca9615dpz) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -49,7 +50,6 @@ OOMP matched **24 of 34 eligible references (70.6%)**. Those matches cover 13 di
 | J3 | RJ45 | RJ45-8 | No supported OOMP component family could be inferred. |
 | J7 | RJ45 | RJ45-8 | No supported OOMP component family could be inferred. |
 | L2 | 2.2uH | INDUCTOR_5X5MM | Component family was inferred, but package size was not. |
-| U1 | PCA9615 | TSSOP10 | No supported OOMP component family could be inferred. |
 | U3 | LMR33630 | VQFN-HR-12 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -66,7 +66,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=893dfb) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_bus_mid_point_spark_fun_qwiic_bus_midpoint_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [differential_i2c](../../navigation/board_pattern/interface/differential_i2c/README.md) / [example_0002](../board_pattern_interface_differential_i2c/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [differential_i2c](../../navigation/board_pattern/interface/differential_i2c/README.md) / [example_0002](../board_pattern_interface_differential_i2c/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Qwiic Bus Midpoint modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -83,7 +83,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Buffer · I²C · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=893dfb&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [buffer](../../navigation/functional_block/communication/i2c/buffer/README.md) / [pca9615](../../navigation/functional_block/communication/i2c/buffer/pca9615/README.md) / [example_0002](../functional_block_communication_i2c_buffer_pca9615/example/example_0002/README.md)<br>↳ Local bypass · C1 0.1uF · 3.3V to GND<br>↳ Local bypass · C2 0.1uF · 3.3V to GND<br>↳ Local bypass · C3 1.0uF · 3.3V to GND<br>↳ Local bypass · C4 1.0uF · 3.3V to GND | U1 PCA9615 (unmatched) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C4 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Buffer · I²C · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=893dfb&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [i2c](../../navigation/functional_block/communication/i2c/README.md) / [buffer](../../navigation/functional_block/communication/i2c/buffer/README.md) / [pca9615](../../navigation/functional_block/communication/i2c/buffer/pca9615/README.md) / [example_0002](../functional_block_communication_i2c_buffer_pca9615/example/example_0002/README.md)<br>↳ Local bypass · C1 0.1uF · 3.3V to GND<br>↳ Local bypass · C2 0.1uF · 3.3V to GND<br>↳ Local bypass · C3 1.0uF · 3.3V to GND<br>↳ Local bypass · C4 1.0uF · 3.3V to GND | [U1 PCA9615](https://oom.lt/electronic_ic_interface_differential_i2c_buffer_tssop_10_nxp_pca9615dpz) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) · [C4 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Switching converter · U3 · LMR33630

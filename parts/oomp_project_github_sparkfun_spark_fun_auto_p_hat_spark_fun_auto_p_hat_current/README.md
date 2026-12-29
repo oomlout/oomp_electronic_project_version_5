@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **80 of 105 eligible references (76.2%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 185 other references. The PCB contains 252 footprints. Assembly placement coverage is unavailable.
+OOMP matched **81 of 103 eligible references (78.6%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 187 other references. The PCB contains 252 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -40,6 +40,7 @@ OOMP matched **80 of 105 eligible references (76.2%)**. Those matches cover 17 d
 | R16, R45, R47, R53, R54, R55, R56 | 7 | [`electronic_resistor_0402_2200_ohm`](https://oom.lt/electronic_resistor_0402_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R25, R26 | 2 | [`electronic_resistor_0603_1_ohm`](https://oom.lt/electronic_resistor_0603_1_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R27 | 1 | [`electronic_resistor_0603_470_ohm`](https://oom.lt/electronic_resistor_0603_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U1 | 1 | [`electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118`](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -62,9 +63,6 @@ OOMP matched **80 of 105 eligible references (76.2%)**. Those matches cover 17 d
 | Q24 | 20V/0.2A/8MHz/1.2Ω/1Vth | SOT-416FL | Component family was inferred, but package size was not. |
 | Q27 | 20V/0.2A/8MHz/1.2Ω/1Vth | SOT-416FL | Component family was inferred, but package size was not. |
 | Q28 | 20V/0.2A/8MHz/1.2Ω/1Vth | SOT-416FL | Component family was inferred, but package size was not. |
-| TP7 | — | PAD.03X.04 | No supported OOMP component family could be inferred. |
-| TP8 | — | PAD.03X.04 | No supported OOMP component family could be inferred. |
-| U1 | PCA9685 | TSSOP-28_4MM | No supported OOMP component family could be inferred. |
 | U4 | ATTINY84-ARDUINO | SO14 | No supported OOMP component family could be inferred. |
 | U5 | DRV8835 | WSON-12 | No supported OOMP component family could be inferred. |
 | U6 | CY8C4245LQI-483 | QFN-40 | No supported OOMP component family could be inferred. |
@@ -85,7 +83,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d9aa4c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_auto_p_hat_spark_fun_auto_p_hat_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [robotics](../../navigation/board_pattern/shield/robotics/README.md) / [example_0005](../board_pattern_shield_robotics/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [robotics](../../navigation/board_pattern/controller/robotics/README.md) / [example_0009](../board_pattern_controller_robotics/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Auto p HAT modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -157,7 +155,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Pwm · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d9aa4c&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [pwm](../../navigation/functional_block/drive/pwm/README.md) / [pca9685](../../navigation/functional_block/drive/pwm/pca9685/README.md) / [example_0006](../functional_block_drive_pwm_pca9685/example/example_0006/README.md)<br>↳ Local bypass · C8 0.1uF · 5V to GND | U1 PCA9685 (unmatched) · [C8 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B9 · Pwm · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d9aa4c&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [pwm](../../navigation/functional_block/drive/pwm/README.md) / [pca9685](../../navigation/functional_block/drive/pwm/pca9685/README.md) / [example_0006](../functional_block_drive_pwm_pca9685/example/example_0006/README.md)<br>↳ Local bypass · C8 0.1uF · 5V to GND | [U1 PCA9685](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118) · [C8 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-9"></a>
 ### Linear regulator · U8 · 1.8V/100mA

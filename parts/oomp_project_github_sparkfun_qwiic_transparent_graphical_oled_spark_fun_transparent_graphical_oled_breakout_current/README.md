@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **26 of 31 eligible references (83.9%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 68 other references. The PCB contains 71 footprints. The last render placed 21 component models. Check model coverage for L1, U2, U1, J4, D1, TP1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **27 of 30 eligible references (90.0%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 69 other references. The PCB contains 71 footprints. The last render placed 21 component models. Check model coverage for L1, U2, U1, J4, D1, TP1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -53,6 +53,7 @@ OOMP matched **26 of 31 eligible references (83.9%)**. Those matches cover 14 di
 | R4 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R8, R9 | 2 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R10 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | [`electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1`](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -60,8 +61,6 @@ OOMP matched **26 of 31 eligible references (83.9%)**. Those matches cover 14 di
 | --- | --- | --- | --- |
 | D1 | 1A/23V/620mV | SOD-323 | Component family was inferred, but package size was not. |
 | L1 | 10uH | INDUCTOR_4.7UH | Component family was inferred, but package size was not. |
-| TP1 | 12V | PAD.03X.03 | No supported OOMP component family could be inferred. |
-| U1 | AP3012 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | UG-2856KLBAG01_4WSPI | FPC05024-42201 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -78,7 +77,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0cb288) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_transparent_graphical_oled_spark_fun_transparent_graphical_oled_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [spi_i2c](../../navigation/board_pattern/display_breakout/spi_i2c/README.md) / [example_0001](../board_pattern_display_breakout_spi_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [oled](../../navigation/board_pattern/display/oled/README.md) / [example_0001](../board_pattern_display_oled/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Transparent Graphical OLED Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -112,7 +111,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0cb288&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0009](../functional_block_power_supply_switching_converter_boost/example/example_0009/README.md) | U1 AP3012 (unmatched) · L1 10uH (unmatched) · D1 1A/23V/620mV (unmatched) · [C6 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C7 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C8 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R1 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R2 5.6k](https://oom.lt/electronic_resistor_0603_5600_ohm) |
+| [B3 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0cb288&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0009](../functional_block_power_supply_switching_converter_boost/example/example_0009/README.md) | [U1 AP3012](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1) · L1 10uH (unmatched) · D1 1A/23V/620mV (unmatched) · [C6 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C7 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C8 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R1 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R2 5.6k](https://oom.lt/electronic_resistor_0603_5600_ohm) |
 
 <a name="circuit-4"></a>
 ### I²C · JST · J1 · 4 pads · 1 mm

@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **94 of 114 eligible references (82.5%)**. Those matches cover 30 distinct catalogue entries. The matcher excluded 104 other references. The PCB contains 153 footprints. The last render placed 88 component models. Check model coverage for U3, J15, D5, J18, J8, J3, FB2, J9, J2, U4, U5, U13, J10, U1, U6, U10, U7, J7, Q2, D4, D2, U9, U8, D7, Q3, Y1.
+OOMP matched **96 of 114 eligible references (84.2%)**. Those matches cover 32 distinct catalogue entries. The matcher excluded 104 other references. The PCB contains 153 footprints. The last render placed 88 component models. Check model coverage for U3, J15, D5, J18, J8, J3, FB2, J9, J2, U4, U5, U13, J10, U1, U6, U10, U7, J7, Q2, D4, D2, U9, U8, D7, Q3, Y1.
 
 ### Matched parts
 
@@ -52,6 +52,7 @@ OOMP matched **94 of 114 eligible references (82.5%)**. Those matches cover 30 d
 | J2 | 1 | [`electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1`](https://oom.lt/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
 | J3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | J4, J14 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| Q2 | 1 | [`electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g`](https://oom.lt/electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | R1, R2, R3, R4, R9, R14, R15, R35, R36, R37, R38, R41, R42, R45, R46, R47, R48, R49, R50 | 19 | [`electronic_resistor_0603_33_ohm`](https://oom.lt/electronic_resistor_0603_33_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5 | 1 | [`electronic_resistor_0603_12000_ohm`](https://oom.lt/electronic_resistor_0603_12000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6, R11, R33 | 3 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -69,6 +70,7 @@ OOMP matched **94 of 114 eligible references (82.5%)**. Those matches cover 30 d
 | R44 | 1 | [`electronic_resistor_0402_10_ohm`](https://oom.lt/electronic_resistor_0402_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U2, U12 | 2 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U6 | 1 | [`electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c`](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| U7 | 1 | [`electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10`](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -82,13 +84,11 @@ OOMP matched **94 of 114 eligible references (82.5%)**. Those matches cover 30 d
 | J10 | FPC_12_0.5MM_BACKFLIP | FPC_12_DOUBLESIDED_BACKFLIP | No supported OOMP component family could be inferred. |
 | J15 | FPC_12_0.5MM_BACKFLIP | FPC_12_DOUBLESIDED_BACKFLIP | No supported OOMP component family could be inferred. |
 | J18 | FPC_12_0.5MM_BACKFLIP | FPC_12_DOUBLESIDED_BACKFLIP | No supported OOMP component family could be inferred. |
-| Q2 | MBT3904DW1T1 | SC70-6 | Component family was inferred, but package size was not. |
 | Q3 | SIL2308 | SOT26 | Component family was inferred, but package size was not. |
 | U1 | 74HC4052D | SO16 | No supported OOMP component family could be inferred. |
 | U3 | U-BLOX_ZED-F9P | ZED-F9P | No supported OOMP component family could be inferred. |
 | U4 | STLQ015-3.3V | SOT23-5 | No supported OOMP component family could be inferred. |
 | U5 | ESP-WROOM-3232D-DFMP | ESP-WROOM-32D-DFM_PASTE | No supported OOMP component family could be inferred. |
-| U7 | MAX17048 | DFN-8 | No supported OOMP component family could be inferred. |
 | U8 | USB251XB | QFN-36 | No supported OOMP component family could be inferred. |
 | U9 | U-BLOX_NEO-D9S-00B | NEO-M9N_M8T_M8U_D9S_F9P | No supported OOMP component family could be inferred. |
 | U10 | MCP73833MSOP | MSOP10 | No supported OOMP component family could be inferred. |
@@ -109,7 +109,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d0f9d9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_facet_spark_fun_rtk_facet_l_band_main_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [rtk](../../navigation/board_pattern/gnss/rtk/README.md) / [example_0003](../board_pattern_gnss_rtk/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [rtk](../../navigation/board_pattern/gnss/rtk/README.md) / [example_0003](../board_pattern_gnss_rtk/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun RTK Facet L Band Main modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -130,7 +130,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Auto reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d0f9d9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [auto_reset](../../navigation/functional_block/programming/auto_reset/README.md) / [example_0015](../functional_block_programming_auto_reset/example/example_0015/README.md) | Q2 MBT3904DW1T1 (unmatched) · [R23 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R29 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B1 · Auto reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d0f9d9&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [auto_reset](../../navigation/functional_block/programming/auto_reset/README.md) / [example_0015](../functional_block_programming_auto_reset/example/example_0015/README.md) | [Q2 MBT3904DW1T1](https://oom.lt/electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g) · [R23 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R29 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
 <a name="circuit-2"></a>
 ### Charger · U10 · MCP73833MSOP
@@ -313,7 +313,7 @@ A multiplexer selects one of several analog inputs and routes it to a shared out
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B78 · Fuel gauge · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d0f9d9&block=B78)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0029](../functional_block_battery_fuel_gauge/example/example_0029/README.md) | U7 MAX17048 (unmatched) |
+| [B78 · Fuel gauge · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d0f9d9&block=B78)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0029](../functional_block_battery_fuel_gauge/example/example_0029/README.md) | [U7 MAX17048](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) |
 
 <a name="circuit-18"></a>
 ### Gnss · U-BLOX_NEO-D9S-00B · U-BLOX_ZED-F9P

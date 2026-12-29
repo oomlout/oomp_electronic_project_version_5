@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 19 eligible references (68.4%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 22 other references. The PCB contains 28 footprints. The last render placed 7 component models. Check model coverage for JP7, LED1, JP6, JP8, JP9, U1, JP5, Q1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **13 of 17 eligible references (76.5%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 24 other references. The PCB contains 28 footprints. The last render placed 7 component models. Check model coverage for JP7, LED1, JP6, JP8, JP9, U1, JP5, Q1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -54,8 +54,6 @@ OOMP matched **13 of 19 eligible references (68.4%)**. Those matches cover 9 dis
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | JP6 | SMD | 1X04_SMD_RA_MALE | PCB pad count or mounting type conflicts with the inferred part. |
-| JP7 | JUMPER-SMT_2_NC_PASTE_SILK | SMT-JUMPER_2_NC_PASTE_SILK | No supported OOMP component family could be inferred. |
-| JP8 | JUMPER-SMT_3_1-NC_PASTE_SILK | SMT-JUMPER_3_1-NC_PASTE_SILK | No supported OOMP component family could be inferred. |
 | JP9 | M01SMD-4.5X1.5 | PAD-1.5X4.5 | No supported OOMP component family could be inferred. |
 | Q1 | 600mA/40V | SOT23-3 | Component family was inferred, but package size was not. |
 | U1 | AT42QT1010 - UDFN | UDFN_USON_8_PAD | No supported OOMP component family could be inferred. |
@@ -74,7 +72,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ff5647) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_at42_qt1010_capacitive_touch_breakout_at42_qt1010_capacitive_touch_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [touch](../../navigation/board_pattern/input/touch/README.md) / [example_0007](../board_pattern_input_touch/example/example_0007/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [touch](../../navigation/board_pattern/input/touch/README.md) / [example_0007](../board_pattern_input_touch/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="AT42 QT1010 Capacitive Touch Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

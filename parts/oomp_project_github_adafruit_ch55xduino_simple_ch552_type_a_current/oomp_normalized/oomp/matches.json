@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "ecee7bfe9ed809a035b6c1c6f28ddabe2b7d59b79fa0e6aa9c893a950b6eecf0",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "dadcc971c08192ee24c1a7470f807daaa99c9f02053cc303beef1d4442c97d2e",
   "pcb_sha256": "f79288c63072f1dce8751722d2928958957f6d07a6886564f83615504f281e94",
   "references": {
     "#GND1": {
@@ -429,21 +429,22 @@
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "CH552G",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     }
   }
 }

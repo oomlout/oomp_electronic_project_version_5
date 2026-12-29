@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **15 of 19 eligible references (78.9%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 89 other references. The PCB contains 96 footprints. The last render placed 11 component models. Check model coverage for U3, D2, X2, X1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **16 of 19 eligible references (84.2%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 89 other references. The PCB contains 96 footprints. The last render placed 11 component models. Check model coverage for U3, D2, X2, X1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,6 +49,7 @@ OOMP matched **15 of 19 eligible references (78.9%)**. Those matches cover 7 dis
 | DONE0 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP1, JP2 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2, R3, R8 | 4 | [`electronic_resistor_0402_5100_ohm`](https://oom.lt/electronic_resistor_0402_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U3 | 1 | [`electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot`](https://oom.lt/electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 | U$1, U$2, U$3, U$4 | 4 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -56,7 +57,6 @@ OOMP matched **15 of 19 eligible references (78.9%)**. Those matches cover 7 dis
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | D2 | PMEG2020 | SOD-123FL | Component family was inferred, but package size was not. |
-| U3 | MCP73831T-2ACI/OT | SOT23-5 | No supported OOMP component family could be inferred. |
 | X1 | QTPY_SOCKET_DUAL_SMT | QTPY_SMT | No supported OOMP component family could be inferred. |
 | X2 | JSTPH | JSTPH2_BATT | No supported OOMP component family could be inferred. |
 
@@ -78,7 +78,7 @@ The last fabrication report lists **149 DRC violations** (66 errors and 83 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_terminal_block_bff_pcb_adafruit_terminal_block_bff_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [terminal_breakout](../../navigation/board_pattern/battery/charger/terminal_breakout/README.md) / [example_0001](../board_pattern_battery_charger_terminal_breakout/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [battery](../../navigation/board_pattern/power/battery/README.md) / [charger](../../navigation/board_pattern/power/battery/charger/README.md) / [example_0011](../board_pattern_power_battery_charger/example/example_0011/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Terminal Block BFF modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -95,7 +95,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Charger · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0011](../functional_block_battery_charger_mcp73831/example/example_0011/README.md)<br>↳ Local bypass · C20 10uF · VBAT to GND | U3 MCP73831T-2ACI/OT (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C20 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · SJ2 SOLDERJUMPER_CLOSED (unmatched) |
+| [B1 · Charger · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5586cc&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [charger](../../navigation/functional_block/battery/charger/README.md) / [mcp73831](../../navigation/functional_block/battery/charger/mcp73831/README.md) / [example_0011](../functional_block_battery_charger_mcp73831/example/example_0011/README.md)<br>↳ Local bypass · C20 10uF · VBAT to GND | [U3 MCP73831T-2ACI/OT](https://oom.lt/electronic_ic_power_management_battery_charger_ic_sot_23_5_microchip_mcp73831t_2aci_ot) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C20 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · SJ2 SOLDERJUMPER_CLOSED (unmatched) |
 
 <a name="circuit-2"></a>
 ### Charge program · R8 · 5.1K

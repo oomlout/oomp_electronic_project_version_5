@@ -39,6 +39,14 @@ link_github: https://github.com/oomlout/oomp_electronic_project_version_5/tree/m
 link_main: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current
 link_redirect: https://github.com/oomlout/oomp_electronic_project_version_5/tree/main/parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current
 manufacturers: []
+mcp:
+  evidence:
+    logic_analyzer: https://docs.buspirate.com/docs/logic-analyzer/logicanalyzer/
+  note: Logic capture is a supported capability of this multi-function protocol tool.
+  types:
+  - protocol_tool
+  - logic_analyzer
+  - microcontroller
 md5: ac0d977bd3e2c3d2ed716a2bb6a0ff5a
 md5_10: ac0d977bd3
 md5_10_upper: AC0D977BD3
@@ -83,6 +91,57 @@ project_review_notes: []
 project_sparse_checkout: true
 project_version: current
 regenerate_pngs: false
+source:
+  files:
+  - working.kicad_pcb
+  - working.kicad_sch
+  - working.kicad_pro
+  - fp-lib-table
+  - sym-lib-table
+  - bpu-current_limiter.kicad_sch
+  - bpu-iobufffer.kicad_sch
+  - IO-expand-595-mux.kicad_sch
+  - leds.kicad_sch
+  - micro-rp2040.kicad_sch
+  folder: original
+  format: kicad
+  warnings:
+  - Legacy source acquisition recorded an error; see archived data/error.txt.
+  - 'fp-lib-table: unavailable local dependency library/1-1734592-4'
+  - 'fp-lib-table: unavailable local dependency library/Connector_Card.pretty'
+  - 'fp-lib-table: unavailable local dependency library/DP_logo_kicad.pretty'
+  - 'fp-lib-table: unavailable local dependency library/MountingHole.pretty'
+  - 'fp-lib-table: unavailable local dependency library/RP_Silicon_KiCad-main/KiCadLibraries/MCU_RaspberryPi_and_Boards.pretty'
+  - 'fp-lib-table: unavailable local dependency library/Symbol.pretty'
+  - 'fp-lib-table: unavailable local dependency library/TYPE-C-31-M-12'
+  - 'fp-lib-table: unavailable local dependency library/dp-LED/dp-LED.pretty'
+  - 'fp-lib-table: unavailable local dependency library/dp-lcd/dp-lcd.pretty'
+  - 'fp-lib-table: unavailable local dependency library/dp-memory/dp-memory.pretty'
+  - 'fp-lib-table: unavailable local dependency library/dp-microsd/dp-microsd.pretty'
+  - 'fp-lib-table: unavailable local dependency library/dp-switch/dp-switch.pretty'
+  - 'fp-lib-table: unavailable local dependency library/dp-usb/dp-usb.pretty'
+  - 'fp-lib-table: unavailable local dependency library/manuf.pretty'
+  - 'sym-lib-table: unavailable local dependency BusPirate-5-rev10-rescue.kicad_sym'
+  - 'sym-lib-table: unavailable local dependency library/1-1734592-4/1-1734592-4.lib'
+  - 'sym-lib-table: unavailable local dependency library/DP_logo_kicad.pretty/DP_logo_kicad.lib'
+  - 'sym-lib-table: unavailable local dependency library/FPGA_Lattice/FPGA_Lattice.lib'
+  - 'sym-lib-table: unavailable local dependency library/RP_Silicon_KiCad-main/KiCadLibraries/MCU_RaspberryPi_and_Boards.lib'
+  - 'sym-lib-table: unavailable local dependency library/TYPE-C-31-M-12/TYPE-C-31-M-12.lib'
+  - 'sym-lib-table: unavailable local dependency library/dp-LED/dp-LED.lib'
+  - 'sym-lib-table: unavailable local dependency library/dp-bjt/dp-bjt.lib'
+  - 'sym-lib-table: unavailable local dependency library/dp-dac/dp-dac.lib'
+  - 'sym-lib-table: unavailable local dependency library/dp-diode-special/dp-diode-special.lib'
+  - 'sym-lib-table: unavailable local dependency library/dp-lcd/dp-lcd.lib'
+  - 'sym-lib-table: unavailable local dependency library/dp-memory/dp-memory.lib'
+  - 'sym-lib-table: unavailable local dependency library/dp-microcontroller/dp-microcontroller.lib'
+  - 'sym-lib-table: unavailable local dependency library/dp-microsd/dp-microsd.lib'
+  - 'sym-lib-table: unavailable local dependency library/dp-power/dp-power.lib'
+  - 'sym-lib-table: unavailable local dependency library/dp-rarray/r_network04_split.lib'
+  - 'sym-lib-table: unavailable local dependency library/dp-sram/dp-sram.lib'
+  - 'sym-lib-table: unavailable local dependency library/dp-switch/dp-switch.lib'
+  - 'sym-lib-table: unavailable local dependency library/dp-usb/dp-usb.lib'
+  - 'sym-lib-table: unavailable local dependency library/dp-vreg/dp-vreg.lib'
+  - 'sym-lib-table: unavailable local dependency library/kicad5_device/kicad5_device.lib'
 taxonomy_1: oomp
 taxonomy_10: ''
 taxonomy_11: ''

@@ -1,5 +1,5 @@
 {
-  "count": 18,
+  "count": 12,
   "components": [
     {
       "reference": "D1",
@@ -56,8 +56,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.4461,
+            "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+            "score": 0.4512,
             "reasons": [
               "same component family"
             ]
@@ -121,8 +121,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.4461,
+            "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+            "score": 0.4512,
             "reasons": [
               "same component family"
             ]
@@ -302,8 +302,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_connector_sma_edge_mount",
-            "score": 0.3103,
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+            "score": 0.321,
             "reasons": [
               "same component family"
             ]
@@ -311,71 +311,6 @@
         ]
       },
       "generated_directory": "components/J8"
-    },
-    {
-      "reference": "Q1",
-      "fields": {
-        "reference": "Q1",
-        "value": "2.5A/30V/105mΩ",
-        "footprint": "SOT23-3",
-        "library_id": "working-eagle-import:MOSFET_PCH-DMG2307L",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "transistor",
-          "package_size": null,
-          "value": "2.5A/30V/105mΩ",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-            "score": 0.1462,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_30_volt_1_2_amp_infineon_technologies_irlml2803trpbf",
-            "score": 0.1257,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf",
-            "score": 0.1238,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_1000_volt_3_1_amp_vishay_intertech_irfbg30pbf",
-            "score": 0.123,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_220ab_mosfet_n_channel_enhancement_mode_400_volt_2_amp_vishay_intertech_irf710pbf",
-            "score": 0.1209,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/Q1"
     },
     {
       "reference": "S1",
@@ -436,151 +371,6 @@
       "generated_directory": "components/S2"
     },
     {
-      "reference": "TP1",
-      "fields": {
-        "reference": "TP1",
-        "value": "TP-SWDIO",
-        "footprint": "PAD.03X.05",
-        "library_id": "working-eagle-import:TEST-POINT3X5",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TP-SWDIO",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TP1"
-    },
-    {
-      "reference": "TP2",
-      "fields": {
-        "reference": "TP2",
-        "value": "TP-SWCLK",
-        "footprint": "PAD.03X.05",
-        "library_id": "working-eagle-import:TEST-POINT3X5",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TP-SWCLK",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TP2"
-    },
-    {
-      "reference": "TP3",
-      "fields": {
-        "reference": "TP3",
-        "value": "TP-!RESET!",
-        "footprint": "PAD.03X.05",
-        "library_id": "working-eagle-import:TEST-POINT3X5",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TP-!RESET!",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TP3"
-    },
-    {
-      "reference": "TP4",
-      "fields": {
-        "reference": "TP4",
-        "value": "TP-3.3V",
-        "footprint": "PAD.03X.05",
-        "library_id": "working-eagle-import:TEST-POINT3X5",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TP-3.3V",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TP4"
-    },
-    {
-      "reference": "TP5",
-      "fields": {
-        "reference": "TP5",
-        "value": "TP-GND",
-        "footprint": "PAD.03X.05",
-        "library_id": "working-eagle-import:TEST-POINT3X5",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TP-GND",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/TP5"
-    },
-    {
       "reference": "U1",
       "fields": {
         "reference": "U1",
@@ -624,17 +414,25 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_tqfp_48_microchip_atsamd21g18a_au",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "ATSAMD21G-A",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "Verify memory size and revision"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_tqfp_48_microchip_atsamd21g18a_au",
+            "score": 0.9,
+            "reasons": [
+              "Verify memory size and revision"
+            ]
+          }
+        ]
       },
       "generated_directory": "components/U2"
     },
@@ -653,17 +451,40 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_memory_serial_flash_32_megabit_soic_8_wide_winbond_w25q32fvssig",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "W25Q32FV",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "different contact centres"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_memory_serial_flash_32_megabit_soic_8_wide_winbond_w25q32fvssig",
+            "score": 0.9,
+            "reasons": [
+              "different contact centres"
+            ]
+          }
+        ],
+        "variant_review": {
+          "decision": "review",
+          "geometry": "9f19f84a6721",
+          "wiring": "ba76667308dd",
+          "footprint": "different contact centres",
+          "deviations": {
+            "x_mm": 0.0,
+            "y_mm": 0.3363,
+            "w_percent": 6.21538462,
+            "h_percent": 4.72615385
+          },
+          "contacts": "consistent",
+          "order_confirmed": false,
+          "reason": "different contact centres"
+        }
       },
       "generated_directory": "components/U4"
     }

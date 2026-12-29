@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **34 of 50 eligible references (68.0%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 176 other references. The PCB contains 151 footprints. Assembly placement coverage is unavailable.
+OOMP matched **37 of 49 eligible references (75.5%)**. Those matches cover 20 distinct catalogue entries. The matcher excluded 177 other references. The PCB contains 151 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -40,6 +40,9 @@ OOMP matched **34 of 50 eligible references (68.0%)**. Those matches cover 17 di
 | R8 | 1 | [`electronic_resistor_0402_1000_ohm`](https://oom.lt/electronic_resistor_0402_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R9 | 1 | [`electronic_resistor_0402_4700_ohm`](https://oom.lt/electronic_resistor_0402_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R10 | 1 | [`electronic_resistor_0402_2000_ohm`](https://oom.lt/electronic_resistor_0402_2000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U3 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
+| U5 | 1 | [`electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10`](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| U7 | 1 | [`electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280`](https://oom.lt/electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 
 ### Unmatched parts
 
@@ -49,18 +52,14 @@ OOMP matched **34 of 50 eligible references (68.0%)**. Those matches cover 17 di
 | FB1 | 120Ω | 0402 | The component value could not be normalized into an OOMP ID. |
 | J1 | USB-C | USB-C-16P-4LAYER-ISOLATED | Component family was inferred, but package size was not. |
 | J2 | THING_PLUS_LOGICAL | THING_PLUS | No supported OOMP component family could be inferred. |
-| J3 | CONN_03X2_NO4 | PAD_05_03X2_TP_NO4 | Component family was inferred, but package size was not. |
 | J4 | MICRO-SDFRICTION | MICROSD_TINY | No supported OOMP component family could be inferred. |
 | J5 | JST_2MM_MALE | JST-2-SMD | No supported OOMP component family could be inferred. |
 | Q1 | 20V/4.2A/52mΩ/1.4W | SOT23-3 | Component family was inferred, but package size was not. |
 | S1 | Reset | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | U1 | ESD Diode | SOT-23-6 | No supported OOMP component family could be inferred. |
 | U2 | U-BLOX_NINA_B306 | NINA_B306 | No supported OOMP component family could be inferred. |
-| U3 | XC6222B331MR-G | SOT23-5 | No supported OOMP component family could be inferred. |
 | U4 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U5 | MAX17048 | DFN-8 | No supported OOMP component family could be inferred. |
 | U6 | ISM330DHCX | LGA-14L | No supported OOMP component family could be inferred. |
-| U7 | BME280 | LGA-8-2.5X2.5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -76,7 +75,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39c3ab) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_nina_b306_spark_fun_thing_plus_nina_b306_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [nina_b306](../../navigation/board_pattern/mcu_breakout/nina_b306/README.md) / [example_0001](../board_pattern_mcu_breakout_nina_b306/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [example_0009](../board_pattern_mcu/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Thing Plus NINA B306 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -153,7 +152,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Linear regulator · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39c3ab&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [xc6222](../../navigation/functional_block/power_supply/linear_regulator/xc6222/README.md) / [example_0005](../functional_block_power_supply_linear_regulator_xc6222/example/example_0005/README.md)<br>↳ Input bypass · C6 1.0uF · VIN to GND<br>↳ Output bypass · C8 2.2uF · 3.3V to GND | U3 XC6222B331MR-G (unmatched) · [C6 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C8 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) |
+| [B9 · Linear regulator · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39c3ab&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [xc6222](../../navigation/functional_block/power_supply/linear_regulator/xc6222/README.md) / [example_0005](../functional_block_power_supply_linear_regulator_xc6222/example/example_0005/README.md)<br>↳ Input bypass · C6 1.0uF · VIN to GND<br>↳ Output bypass · C8 2.2uF · 3.3V to GND | [U3 XC6222B331MR-G](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g) · [C6 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C8 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) |
 
 <a name="circuit-9"></a>
 ### Environmental sensor · U7 · BME280
@@ -162,7 +161,7 @@ The sensor measures environmental conditions and makes the readings available to
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Environmental sensor · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39c3ab&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bme280](../../navigation/functional_block/sensor/environmental/bme280/README.md) / [example_0011](../functional_block_sensor_environmental_bme280/example/example_0011/README.md)<br>↳ Local bypass · C13 0.1uF · 3.3V to GND<br>↳ Local bypass · C16 0.1uF · 3.3V to GND | U7 BME280 (unmatched) · [C13 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C16 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B10 · Environmental sensor · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39c3ab&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [environmental](../../navigation/functional_block/sensor/environmental/README.md) / [bme280](../../navigation/functional_block/sensor/environmental/bme280/README.md) / [example_0011](../functional_block_sensor_environmental_bme280/example/example_0011/README.md)<br>↳ Local bypass · C13 0.1uF · 3.3V to GND<br>↳ Local bypass · C16 0.1uF · 3.3V to GND | [U7 BME280](https://oom.lt/electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280) · [C13 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · [C16 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
 
 <a name="circuit-10"></a>
 ### Motion sensor · U6 · ISM330DHCX
@@ -219,7 +218,7 @@ The sensor measures environmental conditions and makes the readings available to
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B25 · Fuel gauge · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39c3ab&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0016](../functional_block_battery_fuel_gauge/example/example_0016/README.md) | U5 MAX17048 (unmatched) |
+| [B25 · Fuel gauge · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=39c3ab&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0016](../functional_block_battery_fuel_gauge/example/example_0016/README.md) | [U5 MAX17048](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) |
 
 <a name="circuit-17"></a>
 ### Strap · JUMPER-COMBO_2_NC_TRACE · JUMPER-SMT_2_NC_TRACE_SILK

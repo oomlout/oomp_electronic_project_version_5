@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **35 of 46 eligible references (76.1%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 50 other references. The PCB contains 56 footprints. The last render placed 29 component models. Check model coverage for JP3, U4, J8, JP1, Y1, U3, J1, S1, F1, U2, D1, J3, J2. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **35 of 45 eligible references (77.8%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 51 other references. The PCB contains 56 footprints. The last render placed 29 component models. Check model coverage for JP3, U4, J8, JP1, Y1, U3, J1, S1, F1, U2, D1, J3, J2. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -70,12 +70,11 @@ OOMP matched **35 of 46 eligible references (76.1%)**. Those matches cover 21 di
 | J1 | LiPo | JST-2-SMD | Component family was inferred, but package size was not. |
 | J2 | USB_MICROB_PLUGCONN-11752 | USB-B-MICRO-SMD_V03 | Component family was inferred, but package size was not. |
 | J3 | USD_CONNECTOR | MICRO-SD-SOCKET-PP | No supported OOMP component family could be inferred. |
-| JP1 | LED | SMT-JUMPER_2_NC_PASTE_NO-SILK | Component family was inferred, but package size was not. |
 | JP3 | CORTEX_DEBUGPTH | 2X5-PTH-1.27MM | No supported OOMP component family could be inferred. |
 | S1 | SWITCH-SPST-SMD-A | SWITCH-SPST-SMD-A | No supported OOMP component family could be inferred. |
 | U2 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U3 | MPU-9250 | QFN24-3X3 | No supported OOMP component family could be inferred. |
-| U4 | ATSAMD21G-A | TQFP-48 | No supported OOMP component family could be inferred. |
+| U4 | ATSAMD21G-A | TQFP-48 | Verify memory size and revision |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -91,7 +90,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e43454) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_9_dof_razor_imu_sparkfun_9dof_razor_imu_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [inertial](../../navigation/board_pattern/data_logger/inertial/README.md) / [example_0001](../board_pattern_data_logger_inertial/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [inertial](../../navigation/board_pattern/data_logger/inertial/README.md) / [example_0001](../board_pattern_data_logger_inertial/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="sparkfun 9dof razor imu modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -148,7 +147,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Microcontroller · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e43454&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21ga](../../navigation/functional_block/controller/microcontroller/atsamd21ga/README.md) / [example_0010](../functional_block_controller_microcontroller_atsamd21ga/example/example_0010/README.md)<br>↳ Local bypass · C11 0.1uF · 3.3V to GND<br>↳ Local bypass · C7 0.1uF · 3.3V to GND (inferred, 2.75 mm) | U4 ATSAMD21G-A (unmatched) · [C11 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B7 · Microcontroller · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e43454&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21ga](../../navigation/functional_block/controller/microcontroller/atsamd21ga/README.md) / [example_0010](../functional_block_controller_microcontroller_atsamd21ga/example/example_0010/README.md)<br>↳ Local bypass · C11 0.1uF · 3.3V to GND<br>↳ Local bypass · C7 0.1uF · 3.3V to GND (inferred, 2.75 mm) | [U4 ATSAMD21G-A](https://oom.lt/electronic_ic_microcontroller_arm_cortex_m0_plus_tqfp_48_microchip_atsamd21g18a_au) (candidate) · [C11 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 | [B26 · Local bypass for U4 (inferred) · C7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e43454&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1051](../functional_block_power_supply_bypass/example/example_1051/README.md) | [C7 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-7"></a>

@@ -88,7 +88,7 @@ The last fabrication report lists **209 DRC violations** (27 errors and 182 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b00aaf) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_usb_dc_solar_lithium_ion_polymer_charger_mcp73871_solar_charger_v4_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger](../../navigation/board_pattern/battery/charger/README.md) / [example_0017](../board_pattern_battery_charger/example/example_0017/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [battery](../../navigation/board_pattern/power/battery/README.md) / [charger](../../navigation/board_pattern/power/battery/charger/README.md) / [example_0023](../board_pattern_power_battery_charger/example/example_0023/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="MCP73871 Solar Charger v4 modules">](oomp_normalized/presentation/module_square.svg)
 

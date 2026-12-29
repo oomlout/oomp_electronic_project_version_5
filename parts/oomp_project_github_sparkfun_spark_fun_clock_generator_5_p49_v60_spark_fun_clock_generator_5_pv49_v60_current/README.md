@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **22 of 27 eligible references (81.5%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 67 other references. The PCB contains 78 footprints. The last render placed 22 component models. Check model coverage for U1, Y1, FB1.
+OOMP matched **24 of 27 eligible references (88.9%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 67 other references. The PCB contains 78 footprints. The last render placed 22 component models. Check model coverage for U1, Y1, FB1.
 
 ### Matched parts
 
@@ -47,6 +47,7 @@ OOMP matched **22 of 27 eligible references (81.5%)**. Those matches cover 11 di
 | J1, J2 | 2 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Right-angle Qwiic footprint matches four JST SH contacts and both mounting tabs. | placed |
 | J3, J5 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_5_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| J7, J8 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | R1, R2, R5 | 3 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0402_1000_ohm`](https://oom.lt/electronic_resistor_0402_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4 | 1 | [`electronic_resistor_0603_2_2_ohm`](https://oom.lt/electronic_resistor_0603_2_2_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -56,8 +57,6 @@ OOMP matched **22 of 27 eligible references (81.5%)**. Those matches cover 11 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | FB1 | FERRITE_BEAD-120_OHM-0402 | 0402 | The component value could not be normalized into an OOMP ID. |
-| J7 | CONN_01PTH_NO_SILK_SMALL | 1X01_SMALL | Component family was inferred, but package size was not. |
-| J8 | CONN_01PTH_NO_SILK_SMALL | 1X01_SMALL | Component family was inferred, but package size was not. |
 | U1 | IDT_5P49V60_CLOCK_GENERATOR | VFQFPN-24 | No supported OOMP component family could be inferred. |
 | Y1 | 16MHz | CRYSTAL-SMD-2X2.5MM | Component family was inferred, but package size was not. |
 
@@ -75,7 +74,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d777c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_clock_generator_5_p49_v60_spark_fun_clock_generator_5_pv49_v60_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock_generator](../../navigation/board_pattern/clock_generator/README.md) / [i2c](../../navigation/board_pattern/clock_generator/i2c/README.md) / [example_0001](../board_pattern_clock_generator_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [generator](../../navigation/board_pattern/clock/generator/README.md) / [example_0001](../board_pattern_clock_generator/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Clock Generator 5 PV49 V60 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -163,8 +162,8 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Data only header · J7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d777c&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1962](../functional_block_connector_header/example/example_1962/README.md)<br>J7 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) | J7 CONN_01PTH_NO_SILK_SMALL (unmatched) |
-| [B10 · Data only header · J8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d777c&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1963](../functional_block_connector_header/example/example_1963/README.md)<br>J8 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) | J8 CONN_01PTH_NO_SILK_SMALL (unmatched) |
+| [B9 · Data only header · J7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d777c&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1962](../functional_block_connector_header/example/example_1962/README.md)<br>J7 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) | [J7 CONN_01PTH_NO_SILK_SMALL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
+| [B10 · Data only header · J8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5d777c&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [example_1963](../functional_block_connector_header/example/example_1963/README.md)<br>J8 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [data](../../navigation/functional_block/connector/data/README.md) / [header](../../navigation/functional_block/connector/data/header/README.md) | [J8 CONN_01PTH_NO_SILK_SMALL](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) |
 
 <a name="circuit-10"></a>
 ### Data only header · J3 · 8 pads · 2.54 mm

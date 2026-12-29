@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "50f1e9e0ddf65833aec48faf6f74b1310cd796a90fa5b6e28b76b2cdc6644b06",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "0851db9d8f2c7fcbc2a27bc212c8f440d695058beedb63523e3eb45007064f70",
   "pcb_sha256": "699b28d125f369e094559c6ea227a9d23cbf98fe979c9df982882f04520010b6",
   "references": {
     "#U$1": {
@@ -1218,10 +1218,10 @@
       "candidates": []
     },
     "R4": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_60000_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_60000_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1230,50 +1230,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_56000_ohm",
-          "score": 0.7105,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_53600_ohm",
-          "score": 0.696,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_68000_ohm",
-          "score": 0.6945,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_75000_ohm",
-          "score": 0.6636,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_47000_ohm",
-          "score": 0.6572,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R5": {
       "status": "matched",
@@ -1393,8 +1352,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_resistor_1206_0_12_ohm",
-          "score": 0.5638,
+          "oomp_id": "electronic_resistor_1206_0_2_ohm",
+          "score": 0.7199,
           "reasons": [
             "same component family",
             "same package size",
@@ -1402,8 +1361,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_resistor_1206_0_1_ohm",
-          "score": 0.5092,
+          "oomp_id": "electronic_resistor_1206_1_74_ohm",
+          "score": 0.617,
           "reasons": [
             "same component family",
             "same package size",
@@ -1411,8 +1370,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_resistor_0805_0_22_ohm",
-          "score": 0.4935,
+          "oomp_id": "electronic_resistor_0805_0_3_ohm",
+          "score": 0.5885,
           "reasons": [
             "same component family",
             "nearby normalized value"
@@ -1453,8 +1412,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_resistor_1206_0_12_ohm",
-          "score": 0.5638,
+          "oomp_id": "electronic_resistor_1206_0_2_ohm",
+          "score": 0.7199,
           "reasons": [
             "same component family",
             "same package size",
@@ -1462,8 +1421,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_resistor_1206_0_1_ohm",
-          "score": 0.5092,
+          "oomp_id": "electronic_resistor_1206_1_74_ohm",
+          "score": 0.617,
           "reasons": [
             "same component family",
             "same package size",
@@ -1471,8 +1430,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_resistor_0805_0_22_ohm",
-          "score": 0.4935,
+          "oomp_id": "electronic_resistor_0805_0_3_ohm",
+          "score": 0.5885,
           "reasons": [
             "same component family",
             "nearby normalized value"

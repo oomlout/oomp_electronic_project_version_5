@@ -1,5 +1,5 @@
 {
-  "count": 13,
+  "count": 8,
   "components": [
     {
       "reference": "BAT1",
@@ -143,14 +143,14 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-            "score": 0.4357,
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.439,
             "reasons": [
               "same component family"
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
+            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
             "score": 0.4357,
             "reasons": [
               "same component family"
@@ -216,6 +216,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7",
+            "score": 0.1295,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_1000_volt_3_1_amp_vishay_intertech_irfbg30pbf",
             "score": 0.1147,
             "reasons": [
@@ -239,13 +246,6 @@
           {
             "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_12_volt_4_3_amp_infineon_technologies_irlml6401trpbf",
             "score": 0.113,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf",
-            "score": 0.1116,
             "reasons": [
               "same component family"
             ]
@@ -313,122 +313,6 @@
       "generated_directory": "components/S2"
     },
     {
-      "reference": "SEWTAPLS+0",
-      "fields": {
-        "reference": "SEWTAPLS+0",
-        "value": "PLUS",
-        "footprint": "PETAL-SMALL-2SIDE",
-        "library_id": "working-eagle-import:SEWTAP6",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "PLUS",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SEWTAPLS_0"
-    },
-    {
-      "reference": "SEWTAPLS-0",
-      "fields": {
-        "reference": "SEWTAPLS-0",
-        "value": "MINUS",
-        "footprint": "PETAL-SMALL-2SIDE",
-        "library_id": "working-eagle-import:SEWTAP6",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "MINUS",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SEWTAPLS-0"
-    },
-    {
-      "reference": "SEWTAPLSOUT0",
-      "fields": {
-        "reference": "SEWTAPLSOUT0",
-        "value": "OUT",
-        "footprint": "PETAL-SMALL-2SIDE",
-        "library_id": "working-eagle-import:SEWTAP6",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "OUT",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SEWTAPLSOUT0"
-    },
-    {
-      "reference": "SJ1",
-      "fields": {
-        "reference": "SJ1",
-        "value": "JUMPER-PAD-2-NO",
-        "footprint": "PAD-JUMPER-2-NO_NO_SILK",
-        "library_id": "working-eagle-import:JUMPER-PAD-2-NO",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "JUMPER-PAD-2-NO",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SJ1"
-    },
-    {
       "reference": "U1",
       "fields": {
         "reference": "U1",
@@ -456,35 +340,6 @@
         "candidates": []
       },
       "generated_directory": "components/U1"
-    },
-    {
-      "reference": "U3",
-      "fields": {
-        "reference": "U3",
-        "value": "ALS-PT19",
-        "footprint": "ALS-PT19",
-        "library_id": "working-eagle-import:LIGHTSENSORALS",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "ALS-PT19",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U3"
     }
   ]
 }

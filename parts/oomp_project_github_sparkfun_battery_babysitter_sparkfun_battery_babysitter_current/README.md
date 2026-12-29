@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **30 of 45 eligible references (66.7%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 45 other references. The PCB contains 58 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **32 of 45 eligible references (71.1%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 45 other references. The PCB contains 58 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -34,9 +34,11 @@ OOMP matched **30 of 45 eligible references (66.7%)**. Those matches cover 16 di
 | JP12, JP13 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2, R15, R16, R17 | 4 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5 | 1 | [`electronic_resistor_0603_590_ohm`](https://oom.lt/electronic_resistor_0603_590_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R7 | 1 | [`electronic_resistor_0603_1100_ohm`](https://oom.lt/electronic_resistor_0603_1100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R8, R12 | 2 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R9 | 1 | [`electronic_resistor_0603_180_ohm`](https://oom.lt/electronic_resistor_0603_180_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R10 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R11 | 1 | [`electronic_resistor_1206_0_01_ohm`](https://oom.lt/electronic_resistor_1206_0_01_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R13, R14 | 2 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
@@ -53,8 +55,6 @@ OOMP matched **30 of 45 eligible references (66.7%)**. Those matches cover 16 di
 | R3 | TMR | 1_6W-RES | Component family was inferred, but package size was not. |
 | R4 | ISET | 1_6W-RES | Component family was inferred, but package size was not. |
 | R6 | ILIM | 1_6W-RES | Component family was inferred, but package size was not. |
-| R7 | 1.1k | 0603-RES | The exact normalized component is not present in the OOMP parts directory. |
-| R11 | 0.01 | 1206 | The exact normalized component is not present in the OOMP parts directory. |
 | S1 | RIGHT_ANGLE_SLIDE_SWITCH_SMD | SWITCH-SPST-SMD-A | No supported OOMP component family could be inferred. |
 | S2 | SW_DIP-2_SMD | DIPSWITCH-02-50MIL | No supported OOMP component family could be inferred. |
 | U1 | BQ24075 | PVQFN-N16 | No supported OOMP component family could be inferred. |
@@ -74,7 +74,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72d352) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_battery_babysitter_sparkfun_battery_babysitter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [charger_gauge](../../navigation/board_pattern/battery/charger_gauge/README.md) / [example_0001](../board_pattern_battery_charger_gauge/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [battery](../../navigation/board_pattern/power/battery/README.md) / [charger](../../navigation/board_pattern/power/battery/charger/README.md) / [example_0015](../board_pattern_power_battery_charger/example/example_0015/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="sparkfun battery babysitter modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -97,7 +97,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Fuel gauge · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72d352&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [bq27441](../../navigation/functional_block/battery/fuel_gauge/bq27441/README.md) / [example_0001](../functional_block_battery_fuel_gauge_bq27441/example/example_0001/README.md)<br>↳ Local bypass · C4 0.47uF · 1.8V to GND | U2 BQ27441-G1 (unmatched) · R11 0.01 (unmatched) · [C4 0.47uF](https://oom.lt/electronic_capacitor_0603_470_nano_farad) · [C5 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B2 · Fuel gauge · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72d352&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [bq27441](../../navigation/functional_block/battery/fuel_gauge/bq27441/README.md) / [example_0001](../functional_block_battery_fuel_gauge_bq27441/example/example_0001/README.md)<br>↳ Local bypass · C4 0.47uF · 1.8V to GND | U2 BQ27441-G1 (unmatched) · [R11 0.01](https://oom.lt/electronic_resistor_1206_0_01_ohm) · [C4 0.47uF](https://oom.lt/electronic_capacitor_0603_470_nano_farad) · [C5 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-3"></a>
 ### Pullups · I²C · R13 · 4.7K
@@ -146,7 +146,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Input limit · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72d352&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [input_limit](../../navigation/functional_block/battery/input_limit/README.md) / [example_0002](../functional_block_battery_input_limit/example/example_0002/README.md) | R6 ILIM (unmatched) · R7 1.1k (unmatched) · SJ4 JUMPER-PAD-2-NC_BY_TRACE (unmatched) |
+| [B9 · Input limit · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=72d352&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [input_limit](../../navigation/functional_block/battery/input_limit/README.md) / [example_0002](../functional_block_battery_input_limit/example/example_0002/README.md) | R6 ILIM (unmatched) · [R7 1.1k](https://oom.lt/electronic_resistor_0603_1100_ohm) · SJ4 JUMPER-PAD-2-NC_BY_TRACE (unmatched) |
 
 <a name="circuit-10"></a>
 ### Charge status · D1 · BLUE

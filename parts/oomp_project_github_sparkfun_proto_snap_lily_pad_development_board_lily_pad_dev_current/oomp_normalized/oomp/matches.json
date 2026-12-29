@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "6e5eedef1b3efa6a09d3483086e1c985894b0ca39419010bdc1fb01e4d6bb8ea",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "e174ce363fc4283b59c7b3ceac3ae47ae7725d3d6cbf78daa23182ec61ba2aa2",
   "pcb_sha256": "c0a4af3f3ba8e4604664938fea043f3065e10e6f3ed6221bd1bb40a447a24f5b",
   "references": {
     "#FRAME1": {
@@ -509,7 +509,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -526,7 +526,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -543,7 +543,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -560,7 +560,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -582,7 +582,7 @@
       "candidates": []
     },
     "BUTTON-0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -594,12 +594,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
     "BUTTONS0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -611,7 +611,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -883,15 +883,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.4337,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4428,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.425,
+          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+          "score": 0.4337,
           "reasons": [
             "same component family"
           ]
@@ -1081,7 +1081,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -1098,7 +1098,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -1115,7 +1115,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -1132,7 +1132,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -1149,12 +1149,12 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
     "LED-0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1166,48 +1166,12 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Plated sewing or wire contact formed in the board."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_led_0603",
-          "score": 0.1458,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1206",
-          "score": 0.1458,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0603_red",
-          "score": 0.1291,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1206_red",
-          "score": 0.1291,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0201_white_clear",
-          "score": 0.1279,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "LED-1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1219,48 +1183,12 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Plated sewing or wire contact formed in the board."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_led_0603",
-          "score": 0.1458,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1206",
-          "score": 0.1458,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0603_red",
-          "score": 0.1291,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1206_red",
-          "score": 0.1291,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0201_white_clear",
-          "score": 0.1279,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "LED-2": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1272,48 +1200,12 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Plated sewing or wire contact formed in the board."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_led_0603",
-          "score": 0.1458,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1206",
-          "score": 0.1458,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0603_red",
-          "score": 0.1291,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1206_red",
-          "score": 0.1291,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0201_white_clear",
-          "score": 0.1279,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "LED-3": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1325,48 +1217,12 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Plated sewing or wire contact formed in the board."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_led_0603",
-          "score": 0.1458,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1206",
-          "score": 0.1458,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0603_red",
-          "score": 0.1291,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1206_red",
-          "score": 0.1291,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0201_white_clear",
-          "score": 0.1279,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "LED-4": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1378,45 +1234,9 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Plated sewing or wire contact formed in the board."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_led_0603",
-          "score": 0.1458,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1206",
-          "score": 0.1458,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0603_red",
-          "score": 0.1291,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1206_red",
-          "score": 0.1291,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0201_white_clear",
-          "score": 0.1279,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "LIGHT1": {
       "status": "not_applicable",
@@ -1470,7 +1290,7 @@
       "candidates": []
     },
     "LIGHT+0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1482,12 +1302,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
     "LIGHT-0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1499,12 +1319,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
     "LIGHTS0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1516,7 +1336,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -1980,38 +1800,70 @@
       "candidates": []
     },
     "S1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "On/Off",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "AYZ0202 contact map consistent, nominal geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "704d69d6f7fe",
+        "wiring": "20f6f75b60bc",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "AYZ0202 contact map consistent, nominal geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "S2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "AYZ0202",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "AYZ0202 contact map consistent, nominal geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "704d69d6f7fe",
+        "wiring": "3db0d5a54495",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "AYZ0202 contact map consistent, nominal geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "S3": {
       "status": "unmatched",
@@ -2048,7 +1900,7 @@
       "candidates": []
     },
     "SLIDEOFF0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2060,12 +1912,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
     "SLIDEON0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2077,7 +1929,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -2133,7 +1985,7 @@
       "candidates": []
     },
     "TEMP+0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2145,12 +1997,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
     "TEMP-0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2162,12 +2014,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
     "TEMPS0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2179,7 +2031,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -2196,7 +2048,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Single exposed probe pad."
       ],
       "candidates": []
     },
@@ -2269,21 +2121,22 @@
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_sensor_analog_temperature_sot_23_microchip_technology_mcp9700t_e_tt",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_sensor_analog_temperature_sot_23_microchip_technology_mcp9700t_e_tt",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MCP9700",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U3": {
       "status": "unmatched",
@@ -2332,12 +2185,12 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
     "U$2": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2349,12 +2202,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Panel breakaway perforations and copper traces."
       ],
       "candidates": []
     },
     "U$3": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2366,7 +2219,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Panel breakaway perforations and copper traces."
       ],
       "candidates": []
     },
@@ -2383,12 +2236,12 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
     "U$5": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2400,12 +2253,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Panel breakaway perforations and copper traces."
       ],
       "candidates": []
     },
     "U$6": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2417,12 +2270,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Panel breakaway perforations and copper traces."
       ],
       "candidates": []
     },
     "U$7": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2434,12 +2287,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Panel breakaway perforations and copper traces."
       ],
       "candidates": []
     },
     "U$8": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2451,7 +2304,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Panel breakaway perforations and copper traces."
       ],
       "candidates": []
     },
@@ -2643,7 +2496,7 @@
       "candidates": []
     },
     "U$20": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2655,7 +2508,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Panel breakaway perforations and copper traces."
       ],
       "candidates": []
     },
@@ -2689,7 +2542,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -2706,12 +2559,12 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
     "U$24": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2723,7 +2576,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -2740,7 +2593,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -2847,7 +2700,7 @@
       "candidates": []
     },
     "U$32": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2859,12 +2712,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Panel breakaway perforations and copper traces."
       ],
       "candidates": []
     },
     "U$32-0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2876,12 +2729,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
     "U$33": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2893,12 +2746,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Panel breakaway perforations and copper traces."
       ],
       "candidates": []
     },
     "U$33+0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -2910,7 +2763,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -2978,7 +2831,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -3012,7 +2865,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -3046,7 +2899,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -3080,7 +2933,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -3114,7 +2967,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -3136,7 +2989,7 @@
       "candidates": []
     },
     "U$47": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -3148,7 +3001,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Panel breakaway perforations and copper traces."
       ],
       "candidates": []
     },
@@ -3204,7 +3057,7 @@
       "candidates": []
     },
     "U$51": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -3216,7 +3069,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Panel breakaway perforations and copper traces."
       ],
       "candidates": []
     },
@@ -4683,7 +4536,7 @@
       "candidates": []
     },
     "VIBE+0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -4695,12 +4548,12 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
     "VIBE-0": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -4712,7 +4565,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },

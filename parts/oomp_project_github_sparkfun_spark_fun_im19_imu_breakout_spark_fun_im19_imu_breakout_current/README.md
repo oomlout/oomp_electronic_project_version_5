@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **37 of 43 eligible references (86.0%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 113 other references. The PCB contains 122 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **37 of 40 eligible references (92.5%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 116 other references. The PCB contains 122 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -48,9 +48,6 @@ OOMP matched **37 of 43 eligible references (86.0%)**. Those matches cover 18 di
 | --- | --- | --- | --- |
 | J1 | JST_Locking_4 | SparkFun-Connector:JST_1x04_P1.25mm_Locking_Horizontal_SMD | Component family was inferred, but package size was not. |
 | JP1 | MEAS | SparkFun-Jumper:Jumper_2_PTH_SMD_Combo-NC | No supported OOMP component family could be inferred. |
-| TP1 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP2 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP3 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
 | U2 | IM19 | SparkFun-Sensor:IM19 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -67,7 +64,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d213b9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_im19_imu_breakout_spark_fun_im19_imu_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [inertial](../../navigation/board_pattern/sensor_breakout/inertial/README.md) / [example_0001](../board_pattern_sensor_breakout_inertial/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [motion](../../navigation/board_pattern/sensor/motion/README.md) / [imu](../../navigation/board_pattern/sensor/motion/imu/README.md) / [nine_axis](../../navigation/board_pattern/sensor/motion/imu/nine_axis/README.md) / [example_0020](../board_pattern_sensor_motion_imu_nine_axis/example/example_0020/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun 9DoF IMU Breakout - IM19 modules">](oomp_normalized/presentation/module_square.svg)
 

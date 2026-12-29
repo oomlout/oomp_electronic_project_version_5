@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **10 of 15 eligible references (66.7%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 23 other references. The PCB contains 24 footprints. The last render placed 10 component models. Check model coverage for OLED1, SJ1, SJ4, SJ2, SJ5.
+OOMP matched **10 of 11 eligible references (90.9%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 27 other references. The PCB contains 24 footprints. The last render placed 10 component models. Check model coverage for OLED1, SJ1, SJ4, SJ2, SJ5.
 
 ### Matched parts
 
@@ -52,10 +52,6 @@ OOMP matched **10 of 15 eligible references (66.7%)**. Those matches cover 7 dis
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | OLED1 | OLED0.66 | OLED-0.66-64X48 | Component family was inferred, but package size was not. |
-| SJ1 | BS1 | PAD-JUMPER-3-2OF3_NC_BY_PASTE_YES_SILK_FULL_BOX | No supported OOMP component family could be inferred. |
-| SJ2 | BS2 | PAD-JUMPER-3-2OF3_NC_BY_PASTE_YES_SILK_FULL_BOX | No supported OOMP component family could be inferred. |
-| SJ4 | JUMPER-PAD-3-NOTIGHT | PAD-JUMPER-3-NO-TIGHT | No supported OOMP component family could be inferred. |
-| SJ5 | JUMPER-PAD-2-NOYES_SILK | PAD-JUMPER-2-NO_YES_SILK | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -71,7 +67,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=639758) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_micro_oled_breakout_spark_fun_micro_oled_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [multibus](../../navigation/board_pattern/display_breakout/multibus/README.md) / [example_0001](../board_pattern_display_breakout_multibus/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [oled](../../navigation/board_pattern/display/oled/README.md) / [example_0010](../board_pattern_display_oled/example/example_0010/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Micro OLED Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

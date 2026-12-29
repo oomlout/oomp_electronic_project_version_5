@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 31 eligible references (25.8%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 18 other references. The PCB contains 44 footprints. The last render placed 7 component models. Check model coverage for R11, R4, UNK5VIN0, R5, RPI1, X1, LED1, C2, R13, Q1, U2, R12, JP5, JP6, JP2, R14, JP1, U1, TP5, TP2, TP6, TP4, TP3, TP1.
+OOMP matched **11 of 25 eligible references (44.0%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 24 other references. The PCB contains 44 footprints. The last render placed 7 component models. Check model coverage for R11, R4, UNK5VIN0, R5, RPI1, X1, LED1, C2, R13, Q1, U2, R12, JP5, JP6, JP2, R14, JP1, U1, TP5, TP2, TP6, TP4, TP3, TP1.
 
 ### Matched parts
 
@@ -42,9 +42,12 @@ OOMP matched **8 of 31 eligible references (25.8%)**. Those matches cover 6 dist
 | C1 | 1 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | CONN1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_25_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_25_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | LED1 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| Q1 | 1 | [`electronic_transistor_to_252_2_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod417`](https://oom.lt/electronic_transistor_to_252_2_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod417) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 | R1, R2, R3 | 3 | [`electronic_resistor_0805_3900_ohm`](https://oom.lt/electronic_resistor_0805_3900_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R10 | 1 | [`electronic_resistor_0805_470_ohm`](https://oom.lt/electronic_resistor_0805_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U1 | 1 | [`electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3`](https://oom.lt/electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| U2 | 1 | [`electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118`](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -55,7 +58,6 @@ OOMP matched **8 of 31 eligible references (25.8%)**. Those matches cover 6 dist
 | JP2 | — | 3X04 | No supported OOMP component family could be inferred. |
 | JP5 | — | 3X04 | No supported OOMP component family could be inferred. |
 | JP6 | — | 3X04 | No supported OOMP component family could be inferred. |
-| Q1 | AOD417 | TO252 | Component family was inferred, but package size was not. |
 | R4 | 10K | RESPACK_4X0603 | Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance. |
 | R5 | 10K | RESPACK_4X0603 | Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance. |
 | R11 | 220 | RESPACK_4X0603 | Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance. |
@@ -63,14 +65,6 @@ OOMP matched **8 of 31 eligible references (25.8%)**. Those matches cover 6 dist
 | R13 | 220 | RESPACK_4X0603 | Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance. |
 | R14 | 220 | RESPACK_4X0603 | Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance. |
 | RPI1 | RASPBERRYPI_BPLUS_HATSLOTS | PI_HAT_SLOTS | PCB pad count or mounting type conflicts with the inferred part. |
-| TP1 | TPB1,27 | B1,27 | No supported OOMP component family could be inferred. |
-| TP2 | TPB1,27 | B1,27 | No supported OOMP component family could be inferred. |
-| TP3 | TPB1,27 | B1,27 | No supported OOMP component family could be inferred. |
-| TP4 | TPB1,27 | B1,27 | No supported OOMP component family could be inferred. |
-| TP5 | TPB1,27 | B1,27 | No supported OOMP component family could be inferred. |
-| TP6 | TPB1,27 | B1,27 | No supported OOMP component family could be inferred. |
-| U1 | CAT24C32 | SOIC8_150MIL | No supported OOMP component family could be inferred. |
-| U2 | PCA9685 | TSSOP28 | No supported OOMP component family could be inferred. |
 | UNK5VIN0 | 3.5mm term | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 | X1 | 2.1mm SMT | DCJACK_2MM_SMT | No supported OOMP component family could be inferred. |
 
@@ -92,7 +86,7 @@ The last fabrication report lists **201 DRC violations** (19 errors and 182 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382da2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_servo_hat_bonnet_pcb_adafruit_servo_hat_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [i2c](../../navigation/board_pattern/driver/i2c/README.md) / [example_0005](../board_pattern_driver_i2c/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [servo](../../navigation/board_pattern/drive/servo/README.md) / [example_0003](../board_pattern_drive_servo/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Servo HAT modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -110,14 +104,14 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Eeprom · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382da2&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [cat24c32](../../navigation/functional_block/memory/eeprom/cat24c32/README.md) / [example_0001](../functional_block_memory_eeprom_cat24c32/example/example_0001/README.md) | U1 CAT24C32 (unmatched) · [R1 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R2 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R3 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · SJ1 WP (unmatched) |
+| [B1 · Eeprom · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382da2&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [cat24c32](../../navigation/functional_block/memory/eeprom/cat24c32/README.md) / [example_0001](../functional_block_memory_eeprom_cat24c32/example/example_0001/README.md) | [U1 CAT24C32](https://oom.lt/electronic_ic_memory_serial_eeprom_32_kilobit_soic_8_onsemi_cat24c32wi_gt3) · [R1 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R2 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · [R3 3.9K](https://oom.lt/electronic_resistor_0805_3900_ohm) · SJ1 WP (unmatched) |
 
 <a name="circuit-2"></a>
 ### Pwm · U2 · PCA9685
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Pwm · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382da2&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [pwm](../../navigation/functional_block/controller/pwm/README.md) / [pca9685](../../navigation/functional_block/controller/pwm/pca9685/README.md) / [example_0004](../functional_block_controller_pwm_pca9685/example/example_0004/README.md)<br>↳ Local bypass · C1 10uF · 3.3V to GND | U2 PCA9685 (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · R4 10K (unmatched) · R5 10K (unmatched) · SJ_A0 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · SJ_A1 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · SJ_A2 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · SJ_A3 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · SJ_A4 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · SJ_A5 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · [R7 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B2 · Pwm · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382da2&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [pwm](../../navigation/functional_block/controller/pwm/README.md) / [pca9685](../../navigation/functional_block/controller/pwm/pca9685/README.md) / [example_0004](../functional_block_controller_pwm_pca9685/example/example_0004/README.md)<br>↳ Local bypass · C1 10uF · 3.3V to GND | [U2 PCA9685](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · R4 10K (unmatched) · R5 10K (unmatched) · SJ_A0 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · SJ_A1 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · SJ_A2 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · SJ_A3 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · SJ_A4 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · SJ_A5 SOLDERJUMPERREFLOW_NOPASTE (unmatched) · [R7 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
 <a name="circuit-3"></a>
 ### Resistor network · 4 × 220
@@ -190,7 +184,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B17 · Reverse polarity · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382da2&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [reverse_polarity](../../navigation/functional_block/power_supply/reverse_polarity/README.md) / [example_0003](../functional_block_power_supply_reverse_polarity/example/example_0003/README.md) | Q1 AOD417 (unmatched) |
+| [B17 · Reverse polarity · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=382da2&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [reverse_polarity](../../navigation/functional_block/power_supply/reverse_polarity/README.md) / [example_0003](../functional_block_power_supply_reverse_polarity/example/example_0003/README.md) | [Q1 AOD417](https://oom.lt/electronic_transistor_to_252_2_mosfet_p_channel_enhancement_mode_30_volt_alpha_and_omega_semiconductor_aod417) |
 
 <a name="circuit-12"></a>
 ### Test contacts · 6 × TPB1,27

@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **27 of 62 eligible references (43.5%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 10 other references. The PCB contains 72 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **28 of 62 eligible references (45.2%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 10 other references. The PCB contains 72 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -35,6 +35,7 @@ OOMP matched **27 of 62 eligible references (43.5%)**. Those matches cover 13 di
 | R7, R8, R9, R10 | 4 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R14 | 1 | [`electronic_resistor_0603_715_ohm`](https://oom.lt/electronic_resistor_0603_715_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R15 | 1 | [`electronic_resistor_0603_240_ohm`](https://oom.lt/electronic_resistor_0603_240_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | Y2 | 1 | [`electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf`](https://oom.lt/electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -72,9 +73,8 @@ OOMP matched **27 of 62 eligible references (43.5%)**. Those matches cover 13 di
 | S2 | SWITCH_TOGGLE | Switches:TOGGLE_SWITCH-102-C3 | No supported OOMP component family could be inferred. |
 | SPI1 | CONN_04 | Connectors:1X04_NO_SILK | No supported OOMP component family could be inferred. |
 | U1 | CH340GSMD | Silicon-Standard:SO16 | No supported OOMP component family could be inferred. |
-| U2 | MIC5205-3.3V | Silicon-Standard:SOT23-5 | No supported OOMP component family could be inferred. |
 | U4 | ATMEGA328 | Silicon-Standard:TQFP32-08 | No supported OOMP component family could be inferred. |
-| U6 | LM1117 | Silicon-Standard:SOT223 | No supported OOMP component family could be inferred. |
+| U6 | LM1117 | Silicon-Standard:SOT223 | LM1117 needs evidence for adjustable output and feedback |
 | Y1 | RESONATOR-16MHZ | Clocks:RESONATOR-SMD-3.2X1.3 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -91,7 +91,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80114c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_red_board_edge_red_board_edge_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md) / [example_0018](../board_pattern_unclassified_pcb_only/example/example_0018/README.md)
+Pattern awaiting review · [board_pattern](../../navigation/board_pattern/README.md) / [example_0020](../board_pattern/example/example_0020/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Red Board Edge modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -337,7 +337,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B58 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80114c&block=B58)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0084](../functional_block_power_supply_linear_regulator/example/example_0084/README.md) | U2 MIC5205-3.3V (unmatched) |
+| [B58 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80114c&block=B58)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0084](../functional_block_power_supply_linear_regulator/example/example_0084/README.md) | [U2 MIC5205-3.3V](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr) |
 
 <a name="circuit-27"></a>
 ### Device · 2 × 
@@ -361,7 +361,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B62 · Linear regulator · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80114c&block=B62)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0085](../functional_block_power_supply_linear_regulator/example/example_0085/README.md) | U6 LM1117 (unmatched) |
+| [B62 · Linear regulator · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80114c&block=B62)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0085](../functional_block_power_supply_linear_regulator/example/example_0085/README.md) | [U6 LM1117](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb) (candidate) |
 
 <a name="circuit-30"></a>
 ### Crystal · RESONATOR-16MHZ · CRYSTAL-12MHZ

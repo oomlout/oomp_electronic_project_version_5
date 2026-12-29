@@ -37,7 +37,7 @@ OOMP matched **10 of 17 eligible references (58.8%)**. Those matches cover 6 dis
 | IC1 | AVR-MEGA-PZIF_SOCKET | DIL28-3-ZIF_SOCKET | No supported OOMP component family could be inferred. |
 | J1 | AVR_SPI_PRG_6PTH | 2X3 | No supported OOMP component family could be inferred. |
 | Q1 | 8/16/20MHz | RESONATOR-SMD | Component family was inferred, but package size was not. |
-| S2 | SWITCH-SPSTSMD | AYZ0202 | No supported OOMP component family could be inferred. |
+| S2 | SWITCH-SPSTSMD | AYZ0202 | check pole mapping |
 | S3 | Reset | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
 | U1 | ARDUINO_SHIELDLABEL | DUEMILANOVE_SHIELD | No supported OOMP component family could be inferred. |
 | U$9 | AVR_SPI_PROG | AVR_ICSP | No supported OOMP component family could be inferred. |
@@ -56,7 +56,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_avr_isp_shield_avr_isp_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programming](../../navigation/board_pattern/programming/README.md) / [isp](../../navigation/board_pattern/programming/isp/README.md) / [example_0001](../board_pattern_programming_isp/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programming](../../navigation/board_pattern/programming/README.md) / [isp](../../navigation/board_pattern/programming/isp/README.md) / [example_0001](../board_pattern_programming_isp/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="AVR ISP Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -105,7 +105,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Supply select · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [supply_select](../../navigation/functional_block/configuration/supply_select/README.md) / [example_0023](../functional_block_configuration_supply_select/example/example_0023/README.md) | S2 SWITCH-SPSTSMD (unmatched) |
+| [B7 · Supply select · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=52b35e&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [supply_select](../../navigation/functional_block/configuration/supply_select/README.md) / [example_0023](../functional_block_configuration_supply_select/example/example_0023/README.md) | [S2 SWITCH-SPSTSMD](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 
 <a name="circuit-6"></a>
 ### Arduino shield · U1 · 28 pads · 2.54 mm

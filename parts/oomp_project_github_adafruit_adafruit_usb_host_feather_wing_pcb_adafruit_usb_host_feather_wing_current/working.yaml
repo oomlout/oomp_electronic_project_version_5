@@ -1,3 +1,91 @@
+connector_overrides:
+  MS1:
+    include: true
+    pins:
+      '1':
+        description: Feather reset
+        name: '!RESET'
+      '10':
+        description: Also routed to JP2.7
+        name: A5
+      '11':
+        description: SPI clock
+        name: SCK
+      '12':
+        description: SPI data from host
+        name: MOSI
+      '13':
+        description: SPI data to host
+        name: MISO
+      '14':
+        description: Board net RX
+        name: RX
+      '15':
+        description: Board net TX
+        name: TX
+      '16':
+        description: Also routed to JP2.1
+        name: RESERVED
+      '17':
+        description: I2C data
+        name: SDA
+      '18':
+        description: I2C clock
+        name: SCL
+      '19':
+        description: Also routed to JP1.10
+        name: D5
+      '2':
+        description: 3.3 V rail
+        name: 3V3
+      '20':
+        description: Also routed to JP1.9
+        name: D6
+      '21':
+        description: Board net IRQ
+        name: D9
+      '22':
+        description: Board net CS
+        name: D10
+      '23':
+        description: Also routed to JP1.6
+        name: D11
+      '24':
+        description: Also routed to JP1.5
+        name: D12
+      '25':
+        description: Also routed to JP1.4
+        name: D13
+      '26':
+        description: USB supply
+        name: USB
+      '27':
+        description: Regulator enable
+        name: EN
+      '28':
+        description: Feather battery rail
+        name: VBAT
+      '3':
+        description: No other contact on this net
+        name: AREF
+      '4':
+        description: Ground return
+        name: GND
+      '5':
+        description: Also routed to JP2.12
+        name: A0
+      '6':
+        description: Also routed to JP2.11
+        name: A1
+      '7':
+        description: Also routed to JP2.10
+        name: A2
+      '8':
+        description: Also routed to JP2.9
+        name: A3
+      '9':
+        description: Also routed to JP2.8
+        name: A4
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current
 id: oomp_project_github_adafruit_adafruit_usb_host_feather_wing_pcb_adafruit_usb_host_feather_wing_current
@@ -44,8 +132,8 @@ project_products:
   provider: adafruit
   title: Adafruit USB Host FeatherWing with MAX3421E
 project_review_notes:
-- The Eagle schematic and PCB agree on 28 host signals per header at MS1. P$1 and P$2 are mounting holes. The pin
-  table follows the numbered contacts.
+- The Eagle schematic and PCB agree on 28 host signals per header at MS1. P$1 and
+  P$2 are mounting holes. The pin table follows the numbered contacts.
 project_source_format: eagle
 project_sparse_checkout: false
 project_version: current
@@ -65,92 +153,3 @@ taxonomy_4: adafruit
 taxonomy_5: adafruit_usb_host_feather_wing_pcb
 taxonomy_6: adafruit_usb_host_feather_wing
 taxonomy_7: current
-connector_overrides:
-  MS1:
-    include: true
-    pins:
-      '1':
-        name: '!RESET'
-        description: Feather reset
-      '2':
-        name: 3V3
-        description: 3.3 V rail
-      '3':
-        name: AREF
-        description: No other contact on this net
-      '4':
-        name: GND
-        description: Ground return
-      '5':
-        name: A0
-        description: Also routed to JP2.12
-      '6':
-        name: A1
-        description: Also routed to JP2.11
-      '7':
-        name: A2
-        description: Also routed to JP2.10
-      '8':
-        name: A3
-        description: Also routed to JP2.9
-      '9':
-        name: A4
-        description: Also routed to JP2.8
-      '10':
-        name: A5
-        description: Also routed to JP2.7
-      '11':
-        name: SCK
-        description: SPI clock
-      '12':
-        name: MOSI
-        description: SPI data from host
-      '13':
-        name: MISO
-        description: SPI data to host
-      '14':
-        name: RX
-        description: Board net RX
-      '15':
-        name: TX
-        description: Board net TX
-      '16':
-        name: RESERVED
-        description: Also routed to JP2.1
-      '17':
-        name: SDA
-        description: I2C data
-      '18':
-        name: SCL
-        description: I2C clock
-      '19':
-        name: D5
-        description: Also routed to JP1.10
-      '20':
-        name: D6
-        description: Also routed to JP1.9
-      '21':
-        name: D9
-        description: Board net IRQ
-      '22':
-        name: D10
-        description: Board net CS
-      '23':
-        name: D11
-        description: Also routed to JP1.6
-      '24':
-        name: D12
-        description: Also routed to JP1.5
-      '25':
-        name: D13
-        description: Also routed to JP1.4
-      '26':
-        name: USB
-        description: USB supply
-      '27':
-        name: EN
-        description: Regulator enable
-      '28':
-        name: VBAT
-        description: Feather battery rail
-

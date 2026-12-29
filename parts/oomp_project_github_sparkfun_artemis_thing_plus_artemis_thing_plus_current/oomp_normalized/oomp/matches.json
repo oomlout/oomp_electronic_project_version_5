@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "442c03a9d9022f8140afd9fb22cbf72145a0d0ce47029e6b08bb727371616b2a",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "5271e90be5f3d3e61497a675bf35ffa97d321fe8ec2cca571b9e2f4f2944466c",
   "pcb_sha256": "1d0106d00746ebbab2622ee56144ed7a6508759f899b74eb00cf6d0d4fb43e2b",
   "references": {
     "#GND5": {
@@ -1221,8 +1221,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.3373,
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.3416,
           "reasons": [
             "same component family"
           ]
@@ -1655,21 +1655,22 @@
       "candidates": []
     },
     "U4": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_converter_usb_to_serial_converter_msop_10_wch_ch340e",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "CH340E_MSOP10",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$1": {
       "status": "not_applicable",

@@ -33,12 +33,13 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **34 of 48 eligible references (70.8%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 62 other references. The PCB contains 62 footprints. The last render placed 34 component models. Check model coverage for C6, C1, S2, U1, JP1, U2, U3, U7, Q1, J1, U4, U6, C18, C17.
+OOMP matched **38 of 48 eligible references (79.2%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 62 other references. The PCB contains 62 footprints. The last render placed 34 component models. Check model coverage for C6, C1, S2, U1, JP1, U2, U3, U7, Q1, J1, U4, U6, C18, C17.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
+| C1, C6, C17, C18 | 4 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | C2, C5, C7, C13, C14, C15, C16 | 7 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C3, C8 | 2 | [`electronic_capacitor_0603_22_pico_farad`](https://oom.lt/electronic_capacitor_0603_22_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C4 | 1 | [`electronic_capacitor_0603_470_pico_farad`](https://oom.lt/electronic_capacitor_0603_470_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -60,10 +61,6 @@ OOMP matched **34 of 48 eligible references (70.8%)**. Those matches cover 16 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C1 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
-| C6 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
-| C17 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
-| C18 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
 | J1 | ISP/SPI | 2X3 | No supported OOMP component family could be inferred. |
 | JP1 | AUDIO-JACKSMD2 | AUDIO-JACK-3.5MM-SMD | No supported OOMP component family could be inferred. |
 | Q1 | 12.288MHz | CRYSTAL-SMD-5X3 | Component family was inferred, but package size was not. |
@@ -89,7 +86,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4eaf0d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mp3_player_shield_spark_fun_mp3_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0019](../board_pattern_audio/example/example_0019/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0019](../board_pattern_audio/example/example_0019/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun MP3 Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -124,8 +121,8 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Output filter · SJ3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4eaf0d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0029](../functional_block_audio_output_filter/example/example_0029/README.md) | SJ3 AC Coupling L (unmatched) · [R21 470](https://oom.lt/electronic_resistor_0603_470_ohm) · C17 10uF (unmatched) · [R15 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R7 20](https://oom.lt/electronic_resistor_0603_20_ohm) · [C11 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
-| [B4 · Output filter · SJ4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4eaf0d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0030](../functional_block_audio_output_filter/example/example_0030/README.md) | SJ4 AC Coupling R (unmatched) · [R22 470](https://oom.lt/electronic_resistor_0603_470_ohm) · C18 10uF (unmatched) · [R16 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R6 20](https://oom.lt/electronic_resistor_0603_20_ohm) · [C10 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
+| [B3 · Output filter · SJ3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4eaf0d&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0029](../functional_block_audio_output_filter/example/example_0029/README.md) | SJ3 AC Coupling L (unmatched) · [R21 470](https://oom.lt/electronic_resistor_0603_470_ohm) · [C17 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) · [R15 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R7 20](https://oom.lt/electronic_resistor_0603_20_ohm) · [C11 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
+| [B4 · Output filter · SJ4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4eaf0d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [output_filter](../../navigation/functional_block/audio/output_filter/README.md) / [example_0030](../functional_block_audio_output_filter/example/example_0030/README.md) | SJ4 AC Coupling R (unmatched) · [R22 470](https://oom.lt/electronic_resistor_0603_470_ohm) · [C18 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) · [R16 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R6 20](https://oom.lt/electronic_resistor_0603_20_ohm) · [C10 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
 
 <a name="circuit-4"></a>
 ### Indicator · LED1 · Power
@@ -152,7 +149,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Linear regulator · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4eaf0d&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [sp6214](../../navigation/functional_block/power_supply/linear_regulator/sp6214/README.md) / [example_0004](../functional_block_power_supply_linear_regulator_sp6214/example/example_0004/README.md)<br>↳ Input bypass · C6 10uF · 3.3V to GND<br>↳ Output bypass · C1 10uF · 1.8V to GND<br>↳ Output bypass · C2 0.1uF · 1.8V to GND | U4 1.8V (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · C1 10uF (unmatched) · C6 10uF (unmatched) |
+| [B7 · Linear regulator · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4eaf0d&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [sp6214](../../navigation/functional_block/power_supply/linear_regulator/sp6214/README.md) / [example_0004](../functional_block_power_supply_linear_regulator_sp6214/example/example_0004/README.md)<br>↳ Input bypass · C6 10uF · 3.3V to GND<br>↳ Output bypass · C1 10uF · 1.8V to GND<br>↳ Output bypass · C2 0.1uF · 1.8V to GND | U4 1.8V (unmatched) · [C2 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) · [C6 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 
 <a name="circuit-7"></a>
 ### Capacitor · C4 · 470pF

@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 38 eligible references (63.2%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 43 other references. The PCB contains 48 footprints. The last render placed 23 component models. Check model coverage for R1, U5, J1, U3, R12, R5, U1, R8, R2, U6, U4, R3, U2, JP1. The match total includes 1 mounting hole. The component BOM excludes them.
+OOMP matched **27 of 38 eligible references (71.1%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 43 other references. The PCB contains 48 footprints. The last render placed 23 component models. Check model coverage for R1, U5, J1, U3, R12, R5, U1, R8, R2, U6, U4, R3, U2, JP1. The match total includes 1 mounting hole. The component BOM excludes them.
 
 ### Matched parts
 
@@ -45,6 +45,7 @@ OOMP matched **24 of 38 eligible references (63.2%)**. Those matches cover 8 dis
 | L1 | 1 | [`electronic_ferrite_bead_0603_600_ohm_500_milliamp`](https://oom.lt/electronic_ferrite_bead_0603_600_ohm_500_milliamp) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | LED1, LED3, LED5, LED7 | 4 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | PCB1 | 1 | [`mechanical_mounting_hole_3_2_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_2_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| R1, R5, R8 | 3 | [`electronic_resistor_0603_0_27_ohm`](https://oom.lt/electronic_resistor_0603_0_27_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R4, R6, R7, R9 | 4 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R10, R11 | 2 | [`electronic_resistor_0603_2000_ohm`](https://oom.lt/electronic_resistor_0603_2000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
@@ -54,11 +55,8 @@ OOMP matched **24 of 38 eligible references (63.2%)**. Those matches cover 8 dis
 | --- | --- | --- | --- |
 | J1 | USB-MINIB-5PIN | USB-MINIB | No supported OOMP component family could be inferred. |
 | JP1 | M05X2SHD_SMD | 2X5-SHROUDED_SMD | No supported OOMP component family could be inferred. |
-| R1 | 0.27 | 0603 | The exact normalized component is not present in the OOMP parts directory. |
 | R2 | 10k | 4XARRAY | PCB pad count or mounting type conflicts with the inferred part. |
 | R3 | 10k | 4XARRAY | PCB pad count or mounting type conflicts with the inferred part. |
-| R5 | 0.27 | 0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R8 | 0.27 | 0603 | The exact normalized component is not present in the OOMP parts directory. |
 | R12 | 10k | 4XARRAY | PCB pad count or mounting type conflicts with the inferred part. |
 | U1 | MIC5205 3V3 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | MIC5205 3V3 | SOT23-5 | No supported OOMP component family could be inferred. |
@@ -81,7 +79,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=347e59) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_bus_pirate_bus_piratea_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [bus_adapter](../../navigation/board_pattern/interface/bus_adapter/README.md) / [example_0001](../board_pattern_interface_bus_adapter/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [bus_adapter](../../navigation/board_pattern/interface/bus_adapter/README.md) / [example_0001](../board_pattern_interface_bus_adapter/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Bus Piratea modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -153,9 +151,9 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B13 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=347e59&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1083](../functional_block_analog_rail_bias/example/example_1083/README.md) | R1 0.27 (unmatched) |
-| [B14 · Rail bias · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=347e59&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1084](../functional_block_analog_rail_bias/example/example_1084/README.md) | R5 0.27 (unmatched) |
-| [B15 · Rail bias · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=347e59&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1085](../functional_block_analog_rail_bias/example/example_1085/README.md) | R8 0.27 (unmatched) |
+| [B13 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=347e59&block=B13)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1083](../functional_block_analog_rail_bias/example/example_1083/README.md) | [R1 0.27](https://oom.lt/electronic_resistor_0603_0_27_ohm) |
+| [B14 · Rail bias · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=347e59&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1084](../functional_block_analog_rail_bias/example/example_1084/README.md) | [R5 0.27](https://oom.lt/electronic_resistor_0603_0_27_ohm) |
+| [B15 · Rail bias · R8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=347e59&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1085](../functional_block_analog_rail_bias/example/example_1085/README.md) | [R8 0.27](https://oom.lt/electronic_resistor_0603_0_27_ohm) |
 | [B16 · Rail bias · R4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=347e59&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1086](../functional_block_analog_rail_bias/example/example_1086/README.md) | [R4 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
 | [B17 · Rail bias · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=347e59&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1087](../functional_block_analog_rail_bias/example/example_1087/README.md) | [R6 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
 | [B18 · Rail bias · R10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=347e59&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1088](../functional_block_analog_rail_bias/example/example_1088/README.md) | [R10 2.0k](https://oom.lt/electronic_resistor_0603_2000_ohm) |

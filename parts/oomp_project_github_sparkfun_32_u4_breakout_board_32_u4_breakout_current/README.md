@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **17 of 25 eligible references (68.0%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 33 other references. The PCB contains 30 footprints. The last render placed 16 component models. Check model coverage for SJ1, Y1, U2, X1, J1, S1, U1, F1, C8.
+OOMP matched **17 of 24 eligible references (70.8%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 30 footprints. The last render placed 16 component models. Check model coverage for SJ1, Y1, U2, X1, J1, S1, U1, F1, C8.
 
 ### Matched parts
 
@@ -57,7 +57,6 @@ OOMP matched **17 of 25 eligible references (68.0%)**. Those matches cover 10 di
 | F1 | PTCSMD | PTC-1206 | No supported OOMP component family could be inferred. |
 | J1 | AVR_SPI_PRG | 2X3 | No supported OOMP component family could be inferred. |
 | S1 | SWITCH-SMD | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
-| SJ1 | Power Select | SJ_3_PASTE2&3 | No supported OOMP component family could be inferred. |
 | U1 | ATMEGA32U4 | QFN-44-NOPAD_1_1 | No supported OOMP component family could be inferred. |
 | U2 | 3.3V_REG_LDOSMD | SOT23-5 | No supported OOMP component family could be inferred. |
 | X1 | USBSMD | USB-MINIB | No supported OOMP component family could be inferred. |
@@ -77,7 +76,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=90c707) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_32_u4_breakout_board_32_u4_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [avr](../../navigation/board_pattern/mcu_breakout/avr/README.md) / [example_0018](../board_pattern_mcu_breakout_avr/example/example_0018/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0039](../board_pattern_mcu_avr/example/example_0039/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="32 U4 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

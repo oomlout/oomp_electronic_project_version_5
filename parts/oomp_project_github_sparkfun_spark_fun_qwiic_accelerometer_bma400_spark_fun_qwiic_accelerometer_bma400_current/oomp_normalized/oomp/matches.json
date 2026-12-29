@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "c660c2f5e4f0492f55fd2287b04cf2ff370d881f8c3862a24487ae7af16ed0b2",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "7905ba7f4a9ff01ae1553a2b05d36cfe2d238f1a43e21dd877897cd043e7893a",
   "pcb_sha256": "a9c36960c0c175b06852faa9b0a1224c34807133b3eeeca320f747eb7c412ce5",
   "references": {
     "!CS!0": {
@@ -805,21 +805,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_sensor_accelerometer_lga_12_bosch_sensortec_bma400",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_sensor_accelerometer_lga_12_bosch_sensortec_bma400",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "BMA400",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U$1": {
       "status": "not_applicable",

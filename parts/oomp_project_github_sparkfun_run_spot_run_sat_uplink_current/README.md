@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **25 of 32 eligible references (78.1%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 46 other references. The PCB contains 40 footprints. Assembly placement coverage is unavailable.
+OOMP matched **26 of 32 eligible references (81.2%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 46 other references. The PCB contains 40 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -34,6 +34,7 @@ OOMP matched **25 of 32 eligible references (78.1%)**. Those matches cover 11 di
 | LED3 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R3, R4 | 3 | [`electronic_resistor_0402_330_ohm`](https://oom.lt/electronic_resistor_0402_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2 | 1 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U3 | 1 | [`electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653`](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -41,7 +42,6 @@ OOMP matched **25 of 32 eligible references (78.1%)**. Those matches cover 11 di
 | --- | --- | --- | --- |
 | U1 | MIC5219-3.3 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | AP7311-1.8 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U3 | 74HC4050 | SO016 | No supported OOMP component family could be inferred. |
 | U4 | SPOT-CONNECT | SPOT-CONNECT | No supported OOMP component family could be inferred. |
 | U5 | ARDUINO_SHIELD | DUEMILANOVE_VIAS | No supported OOMP component family could be inferred. |
 | U6 | MIC5219-3.0 | SOT23-5 | No supported OOMP component family could be inferred. |
@@ -61,7 +61,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=501c71) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_run_spot_run_sat_uplink_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [host_shield](../../navigation/board_pattern/host_shield/README.md) / [arduino](../../navigation/board_pattern/host_shield/arduino/README.md) / [satellite](../../navigation/board_pattern/host_shield/arduino/satellite/README.md) / [example_0001](../board_pattern_host_shield_arduino_satellite/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [satellite](../../navigation/board_pattern/radio/satellite/README.md) / [example_0001](../board_pattern_radio_satellite/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Sat Uplink modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -173,7 +173,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B14 · 74hc4050 · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=501c71&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0037](../functional_block_level_translation_integrated_74hc4050/example/example_0037/README.md) | U3 74HC4050 (unmatched) |
+| [B14 · 74hc4050 · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=501c71&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [74hc4050](../../navigation/functional_block/level_translation/integrated/74hc4050/README.md) / [example_0037](../functional_block_level_translation_integrated_74hc4050/example/example_0037/README.md) | [U3 74HC4050](https://oom.lt/electronic_ic_logic_hex_buffer_level_shifter_soic_16_nexperia_74hc4050d_653) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

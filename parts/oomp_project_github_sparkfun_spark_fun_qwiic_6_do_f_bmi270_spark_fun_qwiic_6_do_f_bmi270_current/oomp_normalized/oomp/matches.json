@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "3f68fc43a10f713d74f582b9c43b15b038166899c8bea75166a8f218ca79b41e",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "6d9ed3453777aa08e7e54a8d3f0ffa2c12c199d5b5fe2f1bfa698c1eaff56dcf",
   "pcb_sha256": "be85b0089f7822760def3b6679265039ccebe89722a30254e3e96f89616b9df9",
   "references": {
     "#GND1": {
@@ -788,21 +788,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_sensor_accelerometer_gyroscope_lga_14_bosch_sensortec_bmi270",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_sensor_accelerometer_gyroscope_lga_14_bosch_sensortec_bmi270",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "BMI270",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U$1": {
       "status": "not_applicable",

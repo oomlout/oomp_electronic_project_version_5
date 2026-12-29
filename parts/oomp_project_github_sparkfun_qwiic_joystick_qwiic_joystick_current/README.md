@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **15 of 18 eligible references (83.3%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 41 other references. The PCB contains 43 footprints. The last render placed 7 component models. Check model coverage for S1, J1, J4, U2, J6. The match total includes 6 mounting holes. The component BOM excludes them.
+OOMP matched **15 of 17 eligible references (88.2%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 42 other references. The PCB contains 43 footprints. The last render placed 7 component models. Check model coverage for S1, J1, J4, U2, J6. The match total includes 6 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -52,9 +52,8 @@ OOMP matched **15 of 18 eligible references (83.3%)**. Those matches cover 8 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| J6 | AVR_SPI_PROG_3X2TESTPOINTS | 2X3_TEST_POINTS | No supported OOMP component family could be inferred. |
 | S1 | JOYSTICK_THUMB | JOYSTICK | No supported OOMP component family could be inferred. |
-| U2 | ATTINY85 | ATTINY85 | No supported OOMP component family could be inferred. |
+| U2 | ATTINY85 | ATTINY85 | Verify wide-body package and revision |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -70,7 +69,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3d564) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_joystick_qwiic_joystick_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [joystick](../../navigation/board_pattern/input/joystick/README.md) / [i2c](../../navigation/board_pattern/input/joystick/i2c/README.md) / [example_0001](../board_pattern_input_joystick_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [joystick](../../navigation/board_pattern/input/joystick/README.md) / [example_0005](../board_pattern_input_joystick/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic Joystick modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -112,7 +111,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3d564&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0010](../functional_block_controller_microcontroller_attiny85/example/example_0010/README.md) | U2 ATTINY85 (unmatched) |
+| [B4 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a3d564&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [attiny85](../../navigation/functional_block/controller/microcontroller/attiny85/README.md) / [example_0010](../functional_block_controller_microcontroller_attiny85/example/example_0010/README.md) | [U2 ATTINY85](https://oom.lt/electronic_ic_microcontroller_avr_8_bit_soic_8_wide_microchip_attiny85_20su) (candidate) |
 
 <a name="circuit-5"></a>
 ### Joystick · S1 · JOYSTICK_THUMB

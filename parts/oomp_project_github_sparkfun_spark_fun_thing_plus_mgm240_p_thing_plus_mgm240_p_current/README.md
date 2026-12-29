@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **49 of 68 eligible references (72.1%)**. Those matches cover 20 distinct catalogue entries. The matcher excluded 203 other references. The PCB contains 182 footprints. The last render placed 47 component models. Check model coverage for U1, U4, U7, Q1, J4, U3, U5, J7, D3, U6, Y1, S1, U2, J2, D1, FB1, J1, J5, D8. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **51 of 68 eligible references (75.0%)**. Those matches cover 22 distinct catalogue entries. The matcher excluded 203 other references. The PCB contains 182 footprints. The last render placed 47 component models. Check model coverage for U1, U4, U7, Q1, J4, U3, U5, J7, D3, U6, Y1, S1, U2, J2, D1, FB1, J1, J5, D8. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -59,6 +59,8 @@ OOMP matched **49 of 68 eligible references (72.1%)**. Those matches cover 20 di
 | R7, R8, R11, R12, R15, R16 | 6 | [`electronic_resistor_0402_2200_ohm`](https://oom.lt/electronic_resistor_0402_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R9, R10 | 2 | [`electronic_resistor_0402_5100_ohm`](https://oom.lt/electronic_resistor_0402_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R20, R21 | 2 | [`electronic_resistor_0402_330_ohm`](https://oom.lt/electronic_resistor_0402_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
+| U5 | 1 | [`electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10`](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -76,10 +78,8 @@ OOMP matched **49 of 68 eligible references (72.1%)**. Those matches cover 20 di
 | Q1 | 20V/4.2A/52mΩ/1.4W | SOT23-3 | Component family was inferred, but package size was not. |
 | S1 | MOMENTARY-SWITCH-SPST-SMD-4.6X2.8MM | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | U1 | MGM240P | MGM240P | No supported OOMP component family could be inferred. |
-| U2 | XC6222B331MR-G | SOT23-5 | No supported OOMP component family could be inferred. |
 | U3 | EFM32GG12B410F1024GL120 | BGA120 | No supported OOMP component family could be inferred. |
 | U4 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U5 | MAX17048 | DFN-8 | No supported OOMP component family could be inferred. |
 | U6 | M24C02-FMC6TG | DFN8_2X3MM | No supported OOMP component family could be inferred. |
 | U7 | MX25R8035FZUIL0 | USON-8_2X3MM | No supported OOMP component family could be inferred. |
 | Y1 | CRYSTAL-48MHZ-SMD-2.0X1.6MM | CRYSTAL-SMD-2.0X1.6MM-ECS | Component family was inferred, but package size was not. |
@@ -98,7 +98,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c84430) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_mgm240_p_thing_plus_mgm240_p_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [mgm240p](../../navigation/board_pattern/mcu_breakout/mgm240p/README.md) / [example_0001](../board_pattern_mcu_breakout_mgm240p/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [example_0019](../board_pattern_mcu/example/example_0019/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Thing Plus MGM240 P modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -175,7 +175,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c84430&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [xc6222](../../navigation/functional_block/power_supply/linear_regulator/xc6222/README.md) / [example_0009](../functional_block_power_supply_linear_regulator_xc6222/example/example_0009/README.md)<br>↳ Output bypass · C14 2.2uF · 3.3V to GND | U2 XC6222B331MR-G (unmatched) · [C14 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) |
+| [B10 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c84430&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [xc6222](../../navigation/functional_block/power_supply/linear_regulator/xc6222/README.md) / [example_0009](../functional_block_power_supply_linear_regulator_xc6222/example/example_0009/README.md)<br>↳ Output bypass · C14 2.2uF · 3.3V to GND | [U2 XC6222B331MR-G](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g) · [C14 2.2uF](https://oom.lt/electronic_capacitor_0402_2_2_micro_farad) |
 
 <a name="circuit-9"></a>
 ### Capacitor · 4 × 1.0uF · 3 × 4.7uF + 2 more
@@ -245,7 +245,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B38 · Fuel gauge · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c84430&block=B38)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0028](../functional_block_battery_fuel_gauge/example/example_0028/README.md) | U5 MAX17048 (unmatched) |
+| [B38 · Fuel gauge · U5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c84430&block=B38)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0028](../functional_block_battery_fuel_gauge/example/example_0028/README.md) | [U5 MAX17048](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) |
 
 <a name="circuit-16"></a>
 ### Crystal · Y1 · CRYSTAL-48MHZ-SMD-2.0X1.6MM

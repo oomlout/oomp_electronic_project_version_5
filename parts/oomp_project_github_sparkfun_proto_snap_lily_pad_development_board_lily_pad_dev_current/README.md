@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **27 of 78 eligible references (34.6%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 183 other references. The PCB contains 232 footprints. The last render placed 22 component models. Check model coverage for U$33, U2, TEMPS0, LIGHTS0, JP1, SLIDEOFF0, U1, S3, VIBE2, LED-1, TEMP-0, U$5, BUTTONS0, U4, U$24, U$2, LIGHT-0, VIBE-0, D3, U$32, SLIDEON0, D2, U$47, BUTTON-0, U$6, U$8, U$20, LED-3, S1, TEMP+0, LED4, VIBE+0, TEMP2, U$32-0, LED-4, U3, U$7, LIGHT+0, LED-0, LED0, UNK3, JP2, LIGHT2, U$3, U$33+0, Y1, C2, S4, S2, M1, LED2, U$51, LED-2, B1, LED3, LED1.
+OOMP matched **30 of 47 eligible references (63.8%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 214 other references. The PCB contains 232 footprints. The last render placed 22 component models. Check model coverage for U$33, U2, TEMPS0, LIGHTS0, JP1, SLIDEOFF0, U1, S3, VIBE2, LED-1, TEMP-0, U$5, BUTTONS0, U4, U$24, U$2, LIGHT-0, VIBE-0, D3, U$32, SLIDEON0, D2, U$47, BUTTON-0, U$6, U$8, U$20, LED-3, S1, TEMP+0, LED4, VIBE+0, TEMP2, U$32-0, LED-4, U3, U$7, LIGHT+0, LED-0, LED0, UNK3, JP2, LIGHT2, U$3, U$33+0, Y1, C2, S4, S2, M1, LED2, U$51, LED-2, B1, LED3, LED1.
 
 ### Matched parts
 
@@ -52,61 +52,29 @@ OOMP matched **27 of 78 eligible references (34.6%)**. Those matches cover 13 di
 | R3 | 1 | [`electronic_resistor_0402_200_ohm`](https://oom.lt/electronic_resistor_0402_200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4, R5 | 2 | [`electronic_resistor_0402_100_ohm`](https://oom.lt/electronic_resistor_0402_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6 | 1 | [`electronic_resistor_0402_33_ohm`](https://oom.lt/electronic_resistor_0402_33_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| S1, S2 | 2 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | unmatched |
+| U2 | 1 | [`electronic_ic_sensor_analog_temperature_sot_23_microchip_technology_mcp9700t_e_tt`](https://oom.lt/electronic_ic_sensor_analog_temperature_sot_23_microchip_technology_mcp9700t_e_tt) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | B1 | Buzzer | BUZZER-CCV | No supported OOMP component family could be inferred. |
-| BUTTON-0 | SEWTAP8 | PETAL-SMALL | No supported OOMP component family could be inferred. |
-| BUTTONS0 | SEWTAP8 | PETAL-SMALL | No supported OOMP component family could be inferred. |
 | C2 | 47uF | EIA3528 | Component family was inferred, but package size was not. |
 | D2 | LED-TRICOLOR | LED-TRICOLOR-SMD | Component family was inferred, but package size was not. |
 | D3 | DIODESOD | SOD-323 | Component family was inferred, but package size was not. |
 | JP1 | LiPo | JST-2-SMD | No supported OOMP component family could be inferred. |
 | JP2 | ARDUINO_SERIAL_PROGRAMSMD | 1X06-SMD | PCB pad count or mounting type conflicts with the inferred part. |
-| LED-0 | SEWTAP6 | PETAL-SMALL-2SIDE | Component family was inferred, but package size was not. |
-| LED-1 | SEWTAP6 | PETAL-SMALL-2SIDE | Component family was inferred, but package size was not. |
-| LED-2 | SEWTAP6 | PETAL-SMALL-2SIDE | Component family was inferred, but package size was not. |
-| LED-3 | SEWTAP6 | PETAL-SMALL-2SIDE | Component family was inferred, but package size was not. |
-| LED-4 | SEWTAP6 | PETAL-SMALL-2SIDE | Component family was inferred, but package size was not. |
 | LIGHT2 | SEWTAP-NOHOLE2 | PETAL-NOHOLE-2SIDE | No supported OOMP component family could be inferred. |
-| LIGHT+0 | SEWTAP6 | PETAL-SMALL | No supported OOMP component family could be inferred. |
-| LIGHT-0 | SEWTAP6 | PETAL-SMALL | No supported OOMP component family could be inferred. |
-| LIGHTS0 | SEWTAP6 | PETAL-SMALL | No supported OOMP component family could be inferred. |
 | M1 | MOTORSMD | VIBE-MOTOR-10MM-SMD | No supported OOMP component family could be inferred. |
-| S1 | On/Off | AYZ0202 | No supported OOMP component family could be inferred. |
-| S2 | AYZ0202 | AYZ0202 | No supported OOMP component family could be inferred. |
 | S3 | TAC_SWITCHSMD | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
 | S4 | Reset | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
-| SLIDEOFF0 | SEWTAP8 | PETAL-SMALL | No supported OOMP component family could be inferred. |
-| SLIDEON0 | SEWTAP8 | PETAL-SMALL | No supported OOMP component family could be inferred. |
 | TEMP2 | SEWTAP-NOHOLE2 | PETAL-NOHOLE-2SIDE | No supported OOMP component family could be inferred. |
-| TEMP+0 | SEWTAP6 | PETAL-SMALL | No supported OOMP component family could be inferred. |
-| TEMP-0 | SEWTAP6 | PETAL-SMALL | No supported OOMP component family could be inferred. |
-| TEMPS0 | SEWTAP6 | PETAL-SMALL | No supported OOMP component family could be inferred. |
 | U1 | ATMEGA328 | TQFP32-08 | No supported OOMP component family could be inferred. |
-| U2 | MCP9700 | SOT23-3 | No supported OOMP component family could be inferred. |
 | U3 | TEMT6000 | TEMT6000-SEN | No supported OOMP component family could be inferred. |
 | U4 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U$2 | MOUSE-BITE-2 | MOUSE-BITE-2 | No supported OOMP component family could be inferred. |
-| U$3 | MOUSE-BITE-2 | MOUSE-BITE-2 | No supported OOMP component family could be inferred. |
-| U$5 | MOUSE-BITE-2 | MOUSE-BITE-2 | No supported OOMP component family could be inferred. |
-| U$6 | MOUSE-BITE-2 | MOUSE-BITE-2 | No supported OOMP component family could be inferred. |
-| U$7 | MOUSE-BITE-66 | MOUSE-BITE-6 | No supported OOMP component family could be inferred. |
-| U$8 | MOUSE-BITE-66 | MOUSE-BITE-6 | No supported OOMP component family could be inferred. |
-| U$20 | MOUSE-BITE-4 | MOUSE-BITE-4 | No supported OOMP component family could be inferred. |
-| U$24 | SEWTAP6 | PETAL-SMALL-2SIDE | No supported OOMP component family could be inferred. |
-| U$32 | MOUSE-BITE-2 | MOUSE-BITE-2 | No supported OOMP component family could be inferred. |
-| U$32-0 | SEWTAP6 | PETAL-SMALL | No supported OOMP component family could be inferred. |
-| U$33 | MOUSE-BITE-3 | MOUSE-BITE-3 | No supported OOMP component family could be inferred. |
-| U$33+0 | SEWTAP6 | PETAL-SMALL | No supported OOMP component family could be inferred. |
-| U$47 | MOUSE-BITE-2 | MOUSE-BITE-2 | No supported OOMP component family could be inferred. |
-| U$51 | MOUSE-BITE-66 | MOUSE-BITE-6 | No supported OOMP component family could be inferred. |
 | UNK3 | SEWTAP-NOHOLE2 | PETAL-NOHOLE-2SIDE | No supported OOMP component family could be inferred. |
 | VIBE2 | SEWTAP-NOHOLE2 | PETAL-NOHOLE-2SIDE | No supported OOMP component family could be inferred. |
-| VIBE+0 | SEWTAP6 | PETAL-SMALL | No supported OOMP component family could be inferred. |
-| VIBE-0 | SEWTAP6 | PETAL-SMALL | No supported OOMP component family could be inferred. |
 | Y1 | 8MHz | RESONATOR-SMD | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -123,7 +91,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5a61f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_proto_snap_lily_pad_development_board_lily_pad_dev_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [wearable](../../navigation/board_pattern/controller/wearable/README.md) / [example_0006](../board_pattern_controller_wearable/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [controller](../../navigation/board_pattern/controller/README.md) / [example_0010](../board_pattern_controller/example/example_0010/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lily Pad Dev modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -196,7 +164,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B14 · Temperature sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5a61f&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [temperature](../../navigation/functional_block/sensor/temperature/README.md) / [mcp9700](../../navigation/functional_block/sensor/temperature/mcp9700/README.md) / [example_0002](../functional_block_sensor_temperature_mcp9700/example/example_0002/README.md) | U2 MCP9700 (unmatched) |
+| [B14 · Temperature sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5a61f&block=B14)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [temperature](../../navigation/functional_block/sensor/temperature/README.md) / [mcp9700](../../navigation/functional_block/sensor/temperature/mcp9700/README.md) / [example_0002](../functional_block_sensor_temperature_mcp9700/example/example_0002/README.md) | [U2 MCP9700](https://oom.lt/electronic_ic_sensor_analog_temperature_sot_23_microchip_technology_mcp9700t_e_tt) |
 
 <a name="circuit-9"></a>
 ### Capacitor · 2 × 0.1uF · 2 × 4.7uF
@@ -281,8 +249,8 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B49 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5a61f&block=B49)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0688](../functional_block_input_switch/example/example_0688/README.md) | S2 AYZ0202 (unmatched) |
-| [B50 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5a61f&block=B50)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0689](../functional_block_input_switch/example/example_0689/README.md) | S1 On/Off (unmatched) |
+| [B49 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5a61f&block=B49)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0688](../functional_block_input_switch/example/example_0688/README.md) | [S2 AYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
+| [B50 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5a61f&block=B50)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0689](../functional_block_input_switch/example/example_0689/README.md) | [S1 On/Off](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 | [B51 · Switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d5a61f&block=B51)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0690](../functional_block_input_switch/example/example_0690/README.md) | S3 TAC_SWITCHSMD (unmatched) |
 
 <a name="circuit-17"></a>

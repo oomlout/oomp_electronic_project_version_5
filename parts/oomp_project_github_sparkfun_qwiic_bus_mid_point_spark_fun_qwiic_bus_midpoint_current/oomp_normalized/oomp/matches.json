@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "b84ac380028c00ca5033f9a41af90f80e4b348bcdc2b089903185847f5401942",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "5185bd74ffe1b7715f58cdfc6fac8b0efa8874e785857dabd628b3e09b77d472",
   "pcb_sha256": "83264509c2a0def4d111c5b021f8f49eff94b6da9844e401e9460126575c0d0c",
   "references": {
     "#GND1": {
@@ -1282,6 +1282,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+          "score": 0.1636,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
           "score": 0.1622,
           "reasons": [
@@ -1303,15 +1310,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0603_30_ohm",
-          "score": 0.1083,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0603_470_ohm",
-          "score": 0.1068,
+          "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+          "score": 0.1565,
           "reasons": [
             "same component family"
           ]
@@ -1382,7 +1382,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -1518,26 +1518,27 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_interface_differential_i2c_buffer_tssop_10_nxp_pca9615dpz",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_interface_differential_i2c_buffer_tssop_10_nxp_pca9615dpz",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "PCA9615",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U3": {
       "status": "unmatched",

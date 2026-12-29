@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "12356e3ae3cb9b615fc401807289ff18e008f636798dbf6d94fa91cda4b2b349",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "362018170eaa273a67ed738ec187e6754a81dbb2b227d3a06f73f77914b9481c",
   "pcb_sha256": "eea7f7ee27a27be3135e4d9fb1237092a9095019b24082e36123216e0b2854a0",
   "references": {
     "#GND1": {
@@ -934,7 +934,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -951,26 +951,27 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_microcontroller_enhanced_8051_sop_16_wch_ch552g",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "CH552G",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "USB1": {
       "status": "matched",

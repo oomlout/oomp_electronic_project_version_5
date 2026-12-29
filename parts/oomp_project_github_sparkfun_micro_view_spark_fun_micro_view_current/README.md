@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **14 of 21 eligible references (66.7%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 31 other references. The PCB contains 29 footprints. Assembly placement coverage is unavailable.
+OOMP matched **15 of 21 eligible references (71.4%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 31 other references. The PCB contains 29 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -29,6 +29,7 @@ OOMP matched **14 of 21 eligible references (66.7%)**. Those matches cover 6 dis
 | R1 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2 | 1 | [`electronic_resistor_0603_390000_ohm`](https://oom.lt/electronic_resistor_0603_390000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R4 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U1 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -37,7 +38,6 @@ OOMP matched **14 of 21 eligible references (66.7%)**. Those matches cover 6 dis
 | J1 | OLED_SCREEN | OLED-SCREEN | Component family was inferred, but package size was not. |
 | J2 | MICROVIEW-16 | MV-DIP16 | No supported OOMP component family could be inferred. |
 | OLED1 | OLED0.66 | OLED-0.66-64X48 | Component family was inferred, but package size was not. |
-| U1 | MIC5205 3.3V | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | SPX3819M5-L-5-0 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U3 | ATMEGA328P | TQFP32-08 | No supported OOMP component family could be inferred. |
 | Y2 | 16MHz | RESONATOR-SMD | No supported OOMP component family could be inferred. |
@@ -56,7 +56,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6b229a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_micro_view_spark_fun_micro_view_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_controller](../../navigation/board_pattern/display_controller/README.md) / [oled](../../navigation/board_pattern/display_controller/oled/README.md) / [example_0001](../board_pattern_display_controller_oled/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [oled](../../navigation/board_pattern/display/oled/README.md) / [example_0011](../board_pattern_display_oled/example/example_0011/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Micro View modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -99,7 +99,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6b229a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5205](../../navigation/functional_block/power_supply/linear_regulator/mic5205/README.md) / [example_0009](../functional_block_power_supply_linear_regulator_mic5205/example/example_0009/README.md)<br>↳ Output bypass · C2 1.0uF · 3.3V to GND<br>↳ Output bypass · C3 0.1uF · 3.3V to GND | U1 MIC5205 3.3V (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B4 · Linear regulator · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6b229a&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5205](../../navigation/functional_block/power_supply/linear_regulator/mic5205/README.md) / [example_0009](../functional_block_power_supply_linear_regulator_mic5205/example/example_0009/README.md)<br>↳ Output bypass · C2 1.0uF · 3.3V to GND<br>↳ Output bypass · C3 0.1uF · 3.3V to GND | [U1 MIC5205 3.3V](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5205_3_3ym5_tr) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-5"></a>
 ### Reference filter · C8 · 0.1uF

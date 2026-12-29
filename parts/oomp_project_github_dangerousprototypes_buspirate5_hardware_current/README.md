@@ -133,7 +133,7 @@ The last fabrication report lists **52 DRC violations** (15 errors and 37 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ac0d97) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [bus_analyzer](../../navigation/board_pattern/interface/bus_analyzer/README.md) / [example_0002](../board_pattern_interface_bus_analyzer/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [bus_analyzer](../../navigation/board_pattern/interface/bus_analyzer/README.md) / [example_0002](../board_pattern_interface_bus_analyzer/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="buspirate5_hardware modules">](oomp_normalized/presentation/module_square.svg)
 

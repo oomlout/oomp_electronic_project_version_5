@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **18 of 24 eligible references (75.0%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 83 other references. The PCB contains 79 footprints. Assembly placement coverage is unavailable.
+OOMP matched **20 of 24 eligible references (83.3%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 83 other references. The PCB contains 79 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -27,6 +27,7 @@ OOMP matched **18 of 24 eligible references (75.0%)**. Those matches cover 13 di
 | C3 | 1 | [`electronic_capacitor_0805_22_micro_farad`](https://oom.lt/electronic_capacitor_0805_22_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C4 | 1 | [`electronic_capacitor_0603_470_pico_farad`](https://oom.lt/electronic_capacitor_0603_470_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C6 | 1 | [`electronic_capacitor_0603_10_micro_farad`](https://oom.lt/electronic_capacitor_0603_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| C7 | 1 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | J1, J2, JP3 | 3 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | J3, J4 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -36,16 +37,15 @@ OOMP matched **18 of 24 eligible references (75.0%)**. Those matches cover 13 di
 | R4 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5 | 1 | [`electronic_resistor_0603_1800000_ohm`](https://oom.lt/electronic_resistor_0603_1800000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R6 | 1 | [`electronic_resistor_0603_200000_ohm`](https://oom.lt/electronic_resistor_0603_200000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U1 | 1 | [`electronic_ic_interface_bidirectional_level_translator_4_bit_tssop_14_texas_instruments_txb0104pwr`](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_tssop_14_texas_instruments_txb0104pwr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C7 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
 | L1 | 2.2µH/±20%/1.5A | INDUCTOR_2.2UH | No supported OOMP component family could be inferred. |
 | R1 |   | AXIAL-0.3 | Component family was inferred, but package size was not. |
-| U1 | TXB0104 | TSSOP14 | No supported OOMP component family could be inferred. |
-| U2 | TPS61200 | QFN-10_PAD | No supported OOMP component family could be inferred. |
+| U2 | TPS61200 | QFN-10_PAD | Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads. |
 | U3 | MIC5205(ADJ) | SOT23-5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -62,7 +62,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c63b8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_single_supply_logic_level_converter_single_supply_logic_level_converter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [level_translation](../../navigation/board_pattern/interface/level_translation/README.md) / [example_0004](../board_pattern_interface_level_translation/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [level_translation](../../navigation/board_pattern/interface/level_translation/README.md) / [example_0004](../board_pattern_interface_level_translation/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Single Supply Logic Level Converter modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -81,7 +81,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c63b8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps61200](../../navigation/functional_block/power_supply/switching_converter/boost/tps61200/README.md) / [example_0001](../functional_block_power_supply_switching_converter_boost_tps61200/example/example_0001/README.md)<br>↳ Input bypass · C6 10uF · VIN to GND<br>↳ Output bypass · C3 22uF · 5V to GND | U2 TPS61200 (unmatched) · L1 2.2µH/±20%/1.5A (unmatched) · [C6 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c63b8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [tps61200](../../navigation/functional_block/power_supply/switching_converter/boost/tps61200/README.md) / [example_0001](../functional_block_power_supply_switching_converter_boost_tps61200/example/example_0001/README.md)<br>↳ Input bypass · C6 10uF · VIN to GND<br>↳ Output bypass · C3 22uF · 5V to GND | [U2 TPS61200](https://oom.lt/electronic_ic_power_management_adjustable_boost_converter_vson_10_texas_instruments_tps61200drcr) (candidate) · L1 2.2µH/±20%/1.5A (unmatched) · [C6 10uF](https://oom.lt/electronic_capacitor_0603_10_micro_farad) · [C3 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-2"></a>
 ### Feedback · R5 · 1.8M
@@ -97,7 +97,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Linear regulator · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c63b8&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [adjustable](../../navigation/functional_block/power_supply/linear_regulator/adjustable/README.md) / [example_0005](../functional_block_power_supply_linear_regulator_adjustable/example/example_0005/README.md)<br>↳ Output bypass · C7 10uF · VCCA to GND | U3 MIC5205(ADJ) (unmatched) · C7 10uF (unmatched) · [R3 13k](https://oom.lt/electronic_resistor_0603_13000_ohm) · R1   (unmatched) · [R2 22k](https://oom.lt/electronic_resistor_0603_22000_ohm) · [C4 470pF](https://oom.lt/electronic_capacitor_0603_470_pico_farad) |
+| [B3 · Linear regulator · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c63b8&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [adjustable](../../navigation/functional_block/power_supply/linear_regulator/adjustable/README.md) / [example_0005](../functional_block_power_supply_linear_regulator_adjustable/example/example_0005/README.md)<br>↳ Output bypass · C7 10uF · VCCA to GND | U3 MIC5205(ADJ) (unmatched) · [C7 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) · [R3 13k](https://oom.lt/electronic_resistor_0603_13000_ohm) · R1   (unmatched) · [R2 22k](https://oom.lt/electronic_resistor_0603_22000_ohm) · [C4 470pF](https://oom.lt/electronic_capacitor_0603_470_pico_farad) |
 
 <a name="circuit-4"></a>
 ### Supply LED · D1 · RED
@@ -139,7 +139,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Txb0104 · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c63b8&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0104](../../navigation/functional_block/level_translation/integrated/txb0104/README.md) / [example_0003](../functional_block_level_translation_integrated_txb0104/example/example_0003/README.md)<br>↳ Local bypass · C1 0.1uF · VCCA to GND (inferred, 2.34 mm) | U1 TXB0104 (unmatched) |
+| [B11 · Txb0104 · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c63b8&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0104](../../navigation/functional_block/level_translation/integrated/txb0104/README.md) / [example_0003](../functional_block_level_translation_integrated_txb0104/example/example_0003/README.md)<br>↳ Local bypass · C1 0.1uF · VCCA to GND (inferred, 2.34 mm) | [U1 TXB0104](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_tssop_14_texas_instruments_txb0104pwr) |
 | [B12 · Local bypass for U1 (inferred) · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c63b8&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1102](../functional_block_power_supply_bypass/example/example_1102/README.md) | [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-9"></a>

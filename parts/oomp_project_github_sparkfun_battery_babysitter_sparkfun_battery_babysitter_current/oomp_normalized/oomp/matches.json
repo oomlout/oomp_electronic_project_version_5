@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "2577a4e00d25165d8647aed0421ae46f4dc69afe8f96cf2fc98b70bde9afa873",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "41850c2b6da7397776dcdc27bd7272d8656a59d3593014b7e57910fe4d0c94b7",
   "pcb_sha256": "8e544dd3ca6ba648f2239a12b0830180374622f69f22e08b49ece8de5112c18e",
   "references": {
     "#GND1": {
@@ -741,6 +741,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.1943,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_connector_micro_sd_friction_fit_micro_sd_friction_fit",
           "score": 0.1783,
           "reasons": [
@@ -757,13 +764,6 @@
         {
           "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
           "score": 0.1648,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-          "score": 0.1468,
           "reasons": [
             "same component family"
           ]
@@ -1070,7 +1070,7 @@
           ]
         },
         {
-          "oomp_id": "electronic_resistor_0603_5_1_ohm",
+          "oomp_id": "electronic_resistor_0603_2_1_ohm",
           "score": 0.1278,
           "reasons": [
             "same component family"
@@ -1193,7 +1193,7 @@
           ]
         },
         {
-          "oomp_id": "electronic_resistor_0603_5_1_ohm",
+          "oomp_id": "electronic_resistor_0603_2_1_ohm",
           "score": 0.145,
           "reasons": [
             "same component family"
@@ -1263,7 +1263,7 @@
           ]
         },
         {
-          "oomp_id": "electronic_resistor_0603_5_1_ohm",
+          "oomp_id": "electronic_resistor_0603_2_1_ohm",
           "score": 0.145,
           "reasons": [
             "same component family"
@@ -1272,10 +1272,10 @@
       ]
     },
     "R7": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_1100_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_1100_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1284,55 +1284,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0603_100_ohm",
-          "score": 0.8165,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_9100_ohm",
-          "score": 0.8162,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_5100_ohm",
-          "score": 0.816,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_1000_ohm",
-          "score": 0.8158,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_1200_ohm",
-          "score": 0.8158,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R8": {
       "status": "matched",
@@ -1386,10 +1340,10 @@
       "candidates": []
     },
     "R11": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_0_01_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_1206_0_01_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1398,51 +1352,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_2512_0_015_ohm",
-          "score": 0.623,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_0_05_ohm",
-          "score": 0.5092,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_1_ohm_5_percent",
-          "score": 0.3743,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_1000_ohm_5_percent",
-          "score": 0.3722,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_10000_ohm_5_percent",
-          "score": 0.3685,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R12": {
       "status": "matched",
@@ -1746,7 +1658,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1763,7 +1675,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },

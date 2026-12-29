@@ -59,7 +59,7 @@ OOMP matched **24 of 32 eligible references (75.0%)**. Those matches cover 10 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | CONN1 | STEMMA_I2C_QTSKINNY | JST_SH4_SKINNY | Component family was inferred, but package size was not. |
-| D2 | NSR0320 | SOD-323_MINI | Component family was inferred, but package size was not. |
+| D2 | NSR0320 | SOD-323_MINI | different land dimensions |
 | LED1 | WS2812B_SK6805_1515 | SK6805_1515 | Component family was inferred, but package size was not. |
 | SW2 | SWITCH_SPST_TACT_RA | SPST_TACTILE_RA | No supported OOMP component family could be inferred. |
 | SW3 | SWITCH_SPST_TACT_RA | SPST_TACTILE_RA | No supported OOMP component family could be inferred. |
@@ -85,7 +85,7 @@ The last fabrication report lists **255 DRC violations** (87 errors and 168 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_trinkey_qt2040_pcb_adafruit_qt2040_trinkey_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_i2c](../../navigation/board_pattern/interface/usb_i2c/README.md) / [example_0001](../board_pattern_interface_usb_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_i2c](../../navigation/board_pattern/interface/usb_i2c/README.md) / [example_0001](../board_pattern_interface_usb_i2c/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit QT2040 Trinkey modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -109,7 +109,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Boot · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0003](../functional_block_programming_boot/example/example_0003/README.md) | SW3 SWITCH_SPST_TACT_RA (unmatched) · D2   NSR0320 (unmatched) · [R16 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B2 · Boot · SW3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b7d51&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot](../../navigation/functional_block/programming/boot/README.md) / [example_0003](../functional_block_programming_boot/example/example_0003/README.md) | SW3 SWITCH_SPST_TACT_RA (unmatched) · [D2   NSR0320](https://oom.lt/electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g) (candidate) · [R16 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
 
 <a name="circuit-3"></a>
 ### Usb filter · X1 · USB_TYPEAPCB

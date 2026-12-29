@@ -76,7 +76,7 @@ The last fabrication report lists **50 DRC violations** (17 errors and 33 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=640a48) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_co_sensor_mq7_breakout_hardware_design_sensor_gas_mq7_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [example_0028](../board_pattern_sensor_breakout/example/example_0028/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [gas](../../navigation/board_pattern/sensor/gas/README.md) / [carbon_monoxide](../../navigation/board_pattern/sensor/gas/carbon_monoxide/README.md) / [example_0002](../board_pattern_sensor_gas_carbon_monoxide/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="MQ7 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

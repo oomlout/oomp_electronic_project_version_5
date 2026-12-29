@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "a02aa387bf42caf255a991eddaec9e7ad455ecfffe7417f182da76b631f2067e",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "b62b2dffc565f4e5178d4bcfaddb40b9a99705a067b80482ce663c1187890a10",
   "pcb_sha256": "05ef09f380d9d4a7ac0950817e4b124d84f26e1b684854d93622dd5e3f2ebb94",
   "references": {
     "#PWR01": {
@@ -820,38 +820,40 @@
       "candidates": []
     },
     "IC2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_0_8_volt_tsot_23_5_richtek_rt9080n_08gj5",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_0_8_volt_tsot_23_5_richtek_rt9080n_08gj5",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "RT9080N-08GJ5",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "IC3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_converter_analog_to_digital_converter_vssop_8_texas_instruments_adc101c021cimm_nopb",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_converter_analog_to_digital_converter_vssop_8_texas_instruments_adc101c021cimm_nopb",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "ADC101C021",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "J1": {
       "status": "matched",
@@ -1451,10 +1453,10 @@
       "candidates": []
     },
     "R1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_13700_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_13700_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1463,50 +1465,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_15000_ohm",
-          "score": 0.7039,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_12000_ohm",
-          "score": 0.6912,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_18000_ohm",
-          "score": 0.6485,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
-          "score": 0.6358,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_20000_ohm",
-          "score": 0.6164,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R2": {
       "status": "matched",

@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 32 eligible references (75.0%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 47 footprints. The last render placed 19 component models. Check model coverage for B1, IC1, M1, LED3, LED1, JP5, U$2, RESET0, LED2, U3, Y1, U2, LED4.
+OOMP matched **26 of 32 eligible references (81.2%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 47 footprints. The last render placed 19 component models. Check model coverage for B1, IC1, M1, LED3, LED1, JP5, U$2, RESET0, LED2, U3, Y1, U2, LED4.
 
 ### Matched parts
 
@@ -46,6 +46,7 @@ OOMP matched **24 of 32 eligible references (75.0%)**. Those matches cover 12 di
 | C1, C6, C8 | 3 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C5, C7 | 2 | [`electronic_capacitor_0805_100_nano_farad`](https://oom.lt/electronic_capacitor_0805_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | CN1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC1 | 1 | [`electronic_ic_clock_management_real_time_clock_calendar_soic_8_nxp_pcf8523t_1_118`](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_soic_8_nxp_pcf8523t_1_118) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_10_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -55,17 +56,16 @@ OOMP matched **24 of 32 eligible references (75.0%)**. Those matches cover 12 di
 | LED2, LED4 | 2 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | R1, R2, R5, R8 | 4 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3, R4, R6, R7 | 4 | [`electronic_resistor_0805_1000_ohm`](https://oom.lt/electronic_resistor_0805_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U3 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | B1 | CR1220 | CR1220 | No supported OOMP component family could be inferred. |
-| IC1 | PCF8523T | SOIC8_150MIL | No supported OOMP component family could be inferred. |
 | M1 | ARDUINO_R3_ICSP_NODIM | ARDUINOR3_ICSP_NODIM | No supported OOMP component family could be inferred. |
-| RESET0 | Reset | EVQ-Q2_SMALLER | PCB pad count or mounting type conflicts with the inferred part. |
+| RESET0 | Reset | EVQ-Q2_SMALLER | net conflict |
 | U2 | 4050 | SOIC16 | No supported OOMP component family could be inferred. |
-| U3 | MIC5225-3.3 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U$2 | SDMMC06132 | 06132 | No supported OOMP component family could be inferred. |
 | Y1 | 32.768kHz | CRYSTAL_8X3.8 | Component family was inferred, but package size was not. |
 
@@ -87,7 +87,7 @@ The last fabrication report lists **298 DRC violations** (74 errors and 224 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=74b4f3) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_data_logger_shield_smt_datalogger_shield_rev_c_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [rtc](../../navigation/board_pattern/data_logger/rtc/README.md) / [example_0002](../board_pattern_data_logger_rtc/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [rtc](../../navigation/board_pattern/data_logger/rtc/README.md) / [example_0002](../board_pattern_data_logger_rtc/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SMT Datalogger Shield Rev C modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -103,7 +103,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Realtime · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=74b4f3&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [pcf8523](../../navigation/functional_block/clock/realtime/pcf8523/README.md) / [example_0005](../functional_block_clock_realtime_pcf8523/example/example_0005/README.md)<br>↳ Local bypass · C1 10uF · Net-(IC1-VDD) to GND | IC1 PCF8523T (unmatched) · Y1 32.768kHz (unmatched) · B1 CR1220 (unmatched) · [R8 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B1 · Realtime · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=74b4f3&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [pcf8523](../../navigation/functional_block/clock/realtime/pcf8523/README.md) / [example_0005](../functional_block_clock_realtime_pcf8523/example/example_0005/README.md)<br>↳ Local bypass · C1 10uF · Net-(IC1-VDD) to GND | [IC1 PCF8523T](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_soic_8_nxp_pcf8523t_1_118) · Y1 32.768kHz (unmatched) · B1 CR1220 (unmatched) · [R8 10K](https://oom.lt/electronic_resistor_0805_10000_ohm) · [C1 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Activity · 2 × red · green
@@ -130,7 +130,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Linear regulator · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=74b4f3&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/mic5225/README.md) / [example_0007](../functional_block_power_supply_linear_regulator_mic5225/example/example_0007/README.md)<br>↳ Input bypass · C5 0.1uF · +5V to GND<br>↳ Input bypass · C6 10uF · +5V to GND<br>↳ Output bypass · C8 10uF · +3V3 to GND | U3 MIC5225-3.3 (unmatched) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
+| [B6 · Linear regulator · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=74b4f3&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5225](../../navigation/functional_block/power_supply/linear_regulator/mic5225/README.md) / [example_0007](../functional_block_power_supply_linear_regulator_mic5225/example/example_0007/README.md)<br>↳ Input bypass · C5 0.1uF · +5V to GND<br>↳ Input bypass · C6 10uF · +5V to GND<br>↳ Output bypass · C8 10uF · +3V3 to GND | [U3 MIC5225-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0805_100_nano_farad) · [C6 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C8 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) |
 
 <a name="circuit-5"></a>
 ### I2c bias · 2 × 10K
@@ -234,7 +234,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B28 · Reset · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=74b4f3&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0046](../functional_block_programming_reset/example/example_0046/README.md) | RESET0 Reset (unmatched) |
+| [B28 · Reset · RESET0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=74b4f3&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [reset](../../navigation/functional_block/programming/reset/README.md) / [example_0046](../functional_block_programming_reset/example/example_0046/README.md) | [RESET0 Reset](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) (candidate) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

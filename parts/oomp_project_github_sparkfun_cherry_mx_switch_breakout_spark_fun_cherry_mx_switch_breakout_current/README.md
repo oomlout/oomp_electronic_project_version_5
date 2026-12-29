@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **6 of 10 eligible references (60.0%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 6 other references. The PCB contains 16 footprints. The last render placed 6 component models. Check model coverage for S1.
+OOMP matched **6 of 9 eligible references (66.7%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 7 other references. The PCB contains 16 footprints. The last render placed 6 component models. Check model coverage for S1.
 
 ### Matched parts
 
@@ -46,7 +46,6 @@ OOMP matched **6 of 10 eligible references (60.0%)**. Those matches cover 2 dist
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| R1 | DNP | AXIAL-0.1 | Component family was inferred, but package size was not. |
 | S1 | CHERRY-MX-LED | CHERRY-MX-LED | Component family was inferred, but package size was not. |
 | STANDOFF1 | STAND-OFF2-56 | STAND-OFF-2-56 | Component family was inferred, but package size was not. |
 | STANDOFF2 | STAND-OFF2-56 | STAND-OFF-2-56 | Component family was inferred, but package size was not. |
@@ -65,7 +64,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f6d889) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_cherry_mx_switch_breakout_spark_fun_cherry_mx_switch_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0030](../board_pattern_input/example/example_0030/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [switch](../../navigation/board_pattern/input/switch/README.md) / [example_0008](../board_pattern_input_switch/example/example_0008/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Cherry MX Switch Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

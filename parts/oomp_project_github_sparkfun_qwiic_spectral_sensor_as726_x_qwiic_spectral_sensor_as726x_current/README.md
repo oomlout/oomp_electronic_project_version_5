@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **14 of 22 eligible references (63.6%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 38 other references. The PCB contains 32 footprints. The last render placed 10 component models. Check model coverage for J4, U3, J2, D2, JP1, J1, JP4, U1, J5, D4. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **14 of 19 eligible references (73.7%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 41 other references. The PCB contains 32 footprints. The last render placed 10 component models. Check model coverage for J4, U3, J2, D2, JP1, J1, JP4, U1, J5, D4. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -56,9 +56,6 @@ OOMP matched **14 of 22 eligible references (63.6%)**. Those matches cover 9 dis
 | D2 | White, 60mA | SUPER_BRIGHT_SMD_LED_3014 | Component family was inferred, but package size was not. |
 | D4 | Incandescent | LED_5MM_NOSILK | Component family was inferred, but package size was not. |
 | J2 | Serial Interface | FTDI_BASIC | No supported OOMP component family could be inferred. |
-| J5 | Flash Programming | 2X3_TEST_POINTS | No supported OOMP component family could be inferred. |
-| JP1 | JUMPER-SMT_3_2-NC_PASTE_SILK | SMT-JUMPER_3_2-NC_PASTE_SILK | No supported OOMP component family could be inferred. |
-| JP4 | JUMPER-SMT_2_NC_PASTE_NO-SILK | SMT-JUMPER_2_NC_PASTE_NO-SILK | No supported OOMP component family could be inferred. |
 | U1 | IR | LGA20 | No supported OOMP component family could be inferred. |
 | U3 | 4MB Flash | SO08 | No supported OOMP component family could be inferred. |
 
@@ -76,7 +73,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=80ec79) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_spectral_sensor_as726_x_qwiic_spectral_sensor_as726x_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0160](../board_pattern_sensor_breakout_i2c/example/example_0160/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [optical](../../navigation/board_pattern/sensor/optical/README.md) / [spectral](../../navigation/board_pattern/sensor/optical/spectral/README.md) / [example_0003](../board_pattern_sensor_optical_spectral/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic Spectral Sensor AS726x modules">](oomp_normalized/presentation/module_square.svg)
 

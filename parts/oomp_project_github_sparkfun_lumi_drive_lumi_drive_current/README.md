@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **30 of 48 eligible references (62.5%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 88 other references. The PCB contains 91 footprints. The last render placed 25 component models. Check model coverage for FB1, J6, S2, Y1, U4, U1, S1, J8, D3, J3, D1, U2, Q1, J4, TP3, TP4, TP2, TP5, TP1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **31 of 43 eligible references (72.1%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 93 other references. The PCB contains 91 footprints. The last render placed 25 component models. Check model coverage for FB1, J6, S2, Y1, U4, U1, S1, J8, D3, J3, D1, U2, Q1, J4, TP3, TP4, TP2, TP5, TP1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,6 +49,7 @@ OOMP matched **30 of 48 eligible references (62.5%)**. Those matches cover 16 di
 | H1, H2, H3, H4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | J1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J5 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| Q1 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | R1, R2 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0603_2000_ohm`](https://oom.lt/electronic_resistor_0603_2000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4, R5, R10 | 3 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -67,17 +68,11 @@ OOMP matched **30 of 48 eligible references (62.5%)**. Those matches cover 16 di
 | J4 | CONN_02SMALL_POKEHOME | 1X02_POKEHOME | PCB pad count or mounting type conflicts with the inferred part. |
 | J6 | JST_2MM_MALE | JST-2-SMD | No supported OOMP component family could be inferred. |
 | J8 | USB_C16PIN | USB-C-16P | Component family was inferred, but package size was not. |
-| Q1 | 2.5A/30V/105mΩ | SOT23-3 | Component family was inferred, but package size was not. |
 | S1 | RESET | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | S2 | BTN2 | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
-| TP1 | TP-SWDIO | PAD.03X.05 | No supported OOMP component family could be inferred. |
-| TP2 | TP-SWCLK | PAD.03X.05 | No supported OOMP component family could be inferred. |
-| TP3 | TP-!RESET! | PAD.03X.05 | No supported OOMP component family could be inferred. |
-| TP4 | TP-3.3V | PAD.03X.05 | No supported OOMP component family could be inferred. |
-| TP5 | TP-GND | PAD.03X.05 | No supported OOMP component family could be inferred. |
 | U1 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U2 | ATSAMD21G-A | TQFP-48 | No supported OOMP component family could be inferred. |
-| U4 | W25Q32FV | SOIC-8 | No supported OOMP component family could be inferred. |
+| U2 | ATSAMD21G-A | TQFP-48 | Verify memory size and revision |
+| U4 | W25Q32FV | SOIC-8 | different contact centres |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -93,7 +88,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16af89) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lumi_drive_lumi_drive_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting_controller](../../navigation/board_pattern/lighting_controller/README.md) / [spi](../../navigation/board_pattern/lighting_controller/spi/README.md) / [example_0001](../board_pattern_lighting_controller_spi/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [controller](../../navigation/board_pattern/lighting/controller/README.md) / [example_0007](../board_pattern_lighting_controller/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lumi Drive modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -118,7 +113,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Source selection · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16af89&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [source_selection](../../navigation/functional_block/power_supply/source_selection/README.md) / [example_0004](../functional_block_power_supply_source_selection/example/example_0004/README.md) | Q1 2.5A/30V/105mΩ (unmatched) · D1 1A/23V/620mV (unmatched) |
+| [B2 · Source selection · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16af89&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [source_selection](../../navigation/functional_block/power_supply/source_selection/README.md) / [example_0004](../functional_block_power_supply_source_selection/example/example_0004/README.md) | [Q1 2.5A/30V/105mΩ](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) · D1 1A/23V/620mV (unmatched) |
 
 <a name="circuit-3"></a>
 ### Charger · U1 · MCP73831
@@ -162,7 +157,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16af89&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21ga](../../navigation/functional_block/controller/microcontroller/atsamd21ga/README.md) / [example_0001](../functional_block_controller_microcontroller_atsamd21ga/example/example_0001/README.md)<br>↳ Local bypass · C12 0.1uF · 3.3V to GND (inferred, 2.90 mm)<br>↳ Local bypass · C4 0.1uF · 3.3V to GND | U2 ATSAMD21G-A (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B9 · Microcontroller · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16af89&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [microcontroller](../../navigation/functional_block/controller/microcontroller/README.md) / [atsamd21ga](../../navigation/functional_block/controller/microcontroller/atsamd21ga/README.md) / [example_0001](../functional_block_controller_microcontroller_atsamd21ga/example/example_0001/README.md)<br>↳ Local bypass · C12 0.1uF · 3.3V to GND (inferred, 2.90 mm)<br>↳ Local bypass · C4 0.1uF · 3.3V to GND | [U2 ATSAMD21G-A](https://oom.lt/electronic_ic_microcontroller_arm_cortex_m0_plus_tqfp_48_microchip_atsamd21g18a_au) (candidate) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C5 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 | [B22 · Local bypass for U2 (inferred) · C12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16af89&block=B22)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1051](../functional_block_power_supply_bypass/example/example_1051/README.md) | [C12 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-9"></a>
@@ -249,7 +244,7 @@ A header exposes board signals on a row or grid of contacts.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B21 · Flash · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16af89&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [flash](../../navigation/functional_block/memory/flash/README.md) / [example_0045](../functional_block_memory_flash/example/example_0045/README.md)<br>↳ Local bypass · C14 0.1uF · 3.3V to GND (inferred, 3.23 mm) | U4 W25Q32FV (unmatched) |
+| [B21 · Flash · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16af89&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [flash](../../navigation/functional_block/memory/flash/README.md) / [example_0045](../functional_block_memory_flash/example/example_0045/README.md)<br>↳ Local bypass · C14 0.1uF · 3.3V to GND (inferred, 3.23 mm) | [U4 W25Q32FV](https://oom.lt/electronic_ic_memory_serial_flash_32_megabit_soic_8_wide_winbond_w25q32fvssig) (candidate) |
 | [B23 · Local bypass for U4 (inferred) · C14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=16af89&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1051](../functional_block_power_supply_bypass/example/example_1051/README.md) | [C14 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-20"></a>

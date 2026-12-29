@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "b965e52e936f1f069218b7abe533b97f3ea384f21872a467054c8b2e82de8a5f",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "723686d0fca6bd7ac014f028db7027345d38dbc969f9a2359ba144cd6dd09df5",
   "pcb_sha256": "163a1e2eb8b301e64eff95bfe68847083655cc35b20e70cdf0723850075e1b51",
   "references": {
     "#GND1": {
@@ -947,6 +947,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+          "score": 0.172,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
           "score": 0.1706,
           "reasons": [
@@ -961,15 +968,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0603_30_ohm",
-          "score": 0.1125,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0603_470_ohm",
-          "score": 0.1109,
+          "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+          "score": 0.1636,
           "reasons": [
             "same component family"
           ]
@@ -1389,21 +1389,22 @@
       "candidates": []
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_boost_converter_msop_8_diodes_incorporated_pam2401scadj",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_boost_converter_msop_8_diodes_incorporated_pam2401scadj",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "PAM2401",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$1": {
       "status": "not_applicable",

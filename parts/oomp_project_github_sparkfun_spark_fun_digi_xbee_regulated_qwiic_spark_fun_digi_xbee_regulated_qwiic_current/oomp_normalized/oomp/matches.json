@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "77cc6cddf0be6824a9b600c5e3305fe3f14dea75ed2205ee07e23a45ad8c6961",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "05c868140c0d9b60bba98d1c385269e830503888924311fe061b79cb38da1082",
   "pcb_sha256": "a361f47b5b20acdafc53fac1a111a3ca2edb057c3d50e320904f0246a2f79f87",
   "references": {
     "#GND1": {
@@ -412,10 +412,10 @@
       "candidates": []
     },
     "C1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_1210_10_micro_farad",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_capacitor_1210_10_micro_farad",
       "inferred": {
         "kind": "capacitor",
@@ -424,50 +424,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
-          "score": 0.7309,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_2012_avx_r_tantalum_10_micro_farad_6_3_volt_avx_tajr106m006rnej",
-          "score": 0.7306,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_6_3_mm_diameter_11_mm_tall_electrolytic_10_micro_farad_100_volt",
-          "score": 0.7306,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej",
-          "score": 0.7301,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_25_volt_avx_tajb106k025rnej",
-          "score": 0.7301,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "C2": {
       "status": "matched",
@@ -963,6 +922,20 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_inductor_0402_3_9_nano_henry",
+          "score": 0.1818,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_inductor_0402_3_3_nano_henry",
+          "score": 0.1777,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_inductor_0603_30_ohm",
           "score": 0.1233,
           "reasons": [
@@ -977,22 +950,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_inductor_0603_33_nano_henry",
+          "oomp_id": "electronic_inductor_0402_68_nano_henry",
           "score": 0.1079,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0805_1_micro_henry",
-          "score": 0.1079,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0603_10_micro_henry",
-          "score": 0.1068,
           "reasons": [
             "same component family"
           ]
@@ -1238,21 +1197,22 @@
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_buck_converter_3_3_volt_tsot_23_6_diodes_incorporated_ap63203wu_7",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_buck_converter_3_3_volt_tsot_23_6_diodes_incorporated_ap63203wu_7",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "AP63203",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$1": {
       "status": "not_applicable",

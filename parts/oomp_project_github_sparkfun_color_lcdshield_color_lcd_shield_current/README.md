@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **15 of 26 eligible references (57.7%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 22 other references. The PCB contains 32 footprints. The last render placed 15 component models. Check model coverage for U$1, DIGITAL_0_7, L1, U1, D1, S4, S1, R4, C3, DIGITAL_8_13, S3.
+OOMP matched **17 of 26 eligible references (65.4%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 22 other references. The PCB contains 32 footprints. The last render placed 15 component models. Check model coverage for U$1, DIGITAL_0_7, L1, U1, D1, S4, S1, R4, C3, DIGITAL_8_13, S3.
 
 ### Matched parts
 
@@ -42,9 +42,11 @@ OOMP matched **15 of 26 eligible references (57.7%)**. Those matches cover 7 dis
 | ANALOG0, POWER0 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C1 | 1 | [`electronic_capacitor_0402_1_nano_farad`](https://oom.lt/electronic_capacitor_0402_1_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C2 | 1 | [`electronic_capacitor_0402_100_nano_farad`](https://oom.lt/electronic_capacitor_0402_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1 | 1 | [`electronic_diode_schottky_sma_onsemi_mbra140t3g`](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | R1, R5, R7, R9, R11 | 5 | [`electronic_resistor_0402_3300_ohm`](https://oom.lt/electronic_resistor_0402_3300_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2 | 1 | [`electronic_resistor_0402_15000_ohm`](https://oom.lt/electronic_resistor_0402_15000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0402_180_ohm`](https://oom.lt/electronic_resistor_0402_180_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R4 | 1 | [`electronic_resistor_0402_0_27_ohm`](https://oom.lt/electronic_resistor_0402_0_27_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R6, R8, R10, R12 | 4 | [`electronic_resistor_0402_1800_ohm`](https://oom.lt/electronic_resistor_0402_1800_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
@@ -52,11 +54,9 @@ OOMP matched **15 of 26 eligible references (57.7%)**. Those matches cover 7 dis
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | C3 | 100uF | EIA7343 | Component family was inferred, but package size was not. |
-| D1 | MBRA140 | SMA-DIODE | Component family was inferred, but package size was not. |
 | DIGITAL_0_7 | M08 | 1X08 | Component family was inferred, but package size was not. |
 | DIGITAL_8_13 | M08 | 1X08 | Component family was inferred, but package size was not. |
 | L1 | 220uH | NPI75C | Component family was inferred, but package size was not. |
-| R4 | .27 | 0402-RES | The exact normalized component is not present in the OOMP parts directory. |
 | S1 | TAC_SWITCHSMD | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
 | S3 | TAC_SWITCHSMD | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
 | S4 | TAC_SWITCHSMD | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
@@ -77,7 +77,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=252661) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_color_lcdshield_color_lcd_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [spi](../../navigation/board_pattern/display_breakout/spi/README.md) / [example_0011](../board_pattern_display_breakout_spi/example/example_0011/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [lcd](../../navigation/board_pattern/display/lcd/README.md) / [example_0002](../board_pattern_display_lcd/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Color LCD Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -96,7 +96,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=252661&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [mc34063](../../navigation/functional_block/power_supply/switching_converter/boost/mc34063/README.md) / [example_0001](../functional_block_power_supply_switching_converter_boost_mc34063/example/example_0001/README.md) | U1 MC34063SMD (unmatched) · L1 220uH (unmatched) · D1 MBRA140 (unmatched) · [R1 3.3k](https://oom.lt/electronic_resistor_0402_3300_ohm) · [R2 15k](https://oom.lt/electronic_resistor_0402_15000_ohm) · [R3 180](https://oom.lt/electronic_resistor_0402_180_ohm) · R4 .27 (unmatched) · [C1 1nF](https://oom.lt/electronic_capacitor_0402_1_nano_farad) · [C2 .1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · C3 100uF (unmatched) |
+| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=252661&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [mc34063](../../navigation/functional_block/power_supply/switching_converter/boost/mc34063/README.md) / [example_0001](../functional_block_power_supply_switching_converter_boost_mc34063/example/example_0001/README.md) | U1 MC34063SMD (unmatched) · L1 220uH (unmatched) · [D1 MBRA140](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) · [R1 3.3k](https://oom.lt/electronic_resistor_0402_3300_ohm) · [R2 15k](https://oom.lt/electronic_resistor_0402_15000_ohm) · [R3 180](https://oom.lt/electronic_resistor_0402_180_ohm) · [R4 .27](https://oom.lt/electronic_resistor_0402_0_27_ohm) · [C1 1nF](https://oom.lt/electronic_capacitor_0402_1_nano_farad) · [C2 .1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) · C3 100uF (unmatched) |
 
 <a name="circuit-2"></a>
 ### Divider · 4 × 1.8k

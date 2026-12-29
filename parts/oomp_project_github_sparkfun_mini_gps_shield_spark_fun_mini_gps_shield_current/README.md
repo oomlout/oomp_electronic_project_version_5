@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 13 eligible references (61.5%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 19 footprints. Assembly placement coverage is unavailable.
+OOMP matched **9 of 13 eligible references (69.2%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 19 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -30,13 +30,13 @@ OOMP matched **8 of 13 eligible references (61.5%)**. Those matches cover 7 dist
 | J4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | J5 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1 | 1 | [`electronic_resistor_0603_470_ohm`](https://oom.lt/electronic_resistor_0603_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| S1 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | J1 | MICROSD_TINY | MICROSD_TINY | No supported OOMP component family could be inferred. |
-| S1 | DPDT | AYZ0202 | No supported OOMP component family could be inferred. |
 | U1 | GP735 | GP735 | No supported OOMP component family could be inferred. |
 | U2 | TXB0108 | UFDFN-20 | No supported OOMP component family could be inferred. |
 | U3 | AP2112K-3.3V | SOT23-5 | No supported OOMP component family could be inferred. |
@@ -55,7 +55,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=842db6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mini_gps_shield_spark_fun_mini_gps_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gps_shield](../../navigation/board_pattern/gps_shield/README.md) / [uart](../../navigation/board_pattern/gps_shield/uart/README.md) / [example_0004](../board_pattern_gps_shield_uart/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0021](../board_pattern_gnss/example/example_0021/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Mini GPS Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -118,7 +118,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=842db6&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0586](../functional_block_input_switch/example/example_0586/README.md) | S1 DPDT (unmatched) |
+| [B8 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=842db6&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0586](../functional_block_input_switch/example/example_0586/README.md) | [S1 DPDT](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 
 <a name="circuit-8"></a>
 ### Txb0108 · U2 · TXB0108

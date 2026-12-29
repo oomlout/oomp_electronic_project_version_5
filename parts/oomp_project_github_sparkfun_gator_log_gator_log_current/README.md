@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 16 eligible references (50.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 44 other references. The PCB contains 46 footprints. Assembly placement coverage is unavailable.
+OOMP matched **9 of 16 eligible references (56.2%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 44 other references. The PCB contains 46 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -26,6 +26,7 @@ OOMP matched **8 of 16 eligible references (50.0%)**. Those matches cover 6 dist
 | C2, C3 | 2 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D1 | 1 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D3 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| Q3 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | R1 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2, R3 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R6 | 1 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -39,7 +40,6 @@ OOMP matched **8 of 16 eligible references (50.0%)**. Those matches cover 6 dist
 | D5 | 3.6V | SOD-323 | Component family was inferred, but package size was not. |
 | D6 | 3.6V | SOD-323 | Component family was inferred, but package size was not. |
 | Q1 | 16MHZ | RESONATOR-SMD | Component family was inferred, but package size was not. |
-| Q3 | 2.5A/30V/105mΩ | SOT23-3 | Component family was inferred, but package size was not. |
 | U1 | ATMEGA328P_TQFP | TQFP32-08 | No supported OOMP component family could be inferred. |
 | U3 | microSD Socket | MICROSD_1_1 | No supported OOMP component family could be inferred. |
 
@@ -57,7 +57,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5f6f15) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_gator_log_gator_log_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [serial](../../navigation/board_pattern/data_logger/serial/README.md) / [example_0002](../board_pattern_data_logger_serial/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [example_0006](../board_pattern_data_logger/example/example_0006/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Gator Log modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -81,7 +81,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · MOSFET · Q3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5f6f15&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [mosfet](../../navigation/functional_block/power_supply/mosfet/README.md) / [example_0007](../functional_block_power_supply_mosfet/example/example_0007/README.md) | Q3 2.5A/30V/105mΩ (unmatched) · D5 3.6V (unmatched) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B2 · MOSFET · Q3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5f6f15&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [mosfet](../../navigation/functional_block/power_supply/mosfet/README.md) / [example_0007](../functional_block_power_supply_mosfet/example/example_0007/README.md) | [Q3 2.5A/30V/105mΩ](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) · D5 3.6V (unmatched) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
 <a name="circuit-3"></a>
 ### Activity · BLUE · GREEN

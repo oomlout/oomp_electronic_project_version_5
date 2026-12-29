@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "3b51cbdfc7cfabfe605c4512b124af3256b5f80f5934097877fe7f20e5672ae7",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "9c95a710efa2c287f26e3ccb64a838fd3b78db5c66328cf2480d8a72fb64bb4f",
   "pcb_sha256": "17cf90008ae1d402b5fad71a0139f9cbfc87fd5174a2bb60ee9f58a0c6fdae3c",
   "references": {
     "#GND1": {
@@ -411,6 +411,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_inductor_0402_6_8_nano_henry",
+          "score": 0.1636,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_inductor_0805_5_6_micro_henry",
           "score": 0.1467,
           "reasons": [
@@ -434,13 +441,6 @@
         {
           "oomp_id": "electronic_inductor_0603_470_ohm",
           "score": 0.1109,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_0603_33_nano_henry",
-          "score": 0.0988,
           "reasons": [
             "same component family"
           ]
@@ -499,10 +499,10 @@
       "candidates": []
     },
     "R2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_41200_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0402_41200_ohm",
       "inferred": {
         "kind": "resistor",
@@ -511,56 +511,15 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_39000_ohm",
-          "score": 0.7137,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_47000_ohm",
-          "score": 0.6914,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_33000_ohm",
-          "score": 0.6629,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_53600_ohm",
-          "score": 0.6503,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_56000_ohm",
-          "score": 0.637,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_93100_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0402_93100_ohm",
       "inferred": {
         "kind": "resistor",
@@ -569,50 +528,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_100000_ohm",
-          "score": 0.7094,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_102000_ohm",
-          "score": 0.7034,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_82000_ohm",
-          "score": 0.6917,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_75000_ohm",
-          "score": 0.6646,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_120000_ohm",
-          "score": 0.6539,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R4": {
       "status": "matched",

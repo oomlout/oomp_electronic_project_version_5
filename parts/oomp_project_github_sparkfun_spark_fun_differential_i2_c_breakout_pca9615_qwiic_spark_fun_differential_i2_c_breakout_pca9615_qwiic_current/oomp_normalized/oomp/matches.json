@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "b4249dc1f56147d528ed7ab40ec701d4b4fa6703e04601d11e6e7c1e837e274f",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "8ae379524a903c87fb5fddfdd95da10782f12ce719b2379d26b23e73cff99630",
   "pcb_sha256": "55c34c5d46b76206a65e7ebff29b9e5d4e35238c2d384af83963910ccd87d253",
   "references": {
     "#GND1": {
@@ -1060,21 +1060,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_interface_differential_i2c_buffer_tssop_10_nxp_pca9615dpz",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_interface_differential_i2c_buffer_tssop_10_nxp_pca9615dpz",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "PCA9615",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     }
   }
 }

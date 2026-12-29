@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **18 of 31 eligible references (58.1%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 48 footprints. The last render placed 18 component models. Check model coverage for Q1, U4, U2, U6, D5, U5, U7, U3, F1, S2, D1, U1, X1.
+OOMP matched **19 of 31 eligible references (61.3%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 48 footprints. The last render placed 18 component models. Check model coverage for Q1, U4, U2, U6, D5, U5, U7, U3, F1, S2, D1, U1, X1.
 
 ### Matched parts
 
@@ -44,6 +44,7 @@ OOMP matched **18 of 31 eligible references (58.1%)**. Those matches cover 10 di
 | C4 | 1 | [`electronic_capacitor_0603_4_7_micro_farad`](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C5, C7 | 2 | [`electronic_capacitor_0603_22_pico_farad`](https://oom.lt/electronic_capacitor_0603_22_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C9 | 1 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1 | 1 | [`electronic_diode_schottky_sma_onsemi_mbra140t3g`](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | D2, D3 | 2 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D4 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2, R3 | 3 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -54,7 +55,6 @@ OOMP matched **18 of 31 eligible references (58.1%)**. Those matches cover 10 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D1 | MBRA140 | SMA-DIODE | Component family was inferred, but package size was not. |
 | D5 | PESD1CAN | SOT23-3 | Component family was inferred, but package size was not. |
 | F1 | PTCTHERMISTOR1206 | PTC-1206 | No supported OOMP component family could be inferred. |
 | Q1 | 16MHz | CRYSTAL-SMD-5X3 | Component family was inferred, but package size was not. |
@@ -82,7 +82,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fbb75d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_can_bus_shield_spark_fun_can_bus_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [can_bus](../../navigation/board_pattern/shield/can_bus/README.md) / [example_0001](../board_pattern_shield_can_bus/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [can](../../navigation/board_pattern/interface/can/README.md) / [example_0004](../board_pattern_interface_can/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun CAN Bus Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -123,7 +123,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Input · F1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fbb75d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input](../../navigation/functional_block/power_supply/input/README.md) / [example_0004](../functional_block_power_supply_input/example/example_0004/README.md) | F1 PTCTHERMISTOR1206 (unmatched) · D1 MBRA140 (unmatched) · [C4 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
+| [B4 · Input · F1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fbb75d&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input](../../navigation/functional_block/power_supply/input/README.md) / [example_0004](../functional_block_power_supply_input/example/example_0004/README.md) | F1 PTCTHERMISTOR1206 (unmatched) · [D1 MBRA140](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) · [C4 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
 
 <a name="circuit-5"></a>
 ### Activity · 2 × GREEN

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "40ffe6abfba9ab48e6ea33885f260b33243470cb53177652ba132b553104307b",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "6576d04f8db7b2118ce652ef5f8096783b61648bbf0d5143218e13ceb53bf155",
   "pcb_sha256": "106989437fb5129fe779cc3c5d5225a3844eb0d53e12004d7278622e31a7f519",
   "references": {
     "#FRAME1": {
@@ -101,7 +101,7 @@
         "mpn": null
       },
       "reasons": [
-        "Plated sewing contact formed in the board."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -118,7 +118,7 @@
         "mpn": null
       },
       "reasons": [
-        "Plated sewing contact formed in the board."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
@@ -135,26 +135,27 @@
         "mpn": null
       },
       "reasons": [
-        "Plated sewing contact formed in the board."
+        "Plated sewing or wire contact formed in the board."
       ],
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_sensor_analog_temperature_sot_23_microchip_technology_mcp9700t_e_tt",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_sensor_analog_temperature_sot_23_microchip_technology_mcp9700t_e_tt",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MCP9700",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$2": {
       "status": "not_applicable",

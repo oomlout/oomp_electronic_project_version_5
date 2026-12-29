@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **6 of 10 eligible references (60.0%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 18 other references. The PCB contains 14 footprints. The last render placed 4 component models. Check model coverage for R2, X1, R5, U2. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **9 of 10 eligible references (90.0%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 18 other references. The PCB contains 14 footprints. The last render placed 4 component models. Check model coverage for R2, X1, R5, U2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -47,15 +47,14 @@ OOMP matched **6 of 10 eligible references (60.0%)**. Those matches cover 5 dist
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_11_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1 | 1 | [`electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_10000_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | placed |
+| R2, R5 | 2 | [`electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin`](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) | Four isolated resistor pairs, eight SMD pad positions, package and resistance agree. | unmatched |
+| U2 | 1 | [`electronic_ic_memory_serial_eeprom_2_kilobit_sot_23_5_microchip_24lc02bt_i_ot`](https://oom.lt/electronic_ic_memory_serial_eeprom_2_kilobit_sot_23_5_microchip_24lc02bt_i_ot) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 | U$32, U$33 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| R2 | 220 | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R5 | 220 | RESPACK_4X0603 | The exact normalized component is not present in the OOMP parts directory. |
-| U2 | 24LC02BT-I/OT | SOT23-5 | No supported OOMP component family could be inferred. |
 | X1 | 47151-0001 | HDMI_MOLEX_47151-0001 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -76,7 +75,7 @@ The last fabrication report lists **30 DRC violations** (4 errors and 26 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e1154) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_dvi_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [dvi](../../navigation/board_pattern/interface/dvi/README.md) / [example_0002](../board_pattern_interface_dvi/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [dvi](../../navigation/board_pattern/display/dvi/README.md) / [example_0002](../board_pattern_display_dvi/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="DVI modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -94,7 +93,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Dvi · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e1154&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [dvi](../../navigation/functional_block/communication/dvi/README.md) / [series_network](../../navigation/functional_block/communication/dvi/series_network/README.md) / [example_0002](../functional_block_communication_dvi_series_network/example/example_0002/README.md) | X1 47151-0001 (unmatched) · R2 220 (unmatched) · R5 220 (unmatched) |
+| [B1 · Dvi · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e1154&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [dvi](../../navigation/functional_block/communication/dvi/README.md) / [series_network](../../navigation/functional_block/communication/dvi/series_network/README.md) / [example_0002](../functional_block_communication_dvi_series_network/example/example_0002/README.md) | X1 47151-0001 (unmatched) · [R2 220](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) · [R5 220](https://oom.lt/electronic_resistor_array_4_x_0603_convex_220_ohm_8_pin) |
 
 <a name="circuit-2"></a>
 ### Resistor network · R1 · 10K
@@ -124,7 +123,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Eeprom · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e1154&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [24lc02](../../navigation/functional_block/memory/eeprom/24lc02/README.md) / [example_0002](../functional_block_memory_eeprom_24lc02/example/example_0002/README.md)<br>↳ Local bypass · C1 1uF · 5.0V to GND (inferred, 1.60 mm) | U2 24LC02BT-I/OT (unmatched) |
+| [B5 · Eeprom · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e1154&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [eeprom](../../navigation/functional_block/memory/eeprom/README.md) / [24lc02](../../navigation/functional_block/memory/eeprom/24lc02/README.md) / [example_0002](../functional_block_memory_eeprom_24lc02/example/example_0002/README.md)<br>↳ Local bypass · C1 1uF · 5.0V to GND (inferred, 1.60 mm) | [U2 24LC02BT-I/OT](https://oom.lt/electronic_ic_memory_serial_eeprom_2_kilobit_sot_23_5_microchip_24lc02bt_i_ot) |
 | [B6 · Local bypass for U2 (inferred) · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=4e1154&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0453](../functional_block_power_supply_bypass/example/example_0453/README.md) | [C1 1uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 <!-- square:end -->
 

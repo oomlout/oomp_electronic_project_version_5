@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **38 of 45 eligible references (84.4%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 40 other references. The PCB contains 45 footprints. The last render placed 38 component models. Check model coverage for U2, U1, U3, Y1, L1, R2, R1.
+OOMP matched **40 of 45 eligible references (88.9%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 40 other references. The PCB contains 45 footprints. The last render placed 38 component models. Check model coverage for U2, U1, U3, Y1, L1, R2, R1.
 
 ### Matched parts
 
@@ -47,6 +47,7 @@ OOMP matched **38 of 45 eligible references (84.4%)**. Those matches cover 10 di
 | C11, C14, C20, C28 | 4 | [`electronic_capacitor_0603_10_micro_farad`](https://oom.lt/electronic_capacitor_0603_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C17, C18, C27, C29, C30 | 5 | [`electronic_capacitor_0402_1_micro_farad`](https://oom.lt/electronic_capacitor_0402_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C41 | 1 | [`electronic_capacitor_0402_10_nano_farad`](https://oom.lt/electronic_capacitor_0402_10_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1, R2 | 2 | [`electronic_resistor_0402_499000_ohm`](https://oom.lt/electronic_resistor_0402_499000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R3, R4, R39 | 3 | [`electronic_resistor_0402_0_ohm`](https://oom.lt/electronic_resistor_0402_0_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R28, R200 | 2 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
@@ -55,8 +56,6 @@ OOMP matched **38 of 45 eligible references (84.4%)**. Those matches cover 10 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | L1 | 2.2uH | Inductor_SMD:L_1008_2520Metric | Component family was inferred, but package size was not. |
-| R1 | 499k | Resistor_SMD:R_0402_1005Metric | The exact normalized component is not present in the OOMP parts directory. |
-| R2 | 499k | Resistor_SMD:R_0402_1005Metric | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | TLV62569DBV | Package_TO_SOT_SMD:SOT-23-5 | No supported OOMP component family could be inferred. |
 | U2 | ~ | Espressif:ESP32-P4 | No supported OOMP component family could be inferred. |
 | U3 | W25Q128JVS | Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm | No supported OOMP component family could be inferred. |
@@ -76,7 +75,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12377b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_kicad_libraries_minimal_p4_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [example_0005](../board_pattern_mcu_breakout/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [example_0005](../board_pattern_mcu/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Minimal P4 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -148,8 +147,8 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B18 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12377b&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0044](../functional_block_analog_rail_bias/example/example_0044/README.md) | R1 499k (unmatched) |
-| [B19 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12377b&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0045](../functional_block_analog_rail_bias/example/example_0045/README.md) | R2 499k (unmatched) |
+| [B18 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12377b&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0044](../functional_block_analog_rail_bias/example/example_0044/README.md) | [R1 499k](https://oom.lt/electronic_resistor_0402_499000_ohm) |
+| [B19 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12377b&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0045](../functional_block_analog_rail_bias/example/example_0045/README.md) | [R2 499k](https://oom.lt/electronic_resistor_0402_499000_ohm) |
 | [B20 · Rail bias · R200](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12377b&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0046](../functional_block_analog_rail_bias/example/example_0046/README.md) | [R200 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 | [B21 · Rail bias · R28](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12377b&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0047](../functional_block_analog_rail_bias/example/example_0047/README.md) | [R28 10k](https://oom.lt/electronic_resistor_0402_10000_ohm) |
 | [B23 · Rail bias · R39](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=12377b&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_0048](../functional_block_analog_rail_bias/example/example_0048/README.md) | [R39 0](https://oom.lt/electronic_resistor_0402_0_ohm) |

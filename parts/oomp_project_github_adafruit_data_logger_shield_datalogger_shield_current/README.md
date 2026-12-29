@@ -37,13 +37,14 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **7 of 29 eligible references (24.1%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 31 other references. The PCB contains 29 footprints. The last render placed 7 component models. Check model coverage for ICSP0, JP12, RESET0, R1, IC3, IC1, R4, JP11, L1, C3, C2, IC2, BAT0, C1, U$1, C4, L2, R2, R3, R5, Q1, U$2.
+OOMP matched **8 of 29 eligible references (27.6%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 31 other references. The PCB contains 29 footprints. The last render placed 7 component models. Check model coverage for ICSP0, JP12, RESET0, R1, IC3, IC1, R4, JP11, L1, C3, C2, IC2, BAT0, C1, U$1, C4, L2, R2, R3, R5, Q1, U$2.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
 | I2C0 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC2 | 1 | [`electronic_ic_clock_management_real_time_clock_calendar_dip_8_maxim_integrated_ds1307n_plus`](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_dip_8_maxim_integrated_ds1307n_plus) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | JP1, JP14 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP2, JP4 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP7, JP9 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -58,7 +59,6 @@ OOMP matched **7 of 29 eligible references (24.1%)**. Those matches cover 4 dist
 | C3 | 0.1uF | C025-025X050 | Component family was inferred, but package size was not. |
 | C4 | 100uF/6V | E2,5-5 | Component family was inferred, but package size was not. |
 | IC1 | MCP1700-330 | TO92 | No supported OOMP component family could be inferred. |
-| IC2 | DS1307 | DIL08 | No supported OOMP component family could be inferred. |
 | IC3 | 74125N-LARDO | DIL14-LARDO | No supported OOMP component family could be inferred. |
 | ICSP0 | ICSP | 2X03 | No supported OOMP component family could be inferred. |
 | JP11 | led pins | 1X02 | Component family was inferred, but package size was not. |
@@ -93,7 +93,7 @@ The last fabrication report lists **404 DRC violations** (224 errors and 180 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92bf95) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_data_logger_shield_datalogger_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [rtc](../../navigation/board_pattern/data_logger/rtc/README.md) / [example_0003](../board_pattern_data_logger_rtc/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [rtc](../../navigation/board_pattern/data_logger/rtc/README.md) / [example_0003](../board_pattern_data_logger_rtc/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Datalogger Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -112,7 +112,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Realtime · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92bf95&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds1307](../../navigation/functional_block/clock/realtime/ds1307/README.md) / [example_0004](../functional_block_clock_realtime_ds1307/example/example_0004/README.md) | IC2 DS1307 (unmatched) · Q1 32.768Khz (unmatched) · BAT0 CR1220 (unmatched) |
+| [B1 · Realtime · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=92bf95&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds1307](../../navigation/functional_block/clock/realtime/ds1307/README.md) / [example_0004](../functional_block_clock_realtime_ds1307/example/example_0004/README.md) | [IC2 DS1307](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_dip_8_maxim_integrated_ds1307n_plus) · Q1 32.768Khz (unmatched) · BAT0 CR1220 (unmatched) |
 
 <a name="circuit-2"></a>
 ### Activity · green · red

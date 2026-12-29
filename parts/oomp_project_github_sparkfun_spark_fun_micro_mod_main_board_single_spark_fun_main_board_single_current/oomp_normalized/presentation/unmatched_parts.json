@@ -1,5 +1,5 @@
 {
-  "count": 21,
+  "count": 19,
   "components": [
     {
       "reference": "D1",
@@ -35,6 +35,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_diode_zener_sod_123_onsemi_mmsz5231bt1g",
+            "score": 0.393,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_diode_switching_sod_323_onsemi_1n4148ws",
             "score": 0.3668,
             "reasons": [
@@ -54,82 +61,10 @@
             "reasons": [
               "same component family"
             ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-            "score": 0.3399,
-            "reasons": [
-              "same component family"
-            ]
           }
         ]
       },
       "generated_directory": "components/D1"
-    },
-    {
-      "reference": "D5",
-      "fields": {
-        "reference": "D5",
-        "value": "3A/40V/500mV",
-        "footprint": "SMA-DIODE",
-        "library_id": "working-eagle-import:DIODE-SCHOTTKY-B340A",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "diode",
-          "package_size": null,
-          "value": "3A/40V/500mV",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
-            "score": 0.1673,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss16",
-            "score": 0.1673,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.1602,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_0402",
-            "score": 0.1583,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
-            "score": 0.158,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/D5"
     },
     {
       "reference": "F2",
@@ -331,8 +266,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_connector_sma_edge_mount",
-            "score": 0.2994,
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+            "score": 0.3107,
             "reasons": [
               "same component family"
             ]
@@ -458,71 +393,6 @@
       "generated_directory": "components/J10"
     },
     {
-      "reference": "Q1",
-      "fields": {
-        "reference": "Q1",
-        "value": "3.1A/30V/105mΩ",
-        "footprint": "SOT23-3",
-        "library_id": "working-eagle-import:MOSFET_PCH-DMG2307L",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "transistor",
-          "package_size": null,
-          "value": "3.1A/30V/105mΩ",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-            "score": 0.1293,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_220_3_mosfet_n_channel_enhancement_mode_100_volt_127_amp_infineon_technologies_irfb4310zpbf",
-            "score": 0.128,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf",
-            "score": 0.1268,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-            "score": 0.1223,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_so_8_mosfet_p_channel_enhancement_mode_30_volt_10_amp_infineon_technologies_irf7416trpbf",
-            "score": 0.1167,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/Q1"
-    },
-    {
       "reference": "Q2",
       "fields": {
         "reference": "Q2",
@@ -549,6 +419,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7",
+            "score": 0.157,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_1000_volt_3_1_amp_vishay_intertech_irfbg30pbf",
             "score": 0.1443,
             "reasons": [
@@ -563,22 +440,15 @@
             ]
           },
           {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_diodes_incorporated_dmg2305ux_7",
+            "score": 0.1365,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_12_volt_4_3_amp_infineon_technologies_irlml6401trpbf",
             "score": 0.1363,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-            "score": 0.1334,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_400_volt_3_1_amp_vishay_intertech_irfr320trpbf",
-            "score": 0.1331,
             "reasons": [
               "same component family"
             ]

@@ -1,5 +1,5 @@
 {
-  "count": 13,
+  "count": 10,
   "components": [
     {
       "reference": "D5",
@@ -49,15 +49,15 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-            "score": 0.4337,
+            "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+            "score": 0.4428,
             "reasons": [
               "same component family"
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.425,
+            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+            "score": 0.4337,
             "reasons": [
               "same component family"
             ]
@@ -100,6 +100,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+            "score": 0.1201,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_connector_micro_sd_push_push_micro_sd_external_pin",
             "score": 0.0983,
             "reasons": [
@@ -116,13 +123,6 @@
           {
             "oomp_id": "electronic_connector_micro_sd_friction_fit_micro_sd_friction_fit",
             "score": 0.0917,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
-            "score": 0.0847,
             "reasons": [
               "same component family"
             ]
@@ -190,71 +190,6 @@
       "generated_directory": "components/JP4"
     },
     {
-      "reference": "Q1",
-      "fields": {
-        "reference": "Q1",
-        "value": "2.5A/30V",
-        "footprint": "SOT23-3",
-        "library_id": "working-eagle-import:MOSFET-PCHANNELDMG2307L",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "transistor",
-          "package_size": null,
-          "value": "2.5A/30V",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf",
-            "score": 0.1217,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_523_mosfet_p_channel_enhancement_mode_20_volt_2_8_amp_cbi_bc2301t_2_8a",
-            "score": 0.1184,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-            "score": 0.1181,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_30_volt_1_2_amp_infineon_technologies_irlml2803trpbf",
-            "score": 0.1178,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_600_volt_2_amp_vishay_intertech_irfrc20trlpbf",
-            "score": 0.1175,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/Q1"
-    },
-    {
       "reference": "S1",
       "fields": {
         "reference": "S1",
@@ -282,64 +217,6 @@
         "candidates": []
       },
       "generated_directory": "components/S1"
-    },
-    {
-      "reference": "SJ3",
-      "fields": {
-        "reference": "SJ3",
-        "value": "JUMPER-PTH-2-NC",
-        "footprint": "PTH-JUMPER-NC_BOTTOM_NO_SILK",
-        "library_id": "working-eagle-import:JUMPER-PTH-2-NC",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "JUMPER-PTH-2-NC",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SJ3"
-    },
-    {
-      "reference": "SJ4",
-      "fields": {
-        "reference": "SJ4",
-        "value": "JUMPER-PAD-2-NOYES_SILK",
-        "footprint": "PAD-JUMPER-2-NO_YES_SILK",
-        "library_id": "working-eagle-import:JUMPER-PAD-2-NOYES_SILK",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "JUMPER-PAD-2-NOYES_SILK",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SJ4"
     },
     {
       "reference": "U1",

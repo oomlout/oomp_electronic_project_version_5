@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "322e13b0f29d93b96c179bd1ade380c29e32ca80d9fbb2531f175bda643fdca2",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "d6a20c5e73db34c8406b00b0896ee90e45fecf352b587c2b2bce816897141fff",
   "pcb_sha256": "78ec8507a39b62caf9133fb96378c28bf4acc8cfd6773d3f21b6828ae8d73de0",
   "references": {
     "#GND1": {
@@ -932,8 +932,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4461,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4512,
           "reasons": [
             "same component family"
           ]
@@ -1178,36 +1178,36 @@
       ],
       "candidates": [
         {
-          "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_2_pin_jst_b2b_xh_a",
-          "score": 0.1255,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_2_pin_white_jst_phr_2",
+          "score": 0.1364,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_5_pin_jst_b5b_xh_a",
-          "score": 0.1255,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_3_pin_white_jst_phr_3",
+          "score": 0.1317,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_3_pin_jst_b3b_xh_a",
-          "score": 0.1216,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_4_pin_white_jst_phr_4",
+          "score": 0.1317,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_4_pin_jst_b4b_xh_a",
-          "score": 0.1216,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_5_pin_white_jst_phr_5",
+          "score": 0.1317,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_6_pin_jst_b6b_xh_a",
-          "score": 0.1216,
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_6_pin_white_jst_phr_6",
+          "score": 0.1317,
           "reasons": [
             "same component family"
           ]
@@ -1230,6 +1230,13 @@
         "Component family was inferred, but package size was not."
       ],
       "candidates": [
+        {
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.206,
+          "reasons": [
+            "same component family"
+          ]
+        },
         {
           "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
           "score": 0.1869,
@@ -1254,13 +1261,6 @@
         {
           "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
           "score": 0.1533,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
-          "score": 0.1365,
           "reasons": [
             "same component family"
           ]
@@ -1370,7 +1370,7 @@
       "candidates": []
     },
     "JP1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1382,45 +1382,9 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Solder jumper lands formed in the PCB."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_led_0201",
-          "score": 0.1455,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0402",
-          "score": 0.1455,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0603",
-          "score": 0.1455,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_0805",
-          "score": 0.1455,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_led_1206",
-          "score": 0.1455,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "JP3": {
       "status": "unmatched",
@@ -1673,7 +1637,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1690,7 +1654,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1750,17 +1714,25 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "proposed_oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_tqfp_48_microchip_atsamd21g18a_au",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "ATSAMD21G-A",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Verify memory size and revision"
       ],
-      "candidates": []
+      "candidates": [
+        {
+          "oomp_id": "electronic_ic_microcontroller_arm_cortex_m0_plus_tqfp_48_microchip_atsamd21g18a_au",
+          "score": 0.9,
+          "reasons": [
+            "Verify memory size and revision"
+          ]
+        }
+      ]
     },
     "Y1": {
       "status": "matched",

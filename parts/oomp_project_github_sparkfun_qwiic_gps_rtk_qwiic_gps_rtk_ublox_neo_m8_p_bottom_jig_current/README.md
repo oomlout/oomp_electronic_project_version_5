@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 18 eligible references (72.2%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 97 other references. The PCB contains 80 footprints. Assembly placement coverage is unavailable. The match total includes 6 mounting holes. The component BOM excludes them.
+OOMP matched **14 of 17 eligible references (82.4%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 98 other references. The PCB contains 80 footprints. Assembly placement coverage is unavailable. The match total includes 6 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -28,14 +28,13 @@ OOMP matched **13 of 18 eligible references (72.2%)**. Those matches cover 5 dis
 | J3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP15 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | MT_FAIL0, MT_PASS0, PT_FAIL0, PT_PASS0 | 4 | [`electronic_led_1206`](https://oom.lt/electronic_led_1206) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112`](https://oom.lt/electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| BUTTON2 | CAPSENSE_BUTTON_PAD_ONLY | CAPSENSE_BUTTON_PADS_ONLY | No supported OOMP component family could be inferred. |
 | U1 | FLYING_JALAPENO | FLYING_JALAPENO_V3_M | No supported OOMP component family could be inferred. |
-| U2 | 74LVC4066 | SO14 | No supported OOMP component family could be inferred. |
 | U$47 | — | NUBBIN_LOCKER | Component family was inferred, but package size was not. |
 | U$48 | — | NUBBIN_LOCKER | Component family was inferred, but package size was not. |
 
@@ -53,7 +52,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f6968) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_gps_rtk_qwiic_gps_rtk_ublox_neo_m8_p_bottom_jig_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [test](../../navigation/board_pattern/test/README.md) / [fixture](../../navigation/board_pattern/test/fixture/README.md) / [example_0001](../board_pattern_test_fixture/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [test](../../navigation/board_pattern/test/README.md) / [fixture](../../navigation/board_pattern/test/fixture/README.md) / [example_0001](../board_pattern_test_fixture/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic GPS RTK ublox NEO M8 P Bottom Jig modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -70,7 +69,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Switch · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f6968&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [switch](../../navigation/functional_block/analog/switch/README.md) / [74lvc4066](../../navigation/functional_block/analog/switch/74lvc4066/README.md) / [example_0001](../functional_block_analog_switch_74lvc4066/example/example_0001/README.md) | U2 74LVC4066 (unmatched) · J_SCL0 JUMPER-SMT_2_NO_NO-SILK (unmatched) · J_SCL1 JUMPER-SMT_2_NO_NO-SILK (unmatched) · J_SCL2 JUMPER-SMT_2_NO_NO-SILK (unmatched) · J_SDA0 JUMPER-SMT_2_NO_NO-SILK (unmatched) |
+| [B1 · Switch · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2f6968&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [switch](../../navigation/functional_block/analog/switch/README.md) / [74lvc4066](../../navigation/functional_block/analog/switch/74lvc4066/README.md) / [example_0001](../functional_block_analog_switch_74lvc4066/example/example_0001/README.md) | [U2 74LVC4066](https://oom.lt/electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112) · J_SCL0 JUMPER-SMT_2_NO_NO-SILK (unmatched) · J_SCL1 JUMPER-SMT_2_NO_NO-SILK (unmatched) · J_SCL2 JUMPER-SMT_2_NO_NO-SILK (unmatched) · J_SDA0 JUMPER-SMT_2_NO_NO-SILK (unmatched) |
 
 <a name="circuit-2"></a>
 ### Power and data header · J1 · 7 pads · 2.54 mm

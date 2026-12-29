@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "c669af709367b56d4bf1afd76f0042dc6e3b4f65943d47a3291ab8faaf1a2eed",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "35e8abbb238292181ee66c6b9e4535fb89d9710cce663e4a06d5699bee830257",
   "pcb_sha256": "1c0e69ae84b27f958988dd55bc2b8ec6723558d4224b53214b885a4fb1f71500",
   "references": {
     "#GND1": {
@@ -313,14 +313,14 @@
           ]
         },
         {
-          "oomp_id": "electronic_resistor_1206_8_2_ohm",
+          "oomp_id": "electronic_resistor_1206_0_2_ohm",
           "score": 0.2522,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_resistor_2512_0_2_ohm",
+          "oomp_id": "electronic_resistor_1206_8_2_ohm",
           "score": 0.2522,
           "reasons": [
             "same component family"
@@ -345,6 +345,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_resistor_0805_0_1_ohm",
+          "score": 0.3104,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_resistor_1206_0_1_ohm",
           "score": 0.3104,
           "reasons": [
@@ -359,21 +366,14 @@
           ]
         },
         {
+          "oomp_id": "electronic_resistor_2512_0_1_ohm",
+          "score": 0.3104,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_resistor_0201_0_ohm",
-          "score": 0.2674,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_1_ohm",
-          "score": 0.2674,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_1_ohm",
           "score": 0.2674,
           "reasons": [
             "same component family"
@@ -450,21 +450,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_high_side_current_monitor_sot_23_5_texas_instruments_ina169na_3k",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_high_side_current_monitor_sot_23_5_texas_instruments_ina169na_3k",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "INA169",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     }
   }
 }

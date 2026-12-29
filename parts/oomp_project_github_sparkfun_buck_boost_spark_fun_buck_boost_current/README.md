@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **18 of 27 eligible references (66.7%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 58 other references. The PCB contains 67 footprints. The last render placed 14 component models. Check model coverage for R4, R3, R2, U1, S1, J1, J4, L1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **21 of 27 eligible references (77.8%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 58 other references. The PCB contains 67 footprints. The last render placed 14 component models. Check model coverage for R4, R3, R2, U1, S1, J1, J4, L1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -46,6 +46,9 @@ OOMP matched **18 of 27 eligible references (66.7%)**. Those matches cover 8 dis
 | H1, H2, H3, H4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | J3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_7_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_7_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R7 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R2 | 1 | [`electronic_resistor_0603_68100_ohm`](https://oom.lt/electronic_resistor_0603_68100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
+| R3 | 1 | [`electronic_resistor_0603_213000_ohm`](https://oom.lt/electronic_resistor_0603_213000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
+| R4 | 1 | [`electronic_resistor_0603_365000_ohm`](https://oom.lt/electronic_resistor_0603_365000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R6 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
@@ -55,9 +58,6 @@ OOMP matched **18 of 27 eligible references (66.7%)**. Those matches cover 8 dis
 | J1 | CONN_023.5MM-NO_SILK | SCREWTERMINAL-3.5MM-2-NS | Component family was inferred, but package size was not. |
 | J4 | CONN_023.5MM-NO_SILK | SCREWTERMINAL-3.5MM-2-NS | Component family was inferred, but package size was not. |
 | L1 | 1.5uH | XFL4020 | Component family was inferred, but package size was not. |
-| R2 | 68.1k | 0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R3 | 213k | 0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R4 | 365k | 0603 | The exact normalized component is not present in the OOMP parts directory. |
 | R5 | CUSTOM | AXIAL-0.3 | Component family was inferred, but package size was not. |
 | S1 | SWITCH-SP3T-SMD | SWITCH_SP3T_SMD | No supported OOMP component family could be inferred. |
 | U1 | TPS63070 | VQFN-15-HR(3X2.5) | No supported OOMP component family could be inferred. |
@@ -76,7 +76,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b93a2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_buck_boost_spark_fun_buck_boost_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck_boost](../../navigation/board_pattern/power_converter/buck_boost/README.md) / [example_0002](../board_pattern_power_converter_buck_boost/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [buck_boost](../../navigation/board_pattern/power/converter/buck_boost/README.md) / [example_0002](../board_pattern_power_converter_buck_boost/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Buck Boost modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -100,7 +100,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Feedback · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b93a2&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [selectable](../../navigation/functional_block/power_supply/feedback/divider/selectable/README.md) / [example_0003](../functional_block_power_supply_feedback_divider_selectable/example/example_0003/README.md) | S1 SWITCH-SP3T-SMD (unmatched) · R3 213k (unmatched) · R4 365k (unmatched) · R5 CUSTOM (unmatched) · R2 68.1k (unmatched) |
+| [B2 · Feedback · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b93a2&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [selectable](../../navigation/functional_block/power_supply/feedback/divider/selectable/README.md) / [example_0003](../functional_block_power_supply_feedback_divider_selectable/example/example_0003/README.md) | S1 SWITCH-SP3T-SMD (unmatched) · [R3 213k](https://oom.lt/electronic_resistor_0603_213000_ohm) · [R4 365k](https://oom.lt/electronic_resistor_0603_365000_ohm) · R5 CUSTOM (unmatched) · [R2 68.1k](https://oom.lt/electronic_resistor_0603_68100_ohm) |
 
 <a name="circuit-3"></a>
 ### VIN rail bypass · C1 · 0.1uF

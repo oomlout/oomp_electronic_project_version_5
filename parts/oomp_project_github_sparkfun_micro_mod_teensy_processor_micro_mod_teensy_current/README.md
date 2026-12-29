@@ -85,7 +85,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3339c7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_micro_mod_teensy_processor_micro_mod_teensy_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_module](../../navigation/board_pattern/mcu_module/README.md) / [teensy](../../navigation/board_pattern/mcu_module/teensy/README.md) / [example_0001](../board_pattern_mcu_module_teensy/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [imxrt](../../navigation/board_pattern/mcu/imxrt/README.md) / [example_0001](../board_pattern_mcu_imxrt/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Micro Mod Teensy modules">](oomp_normalized/presentation/module_square.svg)
 

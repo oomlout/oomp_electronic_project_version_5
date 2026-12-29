@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "4d29c766eb0ccd2366dd1180a7a29ff03589670919aae630d3e2181123e9db73",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "4aaee2c41e490c237135fce651660b4dca69e0995257f3113abbdec32b46a54e",
   "pcb_sha256": "956c5c488262384d85600dd407100a817a84ff62cf58d45344300b59a38e5453",
   "references": {
     "#GND1": {
@@ -333,6 +333,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.1752,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_connector_micro_sd_push_push_micro_sd_external_pin",
           "score": 0.1551,
           "reasons": [
@@ -349,13 +356,6 @@
         {
           "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
           "score": 0.131,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
-          "score": 0.124,
           "reasons": [
             "same component family"
           ]
@@ -567,21 +567,22 @@
       "candidates": []
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51",
       "inferred": {
-        "kind": null,
+        "kind": "connector",
         "package_size": null,
         "value": "EDISON_CONNECTOR_FULLHEADER",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "UNK_HOLE_0": {
       "status": "not_applicable",

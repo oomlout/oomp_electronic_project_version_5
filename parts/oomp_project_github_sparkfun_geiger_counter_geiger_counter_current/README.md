@@ -100,7 +100,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=510018) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_geiger_counter_geiger_counter_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radiation_counter](../../navigation/board_pattern/radiation_counter/README.md) / [example_0001](../board_pattern_radiation_counter/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [radiation](../../navigation/board_pattern/sensor/radiation/README.md) / [example_0001](../board_pattern_sensor_radiation/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Geiger Counter modules">](oomp_normalized/presentation/module_square.svg)
 

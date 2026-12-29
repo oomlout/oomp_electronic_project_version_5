@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **33 of 44 eligible references (75.0%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 55 other references. The PCB contains 66 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **34 of 44 eligible references (77.3%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 55 other references. The PCB contains 66 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -39,6 +39,7 @@ OOMP matched **33 of 44 eligible references (75.0%)**. Those matches cover 16 di
 | R4 | 1 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R10, R11 | 2 | [`electronic_resistor_0603_22_ohm`](https://oom.lt/electronic_resistor_0603_22_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d`](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -53,7 +54,6 @@ OOMP matched **33 of 44 eligible references (75.0%)**. Those matches cover 16 di
 | S1 | BOOT | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
 | S2 | RESET | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
 | U1 | SPX29302 | Q5-DD_SPX29300 | No supported OOMP component family could be inferred. |
-| U2 | TXB0104 | SO14 | No supported OOMP component family could be inferred. |
 | U3 | MG2639V3 | MG2639 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -70,7 +70,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f40de6) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mg2639_cellular_shield_mg2639_cellular_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [cellular](../../navigation/board_pattern/shield/cellular/README.md) / [example_0003](../board_pattern_shield_cellular/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [cellular](../../navigation/board_pattern/radio/cellular/README.md) / [example_0011](../board_pattern_radio_cellular/example/example_0011/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="MG2639 Cellular Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -251,7 +251,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B44 · Txb0104 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f40de6&block=B44)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0104](../../navigation/functional_block/level_translation/integrated/txb0104/README.md) / [example_0012](../functional_block_level_translation_integrated_txb0104/example/example_0012/README.md) | U2 TXB0104 (unmatched) |
+| [B44 · Txb0104 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f40de6&block=B44)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0104](../../navigation/functional_block/level_translation/integrated/txb0104/README.md) / [example_0012](../functional_block_level_translation_integrated_txb0104/example/example_0012/README.md) | [U2 TXB0104](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d) |
 
 <a name="circuit-21"></a>
 ### 3.8V rail bypass · 0.1uF · 100uF + 1 more

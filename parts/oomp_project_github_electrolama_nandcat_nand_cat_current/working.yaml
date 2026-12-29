@@ -84,6 +84,17 @@ project_review_notes: []
 project_sparse_checkout: true
 project_version: current
 regenerate_pngs: false
+source:
+  files:
+  - working.kicad_pcb
+  - fp-lib-table
+  - sym-lib-table
+  folder: original
+  format: kicad
+  warnings:
+  - No saved schematic.
+  - 'fp-lib-table: unavailable local dependency nand-cat.pretty'
+  - 'sym-lib-table: unavailable local dependency nand-cat.lib'
 taxonomy_1: oomp
 taxonomy_10: ''
 taxonomy_11: ''

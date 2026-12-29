@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **14 of 30 eligible references (46.7%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 65 other references. The PCB contains 65 footprints. The last render placed 14 component models. Check model coverage for J12, J8, J11, U3, J6, J3, J10, J9, U4, U6, U5, J5, U1, J4, U2.
+OOMP matched **15 of 29 eligible references (51.7%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 66 other references. The PCB contains 65 footprints. The last render placed 14 component models. Check model coverage for J12, J8, J11, U3, J6, J3, J10, J9, U4, U6, U5, J5, U1, J4, U2.
 
 ### Matched parts
 
@@ -46,6 +46,7 @@ OOMP matched **14 of 30 eligible references (46.7%)**. Those matches cover 7 dis
 | R2, R3 | 2 | [`electronic_resistor_0603_680_ohm`](https://oom.lt/electronic_resistor_0603_680_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4, R5, R6, R9 | 4 | [`electronic_resistor_0603_470_ohm`](https://oom.lt/electronic_resistor_0603_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7, R8 | 2 | [`electronic_resistor_0603_330_ohm`](https://oom.lt/electronic_resistor_0603_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U2 | 1 | [`electronic_ic_interface_bidirectional_level_translator_4_bit_tssop_14_texas_instruments_txb0104pwr`](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_tssop_14_texas_instruments_txb0104pwr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -60,9 +61,7 @@ OOMP matched **14 of 30 eligible references (46.7%)**. Those matches cover 7 dis
 | J10 | CONN_02SMALL_POKEHOME | 1X02_POKEHOME | PCB pad count or mounting type conflicts with the inferred part. |
 | J11 | CONN_02SMALL_POKEHOME | 1X02_POKEHOME | PCB pad count or mounting type conflicts with the inferred part. |
 | J12 | CONN_023.5MM | SCREWTERMINAL-3.5MM-2 | Component family was inferred, but package size was not. |
-| R1 | DNP | AXIAL-0.3EZ | Component family was inferred, but package size was not. |
 | U1 | MAX3485CSA | SO08 | No supported OOMP component family could be inferred. |
-| U2 | TXB0104 | TSSOP14 | No supported OOMP component family could be inferred. |
 | U3 | 6N137S | 8-SMD | No supported OOMP component family could be inferred. |
 | U4 | 6N137S | 8-SMD | No supported OOMP component family could be inferred. |
 | U5 | 6N137S | 8-SMD | No supported OOMP component family could be inferred. |
@@ -82,7 +81,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c27bdb) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_esp32_thing_plus_dmx_to_led_shield_spark_fun_esp32_thing_plus_dmx_to_led_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface_shield](../../navigation/board_pattern/interface_shield/README.md) / [rs485](../../navigation/board_pattern/interface_shield/rs485/README.md) / [example_0001](../board_pattern_interface_shield_rs485/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [rs485](../../navigation/board_pattern/interface/rs485/README.md) / [example_0002](../board_pattern_interface_rs485/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun ESP32 Thing Plus DMX to LED Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -186,7 +185,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B26 · Txb0104 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c27bdb&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0104](../../navigation/functional_block/level_translation/integrated/txb0104/README.md) / [example_0009](../functional_block_level_translation_integrated_txb0104/example/example_0009/README.md) | U2 TXB0104 (unmatched) |
+| [B26 · Txb0104 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c27bdb&block=B26)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0104](../../navigation/functional_block/level_translation/integrated/txb0104/README.md) / [example_0009](../functional_block_level_translation_integrated_txb0104/example/example_0009/README.md) | [U2 TXB0104](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_tssop_14_texas_instruments_txb0104pwr) |
 
 <a name="circuit-12"></a>
 ### 5V rail bypass · C1 · 4.7uF

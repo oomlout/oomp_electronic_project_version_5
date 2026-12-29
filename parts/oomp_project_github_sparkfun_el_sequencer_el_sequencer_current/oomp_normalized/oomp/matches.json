@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "674bd99155c6a6e87ef932db4f13100afa69c675e18ac3d398b213acf07697f7",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "0517222b37e2a5604548e57f55cf7c179adb2077efa85e9555d01e600df06dbd",
   "pcb_sha256": "eda3fab70baf8f3d847baedc79d8a0dbb6317d70e0906d1e166b2c33bae74503",
   "references": {
     "#GND1": {
@@ -1194,10 +1194,10 @@
       "candidates": []
     },
     "R2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_240_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_240_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1206,55 +1206,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0603_20_ohm",
-          "score": 0.719,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_2400_ohm",
-          "score": 0.719,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_24_ohm",
-          "score": 0.719,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_0_ohm",
-          "score": 0.7183,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_120_ohm",
-          "score": 0.7183,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R3": {
       "status": "matched",
@@ -1788,9 +1742,9 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_9_mm_round_plated",
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "A",
         "mpn": null
@@ -1800,36 +1754,36 @@
       ],
       "candidates": [
         {
-          "oomp_id": "mechanical_mounting_hole_0_7_mm_round_plated",
-          "score": 0.4568,
+          "oomp_id": "electronic_resistor_0805_0_1_ohm",
+          "score": 0.1393,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-          "score": 0.4568,
+          "oomp_id": "electronic_resistor_1206_0_1_ohm",
+          "score": 0.1393,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_1_mm_round_plated",
-          "score": 0.4556,
+          "oomp_id": "electronic_resistor_1210_0_1_ohm",
+          "score": 0.1393,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_4_mm_round_plated",
-          "score": 0.4556,
+          "oomp_id": "electronic_resistor_2512_0_1_ohm",
+          "score": 0.1393,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_65_mm_round_plated",
-          "score": 0.4529,
+          "oomp_id": "electronic_resistor_array_4_x_0402_convex_0_ohm_8_pin",
+          "score": 0.1156,
           "reasons": [
             "same component family"
           ]
@@ -1841,9 +1795,9 @@
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_0_9_mm_round_plated",
+      "proposed_oomp_id": null,
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "resistor",
         "package_size": null,
         "value": "B",
         "mpn": null
@@ -1853,36 +1807,36 @@
       ],
       "candidates": [
         {
-          "oomp_id": "mechanical_mounting_hole_0_7_mm_round_plated",
-          "score": 0.4568,
+          "oomp_id": "electronic_resistor_0805_0_1_ohm",
+          "score": 0.1393,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-          "score": 0.4568,
+          "oomp_id": "electronic_resistor_1206_0_1_ohm",
+          "score": 0.1393,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_1_mm_round_plated",
-          "score": 0.4556,
+          "oomp_id": "electronic_resistor_1210_0_1_ohm",
+          "score": 0.1393,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_4_mm_round_plated",
-          "score": 0.4556,
+          "oomp_id": "electronic_resistor_2512_0_1_ohm",
+          "score": 0.1393,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "mechanical_mounting_hole_0_65_mm_round_plated",
-          "score": 0.4529,
+          "oomp_id": "electronic_resistor_array_4_x_0402_convex_0_ohm_8_pin",
+          "score": 0.1026,
           "reasons": [
             "same component family"
           ]
@@ -1890,21 +1844,37 @@
       ]
     },
     "S1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl",
       "inferred": {
-        "kind": null,
+        "kind": "switch",
         "package_size": null,
         "value": "POWER",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "AYZ0202 contact map consistent, nominal geometry. Representative family only."
       ],
-      "candidates": []
+      "candidates": [],
+      "variant_review": {
+        "decision": "family",
+        "geometry": "cbcad5c183ea",
+        "wiring": "6519d98172c0",
+        "footprint": "nominal",
+        "deviations": {
+          "x_mm": 0.0,
+          "y_mm": 0.0,
+          "w_percent": 0.0,
+          "h_percent": 0.0
+        },
+        "contacts": "consistent",
+        "order_confirmed": false,
+        "reason": "AYZ0202 contact map consistent, nominal geometry. Representative family only."
+      },
+      "identity_scope": "generic_family"
     },
     "S2": {
       "status": "unmatched",
@@ -1924,7 +1894,7 @@
       "candidates": []
     },
     "SJ1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1936,7 +1906,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Solder jumper formed in copper."
       ],
       "candidates": []
     },

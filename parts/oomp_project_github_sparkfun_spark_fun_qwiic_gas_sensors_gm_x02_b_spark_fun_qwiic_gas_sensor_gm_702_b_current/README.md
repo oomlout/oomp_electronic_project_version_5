@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **18 of 22 eligible references (81.8%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 74 other references. The PCB contains 63 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **21 of 22 eligible references (95.5%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 74 other references. The PCB contains 63 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -26,8 +26,11 @@ OOMP matched **18 of 22 eligible references (81.8%)**. Those matches cover 9 dis
 | C1, C4, C5 | 3 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C2, C3 | 2 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| IC2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_0_8_volt_tsot_23_5_richtek_rt9080n_08gj5`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_0_8_volt_tsot_23_5_richtek_rt9080n_08gj5) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
+| IC3 | 1 | [`electronic_ic_converter_analog_to_digital_converter_vssop_8_texas_instruments_adc101c021cimm_nopb`](https://oom.lt/electronic_ic_converter_analog_to_digital_converter_vssop_8_texas_instruments_adc101c021cimm_nopb) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | J1, J2 | 2 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb) | Generic value, symbol and footprint agree with the populated matching rule; no manufacturer or MPN was supplied. | awaiting render |
 | J3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R1 | 1 | [`electronic_resistor_0603_21300_ohm`](https://oom.lt/electronic_resistor_0603_21300_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R6 | 2 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4, R5 | 2 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -37,9 +40,6 @@ OOMP matched **18 of 22 eligible references (81.8%)**. Those matches cover 9 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| IC2 | RT9080N-08GJ5 | SparkFun-Semiconductor-Standard:SOT23-5 | No supported OOMP component family could be inferred. |
-| IC3 | ADC101C021 | SparkFun-Semiconductor-Standard:TSSOP-8_3x3mm_P0.65mm | No supported OOMP component family could be inferred. |
-| R1 | 21.3k | SparkFun-Resistor:R_0603_1608Metric | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | GM-702B | SparkFun-Sensor:GM-X02 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -56,7 +56,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bad6d2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_gas_sensors_gm_x02_b_spark_fun_qwiic_gas_sensor_gm_702_b_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0252](../board_pattern_sensor_breakout_i2c/example/example_0252/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [gas](../../navigation/board_pattern/sensor/gas/README.md) / [carbon_monoxide](../../navigation/board_pattern/sensor/gas/carbon_monoxide/README.md) / [example_0004](../board_pattern_sensor_gas_carbon_monoxide/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun Carbon Monoxide Gas Sensor - GM-702B (Qwiic) modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -102,7 +102,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Linear regulator · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bad6d2&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [rt9080](../../navigation/functional_block/power_supply/linear_regulator/rt9080/README.md) / [example_0015](../functional_block_power_supply_linear_regulator_rt9080/example/example_0015/README.md)<br>↳ Input bypass · C3 1.0uF · 3.3V to GND (inferred, 2.20 mm) | IC2 RT9080N-08GJ5 (unmatched) |
+| [B4 · Linear regulator · IC2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bad6d2&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [rt9080](../../navigation/functional_block/power_supply/linear_regulator/rt9080/README.md) / [example_0015](../functional_block_power_supply_linear_regulator_rt9080/example/example_0015/README.md)<br>↳ Input bypass · C3 1.0uF · 3.3V to GND (inferred, 2.20 mm) | [IC2 RT9080N-08GJ5](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_0_8_volt_tsot_23_5_richtek_rt9080n_08gj5) |
 | [B15 · Local bypass for IC2 (inferred) · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bad6d2&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1075](../functional_block_power_supply_bypass/example/example_1075/README.md) | [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-5"></a>
@@ -127,7 +127,7 @@ The sensor measures environmental conditions and makes the readings available to
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Converter · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bad6d2&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [converter](../../navigation/functional_block/analog/converter/README.md) / [example_0002](../functional_block_analog_converter/example/example_0002/README.md) | IC3 ADC101C021 (unmatched) |
+| [B8 · Converter · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bad6d2&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [converter](../../navigation/functional_block/analog/converter/README.md) / [example_0002](../functional_block_analog_converter/example/example_0002/README.md) | [IC3 ADC101C021](https://oom.lt/electronic_ic_converter_analog_to_digital_converter_vssop_8_texas_instruments_adc101c021cimm_nopb) |
 
 <a name="circuit-8"></a>
 ### Rail bias · 10k · 4.7k
@@ -142,7 +142,7 @@ The sensor measures environmental conditions and makes the readings available to
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Resistor · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bad6d2&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0775](../functional_block_analog_resistor/example/example_0775/README.md) | R1 21.3k (unmatched) |
+| [B11 · Resistor · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bad6d2&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0775](../functional_block_analog_resistor/example/example_0775/README.md) | [R1 21.3k](https://oom.lt/electronic_resistor_0603_21300_ohm) |
 
 <a name="circuit-10"></a>
 ### Address · ADR0 · ADR1

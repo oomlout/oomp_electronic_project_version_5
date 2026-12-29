@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **49 of 64 eligible references (76.6%)**. Those matches cover 20 distinct catalogue entries. The matcher excluded 179 other references. The PCB contains 161 footprints. The last render placed 44 component models. Check model coverage for Q1, J1, J5, S2, J9, U5, D5, Y2, J3, U2, U3, D2, S1, J4, J6, U4. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **50 of 64 eligible references (78.1%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 179 other references. The PCB contains 161 footprints. The last render placed 44 component models. Check model coverage for Q1, J1, J5, S2, J9, U5, D5, Y2, J3, U2, U3, D2, S1, J4, J6, U4. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -57,6 +57,7 @@ OOMP matched **49 of 64 eligible references (76.6%)**. Those matches cover 20 di
 | R9, R15, R16 | 3 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R10, R17 | 2 | [`electronic_resistor_0402_2200_ohm`](https://oom.lt/electronic_resistor_0402_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R12, R13 | 2 | [`electronic_resistor_0402_27_ohm`](https://oom.lt/electronic_resistor_0402_27_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U2 | 1 | [`electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10`](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U5 | 1 | [`electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040`](https://oom.lt/electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | U7 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
@@ -75,7 +76,6 @@ OOMP matched **49 of 64 eligible references (76.6%)**. Those matches cover 20 di
 | Q1 | 20V/4.2A/52mΩ/1.4W | SOT23-3 | Component family was inferred, but package size was not. |
 | S1 | MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | S2 | MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
-| U2 | MAX17048 | DFN-8 | No supported OOMP component family could be inferred. |
 | U3 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U4 | W25QXX128MBIT | WSON-8-6X5-SKINNY_CENTERPAD | No supported OOMP component family could be inferred. |
 | Y2 | 12MHz | CRYSTAL-SMD-2X2.5MM | Component family was inferred, but package size was not. |
@@ -94,7 +94,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a476ca) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_rp2040_mikro_bus_dev_board_rp2040_mikro_bus_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [rp2040](../../navigation/board_pattern/mcu_breakout/rp2040/README.md) / [example_0006](../board_pattern_mcu_breakout_rp2040/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [rp2040](../../navigation/board_pattern/mcu/rp2040/README.md) / [example_0015](../board_pattern_mcu_rp2040/example/example_0015/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="RP2040 Mikro BUS modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -106,7 +106,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement suggests the pairing.
 
-[Charger](#circuit-1) | [GPIO · JST](#circuit-2) | [Pullups · I²C](#circuit-3) | [Activity](#circuit-4) | [Indicator](#circuit-5) | [Microcontroller](#circuit-6) | [Linear regulator](#circuit-7) | [Capacitor](#circuit-8) | [Diode](#circuit-9) | [Rail bias](#circuit-10) | [Resistor](#circuit-11) | [Transistor](#circuit-12) | [Fuel gauge](#circuit-13) | [Crystal](#circuit-14) | [Power and data header](#circuit-15) | [SWD header](#circuit-16) | [GPIO header](#circuit-17) | [Power · JST](#circuit-18) | [GPIO header](#circuit-19) | [USB](#circuit-20) | [Switch](#circuit-21) | [Addressable](#circuit-22) | [Flash](#circuit-23) | [Removable](#circuit-24) | [3.3V rail bypass](#circuit-25) | [1.1V rail bypass](#circuit-26) | [Test contacts](#circuit-27)
+[Charger](#circuit-1) | [GPIO · JST](#circuit-2) | [Pullups · I²C](#circuit-3) | [Activity](#circuit-4) | [Indicator](#circuit-5) | [Microcontroller](#circuit-6) | [Linear regulator](#circuit-7) | [Capacitor](#circuit-8) | [Diode](#circuit-9) | [Rail bias](#circuit-10) | [Resistor](#circuit-11) | [Transistor](#circuit-12) | [Fuel gauge](#circuit-13) | [Crystal](#circuit-14) | [Power and data header](#circuit-15) | [SWD header](#circuit-16) | [GPIO header](#circuit-17) | [Power · JST](#circuit-18) | [GPIO header](#circuit-19) | [USB](#circuit-20) | [Switch](#circuit-21) | [Addressable LED](#circuit-22) | [Flash](#circuit-23) | [Removable](#circuit-24) | [3.3V rail bypass](#circuit-25) | [1.1V rail bypass](#circuit-26) | [Test contacts](#circuit-27)
 
 <a name="circuit-1"></a>
 ### Charger · U3 · MCP73831
@@ -218,7 +218,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B27 · Fuel gauge · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a476ca&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0024](../functional_block_battery_fuel_gauge/example/example_0024/README.md) | U2 MAX17048 (unmatched) |
+| [B27 · Fuel gauge · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a476ca&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0024](../functional_block_battery_fuel_gauge/example/example_0024/README.md) | [U2 MAX17048](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) |
 
 <a name="circuit-14"></a>
 ### Crystal · Y2 · 12MHz
@@ -280,11 +280,11 @@ The connector carries power.
 | [B36 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a476ca&block=B36)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0633](../functional_block_input_switch/example/example_0633/README.md) | S2 MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL (unmatched) |
 
 <a name="circuit-22"></a>
-### Addressable · D5 · WS2812_2020
+### Addressable LED · D5 · WS2812_2020
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B37 · Addressable · D5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a476ca&block=B37)<br>[functional_block](../../navigation/functional_block/README.md) / [lighting](../../navigation/functional_block/lighting/README.md) / [addressable](../../navigation/functional_block/lighting/addressable/README.md) / [ws2812](../../navigation/functional_block/lighting/addressable/ws2812/README.md) / [example_0002](../functional_block_lighting_addressable_ws2812/example/example_0002/README.md) | D5 WS2812_2020 (unmatched) |
+| [B37 · Addressable LED · D5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a476ca&block=B37)<br>[functional_block](../../navigation/functional_block/README.md) / [lighting](../../navigation/functional_block/lighting/README.md) / [addressable_led](../../navigation/functional_block/lighting/addressable_led/README.md) / [ws2812](../../navigation/functional_block/lighting/addressable_led/ws2812/README.md) / [example_0101](../functional_block_lighting_addressable_led_ws2812/example/example_0101/README.md) | D5 WS2812_2020 (unmatched) |
 
 <a name="circuit-23"></a>
 ### Flash · U4 · W25QXX128MBIT

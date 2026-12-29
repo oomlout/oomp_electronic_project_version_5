@@ -63,7 +63,7 @@ The last fabrication report lists **280 DRC violations** (3 errors and 277 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e74f67) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_mcume_mcume_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [unclassified](../../navigation/board_pattern/unclassified/README.md) / [pcb_only](../../navigation/board_pattern/unclassified/pcb_only/README.md) / [example_0033](../board_pattern_unclassified_pcb_only/example/example_0033/README.md)
+Pattern awaiting review · [board_pattern](../../navigation/board_pattern/README.md) / [example_0039](../board_pattern/example/example_0039/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="mcume modules">](oomp_normalized/presentation/module_square.svg)
 

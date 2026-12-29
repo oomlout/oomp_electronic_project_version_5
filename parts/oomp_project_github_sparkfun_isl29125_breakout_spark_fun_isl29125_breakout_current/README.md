@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **9 of 11 eligible references (81.8%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 13 other references. The PCB contains 17 footprints. The last render placed 7 component models. Check model coverage for U1, SJ2. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **9 of 10 eligible references (90.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 17 footprints. The last render placed 7 component models. Check model coverage for U1, SJ2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -50,7 +50,6 @@ OOMP matched **9 of 11 eligible references (81.8%)**. Those matches cover 6 dist
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| SJ2 | SOLDERJUMPER_2WAYS | SJ_3 | No supported OOMP component family could be inferred. |
 | U1 | ISL29125 | ODFN-LD-6 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -67,7 +66,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b67540) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_isl29125_breakout_spark_fun_isl29125_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0241](../board_pattern_sensor_breakout_i2c/example/example_0241/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [optical](../../navigation/board_pattern/sensor/optical/README.md) / [colour](../../navigation/board_pattern/sensor/optical/colour/README.md) / [example_0008](../board_pattern_sensor_optical_colour/example/example_0008/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun ISL29125 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

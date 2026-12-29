@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 16 eligible references (50.0%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 24 footprints. Assembly placement coverage is unavailable.
+OOMP matched **10 of 16 eligible references (62.5%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 24 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -29,7 +29,9 @@ OOMP matched **8 of 16 eligible references (50.0%)**. Those matches cover 7 dist
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_9_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP5 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| Q1 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
 | R1, R3 | 2 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_power_management_buck_converter_3_3_volt_wson_8_texas_instruments_tps62172dsgr`](https://oom.lt/electronic_ic_power_management_buck_converter_3_3_volt_wson_8_texas_instruments_tps62172dsgr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -38,8 +40,6 @@ OOMP matched **8 of 16 eligible references (50.0%)**. Those matches cover 7 dist
 | JP3 | M02SMD | 1X02_SMD | PCB pad count or mounting type conflicts with the inferred part. |
 | JP4 | M02-JST-2-PTH-NO_SILK | JST-2-PTH-NS | No supported OOMP component family could be inferred. |
 | L1 | 2.2uH | VLF4012A | Component family was inferred, but package size was not. |
-| Q1 | DMG2307L-7 | SOT23-3 | Component family was inferred, but package size was not. |
-| U2 | TPS62172 | WSON-8-PAD | No supported OOMP component family could be inferred. |
 | U3 | ATSHA204-TSU | SOT23-3 | No supported OOMP component family could be inferred. |
 | U4 | ELECTRIC_IMP | SD_1_1 | No supported OOMP component family could be inferred. |
 | X1 | USBSMD | USB-MINIB | No supported OOMP component family could be inferred. |
@@ -58,7 +58,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=424502) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_electric_imp_breakout_electric_imp_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [electric_imp](../../navigation/board_pattern/interface/electric_imp/README.md) / [example_0001](../board_pattern_interface_electric_imp/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [example_0015](../board_pattern_interface/example/example_0015/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="electric imp breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -77,14 +77,14 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=424502&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [tps62172](../../navigation/functional_block/power_supply/switching_converter/buck/tps62172/README.md) / [example_0001](../functional_block_power_supply_switching_converter_buck_tps62172/example/example_0001/README.md)<br>↳ Input bypass · C1 10uF · VIN to GND | U2 TPS62172 (unmatched) · L1 2.2uH (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_1210_10_micro_farad) · [C2 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
+| [B1 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=424502&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [tps62172](../../navigation/functional_block/power_supply/switching_converter/buck/tps62172/README.md) / [example_0001](../functional_block_power_supply_switching_converter_buck_tps62172/example/example_0001/README.md)<br>↳ Input bypass · C1 10uF · VIN to GND | [U2 TPS62172](https://oom.lt/electronic_ic_power_management_buck_converter_3_3_volt_wson_8_texas_instruments_tps62172dsgr) · L1 2.2uH (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_1210_10_micro_farad) · [C2 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Source selection · Q1 · DMG2307L-7
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Source selection · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=424502&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [source_selection](../../navigation/functional_block/power_supply/source_selection/README.md) / [example_0006](../functional_block_power_supply_source_selection/example/example_0006/README.md)<br>JP5 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | Q1 DMG2307L-7 (unmatched) · [JP5 M031X03_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) · [R3 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
+| [B2 · Source selection · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=424502&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [source_selection](../../navigation/functional_block/power_supply/source_selection/README.md) / [example_0006](../functional_block_power_supply_source_selection/example/example_0006/README.md)<br>JP5 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [unclassified](../../navigation/functional_block/connector/unclassified/README.md) / [header](../../navigation/functional_block/connector/unclassified/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/unclassified/header/2_54_mm/README.md) | [Q1 DMG2307L-7](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) · [JP5 M031X03_NO_SILK](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) · [R3 100k](https://oom.lt/electronic_resistor_0603_100000_ohm) |
 
 <a name="circuit-3"></a>
 ### Secure element · U3 · ATSHA204-TSU

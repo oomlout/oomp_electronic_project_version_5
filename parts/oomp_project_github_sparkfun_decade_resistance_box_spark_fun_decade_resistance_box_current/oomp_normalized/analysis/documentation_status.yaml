@@ -16,7 +16,7 @@ functional_blocks: available
 width: 101.6
 height: 76.2
 components: 52
-pins: 0
+pins: 2
 layers: 2
 tracks: 382
 vias: 0
@@ -50,7 +50,7 @@ status:
     - parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/mcp_assets/layers.json
     next_action: Check printed dimensions and hole centres against the physical board.
   electrical:
-    state: partial
+    state: inferred
     evidence:
     - parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/presentation/bom.csv
     - parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/presentation/pinout.csv
@@ -58,7 +58,7 @@ status:
     - parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/mcp_assets/schematic/netlist.json
     - parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/mcp_assets/layers.json
     - parts/oomp_project_github_sparkfun_decade_resistance_box_spark_fun_decade_resistance_box_current/oomp_normalized/mcp_assets/routing.json
-    next_action: Inspect both faces for edge contacts and custom connectors.
+    next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
   explanation:
     state: inferred
     evidence:
@@ -84,4 +84,4 @@ orientation:
 connector_standard: []
 component_role: []
 board_pattern:
-- board_pattern_resistance_box
+- board_pattern_test_resistance_box

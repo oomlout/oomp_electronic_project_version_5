@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **64 of 92 eligible references (69.6%)**. Those matches cover 29 distinct catalogue entries. The matcher excluded 180 other references. The PCB contains 199 footprints. The last render placed 61 component models. Check model coverage for J13, U3, R4, R2, J2, J9, D14, J3, J5, J7, FB1, E1, BLUETOOTH_BROADCAST0, SERIAL1_CONNECTION0, D2, R9, D6, D13, J8, D9, J6, U10, J16, J4, D7, U6, U1, ZED_CONTROL0, Q2, U7.
+OOMP matched **66 of 92 eligible references (71.7%)**. Those matches cover 31 distinct catalogue entries. The matcher excluded 180 other references. The PCB contains 199 footprints. The last render placed 61 component models. Check model coverage for J13, U3, R4, R2, J2, J9, D14, J3, J5, J7, FB1, E1, BLUETOOTH_BROADCAST0, SERIAL1_CONNECTION0, D2, R9, D6, D13, J8, D9, J6, U10, J16, J4, D7, U6, U1, ZED_CONTROL0, Q2, U7.
 
 ### Matched parts
 
@@ -54,6 +54,7 @@ OOMP matched **64 of 92 eligible references (69.6%)**. Those matches cover 29 di
 | J1, J11, J12, J17 | 4 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J10, J14, J15 | 3 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J18 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_5_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| Q2 | 1 | [`electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g`](https://oom.lt/electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | R1 | 1 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3 | 1 | [`electronic_resistor_0603_33_ohm`](https://oom.lt/electronic_resistor_0603_33_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5 | 1 | [`electronic_resistor_0603_0_ohm`](https://oom.lt/electronic_resistor_0603_0_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -68,12 +69,13 @@ OOMP matched **64 of 92 eligible references (69.6%)**. Those matches cover 29 di
 | R30 | 1 | [`electronic_resistor_0603_150000_ohm`](https://oom.lt/electronic_resistor_0603_150000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U2, U4 | 2 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U6 | 1 | [`electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c`](https://oom.lt/electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340c) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
+| U7 | 1 | [`electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10`](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| BLUETOOTH_BROADCAST0 | — | SWITCH_DPDT_SMD_AYZ0202 | No supported OOMP component family could be inferred. |
+| BLUETOOTH_BROADCAST0 | — | SWITCH_DPDT_SMD_AYZ0202 | missing schematic pins |
 | D2 | PRTR5V0U2F | SOT886 | Component family was inferred, but package size was not. |
 | D6 | PRTR5V0U2F | SOT886 | Component family was inferred, but package size was not. |
 | D7 | 3A/10V/280mV | SOD-323 | Component family was inferred, but package size was not. |
@@ -90,17 +92,15 @@ OOMP matched **64 of 92 eligible references (69.6%)**. Those matches cover 29 di
 | J9 | CONN_04JST-SMD-LOCKING | JST-4-SMD-1.25MM-LOCKING | Component family was inferred, but package size was not. |
 | J13 | Internal | JST04_1MM_RA | JST SH match requires a compatible mating direction, signal pads and mounting tabs. |
 | J16 | microSD | MICRO-SD-SOCKET | No supported OOMP component family could be inferred. |
-| Q2 | MBT3904DW1T1 | SC70-6 | Component family was inferred, but package size was not. |
 | R2 | 33 | 1206_RA | PCB pad count or mounting type conflicts with the inferred part. |
 | R4 | 33 | 1206_RA | PCB pad count or mounting type conflicts with the inferred part. |
 | R9 | 33 | 1206_RA | PCB pad count or mounting type conflicts with the inferred part. |
-| SERIAL1_CONNECTION0 | — | SWITCH_DPDT_SMD_AYZ0202 | No supported OOMP component family could be inferred. |
+| SERIAL1_CONNECTION0 | — | SWITCH_DPDT_SMD_AYZ0202 | missing schematic pins |
 | U1 | ESP-WROOM-3232D-NARROW | ESP-WROOM-32D-NARROW | No supported OOMP component family could be inferred. |
 | U3 | U-BLOX_ZED-F9P | ZED-F9P | No supported OOMP component family could be inferred. |
-| U7 | MAX17048 | DFN-8 | No supported OOMP component family could be inferred. |
 | U10 | MCP73833 | DFN-10 | No supported OOMP component family could be inferred. |
 | U$26 | — | 1553DBK-ENCLOSURE | Component family was inferred, but package size was not. |
-| ZED_CONTROL0 | — | SWITCH_DPDT_SMD_AYZ0202 | No supported OOMP component family could be inferred. |
+| ZED_CONTROL0 | — | SWITCH_DPDT_SMD_AYZ0202 | missing schematic pins; verify mirrored pin numbering |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -116,7 +116,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f7450) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_rtk_surveyor_spark_fun_gps_rtk_surveyor_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [rtk](../../navigation/board_pattern/gnss/rtk/README.md) / [example_0002](../board_pattern_gnss_rtk/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [rtk](../../navigation/board_pattern/gnss/rtk/README.md) / [example_0002](../board_pattern_gnss_rtk/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun GPS RTK Surveyor modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -143,7 +143,7 @@ Capacitors marked *inferred* share a rail and ground with a nearby IC. Placement
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Auto reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f7450&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [auto_reset](../../navigation/functional_block/programming/auto_reset/README.md) / [example_0010](../functional_block_programming_auto_reset/example/example_0010/README.md) | Q2 MBT3904DW1T1 (unmatched) · [R23 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R29 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
+| [B2 · Auto reset · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f7450&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [auto_reset](../../navigation/functional_block/programming/auto_reset/README.md) / [example_0010](../functional_block_programming_auto_reset/example/example_0010/README.md) | [Q2 MBT3904DW1T1](https://oom.lt/electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g) · [R23 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R29 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) |
 
 <a name="circuit-3"></a>
 ### Charger · U10 · MCP73833
@@ -261,7 +261,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B41 · Fuel gauge · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f7450&block=B41)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0022](../functional_block_battery_fuel_gauge/example/example_0022/README.md) | U7 MAX17048 (unmatched) |
+| [B41 · Fuel gauge · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f7450&block=B41)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0022](../functional_block_battery_fuel_gauge/example/example_0022/README.md) | [U7 MAX17048](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) |
 
 <a name="circuit-15"></a>
 ### Gnss · U3 · U-BLOX_ZED-F9P
@@ -369,9 +369,9 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B62 · Switch · BLUETOOTH_BROADCAST0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f7450&block=B62)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0601](../functional_block_input_switch/example/example_0601/README.md) | BLUETOOTH_BROADCAST0 SWITCH-DPDT-SMD-AYZ0202 (unmatched) |
-| [B63 · Switch · SERIAL1_CONNECTION0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f7450&block=B63)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0602](../functional_block_input_switch/example/example_0602/README.md) | SERIAL1_CONNECTION0 SWITCH-DPDT-SMD-AYZ0202 (unmatched) |
-| [B64 · Switch · ZED_CONTROL0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f7450&block=B64)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0603](../functional_block_input_switch/example/example_0603/README.md) | ZED_CONTROL0 SWITCH-DPDT-SMD-AYZ0202 (unmatched) |
+| [B62 · Switch · BLUETOOTH_BROADCAST0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f7450&block=B62)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0601](../functional_block_input_switch/example/example_0601/README.md) | [BLUETOOTH_BROADCAST0 SWITCH-DPDT-SMD-AYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
+| [B63 · Switch · SERIAL1_CONNECTION0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f7450&block=B63)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0602](../functional_block_input_switch/example/example_0602/README.md) | [SERIAL1_CONNECTION0 SWITCH-DPDT-SMD-AYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
+| [B64 · Switch · ZED_CONTROL0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8f7450&block=B64)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0603](../functional_block_input_switch/example/example_0603/README.md) | [ZED_CONTROL0 SWITCH-DPDT-SMD-AYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 
 <a name="circuit-28"></a>
 ### Removable · J16 · microSD

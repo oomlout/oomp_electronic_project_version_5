@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 30 eligible references (53.3%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 46 other references. The PCB contains 40 footprints. The last render placed 9 component models. Check model coverage for J3, SG1, S1, JP2, D2, U3, U4, SJ2, C7, E1, J4, J6, L1, U2, B1. The match total includes 6 mounting holes. The component BOM excludes them.
+OOMP matched **19 of 28 eligible references (67.9%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 48 other references. The PCB contains 40 footprints. The last render placed 9 component models. Check model coverage for J3, SG1, S1, JP2, D2, U3, U4, SJ2, C7, E1, J4, J6, L1, U2, B1. The match total includes 6 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -42,11 +42,14 @@ OOMP matched **16 of 30 eligible references (53.3%)**. Those matches cover 8 dis
 | C2 | 1 | [`electronic_capacitor_0805_10_micro_farad`](https://oom.lt/electronic_capacitor_0805_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C9, C12 | 2 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D2 | 1 | [`electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f`](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | J2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J4 | 1 | [`electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1`](https://oom.lt/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
 | J5, J7 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R3 | 2 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| S1 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | unmatched |
 | STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF4, STANDOFF7, STANDOFF8 | 6 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| U2 | 1 | [`electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d`](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
@@ -54,16 +57,11 @@ OOMP matched **16 of 30 eligible references (53.3%)**. Those matches cover 8 dis
 | --- | --- | --- | --- |
 | B1 | ARDUINO_UNO_SHIELD | UNO_R3_SHIELD | No supported OOMP component family could be inferred. |
 | C7 | 0.0 | 0603 | The exact normalized component is not present in the OOMP parts directory. |
-| D2 | B340A | SMA-DIODE | Component family was inferred, but package size was not. |
 | E1 | Trace Antenna | 915MHZ_ANTENNA_TRIMBLE | No supported OOMP component family could be inferred. |
 | J3 | JST | JST-2-PTH | Component family was inferred, but package size was not. |
 | J6 | Screw Terminal | SCREWTERMINAL-3.5MM-2 | Component family was inferred, but package size was not. |
-| JP2 | SJ1 | SMT-JUMPER_2_NO_NO-SILK | No supported OOMP component family could be inferred. |
 | L1 | 3.9nH | 0603 | The exact normalized component is not present in the OOMP parts directory. |
-| S1 | Serial Select | SWITCH_DPDT_SMD_AYZ0202 | No supported OOMP component family could be inferred. |
 | SG1 | Buzzer | BUZZER-CCV | No supported OOMP component family could be inferred. |
-| SJ2 | JUMPER-SMT_2_NO_NO-SILK | SMT-JUMPER_2_NO_NO-SILK | No supported OOMP component family could be inferred. |
-| U2 | TXB0104 | SO14 | No supported OOMP component family could be inferred. |
 | U3 | ESD Diode | SOT-23-6 | No supported OOMP component family could be inferred. |
 | U4 | Nano | NANO_MODULE | No supported OOMP component family could be inferred. |
 
@@ -81,7 +79,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c0e8d2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_simultaneous_rfid_tag_reader_simultaneous_rfid_tag_reader_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [rfid](../../navigation/board_pattern/rfid/README.md) / [uart](../../navigation/board_pattern/rfid/uart/README.md) / [example_0001](../board_pattern_rfid_uart/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [rfid_reader](../../navigation/board_pattern/radio/rfid_reader/README.md) / [example_0003](../board_pattern_radio_rfid_reader/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Simultaneous RFID Tag Reader modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -124,7 +122,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Diode · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c0e8d2&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0534](../functional_block_analog_diode/example/example_0534/README.md) | D2 B340A (unmatched) |
+| [B4 · Diode · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c0e8d2&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0534](../functional_block_analog_diode/example/example_0534/README.md) | [D2 B340A](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) |
 
 <a name="circuit-5"></a>
 ### Rail bias · R3 · 1k
@@ -202,14 +200,14 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c0e8d2&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0670](../functional_block_input_switch/example/example_0670/README.md) | S1 Serial Select (unmatched) |
+| [B16 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c0e8d2&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0670](../functional_block_input_switch/example/example_0670/README.md) | [S1 Serial Select](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 
 <a name="circuit-16"></a>
 ### Txb0104 · U2 · TXB0104
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B17 · Txb0104 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c0e8d2&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0104](../../navigation/functional_block/level_translation/integrated/txb0104/README.md) / [example_0008](../functional_block_level_translation_integrated_txb0104/example/example_0008/README.md)<br>↳ Local bypass · C9 0.1uF · 3.3V to GND (inferred, 3.20 mm) | U2 TXB0104 (unmatched) |
+| [B17 · Txb0104 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c0e8d2&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0104](../../navigation/functional_block/level_translation/integrated/txb0104/README.md) / [example_0008](../functional_block_level_translation_integrated_txb0104/example/example_0008/README.md)<br>↳ Local bypass · C9 0.1uF · 3.3V to GND (inferred, 3.20 mm) | [U2 TXB0104](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d) |
 | [B19 · Local bypass for U2 (inferred) · C9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c0e8d2&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1051](../functional_block_power_supply_bypass/example/example_1051/README.md) | [C9 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-17"></a>

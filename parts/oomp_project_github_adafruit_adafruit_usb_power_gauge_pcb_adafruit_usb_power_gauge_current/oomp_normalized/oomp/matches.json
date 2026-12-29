@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "ffbb44fbe25b3730821a97c01913dd2ef7b1e16aed2a33dbd5825551a7284409",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "da2c74427bc81c5d5aa775a67ffcb069f180de477dba4ae1477782a584d8b20c",
   "pcb_sha256": "00a9458cba0c1bbe1d9b1357b2b986dfa0dcc0d23fb530b574e6404efef2302c",
   "references": {
     "#FRAME1": {
@@ -429,10 +429,10 @@
       "candidates": []
     },
     "RSHUNT0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0805_0_1_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0805_0_1_ohm",
       "inferred": {
         "kind": "resistor",
@@ -441,68 +441,27 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0805_0_22_ohm",
-          "score": 0.758,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_0_1_ohm",
-          "score": 0.7453,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1210_0_1_ohm",
-          "score": 0.7453,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_0_12_ohm",
-          "score": 0.6892,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_2512_0_2_ohm",
-          "score": 0.533,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_high_side_current_monitor_sot_23_5_texas_instruments_ina169na_3k",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_high_side_current_monitor_sot_23_5_texas_instruments_ina169na_3k",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "INA169",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$3": {
       "status": "not_applicable",

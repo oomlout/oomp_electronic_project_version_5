@@ -1,5 +1,5 @@
 {
-  "count": 10,
+  "count": 8,
   "components": [
     {
       "reference": "AE1",
@@ -86,6 +86,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+            "score": 0.4404,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_inductor_0603_33_nano_henry",
             "score": 0.4356,
             "reasons": [
@@ -94,32 +101,24 @@
             ]
           },
           {
+            "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+            "score": 0.4231,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0402_8_2_nano_henry",
+            "score": 0.4231,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
             "score": 0.4096,
             "reasons": [
               "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
-            "score": 0.4096,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_inductor_1206_2_2_micro_henry",
-            "score": 0.4096,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_inductor_0603_10_micro_henry",
-            "score": 0.4045,
-            "reasons": [
-              "same component family",
-              "same package size"
             ]
           }
         ]
@@ -170,17 +169,25 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "LM1117",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "LM1117 needs evidence for adjustable output and feedback"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb",
+            "score": 0.9,
+            "reasons": [
+              "LM1117 needs evidence for adjustable output and feedback"
+            ]
+          }
+        ]
       },
       "generated_directory": "components/U1"
     },
@@ -212,35 +219,6 @@
         "candidates": []
       },
       "generated_directory": "components/U2"
-    },
-    {
-      "reference": "U3",
-      "fields": {
-        "reference": "U3",
-        "value": "74HC4050",
-        "footprint": "SO016",
-        "library_id": "working-eagle-import:HEX_CONVERTER",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "74HC4050",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U3"
     },
     {
       "reference": "U4",
@@ -299,35 +277,6 @@
         "candidates": []
       },
       "generated_directory": "components/U5"
-    },
-    {
-      "reference": "U6",
-      "fields": {
-        "reference": "U6",
-        "value": "74AHC1G125",
-        "footprint": "SOT23-5",
-        "library_id": "working-eagle-import:74AHC1G125",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "74AHC1G125",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U6"
     }
   ]
 }

@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **64 of 82 eligible references (78.0%)**. Those matches cover 30 distinct catalogue entries. The matcher excluded 131 other references. The PCB contains 140 footprints. The last render placed 55 component models. Check model coverage for Y3, Q2, J14, BT1, S3, U8, U1, J2, J7, J5, D6, D3, U13, J6, Q10, U14, Q1, R7, D1, Q7, Q9, U2, Q3. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **65 of 82 eligible references (79.3%)**. Those matches cover 31 distinct catalogue entries. The matcher excluded 131 other references. The PCB contains 140 footprints. The last render placed 55 component models. Check model coverage for Y3, Q2, J14, BT1, S3, U8, U1, J2, J7, J5, D6, D3, U13, J6, Q10, U14, Q1, R7, D1, Q7, Q9, U2, Q3. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -63,6 +63,7 @@ OOMP matched **64 of 82 eligible references (78.0%)**. Those matches cover 30 di
 | R3, R29 | 2 | [`electronic_resistor_0402_220000_ohm`](https://oom.lt/electronic_resistor_0402_220000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R22, R23, R24, R25 | 5 | [`electronic_resistor_0402_1000_ohm`](https://oom.lt/electronic_resistor_0402_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6 | 1 | [`electronic_resistor_0402_1000000_ohm`](https://oom.lt/electronic_resistor_0402_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R7 | 1 | [`electronic_resistor_0402_2000000_ohm`](https://oom.lt/electronic_resistor_0402_2000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R8 | 1 | [`electronic_resistor_0402_0_ohm`](https://oom.lt/electronic_resistor_0402_0_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R26, R27 | 2 | [`electronic_resistor_0402_5100_ohm`](https://oom.lt/electronic_resistor_0402_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R28 | 1 | [`electronic_resistor_0402_100000_ohm`](https://oom.lt/electronic_resistor_0402_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -85,7 +86,6 @@ OOMP matched **64 of 82 eligible references (78.0%)**. Those matches cover 30 di
 | Q7 | 20V/0.2A/8MHz/1.2Ω/1Vth | SOT-416FL | Component family was inferred, but package size was not. |
 | Q9 | 20V/0.2A/8MHz/1.2Ω/1Vth | SOT-416FL | Component family was inferred, but package size was not. |
 | Q10 | 20V/0.2A/8MHz/1.2Ω/1Vth | SOT-416FL | Component family was inferred, but package size was not. |
-| R7 | 2M | 0402-TIGHT | The exact normalized component is not present in the OOMP parts directory. |
 | S3 | RESET | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | U1 | 3.0V Supervisor | SOT23-3 | No supported OOMP component family could be inferred. |
 | U2 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
@@ -107,7 +107,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b0b72) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_open_log_artemis_spark_fun_artemis_open_log_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [artemis](../../navigation/board_pattern/data_logger/artemis/README.md) / [example_0001](../board_pattern_data_logger_artemis/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [data_logger](../../navigation/board_pattern/data_logger/README.md) / [example_0002](../board_pattern_data_logger/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Artemis Open Log modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -236,7 +236,7 @@ A linear regulator reduces an input voltage to a regulated output.
 | [B34 · Rail bias · R48](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b0b72&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1126](../functional_block_analog_rail_bias/example/example_1126/README.md) | [R48 2.2k](https://oom.lt/electronic_resistor_0402_2200_ohm) |
 | [B35 · Rail bias · R29](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b0b72&block=B35)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1127](../functional_block_analog_rail_bias/example/example_1127/README.md) | [R29 220KOHM-0402T-1/16W-1%](https://oom.lt/electronic_resistor_0402_220000_ohm) |
 | [B36 · Rail bias · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b0b72&block=B36)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1128](../functional_block_analog_rail_bias/example/example_1128/README.md) | [R3 220k](https://oom.lt/electronic_resistor_0402_220000_ohm) |
-| [B37 · Rail bias · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b0b72&block=B37)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1129](../functional_block_analog_rail_bias/example/example_1129/README.md) | R7 2M (unmatched) |
+| [B37 · Rail bias · R7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b0b72&block=B37)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1129](../functional_block_analog_rail_bias/example/example_1129/README.md) | [R7 2M](https://oom.lt/electronic_resistor_0402_2000000_ohm) |
 | [B38 · Rail bias · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b0b72&block=B38)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1130](../functional_block_analog_rail_bias/example/example_1130/README.md) | [R2 330K](https://oom.lt/electronic_resistor_0402_330000_ohm) |
 | [B39 · Rail bias · R26](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b0b72&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1131](../functional_block_analog_rail_bias/example/example_1131/README.md) | [R26 5.1k](https://oom.lt/electronic_resistor_0402_5100_ohm) |
 | [B40 · Rail bias · R27](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b0b72&block=B40)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1132](../functional_block_analog_rail_bias/example/example_1132/README.md) | [R27 5.1k](https://oom.lt/electronic_resistor_0402_5100_ohm) |

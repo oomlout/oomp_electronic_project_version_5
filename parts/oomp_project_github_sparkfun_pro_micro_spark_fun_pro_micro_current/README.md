@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **20 of 27 eligible references (74.1%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 33 footprints. The last render placed 18 component models. Check model coverage for D2, X1, C19, Y1, SJ1, C13, F1, U2, U3.
+OOMP matched **20 of 26 eligible references (76.9%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 33 footprints. The last render placed 18 component models. Check model coverage for D2, X1, C19, Y1, SJ1, C13, F1, U2, U3.
 
 ### Matched parts
 
@@ -58,7 +58,6 @@ OOMP matched **20 of 27 eligible references (74.1%)**. Those matches cover 12 di
 | --- | --- | --- | --- |
 | D2 | DIODESOD | SOD-323 | Component family was inferred, but package size was not. |
 | F1 | 500mA | PTC-1206 | No supported OOMP component family could be inferred. |
-| SJ1 | Closed for 5V Board | SJ_2S | No supported OOMP component family could be inferred. |
 | U2 | MIC5219 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U3 | ATMEGA32U4 | QFN-44-NOPAD_1_1-OUTFAKES | No supported OOMP component family could be inferred. |
 | X1 | USB-ABIN&OUT | USB-AB-MICRO-SMD-V03-IN&OUT | No supported OOMP component family could be inferred. |
@@ -78,7 +77,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9b1a52) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_pro_micro_spark_fun_pro_micro_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [avr](../../navigation/board_pattern/mcu_breakout/avr/README.md) / [example_0019](../board_pattern_mcu_breakout_avr/example/example_0019/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0040](../board_pattern_mcu_avr/example/example_0040/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Pro Micro modules">](oomp_normalized/presentation/module_square.svg)
 

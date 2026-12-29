@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "977c29d405a9d3bb0c6b6de4212674511e73daccd352598f998adeec8a1ed8c6",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "16aa22f2902564a5a056aec414a385fb4808dabb1701ed9f4df9533820e01537",
   "pcb_sha256": "abeda486a13f2222423819838a8d156ec7122ea61e9fa51eec4c2b4a99fe905f",
   "references": {
     "#GND1": {
@@ -703,21 +703,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_sensor_barometric_pressure_lga_10_bosch_sensortec_bmp581",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_sensor_barometric_pressure_lga_10_bosch_sensortec_bmp581",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "BMP581",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U$1": {
       "status": "not_applicable",

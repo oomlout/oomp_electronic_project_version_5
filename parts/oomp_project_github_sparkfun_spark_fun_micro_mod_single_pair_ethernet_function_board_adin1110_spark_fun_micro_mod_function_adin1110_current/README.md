@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **54 of 67 eligible references (80.6%)**. Those matches cover 24 distinct catalogue entries. The matcher excluded 116 other references. The PCB contains 129 footprints. The last render placed 54 component models. Check model coverage for R6, T1, S1, R5, U1, U4, Q1, Y1, Q2, J2, C11, J1, U2.
+OOMP matched **57 of 67 eligible references (85.1%)**. Those matches cover 26 distinct catalogue entries. The matcher excluded 116 other references. The PCB contains 129 footprints. The last render placed 54 component models. Check model coverage for R6, T1, S1, R5, U1, U4, Q1, Y1, Q2, J2, C11, J1, U2.
 
 ### Matched parts
 
@@ -45,6 +45,7 @@ OOMP matched **54 of 67 eligible references (80.6%)**. Those matches cover 24 di
 | C7 | 1 | [`electronic_capacitor_0603_3_3_nano_farad`](https://oom.lt/electronic_capacitor_0603_3_3_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C8, C9 | 2 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C10, C13, C15, C16, C18, C23 | 6 | [`electronic_capacitor_0402_100_nano_farad`](https://oom.lt/electronic_capacitor_0402_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C11 | 1 | [`electronic_capacitor_0603_680_nano_farad`](https://oom.lt/electronic_capacitor_0603_680_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | C12, C14, C17 | 3 | [`electronic_capacitor_0402_10_nano_farad`](https://oom.lt/electronic_capacitor_0402_10_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C19 | 1 | [`electronic_capacitor_0402_1_micro_farad`](https://oom.lt/electronic_capacitor_0402_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C20 | 1 | [`electronic_capacitor_1206_1_nano_farad`](https://oom.lt/electronic_capacitor_1206_1_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -55,6 +56,7 @@ OOMP matched **54 of 67 eligible references (80.6%)**. Those matches cover 24 di
 | PWR0 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2 | 2 | [`electronic_resistor_0603_49_9_ohm`](https://oom.lt/electronic_resistor_0603_49_9_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3, R4 | 2 | [`electronic_resistor_0402_5100_ohm`](https://oom.lt/electronic_resistor_0402_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R5, R6 | 2 | [`electronic_resistor_0402_10200_ohm`](https://oom.lt/electronic_resistor_0402_10200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R7, R8, R22 | 3 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R9, R11, R20, R21 | 4 | [`electronic_resistor_0402_1000_ohm`](https://oom.lt/electronic_resistor_0402_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R10, R24 | 2 | [`electronic_resistor_0603_1500_ohm`](https://oom.lt/electronic_resistor_0603_1500_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -68,13 +70,10 @@ OOMP matched **54 of 67 eligible references (80.6%)**. Those matches cover 24 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C11 | 0.68uF | 0603 | The exact normalized component is not present in the OOMP parts directory. |
 | J1 | IP20(RJ50) | T1_INDUSTRIAL_JACK_AH_IP20 | No supported OOMP component family could be inferred. |
 | J2 | MICROMOD_FUNCTION_STANDARD | M.2-CARD-E-22_FUNCTION_STANDARD | No supported OOMP component family could be inferred. |
 | Q1 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
 | Q2 | 20V/4.2A/52mΩ/1.4W | SOT23-3 | Component family was inferred, but package size was not. |
-| R5 | 10.2k | 0402-TIGHT | The exact normalized component is not present in the OOMP parts directory. |
-| R6 | 10.2k | 0402-TIGHT | The exact normalized component is not present in the OOMP parts directory. |
 | S1 | RESET | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | T1 | WE-STST | WE_STST_TRANSFORMER_1_1_SMD_3.2X4.7MM_74930030 | No supported OOMP component family could be inferred. |
 | U1 | ADIN1110 | LFCSP-40 | No supported OOMP component family could be inferred. |
@@ -96,7 +95,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7eda92) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_micro_mod_single_pair_ethernet_function_board_adin1110_spark_fun_micro_mod_function_adin1110_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [ethernet](../../navigation/board_pattern/interface/ethernet/README.md) / [example_0001](../board_pattern_interface_ethernet/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [ethernet](../../navigation/board_pattern/interface/ethernet/README.md) / [example_0001](../board_pattern_interface_ethernet/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Micro Mod Function ADIN1110 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -184,8 +183,8 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B31 · Resistor · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7eda92&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0888](../functional_block_analog_resistor/example/example_0888/README.md) | R5 10.2k (unmatched) |
-| [B32 · Resistor · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7eda92&block=B32)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0889](../functional_block_analog_resistor/example/example_0889/README.md) | R6 10.2k (unmatched) |
+| [B31 · Resistor · R5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7eda92&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0888](../functional_block_analog_resistor/example/example_0888/README.md) | [R5 10.2k](https://oom.lt/electronic_resistor_0402_10200_ohm) |
+| [B32 · Resistor · R6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7eda92&block=B32)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0889](../functional_block_analog_resistor/example/example_0889/README.md) | [R6 10.2k](https://oom.lt/electronic_resistor_0402_10200_ohm) |
 | [B33 · Resistor · R26](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7eda92&block=B33)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0890](../functional_block_analog_resistor/example/example_0890/README.md) | [R26 100](https://oom.lt/electronic_resistor_0603_100_ohm) |
 | [B34 · Resistor · R23](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7eda92&block=B34)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [resistor](../../navigation/functional_block/analog/resistor/README.md) / [example_0891](../functional_block_analog_resistor/example/example_0891/README.md) | [R23 100Ω](https://oom.lt/electronic_resistor_0603_100_ohm) |
 
@@ -280,7 +279,7 @@ A bypass capacitor sits between a rail and its return.
 | Circuit and taxonomy | Components |
 |---|---|
 | [B57 · 1.1V rail bypass · C15](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7eda92&block=B57)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1177](../functional_block_power_supply_bypass/example/example_1177/README.md) | [C15 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
-| [B60 · 1.1V rail bypass · C11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7eda92&block=B60)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1179](../functional_block_power_supply_bypass/example/example_1179/README.md) | C11 0.68uF (unmatched) |
+| [B60 · 1.1V rail bypass · C11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7eda92&block=B60)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1179](../functional_block_power_supply_bypass/example/example_1179/README.md) | [C11 0.68uF](https://oom.lt/electronic_capacitor_0603_680_nano_farad) |
 
 <a name="circuit-18"></a>
 ### Reset · S1 · RESET

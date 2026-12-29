@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **11 of 30 eligible references (36.7%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 45 footprints. Assembly placement coverage is unavailable.
+OOMP matched **12 of 30 eligible references (40.0%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 45 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -30,6 +30,7 @@ OOMP matched **11 of 30 eligible references (36.7%)**. Those matches cover 7 dis
 | D4 | 1 | [`electronic_led_0603_yellow`](https://oom.lt/electronic_led_0603_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R9 | 2 | [`electronic_resistor_0402_330_ohm`](https://oom.lt/electronic_resistor_0402_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2, R3 | 2 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| S2 | 1 | [`electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) | AYZ0202 contact map consistent, nominal geometry. Representative family only. | awaiting render |
 
 ### Unmatched parts
 
@@ -49,7 +50,6 @@ OOMP matched **11 of 30 eligible references (36.7%)**. Those matches cover 7 dis
 | JP11 | M01SNAP-FEMALE_LARGE | SNAP-FEMALE | No supported OOMP component family could be inferred. |
 | JP12 | M01SNAP-FEMALE_LARGE | SNAP-FEMALE | No supported OOMP component family could be inferred. |
 | JP13 | M01SNAP-FEMALE_LARGE | SNAP-FEMALE | No supported OOMP component family could be inferred. |
-| S2 | On/Off | AYZ0202 | No supported OOMP component family could be inferred. |
 | S3 | Reset | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
 | U1 | ATMEGA328 | TQFP32-08 | No supported OOMP component family could be inferred. |
 | U2 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
@@ -69,7 +69,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=079796) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pad_arduino_simple_snap_lily_pad_arduino_simple_snap_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [wearable](../../navigation/board_pattern/mcu_breakout/wearable/README.md) / [example_0001](../board_pattern_mcu_breakout_wearable/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [avr](../../navigation/board_pattern/mcu/avr/README.md) / [example_0002](../board_pattern_mcu_avr/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lily Pad Arduino Simple Snap modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -177,7 +177,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B23 · Rail selector · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=079796&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [rail_selector](../../navigation/functional_block/power_supply/rail_selector/README.md) / [example_0007](../functional_block_power_supply_rail_selector/example/example_0007/README.md) | S2 On/Off (unmatched) |
+| [B23 · Rail selector · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=079796&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [rail_selector](../../navigation/functional_block/power_supply/rail_selector/README.md) / [example_0007](../functional_block_power_supply_rail_selector/example/example_0007/README.md) | [S2 On/Off](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) |
 
 <a name="circuit-13"></a>
 ### Test contacts · 10 × TEST-POINT3X5

@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **26 of 28 eligible references (92.9%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 92 other references. The PCB contains 87 footprints. Assembly placement coverage is unavailable.
+OOMP matched **26 of 27 eligible references (96.3%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 93 other references. The PCB contains 87 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -43,7 +43,6 @@ OOMP matched **26 of 28 eligible references (92.9%)**. Those matches cover 15 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| TP2 | TestPoint_0.75mm | SparkFun-Connector:TestPoint-0.75mm | No supported OOMP component family could be inferred. |
 | U1 | FPC2354 | SparkFun-Sensor:FPC253x | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -60,7 +59,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eea23a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_fingerprint_sensor_fpc2534_spark_fun_qwiic_fingerprint_sensor_fpc2534_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c](../../navigation/board_pattern/interface/i2c/README.md) / [example_0019](../board_pattern_interface_i2c/example/example_0019/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c](../../navigation/board_pattern/interface/i2c/README.md) / [example_0019](../board_pattern_interface_i2c/example/example_0019/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun Fingerprint Sensor - FPC2534 (Qwiic) modules">](oomp_normalized/presentation/module_square.svg)
 

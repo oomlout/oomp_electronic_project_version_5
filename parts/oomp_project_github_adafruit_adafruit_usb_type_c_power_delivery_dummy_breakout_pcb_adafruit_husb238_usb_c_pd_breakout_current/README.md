@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 20 eligible references (65.0%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 41 other references. The PCB contains 54 footprints. The last render placed 11 component models. Check model coverage for R6, Q1, R8, X3, X1, R1, X4. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **16 of 20 eligible references (80.0%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 41 other references. The PCB contains 54 footprints. The last render placed 11 component models. Check model coverage for R6, Q1, R8, X3, X1, R1, X4. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -50,8 +50,10 @@ OOMP matched **13 of 20 eligible references (65.0%)**. Those matches cover 9 dis
 | R3 | 1 | [`electronic_resistor_0603_10_ohm`](https://oom.lt/electronic_resistor_0603_10_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4 | 1 | [`electronic_resistor_0603_5100_ohm`](https://oom.lt/electronic_resistor_0603_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5 | 1 | [`electronic_resistor_0603_49900_ohm`](https://oom.lt/electronic_resistor_0603_49900_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R6, R8 | 2 | [`electronic_resistor_0603_14000_ohm`](https://oom.lt/electronic_resistor_0603_14000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R7 | 1 | [`electronic_resistor_0603_18000_ohm`](https://oom.lt/electronic_resistor_0603_18000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U$1, U$2 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| X1 | 1 | [`electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12`](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 
 ### Unmatched parts
 
@@ -59,9 +61,6 @@ OOMP matched **13 of 20 eligible references (65.0%)**. Those matches cover 9 dis
 | --- | --- | --- | --- |
 | Q1 | AONR21307 | POWERDI3333 | Component family was inferred, but package size was not. |
 | R1 | 6K | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R6 | 14K | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
-| R8 | 14K | 0603-NO | The exact normalized component is not present in the OOMP parts directory. |
-| X1 | USB Type C | USB_C_CUSB31-CFM2AX-01-X | Component family was inferred, but package size was not. |
 | X3 | HUSB238 | DFN10_3X3MM | No supported OOMP component family could be inferred. |
 | X4 | 3.5mm | TERMBLOCK_1X2-3.5MM | No supported OOMP component family could be inferred. |
 
@@ -83,7 +82,7 @@ The last fabrication report lists **342 DRC violations** (73 errors and 269 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_usb_type_c_power_delivery_dummy_breakout_pcb_adafruit_husb238_usb_c_pd_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [usb_pd](../../navigation/board_pattern/power_converter/usb_pd/README.md) / [example_0003](../board_pattern_power_converter_usb_pd/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [usb_pd](../../navigation/board_pattern/power/converter/usb_pd/README.md) / [example_0003](../board_pattern_power_converter_usb_pd/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit HUSB238 USB C PD Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -99,14 +98,14 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Voltage select · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [voltage_select](../../navigation/functional_block/configuration/voltage_select/README.md) / [example_0004](../functional_block_configuration_voltage_select/example/example_0004/README.md) | SJ1 SOLDERJUMPERCLOSED (unmatched) · R1 6K (unmatched) · SJ2 SOLDERJUMPER (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · SJ3 SOLDERJUMPER (unmatched) · R6 14K (unmatched) · SJ4 SOLDERJUMPER (unmatched) · [R7 18K](https://oom.lt/electronic_resistor_0603_18000_ohm) · SJ5 SOLDERJUMPER (unmatched) |
+| [B1 · Voltage select · SJ1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [voltage_select](../../navigation/functional_block/configuration/voltage_select/README.md) / [example_0004](../functional_block_configuration_voltage_select/example/example_0004/README.md) | SJ1 SOLDERJUMPERCLOSED (unmatched) · R1 6K (unmatched) · SJ2 SOLDERJUMPER (unmatched) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · SJ3 SOLDERJUMPER (unmatched) · [R6 14K](https://oom.lt/electronic_resistor_0603_14000_ohm) · SJ4 SOLDERJUMPER (unmatched) · [R7 18K](https://oom.lt/electronic_resistor_0603_18000_ohm) · SJ5 SOLDERJUMPER (unmatched) |
 
 <a name="circuit-2"></a>
 ### Current select · SJ6 · SOLDERJUMPERCLOSED
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Current select · SJ6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [current_select](../../navigation/functional_block/configuration/current_select/README.md) / [example_0003](../functional_block_configuration_current_select/example/example_0003/README.md) | SJ6 SOLDERJUMPERCLOSED (unmatched) · R8 14K (unmatched) · SJ7 SOLDERJUMPER (unmatched) |
+| [B2 · Current select · SJ6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [current_select](../../navigation/functional_block/configuration/current_select/README.md) / [example_0003](../functional_block_configuration_current_select/example/example_0003/README.md) | SJ6 SOLDERJUMPERCLOSED (unmatched) · [R8 14K](https://oom.lt/electronic_resistor_0603_14000_ohm) · SJ7 SOLDERJUMPER (unmatched) |
 
 <a name="circuit-3"></a>
 ### Load switch · Q1 · AONR21307
@@ -157,7 +156,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B9 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0063](../functional_block_connector_usb/example/example_0063/README.md) | X1 USB Type C (unmatched) |
+| [B9 · USB · X1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa3245&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [usb](../../navigation/functional_block/connector/usb/README.md) / [example_0063](../functional_block_connector_usb/example/example_0063/README.md) | [X1 USB Type C](https://oom.lt/electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12) |
 
 <a name="circuit-10"></a>
 ### VOUT rail bypass · 3 × 4.7uF

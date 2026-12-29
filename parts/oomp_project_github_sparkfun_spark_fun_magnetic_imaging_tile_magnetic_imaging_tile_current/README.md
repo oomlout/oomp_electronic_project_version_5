@@ -118,7 +118,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=6e8748) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_magnetic_imaging_tile_magnetic_imaging_tile_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_array](../../navigation/board_pattern/sensor_array/README.md) / [magnetic](../../navigation/board_pattern/sensor_array/magnetic/README.md) / [example_0001](../board_pattern_sensor_array_magnetic/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [magnetic](../../navigation/board_pattern/sensor/magnetic/README.md) / [imaging](../../navigation/board_pattern/sensor/magnetic/imaging/README.md) / [example_0001](../board_pattern_sensor_magnetic_imaging/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun Magnetic Imaging Tile - 8x8 modules">](oomp_normalized/presentation/module_square.svg)
 

@@ -37,15 +37,15 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **4 of 36 eligible references (11.1%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 33 footprints. The last render placed 3 component models. Check model coverage for R8, R5, TM1, IC1, BAT0, S1, R1, U$1, R3, R7, R2'0, IC2, R2, D1, R4, IC3, SW1, Q1, R10, IC2'0, S3, S2, R6, LED1, R9, C5, C1, ISP0. The match total includes 1 mounting hole. The component BOM excludes them.
+OOMP matched **4 of 36 eligible references (11.1%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 33 footprints. The last render placed 3 component models. Check model coverage for R8, R5, TM1, IC1, BAT0, S1, R1, U$1, R3, R7, R2'0, IC2, R2, D1, R4, IC3, SW1, Q1, R10, IC2'0, S3, S2, R6, LED1, R9, C5, C1, ISP0.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
+| IC3 | 1 | [`electronic_ic_clock_management_real_time_clock_calendar_dip_8_maxim_integrated_ds1307n_plus`](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_dip_8_maxim_integrated_ds1307n_plus) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | JP1, JP2 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_14_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_14_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| SP1 | 1 | [`mechanical_mounting_hole_1_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
 
@@ -61,7 +61,6 @@ OOMP matched **4 of 36 eligible references (11.1%)**. Those matches cover 3 dist
 | IC1 | ATMEGA168-20P | DIL28-3 | No supported OOMP component family could be inferred. |
 | IC2 | 78L05Z | TO92 | No supported OOMP component family could be inferred. |
 | IC2'0 | 7805T | TO220H | No supported OOMP component family could be inferred. |
-| IC3 | DS1307 | DIL08 | No supported OOMP component family could be inferred. |
 | ISP0 | ISP | 2X03 | No supported OOMP component family could be inferred. |
 | J1 | 2.1MMJACK | PJ-102A | No supported OOMP component family could be inferred. |
 | LED1 | Red | LED3MM | Component family was inferred, but package size was not. |
@@ -80,6 +79,7 @@ OOMP matched **4 of 36 eligible references (11.1%)**. Those matches cover 3 dist
 | S1 | 31-XX | B3F-31XX | No supported OOMP component family could be inferred. |
 | S2 | 31-XX | B3F-31XX | No supported OOMP component family could be inferred. |
 | S3 | 31-XX | B3F-31XX | No supported OOMP component family could be inferred. |
+| SP1 | SPEAKER/PS12 | PS12 | No supported OOMP component family could be inferred. |
 | SW1 | OS102011MA1Q | OS102011MA1Q | No supported OOMP component family could be inferred. |
 | TM1 | 10K | CA6H | No supported OOMP component family could be inferred. |
 | U$1 | TS12864A | TS12864 | No supported OOMP component family could be inferred. |
@@ -102,7 +102,7 @@ The last fabrication report lists **978 DRC violations** (810 errors and 168 war
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=31474c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_monochron_monochron_ratt_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [parallel](../../navigation/board_pattern/display/parallel/README.md) / [example_0003](../board_pattern_display_parallel/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [example_0007](../board_pattern_display/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Monochron Ratt modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -135,7 +135,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Realtime · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=31474c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds1307](../../navigation/functional_block/clock/realtime/ds1307/README.md) / [example_0003](../functional_block_clock_realtime_ds1307/example/example_0003/README.md) | IC3 DS1307 (unmatched) |
+| [B3 · Realtime · IC3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=31474c&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [clock](../../navigation/functional_block/clock/README.md) / [realtime](../../navigation/functional_block/clock/realtime/README.md) / [ds1307](../../navigation/functional_block/clock/realtime/ds1307/README.md) / [example_0003](../functional_block_clock_realtime_ds1307/example/example_0003/README.md) | [IC3 DS1307](https://oom.lt/electronic_ic_clock_management_real_time_clock_calendar_dip_8_maxim_integrated_ds1307n_plus) |
 
 <a name="circuit-4"></a>
 ### Microcontroller · IC1 · ATMEGA168-20P
@@ -215,7 +215,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B19 · Speaker · SP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=31474c&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [speaker](../../navigation/functional_block/audio/speaker/README.md) / [example_0001](../functional_block_audio_speaker/example/example_0001/README.md) | [SP1 SPEAKER/PS12](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
+| [B19 · Speaker · SP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=31474c&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [speaker](../../navigation/functional_block/audio/speaker/README.md) / [example_0001](../functional_block_audio_speaker/example/example_0001/README.md) | SP1 SPEAKER/PS12 (unmatched) |
 
 <a name="circuit-14"></a>
 ### Coin cell · BAT0 · CR1220

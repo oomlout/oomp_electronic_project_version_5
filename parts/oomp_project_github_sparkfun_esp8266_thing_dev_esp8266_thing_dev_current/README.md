@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **43 of 58 eligible references (74.1%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 53 other references. The PCB contains 69 footprints. The last render placed 37 component models. Check model coverage for D1, F1, SJ3, JP4, Y1, U4, SJ2, U1, JP1, JP6, U2, U3, Q2, Q1, SJ4, C13, S1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **43 of 56 eligible references (76.8%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 55 other references. The PCB contains 69 footprints. The last render placed 37 component models. Check model coverage for D1, F1, SJ3, JP4, Y1, U4, SJ2, U1, JP1, JP6, U2, U3, Q2, Q1, SJ4, C13, S1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -46,6 +46,7 @@ OOMP matched **43 of 58 eligible references (74.1%)**. Those matches cover 21 di
 | C6 | 1 | [`electronic_capacitor_0603_2_2_micro_farad`](https://oom.lt/electronic_capacitor_0603_2_2_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C7 | 1 | [`electronic_capacitor_0603_5_6_pico_farad`](https://oom.lt/electronic_capacitor_0603_5_6_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C9, C11 | 2 | [`electronic_capacitor_0603_47_pico_farad`](https://oom.lt/electronic_capacitor_0603_47_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C13 | 1 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | D1 | 1 | [`electronic_diode_schottky_sod_323_infineon_bat20j`](https://oom.lt/electronic_diode_schottky_sod_323_infineon_bat20j) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | D2 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D3 | 1 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -58,14 +59,12 @@ OOMP matched **43 of 58 eligible references (74.1%)**. Those matches cover 21 di
 | R3, R4, R6 | 3 | [`electronic_resistor_0603_200_ohm`](https://oom.lt/electronic_resistor_0603_200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7, R8 | 2 | [`electronic_resistor_0603_27_ohm`](https://oom.lt/electronic_resistor_0603_27_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R12, R13, R15, R16 | 4 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| SJ4 | 1 | [`electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1`](https://oom.lt/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1) | Exact OOMP ID resolved from the recorded component identity and package evidence. | missing_model |
 | STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C13 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
 | F1 | 500mA | PTC-1206 | No supported OOMP component family could be inferred. |
 | JP1 | USB_MICROB_PLUGCONN-11752 | USB-B-MICRO-SMD_V03 | Component family was inferred, but package size was not. |
 | JP4 | M02JST-PTH-2 | JST-2-PTH | No supported OOMP component family could be inferred. |
@@ -74,7 +73,6 @@ OOMP matched **43 of 58 eligible references (74.1%)**. Those matches cover 21 di
 | Q2 | MMBT2222A | SOT23-3 | Component family was inferred, but package size was not. |
 | S1 | SWITCH-SPDT-SMD-A | SWITCH-SPST-SMD-A | No supported OOMP component family could be inferred. |
 | SJ2 | SLEEP-PTH | PTH-JUMPER-2-NO_NO_SILK | No supported OOMP component family could be inferred. |
-| SJ3 | TRACE | PAD-JUMPER-2-NC_BY_PASTE_NO_SILK | No supported OOMP component family could be inferred. |
 | U1 | AP2112K-3.3V | SOT23-5 | No supported OOMP component family could be inferred. |
 | U2 | ESP8266 | QFN32 | No supported OOMP component family could be inferred. |
 | U3 | AT25SF041-SOIC8 | SO08 | No supported OOMP component family could be inferred. |
@@ -95,7 +93,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c48b8c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_esp8266_thing_dev_esp8266_thing_dev_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [wireless](../../navigation/board_pattern/mcu_breakout/wireless/README.md) / [example_0005](../board_pattern_mcu_breakout_wireless/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [esp8266](../../navigation/board_pattern/mcu/esp8266/README.md) / [example_0005](../board_pattern_mcu_esp8266/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ESP8266 Thing Dev modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -157,7 +155,7 @@ A linear regulator reduces an input voltage to a regulated output.
 | Circuit and taxonomy | Components |
 |---|---|
 | [B8 · Capacitor · C12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c48b8c&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1527](../functional_block_analog_capacitor/example/example_1527/README.md) | [C12 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
-| [B9 · Capacitor · C13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c48b8c&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1531](../functional_block_analog_capacitor/example/example_1531/README.md) | C13 10uF (unmatched) |
+| [B9 · Capacitor · C13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c48b8c&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1531](../functional_block_analog_capacitor/example/example_1531/README.md) | [C13 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 | [B10 · Capacitor · C11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c48b8c&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1528](../functional_block_analog_capacitor/example/example_1528/README.md) | [C11 47pF](https://oom.lt/electronic_capacitor_0603_47_pico_farad) |
 | [B11 · Capacitor · C9](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c48b8c&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1529](../functional_block_analog_capacitor/example/example_1529/README.md) | [C9 47pF](https://oom.lt/electronic_capacitor_0603_47_pico_farad) |
 | [B12 · Capacitor · C7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c48b8c&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_1530](../functional_block_analog_capacitor/example/example_1530/README.md) | [C7 5.6pF](https://oom.lt/electronic_capacitor_0603_5_6_pico_farad) |
@@ -223,7 +221,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 |---|---|
 | [B28 · Strap · SJ2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c48b8c&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0940](../functional_block_configuration_strap/example/example_0940/README.md) | SJ2 SLEEP-PTH (unmatched) |
 | [B29 · Strap · SJ3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c48b8c&block=B29)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0941](../functional_block_configuration_strap/example/example_0941/README.md) | SJ3 TRACE (unmatched) |
-| [B30 · Strap · SJ4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c48b8c&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0942](../functional_block_configuration_strap/example/example_0942/README.md) | [SJ4 U.FL](https://oom.lt/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1) |
+| [B30 · Strap · SJ4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c48b8c&block=B30)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [strap](../../navigation/functional_block/configuration/strap/README.md) / [example_0942](../functional_block_configuration_strap/example/example_0942/README.md) | [SJ4 U.FL](https://oom.lt/electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1) (candidate) |
 
 <a name="circuit-14"></a>
 ### Antenna · J1 · DNP

@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **55 of 62 eligible references (88.7%)**. Those matches cover 34 distinct catalogue entries. The matcher excluded 155 other references. The PCB contains 160 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **56 of 59 eligible references (94.9%)**. Those matches cover 34 distinct catalogue entries. The matcher excluded 158 other references. The PCB contains 160 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -35,7 +35,6 @@ OOMP matched **55 of 62 eligible references (88.7%)**. Those matches cover 34 di
 | D2 | 1 | [`electronic_led_0603_white`](https://oom.lt/electronic_led_0603_white) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D3, D10 | 2 | [`electronic_diode_esd_0402_littelfuse_pesd0402`](https://oom.lt/electronic_diode_esd_0402_littelfuse_pesd0402) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D4 | 1 | [`electronic_led_0603_yellow`](https://oom.lt/electronic_led_0603_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
-| D5 | 1 | [`electronic_diode_schottky_sod_323_bat54w`](https://oom.lt/electronic_diode_schottky_sod_323_bat54w) | Generic value, symbol and footprint agree with the populated matching rule; no manufacturer or MPN was supplied. | awaiting render |
 | D8 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D9 | 1 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D11 | 1 | [`electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu`](https://oom.lt/electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -46,6 +45,7 @@ OOMP matched **55 of 62 eligible references (88.7%)**. Those matches cover 34 di
 | J4, J7 | 2 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_black_jst_sm04b_srss_tb) | Generic value, symbol and footprint agree with the populated matching rule; no manufacturer or MPN was supplied. | awaiting render |
 | J6 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_9_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_9_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | J9 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| L1, L2 | 2 | [`electronic_inductor_0402_68_nano_henry`](https://oom.lt/electronic_inductor_0402_68_nano_henry) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2 | 2 | [`electronic_resistor_0603_5100_ohm`](https://oom.lt/electronic_resistor_0603_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R7, R8 | 3 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R4 | 1 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -62,12 +62,8 @@ OOMP matched **55 of 62 eligible references (88.7%)**. Those matches cover 34 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
+| D5 | PMEG4005EJ | SparkFun-Semiconductor-Standard:SOD-323 | different land dimensions; check diode polarity |
 | J8 | JST_Locking_4 | SparkFun-Connector:JST_SMD_1.25mm-4_Locking | Component family was inferred, but package size was not. |
-| L1 | 68nH | SparkFun-Capacitor:C_0402_1005Metric | The exact normalized component is not present in the OOMP parts directory. |
-| L2 | 68nH | SparkFun-Capacitor:C_0402_1005Metric | The exact normalized component is not present in the OOMP parts directory. |
-| TP1 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP2 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP3 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
 | U3 | LG580P | LG580P:Quectel_LG580P | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -84,7 +80,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d81fcc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_gnss_lg580_p_spark_fun_gnss_lg580_p_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [breakout](../../navigation/board_pattern/gnss/breakout/README.md) / [example_0009](../board_pattern_gnss_breakout/example/example_0009/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0036](../board_pattern_gnss/example/example_0036/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun Quadband GNSS RTK with Heading Breakout - LG580P (Qwiic) modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -171,7 +167,7 @@ A linear regulator reduces an input voltage to a regulated output.
 | Circuit and taxonomy | Components |
 |---|---|
 | [B20 · Diode · D11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d81fcc&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0579](../functional_block_analog_diode/example/example_0579/README.md) | [D11 DF5A5.6LFU](https://oom.lt/electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu) |
-| [B21 · Diode · D5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d81fcc&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0477](../functional_block_analog_diode/example/example_0477/README.md) | [D5 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323_bat54w) |
+| [B21 · Diode · D5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d81fcc&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0477](../functional_block_analog_diode/example/example_0477/README.md) | [D5 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) |
 
 <a name="circuit-9"></a>
 ### Rail bias · 2 × 10 · 100k
@@ -267,8 +263,8 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B41 · Inductor · L1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d81fcc&block=B41)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [inductor](../../navigation/functional_block/power_supply/inductor/README.md) / [example_0083](../functional_block_power_supply_inductor/example/example_0083/README.md) | L1 68nH (unmatched) |
-| [B42 · Inductor · L2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d81fcc&block=B42)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [inductor](../../navigation/functional_block/power_supply/inductor/README.md) / [example_0084](../functional_block_power_supply_inductor/example/example_0084/README.md) | L2 68nH (unmatched) |
+| [B41 · Inductor · L1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d81fcc&block=B41)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [inductor](../../navigation/functional_block/power_supply/inductor/README.md) / [example_0083](../functional_block_power_supply_inductor/example/example_0083/README.md) | [L1 68nH](https://oom.lt/electronic_inductor_0402_68_nano_henry) |
+| [B42 · Inductor · L2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d81fcc&block=B42)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [inductor](../../navigation/functional_block/power_supply/inductor/README.md) / [example_0084](../functional_block_power_supply_inductor/example/example_0084/README.md) | [L2 68nH](https://oom.lt/electronic_inductor_0402_68_nano_henry) |
 
 <a name="circuit-21"></a>
 ### Reset · F1 · 6V/0.75A/1.5A

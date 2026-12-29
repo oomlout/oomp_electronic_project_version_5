@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "5a2e8aa3fc70cba962a424e4005dc12c831d1efbed380fd9aa71258a01a627a8",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "d4544c5628c954da2a7ca27390d2db5683fe9690cedee3dd8a101f93616dc494",
   "pcb_sha256": "bbd829e9c59941cd9e06510aea3ca63a5b0e22587ffd6a87cd75b733bec5c027",
   "references": {
     "!SAFEBOOT_NEO!0": {
@@ -3966,11 +3966,11 @@
       ]
     },
     "D1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
       "inferred": {
         "kind": "diode",
         "package_size": "0402",
@@ -3978,46 +3978,10 @@
         "mpn": null
       },
       "reasons": [
-        "The component value could not be normalized into an OOMP ID."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
-          "score": 0.4216,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.374,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.1605,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_rectifier_sma_m4",
-          "score": 0.1385,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.1362,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "D2": {
       "status": "unmatched",
@@ -4178,15 +4142,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_tvs_array_sot_23_protek_psm712_lf_t7",
-          "score": 0.4168,
+          "oomp_id": "electronic_diode_esd_array_sot_23_6_stmicroelectronics_usblc6_2sc6",
+          "score": 0.4176,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x",
-          "score": 0.3924,
+          "oomp_id": "electronic_diode_tvs_array_sot_23_protek_psm712_lf_t7",
+          "score": 0.4168,
           "reasons": [
             "same component family"
           ]
@@ -4209,6 +4173,13 @@
         "Component family was inferred, but package size was not."
       ],
       "candidates": [
+        {
+          "oomp_id": "electronic_diode_esd_array_sot_23_6_stmicroelectronics_usblc6_2sc6",
+          "score": 0.5132,
+          "reasons": [
+            "same component family"
+          ]
+        },
         {
           "oomp_id": "electronic_diode_tvs_array_sot_23_6_protek_srv054pt7",
           "score": 0.4992,
@@ -4233,13 +4204,6 @@
         {
           "oomp_id": "electronic_diode_tvs_array_sot_23_protek_psm712_lf_t7",
           "score": 0.3987,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu",
-          "score": 0.3641,
           "reasons": [
             "same component family"
           ]
@@ -4301,15 +4265,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_tvs_array_sot_23_protek_psm712_lf_t7",
-          "score": 0.4168,
+          "oomp_id": "electronic_diode_esd_array_sot_23_6_stmicroelectronics_usblc6_2sc6",
+          "score": 0.4176,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_diode_tvs_array_sot_143_nxp_prtr5v0u2x",
-          "score": 0.3924,
+          "oomp_id": "electronic_diode_tvs_array_sot_23_protek_psm712_lf_t7",
+          "score": 0.4168,
           "reasons": [
             "same component family"
           ]
@@ -4361,7 +4325,7 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_tvs_smb_brightking_p6smb6_8ca_tr13",
+          "oomp_id": "electronic_diode_tvs_array_sot_363_onsemi_smf05ct1g",
           "score": 0.2117,
           "reasons": [
             "same component family"
@@ -4370,11 +4334,11 @@
       ]
     },
     "D12": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
       "inferred": {
         "kind": "diode",
         "package_size": "0402",
@@ -4382,53 +4346,17 @@
         "mpn": null
       },
       "reasons": [
-        "The component value could not be normalized into an OOMP ID."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
-          "score": 0.4216,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.374,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.1605,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_rectifier_sma_m4",
-          "score": 0.1385,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.1362,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "D13": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
       "inferred": {
         "kind": "diode",
         "package_size": "0402",
@@ -4436,53 +4364,17 @@
         "mpn": null
       },
       "reasons": [
-        "The component value could not be normalized into an OOMP ID."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
-          "score": 0.4216,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.374,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.1605,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_rectifier_sma_m4",
-          "score": 0.1385,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.1362,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "D14": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f",
       "inferred": {
         "kind": "diode",
         "package_size": null,
@@ -4490,52 +4382,17 @@
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.1765,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
-          "score": 0.1697,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss34",
-          "score": 0.1697,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss54",
-          "score": 0.1697,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss110",
-          "score": 0.1693,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "D15": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
       "inferred": {
         "kind": "diode",
         "package_size": "0402",
@@ -4543,53 +4400,17 @@
         "mpn": null
       },
       "reasons": [
-        "The component value could not be normalized into an OOMP ID."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
-          "score": 0.3132,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.2765,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.1383,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so",
-          "score": 0.1241,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.114,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "D16": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
       "inferred": {
         "kind": "diode",
         "package_size": "0402",
@@ -4597,53 +4418,17 @@
         "mpn": null
       },
       "reasons": [
-        "The component value could not be normalized into an OOMP ID."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
-          "score": 0.3132,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.2765,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.1383,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so",
-          "score": 0.1241,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.114,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "D17": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
       "inferred": {
         "kind": "diode",
         "package_size": "0402",
@@ -4651,53 +4436,17 @@
         "mpn": null
       },
       "reasons": [
-        "The component value could not be normalized into an OOMP ID."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
-          "score": 0.3132,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.2765,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.1383,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so",
-          "score": 0.1241,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.114,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "D18": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
       "inferred": {
         "kind": "diode",
         "package_size": "0402",
@@ -4705,53 +4454,17 @@
         "mpn": null
       },
       "reasons": [
-        "The component value could not be normalized into an OOMP ID."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
-          "score": 0.3132,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.2765,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.1383,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so",
-          "score": 0.1241,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.114,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "D19": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
       "inferred": {
         "kind": "diode",
         "package_size": "0402",
@@ -4759,53 +4472,17 @@
         "mpn": null
       },
       "reasons": [
-        "The component value could not be normalized into an OOMP ID."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
-          "score": 0.3132,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.2765,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.1383,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so",
-          "score": 0.1241,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.114,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "D20": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
       "inferred": {
         "kind": "diode",
         "package_size": "0402",
@@ -4813,46 +4490,10 @@
         "mpn": null
       },
       "reasons": [
-        "The component value could not be normalized into an OOMP ID."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
-          "score": 0.3132,
-          "reasons": [
-            "same component family",
-            "same package size"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_0402",
-          "score": 0.2765,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.1383,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_tvs_array_sot_26_diodes_incorporated_dt1042_04so",
-          "score": 0.1241,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.114,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "DET0": {
       "status": "not_applicable",
@@ -5258,7 +4899,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -5275,7 +4916,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -5324,8 +4965,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_usb_a_surface_mount_4_pin_shenzhen_jing_tuo_jin_electronics_912121a2023s10100",
-          "score": 0.3011,
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.3107,
           "reasons": [
             "same component family"
           ]
@@ -5429,8 +5070,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_connector_sma_edge_mount",
-          "score": 0.3211,
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+          "score": 0.33,
           "reasons": [
             "same component family"
           ]
@@ -5877,7 +5518,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -5894,7 +5535,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -5911,7 +5552,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -6000,6 +5641,13 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g",
+          "score": 0.2603,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
           "score": 0.2356,
           "reasons": [
@@ -6023,13 +5671,6 @@
         {
           "oomp_id": "electronic_transistor_to_251_bipolar_npn_80_volt_8_amp_onsemi_mjd44h11_1g",
           "score": 0.1739,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_to_204_bipolar_npn_250_volt_16_amp_onsemi_mj15024g",
-          "score": 0.1711,
           "reasons": [
             "same component family"
           ]
@@ -6074,14 +5715,14 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_sot_363_6_bipolar_pnp_dual_general_purpose_40_volt_200_milliamp_cbi_mmdt3906dw",
+          "oomp_id": "electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g",
           "score": 0.0765,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_transistor_to_252_mosfet_p_channel_enhancement_mode_100_volt_6_6_amp_infineon_technologies_irfr9120ntrpbf",
+          "oomp_id": "electronic_transistor_sot_363_6_bipolar_pnp_dual_general_purpose_40_volt_200_milliamp_cbi_mmdt3906dw",
           "score": 0.0765,
           "reasons": [
             "same component family"
@@ -6672,10 +6313,10 @@
       "candidates": []
     },
     "R29": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_12400_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_12400_ohm",
       "inferred": {
         "kind": "resistor",
@@ -6684,50 +6325,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_12000_ohm",
-          "score": 0.7226,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_15000_ohm",
-          "score": 0.6736,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
-          "score": 0.6661,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_18000_ohm",
-          "score": 0.6182,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_8200_ohm",
-          "score": 0.6061,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R30": {
       "status": "matched",
@@ -6985,10 +6585,10 @@
       "candidates": []
     },
     "R45": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_49_9_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_1206_49_9_ohm",
       "inferred": {
         "kind": "resistor",
@@ -6997,50 +6597,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0603_49_9_ohm",
-          "score": 0.747,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_49_9_ohm",
-          "score": 0.7455,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_49_9_ohm",
-          "score": 0.7455,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_47_ohm",
-          "score": 0.7124,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_56_ohm",
-          "score": 0.6944,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R46": {
       "status": "matched",
@@ -7196,10 +6755,10 @@
       "candidates": []
     },
     "R55": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_49_9_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_1206_49_9_ohm",
       "inferred": {
         "kind": "resistor",
@@ -7208,50 +6767,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0603_49_9_ohm",
-          "score": 0.747,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_49_9_ohm",
-          "score": 0.7455,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_49_9_ohm",
-          "score": 0.7455,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_47_ohm",
-          "score": 0.7124,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_56_ohm",
-          "score": 0.6944,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R56": {
       "status": "matched",
@@ -7305,10 +6823,10 @@
       "candidates": []
     },
     "R59": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_49_9_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_1206_49_9_ohm",
       "inferred": {
         "kind": "resistor",
@@ -7317,56 +6835,15 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0603_49_9_ohm",
-          "score": 0.747,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_49_9_ohm",
-          "score": 0.7455,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_49_9_ohm",
-          "score": 0.7455,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_47_ohm",
-          "score": 0.7124,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_56_ohm",
-          "score": 0.6944,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R60": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_49_9_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_1206_49_9_ohm",
       "inferred": {
         "kind": "resistor",
@@ -7375,56 +6852,15 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0603_49_9_ohm",
-          "score": 0.747,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_49_9_ohm",
-          "score": 0.7455,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_49_9_ohm",
-          "score": 0.7455,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_47_ohm",
-          "score": 0.7124,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_56_ohm",
-          "score": 0.6944,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R61": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_49_9_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_1206_49_9_ohm",
       "inferred": {
         "kind": "resistor",
@@ -7433,50 +6869,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_0603_49_9_ohm",
-          "score": 0.747,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0402_49_9_ohm",
-          "score": 0.7455,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_49_9_ohm",
-          "score": 0.7455,
-          "reasons": [
-            "same component family",
-            "same normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_47_ohm",
-          "score": 0.7124,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_56_ohm",
-          "score": 0.6944,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R62": {
       "status": "matched",
@@ -8074,21 +7469,22 @@
       "candidates": []
     },
     "U3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "XC6222B331MR-G",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U4": {
       "status": "unmatched",
@@ -8125,38 +7521,40 @@
       "candidates": []
     },
     "U6": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "XC6222B331MR-G",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U7": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_interface_ethernet_controller_lqfp_48_wiznet_w5500",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_interface_ethernet_controller_lqfp_48_wiznet_w5500",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "W5500",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U8": {
       "status": "unmatched",
@@ -8176,21 +7574,22 @@
       "candidates": []
     },
     "U9": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_quad_bilateral_switch_soic_14_nexperia_74lvc4066d_112",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "74LVC4066D_QUAD_BILATERAL_SWITCH",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U10": {
       "status": "unmatched",
@@ -8210,21 +7609,22 @@
       "candidates": []
     },
     "U11": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_amplifier_single_operational_sot_23_5_microchip_technology_mcp6021t_e_ot",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_amplifier_single_operational_sot_23_5_microchip_technology_mcp6021t_e_ot",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MCP6021T",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U12": {
       "status": "unmatched",
@@ -8244,21 +7644,22 @@
       "candidates": []
     },
     "U13": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_amplifier_single_operational_sot_23_5_microchip_technology_mcp6021t_e_ot",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_amplifier_single_operational_sot_23_5_microchip_technology_mcp6021t_e_ot",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "MCP6021T",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U14": {
       "status": "unmatched",
@@ -8295,21 +7696,22 @@
       "candidates": []
     },
     "U16": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_quad_bus_transceiver_level_shifter_tssop_16_texas_instruments_sn74avc4t774pw",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_logic_quad_bus_transceiver_level_shifter_tssop_16_texas_instruments_sn74avc4t774pw",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "SN74AVC4T774PW",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U17": {
       "status": "unmatched",
@@ -8329,21 +7731,22 @@
       "candidates": []
     },
     "U18": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_single_inverter_sot_353_5_nexperia_74hc1g04gw_125",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "74HC1G04",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$2": {
       "status": "not_applicable",
@@ -10500,7 +9903,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },
@@ -10517,7 +9920,7 @@
         "mpn": null
       },
       "reasons": [
-        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+        "Solder jumper lands formed in the PCB."
       ],
       "candidates": []
     },

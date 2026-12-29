@@ -42,7 +42,7 @@ OOMP matched **0 of 3 eligible references (0.0%)**. Those matches cover 0 distin
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | JP1 | PADS-4 | PADS-4 | No supported OOMP component family could be inferred. |
-| SW1 | DPDT-EG1390 | EG1390 | No supported OOMP component family could be inferred. |
+| SW1 | DPDT-EG1390 | EG1390 | missing net corroboration |
 | X1 | CON_JST_PH_2PIN | JSTPH2 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -59,7 +59,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a4232) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_smt_breakout_pcbs_jst2_switch_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0006](../board_pattern_input/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [switch](../../navigation/board_pattern/input/switch/README.md) / [example_0001](../board_pattern_input_switch/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="JST2 switch modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -84,7 +84,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a4232&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0089](../functional_block_input_switch/example/example_0089/README.md) | SW1 DPDT-EG1390 (unmatched) |
+| [B3 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2a4232&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0089](../functional_block_input_switch/example/example_0089/README.md) | [SW1 DPDT-EG1390](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) (candidate) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

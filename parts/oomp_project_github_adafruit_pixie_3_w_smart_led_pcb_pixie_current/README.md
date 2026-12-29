@@ -37,13 +37,15 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 21 eligible references (38.1%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 31 other references. The PCB contains 34 footprints. The last render placed 8 component models. Check model coverage for IC1, R5, Q3, Q6, Q1, R1, Q5, Q4, R3, Q2, LED1.
+OOMP matched **13 of 21 eligible references (61.9%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 31 other references. The PCB contains 34 footprints. The last render placed 8 component models. Check model coverage for IC1, R5, Q3, Q6, Q1, R1, Q5, Q4, R3, Q2, LED1.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
 | C1, C2 | 2 | [`electronic_capacitor_0805_22_micro_farad`](https://oom.lt/electronic_capacitor_0805_22_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IN0, OUT0 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
+| R1, R3, R5 | 3 | [`electronic_resistor_1206_1_74_ohm`](https://oom.lt/electronic_resistor_1206_1_74_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R2, R4, R6 | 3 | [`electronic_resistor_0603_47000_ohm`](https://oom.lt/electronic_resistor_0603_47000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7, R9 | 2 | [`electronic_resistor_0603_100_ohm`](https://oom.lt/electronic_resistor_0603_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R8 | 1 | [`electronic_resistor_0603_33_ohm`](https://oom.lt/electronic_resistor_0603_33_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -53,18 +55,13 @@ OOMP matched **8 of 21 eligible references (38.1%)**. Those matches cover 4 dist
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | IC1 | PIC12(L)F157X | MSOP-8 | No supported OOMP component family could be inferred. |
-| IN0 | M030.1PWR+SIG | 1X03-0.1PWR+SIG | Component family was inferred, but package size was not. |
 | LED1 | RGBLED_CA | RGBLED3W4PIN | Component family was inferred, but package size was not. |
-| OUT0 | M030.1PWR+SIG | 1X03-0.1PWR+SIG | Component family was inferred, but package size was not. |
 | Q1 | IRLML2060TRPBF | SOT23-3 | Component family was inferred, but package size was not. |
 | Q2 | MMBT2222A | SOT23-3 | Component family was inferred, but package size was not. |
 | Q3 | IRLML2060TRPBF | SOT23-3 | Component family was inferred, but package size was not. |
 | Q4 | MMBT2222A | SOT23-3 | Component family was inferred, but package size was not. |
 | Q5 | IRLML2060TRPBF | SOT23-3 | Component family was inferred, but package size was not. |
 | Q6 | MMBT2222A | SOT23-3 | Component family was inferred, but package size was not. |
-| R1 | 1.74 0.25W | 1206 | The exact normalized component is not present in the OOMP parts directory. |
-| R3 | 1.74 0.25W | 1206 | The exact normalized component is not present in the OOMP parts directory. |
-| R5 | 1.74 0.25W | 1206 | The exact normalized component is not present in the OOMP parts directory. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -84,7 +81,7 @@ The last fabrication report lists **67 DRC violations** (12 errors and 55 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_pixie_3_w_smart_led_pcb_pixie_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [rgb](../../navigation/board_pattern/lighting/rgb/README.md) / [example_0001](../board_pattern_lighting_rgb/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [rgb](../../navigation/board_pattern/lighting/rgb/README.md) / [example_0001](../board_pattern_lighting_rgb/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Pixie modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -106,9 +103,9 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Low side mosfet · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [example_0001](../functional_block_drive_low_side_mosfet/example/example_0001/README.md) | Q1 IRLML2060TRPBF (unmatched) · Q2 MMBT2222A (unmatched) · R1 1.74 0.25W (unmatched) · [R2 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) |
-| [B3 · Low side mosfet · Q3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [example_0002](../functional_block_drive_low_side_mosfet/example/example_0002/README.md) | Q3 IRLML2060TRPBF (unmatched) · Q4 MMBT2222A (unmatched) · R3 1.74 0.25W (unmatched) · [R4 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) |
-| [B4 · Low side mosfet · Q5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [example_0003](../functional_block_drive_low_side_mosfet/example/example_0003/README.md) | Q5 IRLML2060TRPBF (unmatched) · Q6 MMBT2222A (unmatched) · R5 1.74 0.25W (unmatched) · [R6 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) |
+| [B2 · Low side mosfet · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [example_0001](../functional_block_drive_low_side_mosfet/example/example_0001/README.md) | Q1 IRLML2060TRPBF (unmatched) · Q2 MMBT2222A (unmatched) · [R1 1.74 0.25W](https://oom.lt/electronic_resistor_1206_1_74_ohm) · [R2 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) |
+| [B3 · Low side mosfet · Q3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [example_0002](../functional_block_drive_low_side_mosfet/example/example_0002/README.md) | Q3 IRLML2060TRPBF (unmatched) · Q4 MMBT2222A (unmatched) · [R3 1.74 0.25W](https://oom.lt/electronic_resistor_1206_1_74_ohm) · [R4 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) |
+| [B4 · Low side mosfet · Q5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [low_side_mosfet](../../navigation/functional_block/drive/low_side_mosfet/README.md) / [example_0003](../functional_block_drive_low_side_mosfet/example/example_0003/README.md) | Q5 IRLML2060TRPBF (unmatched) · Q6 MMBT2222A (unmatched) · [R5 1.74 0.25W](https://oom.lt/electronic_resistor_1206_1_74_ohm) · [R6 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) |
 
 <a name="circuit-3"></a>
 ### Series resistor · R8 · 33
@@ -122,8 +119,8 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Power and data header · IN0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [pixel](../../navigation/functional_block/connector/header/pixel/README.md) / [example_0001](../functional_block_connector_header_pixel/example/example_0001/README.md)<br>IN0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | IN0 M030.1PWR+SIG (unmatched) |
-| [B7 · Power and data header · OUT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [pixel](../../navigation/functional_block/connector/header/pixel/README.md) / [example_0002](../functional_block_connector_header_pixel/example/example_0002/README.md)<br>OUT0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | OUT0 M030.1PWR+SIG (unmatched) |
+| [B6 · Power and data header · IN0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [pixel](../../navigation/functional_block/connector/header/pixel/README.md) / [example_0001](../functional_block_connector_header_pixel/example/example_0001/README.md)<br>IN0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [IN0 M030.1PWR+SIG](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
+| [B7 · Power and data header · OUT0](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7d7007&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [pixel](../../navigation/functional_block/connector/header/pixel/README.md) / [example_0002](../functional_block_connector_header_pixel/example/example_0002/README.md)<br>OUT0 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [power_and_data](../../navigation/functional_block/connector/power_and_data/README.md) / [header](../../navigation/functional_block/connector/power_and_data/header/README.md) / [2_54_mm](../../navigation/functional_block/connector/power_and_data/header/2_54_mm/README.md) | [OUT0 M030.1PWR+SIG](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) |
 
 <a name="circuit-5"></a>
 ### Rgb led · LED1 · RGBLED_CA

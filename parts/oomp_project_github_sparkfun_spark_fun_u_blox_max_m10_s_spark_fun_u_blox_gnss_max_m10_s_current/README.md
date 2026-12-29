@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **28 of 33 eligible references (84.8%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 80 other references. The PCB contains 91 footprints. The last render placed 23 component models. Check model coverage for E1, D2, U1, FB2, D10, B1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **29 of 33 eligible references (87.9%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 80 other references. The PCB contains 91 footprints. The last render placed 23 component models. Check model coverage for E1, D2, U1, FB2, D10, B1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -43,6 +43,7 @@ OOMP matched **28 of 33 eligible references (84.8%)**. Those matches cover 15 di
 | C1 | 1 | [`electronic_capacitor_0402_47_pico_farad`](https://oom.lt/electronic_capacitor_0402_47_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C3 | 1 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D1 | 1 | [`electronic_led_0603_yellow`](https://oom.lt/electronic_led_0603_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D10 | 1 | [`electronic_diode_esd_0402_littelfuse_pesd0402`](https://oom.lt/electronic_diode_esd_0402_littelfuse_pesd0402) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | H1, H2, H3, H4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | J1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J2, J4 | 2 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Right-angle Qwiic footprint matches four JST SH contacts and both mounting tabs. | placed |
@@ -59,8 +60,7 @@ OOMP matched **28 of 33 eligible references (84.8%)**. Those matches cover 15 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D2 | 0.5A/40V/420mV | SOD-323 | Component family was inferred, but package size was not. |
-| D10 | PESD0402-0402T | 0402-TIGHT | The component value could not be normalized into an OOMP ID. |
+| D2 | 0.5A/40V/420mV | SOD-323 | different land dimensions |
 | E1 | ANTENNA-SMA-GROUNDEDEDGE_SMA | SMA-EDGE | No supported OOMP component family could be inferred. |
 | FB2 | 2.66Ω | 0402-TIGHT | The component value could not be normalized into an OOMP ID. |
 | U1 | MAX-M10S | MAX-M10S | No supported OOMP component family could be inferred. |
@@ -79,7 +79,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=87ed09) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_max_m10_s_spark_fun_u_blox_gnss_max_m10_s_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [i2c_uart](../../navigation/board_pattern/gnss/i2c_uart/README.md) / [example_0003](../board_pattern_gnss_i2c_uart/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0023](../board_pattern_gnss/example/example_0023/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun u blox GNSS MAX M10 S modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -96,7 +96,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Backup · B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=87ed09&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0017](../functional_block_battery_backup/example/example_0017/README.md) | [B1 6.8MM_COIN_CELL](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h) · D2 0.5A/40V/420mV (unmatched) · [R5 3.3k](https://oom.lt/electronic_resistor_0603_3300_ohm) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Backup · B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=87ed09&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0017](../functional_block_battery_backup/example/example_0017/README.md) | [B1 6.8MM_COIN_CELL](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h) · [D2 0.5A/40V/420mV](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) · [R5 3.3k](https://oom.lt/electronic_resistor_0603_3300_ohm) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Radio · FB2 · 2.66Ω
@@ -191,7 +191,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B20 · Transient suppression · D10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=87ed09&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [transient_suppression](../../navigation/functional_block/protection/transient_suppression/README.md) / [example_0063](../functional_block_protection_transient_suppression/example/example_0063/README.md) | D10 PESD0402-0402T (unmatched) |
+| [B20 · Transient suppression · D10](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=87ed09&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [transient_suppression](../../navigation/functional_block/protection/transient_suppression/README.md) / [example_0063](../functional_block_protection_transient_suppression/example/example_0063/README.md) | [D10 PESD0402-0402T](https://oom.lt/electronic_diode_esd_0402_littelfuse_pesd0402) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

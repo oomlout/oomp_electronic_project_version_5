@@ -1,5 +1,5 @@
 {
-  "count": 7,
+  "count": 5,
   "components": [
     {
       "reference": "BAT0",
@@ -129,6 +129,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g",
+            "score": 0.5196,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
             "score": 0.5018,
             "reasons": [
@@ -143,15 +150,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-            "score": 0.4504,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-            "score": 0.4504,
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.4625,
             "reasons": [
               "same component family"
             ]
@@ -194,6 +194,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_diode_schottky_sod_123fl_onsemi_mbr120vlsft1g",
+            "score": 0.5196,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
             "score": 0.5018,
             "reasons": [
@@ -208,15 +215,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-            "score": 0.4504,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat60a",
-            "score": 0.4504,
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.4625,
             "reasons": [
               "same component family"
             ]
@@ -224,35 +224,6 @@
         ]
       },
       "generated_directory": "components/D3"
-    },
-    {
-      "reference": "IC2",
-      "fields": {
-        "reference": "IC2",
-        "value": "MIC5225-3.3v",
-        "footprint": "SOT23-5L",
-        "library_id": "working-eagle-import:LP298XS",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "MIC5225-3.3v",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/IC2"
     },
     {
       "reference": "IC3",
@@ -282,71 +253,6 @@
         "candidates": []
       },
       "generated_directory": "components/IC3"
-    },
-    {
-      "reference": "Q1",
-      "fields": {
-        "reference": "Q1",
-        "value": "reset",
-        "footprint": "BTN_KMR2_4.6X2.8",
-        "library_id": "working-eagle-import:SWITCH_TACT_SMT4.6X2.8",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "transistor",
-          "package_size": null,
-          "value": "reset",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_transistor_to_252_bipolar_pnp_80_volt_8_amp_onsemi_mjd45h11g",
-            "score": 0.0842,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
-            "score": 0.0828,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
-            "score": 0.0828,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_251_bipolar_npn_80_volt_8_amp_onsemi_mjd44h11_1g",
-            "score": 0.0811,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_251_bipolar_pnp_80_volt_8_amp_onsemi_mjd45h11_1g",
-            "score": 0.0811,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/Q1"
     }
   ]
 }

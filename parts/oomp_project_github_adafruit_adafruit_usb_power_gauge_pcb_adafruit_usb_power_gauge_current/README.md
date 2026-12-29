@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **13 of 18 eligible references (72.2%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 21 footprints. Assembly placement coverage is unavailable.
+OOMP matched **15 of 18 eligible references (83.3%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 21 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -30,14 +30,14 @@ OOMP matched **13 of 18 eligible references (72.2%)**. Those matches cover 7 dis
 | L4 | 1 | [`electronic_led_0805_green`](https://oom.lt/electronic_led_0805_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R3, R6 | 3 | [`electronic_resistor_0805_470_ohm`](https://oom.lt/electronic_resistor_0805_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2 | 1 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| RSHUNT0 | 1 | [`electronic_resistor_0805_0_1_ohm`](https://oom.lt/electronic_resistor_0805_0_1_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_power_management_high_side_current_monitor_sot_23_5_texas_instruments_ina169na_3k`](https://oom.lt/electronic_ic_power_management_high_side_current_monitor_sot_23_5_texas_instruments_ina169na_3k) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | IC3 | ATTINY85SV-10 | SOIC8 | No supported OOMP component family could be inferred. |
-| RSHUNT0 | 0.1/1% 0.1W+ | 0805-NO | The exact normalized component is not present in the OOMP parts directory. |
-| U2 | INA169 | SOT23-5 | No supported OOMP component family could be inferred. |
 | X2 | USB_TYPEA_CLIENTTHM | USB_A-THM | No supported OOMP component family could be inferred. |
 | X3 | USB_TYPEAPTHFML | USB_HOST-PTH | No supported OOMP component family could be inferred. |
 
@@ -55,7 +55,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_usb_power_gauge_pcb_adafruit_usb_power_gauge_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [current](../../navigation/board_pattern/sensor_breakout/current/README.md) / [example_0002](../board_pattern_sensor_breakout_current/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [current](../../navigation/board_pattern/sensor/current/README.md) / [example_0017](../board_pattern_sensor_current/example/example_0017/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit USB Power Gauge modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -71,7 +71,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Current sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [ina169](../../navigation/functional_block/sensor/current/ina169/README.md) / [example_0002](../functional_block_sensor_current_ina169/example/example_0002/README.md) | U2 INA169 (unmatched) · RSHUNT0 0.1/1% 0.1W+ (unmatched) · [R2 10K 1%](https://oom.lt/electronic_resistor_0805_10000_ohm) |
+| [B1 · Current sensor · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c29c2f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [current](../../navigation/functional_block/sensor/current/README.md) / [ina169](../../navigation/functional_block/sensor/current/ina169/README.md) / [example_0002](../functional_block_sensor_current_ina169/example/example_0002/README.md) | [U2 INA169](https://oom.lt/electronic_ic_power_management_high_side_current_monitor_sot_23_5_texas_instruments_ina169na_3k) · [RSHUNT0 0.1/1% 0.1W+](https://oom.lt/electronic_resistor_0805_0_1_ohm) · [R2 10K 1%](https://oom.lt/electronic_resistor_0805_10000_ohm) |
 
 <a name="circuit-2"></a>
 ### Charlieplex · L1 · Blue

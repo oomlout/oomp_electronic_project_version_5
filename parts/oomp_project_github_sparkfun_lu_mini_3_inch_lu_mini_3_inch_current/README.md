@@ -29,7 +29,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **0 of 63 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 207 other references. The PCB contains 145 footprints. The last render placed 0 component models. Check model coverage for D21, D35, D49, D25, D54, D44, D15, D55, D7, D53, D58, D16, D27, D4, D11, D8, D28, D31, D51, D59, D17, D22, D2, D57, D50, D9, D48, D39, D34, D26, D33, D29, D10, D38, D3, D5, D23, D37, D30, D41, D13, D12, D18, D14, D19, D1, D6, D36, D32, D20, D40, D60, D42, D47, D43, D45, D56, D46, D24, D52, J1, J2, J3.
+OOMP matched **0 of 60 eligible references (0.0%)**. Those matches cover 0 distinct catalogue entries. The matcher excluded 210 other references. The PCB contains 145 footprints. The last render placed 0 component models. Check model coverage for D21, D35, D49, D25, D54, D44, D15, D55, D7, D53, D58, D16, D27, D4, D11, D8, D28, D31, D51, D59, D17, D22, D2, D57, D50, D9, D48, D39, D34, D26, D33, D29, D10, D38, D3, D5, D23, D37, D30, D41, D13, D12, D18, D14, D19, D1, D6, D36, D32, D20, D40, D60, D42, D47, D43, D45, D56, D46, D24, D52, J1, J2, J3.
 
 ### Matched parts
 
@@ -101,9 +101,6 @@ OOMP matched **0 of 63 eligible references (0.0%)**. Those matches cover 0 disti
 | D58 | APA102-2020 | APA102-2020 | Component family was inferred, but package size was not. |
 | D59 | APA102-2020 | APA102-2020 | Component family was inferred, but package size was not. |
 | D60 | APA102-2020 | APA102-2020 | Component family was inferred, but package size was not. |
-| J1 | SOLDER_PAD_2 | SOLDER_PAD_2 | No supported OOMP component family could be inferred. |
-| J2 | SOLDER_PAD_2 | SOLDER_PAD_2 | No supported OOMP component family could be inferred. |
-| J3 | SOLDER_PAD_2 | SOLDER_PAD_2 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -119,7 +116,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b0c79b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lu_mini_3_inch_lu_mini_3_inch_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [addressable](../../navigation/board_pattern/lighting/addressable/README.md) / [example_0006](../board_pattern_lighting_addressable/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [lighting](../../navigation/board_pattern/lighting/README.md) / [addressable_led](../../navigation/board_pattern/lighting/addressable_led/README.md) / [example_0027](../board_pattern_lighting_addressable_led/example/example_0027/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lu Mini 3 Inch modules">](oomp_normalized/presentation/module_square.svg)
 

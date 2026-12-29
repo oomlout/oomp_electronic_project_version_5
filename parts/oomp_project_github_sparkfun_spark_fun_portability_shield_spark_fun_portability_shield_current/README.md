@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **43 of 52 eligible references (82.7%)**. Those matches cover 19 distinct catalogue entries. The matcher excluded 114 other references. The PCB contains 103 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **45 of 52 eligible references (86.5%)**. Those matches cover 21 distinct catalogue entries. The matcher excluded 114 other references. The PCB contains 103 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -41,7 +41,9 @@ OOMP matched **43 of 52 eligible references (82.7%)**. Those matches cover 19 di
 | ST1, ST2, ST3, ST4 | 4 | [`mechanical_mounting_hole_3_1_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_1_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | SW2 | 1 | [`electronic_switch_navigation_surface_mount_7_5_mm`](https://oom.lt/electronic_switch_navigation_surface_mount_7_5_mm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | U1 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U2 | 1 | [`electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10`](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U4 | 1 | [`electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw`](https://oom.lt/electronic_ic_logic_io_expander_tssop_16_texas_instruments_pca9554pw) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U7 | 1 | [`electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr`](https://oom.lt/electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -52,10 +54,8 @@ OOMP matched **43 of 52 eligible references (82.7%)**. Those matches cover 19 di
 | J4 | 1x09 | SparkFun-Connector:1x09_Locking | No supported OOMP component family could be inferred. |
 | JP5 | MEAS | SparkFun-Jumper:Jumper_2_PTH_SMD_Combo-NC | No supported OOMP component family could be inferred. |
 | SW1 | SPDT_Slide_SMD_6.7x2.6mm | SparkFun-Switch:Slide_SPST_SMD_6.7x2.6mm | No supported OOMP component family could be inferred. |
-| U2 | MAX17048 | SparkFun-Semiconductor-Standard:DFN-8 | No supported OOMP component family could be inferred. |
 | U3 | MCP73831 | SparkFun-Semiconductor-Standard:SOT23-5 | No supported OOMP component family could be inferred. |
 | U5 | OLED_1.3" | SparkFun-Display:OLED-1.3-128X64-Folded | Component family was inferred, but package size was not. |
-| U7 | LM66200 | SparkFun-Semiconductor-Standard:SOT-583-8 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -71,7 +71,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fe42b9) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_portability_shield_spark_fun_portability_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [shield](../../navigation/board_pattern/shield/README.md) / [display](../../navigation/board_pattern/shield/display/README.md) / [example_0001](../board_pattern_shield_display/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [example_0025](../board_pattern_display/example/example_0025/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun Portability Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -171,7 +171,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B25 · Fuel gauge · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fe42b9&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0033](../functional_block_battery_fuel_gauge/example/example_0033/README.md) | U2 MAX17048 (unmatched) |
+| [B25 · Fuel gauge · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fe42b9&block=B25)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0033](../functional_block_battery_fuel_gauge/example/example_0033/README.md) | [U2 MAX17048](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) |
 
 <a name="circuit-11"></a>
 ### Strap · D/C · MEAS
@@ -253,7 +253,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B39 · Polarity · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fe42b9&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [polarity](../../navigation/functional_block/power_supply/polarity/README.md) / [example_0004](../functional_block_power_supply_polarity/example/example_0004/README.md) | U7 LM66200 (unmatched) |
+| [B39 · Polarity · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fe42b9&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [polarity](../../navigation/functional_block/power_supply/polarity/README.md) / [example_0004](../functional_block_power_supply_polarity/example/example_0004/README.md) | [U7 LM66200](https://oom.lt/electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr) |
 
 <a name="circuit-21"></a>
 ### Reset bias · R1 · 10k

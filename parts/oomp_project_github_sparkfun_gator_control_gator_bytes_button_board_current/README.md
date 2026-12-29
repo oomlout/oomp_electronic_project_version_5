@@ -31,7 +31,7 @@ OOMP matched **0 of 4 eligible references (0.0%)**. Those matches cover 0 distin
 | --- | --- | --- | --- |
 | S1 | MOMENTARY-SWITCH-SPST-SMD-12MM | TACTILE_SWITCH_SMD_12MM | No supported OOMP component family could be inferred. |
 | S2 | REED_SWITCH-PTH-INSULATED | REED_SWITCH_PLASTIC | No supported OOMP component family could be inferred. |
-| S3 | SWITCH-SPDT-SMD-AYZ0202 | SWITCH_DPDT_SMD_AYZ0202 | No supported OOMP component family could be inferred. |
+| S3 | SWITCH-SPDT-SMD-AYZ0202 | SWITCH_DPDT_SMD_AYZ0202 | check pole mapping |
 | S4 | MOMENTARY-SWITCH-SPST-SMD-12MM | TACTILE_SWITCH_SMD_12MM | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -48,7 +48,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73382d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_gator_control_gator_bytes_button_board_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0016](../board_pattern_input/example/example_0016/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [button](../../navigation/board_pattern/input/button/README.md) / [example_0006](../board_pattern_input_button/example/example_0006/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="gator Bytes button board modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -76,7 +76,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 | [B9 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73382d&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0554](../functional_block_input_switch/example/example_0554/README.md) | S1 MOMENTARY-SWITCH-SPST-SMD-12MM (unmatched) |
 | [B10 · Switch · S4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73382d&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0551](../functional_block_input_switch/example/example_0551/README.md) | S4 MOMENTARY-SWITCH-SPST-SMD-12MM (unmatched) |
 | [B11 · Switch · S2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73382d&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0552](../functional_block_input_switch/example/example_0552/README.md) | S2 REED_SWITCH-PTH-INSULATED (unmatched) |
-| [B12 · Switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73382d&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0553](../functional_block_input_switch/example/example_0553/README.md) | S3 SWITCH-SPDT-SMD-AYZ0202 (unmatched) |
+| [B12 · Switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73382d&block=B12)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0553](../functional_block_input_switch/example/example_0553/README.md) | [S3 SWITCH-SPDT-SMD-AYZ0202](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

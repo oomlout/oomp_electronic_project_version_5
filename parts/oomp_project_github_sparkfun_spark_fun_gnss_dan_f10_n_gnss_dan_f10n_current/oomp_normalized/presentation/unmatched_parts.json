@@ -1,4 +1,57 @@
 {
-  "count": 0,
-  "components": []
+  "count": 1,
+  "components": [
+    {
+      "reference": "D5",
+      "fields": {
+        "reference": "D5",
+        "value": "PMEG4005EJ",
+        "footprint": "SparkFun-Semiconductor-Standard:SOD-323",
+        "library_id": "SparkFun-DiscreteSemi:D_Schottky_0.5A_40V_0.42V",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115",
+        "inferred": {
+          "kind": "diode",
+          "package_size": null,
+          "value": "PMEG4005EJ",
+          "mpn": null
+        },
+        "reasons": [
+          "different land dimensions; check diode polarity"
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115",
+            "score": 0.9,
+            "reasons": [
+              "different land dimensions; check diode polarity"
+            ]
+          }
+        ],
+        "variant_review": {
+          "decision": "review",
+          "geometry": "b78ddd3e1d55",
+          "wiring": "1cab4138542b",
+          "footprint": "different land dimensions",
+          "deviations": {
+            "x_mm": 0.05,
+            "y_mm": 0,
+            "w_percent": 26.0,
+            "h_percent": 66.0
+          },
+          "contacts": "check diode polarity",
+          "order_confirmed": false,
+          "reason": "different land dimensions; check diode polarity"
+        }
+      },
+      "generated_directory": "components/D5"
+    }
+  ]
 }

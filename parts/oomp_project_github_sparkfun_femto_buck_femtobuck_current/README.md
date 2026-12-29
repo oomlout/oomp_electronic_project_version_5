@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **4 of 11 eligible references (36.4%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 8 other references. The PCB contains 16 footprints. The last render placed 4 component models. Check model coverage for CH1, R2, L1, R1, D1, SJ2, U1.
+OOMP matched **8 of 10 eligible references (80.0%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 9 other references. The PCB contains 16 footprints. The last render placed 4 component models. Check model coverage for CH1, R2, L1, R1, D1, SJ2, U1.
 
 ### Matched parts
 
@@ -41,20 +41,18 @@ OOMP matched **4 of 11 eligible references (36.4%)**. Those matches cover 4 dist
 | --- | ---: | --- | --- | --- |
 | C1 | 1 | [`electronic_capacitor_1206_1_micro_farad`](https://oom.lt/electronic_capacitor_1206_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C2 | 1 | [`electronic_capacitor_1206_2_2_micro_farad`](https://oom.lt/electronic_capacitor_1206_2_2_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| D1 | 1 | [`electronic_diode_schottky_sma_onsemi_mbra140t3g`](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1, R2 | 2 | [`electronic_resistor_0805_0_3_ohm`](https://oom.lt/electronic_resistor_0805_0_3_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
+| U1 | 1 | [`electronic_ic_driver_buck_led_tsot_25_diodes_incorporated_al8860wt_7`](https://oom.lt/electronic_ic_driver_buck_led_tsot_25_diodes_incorporated_al8860wt_7) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | CH1 | CONN_023.5MM_LOCK | SCREWTERMINAL-3.5MM-2_LOCK | Component family was inferred, but package size was not. |
-| D1 | MBRA140 | SMA-DIODE | Component family was inferred, but package size was not. |
 | L1 | 33µH/±20%/1.4A | SRN6045 | No supported OOMP component family could be inferred. |
-| R1 | 0.3R | 0805 | The exact normalized component is not present in the OOMP parts directory. |
-| R2 | 0.3R | 0805 | The exact normalized component is not present in the OOMP parts directory. |
-| SJ2 | NO Jumper | SMT-JUMPER_2_NO_NO-SILK | No supported OOMP component family could be inferred. |
-| U1 | AL8860 | SOT23-5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -70,7 +68,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_femto_buck_femtobuck_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [led_driver](../../navigation/board_pattern/power_converter/led_driver/README.md) / [example_0002](../board_pattern_power_converter_led_driver/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [led_driver](../../navigation/board_pattern/power/converter/led_driver/README.md) / [example_0002](../board_pattern_power_converter_led_driver/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="femtobuck modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -81,14 +79,14 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Led driver · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [lighting](../../navigation/functional_block/lighting/README.md) / [led_driver](../../navigation/functional_block/lighting/led_driver/README.md) / [buck](../../navigation/functional_block/lighting/led_driver/buck/README.md) / [al8860](../../navigation/functional_block/lighting/led_driver/buck/al8860/README.md) / [example_0004](../functional_block_lighting_led_driver_buck_al8860/example/example_0004/README.md) | U1 AL8860 (unmatched) · L1 33µH/±20%/1.4A (unmatched) · D1 MBRA140 (unmatched) · [C1 1uF](https://oom.lt/electronic_capacitor_1206_1_micro_farad) · [C2 2.2uF](https://oom.lt/electronic_capacitor_1206_2_2_micro_farad) |
+| [B1 · Led driver · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [lighting](../../navigation/functional_block/lighting/README.md) / [led_driver](../../navigation/functional_block/lighting/led_driver/README.md) / [buck](../../navigation/functional_block/lighting/led_driver/buck/README.md) / [al8860](../../navigation/functional_block/lighting/led_driver/buck/al8860/README.md) / [example_0004](../functional_block_lighting_led_driver_buck_al8860/example/example_0004/README.md) | [U1 AL8860](https://oom.lt/electronic_ic_driver_buck_led_tsot_25_diodes_incorporated_al8860wt_7) · L1 33µH/±20%/1.4A (unmatched) · [D1 MBRA140](https://oom.lt/electronic_diode_schottky_sma_onsemi_mbra140t3g) · [C1 1uF](https://oom.lt/electronic_capacitor_1206_1_micro_farad) · [C2 2.2uF](https://oom.lt/electronic_capacitor_1206_2_2_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Current sense · R2 · 0.3R
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Current sense · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0015](../functional_block_analog_current_sense/example/example_0015/README.md) | R2 0.3R (unmatched) · R1 0.3R (unmatched) · SJ2 NO Jumper (unmatched) |
+| [B2 · Current sense · R2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8a377d&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [current_sense](../../navigation/functional_block/analog/current_sense/README.md) / [example_0015](../functional_block_analog_current_sense/example/example_0015/README.md) | [R2 0.3R](https://oom.lt/electronic_resistor_0805_0_3_ohm) · [R1 0.3R](https://oom.lt/electronic_resistor_0805_0_3_ohm) · SJ2 NO Jumper (unmatched) |
 
 <a name="circuit-3"></a>
 ### Header · JP2 · 2 pads · 2.54 mm

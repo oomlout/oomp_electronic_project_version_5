@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **33 of 38 eligible references (86.8%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 110 other references. The PCB contains 112 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **34 of 38 eligible references (89.5%)**. Those matches cover 18 distinct catalogue entries. The matcher excluded 110 other references. The PCB contains 112 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -26,6 +26,7 @@ OOMP matched **33 of 38 eligible references (86.8%)**. Those matches cover 17 di
 | C1, C7 | 2 | [`electronic_capacitor_0603_47_pico_farad`](https://oom.lt/electronic_capacitor_0603_47_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C2, C3, C4, C6 | 4 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C5 | 1 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| D1 | 1 | [`electronic_diode_esd_0402_littelfuse_pesd0402`](https://oom.lt/electronic_diode_esd_0402_littelfuse_pesd0402) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | FB1 | 1 | [`electronic_ferrite_bead_0603_600_ohm_500_milliamp`](https://oom.lt/electronic_ferrite_bead_0603_600_ohm_500_milliamp) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | J2, J4 | 2 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Right-angle Qwiic footprint matches four JST SH contacts and both mounting tabs. | awaiting render |
 | J5 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -45,7 +46,6 @@ OOMP matched **33 of 38 eligible references (86.8%)**. Those matches cover 17 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D1 | PESD0402-0402 | 0402 | The component value could not be normalized into an OOMP ID. |
 | D2 | PRTR5V0U2F | SOT886 | Component family was inferred, but package size was not. |
 | J1 | ANTENNA-SMA-GROUNDEDEDGE_SMA | SMA-EDGE | No supported OOMP component family could be inferred. |
 | J3 | USB_C_2-LAYER_PADS | USB-C-16P-2LAYER-PADS | Component family was inferred, but package size was not. |
@@ -65,7 +65,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1478c3) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_d9_s_spark_fun_neo_d9_s_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [correction_receiver](../../navigation/board_pattern/gnss/correction_receiver/README.md) / [example_0001](../board_pattern_gnss_correction_receiver/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [correction_receiver](../../navigation/board_pattern/gnss/correction_receiver/README.md) / [example_0001](../board_pattern_gnss_correction_receiver/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun NEO D9 S modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -208,7 +208,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B27 · Transient suppression · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1478c3&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [transient_suppression](../../navigation/functional_block/protection/transient_suppression/README.md) / [example_0026](../functional_block_protection_transient_suppression/example/example_0026/README.md) | D1 PESD0402-0402 (unmatched) |
+| [B27 · Transient suppression · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1478c3&block=B27)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [transient_suppression](../../navigation/functional_block/protection/transient_suppression/README.md) / [example_0026](../functional_block_protection_transient_suppression/example/example_0026/README.md) | [D1 PESD0402-0402](https://oom.lt/electronic_diode_esd_0402_littelfuse_pesd0402) |
 | [B28 · Transient suppression · D2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1478c3&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [transient_suppression](../../navigation/functional_block/protection/transient_suppression/README.md) / [example_0027](../functional_block_protection_transient_suppression/example/example_0027/README.md) | D2 PRTR5V0U2F (unmatched) |
 <!-- square:end -->
 

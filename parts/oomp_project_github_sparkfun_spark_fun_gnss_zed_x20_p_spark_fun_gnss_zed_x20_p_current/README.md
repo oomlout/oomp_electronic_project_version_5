@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **50 of 57 eligible references (87.7%)**. Those matches cover 29 distinct catalogue entries. The matcher excluded 143 other references. The PCB contains 143 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **49 of 54 eligible references (90.7%)**. Those matches cover 29 distinct catalogue entries. The matcher excluded 146 other references. The PCB contains 143 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -32,7 +32,7 @@ OOMP matched **50 of 57 eligible references (87.7%)**. Those matches cover 29 di
 | D2 | 1 | [`electronic_led_0603_white`](https://oom.lt/electronic_led_0603_white) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D3, D14 | 2 | [`electronic_diode_esd_0402_littelfuse_pesd0402`](https://oom.lt/electronic_diode_esd_0402_littelfuse_pesd0402) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D4 | 1 | [`electronic_led_0603_yellow`](https://oom.lt/electronic_led_0603_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
-| D5, D6, D7 | 3 | [`electronic_diode_schottky_sod_323_bat54w`](https://oom.lt/electronic_diode_schottky_sod_323_bat54w) | Generic value, symbol and footprint agree with the populated matching rule; no manufacturer or MPN was supplied. | awaiting render |
+| D6, D7 | 2 | [`electronic_diode_schottky_sod_323_bat54w`](https://oom.lt/electronic_diode_schottky_sod_323_bat54w) | Generic value, symbol and footprint agree with the populated matching rule; no manufacturer or MPN was supplied. | awaiting render |
 | D8, D10, D12, D13 | 4 | [`electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu`](https://oom.lt/electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D9 | 1 | [`electronic_led_0603_blue`](https://oom.lt/electronic_led_0603_blue) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | F1 | 1 | [`electronic_fuse_0805_resettable`](https://oom.lt/electronic_fuse_0805_resettable) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -57,12 +57,10 @@ OOMP matched **50 of 57 eligible references (87.7%)**. Those matches cover 29 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
+| D5 | PMEG4005EJ | SparkFun-Semiconductor-Standard:SOD-323 | different land dimensions; check diode polarity |
 | J8 | JST_Locking_4 | SparkFun-Connector:JST_1x04_P1.25mm_Locking_Horizontal_SMD | Component family was inferred, but package size was not. |
 | L1 | 47nH | SparkFun-Capacitor:C_0603_1608Metric | The exact normalized component is not present in the OOMP parts directory. |
 | L2 | 47nH | SparkFun-Capacitor:C_0603_1608Metric | The exact normalized component is not present in the OOMP parts directory. |
-| TP1 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP2 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP4 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
 | U5 | ZED-X20P | SparkFun-GNSS:ZED-F9P_F9T_F9R_X20P | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -79,7 +77,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b8ce7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_gnss_zed_x20_p_spark_fun_gnss_zed_x20_p_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [breakout](../../navigation/board_pattern/gnss/breakout/README.md) / [example_0006](../board_pattern_gnss_breakout/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0018](../board_pattern_gnss/example/example_0018/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun Allband GNSS RTK Breakout - ZED-X20P (Qwiic) modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -169,7 +167,7 @@ A linear regulator reduces an input voltage to a regulated output.
 | [B15 · Diode · D12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b8ce7&block=B15)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0474](../functional_block_analog_diode/example/example_0474/README.md) | [D12 DF5A5.6LFU](https://oom.lt/electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu) |
 | [B16 · Diode · D13](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b8ce7&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0475](../functional_block_analog_diode/example/example_0475/README.md) | [D13 DF5A5.6LFU](https://oom.lt/electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu) |
 | [B17 · Diode · D8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b8ce7&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0476](../functional_block_analog_diode/example/example_0476/README.md) | [D8 DF5A5.6LFU](https://oom.lt/electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu) |
-| [B18 · Diode · D5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b8ce7&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0477](../functional_block_analog_diode/example/example_0477/README.md) | [D5 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323_bat54w) |
+| [B18 · Diode · D5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=7b8ce7&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0477](../functional_block_analog_diode/example/example_0477/README.md) | [D5 PMEG4005EJ](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) |
 
 <a name="circuit-10"></a>
 ### Rail bias · 10 · 100k

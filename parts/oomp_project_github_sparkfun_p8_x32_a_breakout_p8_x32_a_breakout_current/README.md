@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **18 of 24 eligible references (75.0%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 31 other references. The PCB contains 34 footprints. The last render placed 12 component models. Check model coverage for R4, U1, C2, U3, Y1, C3, U4, JP9. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **19 of 24 eligible references (79.2%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 31 other references. The PCB contains 34 footprints. The last render placed 12 component models. Check model coverage for R4, U1, C2, U3, Y1, C3, U4, JP9. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -48,6 +48,7 @@ OOMP matched **18 of 24 eligible references (75.0%)**. Those matches cover 10 di
 | LED2 | 1 | [`electronic_led_0603_yellow`](https://oom.lt/electronic_led_0603_yellow) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2 | 2 | [`electronic_resistor_0402_330_ohm`](https://oom.lt/electronic_resistor_0402_330_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3, R6 | 2 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R4 | 1 | [`electronic_resistor_0402_240_ohm`](https://oom.lt/electronic_resistor_0402_240_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R5 | 1 | [`electronic_resistor_0402_390_ohm`](https://oom.lt/electronic_resistor_0402_390_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
@@ -55,7 +56,6 @@ OOMP matched **18 of 24 eligible references (75.0%)**. Those matches cover 10 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | JP9 | FTDI_BASICPTH | FTDI_BASIC | No supported OOMP component family could be inferred. |
-| R4 | 240 | 0402-RES | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | P8X32A-Q44 | P8X32A-Q44 | No supported OOMP component family could be inferred. |
 | U3 | EEPROM-I2CEIAJ | SO08-EIAJ | No supported OOMP component family could be inferred. |
 | U4 | V_REG_317SMD | SOT223 | No supported OOMP component family could be inferred. |
@@ -75,7 +75,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c0304) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_p8_x32_a_breakout_p8_x32_a_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [example_0012](../board_pattern_mcu_breakout/example/example_0012/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [example_0012](../board_pattern_mcu/example/example_0012/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="P8 X32 A Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -93,7 +93,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Linear regulator · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c0304&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [adjustable](../../navigation/functional_block/power_supply/linear_regulator/adjustable/README.md) / [example_0004](../functional_block_power_supply_linear_regulator_adjustable/example/example_0004/README.md) | U4 V_REG_317SMD (unmatched) · R4 240 (unmatched) · [R5 390](https://oom.lt/electronic_resistor_0402_390_ohm) |
+| [B1 · Linear regulator · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=5c0304&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [adjustable](../../navigation/functional_block/power_supply/linear_regulator/adjustable/README.md) / [example_0004](../functional_block_power_supply_linear_regulator_adjustable/example/example_0004/README.md) | U4 V_REG_317SMD (unmatched) · [R4 240](https://oom.lt/electronic_resistor_0402_240_ohm) · [R5 390](https://oom.lt/electronic_resistor_0402_390_ohm) |
 
 <a name="circuit-2"></a>
 ### Indicator · LED1 · red

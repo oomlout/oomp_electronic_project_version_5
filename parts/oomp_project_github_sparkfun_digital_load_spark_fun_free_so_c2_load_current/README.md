@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **8 of 19 eligible references (42.1%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 24 other references. The PCB contains 21 footprints. Assembly placement coverage is unavailable.
+OOMP matched **8 of 18 eligible references (44.4%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 25 other references. The PCB contains 21 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -43,7 +43,6 @@ OOMP matched **8 of 19 eligible references (42.1%)**. Those matches cover 6 dist
 | JP12 | 2X6 FEMALE | 2X6 | No supported OOMP component family could be inferred. |
 | Q1 | 60V/32A/35mΩ | TO220V | Component family was inferred, but package size was not. |
 | R1 | 1OHM-AXIAL-2.0-10W-5% | AXIAL-2.0 | Component family was inferred, but package size was not. |
-| SUPPLY2 | 2PT_GND_TIE | 2PT_GND_TIE | No supported OOMP component family could be inferred. |
 | VR1 | 10k | POT-PTH-ALPS | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -60,7 +59,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=414fb5) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_digital_load_spark_fun_free_so_c2_load_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [load](../../navigation/board_pattern/analog/load/README.md) / [example_0001](../board_pattern_analog_load/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [analog](../../navigation/board_pattern/analog/README.md) / [load](../../navigation/board_pattern/analog/load/README.md) / [example_0001](../board_pattern_analog_load/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Free So C2 load modules">](oomp_normalized/presentation/module_square.svg)
 

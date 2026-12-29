@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **12 of 21 eligible references (57.1%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 59 other references. The PCB contains 59 footprints. Assembly placement coverage is unavailable.
+OOMP matched **13 of 20 eligible references (65.0%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 60 other references. The PCB contains 59 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -27,6 +27,7 @@ OOMP matched **12 of 21 eligible references (57.1%)**. Those matches cover 7 dis
 | C4 | 1 | [`electronic_capacitor_0603_4_7_micro_farad`](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C5 | 1 | [`electronic_capacitor_0603_10_micro_farad`](https://oom.lt/electronic_capacitor_0603_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D4 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| Q3 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | R1, R2, R3, R4 | 4 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5 | 1 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R8, R9 | 2 | [`electronic_resistor_0603_2200_ohm`](https://oom.lt/electronic_resistor_0603_2200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -40,8 +41,6 @@ OOMP matched **12 of 21 eligible references (57.1%)**. Those matches cover 7 dis
 | D3 | 3.6V | SOD-323 | Component family was inferred, but package size was not. |
 | Q1 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
 | Q2 | 220mA/50V/3.5Ω | SOT23-3 | Component family was inferred, but package size was not. |
-| Q3 | 2.5A/30V/105mΩ | SOT23-3 | Component family was inferred, but package size was not. |
-| TP1 | 1.8V Test | PAD.03X.04 | No supported OOMP component family could be inferred. |
 | U1 | 1.8V/100mA | SC70 | No supported OOMP component family could be inferred. |
 | U2 | 30102 | OLGA-14 | No supported OOMP component family could be inferred. |
 
@@ -59,7 +58,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fef171) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_gator_particle_gator_particle_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0329](../board_pattern_sensor_breakout_i2c/example/example_0329/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [environmental](../../navigation/board_pattern/sensor/environmental/README.md) / [particulate_matter](../../navigation/board_pattern/sensor/environmental/particulate_matter/README.md) / [example_0004](../board_pattern_sensor_environmental_particulate_matter/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Gator Particle modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -75,7 +74,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Load switch · Q3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fef171&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0030](../functional_block_power_supply_load_switch/example/example_0030/README.md) | Q3 2.5A/30V/105mΩ (unmatched) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · D3 3.6V (unmatched) |
+| [B1 · Load switch · Q3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fef171&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [load_switch](../../navigation/functional_block/power_supply/load_switch/README.md) / [example_0030](../functional_block_power_supply_load_switch/example/example_0030/README.md) | [Q3 2.5A/30V/105mΩ](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) · [R3 10k](https://oom.lt/electronic_resistor_0603_10000_ohm) · D3 3.6V (unmatched) |
 
 <a name="circuit-2"></a>
 ### Indicator · D4 · RED

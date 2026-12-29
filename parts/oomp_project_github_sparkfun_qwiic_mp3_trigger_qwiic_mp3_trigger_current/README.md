@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **39 of 46 eligible references (84.8%)**. Those matches cover 19 distinct catalogue entries. The matcher excluded 103 other references. The PCB contains 104 footprints. The last render placed 30 component models. Check model coverage for J4, J2, J8, J5, J15, U4, J9, J10, U1, U2, J1, J7. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **39 of 45 eligible references (86.7%)**. Those matches cover 19 distinct catalogue entries. The matcher excluded 104 other references. The PCB contains 104 footprints. The last render placed 30 component models. Check model coverage for J4, J2, J8, J5, J15, U4, J9, J10, U1, U2, J1, J7. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -64,7 +64,6 @@ OOMP matched **39 of 46 eligible references (84.8%)**. Those matches cover 19 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | J1 | MICRO-SD | MICRO-SD-SOCKET | No supported OOMP component family could be inferred. |
-| J7 | ISP | 2X3_TEST_POINTS | No supported OOMP component family could be inferred. |
 | J9 | Poke-Home | 1X02_POKEHOME | PCB pad count or mounting type conflicts with the inferred part. |
 | J15 | USB_C16PIN | USB-C-16P | Component family was inferred, but package size was not. |
 | U1 | TPA2005D1 | QFN-8_PAD | No supported OOMP component family could be inferred. |
@@ -85,7 +84,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ea41bb) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_mp3_trigger_qwiic_mp3_trigger_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0045](../board_pattern_audio/example/example_0045/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [example_0045](../board_pattern_audio/example/example_0045/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic MP3 Trigger modules">](oomp_normalized/presentation/module_square.svg)
 

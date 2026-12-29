@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **21 of 34 eligible references (61.8%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 158 other references. The PCB contains 170 footprints. The last render placed 15 component models. Check model coverage for S2, D3, SEWTAPLSOUT0, D6, BAT1, SEWTAPLS-0, D1, D4, S1, SEWTAPLS+0, D5, JP1, U3, JP2, Q1, Y1, SJ1, D2, U1.
+OOMP matched **22 of 30 eligible references (73.3%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 162 other references. The PCB contains 170 footprints. The last render placed 15 component models. Check model coverage for S2, D3, SEWTAPLSOUT0, D6, BAT1, SEWTAPLS-0, D1, D4, S1, SEWTAPLS+0, D5, JP1, U3, JP2, Q1, Y1, SJ1, D2, U1.
 
 ### Matched parts
 
@@ -49,6 +49,7 @@ OOMP matched **21 of 34 eligible references (61.8%)**. Those matches cover 11 di
 | R4 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7, R8, R9, R10 | 4 | [`electronic_resistor_0603_150_ohm`](https://oom.lt/electronic_resistor_0603_150_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U3 | 1 | [`electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8`](https://oom.lt/electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | Y1 | 1 | [`electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf`](https://oom.lt/electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 
 ### Unmatched parts
@@ -62,12 +63,7 @@ OOMP matched **21 of 34 eligible references (61.8%)**. Those matches cover 11 di
 | Q1 | ZXMP6A13F | SOT23-3 | Component family was inferred, but package size was not. |
 | S1 | SWITCH-MOMENTARY-2SMD-4.6X2.8MM | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | S2 | SWITCH-MOMENTARY-2SMD-REDUNDANT | TACTILE-SWITCH-SMD | No supported OOMP component family could be inferred. |
-| SEWTAPLS+0 | PLUS | PETAL-SMALL-2SIDE | No supported OOMP component family could be inferred. |
-| SEWTAPLS-0 | MINUS | PETAL-SMALL-2SIDE | No supported OOMP component family could be inferred. |
-| SEWTAPLSOUT0 | OUT | PETAL-SMALL-2SIDE | No supported OOMP component family could be inferred. |
-| SJ1 | JUMPER-PAD-2-NO | PAD-JUMPER-2-NO_NO_SILK | No supported OOMP component family could be inferred. |
 | U1 | SAMD11D14A-M | QFN-24_ALT2 | No supported OOMP component family could be inferred. |
-| U3 | ALS-PT19 | ALS-PT19 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -83,7 +79,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc39eb) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_lily_pad_lily_mini_proto_snap_lily_mini_protosnap_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [example_0018](../board_pattern_mcu_breakout/example/example_0018/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [samd](../../navigation/board_pattern/mcu/samd/README.md) / [example_0023](../board_pattern_mcu_samd/example/example_0023/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Lily Mini Protosnap modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -132,7 +128,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Optical sensor · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc39eb&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [alspt19](../../navigation/functional_block/sensor/optical/alspt19/README.md) / [example_0003](../functional_block_sensor_optical_alspt19/example/example_0003/README.md) | U3 ALS-PT19 (unmatched) |
+| [B8 · Optical sensor · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=dc39eb&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [optical](../../navigation/functional_block/sensor/optical/README.md) / [alspt19](../../navigation/functional_block/sensor/optical/alspt19/README.md) / [example_0003](../functional_block_sensor_optical_alspt19/example/example_0003/README.md) | [U3 ALS-PT19](https://oom.lt/electronic_sensor_ambient_light_phototransistor_0603_everlight_als_pt19_315c_l177_tr8) |
 
 <a name="circuit-6"></a>
 ### Capacitor · C3 · 0.1uF

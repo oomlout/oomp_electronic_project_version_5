@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **12 of 17 eligible references (70.6%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 14 other references. The PCB contains 25 footprints. The last render placed 12 component models. Check model coverage for JP1, R1, SJ1, U1.
+OOMP matched **13 of 15 eligible references (86.7%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 16 other references. The PCB contains 25 footprints. The last render placed 12 component models. Check model coverage for JP1, R1, SJ1, U1.
 
 ### Matched parts
 
@@ -42,6 +42,7 @@ OOMP matched **12 of 17 eligible references (70.6%)**. Those matches cover 6 dis
 | C1, C2 | 2 | [`electronic_capacitor_0603_4_7_micro_farad`](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP2, JP3 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP4 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1 | 1 | [`electronic_resistor_1206_0_05_ohm`](https://oom.lt/electronic_resistor_1206_0_05_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R3, R6 | 2 | [`electronic_resistor_0603_75000_ohm`](https://oom.lt/electronic_resistor_0603_75000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4, R8 | 2 | [`electronic_resistor_0603_47000_ohm`](https://oom.lt/electronic_resistor_0603_47000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R5, R7, R9 | 3 | [`electronic_resistor_0603_3300_ohm`](https://oom.lt/electronic_resistor_0603_3300_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -51,9 +52,6 @@ OOMP matched **12 of 17 eligible references (70.6%)**. Those matches cover 6 dis
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | JP1 | JST | JST-2-SMD | No supported OOMP component family could be inferred. |
-| R1 | 0.05 | 1206 | The exact normalized component is not present in the OOMP parts directory. |
-| R2 | DNP | AXIAL-0.3 | Component family was inferred, but package size was not. |
-| SJ1 | SOLDERJUMPERNC | SJ_2S | No supported OOMP component family could be inferred. |
 | U1 | LTC4150 | MSOP10 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -70,7 +68,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ltc4150_coulomb_counter_bob_ltc4150_bob_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [battery](../../navigation/board_pattern/battery/README.md) / [coulomb_counter](../../navigation/board_pattern/battery/coulomb_counter/README.md) / [example_0001](../board_pattern_battery_coulomb_counter/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [battery](../../navigation/board_pattern/power/battery/README.md) / [coulomb_counter](../../navigation/board_pattern/power/battery/coulomb_counter/README.md) / [example_0001](../board_pattern_power_battery_coulomb_counter/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="LTC4150 BOB modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -85,7 +83,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Coulomb counter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coulomb_counter](../../navigation/functional_block/battery/coulomb_counter/README.md) / [ltc4150](../../navigation/functional_block/battery/coulomb_counter/ltc4150/README.md) / [example_0001](../functional_block_battery_coulomb_counter_ltc4150/example/example_0001/README.md)<br>↳ Local bypass · C1 4.7uF · OUT to GND | U1 LTC4150 (unmatched) · R1 0.05 (unmatched) · R2 DNP (unmatched) · [C2 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C1 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
+| [B1 · Coulomb counter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=bdc24b&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [coulomb_counter](../../navigation/functional_block/battery/coulomb_counter/README.md) / [ltc4150](../../navigation/functional_block/battery/coulomb_counter/ltc4150/README.md) / [example_0001](../functional_block_battery_coulomb_counter_ltc4150/example/example_0001/README.md)<br>↳ Local bypass · C1 4.7uF · OUT to GND | U1 LTC4150 (unmatched) · [R1 0.05](https://oom.lt/electronic_resistor_1206_0_05_ohm) · R2 DNP (unmatched) · [C2 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C1 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Clear · SJ1 · SOLDERJUMPERNC

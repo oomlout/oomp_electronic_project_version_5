@@ -86,7 +86,7 @@ The last fabrication report lists **113 DRC violations** (36 errors and 77 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a40f06) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_with_easy_c_hardware_design_sensor_gnss_l86m33_easyc_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss_receiver](../../navigation/board_pattern/gnss_receiver/README.md) / [i2c](../../navigation/board_pattern/gnss_receiver/i2c/README.md) / [example_0001](../board_pattern_gnss_receiver_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0026](../board_pattern_gnss/example/example_0026/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="L86-M33 GNSS easyC modules">](oomp_normalized/presentation/module_square.svg)
 

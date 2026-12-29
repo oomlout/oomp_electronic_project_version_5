@@ -1,71 +1,6 @@
 {
-  "count": 10,
+  "count": 6,
   "components": [
-    {
-      "reference": "D1",
-      "fields": {
-        "reference": "D1",
-        "value": "MBRA140",
-        "footprint": "SMA-DIODE",
-        "library_id": "working-eagle-import:DIODE-SCHOTTKY-MBRA140",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "diode",
-          "package_size": null,
-          "value": "MBRA140",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
-            "score": 0.2025,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss110",
-            "score": 0.2019,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss210",
-            "score": 0.2019,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_0402",
-            "score": 0.2012,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
-            "score": 0.1925,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/D1"
-    },
     {
       "reference": "D2",
       "fields": {
@@ -187,6 +122,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+            "score": 0.172,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
             "score": 0.1706,
             "reasons": [
@@ -208,15 +150,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_inductor_0603_30_ohm",
-            "score": 0.1125,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_inductor_0603_470_ohm",
-            "score": 0.1109,
+            "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+            "score": 0.1636,
             "reasons": [
               "same component family"
             ]
@@ -224,71 +159,6 @@
         ]
       },
       "generated_directory": "components/L1"
-    },
-    {
-      "reference": "Q1",
-      "fields": {
-        "reference": "Q1",
-        "value": "DMG2307L",
-        "footprint": "SOT23-3",
-        "library_id": "working-eagle-import:MOSFET-PCHANNELDMG2307L",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "transistor",
-          "package_size": null,
-          "value": "DMG2307L",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
-            "score": 0.1442,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_220_mosfet_n_channel_enhancement_mode_1000_volt_3_1_amp_vishay_intertech_irfbg30pbf",
-            "score": 0.115,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_220ab_mosfet_n_channel_enhancement_mode_200_volt_9_3_amp_infineon_technologies_irf630npbf",
-            "score": 0.1135,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_3_7_amp_infineon_technologies_irlml6402trpbf",
-            "score": 0.1132,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_220_3_mosfet_n_channel_enhancement_mode_100_volt_127_amp_infineon_technologies_irfb4310zpbf",
-            "score": 0.113,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/Q1"
     },
     {
       "reference": "Q2",
@@ -356,76 +226,6 @@
       "generated_directory": "components/Q2"
     },
     {
-      "reference": "R6",
-      "fields": {
-        "reference": "R6",
-        "value": "62k",
-        "footprint": "0603-RES",
-        "library_id": "working-eagle-import:RESISTOR0603",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_resistor_0603_62000_ohm",
-        "inferred": {
-          "kind": "resistor",
-          "package_size": "0603",
-          "value": "62k",
-          "mpn": null
-        },
-        "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_68000_ohm",
-            "score": 0.7045,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_56000_ohm",
-            "score": 0.7005,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_53600_ohm",
-            "score": 0.6861,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_75000_ohm",
-            "score": 0.6736,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_quarter_watt_through_hole_82000_ohm",
-            "score": 0.6476,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/R6"
-    },
-    {
       "reference": "U1",
       "fields": {
         "reference": "U1",
@@ -453,35 +253,6 @@
         "candidates": []
       },
       "generated_directory": "components/U1"
-    },
-    {
-      "reference": "U2",
-      "fields": {
-        "reference": "U2",
-        "value": "TPS62172",
-        "footprint": "WSON-8-PAD",
-        "library_id": "working-eagle-import:TPS62172",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TPS62172",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U2"
     },
     {
       "reference": "X1",

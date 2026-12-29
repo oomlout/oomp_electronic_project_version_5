@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **25 of 35 eligible references (71.4%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 41 other references. The PCB contains 38 footprints. The last render placed 19 component models. Check model coverage for S3, U3, C1, BAT2, U2, U1, X1, S1, U4, IC1, BAT1, C11. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **26 of 35 eligible references (74.3%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 41 other references. The PCB contains 38 footprints. The last render placed 19 component models. Check model coverage for S3, U3, C1, BAT2, U2, U1, X1, S1, U4, IC1, BAT1, C11. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -42,6 +42,7 @@ OOMP matched **25 of 35 eligible references (71.4%)**. Those matches cover 11 di
 | C1 | 1 | [`electronic_capacitor_1206_10_micro_farad`](https://oom.lt/electronic_capacitor_1206_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | C3, C5, C6, C7, C8, C9, C10, C12 | 8 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C4 | 1 | [`electronic_capacitor_0805_1_micro_farad`](https://oom.lt/electronic_capacitor_0805_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| IC1 | 1 | [`electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel`](https://oom.lt/electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_8_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_8_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -58,9 +59,8 @@ OOMP matched **25 of 35 eligible references (71.4%)**. Those matches cover 11 di
 | BAT1 | AA Battery | BATTERY-AA | No supported OOMP component family could be inferred. |
 | BAT2 | AA Battery | BATTERY-AA | No supported OOMP component family could be inferred. |
 | C11 | 4.7uF | EIA7343 | Component family was inferred, but package size was not. |
-| IC1 | FT232RLSSOP | SSOP28DB | No supported OOMP component family could be inferred. |
 | S1 | TAC_SWITCHSMD | TACTILE_SWITCH_SMD | No supported OOMP component family could be inferred. |
-| S3 | Power Switch | AYZ0202 | No supported OOMP component family could be inferred. |
+| S3 | Power Switch | AYZ0202 | check pole mapping |
 | U1 | ATMEGA168 | TQFP32-08 | No supported OOMP component family could be inferred. |
 | U3 | USD-SOCKETNEW | MICRO-SD-SOCKET-PP | No supported OOMP component family could be inferred. |
 | U4 | AVR_SPI_PRG_6PTH | 2X3 | No supported OOMP component family could be inferred. |
@@ -80,7 +80,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca26dd) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_adxl345_eval_adxl345_eval_board_v11_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_evaluation](../../navigation/board_pattern/sensor_evaluation/README.md) / [accelerometer](../../navigation/board_pattern/sensor_evaluation/accelerometer/README.md) / [example_0001](../board_pattern_sensor_evaluation_accelerometer/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [motion](../../navigation/board_pattern/sensor/motion/README.md) / [acceleration](../../navigation/board_pattern/sensor/motion/acceleration/README.md) / [example_0026](../board_pattern_sensor_motion_acceleration/example/example_0026/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="ADXL345 Eval Board v11 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -151,7 +151,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · Usb uart · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca26dd&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ft232](../../navigation/functional_block/communication/usb_uart/ft232/README.md) / [example_0016](../functional_block_communication_usb_uart_ft232/example/example_0016/README.md) | IC1 FT232RLSSOP (unmatched) |
+| [B16 · Usb uart · IC1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca26dd&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ft232](../../navigation/functional_block/communication/usb_uart/ft232/README.md) / [example_0016](../functional_block_communication_usb_uart_ft232/example/example_0016/README.md) | [IC1 FT232RLSSOP](https://oom.lt/electronic_ic_interface_usb_to_uart_ssop_28_ftdi_ft232rl_reel) |
 
 <a name="circuit-8"></a>
 ### Power header · JP3 · 2 pads · 2.54 mm
@@ -205,7 +205,7 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B24 · Input switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca26dd&block=B24)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0038](../functional_block_power_supply_input_switch/example/example_0038/README.md) | S3 Power Switch (unmatched) |
+| [B24 · Input switch · S3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ca26dd&block=B24)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [input_switch](../../navigation/functional_block/power_supply/input_switch/README.md) / [example_0038](../functional_block_power_supply_input_switch/example/example_0038/README.md) | [S3 Power Switch](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 
 <a name="circuit-15"></a>
 ### Isp · U4 · AVR_SPI_PRG_6PTH

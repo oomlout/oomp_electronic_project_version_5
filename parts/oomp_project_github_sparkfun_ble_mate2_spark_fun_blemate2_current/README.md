@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 20 eligible references (80.0%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 24 other references. The PCB contains 30 footprints. Assembly placement coverage is unavailable.
+OOMP matched **17 of 20 eligible references (85.0%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 24 other references. The PCB contains 30 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
@@ -35,13 +35,13 @@ OOMP matched **16 of 20 eligible references (80.0%)**. Those matches cover 12 di
 | R2 | 1 | [`electronic_resistor_0603_100000_ohm`](https://oom.lt/electronic_resistor_0603_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3, R4 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R6 | 1 | [`electronic_resistor_0603_16200_ohm`](https://oom.lt/electronic_resistor_0603_16200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| R7 | 1 | [`electronic_resistor_0603_26700_ohm`](https://oom.lt/electronic_resistor_0603_26700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | JP1 | FTDI_BASICPTH | FTDI_BASIC | No supported OOMP component family could be inferred. |
-| R7 | 26.7k | 0603-RES | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | BC118 | BC118 | No supported OOMP component family could be inferred. |
 | U2 | AP2202-ADJ | SOT23-5 | No supported OOMP component family could be inferred. |
 
@@ -59,7 +59,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eceb99) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_ble_mate2_spark_fun_blemate2_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [uart](../../navigation/board_pattern/radio/uart/README.md) / [example_0003](../board_pattern_radio_uart/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [example_0018](../board_pattern_radio/example/example_0018/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun BLEMate2 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -79,7 +79,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eceb99&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2202](../../navigation/functional_block/power_supply/linear_regulator/ap2202/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_ap2202/example/example_0001/README.md)<br>↳ Output bypass · C2 2.2uF · 3.3V to GND (inferred, 1.65 mm) | U2 AP2202-ADJ (unmatched) · [R6 16.2k](https://oom.lt/electronic_resistor_0603_16200_ohm) · R7 26.7k (unmatched) |
+| [B1 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eceb99&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [ap2202](../../navigation/functional_block/power_supply/linear_regulator/ap2202/README.md) / [example_0001](../functional_block_power_supply_linear_regulator_ap2202/example/example_0001/README.md)<br>↳ Output bypass · C2 2.2uF · 3.3V to GND (inferred, 1.65 mm) | U2 AP2202-ADJ (unmatched) · [R6 16.2k](https://oom.lt/electronic_resistor_0603_16200_ohm) · [R7 26.7k](https://oom.lt/electronic_resistor_0603_26700_ohm) |
 | [B17 · Local bypass for U2 (inferred) · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=eceb99&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1394](../functional_block_power_supply_bypass/example/example_1394/README.md) | [C2 2.2uF](https://oom.lt/electronic_capacitor_0603_2_2_micro_farad) |
 
 <a name="circuit-2"></a>

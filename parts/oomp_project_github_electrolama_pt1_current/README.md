@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **33 of 34 eligible references (97.1%)**. Those matches cover 19 distinct catalogue entries. The matcher excluded 33 other references. The PCB contains 37 footprints. The last render placed 23 component models. Check model coverage for IC3, CON1, CON3, D2, IC4, IC1, LED1, IC2, CON2, D1, SJ1.
+OOMP matched **33 of 33 eligible references (100.0%)**. Those matches cover 19 distinct catalogue entries. The matcher excluded 34 other references. The PCB contains 37 footprints. The last render placed 23 component models. Check model coverage for IC3, CON1, CON3, D2, IC4, IC1, LED1, IC2, CON2, D1, SJ1.
 
 ### Matched parts
 
@@ -65,9 +65,7 @@ OOMP matched **33 of 34 eligible references (97.1%)**. Those matches cover 19 di
 
 ### Unmatched parts
 
-| Reference | Source value | Footprint | Why the match failed |
-| --- | --- | --- | --- |
-| SJ1 | SJ2W | project-tool-mini-RevA2:SJ_2 | No supported OOMP component family could be inferred. |
+Every eligible reference has an accepted OOMP match.
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -87,7 +85,7 @@ The last fabrication report lists **345 DRC violations** (296 errors and 49 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fad230) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_electrolama_pt1_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [usb_hub](../../navigation/board_pattern/usb_hub/README.md) / [example_0003](../board_pattern_usb_hub/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [usb_hub](../../navigation/board_pattern/interface/usb_hub/README.md) / [example_0003](../board_pattern_interface_usb_hub/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="pt1 modules">](oomp_normalized/presentation/module_square.svg)
 

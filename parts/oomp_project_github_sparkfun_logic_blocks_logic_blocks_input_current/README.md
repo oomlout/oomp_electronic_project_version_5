@@ -33,7 +33,7 @@ OOMP matched **4 of 6 eligible references (66.7%)**. Those matches cover 4 disti
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | JP7 | M03SMD_RA_MALE_POST | 1X03_SMD_RA_MALE_POST | PCB pad count or mounting type conflicts with the inferred part. |
-| S1 | SWITCH-SPSTSMD | AYZ0202 | No supported OOMP component family could be inferred. |
+| S1 | SWITCH-SPSTSMD | AYZ0202 | check pole mapping |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -49,7 +49,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fa362) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_logic_blocks_logic_blocks_input_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0020](../board_pattern_input/example/example_0020/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [input](../../navigation/board_pattern/input/README.md) / [example_0020](../board_pattern_input/example/example_0020/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="logic Blocks Input modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -92,7 +92,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fa362&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0604](../functional_block_input_switch/example/example_0604/README.md) | S1 SWITCH-SPSTSMD (unmatched) |
+| [B5 · Switch · S1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=8fa362&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0604](../functional_block_input_switch/example/example_0604/README.md) | [S1 SWITCH-SPSTSMD](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_ck_ayz0202agrl) (candidate) |
 <!-- square:end -->
 
 <!-- catalogue-blocks:start -->

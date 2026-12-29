@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **35 of 61 eligible references (57.4%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 43 other references. The PCB contains 69 footprints. The last render placed 35 component models. Check model coverage for FB3, NEOPIX0, FB10, FB2, U3, FB1, X5, IC3, X2, FB4, SW1, LED1, X1, LED2, D1, LED3, C4, C6, FB8, RIGHTMIC0, FB7, SW6, FB9, RPI1, LEFTMIC0, OSC1.
+OOMP matched **36 of 61 eligible references (59.0%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 43 other references. The PCB contains 69 footprints. The last render placed 35 component models. Check model coverage for FB3, NEOPIX0, FB10, FB2, U3, FB1, X5, IC3, X2, FB4, SW1, LED1, X1, LED2, D1, LED3, C4, C6, FB8, RIGHTMIC0, FB7, SW6, FB9, RPI1, LEFTMIC0, OSC1.
 
 ### Matched parts
 
@@ -52,6 +52,7 @@ OOMP matched **35 of 61 eligible references (57.4%)**. Those matches cover 9 dis
 | CONN3 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R4, R6 | 3 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW6 | 1 | [`electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b`](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) | EG1390 contact map consistent, nominal geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
@@ -77,8 +78,7 @@ OOMP matched **35 of 61 eligible references (57.4%)**. Those matches cover 9 dis
 | OSC1 | ECS-3225MV | OSC_3.2X2.5MM | No supported OOMP component family could be inferred. |
 | RIGHTMIC0 | SPW2430HR5H-B | SPW2430HR5H-B | PCB pad count or mounting type conflicts with the inferred part. |
 | RPI1 | RASPBERRYPI_BPLUS_BONNET_THMSMT | PI_BONNET_THMSMT | PCB pad count or mounting type conflicts with the inferred part. |
-| SW1 | EVQQ | EVQ-Q2_SMALLER | No supported OOMP component family could be inferred. |
-| SW6 | EG1390 | EG1390 | No supported OOMP component family could be inferred. |
+| SW1 | EVQQ | EVQ-Q2_SMALLER | missing schematic pins |
 | U3 | AP2112-3.3K | SOT23-5 | No supported OOMP component family could be inferred. |
 | X1 | JSTPH 2P | JSTPH2 | No supported OOMP component family could be inferred. |
 | X2 | 3.5mm | 4UCONN_19269 | No supported OOMP component family could be inferred. |
@@ -102,7 +102,7 @@ The last fabrication report lists **347 DRC violations** (52 errors and 295 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e32465) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_voice_bonnet_pcb_adafruit_voice_bonnet_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [codec](../../navigation/board_pattern/audio/codec/README.md) / [example_0002](../board_pattern_audio_codec/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [codec](../../navigation/board_pattern/audio/codec/README.md) / [example_0002](../board_pattern_audio_codec/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Voice Bonnet modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -260,8 +260,8 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B41 · Switch · SW6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e32465&block=B41)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0379](../functional_block_input_switch/example/example_0379/README.md) | SW6 EG1390 (unmatched) |
-| [B42 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e32465&block=B42)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0380](../functional_block_input_switch/example/example_0380/README.md) | SW1 EVQQ (unmatched) |
+| [B41 · Switch · SW6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e32465&block=B41)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0379](../functional_block_input_switch/example/example_0379/README.md) | [SW6 EG1390](https://oom.lt/electronic_switch_slide_surface_mount_dpdt_e_switch_eg1390b) |
+| [B42 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e32465&block=B42)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0380](../functional_block_input_switch/example/example_0380/README.md) | [SW1 EVQQ](https://oom.lt/electronic_switch_tactile_surface_mount_panasonic_evq_q2k02w) (candidate) |
 
 <a name="circuit-17"></a>
 ### 3.3V rail bypass · C12 · 0.1uF

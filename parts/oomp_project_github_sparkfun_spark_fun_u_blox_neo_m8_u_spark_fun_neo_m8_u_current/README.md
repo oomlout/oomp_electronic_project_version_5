@@ -64,7 +64,7 @@ OOMP matched **35 of 39 eligible references (89.7%)**. Those matches cover 20 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D3 | 0.5A/40V/420mV | SOD-323 | Component family was inferred, but package size was not. |
+| D3 | 0.5A/40V/420mV | SOD-323 | different land dimensions |
 | D4 | PRTR5V0U2F | SOT886 | Component family was inferred, but package size was not. |
 | J5 | USB_C_2-LAYER_PADS | USB-C-16P-2LAYER-PADS | Component family was inferred, but package size was not. |
 | U1 | U-BLOX_MEO-M8U | NEO-M9N_M8T_M8U | No supported OOMP component family could be inferred. |
@@ -83,7 +83,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6254f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_u_blox_neo_m8_u_spark_fun_neo_m8_u_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [usb](../../navigation/board_pattern/gnss/usb/README.md) / [example_0005](../board_pattern_gnss_usb/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0030](../board_pattern_gnss/example/example_0030/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun NEO M8 U modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -100,7 +100,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Backup · BT1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6254f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0021](../functional_block_battery_backup/example/example_0021/README.md) | [BT1 6.8MM_COIN_CELL](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h) · D3 0.5A/40V/420mV (unmatched) · [R14 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Backup · BT1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6254f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0021](../functional_block_battery_backup/example/example_0021/README.md) | [BT1 6.8MM_COIN_CELL](https://oom.lt/electronic_battery_coin_cell_6_8_mm_maxell_ml414h) · [D3 0.5A/40V/420mV](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) · [R14 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Radio · FB1 · 30Ω/1.8A

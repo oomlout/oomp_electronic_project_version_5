@@ -1,5 +1,5 @@
 {
-  "count": 4,
+  "count": 3,
   "components": [
     {
       "reference": "J1",
@@ -122,6 +122,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+            "score": 0.1565,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
             "score": 0.1551,
             "reasons": [
@@ -143,15 +150,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_inductor_0603_30_ohm",
-            "score": 0.1048,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_inductor_0603_470_ohm",
-            "score": 0.1032,
+            "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+            "score": 0.1503,
             "reasons": [
               "same component family"
             ]
@@ -159,35 +159,6 @@
         ]
       },
       "generated_directory": "components/L1"
-    },
-    {
-      "reference": "U1",
-      "fields": {
-        "reference": "U1",
-        "value": "AP3429/A",
-        "footprint": "SOT23-5",
-        "library_id": "working-eagle-import:AP3429/A",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "AP3429/A",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U1"
     }
   ]
 }

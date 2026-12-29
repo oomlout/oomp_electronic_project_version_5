@@ -1,3 +1,91 @@
+connector_overrides:
+  U5:
+    include: true
+    pins:
+      3.3V:
+        description: Unused on this board
+        name: 3.3V
+      5V:
+        description: Supply on 5V
+        name: 5V
+      A0:
+        description: Unused on this board
+        name: A0
+      A1:
+        description: Unused on this board
+        name: A1
+      A2:
+        description: Unused on this board
+        name: A2
+      A3:
+        description: Unused on this board
+        name: A3
+      A4:
+        description: Unused on this board
+        name: A4
+      A5:
+        description: Unused on this board
+        name: A5
+      AREF:
+        description: Unused on this board
+        name: AREF
+      D10:
+        description: Unused on this board
+        name: D10
+      D11:
+        description: Unused on this board
+        name: D11
+      D12:
+        description: Unused on this board
+        name: D12
+      D13:
+        description: Unused on this board
+        name: D13
+      D2:
+        description: Board net SPOT-TX-3V
+        name: D2
+      D3:
+        description: Board net SPOT-RX-5V
+        name: D3
+      D4:
+        description: Board net !ON-5V
+        name: D4
+      D5:
+        description: Board net PWRCTL
+        name: D5
+      D6:
+        description: Unused on this board
+        name: D6
+      D7:
+        description: Unused on this board
+        name: D7
+      D8:
+        description: To SJ1.1 via N$7
+        name: D8
+      D9:
+        description: To SJ2.1 via N$8
+        name: D9
+      GND@0:
+        description: Ground return
+        name: GND
+      GND@1:
+        description: Ground return
+        name: GND
+      GND@2:
+        description: Ground return
+        name: GND
+      RES:
+        description: Unused on this board
+        name: RESET
+      RX:
+        description: Unused on this board
+        name: RX
+      TX:
+        description: Unused on this board
+        name: TX
+      VIN:
+        description: Unused on this board
+        name: VIN
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_sparkfun_run_spot_run_sat_uplink_current
 id: oomp_project_github_sparkfun_run_spot_run_sat_uplink_current
@@ -58,92 +146,3 @@ taxonomy_4: sparkfun
 taxonomy_5: run_spot_run
 taxonomy_6: sat_uplink
 taxonomy_7: current
-connector_overrides:
-  U5:
-    include: true
-    pins:
-      RES:
-        name: RESET
-        description: Unused on this board
-      3.3V:
-        name: 3.3V
-        description: Unused on this board
-      5V:
-        name: 5V
-        description: Supply on 5V
-      GND@0:
-        name: GND
-        description: Ground return
-      GND@1:
-        name: GND
-        description: Ground return
-      VIN:
-        name: VIN
-        description: Unused on this board
-      A0:
-        name: A0
-        description: Unused on this board
-      A1:
-        name: A1
-        description: Unused on this board
-      A2:
-        name: A2
-        description: Unused on this board
-      A3:
-        name: A3
-        description: Unused on this board
-      A4:
-        name: A4
-        description: Unused on this board
-      A5:
-        name: A5
-        description: Unused on this board
-      RX:
-        name: RX
-        description: Unused on this board
-      TX:
-        name: TX
-        description: Unused on this board
-      D2:
-        name: D2
-        description: Board net SPOT-TX-3V
-      D3:
-        name: D3
-        description: Board net SPOT-RX-5V
-      D4:
-        name: D4
-        description: Board net !ON-5V
-      D5:
-        name: D5
-        description: Board net PWRCTL
-      D6:
-        name: D6
-        description: Unused on this board
-      D7:
-        name: D7
-        description: Unused on this board
-      D8:
-        name: D8
-        description: To SJ1.1 via N$7
-      D9:
-        name: D9
-        description: To SJ2.1 via N$8
-      D10:
-        name: D10
-        description: Unused on this board
-      D11:
-        name: D11
-        description: Unused on this board
-      D12:
-        name: D12
-        description: Unused on this board
-      D13:
-        name: D13
-        description: Unused on this board
-      GND@2:
-        name: GND
-        description: Ground return
-      AREF:
-        name: AREF
-        description: Unused on this board
-

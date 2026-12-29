@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **34 of 47 eligible references (72.3%)**. Those matches cover 22 distinct catalogue entries. The matcher excluded 74 other references. The PCB contains 73 footprints. The last render placed 29 component models. Check model coverage for Y1, SJ3, S1, U3, D3, U1, U2, JP1, D5, Q1, JP2, U4, SJ4, JP4. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **35 of 45 eligible references (77.8%)**. Those matches cover 23 distinct catalogue entries. The matcher excluded 76 other references. The PCB contains 73 footprints. The last render placed 29 component models. Check model coverage for Y1, SJ3, S1, U3, D3, U1, U2, JP1, D5, Q1, JP2, U4, SJ4, JP4. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -53,6 +53,7 @@ OOMP matched **34 of 47 eligible references (72.3%)**. Those matches cover 22 di
 | D4 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_10_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | JP5 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| Q1 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | R1 | 1 | [`electronic_resistor_0603_12000_ohm`](https://oom.lt/electronic_resistor_0603_12000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2, R5, R8, R16 | 4 | [`electronic_resistor_0603_200_ohm`](https://oom.lt/electronic_resistor_0603_200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3, R6, R7, R17 | 4 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -70,10 +71,7 @@ OOMP matched **34 of 47 eligible references (72.3%)**. Those matches cover 22 di
 | JP1 | USB | USB-B-MICRO-SMD_V03 | Component family was inferred, but package size was not. |
 | JP2 | LiPo | JST-2-PTH | No supported OOMP component family could be inferred. |
 | JP4 | FTDI_BASICPTH | FTDI_BASIC | No supported OOMP component family could be inferred. |
-| Q1 | 2.5A/30V | SOT23-3 | Component family was inferred, but package size was not. |
 | S1 | SWITCH-SPDT-SMD-A | SWITCH-SPST-SMD-A | No supported OOMP component family could be inferred. |
-| SJ3 | JUMPER-PTH-2-NC | PTH-JUMPER-NC_BOTTOM_NO_SILK | No supported OOMP component family could be inferred. |
-| SJ4 | JUMPER-PAD-2-NOYES_SILK | PAD-JUMPER-2-NO_YES_SILK | No supported OOMP component family could be inferred. |
 | U1 | ESP8266 | QFN32 | No supported OOMP component family could be inferred. |
 | U2 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 | U3 | AT25SF041-SOIC8 | SO08 | No supported OOMP component family could be inferred. |
@@ -94,7 +92,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b75af0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_esp8266_thing_spark_fun_esp8266_thinga_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [esp8266](../../navigation/board_pattern/mcu_breakout/esp8266/README.md) / [example_0003](../board_pattern_mcu_breakout_esp8266/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [esp8266](../../navigation/board_pattern/mcu/esp8266/README.md) / [example_0004](../board_pattern_mcu_esp8266/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun ESP8266 Thinga modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -219,7 +217,7 @@ The sensor measures environmental conditions and makes the readings available to
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B23 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b75af0&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0297](../functional_block_analog_transistor/example/example_0297/README.md) | Q1 2.5A/30V (unmatched) |
+| [B23 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=b75af0&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0297](../functional_block_analog_transistor/example/example_0297/README.md) | [Q1 2.5A/30V](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) |
 
 <a name="circuit-15"></a>
 ### Antenna · E1 · ANTENNATRACE

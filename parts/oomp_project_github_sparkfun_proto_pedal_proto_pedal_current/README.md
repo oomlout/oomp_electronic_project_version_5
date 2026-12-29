@@ -17,13 +17,14 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **9 of 17 eligible references (52.9%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 126 other references. The PCB contains 126 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **10 of 17 eligible references (58.8%)**. Those matches cover 5 distinct catalogue entries. The matcher excluded 126 other references. The PCB contains 126 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
 | D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| Q1 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | R1, R2, R3 | 3 | [`electronic_resistor_0603_1000000_ohm`](https://oom.lt/electronic_resistor_0603_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R5 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | STANDOFF1, STANDOFF2, STANDOFF3, STANDOFF4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -37,7 +38,6 @@ OOMP matched **9 of 17 eligible references (52.9%)**. Those matches cover 4 dist
 | JP2 | INPUT JACK | AUDIO-JACK-.25-INCH-HORIZ-PTH | No supported OOMP component family could be inferred. |
 | JP4 | POWER_JACK_TIP_NEGATIVE | POWER-BARRELJACK-PTH-LOCK-FIXED | No supported OOMP component family could be inferred. |
 | JP17 | OUTPUT JACK | AUDIO-JACK-.25-INCH-HORIZ-PTH | No supported OOMP component family could be inferred. |
-| Q1 | 2.5A/30V | SOT23-3 | Component family was inferred, but package size was not. |
 | R4 | BRT | AXIAL-0.3 | Component family was inferred, but package size was not. |
 | S1 | SWITCH-3PDT | STOMP-SWITCH-3PDT | No supported OOMP component family could be inferred. |
 
@@ -55,7 +55,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c56e67) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_proto_pedal_proto_pedal_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [effects](../../navigation/board_pattern/audio/effects/README.md) / [example_0001](../board_pattern_audio_effects/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [audio](../../navigation/board_pattern/audio/README.md) / [effects](../../navigation/board_pattern/audio/effects/README.md) / [example_0001](../board_pattern_audio_effects/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Proto Pedal modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -78,7 +78,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Reverse polarity · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c56e67&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [reverse_polarity](../../navigation/functional_block/power_supply/reverse_polarity/README.md) / [example_0004](../functional_block_power_supply_reverse_polarity/example/example_0004/README.md) | Q1 2.5A/30V (unmatched) · [R1 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) |
+| [B3 · Reverse polarity · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c56e67&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [reverse_polarity](../../navigation/functional_block/power_supply/reverse_polarity/README.md) / [example_0004](../functional_block_power_supply_reverse_polarity/example/example_0004/README.md) | [Q1 2.5A/30V](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) · [R1 1M](https://oom.lt/electronic_resistor_0603_1000000_ohm) |
 
 <a name="circuit-3"></a>
 ### Activity · D1 · RED

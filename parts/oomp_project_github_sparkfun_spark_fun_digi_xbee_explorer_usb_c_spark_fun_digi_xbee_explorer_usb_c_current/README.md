@@ -33,12 +33,13 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **28 of 37 eligible references (75.7%)**. Those matches cover 17 distinct catalogue entries. The matcher excluded 106 other references. The PCB contains 109 footprints. The last render placed 26 component models. Check model coverage for S2, C1, J8, L1, J1, J2, U5, J3, U7, U2, S1.
+OOMP matched **31 of 37 eligible references (83.8%)**. Those matches cover 20 distinct catalogue entries. The matcher excluded 106 other references. The PCB contains 109 footprints. The last render placed 26 component models. Check model coverage for S2, C1, J8, L1, J1, J2, U5, J3, U7, U2, S1.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
+| C1 | 1 | [`electronic_capacitor_1210_10_micro_farad`](https://oom.lt/electronic_capacitor_1210_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | C2, C4 | 2 | [`electronic_capacitor_0603_22_micro_farad`](https://oom.lt/electronic_capacitor_0603_22_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C3, C9, C11, C14 | 4 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C5 | 1 | [`electronic_capacitor_0603_47_pico_farad`](https://oom.lt/electronic_capacitor_0603_47_pico_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -56,20 +57,19 @@ OOMP matched **28 of 37 eligible references (75.7%)**. Those matches cover 17 di
 | R3 | 1 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R7, R8 | 2 | [`electronic_resistor_0603_5100_ohm`](https://oom.lt/electronic_resistor_0603_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R11 | 1 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U2 | 1 | [`electronic_ic_power_management_buck_converter_3_3_volt_tsot_23_6_diodes_incorporated_ap63203wu_7`](https://oom.lt/electronic_ic_power_management_buck_converter_3_3_volt_tsot_23_6_diodes_incorporated_ap63203wu_7) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| U7 | 1 | [`electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r`](https://oom.lt/electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C1 | 10uF | 1210 | The exact normalized component is not present in the OOMP parts directory. |
 | J2 | XBEE_UPDATEXBEE_SMD | XBEE3-SMD | No supported OOMP component family could be inferred. |
 | J3 | USB Female Type C Connector | USB-C-16P-4LAYER-ISOLATED | Component family was inferred, but package size was not. |
 | L1 | 3.9UH | INDUCTOR_3.9UH | Component family was inferred, but package size was not. |
 | S1 | MOMENTARY-SWITCH-SPST-2-SMD-5.2MM-TALL | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
 | S2 | MOMENTARY-SWITCH-SPST-2-SMD-5.2MM-TALL | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
-| U2 | AP63203 | SOT23-6 | No supported OOMP component family could be inferred. |
 | U5 | ESD Diode | SOT-23-6 | No supported OOMP component family could be inferred. |
-| U7 | FT231XS | SSOP20_L | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -85,7 +85,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=565d7b) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_digi_xbee_explorer_usb_c_spark_fun_digi_xbee_explorer_usb_c_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [carrier](../../navigation/board_pattern/carrier/README.md) / [xbee](../../navigation/board_pattern/carrier/xbee/README.md) / [example_0001](../board_pattern_carrier_xbee/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [carrier](../../navigation/board_pattern/adapter/carrier/README.md) / [example_0007](../board_pattern_adapter_carrier/example/example_0007/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Digi XBee Explorer USB C modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -161,7 +161,7 @@ A USB-to-UART bridge connects a computer to a serial data interface.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Usb uart · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=565d7b&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ft231](../../navigation/functional_block/communication/usb_uart/ft231/README.md) / [example_0005](../functional_block_communication_usb_uart_ft231/example/example_0005/README.md)<br>↳ Local bypass · C11 0.1uF · 3.3V to GND (inferred, 1.64 mm)<br>↳ Local bypass · C12 4.7uF · 3.3V to GND (inferred, 3.07 mm)<br>↳ Local bypass · C14 0.1uF · 3.3V to GND (inferred, 1.51 mm) | U7 FT231XS (unmatched) |
+| [B10 · Usb uart · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=565d7b&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [communication](../../navigation/functional_block/communication/README.md) / [usb_uart](../../navigation/functional_block/communication/usb_uart/README.md) / [ft231](../../navigation/functional_block/communication/usb_uart/ft231/README.md) / [example_0005](../functional_block_communication_usb_uart_ft231/example/example_0005/README.md)<br>↳ Local bypass · C11 0.1uF · 3.3V to GND (inferred, 1.64 mm)<br>↳ Local bypass · C12 4.7uF · 3.3V to GND (inferred, 3.07 mm)<br>↳ Local bypass · C14 0.1uF · 3.3V to GND (inferred, 1.51 mm) | [U7 FT231XS](https://oom.lt/electronic_ic_interface_usb_uart_full_handshake_ssop_20_ftdi_ft231xs_r) |
 | [B19 · Local bypass for U7 (inferred) · C11](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=565d7b&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1051](../functional_block_power_supply_bypass/example/example_1051/README.md) | [C11 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 | [B28 · Local bypass for U7 (inferred) · C12](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=565d7b&block=B28)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1173](../functional_block_power_supply_bypass/example/example_1173/README.md) | [C12 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) |
 | [B20 · Local bypass for U7 (inferred) · C14](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=565d7b&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1051](../functional_block_power_supply_bypass/example/example_1051/README.md) | [C14 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
@@ -241,8 +241,8 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B31 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=565d7b&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [ap63203](../../navigation/functional_block/power_supply/switching_converter/ap63203/README.md) / [example_0002](../functional_block_power_supply_switching_converter_ap63203/example/example_0002/README.md)<br>↳ Input bypass · C1 10uF · VIN to GND (inferred, 3.12 mm) | U2 AP63203 (unmatched) |
-| [B24 · Local bypass for U2 (inferred) · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=565d7b&block=B24)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1193](../functional_block_power_supply_bypass/example/example_1193/README.md) | C1 10uF (unmatched) |
+| [B31 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=565d7b&block=B31)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [ap63203](../../navigation/functional_block/power_supply/switching_converter/ap63203/README.md) / [example_0002](../functional_block_power_supply_switching_converter_ap63203/example/example_0002/README.md)<br>↳ Input bypass · C1 10uF · VIN to GND (inferred, 3.12 mm) | [U2 AP63203](https://oom.lt/electronic_ic_power_management_buck_converter_3_3_volt_tsot_23_6_diodes_incorporated_ap63203wu_7) |
+| [B24 · Local bypass for U2 (inferred) · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=565d7b&block=B24)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1193](../functional_block_power_supply_bypass/example/example_1193/README.md) | [C1 10uF](https://oom.lt/electronic_capacitor_1210_10_micro_farad) |
 
 <a name="circuit-18"></a>
 ### Transient suppression · U5 · ESD Diode

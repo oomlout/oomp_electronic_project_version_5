@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **24 of 36 eligible references (66.7%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 127 other references. The PCB contains 139 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **25 of 36 eligible references (69.4%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 127 other references. The PCB contains 139 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -25,6 +25,7 @@ OOMP matched **24 of 36 eligible references (66.7%)**. Those matches cover 15 di
 | --- | ---: | --- | --- | --- |
 | C1 | 1 | [`electronic_capacitor_0603_22_nano_farad`](https://oom.lt/electronic_capacitor_0603_22_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C3, C4 | 2 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| D1 | 1 | [`electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f`](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | D2 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | J3 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | J6 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_10_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_10_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -44,7 +45,6 @@ OOMP matched **24 of 36 eligible references (66.7%)**. Those matches cover 15 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | C2 | 47uF | PANASONIC_D | Component family was inferred, but package size was not. |
-| D1 | 3A/40V/500mV | SMA-DIODE | Component family was inferred, but package size was not. |
 | F1 | 16V/1.1A(2.2A TRIP) | 1210 | No supported OOMP component family could be inferred. |
 | J1 | POWER_JACKTOE | POWER_JACK_SMD_OVERPASTE_TOE | No supported OOMP component family could be inferred. |
 | J2 | LATCH | LATCHTERMINAL-5MM-2 | Component family was inferred, but package size was not. |
@@ -53,7 +53,7 @@ OOMP matched **24 of 36 eligible references (66.7%)**. Those matches cover 15 di
 | J7 | LATCH | LATCHTERMINAL-5MM-4 | Component family was inferred, but package size was not. |
 | S1 | SWITCH-SPDT-PTH-11.6X4.0MM-LOCK | SWITCH_SPDT_PTH_11.6X4.0MM_LOCK | No supported OOMP component family could be inferred. |
 | U1 | TC78H670FTG | P-VQFN16-0303-0.50-001 | No supported OOMP component family could be inferred. |
-| U2 | LM1117 | SOT223 | No supported OOMP component family could be inferred. |
+| U2 | LM1117 | SOT223 | LM1117 needs evidence for adjustable output and feedback |
 | VR1 | 10k | TRIMPOT-SMD-3MM-CLOSED | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -70,7 +70,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89dc16) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_pro_driver_tc78_h670_ftg_spark_fun_pro_driver_tc78_h670_ftg_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [motor_driver](../../navigation/board_pattern/motor_driver/README.md) / [stepper](../../navigation/board_pattern/motor_driver/stepper/README.md) / [example_0001](../board_pattern_motor_driver_stepper/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [stepper](../../navigation/board_pattern/drive/stepper/README.md) / [example_0006](../board_pattern_drive_stepper/example/example_0006/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Pro Driver TC78 H670 FTG modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -94,7 +94,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89dc16&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0089](../functional_block_power_supply_linear_regulator/example/example_0089/README.md) | U2 LM1117 (unmatched) · [R4 240](https://oom.lt/electronic_resistor_0603_240_ohm) · [R5 390](https://oom.lt/electronic_resistor_0603_390_ohm) |
+| [B2 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89dc16&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [example_0089](../functional_block_power_supply_linear_regulator/example/example_0089/README.md) | [U2 LM1117](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_adjustable_sot_223_3_texas_instruments_lm1117impx_adj_nopb) (candidate) · [R4 240](https://oom.lt/electronic_resistor_0603_240_ohm) · [R5 390](https://oom.lt/electronic_resistor_0603_390_ohm) |
 
 <a name="circuit-3"></a>
 ### Indicator · D2 · RED
@@ -126,7 +126,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B8 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89dc16&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0490](../functional_block_analog_diode/example/example_0490/README.md) | D1 3A/40V/500mV (unmatched) |
+| [B8 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=89dc16&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0490](../functional_block_analog_diode/example/example_0490/README.md) | [D1 3A/40V/500mV](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) |
 
 <a name="circuit-7"></a>
 ### Rail bias · 6 × 22k · 47k + 1 more

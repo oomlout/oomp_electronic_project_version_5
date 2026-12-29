@@ -86,7 +86,7 @@ The last fabrication report lists **113 DRC violations** (33 errors and 80 warni
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=f7d9d3) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_soldered_electronics_gnss_gps_l86_m33_breakout_hardware_design_sensor_gnss_l86m33_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [uart](../../navigation/board_pattern/gnss/uart/README.md) / [example_0004](../board_pattern_gnss_uart/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0041](../board_pattern_gnss/example/example_0041/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="L86-M33 GNSS modules">](oomp_normalized/presentation/module_square.svg)
 

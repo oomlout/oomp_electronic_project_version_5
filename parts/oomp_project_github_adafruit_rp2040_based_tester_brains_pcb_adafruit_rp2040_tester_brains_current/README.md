@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **28 of 44 eligible references (63.6%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 47 other references. The PCB contains 48 footprints. The last render placed 23 component models. Check model coverage for SW2, VR1, CB1, X1, IC1, JP1, X3, Q2, Q1, SW1, TFT1, X2. The match total includes 5 mounting holes. The component BOM excludes them.
+OOMP matched **27 of 44 eligible references (61.4%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 47 other references. The PCB contains 48 footprints. The last render placed 23 component models. Check model coverage for SW2, VR1, CB1, X1, IC1, JP1, X3, Q2, Q1, SW1, TFT1, X2. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -49,7 +49,6 @@ OOMP matched **28 of 44 eligible references (63.6%)**. Those matches cover 8 dis
 | Q3, Q4, Q5 | 3 | [`electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138`](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2, R3, R4, R5 | 5 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R6, R7, R8, R9 | 4 | [`electronic_resistor_0603_27_ohm`](https://oom.lt/electronic_resistor_0603_27_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
-| SP1 | 1 | [`mechanical_mounting_hole_1_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | U$7, U$8, U$9, U$10 | 4 | [`mechanical_mounting_hole_3_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_3_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -61,6 +60,7 @@ OOMP matched **28 of 44 eligible references (63.6%)**. Those matches cover 8 dis
 | JP1 | 16x2 LCD | 2X20_SMT_MALE | No supported OOMP component family could be inferred. |
 | Q1 | DMG34x5 | SOT23-WIDE | Component family was inferred, but package size was not. |
 | Q2 | DMG34x5 | SOT23-WIDE | Component family was inferred, but package size was not. |
+| SP1 | SPEAKER/PS12 | PS12 | No supported OOMP component family could be inferred. |
 | SW1 | 12mm SMT | B3F-40XX-SMT | No supported OOMP component family could be inferred. |
 | SW2 | DPDT SLIDE | EG1390 | No supported OOMP component family could be inferred. |
 | TFT1 | DISP_LCD_ST7789_1.9IN_SS | TFT_1.9IN_170X320_30P_SS | No supported OOMP component family could be inferred. |
@@ -91,7 +91,7 @@ The last fabrication report lists **235 DRC violations** (62 errors and 173 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b4cf7) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_rp2040_based_tester_brains_pcb_adafruit_rp2040_tester_brains_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programmer](../../navigation/board_pattern/programmer/README.md) / [test_fixture](../../navigation/board_pattern/programmer/test_fixture/README.md) / [example_0001](../board_pattern_programmer_test_fixture/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [programming](../../navigation/board_pattern/programming/README.md) / [test_fixture](../../navigation/board_pattern/programming/test_fixture/README.md) / [example_0001](../board_pattern_programming_test_fixture/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit RP2040 Tester Brains modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -167,7 +167,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B10 · Buzzer · SP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b4cf7&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [buzzer](../../navigation/functional_block/audio/buzzer/README.md) / [example_0001](../functional_block_audio_buzzer/example/example_0001/README.md) | [SP1 SPEAKER/PS12](https://oom.lt/mechanical_mounting_hole_1_mm_round_plated) |
+| [B10 · Buzzer · SP1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2b4cf7&block=B10)<br>[functional_block](../../navigation/functional_block/README.md) / [audio](../../navigation/functional_block/audio/README.md) / [buzzer](../../navigation/functional_block/audio/buzzer/README.md) / [example_0001](../functional_block_audio_buzzer/example/example_0001/README.md) | SP1 SPEAKER/PS12 (unmatched) |
 
 <a name="circuit-10"></a>
 ### Pullup · R5 · 10K

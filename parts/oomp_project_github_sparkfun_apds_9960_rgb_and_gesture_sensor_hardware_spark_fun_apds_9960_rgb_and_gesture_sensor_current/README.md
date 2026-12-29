@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **9 of 12 eligible references (75.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 15 other references. The PCB contains 19 footprints. The last render placed 6 component models. Check model coverage for C1, SJ1, SJ2, U1. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **9 of 10 eligible references (90.0%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 17 other references. The PCB contains 19 footprints. The last render placed 6 component models. Check model coverage for C1, SJ1, SJ2, U1. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -51,8 +51,6 @@ OOMP matched **9 of 12 eligible references (75.0%)**. Those matches cover 6 dist
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | C1 | 100uF | EIA7343 | Component family was inferred, but package size was not. |
-| SJ1 | SOLDERJUMPER_2WAYPASTE1&2&3 | SJ_3_PASTE1&2&3 | No supported OOMP component family could be inferred. |
-| SJ2 | SOLDERJUMPERNC | SJ_2S | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -68,7 +66,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=748e43) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_hardware_spark_fun_apds_9960_rgb_and_gesture_sensor_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0144](../board_pattern_sensor_breakout_i2c/example/example_0144/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [optical](../../navigation/board_pattern/sensor/optical/README.md) / [gesture](../../navigation/board_pattern/sensor/optical/gesture/README.md) / [example_0003](../board_pattern_sensor_optical_gesture/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun APDS 9960 RGB and Gesture Sensor modules">](oomp_normalized/presentation/module_square.svg)
 

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "5313c9ddc66e5012959db4a49f2ca9834a156bcb550b6427af7f00f82cc9cc60",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "bdd9a1a5318d2291a946f2463a140fa1d3573c45afb478989e76cc9b4d02ef8d",
   "pcb_sha256": "e8c23a313745a1fb74793865dc019eaac34230b95e25f472083a2da407629fd5",
   "references": {
     "#GND1": {
@@ -660,8 +660,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-          "score": 0.4461,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.4512,
           "reasons": [
             "same component family"
           ]
@@ -949,6 +949,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_inductor_0402_4_7_nano_henry",
+          "score": 0.1326,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
           "score": 0.1318,
           "reasons": [
@@ -965,13 +972,6 @@
         {
           "oomp_id": "electronic_inductor_1206_10_micro_henry",
           "score": 0.0988,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_inductor_1206_2_2_micro_henry",
-          "score": 0.0977,
           "reasons": [
             "same component family"
           ]
@@ -1149,21 +1149,22 @@
       "candidates": []
     },
     "U1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "AP3012",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "U$1": {
       "status": "not_applicable",

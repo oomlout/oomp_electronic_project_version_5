@@ -53,7 +53,7 @@ OOMP matched **12 of 14 eligible references (85.7%)**. Those matches cover 9 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| M1 | G1040003D_LRA_CASTELLATED | COIN_VIBRATION_MOTOR_CASTEL | Component family was inferred, but package size was not. |
+| M1 | G1040003D_LRA_CASTELLATED | COIN_VIBRATION_MOTOR_CASTEL | No supported OOMP component family could be inferred. |
 | U1 | HAPTIC_DRIVER_DA7280 | QFN_DA7280 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -70,7 +70,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1462ab) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_haptic_driver_da7280_qwiic_haptic_driver_da7280_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [haptic](../../navigation/board_pattern/drive/haptic/README.md) / [example_0001](../board_pattern_drive_haptic/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [haptic](../../navigation/board_pattern/drive/haptic/README.md) / [example_0001](../board_pattern_drive_haptic/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic Haptic Driver DA7280 modules">](oomp_normalized/presentation/module_square.svg)
 

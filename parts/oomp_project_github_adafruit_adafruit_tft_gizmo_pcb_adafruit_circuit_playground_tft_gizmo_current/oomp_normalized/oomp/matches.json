@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "326e7dee5146123ade2dd27c7460e152e7ebc6f7e80cd7effc99e29755df8702",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "7fccb69343eb74bfe45162b36e29ab921365dc9aef28b951deaedaf65d18a24c",
   "pcb_sha256": "b8baa55e694213ebc93241b03f4f864603c13f9a38632cc99818d8faacee06a7",
   "references": {
     "#GND1": {
@@ -626,8 +626,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.3471,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.3583,
           "reasons": [
             "same component family"
           ]
@@ -679,8 +679,8 @@
           ]
         },
         {
-          "oomp_id": "electronic_diode_schottky_sod_123_ss14",
-          "score": 0.3471,
+          "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+          "score": 0.3583,
           "reasons": [
             "same component family"
           ]
@@ -1630,21 +1630,22 @@
       "candidates": []
     },
     "U5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_amplifier_class_d_mono_msop_8_diodes_incorporated_pam8302aascr",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "PAM8302AASCR",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U$1": {
       "status": "unmatched",

@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **21 of 36 eligible references (58.3%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 65 other references. The PCB contains 51 footprints. The last render placed 17 component models. Check model coverage for U1, J6, J2, J3, L1, J8, S1, U4, C10, J1, U3, U2, C3, J7, J9. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **24 of 36 eligible references (66.7%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 65 other references. The PCB contains 51 footprints. The last render placed 17 component models. Check model coverage for U1, J6, J2, J3, L1, J8, S1, U4, C10, J1, U3, U2, C3, J7, J9. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -41,6 +41,7 @@ OOMP matched **21 of 36 eligible references (58.3%)**. Those matches cover 9 dis
 | --- | ---: | --- | --- | --- |
 | C1, C4, C7 | 3 | [`electronic_capacitor_0603_1_micro_farad`](https://oom.lt/electronic_capacitor_0603_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | C2, C5, C6, C8, C11 | 5 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| C3, C10 | 2 | [`electronic_capacitor_1210_10_micro_farad`](https://oom.lt/electronic_capacitor_1210_10_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | C9 | 1 | [`electronic_capacitor_0805_22_micro_farad`](https://oom.lt/electronic_capacitor_0805_22_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | H1, H2, H3, H4 | 4 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
@@ -48,13 +49,12 @@ OOMP matched **21 of 36 eligible references (58.3%)**. Those matches cover 9 dis
 | R1, R3 | 2 | [`electronic_resistor_0603_1_ohm`](https://oom.lt/electronic_resistor_0603_1_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2 | 1 | [`electronic_resistor_0603_470_ohm`](https://oom.lt/electronic_resistor_0603_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R4, R5 | 2 | [`electronic_resistor_0603_4700_ohm`](https://oom.lt/electronic_resistor_0603_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U2 | 1 | [`electronic_ic_power_management_buck_converter_3_3_volt_wson_8_texas_instruments_tps62172dsgr`](https://oom.lt/electronic_ic_power_management_buck_converter_3_3_volt_wson_8_texas_instruments_tps62172dsgr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C3 | 10uF | 1210 | The exact normalized component is not present in the OOMP parts directory. |
-| C10 | 10uF | 1210 | The exact normalized component is not present in the OOMP parts directory. |
 | J1 | POWER_JACKPTH_LOCK | POWER_JACK_PTH_LOCK | No supported OOMP component family could be inferred. |
 | J2 | CORTEX_DEBUGPTH | 2X5-PTH-1.27MM | No supported OOMP component family could be inferred. |
 | J3 | CONN_04SMD_STRAIGHT_COMBO | 1X04_SMD_VERTICAL_COMBO | PCB pad count or mounting type conflicts with the inferred part. |
@@ -65,7 +65,6 @@ OOMP matched **21 of 36 eligible references (58.3%)**. Those matches cover 9 dis
 | L1 | 2.2µH | INDUCTOR_2.2UH | Component family was inferred, but package size was not. |
 | S1 | SWITCH-SPDT-PTH-11.6X4.0MM | SWITCH_SPDT_PTH_11.6X4.0MM | No supported OOMP component family could be inferred. |
 | U1 | CY8C4245LQI-483 | QFN-40 | No supported OOMP component family could be inferred. |
-| U2 | TPS62172 | WSON-8-PAD | No supported OOMP component family could be inferred. |
 | U3 | micro:bit | MICRO_BIT_RA_PTH | Component family was inferred, but package size was not. |
 | U4 | DRV8835 | WSON-12 | No supported OOMP component family could be inferred. |
 
@@ -83,7 +82,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=45b3d3) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_micro_bit_moto_bit_spark_fun_micro_bit_moto_bit_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [motor](../../navigation/board_pattern/driver/motor/README.md) / [example_0002](../board_pattern_driver_motor/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [motor](../../navigation/board_pattern/drive/motor/README.md) / [example_0009](../board_pattern_drive_motor/example/example_0009/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Micro Bit Moto Bit modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -101,7 +100,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=45b3d3&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [example_0002](../functional_block_power_supply_switching_converter_buck/example/example_0002/README.md)<br>↳ Input bypass · C3 10uF · VCC to GND | U2 TPS62172 (unmatched) · L1 2.2µH (unmatched) · C3 10uF (unmatched) · [C9 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
+| [B1 · Switching converter · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=45b3d3&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [buck](../../navigation/functional_block/power_supply/switching_converter/buck/README.md) / [example_0002](../functional_block_power_supply_switching_converter_buck/example/example_0002/README.md)<br>↳ Input bypass · C3 10uF · VCC to GND | [U2 TPS62172](https://oom.lt/electronic_ic_power_management_buck_converter_3_3_volt_wson_8_texas_instruments_tps62172dsgr) · L1 2.2µH (unmatched) · [C3 10uF](https://oom.lt/electronic_capacitor_1210_10_micro_farad) · [C9 22uF](https://oom.lt/electronic_capacitor_0805_22_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Activity · D1 · RED
@@ -122,7 +121,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Motor · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=45b3d3&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [drv8835](../../navigation/functional_block/drive/motor/drv8835/README.md) / [example_0001](../functional_block_drive_motor_drv8835/example/example_0001/README.md) | U4 DRV8835 (unmatched) · [C11 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · C10 10uF (unmatched) |
+| [B4 · Motor · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=45b3d3&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [drive](../../navigation/functional_block/drive/README.md) / [motor](../../navigation/functional_block/drive/motor/README.md) / [drv8835](../../navigation/functional_block/drive/motor/drv8835/README.md) / [example_0001](../functional_block_drive_motor_drv8835/example/example_0001/README.md) | U4 DRV8835 (unmatched) · [C11 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C10 10uF](https://oom.lt/electronic_capacitor_1210_10_micro_farad) |
 
 <a name="circuit-5"></a>
 ### Capacitor · 3 × 0.1uF · 3 × 1.0uF

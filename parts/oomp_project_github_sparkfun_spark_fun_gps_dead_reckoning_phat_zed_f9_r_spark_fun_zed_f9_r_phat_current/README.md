@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **36 of 54 eligible references (66.7%)**. Those matches cover 19 distinct catalogue entries. The matcher excluded 111 other references. The PCB contains 124 footprints. The last render placed 35 component models. Check model coverage for FB1, D5, U4, BT1, J6, R21, U1, D6, U3, R5, D7, J2, R6, D8, R22, U2, R7, R3, J1.
+OOMP matched **38 of 54 eligible references (70.4%)**. Those matches cover 20 distinct catalogue entries. The matcher excluded 111 other references. The PCB contains 124 footprints. The last render placed 35 component models. Check model coverage for FB1, D5, U4, BT1, J6, R21, U1, D6, U3, R5, D7, J2, R6, D8, R22, U2, R7, R3, J1.
 
 ### Matched parts
 
@@ -57,6 +57,7 @@ OOMP matched **36 of 54 eligible references (66.7%)**. Those matches cover 19 di
 | R14, R15 | 2 | [`electronic_resistor_0402_5100_ohm`](https://oom.lt/electronic_resistor_0402_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R16, R19, R20 | 3 | [`electronic_resistor_0603_3300_ohm`](https://oom.lt/electronic_resistor_0603_3300_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R17, R18 | 2 | [`electronic_resistor_0603_27_ohm`](https://oom.lt/electronic_resistor_0603_27_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R21, R22 | 2 | [`electronic_resistor_0603_910_ohm`](https://oom.lt/electronic_resistor_0603_910_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R23, R24 | 2 | [`electronic_resistor_0603_470_ohm`](https://oom.lt/electronic_resistor_0603_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
@@ -64,7 +65,7 @@ OOMP matched **36 of 54 eligible references (66.7%)**. Those matches cover 19 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | BT1 | RELOWABLE_BATTERY_MS421R | MS421R_IV03E | No supported OOMP component family could be inferred. |
-| D5 | 0.5A/40V/420mV | SOD-323 | Component family was inferred, but package size was not. |
+| D5 | 0.5A/40V/420mV | SOD-323 | different land dimensions |
 | D6 | PRTR5V0U2F | SOT886 | Component family was inferred, but package size was not. |
 | D7 | 15V | SOT23-3 | Component family was inferred, but package size was not. |
 | D8 | 15V | SOT23-3 | Component family was inferred, but package size was not. |
@@ -75,8 +76,6 @@ OOMP matched **36 of 54 eligible references (66.7%)**. Those matches cover 19 di
 | R5 | 33 | 1206_RA | PCB pad count or mounting type conflicts with the inferred part. |
 | R6 | 33 | 1206_RA | PCB pad count or mounting type conflicts with the inferred part. |
 | R7 | 33 | 1206_RA | PCB pad count or mounting type conflicts with the inferred part. |
-| R21 | 910 | 0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R22 | 910 | 0603 | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | U-BLOX_ZED-F9R | UBLOX_ZED_F9R | No supported OOMP component family could be inferred. |
 | U2 | DUAL-OPTO_HCPL-073LSOIC-8 | SO08 | No supported OOMP component family could be inferred. |
 | U3 | UHS_INVERTER_SCHMITT_TRIGGER_MPAK2 | SIP6_MICROPAK2 | No supported OOMP component family could be inferred. |
@@ -96,7 +95,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6fe3e) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_gps_dead_reckoning_phat_zed_f9_r_spark_fun_zed_f9_r_phat_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [dead_reckoning](../../navigation/board_pattern/gnss/dead_reckoning/README.md) / [example_0004](../board_pattern_gnss_dead_reckoning/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [dead_reckoning](../../navigation/board_pattern/gnss/dead_reckoning/README.md) / [example_0004](../board_pattern_gnss_dead_reckoning/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun ZED F9 R Phat modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -176,7 +175,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · Diode · D5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6fe3e&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0549](../functional_block_analog_diode/example/example_0549/README.md) | D5 0.5A/40V/420mV (unmatched) |
+| [B16 · Diode · D5](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6fe3e&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0549](../functional_block_analog_diode/example/example_0549/README.md) | [D5 0.5A/40V/420mV](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) |
 | [B17 · Diode · D7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6fe3e&block=B17)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0550](../functional_block_analog_diode/example/example_0550/README.md) | D7 15V (unmatched) |
 | [B18 · Diode · D8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6fe3e&block=B18)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0551](../functional_block_analog_diode/example/example_0551/README.md) | D8 15V (unmatched) |
 
@@ -186,8 +185,8 @@ The indicator makes the state of a supply or signal visible.
 | Circuit and taxonomy | Components |
 |---|---|
 | [B19 · Rail bias · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6fe3e&block=B19)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1794](../functional_block_analog_rail_bias/example/example_1794/README.md) | [R1 100K](https://oom.lt/electronic_resistor_0402_100000_ohm) |
-| [B20 · Rail bias · R21](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6fe3e&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1853](../functional_block_analog_rail_bias/example/example_1853/README.md) | R21 910 (unmatched) |
-| [B21 · Rail bias · R22](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6fe3e&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1854](../functional_block_analog_rail_bias/example/example_1854/README.md) | R22 910 (unmatched) |
+| [B20 · Rail bias · R21](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6fe3e&block=B20)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1853](../functional_block_analog_rail_bias/example/example_1853/README.md) | [R21 910](https://oom.lt/electronic_resistor_0603_910_ohm) |
+| [B21 · Rail bias · R22](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=c6fe3e&block=B21)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [rail_bias](../../navigation/functional_block/analog/rail_bias/README.md) / [example_1854](../functional_block_analog_rail_bias/example/example_1854/README.md) | [R22 910](https://oom.lt/electronic_resistor_0603_910_ohm) |
 
 <a name="circuit-10"></a>
 ### Resistor · 3 × 3.3k · 2 × 27 + 2 more

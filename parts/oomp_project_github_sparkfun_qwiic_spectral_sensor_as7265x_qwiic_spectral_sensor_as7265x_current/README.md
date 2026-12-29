@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **30 of 40 eligible references (75.0%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 85 other references. The PCB contains 95 footprints. The last render placed 24 component models. Check model coverage for U2, J1, U1, J4, D5, U4, D2, U3, J5, BULB1, BULB2, BULB3. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **30 of 39 eligible references (76.9%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 86 other references. The PCB contains 95 footprints. The last render placed 24 component models. Check model coverage for U2, J1, U1, J4, D5, U4, D2, U3, J5, BULB1, BULB2, BULB3. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -63,7 +63,6 @@ OOMP matched **30 of 40 eligible references (75.0%)**. Those matches cover 14 di
 | BULB3 | — | LED_5MM_NOSILK | Component family was inferred, but package size was not. |
 | D2 | 5700k | SUPER_BRIGHT_SMD_LED_3014 | Component family was inferred, but package size was not. |
 | D5 | UV | PLCC-2 | Component family was inferred, but package size was not. |
-| J5 | Flash Programming | 2X3_TEST_POINTS | No supported OOMP component family could be inferred. |
 | U1 | AS72651 | LGA20 | No supported OOMP component family could be inferred. |
 | U2 | 4MB Flash | SO08 | No supported OOMP component family could be inferred. |
 | U3 | AS72652 | LGA20 | No supported OOMP component family could be inferred. |
@@ -83,7 +82,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2e133d) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_spectral_sensor_as7265x_qwiic_spectral_sensor_as7265x_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [optical](../../navigation/board_pattern/sensor/optical/README.md) / [example_0001](../board_pattern_sensor_optical/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [optical](../../navigation/board_pattern/sensor/optical/README.md) / [spectral](../../navigation/board_pattern/sensor/optical/spectral/README.md) / [example_0001](../board_pattern_sensor_optical_spectral/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic Spectral Sensor AS7265x modules">](oomp_normalized/presentation/module_square.svg)
 

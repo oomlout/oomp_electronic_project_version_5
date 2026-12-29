@@ -79,7 +79,7 @@ The last fabrication report lists **46 DRC violations** (6 errors and 40 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=ef6f1a) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_si5351_a_clock_generator_breakout_pcb_adafruit_si5351_a_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock_generator](../../navigation/board_pattern/clock_generator/README.md) / [i2c](../../navigation/board_pattern/clock_generator/i2c/README.md) / [example_0002](../board_pattern_clock_generator_i2c/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [clock](../../navigation/board_pattern/clock/README.md) / [generator](../../navigation/board_pattern/clock/generator/README.md) / [example_0002](../board_pattern_clock_generator/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Si5351 A modules">](oomp_normalized/presentation/module_square.svg)
 

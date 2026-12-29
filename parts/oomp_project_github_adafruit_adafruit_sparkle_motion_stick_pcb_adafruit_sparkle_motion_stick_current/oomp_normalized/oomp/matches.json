@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "00c2355cc98c467146f69d1feea215d7c95a7bdbac0309ead330a2e57ed92604",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "a260a8d548b8555515507091ce86ca1ee67b805f9a1ca02fde98111aec3f0b5a",
   "pcb_sha256": "d4492ac6f9b69ca05a7f78ef07af439ac3ba7acbdba362a8879ef3bb61ede22f",
   "references": {
     "#GND1": {
@@ -888,21 +888,22 @@
       "candidates": []
     },
     "IC5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_logic_dual_buffer_tssop_6_nexperia_74lvc2g34gw_125",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_logic_dual_buffer_tssop_6_nexperia_74lvc2g34gw_125",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "74LVC2G34GW",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     },
     "JP1": {
       "status": "matched",
@@ -1413,6 +1414,13 @@
           ]
         },
         {
+          "oomp_id": "electronic_transistor_sot_363_dual_mosfet_n_channel_enhancement_mode_60_volt_onsemi_2n7002dw",
+          "score": 0.1858,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
           "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
           "score": 0.18,
           "reasons": [
@@ -1421,13 +1429,6 @@
         },
         {
           "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138",
-          "score": 0.1495,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002",
           "score": 0.1495,
           "reasons": [
             "same component family"

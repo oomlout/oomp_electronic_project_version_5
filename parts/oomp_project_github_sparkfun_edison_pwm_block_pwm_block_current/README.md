@@ -17,28 +17,28 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **29 of 34 eligible references (85.3%)**. Those matches cover 6 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 57 footprints. Assembly placement coverage is unavailable.
+OOMP matched **33 of 34 eligible references (97.1%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 37 other references. The PCB contains 57 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
 | C1, C2, C3 | 3 | [`electronic_capacitor_0603_100_nano_farad`](https://oom.lt/electronic_capacitor_0603_100_nano_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| D1 | 1 | [`electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f`](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | JP1, JP2, JP3, JP4, JP5, JP6, JP7, JP8 | 8 | [`electronic_connector_header_2_54_mm_pitch_through_hole_3_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_3_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | JP9 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1, R2 | 2 | [`electronic_resistor_0603_10000_ohm`](https://oom.lt/electronic_resistor_0603_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R3 | 1 | [`electronic_resistor_0603_200000_ohm`](https://oom.lt/electronic_resistor_0603_200000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19 | 14 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U1 | 1 | [`electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118`](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| U2 | 1 | [`electronic_ic_interface_bidirectional_i2c_level_translator_vssop_8_texas_instruments_pca9306dcur`](https://oom.lt/electronic_ic_interface_bidirectional_i2c_level_translator_vssop_8_texas_instruments_pca9306dcur) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| U4 | 1 | [`electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51`](https://oom.lt/electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| D1 | B340A | SMA-DIODE | Component family was inferred, but package size was not. |
-| U1 | PCA9685 | TSSOP-28_4MM | No supported OOMP component family could be inferred. |
-| U2 | PCA9306 | PCA9306DC-1_1 | No supported OOMP component family could be inferred. |
 | U3 | EDISON_CONNECTOR_FULLMOUNTING_HOLES | EDISON_DAUGHTER | No supported OOMP component family could be inferred. |
-| U4 | EDISON_CONNECTOR_FULLHEADER | DF40C-70DP-0.4(51) | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -54,7 +54,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fade8) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_edison_pwm_block_pwm_block_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [i2c](../../navigation/board_pattern/driver/i2c/README.md) / [example_0001](../board_pattern_driver_i2c/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [pwm](../../navigation/board_pattern/drive/pwm/README.md) / [example_0001](../board_pattern_drive_pwm/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="PWM Block modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -70,14 +70,14 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Pca9306 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fade8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [pca9306](../../navigation/functional_block/level_translation/integrated/pca9306/README.md) / [example_0002](../functional_block_level_translation_integrated_pca9306/example/example_0002/README.md) | U2 PCA9306 (unmatched) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R3 200k](https://oom.lt/electronic_resistor_0603_200000_ohm) · R4 DNP (unmatched) · R5 DNP (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Pca9306 · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fade8&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [pca9306](../../navigation/functional_block/level_translation/integrated/pca9306/README.md) / [example_0002](../functional_block_level_translation_integrated_pca9306/example/example_0002/README.md) | [U2 PCA9306](https://oom.lt/electronic_ic_interface_bidirectional_i2c_level_translator_vssop_8_texas_instruments_pca9306dcur) · [R1 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R2 10K](https://oom.lt/electronic_resistor_0603_10000_ohm) · [R3 200k](https://oom.lt/electronic_resistor_0603_200000_ohm) · R4 DNP (unmatched) · R5 DNP (unmatched) · [C3 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-2"></a>
 ### Pwm · U1 · PCA9685
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Pwm · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fade8&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [pwm](../../navigation/functional_block/controller/pwm/README.md) / [pca9685](../../navigation/functional_block/controller/pwm/pca9685/README.md) / [example_0006](../functional_block_controller_pwm_pca9685/example/example_0006/README.md) | U1 PCA9685 (unmatched) · SJ1 JUMPER-PAD-2-NOYES_SILK (unmatched) · SJ2 JUMPER-PAD-2-NOYES_SILK (unmatched) · SJ3 JUMPER-PAD-2-NOYES_SILK (unmatched) · SJ4 JUMPER-PAD-2-NOYES_SILK (unmatched) · SJ5 JUMPER-PAD-2-NOYES_SILK (unmatched) · SJ6 JUMPER-PAD-2-NOYES_SILK (unmatched) · [R6 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R7 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R8 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R9 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R10 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R11 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R12 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R13 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R14 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R15 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R16 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R17 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R18 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R19 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
+| [B2 · Pwm · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fade8&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [controller](../../navigation/functional_block/controller/README.md) / [pwm](../../navigation/functional_block/controller/pwm/README.md) / [pca9685](../../navigation/functional_block/controller/pwm/pca9685/README.md) / [example_0006](../functional_block_controller_pwm_pca9685/example/example_0006/README.md) | [U1 PCA9685](https://oom.lt/electronic_ic_driver_led_pwm_16_channel_tssop_28_nxp_pca9685pw_118) · SJ1 JUMPER-PAD-2-NOYES_SILK (unmatched) · SJ2 JUMPER-PAD-2-NOYES_SILK (unmatched) · SJ3 JUMPER-PAD-2-NOYES_SILK (unmatched) · SJ4 JUMPER-PAD-2-NOYES_SILK (unmatched) · SJ5 JUMPER-PAD-2-NOYES_SILK (unmatched) · SJ6 JUMPER-PAD-2-NOYES_SILK (unmatched) · [R6 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R7 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R8 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R9 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R10 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R11 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R12 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R13 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R14 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R15 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R16 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R17 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R18 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) · [R19 1K](https://oom.lt/electronic_resistor_0603_1000_ohm) |
 
 <a name="circuit-3"></a>
 ### Capacitor · 2 × 0.1uF
@@ -92,7 +92,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fade8&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0343](../functional_block_analog_diode/example/example_0343/README.md) | D1 B340A (unmatched) |
+| [B5 · Diode · D1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fade8&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [diode](../../navigation/functional_block/analog/diode/README.md) / [example_0343](../functional_block_analog_diode/example/example_0343/README.md) | [D1 B340A](https://oom.lt/electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f) |
 
 <a name="circuit-5"></a>
 ### Strap · SJ7 · VIN_ENABLE
@@ -129,7 +129,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · GPIO header · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fade8&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [edison](../../navigation/functional_block/connector/header/edison/README.md) / [example_0001](../functional_block_connector_header_edison/example/example_0001/README.md)<br>U4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [0_4_mm](../../navigation/functional_block/connector/gpio/header/0_4_mm/README.md) / [dual_row](../../navigation/functional_block/connector/gpio/header/0_4_mm/dual_row/README.md) | U4 EDISON_CONNECTOR_FULLHEADER (unmatched) |
+| [B16 · GPIO header · U4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=0fade8&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [header](../../navigation/functional_block/connector/header/README.md) / [edison](../../navigation/functional_block/connector/header/edison/README.md) / [example_0001](../functional_block_connector_header_edison/example/example_0001/README.md)<br>U4 · [functional_block](../../navigation/functional_block/README.md) / [connector](../../navigation/functional_block/connector/README.md) / [gpio](../../navigation/functional_block/connector/gpio/README.md) / [header](../../navigation/functional_block/connector/gpio/header/README.md) / [0_4_mm](../../navigation/functional_block/connector/gpio/header/0_4_mm/README.md) / [dual_row](../../navigation/functional_block/connector/gpio/header/0_4_mm/dual_row/README.md) | [U4 EDISON_CONNECTOR_FULLHEADER](https://oom.lt/electronic_connector_df40_0_4_mm_pitch_surface_mount_70_pin_plug_hirose_df40c_70dp_0_4v_51) |
 
 <a name="circuit-9"></a>
 ### Edison · U3 · EDISON_CONNECTOR_FULLMOUNTING_HOLES

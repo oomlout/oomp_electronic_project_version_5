@@ -1,5 +1,5 @@
 {
-  "count": 12,
+  "count": 8,
   "components": [
     {
       "reference": "D1",
@@ -35,6 +35,20 @@
             ]
           },
           {
+            "oomp_id": "electronic_diode_schottky_sma_onsemi_mbra140t3g",
+            "score": 0.1919,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sma_diodes_incorporated_b340a_13_f",
+            "score": 0.1569,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_diode_rectifier_sma_mdd_microdiode_semiconductor_m7",
             "score": 0.156,
             "reasons": [
@@ -44,20 +58,6 @@
           {
             "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss12",
             "score": 0.1555,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss16",
-            "score": 0.1555,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_diode_schottky_sma_mdd_microdiode_semiconductor_ss14",
-            "score": 0.1462,
             "reasons": [
               "same component family"
             ]
@@ -125,35 +125,6 @@
       "generated_directory": "components/JP8"
     },
     {
-      "reference": "JP9",
-      "fields": {
-        "reference": "JP9",
-        "value": "JUMPER-SMT_3_1-NC_PASTE_SILK",
-        "footprint": "SMT-JUMPER_3_1-NC_PASTE_SILK",
-        "library_id": "working-eagle-import:JUMPER-SMT_3_1-NC_PASTE_SILK",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "JUMPER-SMT_3_1-NC_PASTE_SILK",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/JP9"
-    },
-    {
       "reference": "L1",
       "fields": {
         "reference": "L1",
@@ -194,6 +165,13 @@
             ]
           },
           {
+            "oomp_id": "electronic_inductor_0402_68_nano_henry",
+            "score": 0.1154,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_inductor_0603_33_nano_henry",
             "score": 0.1154,
             "reasons": [
@@ -203,13 +181,6 @@
           {
             "oomp_id": "electronic_inductor_0805_1_micro_henry",
             "score": 0.1154,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_inductor_0603_10_micro_henry",
-            "score": 0.1146,
             "reasons": [
               "same component family"
             ]
@@ -333,93 +304,6 @@
         "candidates": []
       },
       "generated_directory": "components/U2"
-    },
-    {
-      "reference": "U3",
-      "fields": {
-        "reference": "U3",
-        "value": "74HC4050",
-        "footprint": "SO16",
-        "library_id": "working-eagle-import:HEX_CONVERTER",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "74HC4050",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U3"
-    },
-    {
-      "reference": "U4",
-      "fields": {
-        "reference": "U4",
-        "value": "PCA9306",
-        "footprint": "PCA9306DC",
-        "library_id": "working-eagle-import:PCA9306PCA9306DC-1{colon}1",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "PCA9306",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U4"
-    },
-    {
-      "reference": "U5",
-      "fields": {
-        "reference": "U5",
-        "value": "TPS62065",
-        "footprint": "WSON-8-PAD",
-        "library_id": "",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TPS62065",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U5"
     }
   ]
 }

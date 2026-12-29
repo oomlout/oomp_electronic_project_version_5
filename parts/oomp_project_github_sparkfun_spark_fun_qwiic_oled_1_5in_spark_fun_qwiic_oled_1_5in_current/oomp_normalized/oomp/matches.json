@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "fe95942fe762426461d10a385f4c5ecf51a448d7b8df04512240b50c898ece98",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "289fcc449453417bff0350ea4451c0748f4e5d66b23ebaf8321e3672017e6701",
   "pcb_sha256": "8ebd7d6693c532b9fc12e30b66ae3d32fc6333eed120b24ad4921ef7bebac51d",
   "references": {
     "#PWR01": {
@@ -633,22 +633,44 @@
       "candidates": []
     },
     "D2": {
-      "status": "matched",
-      "accepted": true,
-      "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
-      "confidence": 1.0,
-      "proposed_oomp_id": "electronic_diode_schottky_sod_323",
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115",
       "inferred": {
         "kind": "diode",
-        "package_size": "schottky",
+        "package_size": null,
         "value": "PMEG4005EJ",
         "mpn": null
       },
       "reasons": [
-        "Generic value, symbol and footprint agree with the populated matching rule; no manufacturer or MPN was supplied."
+        "different land dimensions; check diode polarity"
       ],
-      "candidates": [],
-      "identity_scope": "generic_family"
+      "candidates": [
+        {
+          "oomp_id": "electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115",
+          "score": 0.9,
+          "reasons": [
+            "different land dimensions; check diode polarity"
+          ]
+        }
+      ],
+      "variant_review": {
+        "decision": "review",
+        "geometry": "b78ddd3e1d55",
+        "wiring": "1cab4138542b",
+        "footprint": "different land dimensions",
+        "deviations": {
+          "x_mm": 0.05,
+          "y_mm": 0,
+          "w_percent": 26.0,
+          "h_percent": 66.0
+        },
+        "contacts": "check diode polarity",
+        "order_confirmed": false,
+        "reason": "different land dimensions; check diode polarity"
+      }
     },
     "FID3": {
       "status": "not_applicable",
@@ -1544,10 +1566,10 @@
       "candidates": []
     },
     "R2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_2100_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_2100_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1556,50 +1578,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_2200_ohm",
-          "score": 0.718,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_2000_ohm",
-          "score": 0.7174,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_2400_ohm",
-          "score": 0.6916,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_1800_ohm",
-          "score": 0.6853,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_2700_ohm",
-          "score": 0.6558,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R3": {
       "status": "matched",
@@ -1653,10 +1634,10 @@
       "candidates": []
     },
     "R6": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_549000_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_0603_549000_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1665,50 +1646,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_560000_ohm",
-          "score": 0.7258,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_510000_ohm",
-          "score": 0.7095,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_470000_ohm",
-          "score": 0.6835,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_680000_ohm",
-          "score": 0.6657,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_quarter_watt_through_hole_750000_ohm",
-          "score": 0.6359,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R7": {
       "status": "matched",
@@ -1830,7 +1770,7 @@
       "candidates": []
     },
     "TP1": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -1842,7 +1782,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -1900,21 +1840,22 @@
       ]
     },
     "U5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1",
+      "confidence": 0.95,
+      "proposed_oomp_id": "electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "AP3012",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Family, package and contact count agree. The catalogue order is representative only."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "generic_family"
     }
   }
 }

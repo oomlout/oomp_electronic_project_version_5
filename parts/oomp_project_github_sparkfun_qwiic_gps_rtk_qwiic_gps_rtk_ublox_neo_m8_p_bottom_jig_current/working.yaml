@@ -1,3 +1,187 @@
+connector_overrides:
+  U1:
+    include: true
+    pins:
+      '1':
+        description: Ground return
+        name: GND
+      '10':
+        description: Unused on this board
+        name: A5
+      '11':
+        description: Unused on this board
+        name: A7
+      '12':
+        description: Unused on this board
+        name: A9
+      '13':
+        description: Unused on this board
+        name: A11
+      '14':
+        description: Net J_PWM2, no other pad
+        name: D2/INT0
+      '15':
+        description: Net J_PWM4, no other pad
+        name: D4
+      '16':
+        description: Unused on this board
+        name: D6
+      '17':
+        description: Unused on this board
+        name: D8
+      '18':
+        description: Unused on this board
+        name: D10
+      '19':
+        description: Unused on this board
+        name: D12
+      '2':
+        description: Board net 3.3V_POWER
+        name: V1
+      '20':
+        description: Unused on this board
+        name: D14
+      '21':
+        description: Unused on this board
+        name: D16
+      '22':
+        description: Board net JALAPENO_TX1-O
+        name: D18/TX1
+      '23':
+        description: Board net JALAPENO_SDA
+        name: D20/SDA
+      '24':
+        description: Board net JALAPENO_I2C_EN
+        name: D22
+      '25':
+        description: Net JALAPENO_SPI_EN, no other pad
+        name: D24
+      '26':
+        description: Net J_26, no other pad
+        name: D26
+      '27':
+        description: Net J_28, no other pad
+        name: D28
+      '28':
+        description: Net J_30, no other pad
+        name: D30
+      '29':
+        description: Net JALAPENO_MISO, no other pad
+        name: D50/MISO
+      '3':
+        description: Board net 5V_POWER to U1.33
+        name: V2
+      '30':
+        description: Net JALAPENO_SCK, no other pad
+        name: D52/SCK
+      '31':
+        description: Ground return
+        name: GND
+      '32':
+        description: Board net 3.3V_POWER
+        name: V1
+      '33':
+        description: Board net 5V_POWER to U1.3
+        name: V2
+      '34':
+        description: Unused on this board
+        name: RAW
+      '35':
+        description: To MT_FAIL.A via N$17
+        name: FAIL
+      '36':
+        description: To PT_FAIL.A via N$15
+        name: PT_FAIL
+      '37':
+        description: Net J_A0, no other pad
+        name: A0
+      '38':
+        description: Net J_A2, no other pad
+        name: A2
+      '39':
+        description: Net J_A4, no other pad
+        name: A4
+      '4':
+        description: Unused on this board
+        name: RAW
+      '40':
+        description: Unused on this board
+        name: A6
+      '41':
+        description: Unused on this board
+        name: A8
+      '42':
+        description: Unused on this board
+        name: A10
+      '43':
+        description: Unused on this board
+        name: A12
+      '44':
+        description: Net J_PWM3, no other pad
+        name: D3/INT1
+      '45':
+        description: Net J_PWM5, no other pad
+        name: D5
+      '46':
+        description: Unused on this board
+        name: D7
+      '47':
+        description: Unused on this board
+        name: D9
+      '48':
+        description: Unused on this board
+        name: D11
+      '49':
+        description: Unused on this board
+        name: D13
+      '5':
+        description: Unused on this board
+        name: CAP_PAD1
+      '50':
+        description: Unused on this board
+        name: D15
+      '51':
+        description: Unused on this board
+        name: D17
+      '52':
+        description: Board net JALAPENO_RX1-I
+        name: D19/RX1
+      '53':
+        description: Board net JALAPENO_SCL
+        name: D21/SCL
+      '54':
+        description: Board net JALAPENO_SERIAL_EN
+        name: D23
+      '55':
+        description: Net J_25, no other pad
+        name: D25
+      '56':
+        description: Net J_27, no other pad
+        name: D27
+      '57':
+        description: Net J_29, no other pad
+        name: D29
+      '58':
+        description: Board net BUTTON2
+        name: CAP_PAD2
+      '59':
+        description: Net JALAPENO_MOSI, no other pad
+        name: D51/MOSI
+      '6':
+        description: To MT_PASS.A via N$16
+        name: PASS
+      '60':
+        description: Net JALAPENO_CS, no other pad
+        name: D53/SS
+      '7':
+        description: To PT_PASS.A via N$14
+        name: PT_PASS
+      '8':
+        description: Net J_A1, no other pad
+        name: A1
+      '9':
+        description: Net J_A3, no other pad
+        name: A3
 distributors: []
 generation_command: python action_generate.py --filter oomp_project_github_sparkfun_qwiic_gps_rtk_qwiic_gps_rtk_ublox_neo_m8_p_bottom_jig_current
 id: oomp_project_github_sparkfun_qwiic_gps_rtk_qwiic_gps_rtk_ublox_neo_m8_p_bottom_jig_current
@@ -38,8 +222,8 @@ project_github_user: sparkfun
 project_match_blocked: {}
 project_match_overrides: {}
 project_review_notes:
-- U1 is the Flying Jalapeno interface. 37 of its 60 positions have a board net. Pins 6 and 35 carry PASS and FAIL.
-  Pins 7 and 36 carry PT_PASS and PT_FAIL.
+- U1 is the Flying Jalapeno interface. 37 of its 60 positions have a board net. Pins
+  6 and 35 carry PASS and FAIL. Pins 7 and 36 carry PT_PASS and PT_FAIL.
 project_source_format: eagle
 project_sparse_checkout: true
 project_version: current
@@ -59,188 +243,3 @@ taxonomy_4: sparkfun
 taxonomy_5: qwiic_gps_rtk
 taxonomy_6: qwiic_gps_rtk_ublox_neo_m8_p_bottom_jig
 taxonomy_7: current
-connector_overrides:
-  U1:
-    include: true
-    pins:
-      '1':
-        name: GND
-        description: Ground return
-      '2':
-        name: V1
-        description: Board net 3.3V_POWER
-      '3':
-        name: V2
-        description: Board net 5V_POWER to U1.33
-      '4':
-        name: RAW
-        description: Unused on this board
-      '5':
-        name: CAP_PAD1
-        description: Unused on this board
-      '6':
-        name: PASS
-        description: To MT_PASS.A via N$16
-      '7':
-        name: PT_PASS
-        description: To PT_PASS.A via N$14
-      '8':
-        name: A1
-        description: Net J_A1, no other pad
-      '9':
-        name: A3
-        description: Net J_A3, no other pad
-      '10':
-        name: A5
-        description: Unused on this board
-      '11':
-        name: A7
-        description: Unused on this board
-      '12':
-        name: A9
-        description: Unused on this board
-      '13':
-        name: A11
-        description: Unused on this board
-      '14':
-        name: D2/INT0
-        description: Net J_PWM2, no other pad
-      '15':
-        name: D4
-        description: Net J_PWM4, no other pad
-      '16':
-        name: D6
-        description: Unused on this board
-      '17':
-        name: D8
-        description: Unused on this board
-      '18':
-        name: D10
-        description: Unused on this board
-      '19':
-        name: D12
-        description: Unused on this board
-      '20':
-        name: D14
-        description: Unused on this board
-      '21':
-        name: D16
-        description: Unused on this board
-      '22':
-        name: D18/TX1
-        description: Board net JALAPENO_TX1-O
-      '23':
-        name: D20/SDA
-        description: Board net JALAPENO_SDA
-      '24':
-        name: D22
-        description: Board net JALAPENO_I2C_EN
-      '25':
-        name: D24
-        description: Net JALAPENO_SPI_EN, no other pad
-      '26':
-        name: D26
-        description: Net J_26, no other pad
-      '27':
-        name: D28
-        description: Net J_28, no other pad
-      '28':
-        name: D30
-        description: Net J_30, no other pad
-      '29':
-        name: D50/MISO
-        description: Net JALAPENO_MISO, no other pad
-      '30':
-        name: D52/SCK
-        description: Net JALAPENO_SCK, no other pad
-      '31':
-        name: GND
-        description: Ground return
-      '32':
-        name: V1
-        description: Board net 3.3V_POWER
-      '33':
-        name: V2
-        description: Board net 5V_POWER to U1.3
-      '34':
-        name: RAW
-        description: Unused on this board
-      '35':
-        name: FAIL
-        description: To MT_FAIL.A via N$17
-      '36':
-        name: PT_FAIL
-        description: To PT_FAIL.A via N$15
-      '37':
-        name: A0
-        description: Net J_A0, no other pad
-      '38':
-        name: A2
-        description: Net J_A2, no other pad
-      '39':
-        name: A4
-        description: Net J_A4, no other pad
-      '40':
-        name: A6
-        description: Unused on this board
-      '41':
-        name: A8
-        description: Unused on this board
-      '42':
-        name: A10
-        description: Unused on this board
-      '43':
-        name: A12
-        description: Unused on this board
-      '44':
-        name: D3/INT1
-        description: Net J_PWM3, no other pad
-      '45':
-        name: D5
-        description: Net J_PWM5, no other pad
-      '46':
-        name: D7
-        description: Unused on this board
-      '47':
-        name: D9
-        description: Unused on this board
-      '48':
-        name: D11
-        description: Unused on this board
-      '49':
-        name: D13
-        description: Unused on this board
-      '50':
-        name: D15
-        description: Unused on this board
-      '51':
-        name: D17
-        description: Unused on this board
-      '52':
-        name: D19/RX1
-        description: Board net JALAPENO_RX1-I
-      '53':
-        name: D21/SCL
-        description: Board net JALAPENO_SCL
-      '54':
-        name: D23
-        description: Board net JALAPENO_SERIAL_EN
-      '55':
-        name: D25
-        description: Net J_25, no other pad
-      '56':
-        name: D27
-        description: Net J_27, no other pad
-      '57':
-        name: D29
-        description: Net J_29, no other pad
-      '58':
-        name: CAP_PAD2
-        description: Board net BUTTON2
-      '59':
-        name: D51/MOSI
-        description: Net JALAPENO_MOSI, no other pad
-      '60':
-        name: D53/SS
-        description: Net JALAPENO_CS, no other pad
-

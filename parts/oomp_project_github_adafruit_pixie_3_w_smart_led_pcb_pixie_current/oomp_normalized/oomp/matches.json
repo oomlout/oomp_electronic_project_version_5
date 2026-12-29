@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "9d023c644372bd6f617071fad2c86d4b8ebc2a0d2ebcc548a61c6a9ca7d9e81e",
-  "analysis_sha256": "09c76f787f3e3fc04849678656b79788f5969125208e8f6e8d851025154d255d",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "3bb0c3b93e7f06e6c3a7925fe2e74b6da394cc5dadf66658901a889c13d0d9dc",
   "pcb_sha256": "8123c3f05ebbbe0e156b6b1159949d7f59312e840e97ba8fd8f8bf7a66952eba",
   "references": {
     "!MCLR0": {
@@ -16,7 +16,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -378,57 +378,21 @@
       "candidates": []
     },
     "IN0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_8_mm_round_plated",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin",
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "connector_header",
         "package_size": null,
         "value": "M030.1PWR+SIG",
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-          "score": 0.472,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_0_8_mm_round_unplated",
-          "score": 0.4644,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_0_7_mm_round_plated",
-          "score": 0.4641,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_0_65_mm_round_plated",
-          "score": 0.4603,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_0_7_mm_round_unplated",
-          "score": 0.4567,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "LED1": {
       "status": "unmatched",
@@ -484,57 +448,21 @@
       ]
     },
     "OUT0": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": "mechanical_mounting_hole_1_8_mm_round_plated",
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin",
       "inferred": {
-        "kind": "mounting_hole",
+        "kind": "connector_header",
         "package_size": null,
         "value": "M030.1PWR+SIG",
         "mpn": null
       },
       "reasons": [
-        "Component family was inferred, but package size was not."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "mechanical_mounting_hole_0_8_mm_round_plated",
-          "score": 0.472,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_0_8_mm_round_unplated",
-          "score": 0.4644,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_0_7_mm_round_plated",
-          "score": 0.4641,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_0_65_mm_round_plated",
-          "score": 0.4603,
-          "reasons": [
-            "same component family"
-          ]
-        },
-        {
-          "oomp_id": "mechanical_mounting_hole_0_7_mm_round_unplated",
-          "score": 0.4567,
-          "reasons": [
-            "same component family"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "PGC0": {
       "status": "not_applicable",
@@ -549,7 +477,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -566,7 +494,7 @@
         "mpn": null
       },
       "reasons": [
-        "Exposed test pad."
+        "Exposed probe land with no solder paste, formed on the PCB."
       ],
       "candidates": []
     },
@@ -608,15 +536,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_400_volt_3_1_amp_vishay_intertech_irfr320trpbf",
-          "score": 0.1103,
+          "oomp_id": "electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7",
+          "score": 0.1123,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_transistor_to_252_mosfet_p_channel_enhancement_mode_200_volt_3_6_amp_vishay_intertech_irfr9220trpbf",
-          "score": 0.1099,
+          "oomp_id": "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_400_volt_3_1_amp_vishay_intertech_irfr320trpbf",
+          "score": 0.1103,
           "reasons": [
             "same component family"
           ]
@@ -714,15 +642,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_400_volt_3_1_amp_vishay_intertech_irfr320trpbf",
-          "score": 0.1103,
+          "oomp_id": "electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7",
+          "score": 0.1123,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_transistor_to_252_mosfet_p_channel_enhancement_mode_200_volt_3_6_amp_vishay_intertech_irfr9220trpbf",
-          "score": 0.1099,
+          "oomp_id": "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_400_volt_3_1_amp_vishay_intertech_irfr320trpbf",
+          "score": 0.1103,
           "reasons": [
             "same component family"
           ]
@@ -820,15 +748,15 @@
           ]
         },
         {
-          "oomp_id": "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_400_volt_3_1_amp_vishay_intertech_irfr320trpbf",
-          "score": 0.1103,
+          "oomp_id": "electronic_transistor_x2_dfn2015_3_mosfet_p_channel_enhancement_mode_16_volt_diodes_incorporated_dmg3415ufy4q_7",
+          "score": 0.1123,
           "reasons": [
             "same component family"
           ]
         },
         {
-          "oomp_id": "electronic_transistor_to_252_mosfet_p_channel_enhancement_mode_200_volt_3_6_amp_vishay_intertech_irfr9220trpbf",
-          "score": 0.1099,
+          "oomp_id": "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_400_volt_3_1_amp_vishay_intertech_irfr320trpbf",
+          "score": 0.1103,
           "reasons": [
             "same component family"
           ]
@@ -889,10 +817,10 @@
       ]
     },
     "R1": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_1_74_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_1206_1_74_ohm",
       "inferred": {
         "kind": "resistor",
@@ -901,52 +829,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_1206_3_9_ohm",
-          "score": 0.7508,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_1_8_ohm",
-          "score": 0.7328,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_2_2_ohm",
-          "score": 0.6718,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_2_2_ohm",
-          "score": 0.6687,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_5_6_ohm",
-          "score": 0.6408,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R2": {
       "status": "matched",
@@ -966,10 +851,10 @@
       "candidates": []
     },
     "R3": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_1_74_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_1206_1_74_ohm",
       "inferred": {
         "kind": "resistor",
@@ -978,52 +863,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_1206_3_9_ohm",
-          "score": 0.7508,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_1_8_ohm",
-          "score": 0.7328,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_2_2_ohm",
-          "score": 0.6718,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_2_2_ohm",
-          "score": 0.6687,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_5_6_ohm",
-          "score": 0.6408,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R4": {
       "status": "matched",
@@ -1043,10 +885,10 @@
       "candidates": []
     },
     "R5": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_1_74_ohm",
+      "confidence": 1.0,
       "proposed_oomp_id": "electronic_resistor_1206_1_74_ohm",
       "inferred": {
         "kind": "resistor",
@@ -1055,52 +897,9 @@
         "mpn": null
       },
       "reasons": [
-        "The exact normalized component is not present in the OOMP parts directory."
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
       ],
-      "candidates": [
-        {
-          "oomp_id": "electronic_resistor_1206_3_9_ohm",
-          "score": 0.7508,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_1_8_ohm",
-          "score": 0.7328,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_2_2_ohm",
-          "score": 0.6718,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_2_2_ohm",
-          "score": 0.6687,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_1206_5_6_ohm",
-          "score": 0.6408,
-          "reasons": [
-            "same component family",
-            "same package size",
-            "nearby normalized value"
-          ]
-        }
-      ]
+      "candidates": []
     },
     "R6": {
       "status": "matched",

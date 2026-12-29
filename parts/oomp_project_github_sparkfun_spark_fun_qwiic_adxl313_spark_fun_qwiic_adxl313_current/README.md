@@ -38,7 +38,7 @@ OOMP matched **17 of 19 eligible references (89.5%)**. Those matches cover 10 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C2 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
+| C2 | 10uF | EIA3216 | Need 16 V, 10% and tantalum evidence beyond case size and capacitance. |
 | U1 | ADXL313 | LFCSP | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -55,7 +55,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa6d88) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_qwiic_adxl313_spark_fun_qwiic_adxl313_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor_breakout](../../navigation/board_pattern/sensor_breakout/README.md) / [i2c](../../navigation/board_pattern/sensor_breakout/i2c/README.md) / [example_0323](../board_pattern_sensor_breakout_i2c/example/example_0323/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [sensor](../../navigation/board_pattern/sensor/README.md) / [motion](../../navigation/board_pattern/sensor/motion/README.md) / [acceleration](../../navigation/board_pattern/sensor/motion/acceleration/README.md) / [example_0031](../board_pattern_sensor_motion_acceleration/example/example_0031/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun Qwiic ADXL313 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -81,7 +81,7 @@ This connector exposes the I²C clock and data lines.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Motion sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa6d88&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [accelerometer](../../navigation/functional_block/sensor/motion/accelerometer/README.md) / [adxl313](../../navigation/functional_block/sensor/motion/accelerometer/adxl313/README.md) / [example_0001](../functional_block_sensor_motion_accelerometer_adxl313/example/example_0001/README.md)<br>↳ Local bypass · C2 10uF · Net-(C2-+) to GND<br>↳ Local bypass · C4 0.1uF · Net-(C2-+) to GND | U1 ADXL313 (unmatched) · C2 10uF (unmatched) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R6 0](https://oom.lt/electronic_resistor_0603_0_ohm) |
+| [B2 · Motion sensor · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=fa6d88&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [sensor](../../navigation/functional_block/sensor/README.md) / [motion](../../navigation/functional_block/sensor/motion/README.md) / [accelerometer](../../navigation/functional_block/sensor/motion/accelerometer/README.md) / [adxl313](../../navigation/functional_block/sensor/motion/accelerometer/adxl313/README.md) / [example_0001](../functional_block_sensor_motion_accelerometer_adxl313/example/example_0001/README.md)<br>↳ Local bypass · C2 10uF · Net-(C2-+) to GND<br>↳ Local bypass · C4 0.1uF · Net-(C2-+) to GND | U1 ADXL313 (unmatched) · [C2 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) (candidate) · [C4 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [R6 0](https://oom.lt/electronic_resistor_0603_0_ohm) |
 
 <a name="circuit-3"></a>
 ### CS and address · R1 · 10k

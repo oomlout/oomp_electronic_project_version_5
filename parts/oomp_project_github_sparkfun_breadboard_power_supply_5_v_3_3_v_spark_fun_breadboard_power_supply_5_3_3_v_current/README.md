@@ -33,13 +33,12 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **6 of 19 eligible references (31.6%)**. Those matches cover 3 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 20 footprints. The last render placed 1 component model. Check model coverage for LED2, C2, S2, D1, S1, JP1, JP4, JP2, JP3, U1, C1, J1, C3. The match total includes 1 mounting hole. The component BOM excludes them.
+OOMP matched **5 of 19 eligible references (26.3%)**. Those matches cover 2 distinct catalogue entries. The matcher excluded 12 other references. The PCB contains 20 footprints. The last render placed 1 component model. Check model coverage for LED2, C2, S2, D1, S1, JP1, JP4, JP2, JP3, U1, C1, J1, C3.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
-| F1 | 1 | [`mechanical_mounting_hole_0_8_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_0_8_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | JP1, JP2, JP3, JP4 | 4 | [`electronic_connector_header_2_54_mm_pitch_through_hole_1_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_1_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | JP5 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_2_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_2_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
@@ -51,6 +50,7 @@ OOMP matched **6 of 19 eligible references (31.6%)**. Those matches cover 3 dist
 | C2 | 10uF | CPOL-RADIAL-10UF-25V | Component family was inferred, but package size was not. |
 | C3 | 0.1uF | CAP-PTH-SMALL2 | Component family was inferred, but package size was not. |
 | D1 | 1N4001 | DIODE-0.4 | Component family was inferred, but package size was not. |
+| F1 | 500mA | PTC | No supported OOMP component family could be inferred. |
 | J1 | POWER_JACKPTH | POWER_JACK_PTH | No supported OOMP component family could be inferred. |
 | LED2 | Power | LED5MM | Component family was inferred, but package size was not. |
 | R1 | 240 | AXIAL-0.3 | Component family was inferred, but package size was not. |
@@ -75,7 +75,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2c11ac) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_breadboard_power_supply_5_v_3_3_v_spark_fun_breadboard_power_supply_5_3_3_v_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [linear](../../navigation/board_pattern/power_converter/linear/README.md) / [example_0003](../board_pattern_power_converter_linear/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [linear](../../navigation/board_pattern/power/converter/linear/README.md) / [example_0003](../board_pattern_power_converter_linear/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Breadboard Power Supply 5 3.3 V modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -164,7 +164,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B11 · Fuse · F1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2c11ac&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [example_0016](../functional_block_protection_fuse/example/example_0016/README.md) | [F1 500mA](https://oom.lt/mechanical_mounting_hole_0_8_mm_round_plated) |
+| [B11 · Fuse · F1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=2c11ac&block=B11)<br>[functional_block](../../navigation/functional_block/README.md) / [protection](../../navigation/functional_block/protection/README.md) / [fuse](../../navigation/functional_block/protection/fuse/README.md) / [example_0016](../functional_block_protection_fuse/example/example_0016/README.md) | F1 500mA (unmatched) |
 
 <a name="circuit-11"></a>
 ### Series diode · D1 · 1N4001

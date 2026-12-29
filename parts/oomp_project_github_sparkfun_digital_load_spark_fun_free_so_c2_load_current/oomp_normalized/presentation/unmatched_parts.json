@@ -1,5 +1,5 @@
 {
-  "count": 11,
+  "count": 10,
   "components": [
     {
       "reference": "HS1",
@@ -368,8 +368,24 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_resistor_1206_1_74_ohm",
+            "score": 0.5392,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
             "oomp_id": "electronic_resistor_0805_1_8_ohm",
             "score": 0.529,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_2_1_ohm",
+            "score": 0.4821,
             "reasons": [
               "same component family",
               "nearby normalized value"
@@ -390,55 +406,10 @@
               "same component family",
               "nearby normalized value"
             ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_2_2_ohm",
-            "score": 0.4661,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0805_2_2_ohm",
-            "score": 0.4661,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
           }
         ]
       },
       "generated_directory": "components/R1"
-    },
-    {
-      "reference": "SUPPLY2",
-      "fields": {
-        "reference": "SUPPLY2",
-        "value": "2PT_GND_TIE",
-        "footprint": "2PT_GND_TIE",
-        "library_id": "working-eagle-import:2PT_GND_TIE",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "2PT_GND_TIE",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/SUPPLY2"
     },
     {
       "reference": "VR1",

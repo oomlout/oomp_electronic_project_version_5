@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **9 of 16 eligible references (56.2%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 25 footprints. The last render placed 8 component models. Check model coverage for MS1, U1, LED1, X1, FB1, B1, SW1, Q1.
+OOMP matched **10 of 16 eligible references (62.5%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 19 other references. The PCB contains 25 footprints. The last render placed 8 component models. Check model coverage for MS1, U1, LED1, X1, FB1, B1, SW1, Q1.
 
 ### Matched parts
 
@@ -52,6 +52,7 @@ OOMP matched **9 of 16 eligible references (56.2%)**. Those matches cover 9 dist
 | LED1 | 1 | [`electronic_led_0805_red`](https://oom.lt/electronic_led_0805_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placement_review |
 | R1 | 1 | [`electronic_resistor_0805_470_ohm`](https://oom.lt/electronic_resistor_0805_470_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2 | 1 | [`electronic_resistor_0805_100000_ohm`](https://oom.lt/electronic_resistor_0805_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| SW1 | 1 | [`electronic_switch_tactile_surface_mount_ck_kmr221nglfs`](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) | KMR2 contact map consistent, probable geometry. Representative family only. | unmatched |
 
 ### Unmatched parts
 
@@ -61,7 +62,6 @@ OOMP matched **9 of 16 eligible references (56.2%)**. Those matches cover 9 dist
 | FB1 | Ferrite | 0805-NO | The component value could not be normalized into an OOMP ID. |
 | MS1 | FEATHERWING | FEATHERWING | No supported OOMP component family could be inferred. |
 | Q1 | DMG3415U-7 | SOT23-WIDE | Component family was inferred, but package size was not. |
-| SW1 | KMR2 | BTN_KMR2_4.6X2.8 | No supported OOMP component family could be inferred. |
 | U1 | FGPMMOPA6H | FGPMMOPA6H | No supported OOMP component family could be inferred. |
 | X1 | uFL | U.FL | No supported OOMP component family could be inferred. |
 
@@ -83,7 +83,7 @@ The last fabrication report lists **257 DRC violations** (58 errors and 199 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b55c3) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_ultimate_gps_adafruit_ultimate_gps_featherwing_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gps_shield](../../navigation/board_pattern/gps_shield/README.md) / [uart](../../navigation/board_pattern/gps_shield/uart/README.md) / [example_0002](../board_pattern_gps_shield_uart/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0011](../board_pattern_gnss/example/example_0011/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Ultimate GPS Featherwing modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -187,7 +187,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B16 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b55c3&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0124](../functional_block_input_switch/example/example_0124/README.md) | SW1 KMR2 (unmatched) |
+| [B16 · Switch · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3b55c3&block=B16)<br>[functional_block](../../navigation/functional_block/README.md) / [input](../../navigation/functional_block/input/README.md) / [switch](../../navigation/functional_block/input/switch/README.md) / [example_0124](../functional_block_input_switch/example/example_0124/README.md) | [SW1 KMR2](https://oom.lt/electronic_switch_tactile_surface_mount_ck_kmr221nglfs) |
 
 <a name="circuit-14"></a>
 ### 3.3V rail bypass · C2 · 10uF

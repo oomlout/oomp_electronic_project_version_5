@@ -1,5 +1,5 @@
 {
-  "count": 2,
+  "count": 1,
   "components": [
     {
       "reference": "C3",
@@ -27,6 +27,14 @@
           "Component family was inferred, but package size was not."
         ],
         "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+            "score": 0.7035,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
           {
             "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_16_volt",
             "score": 0.7035,
@@ -58,47 +66,10 @@
               "same component family",
               "same normalized value"
             ]
-          },
-          {
-            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_10_micro_farad_16_volt_avx_tajb106k016rnej",
-            "score": 0.7034,
-            "reasons": [
-              "same component family",
-              "same normalized value"
-            ]
           }
         ]
       },
       "generated_directory": "components/C3"
-    },
-    {
-      "reference": "U1",
-      "fields": {
-        "reference": "U1",
-        "value": "TB6612FNG",
-        "footprint": "SSOP24",
-        "library_id": "working-eagle-import:TB6612FNG",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TB6612FNG",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U1"
     }
   ]
 }

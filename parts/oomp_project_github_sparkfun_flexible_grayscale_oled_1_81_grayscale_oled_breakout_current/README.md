@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **16 of 21 eligible references (76.2%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 45 other references. The PCB contains 37 footprints. Assembly placement coverage is unavailable. The match total includes 1 mounting hole. The component BOM excludes them.
+OOMP matched **18 of 21 eligible references (85.7%)**. Those matches cover 12 distinct catalogue entries. The matcher excluded 45 other references. The PCB contains 37 footprints. Assembly placement coverage is unavailable. The match total includes 1 mounting hole. The component BOM excludes them.
 
 ### Matched parts
 
@@ -32,7 +32,9 @@ OOMP matched **16 of 21 eligible references (76.2%)**. Those matches cover 10 di
 | J2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R1 | 1 | [`electronic_resistor_0603_47000_ohm`](https://oom.lt/electronic_resistor_0603_47000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R2 | 1 | [`electronic_resistor_0603_5600_ohm`](https://oom.lt/electronic_resistor_0603_5600_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U1 | 1 | [`electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1`](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U3 | 1 | [`electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d`](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -41,8 +43,6 @@ OOMP matched **16 of 21 eligible references (76.2%)**. Those matches cover 10 di
 | D1 | 1A/23V/620mV | SOD-323 | Component family was inferred, but package size was not. |
 | DS1 | OEL_1.8OEL_Y3B | OEL_1.8_FPC_Y3B | Component family was inferred, but package size was not. |
 | L1 | 10uH | INDUCTOR_4.7UH | Component family was inferred, but package size was not. |
-| U1 | AP3012 | SOT23-5 | No supported OOMP component family could be inferred. |
-| U3 | TXB0104 | SO14 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -58,7 +58,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1c558) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_flexible_grayscale_oled_1_81_grayscale_oled_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [spi](../../navigation/board_pattern/display_breakout/spi/README.md) / [example_0026](../board_pattern_display_breakout_spi/example/example_0026/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [oled](../../navigation/board_pattern/display/oled/README.md) / [example_0015](../board_pattern_display_oled/example/example_0015/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="1.81 Grayscale OLED Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -77,7 +77,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1c558&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0014](../functional_block_power_supply_switching_converter_boost/example/example_0014/README.md)<br>↳ Input bypass · C1 1.0uF · VIN to GND (inferred, 2.79 mm) | U1 AP3012 (unmatched) · L1 10uH (unmatched) · D1 1A/23V/620mV (unmatched) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C4 0.1uF/25V](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 2.2uF/25V](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [R1 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R2 5.6k](https://oom.lt/electronic_resistor_0603_5600_ohm) |
+| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1c558&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0014](../functional_block_power_supply_switching_converter_boost/example/example_0014/README.md)<br>↳ Input bypass · C1 1.0uF · VIN to GND (inferred, 2.79 mm) | [U1 AP3012](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1) · L1 10uH (unmatched) · D1 1A/23V/620mV (unmatched) · [C2 1.0uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C4 0.1uF/25V](https://oom.lt/electronic_capacitor_0603_100_nano_farad) · [C6 2.2uF/25V](https://oom.lt/electronic_capacitor_0805_2_2_micro_farad) · [R1 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R2 5.6k](https://oom.lt/electronic_resistor_0603_5600_ohm) |
 | [B9 · Local bypass for U1 (inferred) · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1c558&block=B9)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1243](../functional_block_power_supply_bypass/example/example_1243/README.md) | [C1 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-2"></a>
@@ -115,7 +115,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Txb0104 · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1c558&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0104](../../navigation/functional_block/level_translation/integrated/txb0104/README.md) / [example_0007](../functional_block_level_translation_integrated_txb0104/example/example_0007/README.md) | U3 TXB0104 (unmatched) |
+| [B6 · Txb0104 · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=a1c558&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [level_translation](../../navigation/functional_block/level_translation/README.md) / [integrated](../../navigation/functional_block/level_translation/integrated/README.md) / [txb0104](../../navigation/functional_block/level_translation/integrated/txb0104/README.md) / [example_0007](../functional_block_level_translation_integrated_txb0104/example/example_0007/README.md) | [U3 TXB0104](https://oom.lt/electronic_ic_interface_bidirectional_level_translator_4_bit_soic_14_texas_instruments_txb0104d) |
 
 <a name="circuit-7"></a>
 ### 3.3V rail bypass · 0.1uF · 1.0uF

@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **9 of 13 eligible references (69.2%)**. Those matches cover 7 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 32 footprints. The last render placed 9 component models. Check model coverage for R2, L1, U1, R3.
+OOMP matched **11 of 13 eligible references (84.6%)**. Those matches cover 9 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 32 footprints. The last render placed 9 component models. Check model coverage for R2, L1, U1, R3.
 
 ### Matched parts
 
@@ -45,6 +45,8 @@ OOMP matched **9 of 13 eligible references (69.2%)**. Those matches cover 7 dist
 | C5, C6 | 2 | [`electronic_capacitor_0805_4_7_micro_farad`](https://oom.lt/electronic_capacitor_0805_4_7_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_4_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_4_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1 | 1 | [`electronic_resistor_0402_220000_ohm`](https://oom.lt/electronic_resistor_0402_220000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R2 | 1 | [`electronic_resistor_0402_41200_ohm`](https://oom.lt/electronic_resistor_0402_41200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
+| R3 | 1 | [`electronic_resistor_0402_93100_ohm`](https://oom.lt/electronic_resistor_0402_93100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R4 | 1 | [`electronic_resistor_0402_22000_ohm`](https://oom.lt/electronic_resistor_0402_22000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
@@ -52,8 +54,6 @@ OOMP matched **9 of 13 eligible references (69.2%)**. Those matches cover 7 dist
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | L1 | 6.8UH | 07A7_6U8H | Component family was inferred, but package size was not. |
-| R2 | 41.2K | 0402-TIGHT | The exact normalized component is not present in the OOMP parts directory. |
-| R3 | 93.1k | 0402-TIGHT | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | AP63357 | V-DFN3020-13 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -70,7 +70,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=778ebc) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_buck_regulator_ap63357_dv_7_spark_fun_buck_regulator_ap63357_dv_7_baby_buck5_v_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_converter](../../navigation/board_pattern/power_converter/README.md) / [buck](../../navigation/board_pattern/power_converter/buck/README.md) / [example_0005](../board_pattern_power_converter_buck/example/example_0005/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [converter](../../navigation/board_pattern/power/converter/README.md) / [buck](../../navigation/board_pattern/power/converter/buck/README.md) / [example_0005](../board_pattern_power_converter_buck/example/example_0005/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Buck Regulator AP63357 DV 7 Baby Buck5 V modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -94,14 +94,14 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B2 · Feedback · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=778ebc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [feedforward](../../navigation/functional_block/power_supply/feedback/divider/feedforward/README.md) / [example_0005](../functional_block_power_supply_feedback_divider_feedforward/example/example_0005/README.md) | [R1 220K](https://oom.lt/electronic_resistor_0402_220000_ohm) · R2 41.2K (unmatched) · [C1 47pF](https://oom.lt/electronic_capacitor_0402_47_pico_farad) |
+| [B2 · Feedback · R1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=778ebc&block=B2)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [feedback](../../navigation/functional_block/power_supply/feedback/README.md) / [divider](../../navigation/functional_block/power_supply/feedback/divider/README.md) / [feedforward](../../navigation/functional_block/power_supply/feedback/divider/feedforward/README.md) / [example_0005](../functional_block_power_supply_feedback_divider_feedforward/example/example_0005/README.md) | [R1 220K](https://oom.lt/electronic_resistor_0402_220000_ohm) · [R2 41.2K](https://oom.lt/electronic_resistor_0402_41200_ohm) · [C1 47pF](https://oom.lt/electronic_capacitor_0402_47_pico_farad) |
 
 <a name="circuit-3"></a>
 ### Enable bias · R3 · 93.1k
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B3 · Enable bias · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=778ebc&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [enable_bias](../../navigation/functional_block/configuration/enable_bias/README.md) / [example_0010](../functional_block_configuration_enable_bias/example/example_0010/README.md) | R3 93.1k (unmatched) · [R4 22k](https://oom.lt/electronic_resistor_0402_22000_ohm) |
+| [B3 · Enable bias · R3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=778ebc&block=B3)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [enable_bias](../../navigation/functional_block/configuration/enable_bias/README.md) / [example_0010](../functional_block_configuration_enable_bias/example/example_0010/README.md) | [R3 93.1k](https://oom.lt/electronic_resistor_0402_93100_ohm) · [R4 22k](https://oom.lt/electronic_resistor_0402_22000_ohm) |
 
 <a name="circuit-4"></a>
 ### Power and data header · J1 · 4 pads · 2.54 mm

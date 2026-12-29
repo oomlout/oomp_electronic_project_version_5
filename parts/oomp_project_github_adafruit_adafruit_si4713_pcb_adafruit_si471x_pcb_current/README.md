@@ -37,7 +37,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **21 of 26 eligible references (80.8%)**. Those matches cover 10 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 30 footprints. The last render placed 16 component models. Check model coverage for Y2, L1, ANT0, U2, X3, D1, U1, D2. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **22 of 26 eligible references (84.6%)**. Those matches cover 11 distinct catalogue entries. The matcher excluded 30 other references. The PCB contains 30 footprints. The last render placed 16 component models. Check model coverage for Y2, L1, ANT0, U2, X3, D1, U1, D2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -52,6 +52,7 @@ OOMP matched **21 of 26 eligible references (80.8%)**. Those matches cover 10 di
 | JP1 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_11_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_11_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | Q1, Q2 | 2 | [`electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138`](https://oom.lt/electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_220_milliamp_onsemi_bss138) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R1, R2, R3, R4, R5, R6 | 6 | [`electronic_resistor_0805_10000_ohm`](https://oom.lt/electronic_resistor_0805_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U2 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | U$15, U$17 | 2 | [`mechanical_mounting_hole_2_5_mm_round_plated`](https://oom.lt/mechanical_mounting_hole_2_5_mm_round_plated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 
 ### Unmatched parts
@@ -60,7 +61,6 @@ OOMP matched **21 of 26 eligible references (80.8%)**. Those matches cover 10 di
 | --- | --- | --- | --- |
 | L1 | 120nH | _0805 | The exact normalized component is not present in the OOMP parts directory. |
 | U1 | Si471x | SI471X | No supported OOMP component family could be inferred. |
-| U2 | MIC5225-3.3 | SOT23-5 | No supported OOMP component family could be inferred. |
 | X3 | 3.5mm stereo | 4UCONN_19269 | No supported OOMP component family could be inferred. |
 | Y2 | 32.768 | CRYSTAL_8X3.8 | Component family was inferred, but package size was not. |
 
@@ -82,7 +82,7 @@ The last fabrication report lists **62 DRC violations** (3 errors and 59 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e15d81) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_si4713_pcb_adafruit_si471x_pcb_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [fm_transmitter](../../navigation/board_pattern/radio/fm_transmitter/README.md) / [example_0001](../board_pattern_radio_fm_transmitter/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [fm_transmitter](../../navigation/board_pattern/radio/fm_transmitter/README.md) / [example_0001](../board_pattern_radio_fm_transmitter/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit Si471x PCB modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -117,7 +117,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B4 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e15d81&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0031](../functional_block_power_supply_linear_regulator_mic522533/example/example_0031/README.md)<br>↳ Input bypass · C5 10uF · +5V to GND<br>↳ Output bypass · C1 22nF · +3V3 to GND<br>↳ Output bypass · C4 10uF · +3V3 to GND | U2 MIC5225-3.3 (unmatched) · [C4 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C1 22nF](https://oom.lt/electronic_capacitor_0805_22_nano_farad) |
+| [B4 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=e15d81&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic522533](../../navigation/functional_block/power_supply/linear_regulator/mic522533/README.md) / [example_0031](../functional_block_power_supply_linear_regulator_mic522533/example/example_0031/README.md)<br>↳ Input bypass · C5 10uF · +5V to GND<br>↳ Output bypass · C1 22nF · +3V3 to GND<br>↳ Output bypass · C4 10uF · +3V3 to GND | [U2 MIC5225-3.3](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_microchip_mic5225_3_3ym5_tr) · [C4 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C5 10uF](https://oom.lt/electronic_capacitor_0805_10_micro_farad) · [C1 22nF](https://oom.lt/electronic_capacitor_0805_22_nano_farad) |
 
 <a name="circuit-4"></a>
 ### Capacitor · 2 × 0.47uF

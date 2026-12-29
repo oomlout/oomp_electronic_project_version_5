@@ -39,7 +39,7 @@ OOMP matched **16 of 23 eligible references (69.6%)**. Those matches cover 7 dis
 | Q2 | FDMA1024NZ | MICROFET_2X2 | Component family was inferred, but package size was not. |
 | Q3 | FDMA1024NZ | MICROFET_2X2 | Component family was inferred, but package size was not. |
 | Q4 | FDMA1024NZ | MICROFET_2X2 | Component family was inferred, but package size was not. |
-| U1 | TPS61200 | DRC-S-PVSON-N10 | No supported OOMP component family could be inferred. |
+| U1 | TPS61200 | DRC-S-PVSON-N10 | Numbered PCB contacts differ from catalogue pins. Check tabs and exposed pads. |
 | U2 | ARDUINO_MINI | ARDUINO_MINI | No supported OOMP component family could be inferred. |
 | UNK2.2UH0 | 2.2uH | VLF4012A | Component family was inferred, but package size was not. |
 
@@ -57,7 +57,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939aad) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_mini_fet_shield_spark_fun_mini_fet_shield_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver_shield](../../navigation/board_pattern/driver_shield/README.md) / [mosfet](../../navigation/board_pattern/driver_shield/mosfet/README.md) / [example_0001](../board_pattern_driver_shield_mosfet/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [mosfet](../../navigation/board_pattern/drive/mosfet/README.md) / [example_0002](../board_pattern_drive_mosfet/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Mini FET Shield modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -74,7 +74,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939aad&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0013](../functional_block_power_supply_switching_converter_boost/example/example_0013/README.md) | U1 TPS61200 (unmatched) · UNK2.2UH0 2.2uH (unmatched) · [R1 1M](https://oom.lt/electronic_resistor_0402_1000000_ohm) · [R3 180k](https://oom.lt/electronic_resistor_0402_180000_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
+| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=939aad&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0013](../functional_block_power_supply_switching_converter_boost/example/example_0013/README.md) | [U1 TPS61200](https://oom.lt/electronic_ic_power_management_adjustable_boost_converter_vson_10_texas_instruments_tps61200drcr) (candidate) · UNK2.2UH0 2.2uH (unmatched) · [R1 1M](https://oom.lt/electronic_resistor_0402_1000000_ohm) · [R3 180k](https://oom.lt/electronic_resistor_0402_180000_ohm) · [C1 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
 
 <a name="circuit-2"></a>
 ### Low side mosfet · 4 × FDMA1024NZ

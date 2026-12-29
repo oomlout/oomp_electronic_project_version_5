@@ -36,7 +36,7 @@ OOMP matched **10 of 13 eligible references (76.9%)**. Those matches cover 6 dis
 | --- | --- | --- | --- |
 | J1 | QWIIC | JST04_1MM_RA | JST SH match requires a compatible mating direction, signal pads and mounting tabs. |
 | J2 | QWIIC | JST04_1MM_RA | JST SH match requires a compatible mating direction, signal pads and mounting tabs. |
-| U1 | ATECC608A | DUAL_UDFN_2X3MM_SOIC-8 | No supported OOMP component family could be inferred. |
+| U1 | ATECC608A | DUAL_UDFN_2X3MM_SOIC-8 | Verify which side of the dual footprint is populated |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -52,7 +52,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d2f3f0) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_cryptographic_co_processor_breakout_atecc608_a_qwiic_spark_fun_cryptographic_co_processor_atecc608_a_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [security_module](../../navigation/board_pattern/security_module/README.md) / [example_0002](../board_pattern_security_module/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [security](../../navigation/board_pattern/security/README.md) / [authentication](../../navigation/board_pattern/security/authentication/README.md) / [example_0004](../board_pattern_security_authentication/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Cryptographic Co processor ATECC608 A modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -96,7 +96,7 @@ The indicator makes the state of a supply or signal visible.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B5 · Secure element · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d2f3f0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [security](../../navigation/functional_block/security/README.md) / [secure_element](../../navigation/functional_block/security/secure_element/README.md) / [atecc608a](../../navigation/functional_block/security/secure_element/atecc608a/README.md) / [example_0001](../functional_block_security_secure_element_atecc608a/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · 3.3V to GND (inferred, 2.67 mm) | U1 ATECC608A (unmatched) |
+| [B5 · Secure element · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d2f3f0&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [security](../../navigation/functional_block/security/README.md) / [secure_element](../../navigation/functional_block/security/secure_element/README.md) / [atecc608a](../../navigation/functional_block/security/secure_element/atecc608a/README.md) / [example_0001](../functional_block_security_secure_element_atecc608a/example/example_0001/README.md)<br>↳ Local bypass · C1 0.1uF · 3.3V to GND (inferred, 2.67 mm) | [U1 ATECC608A](https://oom.lt/electronic_ic_controller_authentication_soic_8_microchip_technology_atecc608a_sshda_t) (candidate) |
 | [B4 · Local bypass for U1 (inferred) · C1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d2f3f0&block=B4)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_1051](../functional_block_power_supply_bypass/example/example_1051/README.md) | [C1 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 <!-- square:end -->
 

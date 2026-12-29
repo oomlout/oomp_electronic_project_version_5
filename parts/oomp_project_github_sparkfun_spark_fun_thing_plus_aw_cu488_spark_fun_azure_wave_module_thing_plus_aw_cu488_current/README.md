@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **32 of 45 eligible references (71.1%)**. Those matches cover 20 distinct catalogue entries. The matcher excluded 131 other references. The PCB contains 128 footprints. The last render placed 30 component models. Check model coverage for D2, U1, J5, D6, Q2, Q1, S1, U4, S2, U3, J1, J2, U2. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **35 of 45 eligible references (77.8%)**. Those matches cover 23 distinct catalogue entries. The matcher excluded 131 other references. The PCB contains 128 footprints. The last render placed 30 component models. Check model coverage for D2, U1, J5, D6, Q2, Q1, S1, U4, S2, U3, J1, J2, U2. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -50,6 +50,8 @@ OOMP matched **32 of 45 eligible references (71.1%)**. Those matches cover 20 di
 | H1, H2 | 2 | [`mechanical_mounting_hole_3_302_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_302_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | excluded |
 | J3 | 1 | [`electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb`](https://oom.lt/electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_srss_tb) | Right-angle Qwiic footprint matches four JST SH contacts and both mounting tabs. | placed |
 | J6, J7 | 2 | [`electronic_connector_header_2_54_mm_pitch_through_hole_5_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_5_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| Q1 | 1 | [`electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7`](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
+| Q2 | 1 | [`electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g`](https://oom.lt/electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g) | Family, package and contact count agree. The catalogue order is representative only. | unmatched |
 | R1, R7, R13, R17, R18 | 5 | [`electronic_resistor_0402_10000_ohm`](https://oom.lt/electronic_resistor_0402_10000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R2, R15 | 2 | [`electronic_resistor_0402_1000_ohm`](https://oom.lt/electronic_resistor_0402_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R3, R4 | 2 | [`electronic_resistor_0402_4700_ohm`](https://oom.lt/electronic_resistor_0402_4700_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
@@ -59,6 +61,7 @@ OOMP matched **32 of 45 eligible references (71.1%)**. Those matches cover 20 di
 | R9 | 1 | [`electronic_resistor_0402_33000_ohm`](https://oom.lt/electronic_resistor_0402_33000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R10 | 1 | [`electronic_resistor_0402_100_ohm`](https://oom.lt/electronic_resistor_0402_100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | R11, R12 | 2 | [`electronic_resistor_0402_5100_ohm`](https://oom.lt/electronic_resistor_0402_5100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| U3 | 1 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g) | Catalogue order code or supplier number, footprint and pad count agree. | unmatched |
 
 ### Unmatched parts
 
@@ -69,13 +72,10 @@ OOMP matched **32 of 45 eligible references (71.1%)**. Those matches cover 20 di
 | J1 | THING_PLUS | THING_PLUS | No supported OOMP component family could be inferred. |
 | J2 | LiPo | JST-2-SMD | Component family was inferred, but package size was not. |
 | J5 | USB-C | USB-C-16P-4LAYER-ISOLATED | Component family was inferred, but package size was not. |
-| Q1 | 3.1A/30V/105mΩ | SOT23-3 | Component family was inferred, but package size was not. |
-| Q2 | MBT3904DW1T1 | SC70-6 | Component family was inferred, but package size was not. |
 | S1 | SW1/RESET | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | S2 | SW2/BOOT | TACTILE_SWITCH_SMD_4.6X2.8MM | No supported OOMP component family could be inferred. |
 | U1 | AW-CU488 | LGA150_AW-CU488 | No supported OOMP component family could be inferred. |
 | U2 | CP210X | QFN24 | No supported OOMP component family could be inferred. |
-| U3 | XC6222B331MR-G | SOT23-5 | No supported OOMP component family could be inferred. |
 | U4 | MCP73831 | SOT23-5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -92,7 +92,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=113898) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_thing_plus_aw_cu488_spark_fun_azure_wave_module_thing_plus_aw_cu488_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [thing_plus](../../navigation/board_pattern/mcu_breakout/thing_plus/README.md) / [example_0001](../board_pattern_mcu_breakout_thing_plus/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [example_0003](../board_pattern_mcu/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun Azure Wave Module Thing Plus AW CU488 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -147,7 +147,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B6 · Linear regulator · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=113898&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [xc6222](../../navigation/functional_block/power_supply/linear_regulator/xc6222/README.md) / [example_0003](../functional_block_power_supply_linear_regulator_xc6222/example/example_0003/README.md)<br>↳ Input bypass · C7 1.0uF · VIN to GND<br>↳ Output bypass · C1 10uF · 3.3V to GND<br>↳ Output bypass · C10 1.0uF · 3.3V to GND | U3 XC6222B331MR-G (unmatched) · [C10 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C7 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_0402_10_micro_farad) |
+| [B6 · Linear regulator · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=113898&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [xc6222](../../navigation/functional_block/power_supply/linear_regulator/xc6222/README.md) / [example_0003](../functional_block_power_supply_linear_regulator_xc6222/example/example_0003/README.md)<br>↳ Input bypass · C7 1.0uF · VIN to GND<br>↳ Output bypass · C1 10uF · 3.3V to GND<br>↳ Output bypass · C10 1.0uF · 3.3V to GND | [U3 XC6222B331MR-G](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_torex_xc6222b331mr_g) · [C10 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C7 1.0uF](https://oom.lt/electronic_capacitor_0402_1_micro_farad) · [C1 10uF](https://oom.lt/electronic_capacitor_0402_10_micro_farad) |
 
 <a name="circuit-6"></a>
 ### Capacitor · 2 × 4.7uF
@@ -194,7 +194,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B23 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=113898&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0161](../functional_block_analog_transistor/example/example_0161/README.md) | Q1 3.1A/30V/105mΩ (unmatched) |
+| [B23 · Transistor · Q1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=113898&block=B23)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [transistor](../../navigation/functional_block/analog/transistor/README.md) / [example_0161](../functional_block_analog_transistor/example/example_0161/README.md) | [Q1 3.1A/30V/105mΩ](https://oom.lt/electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7) |
 
 <a name="circuit-11"></a>
 ### Charger · U4 · MCP73831
@@ -267,7 +267,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B39 · Boot control · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=113898&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot_control](../../navigation/functional_block/programming/boot_control/README.md) / [example_0001](../functional_block_programming_boot_control/example/example_0001/README.md) | Q2 MBT3904DW1T1 (unmatched) |
+| [B39 · Boot control · Q2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=113898&block=B39)<br>[functional_block](../../navigation/functional_block/README.md) / [programming](../../navigation/functional_block/programming/README.md) / [boot_control](../../navigation/functional_block/programming/boot_control/README.md) / [example_0001](../functional_block_programming_boot_control/example/example_0001/README.md) | [Q2 MBT3904DW1T1](https://oom.lt/electronic_transistor_sot_363_6_bipolar_npn_dual_general_purpose_40_volt_200_milliamp_onsemi_mbt3904dw1t1g) |
 
 <a name="circuit-20"></a>
 ### Reset · S1 · SW1/RESET

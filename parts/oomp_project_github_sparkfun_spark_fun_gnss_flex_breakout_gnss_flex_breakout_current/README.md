@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **88 of 92 eligible references (95.7%)**. Those matches cover 33 distinct catalogue entries. The matcher excluded 225 other references. The PCB contains 210 footprints. The last render placed 51 component models. Check model coverage for D7, D13, D1, J12, J5, J10, D9, J6, D12, TR2, J2, J11, D14, F1, J13, D10, D20, U5, J7, D15, U3, D11, U4, J14, J9, J1, J8, D8, D16, TP12, TP14, TP10, TP9. The match total includes 8 mounting holes. The component BOM excludes them.
+OOMP matched **88 of 88 eligible references (100.0%)**. Those matches cover 33 distinct catalogue entries. The matcher excluded 229 other references. The PCB contains 210 footprints. The last render placed 51 component models. Check model coverage for D7, D13, D1, J12, J5, J10, D9, J6, D12, TR2, J2, J11, D14, F1, J13, D10, D20, U5, J7, D15, U3, D11, U4, J14, J9, J1, J8, D8, D16, TP12, TP14, TP10, TP9. The match total includes 8 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -75,12 +75,7 @@ OOMP matched **88 of 92 eligible references (95.7%)**. Those matches cover 33 di
 
 ### Unmatched parts
 
-| Reference | Source value | Footprint | Why the match failed |
-| --- | --- | --- | --- |
-| TP9 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP10 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP12 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
-| TP14 | 1.25mm | SparkFun-Connector:TestPoint-1.25mm | No supported OOMP component family could be inferred. |
+Every eligible reference has an accepted OOMP match.
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -96,7 +91,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=440156) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_gnss_flex_breakout_gnss_flex_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [breakout](../../navigation/board_pattern/gnss/breakout/README.md) / [example_0003](../board_pattern_gnss_breakout/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0012](../board_pattern_gnss/example/example_0012/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="GNSS Flex Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "b48048326117dc9e64f090f9716b15171141445be7a90195b9da587b8b90f00b",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "041dbdeb0c840251167eb2bb6d95854f5128e9ad30f37fb50d030a045ee3d518",
   "pcb_sha256": "874d21de2a264e5cc238fc9823567a0fae05afd10c4ea1d87a47e1a67771157f",
   "references": {
     "#GND1": {
@@ -718,21 +718,22 @@
       "candidates": []
     },
     "U2": {
-      "status": "unmatched",
-      "accepted": false,
-      "oomp_id": null,
-      "confidence": 0.0,
-      "proposed_oomp_id": null,
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g",
       "inferred": {
-        "kind": null,
+        "kind": "ic",
         "package_size": null,
         "value": "CH340G",
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Catalogue order code or supplier number, footprint and pad count agree."
       ],
-      "candidates": []
+      "candidates": [],
+      "identity_scope": "exact_order"
     },
     "U4": {
       "status": "unmatched",

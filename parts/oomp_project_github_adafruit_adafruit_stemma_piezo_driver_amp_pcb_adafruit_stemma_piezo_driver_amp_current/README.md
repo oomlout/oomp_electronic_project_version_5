@@ -79,7 +79,7 @@ The last fabrication report lists **298 DRC violations** (47 errors and 251 warn
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=1ec6c2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_stemma_piezo_driver_amp_pcb_adafruit_stemma_piezo_driver_amp_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [piezo](../../navigation/board_pattern/drive/piezo/README.md) / [example_0001](../board_pattern_drive_piezo/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [piezo](../../navigation/board_pattern/drive/piezo/README.md) / [example_0001](../board_pattern_drive_piezo/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit STEMMA Piezo Driver Amp modules">](oomp_normalized/presentation/module_square.svg)
 

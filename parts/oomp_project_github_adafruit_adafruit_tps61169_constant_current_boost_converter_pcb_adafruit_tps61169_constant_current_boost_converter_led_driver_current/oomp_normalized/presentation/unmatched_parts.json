@@ -1,5 +1,5 @@
 {
-  "count": 8,
+  "count": 6,
   "components": [
     {
       "reference": "D2",
@@ -56,8 +56,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
-            "score": 0.3732,
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.3852,
             "reasons": [
               "same component family"
             ]
@@ -171,80 +171,6 @@
       "generated_directory": "components/R2"
     },
     {
-      "reference": "R5",
-      "fields": {
-        "reference": "R5",
-        "value": "2.1 ohm",
-        "footprint": "0603-NO",
-        "library_id": "working-eagle-import:RESISTOR_0603_NOOUT",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": "electronic_resistor_0603_2_1_ohm",
-        "inferred": {
-          "kind": "resistor",
-          "package_size": "0603",
-          "value": "2.1 ohm",
-          "mpn": null
-        },
-        "reasons": [
-          "The exact normalized component is not present in the OOMP parts directory."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_resistor_0603_2_2_ohm",
-            "score": 0.9843,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_2_7_ohm",
-            "score": 0.922,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_4_3_ohm",
-            "score": 0.779,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0603_4_7_ohm",
-            "score": 0.752,
-            "reasons": [
-              "same component family",
-              "same package size",
-              "nearby normalized value"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0805_2_2_ohm",
-            "score": 0.7312,
-            "reasons": [
-              "same component family",
-              "nearby normalized value"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/R5"
-    },
-    {
       "reference": "SW2",
       "fields": {
         "reference": "SW2",
@@ -272,35 +198,6 @@
         "candidates": []
       },
       "generated_directory": "components/SW2"
-    },
-    {
-      "reference": "U3",
-      "fields": {
-        "reference": "U3",
-        "value": "TPS61169",
-        "footprint": "SC70-5",
-        "library_id": "working-eagle-import:VREG_BOOST_5PIN_SC70",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": null,
-          "package_size": null,
-          "value": "TPS61169",
-          "mpn": null
-        },
-        "reasons": [
-          "No supported OOMP component family could be inferred."
-        ],
-        "candidates": []
-      },
-      "generated_directory": "components/U3"
     },
     {
       "reference": "X1",

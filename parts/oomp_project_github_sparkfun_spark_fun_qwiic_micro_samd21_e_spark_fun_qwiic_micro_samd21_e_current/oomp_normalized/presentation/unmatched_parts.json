@@ -1,5 +1,5 @@
 {
-  "count": 8,
+  "count": 7,
   "components": [
     {
       "reference": "D1",
@@ -56,8 +56,8 @@
             ]
           },
           {
-            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
-            "score": 0.4461,
+            "oomp_id": "electronic_diode_schottky_sod_323_onsemi_nsr0320mw2t1g",
+            "score": 0.4512,
             "reasons": [
               "same component family"
             ]
@@ -123,71 +123,6 @@
         "candidates": []
       },
       "generated_directory": "components/J6"
-    },
-    {
-      "reference": "Q1",
-      "fields": {
-        "reference": "Q1",
-        "value": "3.1A/30V/105mΩ",
-        "footprint": "SOT23-3",
-        "library_id": "working-eagle-import:MOSFET_PCH-DMG2307L",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "transistor",
-          "package_size": null,
-          "value": "3.1A/30V/105mΩ",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
-            "score": 0.1351,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-            "score": 0.1293,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_220_3_mosfet_n_channel_enhancement_mode_100_volt_127_amp_infineon_technologies_irfb4310zpbf",
-            "score": 0.128,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf",
-            "score": 0.1268,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
-            "score": 0.1223,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/Q1"
     },
     {
       "reference": "S1",
@@ -262,17 +197,40 @@
         "accepted": false,
         "oomp_id": null,
         "confidence": 0.0,
-        "proposed_oomp_id": null,
+        "proposed_oomp_id": "electronic_ic_memory_serial_flash_32_megabit_soic_8_wide_winbond_w25q32fvssig",
         "inferred": {
-          "kind": null,
+          "kind": "ic",
           "package_size": null,
           "value": "W25Q32FV",
           "mpn": null
         },
         "reasons": [
-          "No supported OOMP component family could be inferred."
+          "different contact centres; verify mirrored pin numbering"
         ],
-        "candidates": []
+        "candidates": [
+          {
+            "oomp_id": "electronic_ic_memory_serial_flash_32_megabit_soic_8_wide_winbond_w25q32fvssig",
+            "score": 0.9,
+            "reasons": [
+              "different contact centres; verify mirrored pin numbering"
+            ]
+          }
+        ],
+        "variant_review": {
+          "decision": "review",
+          "geometry": "48b7e8d2537e",
+          "wiring": "c22194c81ace",
+          "footprint": "different contact centres",
+          "deviations": {
+            "x_mm": 0.0,
+            "y_mm": 0.3363,
+            "w_percent": 6.21538462,
+            "h_percent": 4.72615385
+          },
+          "contacts": "consistent",
+          "order_confirmed": false,
+          "reason": "different contact centres; verify mirrored pin numbering"
+        }
       },
       "generated_directory": "components/U2"
     },

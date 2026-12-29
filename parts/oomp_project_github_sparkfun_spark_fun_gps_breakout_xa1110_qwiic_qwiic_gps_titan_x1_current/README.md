@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **22 of 27 eligible references (81.5%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 31 other references. The PCB contains 38 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
+OOMP matched **22 of 26 eligible references (84.6%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 32 other references. The PCB contains 38 footprints. Assembly placement coverage is unavailable. The match total includes 2 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -43,8 +43,7 @@ OOMP matched **22 of 27 eligible references (81.5%)**. Those matches cover 14 di
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
 | B1 | 6.8MM_COIN_CELL | BATTCON-6.8MM | No supported OOMP component family could be inferred. |
-| D2 | 0.5A/40V/420mV | SOD-323 | Component family was inferred, but package size was not. |
-| JP1 | JUMPER-SMT_3_2-NC_PASTE_SILK | SMT-JUMPER_3_2-NC_PASTE_SILK | No supported OOMP component family could be inferred. |
+| D2 | 0.5A/40V/420mV | SOD-323 | different land dimensions |
 | L1 | 33nH/±5%/500mA | 0603 | No supported OOMP component family could be inferred. |
 | U1 | Titan X1 GPS | TITAN_X1_GPS | No supported OOMP component family could be inferred. |
 
@@ -62,7 +61,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d0db7f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_gps_breakout_xa1110_qwiic_qwiic_gps_titan_x1_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [i2c_uart](../../navigation/board_pattern/gnss/i2c_uart/README.md) / [example_0004](../board_pattern_gnss_i2c_uart/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [gnss](../../navigation/board_pattern/gnss/README.md) / [example_0034](../board_pattern_gnss/example/example_0034/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic GPS Titan X1 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -79,7 +78,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Backup · B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d0db7f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0026](../functional_block_battery_backup/example/example_0026/README.md) | B1 6.8MM_COIN_CELL (unmatched) · [R5 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · D2 0.5A/40V/420mV (unmatched) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
+| [B1 · Backup · B1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d0db7f&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [backup](../../navigation/functional_block/battery/backup/README.md) / [example_0026](../functional_block_battery_backup/example/example_0026/README.md) | B1 6.8MM_COIN_CELL (unmatched) · [R5 1k](https://oom.lt/electronic_resistor_0603_1000_ohm) · [D2 0.5A/40V/420mV](https://oom.lt/electronic_diode_schottky_sod_323f_nexperia_pmeg4005ej_115) (candidate) · [C3 1.0uF](https://oom.lt/electronic_capacitor_0603_1_micro_farad) |
 
 <a name="circuit-2"></a>
 ### Qwiic · I²C · J2 · Qwiic Right Angle

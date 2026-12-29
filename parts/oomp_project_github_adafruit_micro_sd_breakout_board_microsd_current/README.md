@@ -75,7 +75,7 @@ The last fabrication report lists **64 DRC violations** (11 errors and 53 warnin
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=cf81ae) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_micro_sd_breakout_board_microsd_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [memory](../../navigation/board_pattern/memory/README.md) / [spi](../../navigation/board_pattern/memory/spi/README.md) / [example_0006](../board_pattern_memory_spi/example/example_0006/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [storage](../../navigation/board_pattern/storage/README.md) / [sd_card](../../navigation/board_pattern/storage/sd_card/README.md) / [example_0003](../board_pattern_storage_sd_card/example/example_0003/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="MicroSD Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

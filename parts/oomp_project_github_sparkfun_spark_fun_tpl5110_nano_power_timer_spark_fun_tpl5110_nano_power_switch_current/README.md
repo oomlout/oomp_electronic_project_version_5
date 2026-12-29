@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **4 of 15 eligible references (26.7%)**. Those matches cover 4 distinct catalogue entries. The matcher excluded 57 other references. The PCB contains 62 footprints. The last render placed 4 component models. Check model coverage for Q1, SW1, U1, R7, R1, R4, S1, J1, R3, R5.
+OOMP matched **8 of 15 eligible references (53.3%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 57 other references. The PCB contains 62 footprints. The last render placed 4 component models. Check model coverage for Q1, SW1, U1, R7, R1, R4, S1, J1, R3, R5.
 
 ### Matched parts
 
@@ -41,7 +41,11 @@ OOMP matched **4 of 15 eligible references (26.7%)**. Those matches cover 4 dist
 | --- | ---: | --- | --- | --- |
 | D1 | 1 | [`electronic_led_0603_red`](https://oom.lt/electronic_led_0603_red) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 | J2 | 1 | [`electronic_connector_header_2_54_mm_pitch_through_hole_6_pin`](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_6_pin) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R1 | 1 | [`electronic_resistor_0603_16200_ohm`](https://oom.lt/electronic_resistor_0603_16200_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R2 | 1 | [`electronic_resistor_0603_22000_ohm`](https://oom.lt/electronic_resistor_0603_22000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
+| R3 | 1 | [`electronic_resistor_0603_93100_ohm`](https://oom.lt/electronic_resistor_0603_93100_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
+| R4 | 1 | [`electronic_resistor_0603_124000_ohm`](https://oom.lt/electronic_resistor_0603_124000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
+| R5 | 1 | [`electronic_resistor_0603_169000_ohm`](https://oom.lt/electronic_resistor_0603_169000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | unmatched |
 | R6 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | placed |
 
 ### Unmatched parts
@@ -50,10 +54,6 @@ OOMP matched **4 of 15 eligible references (26.7%)**. Those matches cover 4 dist
 | --- | --- | --- | --- |
 | J1 | JST_2MM_MALE | JST-2-SMD | No supported OOMP component family could be inferred. |
 | Q1 | 1.1A/60V/600mΩ | SOT23-3 | Component family was inferred, but package size was not. |
-| R1 | 16.2k | 0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R3 | 93.1k | 0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R4 | 124k | 0603 | The exact normalized component is not present in the OOMP parts directory. |
-| R5 | 169K | 0603 | The exact normalized component is not present in the OOMP parts directory. |
 | R7 |   | 0603 | The component value could not be normalized into an OOMP ID. |
 | R8 |   | AXIAL-0.3 | Component family was inferred, but package size was not. |
 | S1 | MOMENTARY-SWITCH-SPST-SMD-5.2MM-TALL | TACTILE_SWITCH_SMD_5.2MM | No supported OOMP component family could be inferred. |
@@ -74,7 +74,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_tpl5110_nano_power_timer_spark_fun_tpl5110_nano_power_switch_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power_switch](../../navigation/board_pattern/power_switch/README.md) / [timer](../../navigation/board_pattern/power_switch/timer/README.md) / [example_0001](../board_pattern_power_switch_timer/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [power](../../navigation/board_pattern/power/README.md) / [switch](../../navigation/board_pattern/power/switch/README.md) / [example_0004](../board_pattern_power_switch/example/example_0004/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Spark Fun TPL5110 Nano Power Switch modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -89,7 +89,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Timing · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [timing](../../navigation/functional_block/configuration/timing/README.md) / [example_0006](../functional_block_configuration_timing/example/example_0006/README.md) | SW1 DIP-06 (unmatched) · R1 16.2k (unmatched) · [R2 22k](https://oom.lt/electronic_resistor_0603_22000_ohm) · R3 93.1k (unmatched) · R4 124k (unmatched) · R5 169K (unmatched) · R7   (unmatched) · R8 ~ (unmatched) |
+| [B1 · Timing · SW1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=9bd48c&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [configuration](../../navigation/functional_block/configuration/README.md) / [timing](../../navigation/functional_block/configuration/timing/README.md) / [example_0006](../functional_block_configuration_timing/example/example_0006/README.md) | SW1 DIP-06 (unmatched) · [R1 16.2k](https://oom.lt/electronic_resistor_0603_16200_ohm) · [R2 22k](https://oom.lt/electronic_resistor_0603_22000_ohm) · [R3 93.1k](https://oom.lt/electronic_resistor_0603_93100_ohm) · [R4 124k](https://oom.lt/electronic_resistor_0603_124000_ohm) · [R5 169K](https://oom.lt/electronic_resistor_0603_169000_ohm) · R7   (unmatched) · R8 ~ (unmatched) |
 
 <a name="circuit-2"></a>
 ### Indicator · D1 · RED

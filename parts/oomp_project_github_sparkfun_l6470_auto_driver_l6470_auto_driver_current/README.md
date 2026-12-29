@@ -33,7 +33,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **14 of 32 eligible references (43.8%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 26 other references. The PCB contains 39 footprints. The last render placed 10 component models. Check model coverage for U1, JP9, C3, SJ3, JP3, C8, JP7, JP6, D1, JP1, C2, JP4, JP2, JP5, SJ2, JP8, SJ1. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **14 of 29 eligible references (48.3%)**. Those matches cover 8 distinct catalogue entries. The matcher excluded 29 other references. The PCB contains 39 footprints. The last render placed 10 component models. Check model coverage for U1, JP9, C3, SJ3, JP3, C8, JP7, JP6, D1, JP1, C2, JP4, JP2, JP5, SJ2, JP8, SJ1. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -52,7 +52,7 @@ OOMP matched **14 of 32 eligible references (43.8%)**. Those matches cover 8 dis
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C2 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
+| C2 | 10uF | EIA3216 | Need 16 V, 10% and tantalum evidence beyond case size and capacitance. |
 | C3 | 100uF | NIC_10X10.5_CAP | Component family was inferred, but package size was not. |
 | C8 | 47uF | EIA3528 | Component family was inferred, but package size was not. |
 | D1 | BAV99 | SOT23-3 | Component family was inferred, but package size was not. |
@@ -65,10 +65,7 @@ OOMP matched **14 of 32 eligible references (43.8%)**. Those matches cover 8 dis
 | JP7 | M023.5MM | SCREWTERMINAL-3.5MM-2 | No supported OOMP component family could be inferred. |
 | JP8 | M023.5MM | SCREWTERMINAL-3.5MM-2 | No supported OOMP component family could be inferred. |
 | JP9 | M023.5MM | SCREWTERMINAL-3.5MM-2 | No supported OOMP component family could be inferred. |
-| R4 | 200k | 3362U | Component family was inferred, but package size was not. |
-| SJ1 | JUMPER-PAD-3-2OF3_NC_BY_PASTE | PAD-JUMPER-3-2OF3_NC_BY_PASTE_YES_SILK_FULL_BOX | No supported OOMP component family could be inferred. |
-| SJ2 | 2PT_GND_TIE | 2PT_GND_TIE | No supported OOMP component family could be inferred. |
-| SJ3 | JUMPER-PAD-3-2OF3_NC_BY_PASTE | PAD-JUMPER-3-2OF3_NC_BY_PASTE_YES_SILK_FULL_BOX | No supported OOMP component family could be inferred. |
+| R4 | 200k | 3362U | PCB pad count or mounting type conflicts with the inferred part. |
 | U1 | L6470 | HTSSOP28 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
@@ -85,7 +82,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f2b60) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_l6470_auto_driver_l6470_auto_driver_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [driver](../../navigation/board_pattern/driver/README.md) / [stepper](../../navigation/board_pattern/driver/stepper/README.md) / [example_0002](../board_pattern_driver_stepper/example/example_0002/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [drive](../../navigation/board_pattern/drive/README.md) / [stepper](../../navigation/board_pattern/drive/stepper/README.md) / [example_0002](../board_pattern_drive_stepper/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="L6470 Auto Driver modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -121,7 +118,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 | [B5 · Capacitor · C4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f2b60&block=B5)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0981](../functional_block_analog_capacitor/example/example_0981/README.md) | [C4 0.22uF](https://oom.lt/electronic_capacitor_0603_220_nano_farad) |
 | [B6 · Capacitor · C3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f2b60&block=B6)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0982](../functional_block_analog_capacitor/example/example_0982/README.md) | C3 100uF (unmatched) |
 | [B7 · Capacitor · C7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f2b60&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0983](../functional_block_analog_capacitor/example/example_0983/README.md) | [C7 10nF](https://oom.lt/electronic_capacitor_0603_10_nano_farad) |
-| [B8 · Capacitor · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f2b60&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0984](../functional_block_analog_capacitor/example/example_0984/README.md) | C2 10uF (unmatched) |
+| [B8 · Capacitor · C2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=3f2b60&block=B8)<br>[functional_block](../../navigation/functional_block/README.md) / [analog](../../navigation/functional_block/analog/README.md) / [capacitor](../../navigation/functional_block/analog/capacitor/README.md) / [example_0984](../functional_block_analog_capacitor/example/example_0984/README.md) | [C2 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) (candidate) |
 
 <a name="circuit-5"></a>
 ### Resistor · 2 × 10k · 100

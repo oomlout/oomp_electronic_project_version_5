@@ -76,7 +76,7 @@ The last fabrication report lists **60 DRC violations** (8 errors and 52 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=87fa78) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_tca4307_pcb_adafruit_tca4307_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c_buffer](../../navigation/board_pattern/interface/i2c_buffer/README.md) / [example_0001](../board_pattern_interface_i2c_buffer/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [i2c_buffer](../../navigation/board_pattern/interface/i2c_buffer/README.md) / [example_0001](../board_pattern_interface_i2c_buffer/example/example_0001/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit TCA4307 modules">](oomp_normalized/presentation/module_square.svg)
 

@@ -1,5 +1,5 @@
 {
-  "count": 8,
+  "count": 7,
   "components": [
     {
       "reference": "C1",
@@ -219,71 +219,6 @@
       "generated_directory": "components/JP17"
     },
     {
-      "reference": "Q1",
-      "fields": {
-        "reference": "Q1",
-        "value": "2.5A/30V",
-        "footprint": "SOT23-3",
-        "library_id": "working-eagle-import:MOSFET-PCHANNELDMG2307L",
-        "mpn": "",
-        "manufacturer": ""
-      },
-      "match": {
-        "status": "unmatched",
-        "accepted": false,
-        "oomp_id": null,
-        "confidence": 0.0,
-        "proposed_oomp_id": null,
-        "inferred": {
-          "kind": "transistor",
-          "package_size": null,
-          "value": "2.5A/30V",
-          "mpn": null
-        },
-        "reasons": [
-          "Component family was inferred, but package size was not."
-        ],
-        "candidates": [
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_3_amp_infineon_technologies_irlml5203trpbf",
-            "score": 0.1217,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_523_mosfet_p_channel_enhancement_mode_20_volt_2_8_amp_cbi_bc2301t_2_8a",
-            "score": 0.1184,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
-            "score": 0.1181,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_30_volt_1_2_amp_infineon_technologies_irlml2803trpbf",
-            "score": 0.1178,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_transistor_to_252_mosfet_n_channel_enhancement_mode_600_volt_2_amp_vishay_intertech_irfrc20trlpbf",
-            "score": 0.1175,
-            "reasons": [
-              "same component family"
-            ]
-          }
-        ]
-      },
-      "generated_directory": "components/Q1"
-    },
-    {
       "reference": "R4",
       "fields": {
         "reference": "R4",
@@ -310,6 +245,13 @@
         ],
         "candidates": [
           {
+            "oomp_id": "electronic_resistor_0805_0_3_ohm",
+            "score": 0.2025,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
             "oomp_id": "electronic_resistor_0201_0_ohm",
             "score": 0.1508,
             "reasons": [
@@ -332,13 +274,6 @@
           },
           {
             "oomp_id": "electronic_resistor_0805_0_ohm",
-            "score": 0.1508,
-            "reasons": [
-              "same component family"
-            ]
-          },
-          {
-            "oomp_id": "electronic_resistor_0805_3_ohm",
             "score": 0.1508,
             "reasons": [
               "same component family"

@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **89 of 130 eligible references (68.5%)**. Those matches cover 34 distinct catalogue entries. The matcher excluded 251 other references. The PCB contains 248 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **93 of 119 eligible references (78.2%)**. Those matches cover 37 distinct catalogue entries. The matcher excluded 262 other references. The PCB contains 248 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -56,6 +56,9 @@ OOMP matched **89 of 130 eligible references (68.5%)**. Those matches cover 34 d
 | R25 | 1 | [`electronic_resistor_0402_1000000_ohm`](https://oom.lt/electronic_resistor_0402_1000000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R26 | 1 | [`electronic_resistor_0402_100000_ohm`](https://oom.lt/electronic_resistor_0402_100000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | ST1, ST2, ST3, ST4 | 4 | [`mechanical_mounting_hole_3_1_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_1_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U3 | 1 | [`electronic_ic_memory_serial_flash_128_megabit_wson_8_winbond_w25q128jvpim`](https://oom.lt/electronic_ic_memory_serial_flash_128_megabit_wson_8_winbond_w25q128jvpim) | Catalogue order code or supplier number, footprint and pad count agree. | awaiting render |
+| U6, U7 | 2 | [`electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr`](https://oom.lt/electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
+| U8 | 1 | [`electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10`](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | U10, U11 | 2 | [`electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33`](https://oom.lt/electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_23_5_richtek_rt9080_33) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 
 ### Unmatched parts
@@ -82,25 +85,10 @@ OOMP matched **89 of 130 eligible references (68.5%)**. Those matches cover 34 d
 | SW1 | BOOT | SparkFun-Switch:Push_SMD_5.2x5.2mm_h2.5mm | No supported OOMP component family could be inferred. |
 | SW2 | RESET | SparkFun-Switch:Push_SMD_5.2x5.2mm_h2.5mm | No supported OOMP component family could be inferred. |
 | SW3 | USER | SparkFun-Switch:Push_SMD_5.2x5.2mm_h2.5mm | No supported OOMP component family could be inferred. |
-| TP1 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP2 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP3 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP4 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP5 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP6 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP7 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP8 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP9 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP10 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
-| TP11 | 1.0mm | SparkFun-Connector:TestPoint-1.0mm | No supported OOMP component family could be inferred. |
 | U1 | RP2350B | SparkFun-Semiconductor-Standard:QFN-80-1EP_10x10mm_P0.4mm_EP3.4x3.4mm | No supported OOMP component family could be inferred. |
 | U2 | RM2 | SparkFun-RF:RM2_Tight | No supported OOMP component family could be inferred. |
-| U3 | W25Q128JVPIM | SparkFun-Semiconductor-Standard:WDFN-8_6x5mm-SkinnyCenterPad | No supported OOMP component family could be inferred. |
 | U4 | APS6404L-3SQR-ZR | SparkFun-Semiconductor-Standard:USON-8_3x2mm-SkinnyCenterPad | No supported OOMP component family could be inferred. |
 | U5 | AP63357DV-7 | SparkFun-Semiconductor-Standard:PowerVFDFN-13 | No supported OOMP component family could be inferred. |
-| U6 | LM66200 | SparkFun-Semiconductor-Standard:SOT-583-8 | No supported OOMP component family could be inferred. |
-| U7 | LM66200 | SparkFun-Semiconductor-Standard:SOT-583-8 | No supported OOMP component family could be inferred. |
-| U8 | MAX17048 | SparkFun-Semiconductor-Standard:DFN-8 | No supported OOMP component family could be inferred. |
 | U9 | MCP73831 | SparkFun-Semiconductor-Standard:SOT23-5 | No supported OOMP component family could be inferred. |
 | Y1 | 12MHz | SparkFun-Clock:Crystal_SMD_2.5x2.0mm | Component family was inferred, but package size was not. |
 
@@ -118,7 +106,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=933e6f) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_spark_fun_io_t_red_board_rp2350_spark_fun_io_t_red_board_rp2350_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu_breakout](../../navigation/board_pattern/mcu_breakout/README.md) / [rp2350](../../navigation/board_pattern/mcu_breakout/rp2350/README.md) / [example_0001](../board_pattern_mcu_breakout_rp2350/example/example_0001/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [mcu](../../navigation/board_pattern/mcu/README.md) / [rp2350](../../navigation/board_pattern/mcu/rp2350/README.md) / [example_0002](../board_pattern_mcu_rp2350/example/example_0002/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="SparkFun IoT RedBoard - RP2350 modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -282,7 +270,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B48 · Fuel gauge · U8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=933e6f&block=B48)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0023](../functional_block_battery_fuel_gauge/example/example_0023/README.md) | U8 MAX17048 (unmatched) |
+| [B48 · Fuel gauge · U8](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=933e6f&block=B48)<br>[functional_block](../../navigation/functional_block/README.md) / [battery](../../navigation/functional_block/battery/README.md) / [fuel_gauge](../../navigation/functional_block/battery/fuel_gauge/README.md) / [example_0023](../functional_block_battery_fuel_gauge/example/example_0023/README.md) | [U8 MAX17048](https://oom.lt/electronic_ic_power_management_battery_fuel_gauge_tdfn_8_maxim_max17048g_plus_t10) |
 
 <a name="circuit-17"></a>
 ### Radio · U2 · RM2
@@ -402,7 +390,7 @@ The connector carries power.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B68 · Flash · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=933e6f&block=B68)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [flash](../../navigation/functional_block/memory/flash/README.md) / [example_0050](../functional_block_memory_flash/example/example_0050/README.md)<br>↳ Local bypass · C19 0.1uF · 3.3V to GND (inferred, 1.23 mm) | U3 W25Q128JVPIM (unmatched) |
+| [B68 · Flash · U3](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=933e6f&block=B68)<br>[functional_block](../../navigation/functional_block/README.md) / [memory](../../navigation/functional_block/memory/README.md) / [flash](../../navigation/functional_block/memory/flash/README.md) / [example_0050](../functional_block_memory_flash/example/example_0050/README.md)<br>↳ Local bypass · C19 0.1uF · 3.3V to GND (inferred, 1.23 mm) | [U3 W25Q128JVPIM](https://oom.lt/electronic_ic_memory_serial_flash_128_megabit_wson_8_winbond_w25q128jvpim) |
 | [B76 · Local bypass for U3 (inferred) · C19](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=933e6f&block=B76)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [bypass](../../navigation/functional_block/power_supply/bypass/README.md) / [example_0943](../functional_block_power_supply_bypass/example/example_0943/README.md) | [C19 0.1uF](https://oom.lt/electronic_capacitor_0402_100_nano_farad) |
 
 <a name="circuit-33"></a>
@@ -490,8 +478,8 @@ A bypass capacitor sits between a rail and its return.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B88 · Polarity · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=933e6f&block=B88)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [polarity](../../navigation/functional_block/power_supply/polarity/README.md) / [example_0002](../functional_block_power_supply_polarity/example/example_0002/README.md) | U6 LM66200 (unmatched) |
-| [B89 · Polarity · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=933e6f&block=B89)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [polarity](../../navigation/functional_block/power_supply/polarity/README.md) / [example_0003](../functional_block_power_supply_polarity/example/example_0003/README.md) | U7 LM66200 (unmatched) |
+| [B88 · Polarity · U6](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=933e6f&block=B88)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [polarity](../../navigation/functional_block/power_supply/polarity/README.md) / [example_0002](../functional_block_power_supply_polarity/example/example_0002/README.md) | [U6 LM66200](https://oom.lt/electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr) |
+| [B89 · Polarity · U7](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=933e6f&block=B89)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [polarity](../../navigation/functional_block/power_supply/polarity/README.md) / [example_0003](../functional_block_power_supply_polarity/example/example_0003/README.md) | [U7 LM66200](https://oom.lt/electronic_ic_power_management_dual_ideal_diode_sot_583_8_texas_instruments_lm66200drlr) |
 
 <a name="circuit-43"></a>
 ### Reset · 6V/0.75A/1.5A · RESET

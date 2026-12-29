@@ -1,6 +1,6 @@
 {
-  "catalogue_sha256": "5bacce08573d666f6ea813e174c4a5293c86e24d50a1de916d678ecfa5a090e7",
-  "analysis_sha256": "3c468ed1a128ad8e817caae83710b5a090610751e8995ff70d56965d3e866f07",
+  "catalogue_sha256": "2a237c4e796d02b7d1e2f49f3df9859493da2f22df19c39f97d28e80cb1083ba",
+  "analysis_sha256": "d38f0794cc2ffbb562f808543037b49756cab61580f18d718841bc7bde5a0f14",
   "pcb_sha256": "25e01794056649e184be6808b32cb9b6559d726aceb0f35be41eeaa3b364cff8",
   "references": {
     "#GND1": {
@@ -740,8 +740,24 @@
       ],
       "candidates": [
         {
+          "oomp_id": "electronic_resistor_1206_1_74_ohm",
+          "score": 0.5392,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
           "oomp_id": "electronic_resistor_0805_1_8_ohm",
           "score": 0.529,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0603_2_1_ohm",
+          "score": 0.4821,
           "reasons": [
             "same component family",
             "nearby normalized value"
@@ -758,22 +774,6 @@
         {
           "oomp_id": "electronic_resistor_0805_0_47_ohm",
           "score": 0.4761,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0603_2_2_ohm",
-          "score": 0.4661,
-          "reasons": [
-            "same component family",
-            "nearby normalized value"
-          ]
-        },
-        {
-          "oomp_id": "electronic_resistor_0805_2_2_ohm",
-          "score": 0.4661,
           "reasons": [
             "same component family",
             "nearby normalized value"
@@ -833,7 +833,7 @@
       "candidates": []
     },
     "SUPPLY2": {
-      "status": "unmatched",
+      "status": "not_applicable",
       "accepted": false,
       "oomp_id": null,
       "confidence": 0.0,
@@ -845,7 +845,7 @@
         "mpn": null
       },
       "reasons": [
-        "No supported OOMP component family could be inferred."
+        "Copper net tie formed on the PCB."
       ],
       "candidates": []
     },

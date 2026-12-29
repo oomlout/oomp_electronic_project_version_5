@@ -17,12 +17,13 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **23 of 34 eligible references (67.6%)**. Those matches cover 13 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 38 footprints. Assembly placement coverage is unavailable.
+OOMP matched **25 of 34 eligible references (73.5%)**. Those matches cover 14 distinct catalogue entries. The matcher excluded 28 other references. The PCB contains 38 footprints. Assembly placement coverage is unavailable.
 
 ### Matched parts
 
 | Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
 | --- | ---: | --- | --- | --- |
+| C1, C3 | 2 | [`electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj`](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 | C2 | 1 | [`electronic_capacitor_0805_1_micro_farad`](https://oom.lt/electronic_capacitor_0805_1_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | C4 | 1 | [`electronic_capacitor_0603_4_7_micro_farad`](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | D1 | 1 | [`electronic_led_0603_green`](https://oom.lt/electronic_led_0603_green) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
@@ -41,8 +42,6 @@ OOMP matched **23 of 34 eligible references (67.6%)**. Those matches cover 13 di
 
 | Reference | Source value | Footprint | Why the match failed |
 | --- | --- | --- | --- |
-| C1 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
-| C3 | 10uF | EIA3216 | The exact normalized component is not present in the OOMP parts directory. |
 | D4 | BA340A | SMA-DIODE | Component family was inferred, but package size was not. |
 | D5 | BA340A | SMA-DIODE | Component family was inferred, but package size was not. |
 | D6 | BA340A | SMA-DIODE | Component family was inferred, but package size was not. |
@@ -67,7 +66,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d7be83) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_bc127_breakout_board_bc127_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [interface](../../navigation/board_pattern/interface/README.md) / [bluetooth](../../navigation/board_pattern/interface/bluetooth/README.md) / [example_0003](../board_pattern_interface_bluetooth/example/example_0003/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [radio](../../navigation/board_pattern/radio/README.md) / [bluetooth](../../navigation/board_pattern/radio/bluetooth/README.md) / [example_0013](../board_pattern_radio_bluetooth/example/example_0013/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="BC127 Breakout modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -83,7 +82,7 @@ Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / 
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Diode or · D4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d7be83&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [diode_or](../../navigation/functional_block/power_supply/diode_or/README.md) / [example_0034](../functional_block_power_supply_diode_or/example/example_0034/README.md) | D4 BA340A (unmatched) · D5 BA340A (unmatched) · D6 BA340A (unmatched) · C3 10uF (unmatched) |
+| [B1 · Diode or · D4](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d7be83&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [diode_or](../../navigation/functional_block/power_supply/diode_or/README.md) / [example_0034](../functional_block_power_supply_diode_or/example/example_0034/README.md) | D4 BA340A (unmatched) · D5 BA340A (unmatched) · D6 BA340A (unmatched) · [C3 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) |
 
 <a name="circuit-2"></a>
 ### Uart · 2 × MOSFET-NCHANNELBSS138
@@ -111,7 +110,7 @@ A linear regulator reduces an input voltage to a regulated output.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B7 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d7be83&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5219](../../navigation/functional_block/power_supply/linear_regulator/mic5219/README.md) / [example_0012](../functional_block_power_supply_linear_regulator_mic5219/example/example_0012/README.md)<br>↳ Output bypass · C1 10uF · 3.3V to GND<br>↳ Output bypass · C2 1uF · 3.3V to GND | U2 MIC5219 3.3V (unmatched) · C1 10uF (unmatched) · [C2 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
+| [B7 · Linear regulator · U2](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d7be83&block=B7)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [linear_regulator](../../navigation/functional_block/power_supply/linear_regulator/README.md) / [mic5219](../../navigation/functional_block/power_supply/linear_regulator/mic5219/README.md) / [example_0012](../functional_block_power_supply_linear_regulator_mic5219/example/example_0012/README.md)<br>↳ Output bypass · C1 10uF · 3.3V to GND<br>↳ Output bypass · C2 1uF · 3.3V to GND | U2 MIC5219 3.3V (unmatched) · [C1 10uF](https://oom.lt/electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj) · [C2 1uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) |
 
 <a name="circuit-5"></a>
 ### Capacitor · C4 · 4.7uF

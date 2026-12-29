@@ -70,7 +70,7 @@ The last fabrication report lists **22 DRC violations** (2 errors and 20 warning
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=d8dc85) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_adafruit_adafruit_trrs_jack_breakout_pcb_adafruit_trrs_jack_breakout_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [passive_adapter](../../navigation/board_pattern/passive_adapter/README.md) / [example_0051](../board_pattern_passive_adapter/example/example_0051/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [adapter](../../navigation/board_pattern/adapter/README.md) / [example_0066](../board_pattern_adapter/example/example_0066/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Adafruit TRRS Jack Breakout modules">](oomp_normalized/presentation/module_square.svg)
 

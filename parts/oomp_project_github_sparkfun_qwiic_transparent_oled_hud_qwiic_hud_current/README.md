@@ -17,7 +17,7 @@ AI-assisted CAD reference. Check connector functions and orientation against the
 
 ## Component matching
 
-OOMP matched **25 of 29 eligible references (86.2%)**. Those matches cover 15 distinct catalogue entries. The matcher excluded 51 other references. The PCB contains 55 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
+OOMP matched **26 of 29 eligible references (89.7%)**. Those matches cover 16 distinct catalogue entries. The matcher excluded 51 other references. The PCB contains 55 footprints. Assembly placement coverage is unavailable. The match total includes 4 mounting holes. The component BOM excludes them.
 
 ### Matched parts
 
@@ -38,6 +38,7 @@ OOMP matched **25 of 29 eligible references (86.2%)**. Those matches cover 15 di
 | R5 | 1 | [`electronic_resistor_0603_1000_ohm`](https://oom.lt/electronic_resistor_0603_1000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R6 | 1 | [`electronic_resistor_0603_47000_ohm`](https://oom.lt/electronic_resistor_0603_47000_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
 | R7 | 1 | [`electronic_resistor_0603_5600_ohm`](https://oom.lt/electronic_resistor_0603_5600_ohm) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+| U1 | 1 | [`electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1`](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1) | Family, package and contact count agree. The catalogue order is representative only. | awaiting render |
 
 ### Unmatched parts
 
@@ -46,7 +47,6 @@ OOMP matched **25 of 29 eligible references (86.2%)**. Those matches cover 15 di
 | D2 | 1A/23V/620mV | SOD-323 | Component family was inferred, but package size was not. |
 | J4 | WISECHIP_HUD_FPC | SERIES6288 | No supported OOMP component family could be inferred. |
 | L1 | 10uH | INDUCTOR_4.7UH | Component family was inferred, but package size was not. |
-| U1 | AP3012 | SOT23-5 | No supported OOMP component family could be inferred. |
 
 [Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
 
@@ -62,7 +62,7 @@ Fabrication outputs have not been generated.
 
 [Browse by function](../../docs/functional_blocks/README.md) · [Interactive square](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73dbe2) · [PCB and schematic](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_qwiic_transparent_oled_hud_qwiic_hud_current/functional_blocks.html)
 
-Recorded pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display_breakout](../../navigation/board_pattern/display_breakout/README.md) / [i2c](../../navigation/board_pattern/display_breakout/i2c/README.md) / [example_0004](../board_pattern_display_breakout_i2c/example/example_0004/README.md)
+Board pattern · [board_pattern](../../navigation/board_pattern/README.md) / [display](../../navigation/board_pattern/display/README.md) / [example_0012](../board_pattern_display/example/example_0012/README.md)
 
 [<img src="oomp_normalized/presentation/module_square.svg" width="640" alt="Qwiic HUD modules">](oomp_normalized/presentation/module_square.svg)
 
@@ -81,7 +81,7 @@ A switching converter changes the supply voltage.
 
 | Circuit and taxonomy | Components |
 |---|---|
-| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73dbe2&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0012](../functional_block_power_supply_switching_converter_boost/example/example_0012/README.md) | U1 AP3012 (unmatched) · L1 10uH (unmatched) · D2 1A/23V/620mV (unmatched) · [R6 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R7 5.6k](https://oom.lt/electronic_resistor_0603_5600_ohm) · [C7 1.0uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C8 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C9 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
+| [B1 · Switching converter · U1](https://oomlout.github.io/oomp_electronic_project_version_5/functional_blocks/squares/?board=73dbe2&block=B1)<br>[functional_block](../../navigation/functional_block/README.md) / [power_supply](../../navigation/functional_block/power_supply/README.md) / [switching_converter](../../navigation/functional_block/power_supply/switching_converter/README.md) / [boost](../../navigation/functional_block/power_supply/switching_converter/boost/README.md) / [example_0012](../functional_block_power_supply_switching_converter_boost/example/example_0012/README.md) | [U1 AP3012](https://oom.lt/electronic_ic_power_management_boost_converter_adjustable_sot_23_5_diodes_incorporated_ap3012ktr_g1) · L1 10uH (unmatched) · D2 1A/23V/620mV (unmatched) · [R6 47k](https://oom.lt/electronic_resistor_0603_47000_ohm) · [R7 5.6k](https://oom.lt/electronic_resistor_0603_5600_ohm) · [C7 1.0uF](https://oom.lt/electronic_capacitor_0805_1_micro_farad) · [C8 4.7uF](https://oom.lt/electronic_capacitor_0603_4_7_micro_farad) · [C9 0.1uF](https://oom.lt/electronic_capacitor_0603_100_nano_farad) |
 
 <a name="circuit-2"></a>
 ### Reset · R1 · 10k
