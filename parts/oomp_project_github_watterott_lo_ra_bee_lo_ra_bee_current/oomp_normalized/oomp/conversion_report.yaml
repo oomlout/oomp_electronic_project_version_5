@@ -1,0 +1,221 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 57fc4f7358bed413f64c0715c5d187c8a5c7bab129055541f53fe1f9190f9732
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bnr5giof\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: fc852d53618001a963b2047759167a1c6d64fb380b6c79723b56b9a42e0314ca
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bnr5giof\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 5e23b31bd91e85030d5e84c68e616fa05480c956285129f0dfafafbbda9c46bc
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bnr5giof\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: 60a1945c5266c185c33021d5145b5421ce0faab8efcca104f14564c44f4b37bc
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bnr5giof\oomp_project_input\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: 67485b90b8869e62b37e64a36e1f52c6fe1f45e90a2be0f4df8154755e27497b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bnr5giof\oomp_project_input\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bnr5giof\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bnr5giof\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 7e7b47c032839ce37f19391044648a02ee7edea0a2f11e014a6f58efd73fed9b
+  working.kicad_sch: 5e7b3d070a4617ed45ff4b38a95df235a62efe5d6933758884321b9442105426
+  working.kicad_pro: 5e23b31bd91e85030d5e84c68e616fa05480c956285129f0dfafafbbda9c46bc
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 12
+  symbols_converted: 0
+  symbols_skipped: 19
+footprints:
+- reference: LOGO2
+  source: working-import-fps:OSHW_6X70
+  status: skipped
+  reason: No approved OOMP match.
+- reference: XBEE0
+  source: working-import-fps:XBEE_TP
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ANT0
+  source: working-import-fps:PAD-1.00-1.60
+  status: skipped
+  reason: No approved OOMP match.
+- reference: LOGO3
+  source: working-import-fps:SPARK_2MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: working-import-fps:C0402
+  status: skipped
+  oomp_id: electronic_resistor_0402_100000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 20e965bf-3f68-486b-9223-3348d50f44d8
+- reference: R1
+  source: working-import-fps:C0402
+  status: skipped
+  oomp_id: electronic_resistor_0402_100000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 2c713a9c-cfd4-466f-9066-4d0203739754
+- reference: C1
+  source: working-import-fps:C0402
+  status: skipped
+  oomp_id: electronic_capacitor_0402_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 570b170e-de9b-41cb-a559-2a75d76b8132
+- reference: X2
+  source: working-import-fps:PASSER_07MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: X3
+  source: working-import-fps:PASSER_07MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: IC1
+  source: working-import-fps:RFM9X
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C2
+  source: working-import-fps:C0402
+  status: skipped
+  oomp_id: electronic_capacitor_0402_4_7_micro_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: c4737d81-ada3-42cc-b22f-2b5ceecc6e19
+- reference: X1
+  source: working-import-fps:PASSER_07MM
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#+3V7'
+  source: working-eagle-import:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - ANT0
+  source: working-eagle-import:PAD-1.00-1.60
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: working-eagle-import:CAPACITOR-0402
+  status: skipped
+  oomp_id: electronic_capacitor_0402_4_7_micro_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 0dcf383d-1a6c-47b6-9e82-7ef3042727cf
+  file: kicad_file.kicad_sch
+- references:
+  - '#GND3'
+  source: working-eagle-import:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - LOGO2
+  source: working-eagle-import:OSHW_LOGOX0070
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: working-eagle-import:CAPACITOR-0402
+  status: skipped
+  oomp_id: electronic_capacitor_0402_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 3eff41a5-273d-478f-8a31-9ba6907f7660
+  file: kicad_file.kicad_sch
+- references:
+  - X2
+  source: working-eagle-import:PASSER-07
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - X1
+  source: working-eagle-import:PASSER-07
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#+3V1'
+  source: working-eagle-import:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - IC1
+  source: working-eagle-import:RFM9XW
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#+3V3'
+  source: working-eagle-import:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#+3V5'
+  source: working-eagle-import:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: working-eagle-import:RESISTOR-0402
+  status: skipped
+  oomp_id: electronic_resistor_0402_100000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 9afa2ebc-1076-4600-b11b-6de6b592b522
+  file: kicad_file.kicad_sch
+- references:
+  - LOGO3
+  source: working-eagle-import:LOGO_SPARK-2
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#GND15'
+  source: working-eagle-import:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - X3
+  source: working-eagle-import:PASSER-07
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: working-eagle-import:RESISTOR-0402
+  status: skipped
+  oomp_id: electronic_resistor_0402_100000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: b1e3e951-f3db-4476-ad3e-a7fec81e5ecd
+  file: kicad_file.kicad_sch
+- references:
+  - XBEE0
+  source: working-eagle-import:XBEE-TP
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FRAME1'
+  source: working-eagle-import:FRAME-A4L
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 12
+  netlist_nets: 26
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

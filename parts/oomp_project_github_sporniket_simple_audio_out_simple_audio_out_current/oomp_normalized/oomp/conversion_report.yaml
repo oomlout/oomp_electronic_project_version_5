@@ -1,0 +1,166 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: fd842de0d8efd26c114752ac6c7daf7f05f29e64704f553bbe87f3aaac30d3f4
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-730mkmrl\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: b988c264e22a398f517cecf8b824104ed8e8eb321bfefdf290433ca607090ffc
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-730mkmrl\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 808d0f72b28fd745809e35fd6a990632cc4281052cb09a9db5d54250fd01147a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-730mkmrl\oomp_project_input\data\kicad_file.kicad_pro
+  fp-lib-table:
+    sha256: 2208f5587cfba7e203d9038c613b91f4abd942b59f69c4b8db0a150c9e6691ad
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-730mkmrl\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: c081f21defa7cf1cc5b2879e0f44d51d2783cefaab6097cffb6b32630cebce64
+  working.kicad_sch: 746f4549f0227fefc4e6edb84ee6c368b3541408b67ea4bd64c377fffe61e365
+  working.kicad_pro: 808d0f72b28fd745809e35fd6a990632cc4281052cb09a9db5d54250fd01147a
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 2bb1ba16da0459e120e982293a40b5e58844ccfb0a397d90a5000910762ba9a3
+summary:
+  footprints_converted: 0
+  footprints_skipped: 14
+  symbols_converted: 1
+  symbols_skipped: 11
+footprints:
+- reference: Q1
+  source: Package_TO_SOT_THT:TO-92_Inline_Wide
+  status: skipped
+  reason: No approved OOMP match.
+- reference: LS1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: cliparts:logo--cc--cc
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H1
+  source: holes:MountingHole_3.5mm_room_1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: cliparts:logo--cc--zero
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: commons-passives_THT:Passive_THT_resistor_W2.54mm_L10.16mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H4
+  source: MountingHole:MountingHole_3.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H2
+  source: MountingHole:MountingHole_3.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H3
+  source: holes:MountingHole_3.5mm_room_1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: RV1
+  source: Potentiometer_THT:Potentiometer_Runtron_RM-065_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: Capacitor_THT:CP_Radial_D10.0mm_P3.80mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: cliparts:logo--cc--zero
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: a161ec95-e8af-46f1-95bb-09e8223ee6c3
+- reference: G***
+  source: cliparts:logo--cc--cc
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#FLG02'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H3
+  source: Mechanical:MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - RV1
+  source: Device:R_Potentiometer_US
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG01'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: Device:C_Polarized_US
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: Transistor_BJT:2N3904
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_01x04
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  linked_uuid: 8315de47-9195-47ed-8df6-de58be567bd3
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: Mechanical:MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Device:R_Small_US
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - LS1
+  source: Device:Speaker
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H2
+  source: Mechanical:MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H4
+  source: Mechanical:MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 10
+  netlist_nets: 6
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

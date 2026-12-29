@@ -1,0 +1,181 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 85ff53c54037fcafc999ce54d86b03c22a19b7f108963648944004406b46c198
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ek591ve7\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 1e94e2460c713690c56a519f0605731be1e1d47cdcc5e9af08b7d0f1056c16b6
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ek591ve7\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 6d3ad11f335112e63eab53c30bc598c8a2b5755a0e4a2edd5854d8ca41c116b2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ek591ve7\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: e7a2f59af528ff23a3e31aa72496ac01de463e64a3b82b3d9c05b29ddcf9a82d
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ek591ve7\oomp_project_input\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: 9ea90d040ab70675a42fb16f30ee95a1536b75e4e07db89bbfd62d97782059f7
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ek591ve7\oomp_project_input\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ek591ve7\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ek591ve7\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 7626e44d522622c8bf9b33ee7c83bf69f0429931b37a9c42ee3c200f149be793
+  working.kicad_sch: bcb1a97a2180ac4232828c969a42c5586e94c40cce2ceaf8d110f7b1512626fd
+  working.kicad_pro: 6d3ad11f335112e63eab53c30bc598c8a2b5755a0e4a2edd5854d8ca41c116b2
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 13
+  symbols_converted: 0
+  symbols_skipped: 13
+footprints:
+- reference: UNK_HOLE_1
+  source: working-import-fps:dummyfp1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: UNK_HOLE_0
+  source: working-import-fps:dummyfp0
+  status: skipped
+  reason: No approved OOMP match.
+- reference: IC1
+  source: working-import-fps:SO8
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: working-import-fps:C0402
+  status: skipped
+  oomp_id: electronic_capacitor_0402_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 4cdc7615-82b8-445b-8e5b-2a3aab8ff1a8
+- reference: C2A0
+  source: working-import-fps:C0402
+  status: skipped
+  oomp_id: electronic_capacitor_0402_1_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 75d3e70c-9bf8-4ade-b68f-4db53b50bdbe
+- reference: P+0
+  source: working-import-fps:5-2,5
+  status: skipped
+  reason: No approved OOMP match.
+- reference: X2
+  source: working-import-fps:PASSER_07MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P-0
+  source: working-import-fps:5-2,5
+  status: skipped
+  reason: No approved OOMP match.
+- reference: X1
+  source: working-import-fps:PASSER_07MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: working-import-fps:MA03-1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C2B0
+  source: working-import-fps:C0603
+  status: skipped
+  reason: No approved OOMP match.
+- reference: LOGO3
+  source: working-import-fps:SPARK_TPLACE_S
+  status: skipped
+  reason: No approved OOMP match.
+- reference: LOGO2
+  source: working-import-fps:OSHW_6X70
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - C2B0
+  source: working-eagle-import:CAPACITOR-0603
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - X1
+  source: working-eagle-import:PASSER-07
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - LOGO2
+  source: working-eagle-import:OSHW_LOGOX0070
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - X2
+  source: working-eagle-import:PASSER-07
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: working-eagle-import:CAPACITOR-0402
+  status: skipped
+  oomp_id: electronic_capacitor_0402_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 7a31a996-ecc9-42b9-8411-8493e63f2ed5
+  file: kicad_file.kicad_sch
+- references:
+  - P+0
+  source: working-eagle-import:WIREPADSMD5-2,5
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P-0
+  source: working-eagle-import:WIREPADSMD5-2,5
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - LOGO3
+  source: working-eagle-import:LOGO-S_PLACE_S
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: working-eagle-import:MA03-1
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FRAME2'
+  source: working-eagle-import:FRAME-A4L
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - IC1
+  source: working-eagle-import:ACS724LLCTR
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#GND1'
+  source: working-eagle-import:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2A0
+  source: working-eagle-import:CAPACITOR-0402
+  status: skipped
+  oomp_id: electronic_capacitor_0402_1_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: e6ee4d67-b347-4650-a0ec-64ed2e4016b3
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 11
+  netlist_nets: 6
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

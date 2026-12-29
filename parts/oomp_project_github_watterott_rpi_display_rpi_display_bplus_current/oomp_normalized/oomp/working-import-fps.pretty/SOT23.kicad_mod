@@ -1,0 +1,160 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SOT23"
+		(layer "F.Cu")
+		(descr "SMALL OUTLINE TRANSISTOR\n\nreflow soldering")
+		(property "Reference" "REF**"
+			(at -1.905 -1.9684 0)
+			(layer "F.SilkS")
+			(uuid "e04baa1e-31de-4d89-8127-ce20a17c9144")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SOT23"
+			(at -1.905 3.2384 0)
+			(layer "F.Fab")
+			(uuid "94f1b1a1-a9c4-4f4c-b959-7af1666191bc")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5322c327-4a7c-4b64-904c-5c12ef12ede3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40fe0927-0249-4936-822d-fcd0740ef702")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.422 -0.7234)
+			(end 1.422 -0.7234)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "38599d0d-8c74-4bae-a49e-a1405823cc74")
+		)
+		(fp_line
+			(start -1.422 0.7234)
+			(end -1.422 -0.7234)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2daeaf91-5083-4d80-a148-b24aef1dd9dc")
+		)
+		(fp_line
+			(start 1.422 -0.7234)
+			(end 1.422 0.7234)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5aaf8b2b-32fb-4caf-b8ce-33e018ac64ad")
+		)
+		(fp_line
+			(start 1.422 0.7234)
+			(end -1.422 0.7234)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "eaf2c37e-d8d6-4f15-bc1d-88e080217772")
+		)
+		(fp_poly
+			(pts
+				(xy -1.1684 1.3588) (xy -0.7112 1.3588) (xy -0.7112 0.7746) (xy -1.1684 0.7746)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "f2170695-ae93-42e5-a4fa-0023ed6df501")
+		)
+		(fp_poly
+			(pts
+				(xy -0.2286 -0.7746) (xy 0.2286 -0.7746) (xy 0.2286 -1.3588) (xy -0.2286 -1.3588)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "2b29eef9-c478-41c4-a4be-765e84f240ff")
+		)
+		(fp_poly
+			(pts
+				(xy 0.7112 1.3588) (xy 1.1684 1.3588) (xy 1.1684 0.7746) (xy 0.7112 0.7746)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "5e408dd0-6343-4f12-956b-2528228f7c88")
+		)
+		(pad "1" smd rect
+			(at -0.95 1.1317)
+			(size 1 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "028aff88-4e9d-4630-b412-efdee6ca9c7d")
+		)
+		(pad "2" smd rect
+			(at 0.95 1.1317)
+			(size 1 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "0acee861-14e5-4ae0-89b9-1a8b0a63fa70")
+		)
+		(pad "3" smd rect
+			(at 0 -1.1317)
+			(size 1 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "24a83c70-5714-49b8-888c-4e1193d62ede")
+		)
+		(embedded_fonts no)
+	)
+)

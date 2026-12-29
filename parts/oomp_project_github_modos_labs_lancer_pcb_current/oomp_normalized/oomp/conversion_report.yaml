@@ -1,0 +1,85 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 9741784d2c154d01eec43cb939fdd2093f8dedb2b0fa675a2b8138ec5c79d553
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_e8vzefg\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 0385eb0cc332005dc1b033cd1c3279eb51d58d6f5e08d77f497795a971718aca
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_e8vzefg\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 264baab45e83a3575f4f729bd8fc89af67860eb4de65b65f8e7db23d96cd7881
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_e8vzefg\oomp_project_input\data\kicad_file.kicad_pro
+  sym-lib-table:
+    sha256: de42cd4ed18b789c7ec28454b9f15ee7c12f23d18bca7c5ad91f08199d0448bf
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_e8vzefg\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: ad67859ec2d030c7ad937a37bdeee8c74a175ecc33b34ba494301a556301cc4e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_e8vzefg\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: ea14be93780de6480dbfe9fab6bbc567dd9d01ceeaad606c88b3d6940b640740
+  working.kicad_sch: 868f4a6d0a8d9bacee3e06fc2f235c52faf638c762439c89420fdb45f2d21923
+  working.kicad_pro: 264baab45e83a3575f4f729bd8fc89af67860eb4de65b65f8e7db23d96cd7881
+  sym-lib-table: d22b267e0be30f150cd4a02c1a7a4943dcf72d169a5fffb761d83c50ae080da1
+  fp-lib-table: a499c1f973e60e28da3d939b42026790f19f5143b342e159695789120435efe3
+summary:
+  footprints_converted: 0
+  footprints_skipped: 3
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: J101
+  source: footprints:USB_A_Wuerth_614008235023_Vertical_Stacked
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J103
+  source: footprints:PinHeader_1x04_P1.27mm_Horizontal_Alt
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J102
+  source: footprints:PinHeader_1x04_P1.27mm_Horizontal_Alt
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR0101'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J102
+  source: Connector_Generic:Conn_01x04
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J103
+  source: Connector_Generic:Conn_01x04
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J101
+  source: Connector:USB_A_Stacked
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 7
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

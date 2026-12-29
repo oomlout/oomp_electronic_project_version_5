@@ -1,0 +1,106 @@
+id: oomp_project_github_devnithw_stm32_devboard_stm32_board_current
+title: stm32 board
+manufacturer: devnithw
+revision: current
+function:
+- microcontroller
+function_source: inferred
+complexity: moderate
+interface:
+- interface_digital_i2c
+- interface_digital_uart
+- interface_digital_usb
+- interface_programming_swd
+form_factor: []
+block_part_id:
+- functional_block_clock_crystal
+- functional_block_connector_i2c_header
+- functional_block_connector_uart
+- functional_block_connector_usb_micro_b
+- functional_block_controller_microcontroller_stm32
+- functional_block_power_supply_regulator
+- functional_block_programming_debugger
+functional_blocks: available
+width: 37.0
+height: 32.8
+components: 28
+pins: 21
+layers: 2
+tracks: 198
+vias: 23
+sheet_count: 1
+net_count: 47
+plots:
+- F.Cu
+- B.Cu
+- B.Paste
+- F.Paste
+- B.Silkscreen
+- F.Silkscreen
+- B.Mask
+- F.Mask
+- Edge.Cuts
+- B.CrtYd
+- F.CrtYd
+- B.Fab
+- F.Fab
+schematic_scope: project
+source_hashes_match: true
+source_files: 5
+pcb_hashes_agree: true
+interface_nets: {}
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/working.yaml
+    - config/part_details/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/original/source_manifest.yaml
+    - parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/working.yaml
+    - parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Cross-check connector numbering, signal roles and supplies against schematic pins.
+  explanation:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
+  illustrations:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/oomp_normalized/presentation/previews/board.webp
+    - parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_devnithw_stm32_devboard_stm32_board_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Assess pad and net evidence for an identification guide after the pilot.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  sheet_annotations: pending
+  outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_communication_i2c_bus_pull_up_resistor
+- component_role_connector_usb_receptacle
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_mcu_stm32

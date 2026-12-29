@@ -1,0 +1,118 @@
+id: oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current
+title: CANdiy-FD-Shield v11
+manufacturer: watterott
+revision: current
+function:
+- shield
+function_source: inferred
+complexity: complex
+interface:
+- interface_digital_uart
+- interface_industrial_can
+form_factor: []
+block_part_id:
+- functional_block_communication_can_bus
+- functional_block_connector_arduino_shield
+- functional_block_connector_rj45
+- functional_block_indicator_status
+functional_blocks: available
+width: 69.8118
+height: 53.34
+components: 51
+pins: 9
+layers: 2
+tracks: 292
+vias: 213
+sheet_count: 1
+net_count: 214
+plots:
+- F.Cu
+- In1.Cu
+- In2.Cu
+- In3.Cu
+- In4.Cu
+- In5.Cu
+- In6.Cu
+- In7.Cu
+- In8.Cu
+- In9.Cu
+- In10.Cu
+- In11.Cu
+- In12.Cu
+- In13.Cu
+- In14.Cu
+- B.Cu
+- F.Paste
+- B.Paste
+- F.Silkscreen
+- B.Silkscreen
+- F.Mask
+- B.Mask
+- Edge.Cuts
+- F.CrtYd
+- B.CrtYd
+- F.Fab
+- B.Fab
+schematic_scope: project
+source_hashes_match: true
+source_files: 3
+pcb_hashes_agree: true
+interface_nets:
+  CAN:
+  - CANH
+  - CANL
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/working.yaml
+    - config/part_details/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/original/source_manifest.yaml
+    - parts/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/working.yaml
+    - parts/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Resolve blank pin nets against the schematic.
+  explanation:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
+  illustrations:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/oomp_normalized/presentation/previews/board.webp
+    - parts/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_watterott_candiy_shield_candiy_fd_shield_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Assess pad and net evidence for an identification guide after the pilot.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  sheet_annotations: pending
+  outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_local_bypass_capacitor
+board_pattern:
+- board_pattern_interface_can

@@ -1,0 +1,108 @@
+id: oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current
+title: ESP-WROOM02-Breakout v10
+manufacturer: watterott
+revision: current
+function:
+- breakout
+function_source: inferred
+complexity: moderate
+interface:
+- interface_digital_uart
+- interface_digital_usb
+form_factor: []
+block_part_id:
+- functional_block_communication_usb_uart
+- functional_block_connector_header_power_data
+- functional_block_connector_usb_micro_b
+- functional_block_controller_microcontroller_esp8266
+- functional_block_indicator_status
+- functional_block_power_supply_linear_regulator
+- functional_block_programming_boot
+functional_blocks: available
+width: 40.64
+height: 27.94
+components: 38
+pins: 37
+layers: 2
+tracks: 309
+vias: 52
+sheet_count: 1
+net_count: 34
+plots:
+- F.Cu
+- B.Cu
+- F.Paste
+- B.Paste
+- F.Silkscreen
+- B.Silkscreen
+- F.Mask
+- B.Mask
+- Edge.Cuts
+- F.CrtYd
+- B.CrtYd
+- F.Fab
+- B.Fab
+schematic_scope: project
+source_hashes_match: true
+source_files: 3
+pcb_hashes_agree: true
+interface_nets: {}
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/working.yaml
+    - config/part_details/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/original/source_manifest.yaml
+    - parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/working.yaml
+    - parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Resolve blank pin nets against the schematic.
+  explanation:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
+  illustrations:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/oomp_normalized/presentation/previews/board.webp
+    - parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_watterott_esp_wroom_breakout_esp_wroom02_breakout_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Assess pad and net evidence for an identification guide after the pilot.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  sheet_annotations: pending
+  outline_overlay: pending
+orientation:
+- Landscape
+connector_standard: []
+component_role:
+- component_role_connector_usb_data_line_protection
+- component_role_connector_usb_receptacle
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+- component_role_programming_reset_bias_resistor
+board_pattern:
+- board_pattern_mcu_esp8266

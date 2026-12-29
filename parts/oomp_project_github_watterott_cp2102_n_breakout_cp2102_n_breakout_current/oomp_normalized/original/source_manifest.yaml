@@ -1,0 +1,17 @@
+format: eagle
+upstream_repository: https://github.com/watterott/CP2102N-Breakout.git
+upstream_commit: 5ee5a8a3bf90f1b67c816f5c41f6d24b259d0ba0
+upstream_ref: 5ee5a8a3bf90f1b67c816f5c41f6d24b259d0ba0
+upstream_design: hardware/CP2102N-Breakout_v10
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/watterott/CP2102N-Breakout/5ee5a8a3bf90f1b67c816f5c41f6d24b259d0ba0/hardware/CP2102N-Breakout_v10.brd
+  sha256: 11ff23df69a38201c22857bf3d2e3449789f4825b98930f34781f16ca450811c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/watterott/CP2102N-Breakout/5ee5a8a3bf90f1b67c816f5c41f6d24b259d0ba0/hardware/CP2102N-Breakout_v10.sch
+  sha256: 8c0f24f12cae97b7b8f61401ac3dcde2728a43111c3c7e1b278cd0f6c6de5fb1
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/watterott/CP2102N-Breakout/5ee5a8a3bf90f1b67c816f5c41f6d24b259d0ba0/README.md
+  sha256: 646f0208ea956a2dc66f3a9848ce2a1176fabd73b07ee8da0b2b61eb3fc085ee
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

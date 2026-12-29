@@ -1,0 +1,35 @@
+format: kicad
+upstream_repository: https://github.com/justbuchanan/oasis.git
+upstream_commit: 8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6
+upstream_ref: 8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6
+upstream_design: pcb/ledboard/ledboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/pcb/ledboard/ledboard.kicad_pcb
+  sha256: 363af99c9c81fbaec5b0d1c5e018fe33240b8bf2c68d39391b7e7528130a94fe
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/pcb/ledboard/ledboard.kicad_sch
+  sha256: cce1e6d43345bfdb8dfd6d7709a9c313b19c875d108b5cbb8a650df4da090fac
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/pcb/ledboard/ledboard.kicad_pro
+  sha256: d370cac66dd2c4ccf7ab5836c90270f669e62467537265a65f55fd739f616eea
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/pcb/ledboard/fp-lib-table
+  sha256: 63ffe09640115a79a98b20f82fa93a235ae56d02a304c06f421b2331778737b1
+- path: ledboard.kicad_dru
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/pcb/ledboard/ledboard.kicad_dru
+  sha256: c128deaa2d8046124a50e4e507de96d21969918a635148cc901410575a59dfe9
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/pcb/ledboard/sym-lib-table
+  sha256: b2c6e8711872b761b4cd9490366c2ffa1a5b880bbdd064b6407d5723ae92dcc4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/LICENSE
+  sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/README.md
+  sha256: bc81c4385ceb2bca2e62b19534b7a92f47bc9c413f7838172b85ca40323d7c8a
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/pcb/README.md
+  sha256: aaa5ef6ff0c8fff6fb9b1b8bb8e98e0e4210b191533fceca9d48e1fa977efec2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

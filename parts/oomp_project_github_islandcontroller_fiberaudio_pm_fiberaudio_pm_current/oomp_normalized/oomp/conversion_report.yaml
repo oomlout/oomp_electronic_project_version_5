@@ -1,0 +1,172 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: b958ebf64167fec28a806835fa98a482bec8193c6a8c2e57cfed830775d44b14
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0ez61kr3\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: ba1616b44ee80ccdf44efef23777288b95bf123186f2c7b129c8aa177ca492f4
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0ez61kr3\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 14f7245e0529fe2641d9550baf5a71f2c095100fb0c2d2f8d95677eb5e5ba782
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0ez61kr3\oomp_project_input\data\kicad_file.kicad_pro
+  sym-lib-table:
+    sha256: a668c8e8fd8ff0c24fe3b2d773c61e1febb8ad86442abd10e2acaabbb2cbd55b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0ez61kr3\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 9b0821ea9af6d4e00b762c09ab8edb96ffd3bafbd89cd882b8caecb41c5a215b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0ez61kr3\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 36e4add66cec82ec3d579c8fb2a025070331cfcca4b5c743d81d0c21b446f200
+  working.kicad_sch: 6b74187fb8fb06a7c569a9cb99a1dad6f2d4f4bc6bb7a240e07e3b7f96c8335d
+  working.kicad_pro: 14f7245e0529fe2641d9550baf5a71f2c095100fb0c2d2f8d95677eb5e5ba782
+  sym-lib-table: 08c13e01d1adc8931b7abbdef0ad5aae1fa0727e2a629f80560d48706d7812d2
+  fp-lib-table: 8543e2674e3bf57e656da8aa6c5068d6099f2fbe5f5ea476b567c55bcca0a8a2
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 2
+  symbols_skipped: 12
+footprints:
+- reference: C32
+  source: Capacitor_SMD:C_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0805_33_pico_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 2fa3b9e2-48e3-48a3-883d-af1470028e44
+- reference: C31
+  source: Capacitor_SMD:C_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 71bb1936-f47f-4273-a64b-6b0e60da6d4c
+- reference: C21
+  source: Capacitor_SMD:C_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 8b2618c7-87cf-4f43-aab8-5696aee4b08c
+- reference: J1
+  source: custom:PinHeader_1x06_P2.54mm_Horizontal_Mirrored
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 996c5205-1dbd-45d2-bb39-59fa9ea5b538
+- reference: J3
+  source: custom:Everlight_T10W
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: custom:Everlight_T10W
+  status: skipped
+  reason: No approved OOMP match.
+- reference: L31
+  source: Inductor_SMD:L_0805_2012Metric
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF**
+  source: Symbol:CE-Logo_8.5x6mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#FLG03'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C21
+  source: Device:C
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 346e426d-487b-46c9-b9b6-f030fe08ac14
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_01x06
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  linked_uuid: 5104ca61-c6de-4ab3-b9af-3f90ad91ce11
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG01'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C31
+  source: Device:C
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 6cd0daab-12ce-4643-9878-f19752b066cf
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: custom:PLT237_T10WH
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - L31
+  source: Device:L
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG02'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: custom:PLR237_T10BK
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C32
+  source: Device:C
+  status: converted
+  oomp_id: electronic_capacitor_0805_33_pico_farad
+  target: OOMP:electronic_capacitor_0805_33_pico_farad
+  linked_uuid: d6384622-d5d0-4cc2-ad84-5bb9ceb9c949
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 7
+  netlist_nets: 11
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

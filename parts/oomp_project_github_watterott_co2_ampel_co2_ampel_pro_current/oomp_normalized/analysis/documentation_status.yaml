@@ -1,0 +1,123 @@
+id: oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current
+title: CO2-Ampel-Pro v12
+manufacturer: watterott
+revision: current
+function:
+- sensor_breakout
+- microcontroller
+- breakout
+function_source: inferred
+complexity: complex
+interface:
+- interface_digital_i2c
+- interface_digital_spi
+- interface_digital_uart
+- interface_programming_swd
+form_factor: []
+block_part_id:
+- functional_block_audio_buzzer
+- functional_block_connector_i2c_qwiic
+- functional_block_connector_usb_type_c
+- functional_block_controller_microcontroller
+- functional_block_indicator_status
+- functional_block_lighting_addressable_led
+- functional_block_power_supply_linear_regulator_3_3_volt
+- functional_block_programming_debug_port
+- functional_block_radio_lora
+- functional_block_radio_wifi
+- functional_block_security_authentication
+- functional_block_sensor_environmental_carbon_dioxide
+- functional_block_sensor_environmental_pressure
+- functional_block_sensor_optical
+functional_blocks: available
+width: 73.025
+height: 74.0
+components: 74
+pins: 52
+layers: 2
+tracks: 874
+vias: 211
+sheet_count: 3
+net_count: 50
+plots:
+- F.Cu
+- B.Cu
+- F.Paste
+- B.Paste
+- F.Silkscreen
+- B.Silkscreen
+- F.Mask
+- B.Mask
+- Edge.Cuts
+- F.CrtYd
+- B.CrtYd
+- F.Fab
+- B.Fab
+schematic_scope: project
+source_hashes_match: true
+source_files: 3
+pcb_hashes_agree: true
+interface_nets: {}
+status:
+  identification:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/working.yaml
+    - config/part_details/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/original/source_manifest.yaml
+    - parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/oomp_normalized/presentation/bom.csv
+    next_action: Confirm the board marking against the source revision.
+  mechanical:
+    state: verified
+    evidence:
+    - config/part_details/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/working.yaml
+    - parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/oomp_normalized/presentation/images/dimensions_a4.pdf
+    - parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/oomp_normalized/generated_reference.json
+    - parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/oomp_normalized/mcp_assets/layers.json
+    next_action: Check printed dimensions and hole centres against the physical board.
+  electrical:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/oomp_normalized/presentation/bom.csv
+    - parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/oomp_normalized/presentation/pinout.csv
+    - parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/oomp_normalized/mcp_assets/schematic/sheets.pdf
+    - parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/oomp_normalized/mcp_assets/schematic/netlist.json
+    - parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/oomp_normalized/mcp_assets/layers.json
+    - parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/oomp_normalized/mcp_assets/routing.json
+    next_action: Resolve blank pin nets against the schematic.
+  explanation:
+    state: inferred
+    evidence:
+    - parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/oomp_normalized/analysis/functional_blocks.yaml
+    - parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Check each proposed block against schematic terminals.
+  illustrations:
+    state: partial
+    evidence:
+    - parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/oomp_normalized/presentation/previews/board.webp
+    - parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/oomp_normalized/presentation/board_reference.pdf
+    - parts/oomp_project_github_watterott_co2_ampel_co2_ampel_pro_current/oomp_normalized/presentation/functional_blocks.png
+    next_action: Assess pad and net evidence for an identification guide after the pilot.
+  review:
+    state: missing
+    evidence: []
+    next_action: Obtain a named, dated documentation review with scope and findings.
+applicability:
+  sheet_annotations: pending
+  outline_overlay: pending
+orientation:
+- Near square bounds
+connector_standard:
+- connector_standard_i2c_qwiic
+component_role:
+- component_role_communication_i2c_bus_pull_up_resistor
+- component_role_connector_usb_cc_termination_resistor
+- component_role_connector_usb_receptacle
+- component_role_indicator_current_limiting_resistor
+- component_role_indicator_led
+- component_role_power_supply_input_bypass_capacitor
+- component_role_power_supply_local_bypass_capacitor
+- component_role_power_supply_output_bypass_capacitor
+- component_role_power_supply_regulating_element
+- component_role_programming_reset_bias_resistor
+board_pattern:
+- board_pattern_sensor_environmental_carbon_dioxide

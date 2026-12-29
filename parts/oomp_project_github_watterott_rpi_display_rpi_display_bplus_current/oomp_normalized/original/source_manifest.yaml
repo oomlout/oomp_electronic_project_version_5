@@ -1,0 +1,17 @@
+format: eagle
+upstream_repository: https://github.com/watterott/RPi-Display.git
+upstream_commit: cfaa0ba1c45d2493d1c1b6d4ec2a68555bffa40e
+upstream_ref: cfaa0ba1c45d2493d1c1b6d4ec2a68555bffa40e
+upstream_design: hardware/RPi-Display_Bplus_v10
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/watterott/RPi-Display/cfaa0ba1c45d2493d1c1b6d4ec2a68555bffa40e/hardware/RPi-Display_Bplus_v10.brd
+  sha256: 94d4273cda9856022abf928107d59313b6977e942282fc89343a5c6f2bf253f5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/watterott/RPi-Display/cfaa0ba1c45d2493d1c1b6d4ec2a68555bffa40e/hardware/RPi-Display_Bplus_v10.sch
+  sha256: 07351ff70b4ce1a0ef8f2121fefc454385bf148ef68e979ddfaca1200d4a85aa
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/watterott/RPi-Display/cfaa0ba1c45d2493d1c1b6d4ec2a68555bffa40e/README.md
+  sha256: 00e9b4d8a53ed9bccb07565621f92a3268c15854bdaeed1b87609d5dc1fb322e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
