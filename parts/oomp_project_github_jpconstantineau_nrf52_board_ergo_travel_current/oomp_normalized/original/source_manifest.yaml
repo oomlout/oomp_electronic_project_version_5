@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/jpconstantineau/NRF52-Board.git
+upstream_commit: 9920f663311e9f3d2c9d60dabb2dcbbb2d85e006
+upstream_ref: 9920f663311e9f3d2c9d60dabb2dcbbb2d85e006
+upstream_design: 4x4_backpack/PCB_Choc_Backpack_L/ErgoTravel
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/4x4_backpack/PCB_Choc_Backpack_L/ErgoTravel.kicad_pcb
+  sha256: 889a80c1cbddf73df2158d0df12fdf60e34ceba862d596949eb0aff68f11081e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/4x4_backpack/PCB_Choc_Backpack_L/ErgoTravel.sch
+  sha256: bc5fed21613cdcd550013bd28baa6af8e1ba8b65e0a8b5d414db8dd4ed283bac
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/4x4_backpack/PCB_Choc_Backpack_L/ErgoTravel.pro
+  sha256: 4c12ecc77647e3812ece22cf50faf8595efbc6e50a7f6230aaf2e5a912971c49
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/4x4_backpack/PCB_Choc_Backpack_L/ErgoTravel-cache.lib
+  sha256: 13c7d49d4778a7e425ea38f772e71077ecd60978ca6fba141386a527e551ab63
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/LICENSE
+  sha256: 49f4fe5f5c49277f16cc364a941e98af33917166dfc4ded832dc817e78c578fc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/README.md
+  sha256: b1da47b794841e27823e5e135e3dd0b478021a2c76b089dc000e9d12d60f90fe
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

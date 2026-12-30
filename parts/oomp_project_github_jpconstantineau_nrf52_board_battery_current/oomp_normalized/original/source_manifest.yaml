@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/jpconstantineau/NRF52-Board.git
+upstream_commit: 9920f663311e9f3d2c9d60dabb2dcbbb2d85e006
+upstream_ref: 9920f663311e9f3d2c9d60dabb2dcbbb2d85e006
+upstream_design: Misc PCBs/CR2032_Battery/Battery
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/Misc%20PCBs/CR2032_Battery/Battery.kicad_pcb
+  sha256: eb42b85da655d9a4ec83e60304fb386bae82043f5766650a3653a16d26a181bc
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/Misc%20PCBs/CR2032_Battery/Battery.sch
+  sha256: ff2aa07fbf03998353f0474f033f9b4fe22556049d435ceb0a086919e547984a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/Misc%20PCBs/CR2032_Battery/Battery.pro
+  sha256: e164ec167cd982396e252f9f4dfbbd473a2eb567b42f6013b3a86952e05d3096
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/Misc%20PCBs/CR2032_Battery/Battery-cache.lib
+  sha256: ea0da36a69d0ca64d152f0abf34fe0e05e68d726a0d9a3de46538379ca78b126
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/LICENSE
+  sha256: 49f4fe5f5c49277f16cc364a941e98af33917166dfc4ded832dc817e78c578fc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/README.md
+  sha256: b1da47b794841e27823e5e135e3dd0b478021a2c76b089dc000e9d12d60f90fe
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

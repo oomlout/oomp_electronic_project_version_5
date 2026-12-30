@@ -1,0 +1,35 @@
+format: kicad
+upstream_repository: https://github.com/justbuchanan/oasis.git
+upstream_commit: 8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6
+upstream_ref: 8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6
+upstream_design: pcb/fabricated-boards/mainboard-v0.3/kicad/pcb
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/pcb/fabricated-boards/mainboard-v0.3/kicad/pcb.kicad_pcb
+  sha256: 8e7b8974a4be659fa29fa47462d31e2db3d6a8afdba62193da112bae370f7379
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/pcb/fabricated-boards/mainboard-v0.3/kicad/pcb.kicad_sch
+  sha256: 974276f860d815bc1e4e13cd86cb12a647580cd7a4c457d709e1bc806cb69d28
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/pcb/fabricated-boards/mainboard-v0.3/kicad/pcb.kicad_pro
+  sha256: e580f56b604c9d2f793dcac8ddfaece7c56aa08464dff2ff5c0518bd5644c2fe
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/pcb/fabricated-boards/mainboard-v0.3/kicad/fp-lib-table
+  sha256: 63ffe09640115a79a98b20f82fa93a235ae56d02a304c06f421b2331778737b1
+- path: pcb.kicad_dru
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/pcb/fabricated-boards/mainboard-v0.3/kicad/pcb.kicad_dru
+  sha256: c128deaa2d8046124a50e4e507de96d21969918a635148cc901410575a59dfe9
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/pcb/fabricated-boards/mainboard-v0.3/kicad/sym-lib-table
+  sha256: d50a510f358589f38cf3807a3386f2f9cd6140129bf7828e8a74e8ce6b6c0bd3
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/LICENSE
+  sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/README.md
+  sha256: bc81c4385ceb2bca2e62b19534b7a92f47bc9c413f7838172b85ca40323d7c8a
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/justbuchanan/oasis/8ef01f9a2030bda29e12ec7317bae7ea9cbf4ac6/pcb/README.md
+  sha256: aaa5ef6ff0c8fff6fb9b1b8bb8e98e0e4210b191533fceca9d48e1fa977efec2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

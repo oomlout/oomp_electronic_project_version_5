@@ -60,3 +60,81 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 17bb625389ebc409bc4ae2dda64288463ba88cab6bb8e3cce0c43c255709d241
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4697891215129661fb9d32854cba1b67fd3e5a539d09e75843bb6147059848d6
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SW1
+    value: SW_SPST
+    footprint: footprints:SW_TACT_TS-1145A_C318904
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ProMicro
+    footprint: footprints:Pro_Micro
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BT1
+    value: Battery_Cell
+    footprint: E73:Keystone_1058_1x2032-CoinCell
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: SW_SPDT
+    footprint: E73:SPDT_C128955
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 20.0
+  height: 37.846
+  thickness: 1.6
+  origin:
+  - 118.27
+  - 60.96
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 37.846
+  - - - 0.0
+      - 37.846
+    - - 20.0
+      - 37.846
+  - - - 20.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 20.0
+      - 37.846
+    - - 20.0
+      - 0.0
+  holes:
+  - reference: SW2
+    role: locating
+    x: 8.5
+    y: 2.286
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW2
+    role: locating
+    x: 11.5
+    y: 2.286
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  pins: []
+# END generated CAD

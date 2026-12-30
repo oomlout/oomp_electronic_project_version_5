@@ -60,3 +60,239 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2d23485e17aa5f95b412865231a0f373913cd3ddbcab6fd4cd499a99be1e1a0c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ba48b6ab84131db498674af33ea7f598e379e40adb05c9e5e3f8fbfa53974339
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D3
+    value: DSS34
+    footprint: Diode_SMD:D_SOD-123F
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: U1
+    value: NSi6602B-DSWR
+    footprint: Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R7
+    value: 4.7k
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_4700_ohm
+    candidate: null
+  - reference: C1
+    value: 47u 25v Tant
+    footprint: Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: 4.7k
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_4700_ohm
+    candidate: null
+  - reference: C3
+    value: 4.7u 50v
+    footprint: Capacitor_SMD:C_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_4_7_micro_farad
+    candidate: null
+  - reference: D2
+    value: DSS34
+    footprint: Diode_SMD:D_SOD-123F
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: R3
+    value: 2r2
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2_2_ohm
+    candidate: null
+  - reference: R1
+    value: 20k
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_20000_ohm
+    candidate: null
+  - reference: R2
+    value: 2r2
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2_2_ohm
+    candidate: null
+  - reference: R6
+    value: 2r2
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2_2_ohm
+    candidate: null
+  - reference: D1
+    value: SS520F
+    footprint: Diode_SMD:D_SMA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 2r2
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2_2_ohm
+    candidate: null
+  - reference: R5
+    value: 2r2
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2_2_ohm
+    candidate: null
+  - reference: C4
+    value: 4.7u 50v
+    footprint: Capacitor_SMD:C_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_4_7_micro_farad
+    candidate: null
+  - reference: J3
+    value: Input
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: J1
+    value: Output
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  status: ready
+  width: 23.0
+  height: 36.0
+  thickness: 1.6
+  origin:
+  - 129.0
+  - 94.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 23.0
+      - 0.0
+    - - 23.0
+      - 36.0
+    - - 0.0
+      - 36.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 4.0
+    y: 34.0
+  - reference: J3
+    pin: '2'
+    name: /H
+    net: /H
+    description: PCB net, function unverified
+    side: back
+    x: 6.54
+    y: 34.0
+  - reference: J3
+    pin: '3'
+    name: /L
+    net: /L
+    description: PCB net, function unverified
+    side: back
+    x: 9.08
+    y: 34.0
+  - reference: J3
+    pin: '4'
+    name: /DISABLE
+    net: /DISABLE
+    description: PCB net, function unverified
+    side: back
+    x: 11.62
+    y: 34.0
+  - reference: J3
+    pin: '5'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 14.16
+    y: 34.0
+  - reference: J3
+    pin: '6'
+    name: +15V
+    net: +15V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 16.7
+    y: 34.0
+  - reference: J1
+    pin: '1'
+    name: /PH
+    net: /PH
+    description: PCB net, function unverified
+    side: back
+    x: 7.0
+    y: 2.0
+  - reference: J1
+    pin: '2'
+    name: /PHASE
+    net: /PHASE
+    description: PCB net, function unverified
+    side: back
+    x: 9.54
+    y: 2.0
+  - reference: J1
+    pin: '3'
+    name: PHASE_GROUND
+    net: PHASE_GROUND
+    description: PCB net, function unverified
+    side: back
+    x: 12.08
+    y: 2.0
+  - reference: J1
+    pin: '4'
+    name: /PL
+    net: /PL
+    description: PCB net, function unverified
+    side: back
+    x: 14.62
+    y: 2.0
+# END generated CAD

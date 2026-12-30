@@ -60,3 +60,438 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: aa9ed88cbf06871a844d59af041680f6c8a867ed63350f1881bbadc97cdb061a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0b0ec9f95dbb94e6d408aea0712a29f53b056cb02d3a474ccdaa890051b4e3be
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: F1
+    value: FIDUCIALUFIDUCIAL
+    footprint: Fiducial:Fiducial_0.5mm_Mask1.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: '2171790001'
+    footprint: 217179-0001:2171790001_MOL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CN3
+    value: '~'
+    footprint: Connector_PinHeader_2.00mm:PinHeader_1x06_P2.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CN2
+    value: M12PTH
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CN1
+    value: M12PTH
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 17.7811
+  height: 41.0
+  thickness: 1.6
+  origin:
+  - 139.61
+  - 85.0
+  outline:
+  - - - 17.7811
+      - 0.0
+    - - 0.0011
+      - 0.0
+  - - - 0.0011
+      - 0.0
+    - - 0.0011
+      - 41.0
+  - - - 0.0
+      - 41.0
+    - - 17.78
+      - 41.0
+  - - - 17.78
+      - 41.0
+    - - 17.7811
+      - 0.0
+  holes:
+  - reference: J2
+    role: locating
+    x: 13.21
+    y: 5.585
+    drill_x: 0.6096
+    drill_y: 1.397
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 13.21
+    y: 1.585
+    drill_x: 0.6096
+    drill_y: 1.8034
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 4.57
+    y: 5.585
+    drill_x: 0.6096
+    drill_y: 1.397
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 4.57
+    y: 1.585
+    drill_x: 0.6096
+    drill_y: 1.8034
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: A1/B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.09
+    y: 6.16
+  - reference: J2
+    pin: A4/B9
+    name: /vBUS
+    net: /vBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 11.29
+    y: 6.16
+  - reference: J2
+    pin: A5
+    name: unconnected-(J2-CC1-PadA5)
+    net: unconnected-(J2-CC1-PadA5)
+    description: No named connection in PCB
+    side: front
+    x: 10.14
+    y: 6.16
+  - reference: J2
+    pin: A6
+    name: /DP
+    net: /DP
+    description: PCB net, function unverified
+    side: front
+    x: 9.14
+    y: 6.16
+  - reference: J2
+    pin: A7
+    name: /DN
+    net: /DN
+    description: PCB net, function unverified
+    side: front
+    x: 8.64
+    y: 6.16
+  - reference: J2
+    pin: A8
+    name: unconnected-(J2-SBU1-PadA8)
+    net: unconnected-(J2-SBU1-PadA8)
+    description: No named connection in PCB
+    side: front
+    x: 7.64
+    y: 6.16
+  - reference: J2
+    pin: B1/A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.69
+    y: 6.16
+  - reference: J2
+    pin: B4/A9
+    name: /vBUS
+    net: /vBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.49
+    y: 6.16
+  - reference: J2
+    pin: B5
+    name: unconnected-(J2-CC2-PadB5)
+    net: unconnected-(J2-CC2-PadB5)
+    description: No named connection in PCB
+    side: front
+    x: 7.1399
+    y: 6.16
+  - reference: J2
+    pin: B6
+    name: /DP
+    net: /DP
+    description: PCB net, function unverified
+    side: front
+    x: 8.1399
+    y: 6.16
+  - reference: J2
+    pin: B7
+    name: /DN
+    net: /DN
+    description: PCB net, function unverified
+    side: front
+    x: 9.6399
+    y: 6.16
+  - reference: J2
+    pin: B8
+    name: unconnected-(J2-SBU2-PadB8)
+    net: unconnected-(J2-SBU2-PadB8)
+    description: No named connection in PCB
+    side: front
+    x: 10.6399
+    y: 6.16
+  - reference: CN3
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.89
+    y: 39.25
+  - reference: CN3
+    pin: '2'
+    name: /A4
+    net: /A4
+    description: PCB net, function unverified
+    side: front
+    x: 5.89
+    y: 39.25
+  - reference: CN3
+    pin: '3'
+    name: /A5
+    net: /A5
+    description: PCB net, function unverified
+    side: front
+    x: 7.89
+    y: 39.25
+  - reference: CN3
+    pin: '4'
+    name: /D12
+    net: /D12
+    description: PCB net, function unverified
+    side: front
+    x: 9.89
+    y: 39.25
+  - reference: CN3
+    pin: '5'
+    name: /D13
+    net: /D13
+    description: PCB net, function unverified
+    side: front
+    x: 11.89
+    y: 39.25
+  - reference: CN3
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.89
+    y: 39.25
+  - reference: CN2
+    pin: '1'
+    name: /D10
+    net: /D10
+    description: PCB net, function unverified
+    side: back
+    x: 16.51
+    y: 35.24
+  - reference: CN2
+    pin: '2'
+    name: /MOSI
+    net: /MOSI
+    description: SPI controller data out (inferred)
+    side: back
+    x: 16.51
+    y: 32.7
+  - reference: CN2
+    pin: '3'
+    name: /MISO
+    net: /MISO
+    description: SPI controller data in (inferred)
+    side: back
+    x: 16.51
+    y: 30.16
+  - reference: CN2
+    pin: '4'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: back
+    x: 16.51
+    y: 27.62
+  - reference: CN2
+    pin: '5'
+    name: /A0
+    net: /A0
+    description: PCB net, function unverified
+    side: back
+    x: 16.51
+    y: 25.08
+  - reference: CN2
+    pin: '6'
+    name: /A1
+    net: /A1
+    description: PCB net, function unverified
+    side: back
+    x: 16.51
+    y: 22.54
+  - reference: CN2
+    pin: '7'
+    name: /A2
+    net: /A2
+    description: PCB net, function unverified
+    side: back
+    x: 16.51
+    y: 20.0
+  - reference: CN2
+    pin: '8'
+    name: /A3
+    net: /A3
+    description: PCB net, function unverified
+    side: back
+    x: 16.51
+    y: 17.46
+  - reference: CN2
+    pin: '9'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 16.51
+    y: 14.92
+  - reference: CN2
+    pin: '10'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: back
+    x: 16.51
+    y: 12.38
+  - reference: CN2
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 16.51
+    y: 9.84
+  - reference: CN2
+    pin: '12'
+    name: /RAW
+    net: /RAW
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 16.51
+    y: 7.3
+  - reference: CN1
+    pin: '1'
+    name: /TXO
+    net: /TXO
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 7.3
+  - reference: CN1
+    pin: '2'
+    name: /RXI
+    net: /RXI
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 9.84
+  - reference: CN1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.27
+    y: 12.38
+  - reference: CN1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.27
+    y: 14.92
+  - reference: CN1
+    pin: '5'
+    name: /D2
+    net: /D2
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 17.46
+  - reference: CN1
+    pin: '6'
+    name: /D3
+    net: /D3
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 20.0
+  - reference: CN1
+    pin: '7'
+    name: /D4
+    net: /D4
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 22.54
+  - reference: CN1
+    pin: '8'
+    name: /D5
+    net: /D5
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 25.08
+  - reference: CN1
+    pin: '9'
+    name: /D6
+    net: /D6
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 27.62
+  - reference: CN1
+    pin: '10'
+    name: /D7
+    net: /D7
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 30.16
+  - reference: CN1
+    pin: '11'
+    name: /D8
+    net: /D8
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 32.7
+  - reference: CN1
+    pin: '12'
+    name: /D9
+    net: /D9
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 35.24
+# END generated CAD

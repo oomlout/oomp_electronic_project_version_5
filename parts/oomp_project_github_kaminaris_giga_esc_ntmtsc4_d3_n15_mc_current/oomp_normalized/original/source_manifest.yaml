@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/kaminaris/GigaESC.git
+upstream_commit: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_ref: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_design: MosfetBoard/NTMTSC4D3N15MC/NTMTSC4D3N15MC
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/NTMTSC4D3N15MC/NTMTSC4D3N15MC.kicad_pcb
+  sha256: f223fe0d336435029b75fd114c144d18c56c4134d45d43acc40b5d63f05929ea
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/NTMTSC4D3N15MC/NTMTSC4D3N15MC.kicad_sch
+  sha256: 9b0a2cbc0cc290fd77accc703fe56f3bbe60a56c5885ce271c6b6fd97619c54a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/NTMTSC4D3N15MC/NTMTSC4D3N15MC.kicad_pro
+  sha256: fa24253c562ac53069efcb92d2fbb5c75d962a46892df8cc9041100a573e7c8b
+- path: PhaseMosfets.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/NTMTSC4D3N15MC/PhaseMosfets.kicad_sch
+  sha256: 57bf8861a31338bce956b0ba5969cd329be82fbdc45244b046ade0b406fe64a3
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/NTMTSC4D3N15MC/fp-lib-table
+  sha256: 5d040c02bcdc35ea83423bbd9df33b4129cb1067339e9e4dd44933f606f98ddd
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/NTMTSC4D3N15MC/sym-lib-table
+  sha256: b798360fb6e9390c0d97b75c2f5dba62e9aefe32fee8afb57dd2c46b5952a050
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LICENSE.txt
+  sha256: 1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/README.md
+  sha256: 6e6f3305022640a2003b3cad1378af89cb28a831b20954e8bbec4f44e8226983
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - MosfetBoard/NTMTSC4D3N15MC/fp-lib-table
+  - MosfetBoard/NTMTSC4D3N15MC/sym-lib-table
+  footprints: 97
+  symbols: 60
+  sheets: 2
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

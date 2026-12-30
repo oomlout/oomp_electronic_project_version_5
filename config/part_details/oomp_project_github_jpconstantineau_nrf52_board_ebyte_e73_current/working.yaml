@@ -60,3 +60,178 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8ccc91faa59c193391abbe5978e77733ce3937e643fe708b3b1b6ea4c214387a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5901c64676a591d4aab829a777075d20b5a622e2ad37cf9510574c28a01dab7f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C3
+    value: 10uF
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: SW1
+    value: DFU
+    footprint: E73:SW_TACT_ALPS_SKQGABE010
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: RESET
+    footprint: E73:SW_TACT_ALPS_SKQGABE010
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: E73-2G4M04S
+    footprint: E73:E73-2G4M04S
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Serial Connector
+    footprint: Pin_Headers:Pin_Header_Straight_2x03_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: L1
+    value: 10uH
+    footprint: Inductors_SMD:L_0805_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0805_10_micro_henry
+  - reference: U2
+    value: ProMicro
+    footprint: footprints:Pro_Micro
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW3
+    value: DFU
+    footprint: E73:SW_TACT_ALPS_SKQGABE010
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW4
+    value: RESET
+    footprint: E73:SW_TACT_ALPS_SKQGABE010
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 100 pF
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_pico_farad
+    candidate: null
+  status: ready
+  width: 21.59
+  height: 62.23
+  thickness: 1.6
+  origin:
+  - 98.425
+  - 91.44
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 21.59
+      - 0.0
+  - - - 0.0
+      - 62.23
+    - - 0.0
+      - 0.0
+  - - - 21.59
+      - 0.0
+    - - 21.59
+      - 62.23
+  - - - 21.59
+      - 62.23
+    - - 0.0
+      - 62.23
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: RXD
+    net: RXD
+    description: PCB net, function unverified
+    side: front
+    x: 12.065
+    y: 45.72
+  - reference: J2
+    pin: '2'
+    name: TXD
+    net: TXD
+    description: PCB net, function unverified
+    side: front
+    x: 9.525
+    y: 45.72
+  - reference: J2
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.065
+    y: 43.18
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.525
+    y: 43.18
+  - reference: J2
+    pin: '5'
+    name: SWDCLK
+    net: SWDCLK
+    description: PCB net, function unverified
+    side: front
+    x: 12.065
+    y: 40.64
+  - reference: J2
+    pin: '6'
+    name: SWDIO
+    net: SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 9.525
+    y: 40.64
+# END generated CAD

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/jpconstantineau/NRF52-Board.git
+upstream_commit: 9920f663311e9f3d2c9d60dabb2dcbbb2d85e006
+upstream_ref: 9920f663311e9f3d2c9d60dabb2dcbbb2d85e006
+upstream_design: BlueNano/BlueNano 1.0/NRF52832 Base
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/BlueNano/BlueNano%201.0/NRF52832%20Base.kicad_pcb
+  sha256: 2729a407943f2d2b1eee86d449aa60b0663a55e0b7e381c631a9fc02409bbf3a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/BlueNano/BlueNano%201.0/NRF52832%20Base.sch
+  sha256: 1be885e158998919a73d42abd924c7265a1a00bbcd2b05d422b82519d4406b40
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/BlueNano/BlueNano%201.0/NRF52832%20Base.pro
+  sha256: 1a130881eecfe3de077b8d607c37779055644cae7be848c5ea3f1fc1e408a442
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/BlueNano/BlueNano%201.0/NRF52832%20Base-cache.lib
+  sha256: a3a65735b2efa610ade58de1b303590a7145cbed025c6ad548ebcb1aa6ea4925
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/LICENSE
+  sha256: 49f4fe5f5c49277f16cc364a941e98af33917166dfc4ded832dc817e78c578fc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jpconstantineau/NRF52-Board/9920f663311e9f3d2c9d60dabb2dcbbb2d85e006/README.md
+  sha256: b1da47b794841e27823e5e135e3dd0b478021a2c76b089dc000e9d12d60f90fe
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

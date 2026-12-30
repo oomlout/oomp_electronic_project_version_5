@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/kaminaris/GigaESC.git
+upstream_commit: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_ref: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_design: Drivers/2EDF7275KXUMA1/2EDF7275KXUMA1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/Drivers/2EDF7275KXUMA1/2EDF7275KXUMA1.kicad_pcb
+  sha256: 3d32f6f75732403c25bd2e83510366f3742db6bf1ed54c815d66bd408e132157
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/Drivers/2EDF7275KXUMA1/2EDF7275KXUMA1.kicad_sch
+  sha256: 62fb69168c7bf2c930c9e9c8719519a3ef074702821d8394a5d7095a04af39e2
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/Drivers/2EDF7275KXUMA1/2EDF7275KXUMA1.kicad_pro
+  sha256: db2eff0bda221d633d1130895143d89a41e6fe85f228e1d294fb447654ba63cb
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/Drivers/2EDF7275KXUMA1/fp-lib-table
+  sha256: 6dcf1a0d2547322cfcd1d57e413925de8d93d916eb6fc7074c64d1305d6f3a58
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/Drivers/2EDF7275KXUMA1/sym-lib-table
+  sha256: b798360fb6e9390c0d97b75c2f5dba62e9aefe32fee8afb57dd2c46b5952a050
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LICENSE.txt
+  sha256: 1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/README.md
+  sha256: 6e6f3305022640a2003b3cad1378af89cb28a831b20954e8bbec4f44e8226983
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - Drivers/2EDF7275KXUMA1/fp-lib-table
+  - Drivers/2EDF7275KXUMA1/sym-lib-table
+  footprints: 19
+  symbols: 30
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

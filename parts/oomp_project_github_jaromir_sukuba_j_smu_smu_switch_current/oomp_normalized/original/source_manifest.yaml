@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/jaromir-sukuba/J-SMU.git
+upstream_commit: 8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1
+upstream_ref: 8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1
+upstream_design: pcb/pcb_kicad/smu_switch_P2/smu_switch
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jaromir-sukuba/J-SMU/8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1/pcb/pcb_kicad/smu_switch_P2/smu_switch.kicad_pcb
+  sha256: 1e04cf0ff370d84efff5c26a017683f82badbe9f29b1cd357e1bad80c4750d19
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jaromir-sukuba/J-SMU/8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1/pcb/pcb_kicad/smu_switch_P2/smu_switch.sch
+  sha256: 13f8c66bec1cdecfb5e2d83f98b4e9f225433bcea73b90401616ef36ee76d0de
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jaromir-sukuba/J-SMU/8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1/pcb/pcb_kicad/smu_switch_P2/smu_switch.pro
+  sha256: 83ab2ff0ea62cfe8a545256f7c4391b002f5a0ab7f64b330c95c2e2dd9a660cd
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jaromir-sukuba/J-SMU/8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1/pcb/pcb_kicad/smu_switch_P2/smu_switch-cache.lib
+  sha256: fa4adf0da5a34553b7f5d52e522a27270108ca86b3dc98b635994c3f9d25a7cf
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/jaromir-sukuba/J-SMU/8b4889e6dd8c6e5fd25a52fa5fb4d7b18cbc77d1/README.md
+  sha256: 13c8be1434a143914bc7cd18127aeb1379eb04e6ae3d36706e83cdb77edfbdfd
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

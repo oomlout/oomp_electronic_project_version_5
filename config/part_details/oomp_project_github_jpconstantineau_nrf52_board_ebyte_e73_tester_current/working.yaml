@@ -60,3 +60,760 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0d84cc357b2f987b30a6e96fa45f0c36e93c438a150a2871a1a95936243f2cce
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 138ed6df4f229dfec2d56379b90f1329140553d13d144dd88574661e4ad3b5da
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Serial Connector
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
+    candidate: null
+  - reference: J2
+    value: Serial Connector
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
+    candidate: null
+  - reference: SW2
+    value: RESET
+    footprint: E73:SW_TACT_ALPS_SKQGABE010
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: RESET
+    footprint: E73:SW_TACT_ALPS_SKQGABE010
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW4
+    value: RESET
+    footprint: E73:SW_TACT_ALPS_SKQGABE010
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW5
+    value: RESET
+    footprint: E73:SW_TACT_ALPS_SKQGABE010
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW3
+    value: RESET
+    footprint: E73:SW_TACT_ALPS_SKQGABE010
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW6
+    value: SW_SPDT
+    footprint: E73:SPDT_C128955
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: E73-2G4M04S
+    footprint: E73:E73-2G4M04S
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: ProMicro
+    footprint: footprints:Pro_Micro
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x04
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J4
+    value: Conn_01x06
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: J5
+    value: Conn_01x04
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C4
+    value: 100 pF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_pico_farad
+    candidate: null
+  - reference: C5
+    value: 1nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_nano_farad
+    candidate: null
+  - reference: C7
+    value: 10uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C8
+    value: 10uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: D1
+    value: MBR120
+    footprint: Diode_SMD:D_SOD-123
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: L1
+    value: 10uH
+    footprint: Inductor_SMD:L_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0805_10_micro_henry
+  - reference: R1
+    value: 10k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 806k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_806000_ohm
+  - reference: R3
+    value: 2M
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_2000000_ohm
+  - reference: R4
+    value: 100k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_100000_ohm
+    candidate: null
+  - reference: R5
+    value: 10k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: U3
+    value: AP2112K-3.3
+    footprint: Package_TO_SOT_SMD:SOT-23-5
+    side: back
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate: null
+  - reference: U4
+    value: TP4056
+    footprint: Package_SO:SO-8_5.3x6.2mm_P1.27mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C9
+    value: 10uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C6
+    value: 10uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: Q1
+    value: Q_PMOS_GSD
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: Conn_01x02
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  status: ready
+  width: 79.248
+  height: 49.53
+  thickness: 1.6
+  origin:
+  - 60.96
+  - 82.55
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 49.53
+  - - - 0.0
+      - 49.53
+    - - 79.248
+      - 49.53
+  - - - 79.248
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 79.248
+      - 49.53
+    - - 79.248
+      - 0.0
+  holes:
+  - reference: SW6
+    role: locating
+    x: 34.671
+    y: 30.758
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW6
+    role: locating
+    x: 34.671
+    y: 33.758
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: J7
+    role: mounting
+    x: 71.035
+    y: 44.45
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J7
+    role: mounting
+    x: 71.8038
+    y: 42.5938
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J7
+    role: mounting
+    x: 71.8038
+    y: 46.3062
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J7
+    role: mounting
+    x: 73.66
+    y: 41.825
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J7
+    role: mounting
+    x: 73.66
+    y: 44.45
+    drill_x: 3.5
+    drill_y: 3.5
+    plating: plated
+  - reference: J7
+    role: mounting
+    x: 73.66
+    y: 47.075
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J7
+    role: mounting
+    x: 75.5162
+    y: 42.5938
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J7
+    role: mounting
+    x: 75.5162
+    y: 46.3062
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J7
+    role: mounting
+    x: 76.285
+    y: 44.45
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J8
+    role: mounting
+    x: 2.455
+    y: 5.08
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J8
+    role: mounting
+    x: 3.2238
+    y: 3.2238
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J8
+    role: mounting
+    x: 3.2238
+    y: 6.9362
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J8
+    role: mounting
+    x: 5.08
+    y: 2.455
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J8
+    role: mounting
+    x: 5.08
+    y: 5.08
+    drill_x: 3.5
+    drill_y: 3.5
+    plating: plated
+  - reference: J8
+    role: mounting
+    x: 5.08
+    y: 7.705
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J8
+    role: mounting
+    x: 6.9362
+    y: 3.2238
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J8
+    role: mounting
+    x: 6.9362
+    y: 6.9362
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J8
+    role: mounting
+    x: 7.705
+    y: 5.08
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J9
+    role: mounting
+    x: 2.5038
+    y: 44.4988
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J9
+    role: mounting
+    x: 3.2727
+    y: 42.6427
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J9
+    role: mounting
+    x: 3.2727
+    y: 46.355
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J9
+    role: mounting
+    x: 5.1288
+    y: 41.8738
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J9
+    role: mounting
+    x: 5.1288
+    y: 44.4988
+    drill_x: 3.5
+    drill_y: 3.5
+    plating: plated
+  - reference: J9
+    role: mounting
+    x: 5.1288
+    y: 47.1238
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J9
+    role: mounting
+    x: 6.985
+    y: 42.6427
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J9
+    role: mounting
+    x: 6.985
+    y: 46.355
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J9
+    role: mounting
+    x: 7.7538
+    y: 44.4988
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J10
+    role: mounting
+    x: 71.035
+    y: 5.08
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J10
+    role: mounting
+    x: 71.8038
+    y: 3.2238
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J10
+    role: mounting
+    x: 71.8038
+    y: 6.9362
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J10
+    role: mounting
+    x: 73.66
+    y: 2.455
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J10
+    role: mounting
+    x: 73.66
+    y: 5.08
+    drill_x: 3.5
+    drill_y: 3.5
+    plating: plated
+  - reference: J10
+    role: mounting
+    x: 73.66
+    y: 7.705
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J10
+    role: mounting
+    x: 75.5162
+    y: 3.2238
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J10
+    role: mounting
+    x: 75.5162
+    y: 6.9362
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  - reference: J10
+    role: mounting
+    x: 76.285
+    y: 5.08
+    drill_x: 0.5
+    drill_y: 0.5
+    plating: plated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: DUT_RXD
+    net: DUT_RXD
+    description: PCB net, function unverified
+    side: front
+    x: 7.366
+    y: 17.526
+  - reference: J1
+    pin: '2'
+    name: DUT_TXD
+    net: DUT_TXD
+    description: PCB net, function unverified
+    side: front
+    x: 4.826
+    y: 17.526
+  - reference: J1
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.366
+    y: 14.986
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.826
+    y: 14.986
+  - reference: J1
+    pin: '5'
+    name: DUT_SWDCLK
+    net: DUT_SWDCLK
+    description: PCB net, function unverified
+    side: front
+    x: 7.366
+    y: 12.446
+  - reference: J1
+    pin: '6'
+    name: DUT_SWDIO
+    net: DUT_SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 4.826
+    y: 12.446
+  - reference: J2
+    pin: '1'
+    name: RXD
+    net: RXD
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 47.498
+  - reference: J2
+    pin: '2'
+    name: TXD
+    net: TXD
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 47.498
+  - reference: J2
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 22.86
+    y: 44.958
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.32
+    y: 44.958
+  - reference: J2
+    pin: '5'
+    name: SWDCLK
+    net: SWDCLK
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 42.418
+  - reference: J2
+    pin: '6'
+    name: SWDIO
+    net: SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 42.418
+  - reference: J3
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 25.4
+    y: 33.02
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 22.86
+    y: 33.02
+  - reference: J3
+    pin: '3'
+    name: DUT_SWDCLK
+    net: DUT_SWDCLK
+    description: PCB net, function unverified
+    side: back
+    x: 20.32
+    y: 33.02
+  - reference: J3
+    pin: '4'
+    name: DUT_SWDIO
+    net: DUT_SWDIO
+    description: PCB net, function unverified
+    side: back
+    x: 17.78
+    y: 33.02
+  - reference: J4
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 14.986
+    y: 38.354
+  - reference: J4
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 17.526
+    y: 38.354
+  - reference: J4
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 20.066
+    y: 38.354
+  - reference: J4
+    pin: '4'
+    name: DUT_TXD
+    net: DUT_TXD
+    description: PCB net, function unverified
+    side: back
+    x: 22.606
+    y: 38.354
+  - reference: J4
+    pin: '5'
+    name: DUT_RXD
+    net: DUT_RXD
+    description: PCB net, function unverified
+    side: back
+    x: 25.146
+    y: 38.354
+  - reference: J4
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 27.686
+    y: 38.354
+  - reference: J5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 56.134
+    y: 34.29
+  - reference: J5
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 53.594
+    y: 34.29
+  - reference: J5
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 51.054
+    y: 34.29
+  - reference: J5
+    pin: '4'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: back
+    x: 48.514
+    y: 34.29
+  - reference: J6
+    pin: '1'
+    name: Net-(J6-Pad1)
+    net: Net-(J6-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 36.195
+    y: 25.146
+  - reference: J6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 33.655
+    y: 25.146
+# END generated CAD

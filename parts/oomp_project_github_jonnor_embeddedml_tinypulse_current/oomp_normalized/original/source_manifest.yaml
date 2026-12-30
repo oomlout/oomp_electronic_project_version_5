@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/jonnor/embeddedml.git
+upstream_commit: 4026147ee8c394f393d6fd5f1b46f26dbcdb35a2
+upstream_ref: 4026147ee8c394f393d6fd5f1b46f26dbcdb35a2
+upstream_design: emlearn/pulsemeter/hardware/tinypulse/tinypulse
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/emlearn/pulsemeter/hardware/tinypulse/tinypulse.kicad_pcb
+  sha256: 6c45753c649cea670e76bae6af3f27973d31c5b8dcac9e42e935de10616f0272
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/emlearn/pulsemeter/hardware/tinypulse/tinypulse.kicad_sch
+  sha256: dc9ba3359e7a10bb2a0efec8bbbef0e16d03c257093af71e4e5501713adfe620
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/emlearn/pulsemeter/hardware/tinypulse/tinypulse.kicad_pro
+  sha256: 64c2097075f1e456316ad164e57a7ceebe945dd6313936b39ef641bb526ca892
+- path: TinyPulse.pretty/DIP-8_W10.16mm.kicad_mod
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/emlearn/pulsemeter/hardware/tinypulse/TinyPulse.pretty/DIP-8_W10.16mm.kicad_mod
+  sha256: d31f2e880e05506a31bde5885d4eb9d69e58fc5ef1ea68b80afdd40e38e1369f
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/emlearn/pulsemeter/hardware/tinypulse/fp-lib-table
+  sha256: 45d11e262c3dbdc06adb9be42cd424ce9d2b4667dedc6568004f2cdce7605b4e
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/README.md
+  sha256: 1201c024e268835a8312a70cb1eaf4a7bdda3ef7db30150406be1dd14a4447dc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jonnor/embeddedml/4026147ee8c394f393d6fd5f1b46f26dbcdb35a2/emlearn/pulsemeter/README.md
+  sha256: 91b5088e5c51576f2a0a7f3e7e843a9afd0575c46655070838cae6e313ecb015
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

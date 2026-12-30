@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/josefadamcik/SofleKeyboard.git
+upstream_commit: fb294f7c58d0f91c379a9ef339159d4d056643e9
+upstream_ref: fb294f7c58d0f91c379a9ef339159d4d056643e9
+upstream_design: Sofle_v2/PCB/SofleKeyboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/josefadamcik/SofleKeyboard/fb294f7c58d0f91c379a9ef339159d4d056643e9/Sofle_v2/PCB/SofleKeyboard.kicad_pcb
+  sha256: e34c4981c039bd5c0ab8613c7454422cae117f0dc320b99cb37fd26592d36cce
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/josefadamcik/SofleKeyboard/fb294f7c58d0f91c379a9ef339159d4d056643e9/Sofle_v2/PCB/SofleKeyboard.sch
+  sha256: d5eaebba494f6850f7d9fb4f3c8405c8603e4d54b15a3258d81f8095b6f78b74
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/josefadamcik/SofleKeyboard/fb294f7c58d0f91c379a9ef339159d4d056643e9/Sofle_v2/PCB/SofleKeyboard.pro
+  sha256: 76a27b926c1e38674615945f5464bbf8e9e494c9486d68e279c9312c3c4fcb7d
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/josefadamcik/SofleKeyboard/fb294f7c58d0f91c379a9ef339159d4d056643e9/Sofle_v2/PCB/SofleKeyboard-cache.lib
+  sha256: d322feca433cd68cc53437a1267a7de3114c5674938d96e339051b409cacdb19
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/josefadamcik/SofleKeyboard/fb294f7c58d0f91c379a9ef339159d4d056643e9/LICENSE
+  sha256: adf1ae4f6308dd0123cf505333f04b5adab16753b076d279dcb6b8a660fc213d
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/josefadamcik/SofleKeyboard/fb294f7c58d0f91c379a9ef339159d4d056643e9/README.md
+  sha256: c2a5a4c7ca5dcabeef2cfbdd4e5b564b23bc5226acd791f50af5b826c42e7e4c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/jsjolund/dmx512-controller-board.git
+upstream_commit: 8a61f2899efa630af11c8681215176b09c8596c0
+upstream_ref: 8a61f2899efa630af11c8681215176b09c8596c0
+upstream_design: PCB_Designs/MainBoard_PCB/Lab1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/MainBoard_PCB/Lab1.kicad_pcb
+  sha256: b922fcd366ec280c4d950d4f6f0bed8fb9ba746ab4f64fbf63f2643403fec649
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/MainBoard_PCB/Lab1.sch
+  sha256: 6bc7f518e0f27f575f8759d331999d68bcf0a4933848e6180b53ad4db3914059
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/MainBoard_PCB/Lab1.pro
+  sha256: fc295af6496b27fc5dd86d620d71b8b539500be766645785c9f561606f61a467
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/MainBoard_PCB/Lab1-cache.lib
+  sha256: 75a6078a2b3fae1ee94546e3d18fd43cf5b5335f58b73e860dd14c4318b7cb75
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/README.md
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/README.md
+  sha256: 5b150ae591437dcdbd0b4b5aaaf71ddec8a6564f2308102cc25fbdd80a06b45f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

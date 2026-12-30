@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/jsjolund/dmx512-controller-board.git
+upstream_commit: 8a61f2899efa630af11c8681215176b09c8596c0
+upstream_ref: 8a61f2899efa630af11c8681215176b09c8596c0
+upstream_design: PCB_Designs/Sliders_PCB/Sliders_PCB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/Sliders_PCB/Sliders_PCB.kicad_pcb
+  sha256: b0fe931e643ca658df1c9e4a6f6713c32be28a2616423ffa48db5ceee1407534
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/Sliders_PCB/Sliders_PCB.sch
+  sha256: 59bb421cee35ce8375facd8609cd0180818c854332af1e29546b37d4e388ba32
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/Sliders_PCB/Sliders_PCB.pro
+  sha256: 8944cf9a54942e7cd284bb0b2d1b01065088800ce2c4a3b9e0c79d4901bb62a9
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/Sliders_PCB/Sliders_PCB-cache.lib
+  sha256: 39f2efa15633c78595dd7a6b07dfe9d6b818e0cceb58b2da9d877b24240e0be9
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/README.md
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/README.md
+  sha256: 5b150ae591437dcdbd0b4b5aaaf71ddec8a6564f2308102cc25fbdd80a06b45f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

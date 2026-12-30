@@ -60,3 +60,189 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f3cd640d09ea7e04dea5cf1eab5477b962049352d241290bc2f3988ec00641aa
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c3b347650404fc1be5cc45535a9a7210ef958339de4f311a45c661305e5c6ec2
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100n
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: PTA6043
+    footprint: Potentiometers_Bourne:Potentiometer_Bourns-PTA6043
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: PTA6043
+    footprint: Potentiometers_Bourne:Potentiometer_Bourns-PTA6043
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: PTA6043
+    footprint: Potentiometers_Bourne:Potentiometer_Bourns-PTA6043
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: PTA6043
+    footprint: Potentiometers_Bourne:Potentiometer_Bourns-PTA6043
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: CONN_02X05
+    footprint: Connectors_Multicomp:Multicomp_MC9A22-1034_2x05x2.54mm_Angled
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 67.44
+  height: 83.5701
+  thickness: 1.6
+  origin:
+  - 98.9808
+  - 26.0056
+  outline:
+  - - - 0.0
+      - 83.57
+    - - 67.44
+      - 83.57
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 83.5701
+  - - - 67.44
+      - 0.004
+    - - 0.0
+      - 0.004
+  - - - 67.44
+      - 83.57
+    - - 67.44
+      - 0.004
+  holes:
+  - reference: P2
+    role: mounting
+    x: 15.116
+    y: 12.45
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  - reference: P3
+    role: mounting
+    x: 51.692
+    y: 12.196
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  - reference: P4
+    role: mounting
+    x: 51.692
+    y: 67.822
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  - reference: P5
+    role: mounting
+    x: 14.608
+    y: 67.737
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  pins:
+  - reference: P1
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 33.658
+    y: 78.236
+  - reference: P1
+    pin: '2'
+    name: /VDD
+    net: /VDD
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 33.658
+    y: 80.776
+  - reference: P1
+    pin: '3'
+    name: Net-(P1-Pad3)
+    net: Net-(P1-Pad3)
+    description: PCB net, function unverified
+    side: back
+    x: 36.198
+    y: 78.236
+  - reference: P1
+    pin: '4'
+    name: Net-(P1-Pad3)
+    net: Net-(P1-Pad3)
+    description: PCB net, function unverified
+    side: back
+    x: 36.198
+    y: 80.776
+  - reference: P1
+    pin: '5'
+    name: Net-(P1-Pad5)
+    net: Net-(P1-Pad5)
+    description: PCB net, function unverified
+    side: back
+    x: 38.738
+    y: 78.236
+  - reference: P1
+    pin: '6'
+    name: Net-(P1-Pad5)
+    net: Net-(P1-Pad5)
+    description: PCB net, function unverified
+    side: back
+    x: 38.738
+    y: 80.776
+  - reference: P1
+    pin: '7'
+    name: Net-(P1-Pad7)
+    net: Net-(P1-Pad7)
+    description: PCB net, function unverified
+    side: back
+    x: 41.278
+    y: 78.236
+  - reference: P1
+    pin: '8'
+    name: Net-(P1-Pad7)
+    net: Net-(P1-Pad7)
+    description: PCB net, function unverified
+    side: back
+    x: 41.278
+    y: 80.776
+  - reference: P1
+    pin: '9'
+    name: Net-(P1-Pad10)
+    net: Net-(P1-Pad10)
+    description: PCB net, function unverified
+    side: back
+    x: 43.818
+    y: 78.236
+  - reference: P1
+    pin: '10'
+    name: Net-(P1-Pad10)
+    net: Net-(P1-Pad10)
+    description: PCB net, function unverified
+    side: back
+    x: 43.818
+    y: 80.776
+# END generated CAD

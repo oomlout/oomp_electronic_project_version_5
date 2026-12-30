@@ -60,3 +60,255 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: bc4bba069103abad2c603b5965c3702711d4b782e5a6ec9c14872b374745f542
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1037275e178bd0e361601ab5dce0f1a816cd7bae740e4592b31d77bb2cf00285
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: C245
+    footprint: otter:RPC1-12RB-6P(71)
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Otter-Iron
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: REF**
+    value: pad_1.5_3
+    footprint: otter:pad_1.5_3
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: REF**
+    value: pad_1.5_3
+    footprint: otter:pad_1.5_3
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: REF**
+    value: pad_1.5_3
+    footprint: otter:pad_1.5_3
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: REF**
+    value: pad_1.5_3
+    footprint: otter:pad_1.5_3
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 21.8
+  height: 20.5
+  thickness: 1.6
+  origin:
+  - 88.3
+  - 90.25
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 20.5
+  - - - 0.0
+      - 20.5
+    - - 18.95
+      - 20.5
+  - - - 18.95
+      - 0.05
+    - - 0.0
+      - 0.0
+  - - - 18.95
+      - 0.05
+    - - 19.1854
+      - 0.0597
+    - - 19.4191
+      - 0.0889
+    - - 19.6496
+      - 0.1372
+    - - 19.8754
+      - 0.2044
+    - - 20.0948
+      - 0.29
+    - - 20.3064
+      - 0.3935
+    - - 20.5088
+      - 0.5141
+    - - 20.7005
+      - 0.6509
+    - - 20.8803
+      - 0.8032
+    - - 21.0468
+      - 0.9697
+    - - 21.1991
+      - 1.1495
+    - - 21.3359
+      - 1.3412
+    - - 21.4565
+      - 1.5436
+    - - 21.56
+      - 1.7552
+    - - 21.6456
+      - 1.9746
+    - - 21.7128
+      - 2.2004
+    - - 21.7611
+      - 2.4309
+    - - 21.7903
+      - 2.6646
+    - - 21.8
+      - 2.9
+  - - - 21.8
+      - 17.65
+    - - 21.7903
+      - 17.8854
+    - - 21.7611
+      - 18.1191
+    - - 21.7128
+      - 18.3496
+    - - 21.6456
+      - 18.5754
+    - - 21.56
+      - 18.7948
+    - - 21.4565
+      - 19.0064
+    - - 21.3359
+      - 19.2088
+    - - 21.1991
+      - 19.4005
+    - - 21.0468
+      - 19.5803
+    - - 20.8803
+      - 19.7468
+    - - 20.7005
+      - 19.8991
+    - - 20.5088
+      - 20.0359
+    - - 20.3064
+      - 20.1565
+    - - 20.0948
+      - 20.26
+    - - 19.8754
+      - 20.3456
+    - - 19.6496
+      - 20.4128
+    - - 19.4191
+      - 20.4611
+    - - 19.1854
+      - 20.4903
+    - - 18.95
+      - 20.5
+  - - - 21.8
+      - 17.65
+    - - 21.8
+      - 2.9
+  holes:
+  - reference: J2
+    role: locating
+    x: 4.45
+    y: 17.5
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 4.45
+    y: 3.0
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.5
+    y: 7.1
+  - reference: J2
+    pin: '2'
+    name: JUNC
+    net: JUNC
+    description: PCB net, function unverified
+    side: front
+    x: 9.9
+    y: 7.1
+  - reference: J2
+    pin: '3'
+    name: Net-(J2-Pad3)
+    net: Net-(J2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 8.1
+    y: 10.25
+  - reference: J2
+    pin: '4'
+    name: Net-(J2-Pad4)
+    net: Net-(J2-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 9.9
+    y: 13.4
+  - reference: J2
+    pin: '5'
+    name: HEAT
+    net: HEAT
+    description: PCB net, function unverified
+    side: front
+    x: 13.5
+    y: 13.4
+  - reference: J2
+    pin: '6'
+    name: Net-(J2-Pad6)
+    net: Net-(J2-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 11.7
+    y: 10.25
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.2
+    y: 6.45
+  - reference: J1
+    pin: '2'
+    name: JUNC
+    net: JUNC
+    description: PCB net, function unverified
+    side: front
+    x: 3.2
+    y: 8.99
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pad3)
+    net: Net-(J1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 3.2
+    y: 11.53
+  - reference: J1
+    pin: '4'
+    name: HEAT
+    net: HEAT
+    description: PCB net, function unverified
+    side: front
+    x: 3.2
+    y: 14.07
+# END generated CAD

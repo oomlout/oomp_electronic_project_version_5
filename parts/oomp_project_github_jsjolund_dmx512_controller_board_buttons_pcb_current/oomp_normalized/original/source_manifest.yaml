@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/jsjolund/dmx512-controller-board.git
+upstream_commit: 8a61f2899efa630af11c8681215176b09c8596c0
+upstream_ref: 8a61f2899efa630af11c8681215176b09c8596c0
+upstream_design: PCB_Designs/Buttons_PCB/Buttons_PCB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/Buttons_PCB/Buttons_PCB.kicad_pcb
+  sha256: d0861b7a146a4a6615167591548de5dd11abb7d1695391d37e0aa15b07d3e80c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/Buttons_PCB/Buttons_PCB.sch
+  sha256: b99b6bbe896df1526af938fcc9473449ed8459fa487a6462ab4e11e5837753ed
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/Buttons_PCB/Buttons_PCB.pro
+  sha256: 27e809665d9cf6824dfeed146fdb3549310d3b7886795faa52424829037365ee
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/Buttons_PCB/Buttons_PCB-cache.lib
+  sha256: cd2768c1f14144ae5d8be9a3fbb8f5adc11d1c3f6cfe363c70f7ae387fe3ed73
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/PCB_Designs/README.md
+  sha256: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jsjolund/dmx512-controller-board/8a61f2899efa630af11c8681215176b09c8596c0/README.md
+  sha256: 5b150ae591437dcdbd0b4b5aaaf71ddec8a6564f2308102cc25fbdd80a06b45f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

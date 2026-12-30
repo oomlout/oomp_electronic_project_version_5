@@ -1,0 +1,43 @@
+format: kicad
+upstream_repository: https://github.com/kaminaris/GigaESC.git
+upstream_commit: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_ref: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_design: MosfetBoard/EPC2304/EPC2304
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/EPC2304/EPC2304.kicad_pcb
+  sha256: a05e24f74c1ac94e0ee137417e144c732b19ce4f8c07e0ba95e26298ab1ae460
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/EPC2304/EPC2304.kicad_sch
+  sha256: 54dd605ed117667143e3c965705453291d56fb2851f1340c42a0986eaaa5f322
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/EPC2304/EPC2304.kicad_pro
+  sha256: 78c9af89d7435ce294f6ae44e740510e0bb48aeade9dd751680491986db83256
+- path: PhaseMosfets.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/EPC2304/PhaseMosfets.kicad_sch
+  sha256: 146e73968ec766252e4ae0abd346d73b2de18a06ba7129a75fb3138b57d2976c
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/EPC2304/fp-lib-table
+  sha256: 6dcf1a0d2547322cfcd1d57e413925de8d93d916eb6fc7074c64d1305d6f3a58
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/EPC2304/sym-lib-table
+  sha256: b798360fb6e9390c0d97b75c2f5dba62e9aefe32fee8afb57dd2c46b5952a050
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LICENSE.txt
+  sha256: 1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/MosfetBoard/EPC2304/README.md
+  sha256: 605afb78b1f6f6535d00e6b441fec9c07808d72c3430e400426c7256a9a87807
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/README.md
+  sha256: 6e6f3305022640a2003b3cad1378af89cb28a831b20954e8bbec4f44e8226983
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - MosfetBoard/EPC2304/fp-lib-table
+  - MosfetBoard/EPC2304/sym-lib-table
+  footprints: 161
+  symbols: 71
+  sheets: 2
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

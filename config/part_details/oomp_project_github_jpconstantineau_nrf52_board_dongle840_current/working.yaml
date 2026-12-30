@@ -60,3 +60,185 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8f9a3e4af3b08b1b4b23e915f4389775cebe8b0325cf398914c062a469b3b1be
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2ba8e6e9bbaf6c26ee22c4e1870e0facc952687a48a78ea62a39eafca0c991a1
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 22pF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_22_pico_farad
+    candidate: null
+  - reference: C2
+    value: 22pF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_22_pico_farad
+    candidate: null
+  - reference: D3
+    value: 19-217/BHC-ZL1M2RY/3T
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: D4
+    value: KT-0603R
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: J1
+    value: USB_A
+    footprint: Type-C:CONN-USB-A-PCB-TRACES
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: 10uH
+    footprint: Inductor_SMD:L_0805_2012Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0805_10_micro_henry
+  - reference: R5
+    value: 1K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R7
+    value: 1K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: SW1
+    value: SW_SPST
+    footprint: footprints:SW_TACT_TS-1145A_C318904
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: SW_SPST
+    footprint: footprints:SW_TACT_TS-1145A_C318904
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y2
+    value: 32,768
+    footprint: Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: U5
+    value: E73-2G4M08S1C-52840
+    footprint: nrfmicro:E73-2G4M08S1C-52840
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 34.29
+  height: 15.24
+  thickness: 1.6
+  origin:
+  - 79.6715
+  - 107.2728
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 15.24
+  - - - 0.0
+      - 15.24
+    - - 21.59
+      - 15.24
+  - - - 21.59
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 21.59
+      - 15.24
+    - - 22.225
+      - 13.589
+  - - - 22.225
+      - 1.651
+    - - 21.59
+      - 0.0
+  - - - 22.225
+      - 13.589
+    - - 34.29
+      - 13.589
+  - - - 34.29
+      - 1.651
+    - - 22.225
+      - 1.651
+  - - - 34.29
+      - 13.589
+    - - 34.29
+      - 1.651
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 29.39
+    y: 3.81
+  - reference: J1
+    pin: '2'
+    name: DATA-
+    net: DATA-
+    description: PCB net, function unverified
+    side: front
+    x: 29.14
+    y: 6.32
+  - reference: J1
+    pin: '3'
+    name: DATA+
+    net: DATA+
+    description: PCB net, function unverified
+    side: front
+    x: 29.14
+    y: 8.92
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.39
+    y: 11.43
+# END generated CAD

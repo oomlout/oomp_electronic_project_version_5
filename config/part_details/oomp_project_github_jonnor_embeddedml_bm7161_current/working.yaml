@@ -58,3 +58,188 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: eb067530ce4ac41ce4c1bb82e3801ec69cec6483fca6955f84516300be0d4e01
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9c9b3a9e0697e1e7abb33daf6d0398374830b15b3a7dc77f6acc75752b44048c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C8
+    value: 10nF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_nano_farad
+    candidate: null
+  - reference: U1
+    value: '~'
+    footprint: Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm_ThermalVias
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1.8pF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_8_pico_farad
+    candidate: null
+  - reference: C3
+    value: N.C.
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: 3.3nH
+    footprint: Inductor_SMD:L_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_inductor_0402_3_3_nano_henry
+    candidate: null
+  - reference: P1
+    value: Header 1
+    footprint: V1.PcbLib:MHDR1X1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 2.2uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_2_2_micro_farad
+    candidate: null
+  - reference: C7
+    value: 10nF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_nano_farad
+    candidate: null
+  - reference: C5
+    value: 1uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: C4
+    value: 1pF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_pico_farad
+    candidate: null
+  - reference: C1
+    value: 0R
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: Designator16
+    value: Comment
+    footprint: ANT1_7_4_6(3.6).PcbLib:2.4G_B_6_4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C9
+    value: 2.2uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_2_2_micro_farad
+    candidate: null
+  - reference: Y1
+    value: 32MHz/12pF
+    footprint: Crystal:Crystal_SMD_Abracon_ABM8G-4Pin_3.2x2.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: Header 4
+    footprint: V1.PcbLib:MHDR1X4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 12.0
+  height: 15.5083
+  thickness: 1.0
+  origin:
+  - 142.5011
+  - 97.2495
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.01
+      - 0.01
+  - - - 0.0
+      - 15.5083
+    - - 0.0
+      - 0.0
+  - - - 12.0
+      - 0.01
+    - - 12.0
+      - 15.5083
+  - - - 0.01
+      - 0.01
+    - - 12.0
+      - 0.01
+  - - - 12.0
+      - 15.5083
+    - - 0.0
+      - 15.5083
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.0
+    y: 10.6983
+  - reference: P2
+    pin: '1'
+    name: IRQ
+    net: IRQ
+    description: PCB net, function unverified
+    side: front
+    x: 12.0
+    y: 14.5083
+  - reference: P2
+    pin: '2'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 12.0
+    y: 13.2383
+  - reference: P2
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 12.0
+    y: 11.9683
+  - reference: P2
+    pin: '4'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.0
+    y: 10.6983
+# END generated CAD

@@ -61,3 +61,804 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 72cece5a0ff0c9b30d2ac45ab9266b70bd4dece6df594c90fd082c00d4bc1669
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8e7b8974a4be659fa29fa47462d31e2db3d6a8afdba62193da112bae370f7379
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C5
+    value: 10uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R15
+    value: 4.7k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: C6
+    value: .1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: 4.7k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: PS1
+    value: LDD-700LS
+    footprint: LDD-700LS-SOP254P1280X930-16N:LDD-700LS-SOP254P1280X930-16N
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: ESP32-C3-WROOM-02
+    footprint: RF_Module:ESP32-C3-WROOM-02
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R10
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R9
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R8
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R11
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: status_led1
+    value: LED
+    footprint: LED_SMD:LED_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: reset1
+    value: SW_Push
+    footprint: Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: USB_B_Micro
+    footprint: lib:MOLEX_47590-0001
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: Barrel_Jack_MountingPin
+    footprint: lib:DC-IN-TH_XDJK-0051-025_JLC_C7498153
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R12
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R1
+    value: '470'
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_470_ohm
+    candidate: null
+  - reference: C2
+    value: .1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: U6
+    value: LMR54406DBVR
+    footprint: Package_TO_SOT_SMD:SOT-23-6
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: '10'
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10_ohm
+    candidate: null
+  - reference: Cinx1
+    value: 100nF
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: Q1
+    value: Q_NMOS_GDS
+    footprint: lib:SOT-23-3-pinswapped-mosfet
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Rfbt1
+    value: 69.8k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_69800_ohm
+  - reference: Cout2
+    value: 10uF
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: fan2
+    value: Conn_01x02
+    footprint: Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U5
+    value: IX4427N
+    footprint: Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Cin3
+    value: 1uF
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: J1
+    value: Conn_01x04
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: Rfbb1
+    value: 22.1k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_22100_ohm
+  - reference: R7
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: i2c_header1
+    value: Conn_01x04
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: L1
+    value: 330uH
+    footprint: Inductor_SMD:L_SXN_SMDRI127
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Cboot1
+    value: 100nF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: fan1
+    value: Conn_01x02
+    footprint: Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Cin1
+    value: 1uF
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R5
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: Q3
+    value: Q_NMOS_GDS
+    footprint: lib:SOT-23-3-pinswapped-mosfet
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L3
+    value: 10uH
+    footprint: Inductor_SMD:L_Vishay_IHLP-2020
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C1
+    value: .1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: Cin2
+    value: 1uF
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: mister1
+    value: Conn_01x02
+    footprint: Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: lights1
+    value: Conn_01x02
+    footprint: Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Cout1
+    value: 10uF
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  status: ready
+  width: 35.932
+  height: 65.0
+  thickness: 1.6
+  origin:
+  - 82.034
+  - 67.5
+  outline:
+  - - - 30.012
+      - 0.0
+    - - 0.012
+      - 0.0
+  - - - 30.0
+      - 65.0
+    - - 0.0
+      - 65.0
+  - - - 0.0
+      - 65.0
+    - - 0.012
+      - 0.0
+  - - - 30.012
+      - 0.0
+    - - 32.3364
+      - 7.0036
+    - - 34.0926
+      - 14.1709
+    - - 35.2692
+      - 21.4558
+    - - 35.8587
+      - 28.8114
+    - - 35.932
+      - 32.4841
+    - - 35.8574
+      - 36.1907
+    - - 35.2651
+      - 43.5462
+    - - 34.0858
+      - 50.8306
+    - - 32.327
+      - 57.9972
+    - - 30.0
+      - 65.0
+  - - - 31.1373
+      - 50.0267
+    - - 32.6884
+      - 50.3002
+  - - - 31.9621
+      - 45.3488
+    - - 33.5132
+      - 45.6223
+  - - - 32.3758
+      - 52.0728
+    - - 32.5408
+      - 51.1373
+  - - - 32.5408
+      - 51.1373
+    - - 30.9897
+      - 50.8638
+  - - - 32.6884
+      - 50.3002
+    - - 33.3656
+      - 46.4594
+  - - - 33.3656
+      - 46.4594
+    - - 31.8145
+      - 46.1859
+  - - - 33.5132
+      - 45.6223
+    - - 33.6782
+      - 44.6868
+  - - - 33.6782
+      - 44.6868
+    - - 32.3758
+      - 52.0728
+  - - - 30.6449
+      - 50.3714
+    - - 30.6525
+      - 50.3371
+    - - 30.6628
+      - 50.3035
+    - - 30.6759
+      - 50.2709
+    - - 30.6916
+      - 50.2395
+    - - 30.7098
+      - 50.2095
+    - - 30.7305
+      - 50.1811
+    - - 30.7535
+      - 50.1545
+    - - 30.7785
+      - 50.1299
+    - - 30.8055
+      - 50.1074
+    - - 30.8343
+      - 50.0873
+    - - 30.8646
+      - 50.0696
+    - - 30.8963
+      - 50.0545
+    - - 30.9292
+      - 50.042
+    - - 30.9629
+      - 50.0323
+    - - 30.9974
+      - 50.0254
+    - - 31.0323
+      - 50.0214
+    - - 31.0635
+      - 50.0202
+    - - 31.0674
+      - 50.0202
+    - - 31.1025
+      - 50.022
+    - - 31.1373
+      - 50.0267
+  - - - 30.9897
+      - 50.8638
+    - - 30.9554
+      - 50.8562
+    - - 30.9218
+      - 50.8459
+    - - 30.8892
+      - 50.8328
+    - - 30.8578
+      - 50.8171
+    - - 30.8278
+      - 50.7989
+    - - 30.7994
+      - 50.7782
+    - - 30.7728
+      - 50.7552
+    - - 30.7482
+      - 50.7302
+    - - 30.7257
+      - 50.7032
+    - - 30.7056
+      - 50.6744
+    - - 30.6879
+      - 50.644
+    - - 30.6727
+      - 50.6124
+    - - 30.6603
+      - 50.5795
+    - - 30.6505
+      - 50.5458
+    - - 30.6437
+      - 50.5113
+    - - 30.6396
+      - 50.4764
+    - - 30.6385
+      - 50.4452
+    - - 30.6385
+      - 50.4413
+    - - 30.6403
+      - 50.4062
+    - - 30.6449
+      - 50.3714
+  - - - 31.4698
+      - 45.6936
+    - - 31.4773
+      - 45.6593
+    - - 31.4876
+      - 45.6257
+    - - 31.5007
+      - 45.5931
+    - - 31.5164
+      - 45.5617
+    - - 31.5347
+      - 45.5317
+    - - 31.5553
+      - 45.5033
+    - - 31.5783
+      - 45.4767
+    - - 31.6034
+      - 45.4521
+    - - 31.6304
+      - 45.4296
+    - - 31.6591
+      - 45.4095
+    - - 31.6895
+      - 45.3918
+    - - 31.7212
+      - 45.3766
+    - - 31.754
+      - 45.3642
+    - - 31.7878
+      - 45.3544
+    - - 31.8222
+      - 45.3475
+    - - 31.8571
+      - 45.3435
+    - - 31.8883
+      - 45.3424
+    - - 31.8922
+      - 45.3424
+    - - 31.9273
+      - 45.3442
+    - - 31.9621
+      - 45.3488
+  - - - 31.8145
+      - 46.1859
+    - - 31.7802
+      - 46.1784
+    - - 31.7466
+      - 46.1681
+    - - 31.714
+      - 46.155
+    - - 31.6826
+      - 46.1393
+    - - 31.6526
+      - 46.121
+    - - 31.6242
+      - 46.1003
+    - - 31.5976
+      - 46.0774
+    - - 31.573
+      - 46.0523
+    - - 31.5505
+      - 46.0253
+    - - 31.5304
+      - 45.9966
+    - - 31.5127
+      - 45.9662
+    - - 31.4976
+      - 45.9345
+    - - 31.4851
+      - 45.9017
+    - - 31.4754
+      - 45.8679
+    - - 31.4685
+      - 45.8335
+    - - 31.4645
+      - 45.7986
+    - - 31.4633
+      - 45.7674
+    - - 31.4633
+      - 45.7635
+    - - 31.4651
+      - 45.7284
+    - - 31.4698
+      - 45.6936
+  holes:
+  - reference: H1
+    role: mounting
+    x: 2.966
+    y: 32.5
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: unconnected-(J2-VBUS-Pad1)
+    net: unconnected-(J2-VBUS-Pad1)
+    description: No named connection in PCB
+    side: front
+    x: 29.1904
+    y: 46.3832
+  - reference: J2
+    pin: '2'
+    name: /usb_dminus
+    net: /usb_dminus
+    description: PCB net, function unverified
+    side: front
+    x: 29.0775
+    y: 47.0234
+  - reference: J2
+    pin: '3'
+    name: /usb_dplus
+    net: /usb_dplus
+    description: PCB net, function unverified
+    side: front
+    x: 28.9646
+    y: 47.6635
+  - reference: J2
+    pin: '4'
+    name: unconnected-(J2-ID-Pad4)
+    net: unconnected-(J2-ID-Pad4)
+    description: No named connection in PCB
+    side: front
+    x: 28.8518
+    y: 48.3036
+  - reference: J2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.7389
+    y: 48.9437
+  - reference: J2
+    pin: SH1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 30.874
+    y: 52.2396
+  - reference: J2
+    pin: SH2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 32.324
+    y: 44.0164
+  - reference: J2
+    pin: SH3
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 28.2582
+    y: 49.7983
+  - reference: J2
+    pin: SH4
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 29.0309
+    y: 45.4159
+  - reference: J2
+    pin: SH5
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 31.599
+    y: 48.128
+  - reference: J6
+    pin: '1'
+    name: +18V
+    net: +18V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 23.466
+    y: 32.5
+  - reference: J6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.666
+    y: 32.5
+  - reference: J6
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 26.466
+    y: 27.8
+  - reference: fan2
+    pin: '1'
+    name: +18V
+    net: +18V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 14.466
+    y: 3.0
+  - reference: fan2
+    pin: '2'
+    name: Net-(Q1-D)
+    net: Net-(Q1-D)
+    description: PCB net, function unverified
+    side: back
+    x: 11.966
+    y: 3.0
+  - reference: J1
+    pin: '1'
+    name: /RXD
+    net: /RXD
+    description: PCB net, function unverified
+    side: back
+    x: 19.096
+    y: 41.5
+  - reference: J1
+    pin: '2'
+    name: /TXD
+    net: /TXD
+    description: PCB net, function unverified
+    side: back
+    x: 21.636
+    y: 41.5
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pin_3)
+    net: Net-(J1-Pin_3)
+    description: PCB net, function unverified
+    side: back
+    x: 24.176
+    y: 41.5
+  - reference: J1
+    pin: '4'
+    name: Net-(J1-Pin_4)
+    net: Net-(J1-Pin_4)
+    description: PCB net, function unverified
+    side: back
+    x: 26.716
+    y: 41.5
+  - reference: i2c_header1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.966
+    y: 41.5
+  - reference: i2c_header1
+    pin: '2'
+    name: /i2c_scl
+    net: /i2c_scl
+    description: I2C clock (inferred)
+    side: back
+    x: 4.506
+    y: 41.5
+  - reference: i2c_header1
+    pin: '3'
+    name: /i2c_sda
+    net: /i2c_sda
+    description: I2C data (inferred)
+    side: back
+    x: 7.046
+    y: 41.5
+  - reference: i2c_header1
+    pin: '4'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 9.586
+    y: 41.5
+  - reference: fan1
+    pin: '1'
+    name: +18V
+    net: +18V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 5.716
+    y: 3.0
+  - reference: fan1
+    pin: '2'
+    name: Net-(Q1-D)
+    net: Net-(Q1-D)
+    description: PCB net, function unverified
+    side: back
+    x: 3.216
+    y: 3.0
+  - reference: mister1
+    pin: '1'
+    name: Net-(mister1-Pin_1)
+    net: Net-(mister1-Pin_1)
+    description: PCB net, function unverified
+    side: back
+    x: 22.466
+    y: 2.5
+  - reference: mister1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 20.466
+    y: 2.5
+  - reference: lights1
+    pin: '1'
+    name: /led_N
+    net: /led_N
+    description: PCB net, function unverified
+    side: back
+    x: 3.466
+    y: 14.75
+  - reference: lights1
+    pin: '2'
+    name: /led_P
+    net: /led_P
+    description: PCB net, function unverified
+    side: back
+    x: 3.466
+    y: 12.75
+# END generated CAD

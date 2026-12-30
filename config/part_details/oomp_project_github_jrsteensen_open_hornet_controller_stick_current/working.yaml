@@ -59,3 +59,441 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 229a664837dbba445f0b2aaff9537f44c50c16a3f8fb578169834fa424aad8e5
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 78818b970394ec265dbdfcb14ec7b9d347eb03542e88f4e65b011acc173d2000
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: X/ROLL
+    footprint: OH_Footprints:JST_PH_S6B-PH-K_1x06_P2.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Y/PITCH
+    footprint: OH_Footprints:JST_PH_S6B-PH-K_1x06_P2.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ProMicro
+    footprint: Package_DIP:DIP-24_W15.24mm_Socket
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: IRLML6402TRPBF
+    footprint: OH_Footprints:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q2
+    value: IRLML6402TRPBF
+    footprint: OH_Footprints:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q3
+    value: 2N7002
+    footprint: OH_Footprints:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: OH_Footprints:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R2
+    value: '33'
+    footprint: OH_Footprints:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_33_ohm
+    candidate: null
+  - reference: J4
+    value: TM GRIP
+    footprint: OH_Footprints:JST_PH_S5B-PH-K_1x05_P2.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Z/AUX
+    footprint: OH_Footprints:JST_PH_S6B-PH-K_1x06_P2.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: AUX I/O
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x07_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_14_pin
+    candidate: null
+  - reference: SW1
+    value: RESET
+    footprint: OH_Footprints:SMD-SW-4_5.1x5.1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 39.0
+  height: 45.0
+  thickness: 1.6
+  origin:
+  - 109.976
+  - 40.33
+  outline:
+  - - - 0.0
+      - 45.0
+    - - 0.0
+      - 13.0
+  - - - 39.0
+      - 0.0
+    - - 39.0
+      - 13.0
+  - - - 0.0
+      - 13.0
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 0.0
+    - - 39.0
+      - 0.0
+  - - - 39.0
+      - 45.0
+    - - 0.0
+      - 45.0
+  - - - 39.0
+      - 13.0
+    - - 39.0
+      - 45.0
+  holes:
+  - reference: H2
+    role: mounting
+    x: 18.0
+    y: 22.0
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 3.0
+    y: 22.0
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 35.024
+    y: 25.67
+  - reference: J1
+    pin: '2'
+    name: /MISO
+    net: /MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 35.024
+    y: 23.67
+  - reference: J1
+    pin: '3'
+    name: /MOSI
+    net: /MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 35.024
+    y: 21.67
+  - reference: J1
+    pin: '4'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 35.024
+    y: 19.67
+  - reference: J1
+    pin: '5'
+    name: /CSx
+    net: /CSx
+    description: PCB net, function unverified
+    side: front
+    x: 35.024
+    y: 17.67
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.024
+    y: 15.67
+  - reference: J2
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 35.024
+    y: 41.67
+  - reference: J2
+    pin: '2'
+    name: /MISO
+    net: /MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 35.024
+    y: 39.67
+  - reference: J2
+    pin: '3'
+    name: /MOSI
+    net: /MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 35.024
+    y: 37.67
+  - reference: J2
+    pin: '4'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 35.024
+    y: 35.67
+  - reference: J2
+    pin: '5'
+    name: /CSy
+    net: /CSy
+    description: PCB net, function unverified
+    side: front
+    x: 35.024
+    y: 33.67
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.024
+    y: 31.67
+  - reference: J4
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 35.0
+    y: 10.0
+  - reference: J4
+    pin: '2'
+    name: /CSg
+    net: /CSg
+    description: PCB net, function unverified
+    side: front
+    x: 35.0
+    y: 8.0
+  - reference: J4
+    pin: '3'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 35.0
+    y: 6.0
+  - reference: J4
+    pin: '4'
+    name: /MISOg
+    net: /MISOg
+    description: PCB net, function unverified
+    side: front
+    x: 35.0
+    y: 4.0
+  - reference: J4
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.0
+    y: 2.0
+  - reference: J3
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 18.0
+    y: 4.0
+  - reference: J3
+    pin: '2'
+    name: /MISO
+    net: /MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 16.0
+    y: 4.0
+  - reference: J3
+    pin: '3'
+    name: /MOSI
+    net: /MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 14.0
+    y: 4.0
+  - reference: J3
+    pin: '4'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 12.0
+    y: 4.0
+  - reference: J3
+    pin: '5'
+    name: /CSz
+    net: /CSz
+    description: PCB net, function unverified
+    side: front
+    x: 10.0
+    y: 4.0
+  - reference: J3
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.0
+    y: 4.0
+  - reference: J5
+    pin: '1'
+    name: /D1
+    net: /D1
+    description: PCB net, function unverified
+    side: front
+    x: 3.5
+    y: 12.5
+  - reference: J5
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.5
+    y: 9.96
+  - reference: J5
+    pin: '3'
+    name: /D0
+    net: /D0
+    description: PCB net, function unverified
+    side: front
+    x: 6.04
+    y: 12.5
+  - reference: J5
+    pin: '4'
+    name: /A3
+    net: /A3
+    description: PCB net, function unverified
+    side: front
+    x: 6.04
+    y: 9.96
+  - reference: J5
+    pin: '5'
+    name: /D2
+    net: /D2
+    description: PCB net, function unverified
+    side: front
+    x: 8.58
+    y: 12.5
+  - reference: J5
+    pin: '6'
+    name: /A2
+    net: /A2
+    description: PCB net, function unverified
+    side: front
+    x: 8.58
+    y: 9.96
+  - reference: J5
+    pin: '7'
+    name: /~{D3}
+    net: /~{D3}
+    description: PCB net, function unverified
+    side: front
+    x: 11.12
+    y: 12.5
+  - reference: J5
+    pin: '8'
+    name: /A1
+    net: /A1
+    description: PCB net, function unverified
+    side: front
+    x: 11.12
+    y: 9.96
+  - reference: J5
+    pin: '9'
+    name: /D4A6
+    net: /D4A6
+    description: PCB net, function unverified
+    side: front
+    x: 13.66
+    y: 12.5
+  - reference: J5
+    pin: '10'
+    name: /A0
+    net: /A0
+    description: PCB net, function unverified
+    side: front
+    x: 13.66
+    y: 9.96
+  - reference: J5
+    pin: '11'
+    name: /~{D5}
+    net: /~{D5}
+    description: PCB net, function unverified
+    side: front
+    x: 16.2
+    y: 12.5
+  - reference: J5
+    pin: '12'
+    name: /~{D10A10}
+    net: /~{D10A10}
+    description: PCB net, function unverified
+    side: front
+    x: 16.2
+    y: 9.96
+  - reference: J5
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.74
+    y: 12.5
+  - reference: J5
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.74
+    y: 9.96
+# END generated CAD

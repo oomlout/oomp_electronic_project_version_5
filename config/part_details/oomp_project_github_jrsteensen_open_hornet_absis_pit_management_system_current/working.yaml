@@ -59,3 +59,305 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2c836de69980d48c296567c2cc4eff95ddf912620ad65b473db571073b2c2203
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b772afc4145d27834492b2a3f95e1cd60eb3f2ade1f870a26704329c9a341869
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: XU1
+    value: ProMicro_5V/16Hz
+    footprint: OH_Footprints:DIP-24_W15.24mm_Socket
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: PinHeader_1x04
+    footprint: OH_Footprints:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Molex_Mini-Fit_Jr._2x04
+    footprint: OH_Footprints:Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: '140817140010'
+    footprint: OH_Footprints:DIP-4_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: '140817140010'
+    footprint: OH_Footprints:DIP-4_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: '140817140010'
+    footprint: OH_Footprints:DIP-4_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: PinHeader_2x04
+    footprint: OH_Footprints:PinHeader_2x04_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_8_pin
+  - reference: U3
+    value: '140817140010'
+    footprint: OH_Footprints:DIP-4_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 53.78
+  height: 51.0
+  thickness: 1.6
+  origin:
+  - 104.03
+  - 63.81
+  outline:
+  - - - 53.78
+      - 51.0
+    - - 53.78
+      - 0.0
+  - - - 17.78
+      - 51.0
+    - - 0.0
+      - 51.0
+  - - - 17.78
+      - 51.0
+    - - 53.78
+      - 51.0
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 51.0
+  - - - 17.78
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 53.78
+      - 0.0
+    - - 17.78
+      - 0.0
+  holes:
+  - reference: J3
+    role: locating
+    x: 8.295
+    y: 4.39
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: J3
+    role: locating
+    x: 8.295
+    y: 26.39
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: MH2
+    role: mounting
+    x: 51.78
+    y: 2.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: MH4
+    role: mounting
+    x: 51.78
+    y: 49.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: MH1
+    role: mounting
+    x: 13.78
+    y: 2.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: MH3
+    role: mounting
+    x: 13.78
+    y: 49.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /D8_A8
+    net: /D8_A8
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 38.1
+  - reference: J1
+    pin: '2'
+    name: /+5VSB
+    net: /+5VSB
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 38.1
+  - reference: J1
+    pin: '3'
+    name: /PWR_OK
+    net: /PWR_OK
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 38.1
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.48
+    y: 38.1
+  - reference: J3
+    pin: '1'
+    name: /EXT_ACC1-
+    net: /EXT_ACC1-
+    description: PCB net, function unverified
+    side: front
+    x: 13.335
+    y: 9.09
+  - reference: J3
+    pin: '2'
+    name: /EXT_ACC1+
+    net: /EXT_ACC1+
+    description: PCB net, function unverified
+    side: front
+    x: 13.335
+    y: 13.29
+  - reference: J3
+    pin: '3'
+    name: /EXT_ACC2-
+    net: /EXT_ACC2-
+    description: PCB net, function unverified
+    side: front
+    x: 13.335
+    y: 17.49
+  - reference: J3
+    pin: '4'
+    name: /EXT_ACC2+
+    net: /EXT_ACC2+
+    description: PCB net, function unverified
+    side: front
+    x: 13.335
+    y: 21.69
+  - reference: J3
+    pin: '5'
+    name: /EXT_ACC3-
+    net: /EXT_ACC3-
+    description: PCB net, function unverified
+    side: front
+    x: 7.835
+    y: 9.09
+  - reference: J3
+    pin: '6'
+    name: /EXT_ACC3+
+    net: /EXT_ACC3+
+    description: PCB net, function unverified
+    side: front
+    x: 7.835
+    y: 13.29
+  - reference: J3
+    pin: '7'
+    name: /EXT_ACC4-
+    net: /EXT_ACC4-
+    description: PCB net, function unverified
+    side: front
+    x: 7.835
+    y: 17.49
+  - reference: J3
+    pin: '8'
+    name: /EXT_ACC4+
+    net: /EXT_ACC4+
+    description: PCB net, function unverified
+    side: front
+    x: 7.835
+    y: 21.69
+  - reference: J2
+    pin: '1'
+    name: /A3
+    net: /A3
+    description: PCB net, function unverified
+    side: front
+    x: 38.1
+    y: 45.72
+  - reference: J2
+    pin: '2'
+    name: /A2
+    net: /A2
+    description: PCB net, function unverified
+    side: front
+    x: 38.1
+    y: 43.18
+  - reference: J2
+    pin: '3'
+    name: /A1
+    net: /A1
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 45.72
+  - reference: J2
+    pin: '4'
+    name: /A0
+    net: /A0
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 43.18
+  - reference: J2
+    pin: '5'
+    name: /D15_SCK
+    net: /D15_SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 43.18
+    y: 45.72
+  - reference: J2
+    pin: '6'
+    name: /D14_MISO
+    net: /D14_MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 43.18
+    y: 43.18
+  - reference: J2
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 45.72
+    y: 45.72
+  - reference: J2
+    pin: '8'
+    name: unconnected-(J2-Pin_8-Pad8)
+    net: unconnected-(J2-Pin_8-Pad8)
+    description: No named connection in PCB
+    side: front
+    x: 45.72
+    y: 43.18
+# END generated CAD

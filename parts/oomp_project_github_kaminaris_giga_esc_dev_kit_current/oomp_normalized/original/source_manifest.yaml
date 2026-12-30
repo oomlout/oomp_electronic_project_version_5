@@ -1,0 +1,61 @@
+format: kicad
+upstream_repository: https://github.com/kaminaris/GigaESC.git
+upstream_commit: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_ref: c57e384381c91fc62caadc212e0b4322b9a5e227
+upstream_design: LogicBoard/DevKit/DevKit
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LogicBoard/DevKit/DevKit.kicad_pcb
+  sha256: cb17a70d46d70ea28a64de70d5c58c3e8b8d60b671f10265857103fa2aa50ce0
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LogicBoard/DevKit/DevKit.kicad_sch
+  sha256: 0f4b5fdb5a498010ac7850f253296ffc2b6cb23ef2cd79947b412042a4ab67bb
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LogicBoard/DevKit/DevKit.kicad_pro
+  sha256: 048923dceb9f744e7bc174858d8d4f3f3ebb160888ed71c4d3619230080ff27b
+- path: Filters.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LogicBoard/DevKit/Filters.kicad_sch
+  sha256: 2187cdf6ea9bdca6d392869b907c54ffaffc91085d80a9d4427ffd8b1cd2b114
+- path: DriverSocket.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LogicBoard/DevKit/DriverSocket.kicad_sch
+  sha256: 4f86dfc1e7cd547261db381e5f393f1d974f775b003b07046cd5d0a662661d0d
+- path: IMU.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LogicBoard/DevKit/IMU.kicad_sch
+  sha256: eacbf6f7ddf090a2774375683a134b8722f6f56deff8f1a9b129621b5540b166
+- path: Power.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LogicBoard/DevKit/Power.kicad_sch
+  sha256: bc13a3c6bfd76f9992c3c76505e9c119fecec3c1d66a0715d2f835119231eb85
+- path: Express.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LogicBoard/DevKit/Express.kicad_sch
+  sha256: 50c5037329c8e386448d4ad440b244c1134e6bdd837aab8705dd9a6aaf02e1d9
+- path: HardwareProtection.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LogicBoard/DevKit/HardwareProtection.kicad_sch
+  sha256: 6e63aece12c73f4efdf75191393d97a0cd67590543afd9cc132a069681e43dba
+- path: Connectors.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LogicBoard/DevKit/Connectors.kicad_sch
+  sha256: 0a7a2f7676936c2b5113e28eda6dab7a499f3b5af86864d02134887f0b63ceec
+- path: ATTinyComp.kicad_sch
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LogicBoard/DevKit/ATTinyComp.kicad_sch
+  sha256: 1efa9ee7c2938f7fe58cb4291c3eb618710ec13af39d01c718cc65d8ae25a6dc
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LogicBoard/DevKit/fp-lib-table
+  sha256: 6dcf1a0d2547322cfcd1d57e413925de8d93d916eb6fc7074c64d1305d6f3a58
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LogicBoard/DevKit/sym-lib-table
+  sha256: e46b8a4743aa9de3b7e19baa886f52f91a53717273b40a077b8a7f3bd12662f7
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/LICENSE.txt
+  sha256: 1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/kaminaris/GigaESC/c57e384381c91fc62caadc212e0b4322b9a5e227/README.md
+  sha256: 6e6f3305022640a2003b3cad1378af89cb28a831b20954e8bbec4f44e8226983
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - LogicBoard/DevKit/fp-lib-table
+  - LogicBoard/DevKit/sym-lib-table
+  footprints: 209
+  symbols: 290
+  sheets: 9
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/jdesiloniz/svpdev.git
+upstream_commit: 043ea7211d2dc416eaf6d826b448f06802f8158a
+upstream_ref: 043ea7211d2dc416eaf6d826b448f06802f8158a
+upstream_design: boards/rom-access-board/rom-access-board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/rom-access-board/rom-access-board.kicad_pcb
+  sha256: ba441cad6def5bf1d9a8fce7a45ab89e4ac1a68055e24718c23725fe74d75b0d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/rom-access-board/rom-access-board.sch
+  sha256: f22f5753f1c1847d5460a5fb423d6d1ad203df27258074eb18d34583e7f4e50b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/rom-access-board/rom-access-board.pro
+  sha256: 9fce709bf70b042eb1f1f822ff144de9a322e276b865ac2de808435b5c835000
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/rom-access-board/rom-access-board-cache.lib
+  sha256: 5e064eadab745810baecbdfa82b6e6a557a5c5536db797e9787b1f0c15905f64
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/LICENSE
+  sha256: a301b558d115b7b1848eafa96f657c79879b96fafba62c5adc076ec779b75248
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/README.md
+  sha256: 8ad9d7112315d8841786e7b17fd4abf6ac1c099115ecd4eaccbde83ec7d3b5fe
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/README.md
+  sha256: a859f4ac0e11d60008315877567a6e0c2dae576d2d898d873c26ae6d52613b4b
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/jdesiloniz/svpdev/043ea7211d2dc416eaf6d826b448f06802f8158a/boards/rom-access-board/README.md
+  sha256: 599385308af0f0eaf54f04605121a227cb17b67fb3613a47ea2c2fb31516b7b2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

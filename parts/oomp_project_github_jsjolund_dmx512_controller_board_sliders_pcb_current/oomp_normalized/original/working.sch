@@ -1,0 +1,291 @@
+EESchema Schematic File Version 2
+LIBS:Custom_Switches
+LIBS:mcdts2-4n
+LIBS:power
+LIBS:device
+LIBS:transistors
+LIBS:conn
+LIBS:linear
+LIBS:regul
+LIBS:74xx
+LIBS:cmos4000
+LIBS:adc-dac
+LIBS:memory
+LIBS:xilinx
+LIBS:microcontrollers
+LIBS:dsp
+LIBS:microchip
+LIBS:analog_switches
+LIBS:motorola
+LIBS:texas
+LIBS:intel
+LIBS:audio
+LIBS:interface
+LIBS:digital-audio
+LIBS:philips
+LIBS:display
+LIBS:cypress
+LIBS:siliconi
+LIBS:opto
+LIBS:atmel
+LIBS:contrib
+LIBS:valves
+LIBS:Slide_Potentiometer
+LIBS:Sliders_PCB-cache
+EELAYER 25 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+Text Label 6200 2150 2    60   ~ 0
+VDD
+Text Label 6700 2150 0    60   ~ 0
+GND
+Text Label 6450 1250 2    60   ~ 0
+VDD
+$Comp
+L C C1
+U 1 1 588B503E
+P 6650 1400
+F 0 "C1" H 6675 1500 50  0000 L CNN
+F 1 "100n" H 6675 1300 50  0000 L CNN
+F 2 "Capacitors_SMD:C_0603_HandSoldering" H 6688 1250 50  0001 C CNN
+F 3 "" H 6650 1400 50  0000 C CNN
+	1    6650 1400
+	1    0    0    -1  
+$EndComp
+Text Label 6450 1550 2    60   ~ 0
+GND
+$Comp
+L PWR_FLAG #VDD01
+U 1 1 588B50BE
+P 6650 1250
+F 0 "#VDD01" H 6650 1345 50  0001 C CNN
+F 1 "PWR_FLAG" H 6650 1430 50  0000 C CNN
+F 2 "" H 6650 1250 50  0000 C CNN
+F 3 "" H 6650 1250 50  0000 C CNN
+	1    6650 1250
+	1    0    0    -1  
+$EndComp
+Text Label 4250 1000 2    60   ~ 0
+VDD
+Text Label 5050 1000 0    60   ~ 0
+GND
+Wire Wire Line
+	6450 1550 6650 1550
+Wire Wire Line
+	6650 1250 6450 1250
+Wire Wire Line
+	5050 1000 5050 3250
+Connection ~ 5050 1800
+Connection ~ 5050 2500
+Wire Wire Line
+	4250 1000 4250 3250
+Connection ~ 4250 1800
+Connection ~ 4250 2500
+Wire Wire Line
+	4650 1200 4650 1500
+Wire Wire Line
+	4650 1500 6000 1500
+Wire Wire Line
+	6000 1500 6000 2250
+Wire Wire Line
+	5850 2050 4650 2050
+Wire Wire Line
+	4650 3500 6000 3500
+$Comp
+L PWR_FLAG #GND02
+U 1 1 588B6CB3
+P 6650 1550
+F 0 "#GND02" H 6650 1645 50  0001 C CNN
+F 1 "PWR_FLAG" H 6650 1730 50  0000 C CNN
+F 2 "" H 6650 1550 50  0000 C CNN
+F 3 "" H 6650 1550 50  0000 C CNN
+	1    6650 1550
+	-1   0    0    1   
+$EndComp
+$Comp
+L PTA6043 R1
+U 1 1 589238E9
+P 4650 1000
+F 0 "R1" H 4775 850 60  0000 C CNN
+F 1 "PTA6043" H 4650 1150 60  0000 C CNN
+F 2 "Potentiometers_Bourne:Potentiometer_Bourns-PTA6043" H 4600 1375 60  0001 C CNN
+F 3 "" H 4600 1375 60  0001 C CNN
+	1    4650 1000
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4250 1000 4350 1000
+Wire Wire Line
+	4950 1000 5050 1000
+$Comp
+L PTA6043 R2
+U 1 1 589239B0
+P 4650 1800
+F 0 "R2" H 4775 1650 60  0000 C CNN
+F 1 "PTA6043" H 4650 1950 60  0000 C CNN
+F 2 "Potentiometers_Bourne:Potentiometer_Bourns-PTA6043" H 4600 2175 60  0001 C CNN
+F 3 "" H 4600 2175 60  0001 C CNN
+	1    4650 1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L PTA6043 R4
+U 1 1 589239FB
+P 4650 3250
+F 0 "R4" H 4775 3100 60  0000 C CNN
+F 1 "PTA6043" H 4650 3400 60  0000 C CNN
+F 2 "Potentiometers_Bourne:Potentiometer_Bourns-PTA6043" H 4600 3625 60  0001 C CNN
+F 3 "" H 4600 3625 60  0001 C CNN
+	1    4650 3250
+	1    0    0    -1  
+$EndComp
+$Comp
+L PTA6043 R3
+U 1 1 58923A9D
+P 4650 2500
+F 0 "R3" H 4775 2350 60  0000 C CNN
+F 1 "PTA6043" H 4650 2650 60  0000 C CNN
+F 2 "Potentiometers_Bourne:Potentiometer_Bourns-PTA6043" H 4600 2875 60  0001 C CNN
+F 3 "" H 4600 2875 60  0001 C CNN
+	1    4650 2500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4250 1800 4350 1800
+Wire Wire Line
+	4650 2050 4650 2000
+Wire Wire Line
+	4950 1800 5050 1800
+Wire Wire Line
+	4650 2700 4650 2750
+Wire Wire Line
+	4250 2500 4350 2500
+Wire Wire Line
+	4950 2500 5050 2500
+Wire Wire Line
+	4250 3250 4350 3250
+Wire Wire Line
+	4650 3500 4650 3450
+Wire Wire Line
+	5050 3250 4950 3250
+Wire Wire Line
+	5850 2050 5850 2350
+Wire Wire Line
+	4650 2750 5850 2750
+Wire Wire Line
+	5850 2750 5850 2450
+Wire Wire Line
+	5850 2450 6200 2450
+Wire Wire Line
+	6000 3500 6000 2550
+Wire Wire Line
+	6000 2550 6200 2550
+Wire Wire Line
+	6000 2250 6200 2250
+Wire Wire Line
+	5850 2350 6200 2350
+$Comp
+L CONN_02X05 P1
+U 1 1 58A664D3
+P 6450 2350
+F 0 "P1" H 6450 2650 50  0000 C CNN
+F 1 "CONN_02X05" H 6450 2050 50  0000 C CNN
+F 2 "Connectors_Multicomp:Multicomp_MC9A22-1034_2x05x2.54mm_Angled" H 6450 1150 50  0001 C CNN
+F 3 "" H 6450 1150 50  0001 C CNN
+	1    6450 2350
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	6200 2250 6200 2200
+Wire Wire Line
+	6200 2200 6700 2200
+Wire Wire Line
+	6700 2200 6700 2250
+Wire Wire Line
+	6200 2350 6200 2300
+Wire Wire Line
+	6200 2300 6700 2300
+Wire Wire Line
+	6700 2300 6700 2350
+Wire Wire Line
+	6700 2450 6700 2400
+Wire Wire Line
+	6700 2400 6200 2400
+Wire Wire Line
+	6200 2400 6200 2450
+Wire Wire Line
+	6200 2550 6200 2500
+Wire Wire Line
+	6200 2500 6700 2500
+Wire Wire Line
+	6700 2500 6700 2550
+$Comp
+L CONN_01X01 P2
+U 1 1 58A619C7
+P 7800 1150
+F 0 "P2" H 7800 1250 50  0000 C CNN
+F 1 "CONN_01X01" V 7900 1150 50  0000 C CNN
+F 2 "Mounting_Holes:MountingHole_2.2mm_M2_DIN965_Pad" H 7800 1150 50  0001 C CNN
+F 3 "" H 7800 1150 50  0001 C CNN
+	1    7800 1150
+	1    0    0    -1  
+$EndComp
+$Comp
+L CONN_01X01 P3
+U 1 1 58A61A91
+P 7800 1400
+F 0 "P3" H 7800 1500 50  0000 C CNN
+F 1 "CONN_01X01" V 7900 1400 50  0000 C CNN
+F 2 "Mounting_Holes:MountingHole_2.2mm_M2_DIN965_Pad" H 7800 1400 50  0001 C CNN
+F 3 "" H 7800 1400 50  0001 C CNN
+	1    7800 1400
+	1    0    0    -1  
+$EndComp
+$Comp
+L CONN_01X01 P4
+U 1 1 58A61AF0
+P 8000 1150
+F 0 "P4" H 8000 1250 50  0000 C CNN
+F 1 "CONN_01X01" V 8100 1150 50  0000 C CNN
+F 2 "Mounting_Holes:MountingHole_2.2mm_M2_DIN965_Pad" H 8000 1150 50  0001 C CNN
+F 3 "" H 8000 1150 50  0001 C CNN
+	1    8000 1150
+	-1   0    0    1   
+$EndComp
+$Comp
+L CONN_01X01 P5
+U 1 1 58A61B35
+P 8000 1400
+F 0 "P5" H 8000 1500 50  0000 C CNN
+F 1 "CONN_01X01" V 8100 1400 50  0000 C CNN
+F 2 "Mounting_Holes:MountingHole_2.2mm_M2_DIN965_Pad" H 8000 1400 50  0001 C CNN
+F 3 "" H 8000 1400 50  0001 C CNN
+	1    8000 1400
+	-1   0    0    1   
+$EndComp
+Wire Notes Line
+	8250 850  7550 850 
+Wire Notes Line
+	7550 850  7550 1700
+Wire Notes Line
+	7550 1700 8250 1700
+Wire Notes Line
+	8250 1700 8250 850 
+Text Notes 7550 800  0    60   ~ 0
+Mounting holes
+NoConn ~ 7600 1150
+NoConn ~ 7600 1400
+NoConn ~ 8200 1150
+NoConn ~ 8200 1400
+$EndSCHEMATC
