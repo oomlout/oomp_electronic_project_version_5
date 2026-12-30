@@ -61,3 +61,186 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 1539a4370620fc1b81a3597c97219d61e743f2b45efb5ffbbf3a6cea68525efd
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0b64330fa38a4916379e99ce3eec7f45043aa6259c6da7e159e9c9375e300616
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x04_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J2
+    value: Conn_01x02_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x01_P2.54mm_Vertical_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x02_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x01_P2.54mm_Vertical_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: Conn_01x02_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x01_P2.54mm_Vertical_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: Resistor_THT:R_Axial_DIN0516_L15.5mm_D5.0mm_P30.48mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1k
+    footprint: Resistor_THT:R_Axial_DIN0516_L15.5mm_D5.0mm_P30.48mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 1k
+    footprint: Resistor_THT:R_Axial_DIN0516_L15.5mm_D5.0mm_P30.48mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 1k
+    footprint: Resistor_THT:R_Axial_DIN0516_L15.5mm_D5.0mm_P30.48mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: LM741
+    footprint: Package_DIP:DIP-8_W10.16mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 68.8
+  height: 40.55
+  thickness: 1.6
+  origin:
+  - 97.15
+  - 50.8
+  outline:
+  - - - 0.0
+      - 38.15
+    - - 0.0
+      - 40.5
+  - - - 0.0
+      - 40.5
+    - - 68.7
+      - 40.55
+  - - - 0.8
+      - 0.0
+    - - 0.0
+      - 38.15
+  - - - 68.7
+      - 40.55
+    - - 68.8
+      - 0.1
+  - - - 68.8
+      - 0.1
+    - - 0.8
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.3
+    y: 15.6
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 9.84
+    y: 15.6
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pad3)
+    net: Net-(J1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 7.3
+    y: 18.14
+  - reference: J1
+    pin: '4'
+    name: Net-(J1-Pad4)
+    net: Net-(J1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 9.84
+    y: 18.14
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 42.875
+    y: 4.75
+  - reference: J2
+    pin: '2'
+    name: +15V
+    net: +15V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 47.925
+    y: 4.75
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 43.225
+    y: 34.15
+  - reference: J3
+    pin: '2'
+    name: -15V
+    net: -15V
+    description: PCB net, function unverified
+    side: front
+    x: 48.275
+    y: 34.15
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 62.9
+    y: 21.475
+  - reference: J4
+    pin: '2'
+    name: Net-(J4-Pad2)
+    net: Net-(J4-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 62.9
+    y: 16.425
+# END generated CAD

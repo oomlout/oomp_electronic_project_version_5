@@ -1,0 +1,116 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "4273d8e37d7723b7729bcce16b2eccfc8512d9c035c2a922d2cba613298a6f20",
+  "pcb_sha256": "1050f2f6f75e53f95f070cbe1783b76a65a11e70a3c4f2abc5cec77860da05b4",
+  "references": {
+    "IN0": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "PINHD-1X1CB",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "LED1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_led_0805",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_led_0805",
+      "inferred": {
+        "kind": "led",
+        "package_size": "0805",
+        "value": "LED-0805",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "OUT0": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "PINHD-1X1CB",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0805",
+        "value": "RESISTOR-0805R805",
+        "mpn": null
+      },
+      "reasons": [
+        "The component value could not be normalized into an OOMP ID."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_resistor_0805_180_ohm",
+          "score": 0.3443,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0805_680_ohm",
+          "score": 0.3443,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0805_820_ohm",
+          "score": 0.3443,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0805_1800_ohm",
+          "score": 0.34,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0805_6800_ohm",
+          "score": 0.34,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        }
+      ]
+    }
+  }
+}

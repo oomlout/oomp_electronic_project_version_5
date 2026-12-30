@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyMIDI-32.git
+upstream_commit: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_ref: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_design: BulkyMIDI-32 Dexed/BulkyMIDI-32 Dexed
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20Dexed/BulkyMIDI-32%20Dexed.kicad_pcb
+  sha256: 13617f286b2c6d547217f540bfc9558912f4d5a09d4b2615f35755773c88afc3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20Dexed/BulkyMIDI-32%20Dexed.sch
+  sha256: f601cb75f4922c90939031f6590498642f25007bd47a87d2f5de7800c0916cb1
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20Dexed/BulkyMIDI-32%20Dexed.pro
+  sha256: d3b850b7fff8450d2fc722bc419172a8f82ca1a2eceb368f2527ea992281c64a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20Dexed/BulkyMIDI-32%20Dexed-cache.lib
+  sha256: 63d8d7af264cf2c8e013248d2caf9e60433e5ec001a4987ba281c1e8ff4d2c6f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/LICENSE
+  sha256: bae5ccc863235f984a52c07d011e48a86c0c12f923be2dedd8624c7abdc22c6c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/README.md
+  sha256: ffb187a7d7dc5cbe2786f945ea9f76643ca3984da5ce86e1b8925489f5565354
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

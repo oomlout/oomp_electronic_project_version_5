@@ -61,3 +61,123 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 35d10608ac3d096988e638723a04e06a47132eb008f5b49357d0aa178cabf036
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b1075c3ceae1a6d259d723daa313c65e0a9639c08398b4727ccf1a5e79935694
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: P1
+    value: Typewriter
+    footprint: Socket_Strips:Socket_Strip_Straight_1x03
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: Arduino
+    footprint: Socket_Strips:Socket_Strip_Straight_2x02
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: 2N7002
+    footprint: TO_SOT_Packages_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '200'
+    footprint: Resistors_SMD:R_1206
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_200_ohm
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 11.43
+  thickness: 1.6
+  origin:
+  - 135.89
+  - 96.52
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 20.32
+      - 0.0
+  - - - 0.0
+      - 11.43
+    - - 0.0
+      - 0.0
+  - - - 20.32
+      - 0.0
+    - - 20.32
+      - 11.43
+  - - - 20.32
+      - 11.43
+    - - 0.0
+      - 11.43
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 11.43
+    y: 3.81
+  - reference: P1
+    pin: '2'
+    name: Net-(P1-Pad2)
+    net: Net-(P1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 3.81
+  - reference: P1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.51
+    y: 3.81
+  - reference: P2
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 3.81
+  - reference: P2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.54
+    y: 6.35
+  - reference: P2
+    pin: '3'
+    name: Net-(P2-Pad3)
+    net: Net-(P2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 3.81
+  - reference: P2
+    pin: '4'
+    name: Net-(P1-Pad2)
+    net: Net-(P1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 6.35
+# END generated CAD

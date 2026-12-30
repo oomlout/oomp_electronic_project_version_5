@@ -1,0 +1,128 @@
+{
+  "count": 3,
+  "components": [
+    {
+      "reference": "P1",
+      "fields": {
+        "reference": "P1",
+        "value": "Typewriter",
+        "footprint": "Socket_Strips:Socket_Strip_Straight_1x03",
+        "library_id": "cache:CONN_01X03",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "Typewriter",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/P1.yaml"
+    },
+    {
+      "reference": "P2",
+      "fields": {
+        "reference": "P2",
+        "value": "Arduino",
+        "footprint": "Socket_Strips:Socket_Strip_Straight_2x02",
+        "library_id": "cache:CONN_02X02",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "Arduino",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/P2.yaml"
+    },
+    {
+      "reference": "Q1",
+      "fields": {
+        "reference": "Q1",
+        "value": "2N7002",
+        "footprint": "TO_SOT_Packages_SMD:SOT-23",
+        "library_id": "cache:2N7002",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "transistor",
+          "package_size": null,
+          "value": "2N7002",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002",
+            "score": 0.2131,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
+            "score": 0.2077,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
+            "score": 0.2077,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_300_milliamp_nexperia_2n7002_215",
+            "score": 0.1685,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
+            "score": 0.1599,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/Q1.yaml"
+    }
+  ]
+}

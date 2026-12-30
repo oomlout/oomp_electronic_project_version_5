@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/TomNisbet/TommyPROM.git
+upstream_commit: 37189532d106be99a2145f64575014f8c2c064bb
+upstream_ref: 37189532d106be99a2145f64575014f8c2c064bb
+upstream_design: schematics/TommyPROM32-595/TommyPROM32-595
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/schematics/TommyPROM32-595/TommyPROM32-595.kicad_pcb
+  sha256: 6808eaf73ef3ccc4518356620f505d317c6637c45281bd4ddedd51f8a1fca0fd
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/schematics/TommyPROM32-595/TommyPROM32-595.kicad_sch
+  sha256: 51715fd56284d41977ebafb7ec9319b1ddf1f97b1270bfd6f04c96b731f6cf4f
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/schematics/TommyPROM32-595/TommyPROM32-595.kicad_pro
+  sha256: cf9f74421525f15927560fc8eecfb853c2ec51aa583ba0bf22efcb9a175ebd25
+- path: TommyPROM32-595-rescue.kicad_sym
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/schematics/TommyPROM32-595/TommyPROM32-595-rescue.kicad_sym
+  sha256: 4e2572dba97c3dd4c50666680681442a048b0c6ccc3c762b944c0a45fb8ffd2c
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/schematics/TommyPROM32-595/fp-lib-table
+  sha256: 268f864b14cde12329d18006a34555e803f922c685cc47987c222867c131bbf3
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/schematics/TommyPROM32-595/sym-lib-table
+  sha256: 247f7eef013452f2b58e3a7141ae40ba1e762f960e72718002be89c43d06251f
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/README.md
+  sha256: b56589fa1e0ff59d42643b02ccaecf0a6920c5fa1342f8235047be325d90cdc0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - schematics/TommyPROM32-595/fp-lib-table
+  - schematics/TommyPROM32-595/sym-lib-table
+  footprints: 36
+  symbols: 55
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

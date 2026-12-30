@@ -1,0 +1,145 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "218cfa07e3daa513ad37eaf6ff3ef066d542373b07495d256abb5c3ac6645e32",
+  "pcb_sha256": "b1075c3ceae1a6d259d723daa313c65e0a9639c08398b4727ccf1a5e79935694",
+  "references": {
+    "#PWR01": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "+5V",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR02": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "P1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "Typewriter",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "P2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "Arduino",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "Q1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "transistor",
+        "package_size": null,
+        "value": "2N7002",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002",
+          "score": 0.2131,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
+          "score": 0.2077,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
+          "score": 0.2077,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_300_milliamp_nexperia_2n7002_215",
+          "score": 0.1685,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
+          "score": 0.1599,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "R1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_200_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_1206_200_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "1206",
+        "value": "200",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    }
+  }
+}

@@ -56,3 +56,371 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8b54d0fffe7a69202f6f0b80fe97775163fccd9f222ea789ffb0a3b476ae8fc1
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2d9285d54b65897a3e4578b822bbbd88e1eda77d9be67d843edd083a95fae379
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 1M
+    footprint: working-import-fps:R603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  - reference: IC1
+    value: MCP16251/2
+    footprint: working-import-fps:SOT-23-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 1.69M
+    footprint: working-import-fps:R603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_1690000_ohm
+  - reference: R2
+    value: 1.4M
+    footprint: working-import-fps:R603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1400000_ohm
+    candidate: null
+  - reference: L1
+    value: 4.7uH
+    footprint: working-import-fps:1007
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: PWR0
+    value: ''
+    footprint: working-import-fps:2X02
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IN0
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: EN0
+    value: ''
+    footprint: working-import-fps:1X01
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: C1
+    value: 4.7uF/6.3V
+    footprint: working-import-fps:C805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_4_7_micro_farad
+    candidate: null
+  - reference: UNK3.3V/5V0
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: C2
+    value: 10uF/6.3V
+    footprint: working-import-fps:C805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R4
+    value: 1M
+    footprint: working-import-fps:R603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000000_ohm
+    candidate: null
+  status: ready
+  width: 17.78
+  height: 12.7
+  thickness: 1.6
+  origin:
+  - 201.1045
+  - 142.1511
+  outline:
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 11.43
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 1.27
+    - - 0.0043
+      - 1.1651
+    - - 0.0173
+      - 1.061
+    - - 0.0389
+      - 0.9582
+    - - 0.0688
+      - 0.8576
+    - - 0.107
+      - 0.7598
+    - - 0.1531
+      - 0.6655
+    - - 0.2068
+      - 0.5754
+    - - 0.2678
+      - 0.4899
+    - - 0.3356
+      - 0.4099
+    - - 0.4099
+      - 0.3356
+    - - 0.4899
+      - 0.2678
+    - - 0.5754
+      - 0.2068
+    - - 0.6655
+      - 0.1531
+    - - 0.7598
+      - 0.107
+    - - 0.8576
+      - 0.0688
+    - - 0.9582
+      - 0.0389
+    - - 1.061
+      - 0.0173
+    - - 1.1651
+      - 0.0043
+    - - 1.27
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 1.27
+      - 12.7
+    - - 1.27
+      - 12.7
+    - - 1.1651
+      - 12.6957
+    - - 1.061
+      - 12.6827
+    - - 0.9582
+      - 12.6611
+    - - 0.8576
+      - 12.6312
+    - - 0.7598
+      - 12.593
+    - - 0.6655
+      - 12.5469
+    - - 0.5754
+      - 12.4932
+    - - 0.4899
+      - 12.4322
+    - - 0.4099
+      - 12.3644
+    - - 0.3356
+      - 12.2901
+    - - 0.2678
+      - 12.2101
+    - - 0.2068
+      - 12.1246
+    - - 0.1531
+      - 12.0345
+    - - 0.107
+      - 11.9402
+    - - 0.0688
+      - 11.8424
+    - - 0.0389
+      - 11.7418
+    - - 0.0173
+      - 11.639
+    - - 0.0043
+      - 11.5349
+    - - 0.0
+      - 11.43
+    - - 0.0
+      - 11.43
+  - - - 1.27
+      - 12.7
+    - - 16.51
+      - 12.7
+  - - - 16.51
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 16.51
+      - 0.0
+    - - 16.51
+      - 0.0
+    - - 16.6149
+      - 0.0043
+    - - 16.719
+      - 0.0173
+    - - 16.8218
+      - 0.0389
+    - - 16.9224
+      - 0.0688
+    - - 17.0202
+      - 0.107
+    - - 17.1145
+      - 0.1531
+    - - 17.2046
+      - 0.2068
+    - - 17.2901
+      - 0.2678
+    - - 17.3701
+      - 0.3356
+    - - 17.4444
+      - 0.4099
+    - - 17.5122
+      - 0.4899
+    - - 17.5732
+      - 0.5754
+    - - 17.6269
+      - 0.6655
+    - - 17.673
+      - 0.7598
+    - - 17.7112
+      - 0.8576
+    - - 17.7411
+      - 0.9582
+    - - 17.7627
+      - 1.061
+    - - 17.7757
+      - 1.1651
+    - - 17.78
+      - 1.27
+    - - 17.78
+      - 1.27
+  - - - 17.78
+      - 11.43
+    - - 17.78
+      - 11.43
+    - - 17.7757
+      - 11.5349
+    - - 17.7627
+      - 11.639
+    - - 17.7411
+      - 11.7418
+    - - 17.7112
+      - 11.8424
+    - - 17.673
+      - 11.9402
+    - - 17.6269
+      - 12.0345
+    - - 17.5732
+      - 12.1246
+    - - 17.5122
+      - 12.2101
+    - - 17.4444
+      - 12.2901
+    - - 17.3701
+      - 12.3644
+    - - 17.2901
+      - 12.4322
+    - - 17.2046
+      - 12.4932
+    - - 17.1145
+      - 12.5469
+    - - 17.0202
+      - 12.593
+    - - 16.9224
+      - 12.6312
+    - - 16.8218
+      - 12.6611
+    - - 16.719
+      - 12.6827
+    - - 16.6149
+      - 12.6957
+    - - 16.51
+      - 12.7
+    - - 16.51
+      - 12.7
+  - - - 17.78
+      - 11.43
+    - - 17.78
+      - 1.27
+  holes: []
+  pins:
+  - reference: PWR0
+    pin: '1'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.97
+    y: 8.89
+  - reference: PWR0
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 16.51
+    y: 8.89
+  - reference: PWR0
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 13.97
+    y: 11.43
+  - reference: PWR0
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.51
+    y: 11.43
+  - reference: IN0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 11.43
+  - reference: IN0
+    pin: '2'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 8.89
+  - reference: EN0
+    pin: '1'
+    name: EN
+    net: EN
+    description: Enable (inferred)
+    side: front
+    x: 16.51
+    y: 1.27
+  - reference: UNK3.3V/5V0
+    pin: '1'
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 3.81
+  - reference: UNK3.3V/5V0
+    pin: '2'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.51
+    y: 6.35
+# END generated CAD

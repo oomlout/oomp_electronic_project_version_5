@@ -60,3 +60,432 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 995ee8b5d0ae97fa3706bc475f3f08fc6198a44358b414f5f243b63d0d36644a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 05797b63b3b641490537575ca8e52352877a4b93bb1641bc4092bb99e832cfaf
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: CON1
+    value: vectrex-edge-connector
+    footprint: vectrex-cartridge:vectrex-edge-connector-thinner-no-soldermask
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 3.3k 0805
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_3300_ohm
+    candidate: null
+  - reference: U1
+    value: AT27C256R-70PU / AT27C512R-70PU
+    footprint: Package_DIP:DIP-28_W15.24mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF 0805
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: U2
+    value: DS2431+ TO-92
+    footprint: vectrex-cartridge:TO-92_Inline_BW
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 120 0805
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_200_ohm
+    candidate: null
+  - reference: R3
+    value: 200 0805
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_150_ohm
+    candidate: null
+  - reference: R2
+    value: 200 0805
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_150_ohm
+    candidate: null
+  - reference: D1
+    value: ASMB-MTB0-0A3A2
+    footprint: vectrex-cartridge:LED_Avago_PLCC4_3.2x2.8mm_CW
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: SW_DIP_x03
+    footprint: Button_Switch_SMD:SW_DIP_SPSTx03_Slide_6.7x9.18mm_W8.61mm_P2.54mm_LowProfile
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 48.0
+  height: 66.1
+  thickness: 1.6
+  origin:
+  - 117.7
+  - 70.7
+  outline:
+  - - - 0.0
+      - 66.1
+    - - 48.0
+      - 66.1
+  - - - 48.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 66.1
+  - - - 48.0
+      - 66.1
+    - - 48.0
+      - 0.0
+  holes:
+  - reference: H1
+    role: mounting
+    x: 44.0
+    y: 46.9
+    drill_x: 3.7
+    drill_y: 3.7
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 24.0
+    y: 46.9
+    drill_x: 5.2
+    drill_y: 5.2
+    plating: unplated
+  - reference: H3
+    role: mounting
+    x: 4.0
+    y: 46.9
+    drill_x: 3.7
+    drill_y: 3.7
+    plating: unplated
+  - reference: H4
+    role: mounting
+    x: 36.0
+    y: 16.9
+    drill_x: 4.2
+    drill_y: 4.2
+    plating: unplated
+  - reference: H5
+    role: mounting
+    x: 12.0
+    y: 16.9
+    drill_x: 4.2
+    drill_y: 4.2
+    plating: unplated
+  pins:
+  - reference: CON1
+    pin: '1'
+    name: V-HALT
+    net: V-HALT
+    description: PCB net, function unverified
+    side: back
+    x: 45.59
+    y: 60.5
+  - reference: CON1
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 45.59
+    y: 60.5
+  - reference: CON1
+    pin: '3'
+    name: C_A7
+    net: C_A7
+    description: PCB net, function unverified
+    side: back
+    x: 43.05
+    y: 60.5
+  - reference: CON1
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 43.05
+    y: 60.5
+  - reference: CON1
+    pin: '5'
+    name: C_A6
+    net: C_A6
+    description: PCB net, function unverified
+    side: back
+    x: 40.51
+    y: 60.5
+  - reference: CON1
+    pin: '6'
+    name: C_A8
+    net: C_A8
+    description: PCB net, function unverified
+    side: front
+    x: 40.51
+    y: 60.5
+  - reference: CON1
+    pin: '7'
+    name: C_A5
+    net: C_A5
+    description: PCB net, function unverified
+    side: back
+    x: 37.97
+    y: 60.5
+  - reference: CON1
+    pin: '8'
+    name: C_A9
+    net: C_A9
+    description: PCB net, function unverified
+    side: front
+    x: 37.97
+    y: 60.5
+  - reference: CON1
+    pin: '9'
+    name: C_A4
+    net: C_A4
+    description: PCB net, function unverified
+    side: back
+    x: 35.43
+    y: 60.5
+  - reference: CON1
+    pin: '10'
+    name: C_A11
+    net: C_A11
+    description: PCB net, function unverified
+    side: front
+    x: 35.43
+    y: 60.5
+  - reference: CON1
+    pin: '11'
+    name: C_A3
+    net: C_A3
+    description: PCB net, function unverified
+    side: back
+    x: 32.89
+    y: 60.5
+  - reference: CON1
+    pin: '12'
+    name: V-OE
+    net: V-OE
+    description: PCB net, function unverified
+    side: front
+    x: 32.89
+    y: 60.5
+  - reference: CON1
+    pin: '13'
+    name: C_A2
+    net: C_A2
+    description: PCB net, function unverified
+    side: back
+    x: 30.35
+    y: 60.5
+  - reference: CON1
+    pin: '14'
+    name: C_A10
+    net: C_A10
+    description: PCB net, function unverified
+    side: front
+    x: 30.35
+    y: 60.5
+  - reference: CON1
+    pin: '15'
+    name: C_A1
+    net: C_A1
+    description: PCB net, function unverified
+    side: back
+    x: 27.81
+    y: 60.5
+  - reference: CON1
+    pin: '16'
+    name: V-CE
+    net: V-CE
+    description: PCB net, function unverified
+    side: front
+    x: 27.81
+    y: 60.5
+  - reference: CON1
+    pin: '17'
+    name: C_A0
+    net: C_A0
+    description: PCB net, function unverified
+    side: back
+    x: 25.27
+    y: 60.5
+  - reference: CON1
+    pin: '18'
+    name: C_D7
+    net: C_D7
+    description: PCB net, function unverified
+    side: front
+    x: 25.27
+    y: 60.5
+  - reference: CON1
+    pin: '19'
+    name: C_D0
+    net: C_D0
+    description: PCB net, function unverified
+    side: back
+    x: 22.73
+    y: 60.5
+  - reference: CON1
+    pin: '20'
+    name: C_D6
+    net: C_D6
+    description: PCB net, function unverified
+    side: front
+    x: 22.73
+    y: 60.5
+  - reference: CON1
+    pin: '21'
+    name: C_D1
+    net: C_D1
+    description: PCB net, function unverified
+    side: back
+    x: 20.19
+    y: 60.5
+  - reference: CON1
+    pin: '22'
+    name: C_D5
+    net: C_D5
+    description: PCB net, function unverified
+    side: front
+    x: 20.19
+    y: 60.5
+  - reference: CON1
+    pin: '23'
+    name: C_D2
+    net: C_D2
+    description: PCB net, function unverified
+    side: back
+    x: 17.65
+    y: 60.5
+  - reference: CON1
+    pin: '24'
+    name: C_D4
+    net: C_D4
+    description: PCB net, function unverified
+    side: front
+    x: 17.65
+    y: 60.5
+  - reference: CON1
+    pin: '25'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 15.11
+    y: 60.5
+  - reference: CON1
+    pin: '26'
+    name: C_D3
+    net: C_D3
+    description: PCB net, function unverified
+    side: front
+    x: 15.11
+    y: 60.5
+  - reference: CON1
+    pin: '27'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 12.57
+    y: 60.5
+  - reference: CON1
+    pin: '28'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.57
+    y: 60.5
+  - reference: CON1
+    pin: '29'
+    name: C_A12
+    net: C_A12
+    description: PCB net, function unverified
+    side: back
+    x: 10.03
+    y: 60.5
+  - reference: CON1
+    pin: '30'
+    name: V-RW
+    net: V-RW
+    description: PCB net, function unverified
+    side: front
+    x: 10.03
+    y: 60.5
+  - reference: CON1
+    pin: '31'
+    name: C_A13
+    net: C_A13
+    description: PCB net, function unverified
+    side: back
+    x: 7.49
+    y: 60.5
+  - reference: CON1
+    pin: '32'
+    name: V-CART
+    net: V-CART
+    description: PCB net, function unverified
+    side: front
+    x: 7.49
+    y: 60.5
+  - reference: CON1
+    pin: '33'
+    name: C_A14
+    net: C_A14
+    description: PCB net, function unverified
+    side: back
+    x: 4.95
+    y: 60.5
+  - reference: CON1
+    pin: '34'
+    name: V-NMI
+    net: V-NMI
+    description: PCB net, function unverified
+    side: front
+    x: 4.95
+    y: 60.5
+  - reference: CON1
+    pin: '35'
+    name: V-PB6
+    net: V-PB6
+    description: PCB net, function unverified
+    side: back
+    x: 2.41
+    y: 60.5
+  - reference: CON1
+    pin: '36'
+    name: V-IRQ
+    net: V-IRQ
+    description: PCB net, function unverified
+    side: front
+    x: 2.41
+    y: 60.5
+# END generated CAD

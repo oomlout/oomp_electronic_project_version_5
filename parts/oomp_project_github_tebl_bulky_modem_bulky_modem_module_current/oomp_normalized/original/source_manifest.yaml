@@ -1,0 +1,58 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyModem.git
+upstream_commit: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_ref: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_design: BulkyModem Module/BulkyModem Module
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module/BulkyModem%20Module.kicad_pcb
+  sha256: 55855d872d5707141160080c5050752b617fd2ce696bf5e785f3d505b9ea6424
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module/BulkyModem%20Module.kicad_sch
+  sha256: cab8b41fc619d3b3987f024bab0666fc100729bfef23433ea021b6ab80ef5c6c
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module/BulkyModem%20Module.kicad_pro
+  sha256: b94657dfcdef8f066e0f8a0071eaa15d25b15c6d8e1472bd78d911659c43d1b5
+- path: rs232.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module/rs232.kicad_sch
+  sha256: 0d9f0ab77860c40fbdcb45c379ffdaf501cc68bf241f5e958678426478177c1e
+- path: front_panel.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module/front_panel.kicad_sch
+  sha256: 3ffe23da111ec5c42148ec5295b4b3903dac031b34a7c987c50a145d5a7ef400
+- path: c64_userport.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module/c64_userport.kicad_sch
+  sha256: b55d286df64ec568496e86b974c962a70a8a91297298c903f85afa0d60c29213
+- path: power.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module/power.kicad_sch
+  sha256: 8f75172e7ff54067914283df6bbfd033af5a7c6265d4aaec6992ab6d07b090b7
+- path: audio_panel.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module/audio_panel.kicad_sch
+  sha256: 72f12edd02c25b1f4f2d91c631484b9b00948ba52234e7b2829902dce8dc35c7
+- path: BulkyModem Module-rescue.kicad_sym
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module/BulkyModem%20Module-rescue.kicad_sym
+  sha256: 0edb91eff4c664a622b9c823ce41d187552dce4496d4a5d80c84c18c40adbac3
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module/fp-lib-table
+  sha256: 7b6d936ddc745409accc0efe63482765d2c6986b5484d301a7e33178df6f0e70
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module/sym-lib-table
+  sha256: e8b1dfde36468647b9a5a21ebd3089ca24cc8d480529871a6910441cf814f9f2
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Module/README.md
+  sha256: 3c880373f1efcc1d331ad6387d00503416e9b526d1eac96627c2dc81e93e6dcb
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/LICENSE
+  sha256: 94e4835c8760715a365cf7ec0c182d97d4d9b0b3538cff1b48eb6401c2888cff
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/README.md
+  sha256: 72fff19a7c2eba1f040f40c44202a781a9f6cc6bea88b59843873d5f446062b0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - BulkyModem Module/fp-lib-table
+  - BulkyModem Module/sym-lib-table
+  footprints: 81
+  symbols: 144
+  sheets: 6
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

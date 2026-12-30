@@ -1,0 +1,498 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "ddce6fb19db8274c71cc82db557d30a80b8addbcf6f1af8d93e29969e85dec42",
+  "pcb_sha256": "650421d78a023978a46e35616ef222b9df277ba625d981923fb1b4c701210d00",
+  "references": {
+    "#PWR0101": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "C1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_capacitor_3216_avx_a_tantalum_4_7_micro_farad_16_volt",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "3216",
+        "value": "4u7",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "J1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "connector",
+        "package_size": null,
+        "value": "BLDC Driver",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_connector_terminal_block_3_5_mm_pitch_through_hole_10_pin_screw_terminal_1x10_p3_5_mm",
+          "score": 0.1823,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_terminal_block_3_5_mm_pitch_through_hole_10_pin_blue_screw_terminal_1x10_p3_5_mm_blue",
+          "score": 0.1737,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_terminal_block_3_5_mm_pitch_through_hole_10_pin_green_screw_terminal_1x10_p3_5_mm_green",
+          "score": 0.1729,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact",
+          "score": 0.1516,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_terminal_block_3_81_mm_pitch_free_hanging_5_pin",
+          "score": 0.1428,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "J2": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "3V3",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "J3": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_7_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_7_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "CNC Boosterpack in",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "J4": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "VDrive",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "J5": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "Coolant out",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "Q1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "transistor",
+        "package_size": null,
+        "value": "IRLML6402",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
+          "score": 0.2054,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
+          "score": 0.2054,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
+          "score": 0.1694,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002",
+          "score": 0.1653,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_pnp_40_volt_600_milliamp_onsemi_mmbt4403",
+          "score": 0.149,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "Q2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "transistor",
+        "package_size": null,
+        "value": "2N7002",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002",
+          "score": 0.2035,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
+          "score": 0.1929,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
+          "score": 0.1929,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_300_milliamp_nexperia_2n7002_215",
+          "score": 0.1623,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
+          "score": 0.1506,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "Q3": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "transistor",
+        "package_size": null,
+        "value": "2N7002",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002",
+          "score": 0.2035,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
+          "score": 0.1929,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
+          "score": 0.1929,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_300_milliamp_nexperia_2n7002_215",
+          "score": 0.1623,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
+          "score": 0.1506,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "R1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_820_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_1206_820_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "1206",
+        "value": "820",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R2": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_150_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_1206_150_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "1206",
+        "value": "150",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R3": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_1200_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_1206_1200_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "1206",
+        "value": "1K2",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R4": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_100_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_1206_100_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "1206",
+        "value": "100",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R5": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_100_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_1206_100_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "1206",
+        "value": "100",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R6": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "1206",
+        "value": "INF",
+        "mpn": null
+      },
+      "reasons": [
+        "The component value could not be normalized into an OOMP ID."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_resistor_1206_0_ohm",
+          "score": 0.1394,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_1206_1_ohm",
+          "score": 0.1394,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_1206_10_ohm",
+          "score": 0.1388,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_1206_11_ohm",
+          "score": 0.1388,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_1206_12_ohm",
+          "score": 0.1388,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        }
+      ]
+    },
+    "R7": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_1206_1200_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_1206_1200_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "1206",
+        "value": "1K2",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "U1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "PC817",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    }
+  }
+}

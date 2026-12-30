@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/TomNisbet/TommyPROM.git
+upstream_commit: 37189532d106be99a2145f64575014f8c2c064bb
+upstream_ref: 37189532d106be99a2145f64575014f8c2c064bb
+upstream_design: schematics/TommyPROM32/TommyPROM32
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/schematics/TommyPROM32/TommyPROM32.kicad_pcb
+  sha256: 74c92ee2b24ca33a8886ab4e529a7f9b828ccde61743273bbf03398522163022
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/schematics/TommyPROM32/TommyPROM32.sch
+  sha256: add542472301047a45d4ad12157020be6af297462a785759936fa0971adb5164
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/schematics/TommyPROM32/TommyPROM32.pro
+  sha256: 9db83e0cfe039e772605d668979e29e4a8ae72011adc38e4d20b524d741a5237
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/schematics/TommyPROM32/TommyPROM32-cache.lib
+  sha256: f3bd39359241bc405806deaf1d08ad5d906f174b442c63c0b992793dfe438f8c
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/TomNisbet/TommyPROM/37189532d106be99a2145f64575014f8c2c064bb/README.md
+  sha256: b56589fa1e0ff59d42643b02ccaecf0a6920c5fa1342f8235047be325d90cdc0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

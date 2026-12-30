@@ -61,3 +61,120 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ec3df73b2481a9758046bd10fa2332f9c96bd210c0f4378afd5ed8dccad0ee83
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 257d13fe1523bcd1b1d47c74a4155d29e586bc1c34fde68c020da2b0e85b09bd
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 0,33uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0805_0_pico_farad
+  - reference: C2
+    value: 0,1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0805_0_pico_farad
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: J1
+    value: Conn_01x02_Male
+    footprint: Connector_Molex:Molex_KK-254_AE-6410-02A_1x02_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x02_Male
+    footprint: Connector_Molex:Molex_KK-254_AE-6410-02A_1x02_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: L7805
+    footprint: Package_TO_SOT_THT:TO-220-3_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  status: ready
+  width: 46.95
+  height: 12.8
+  thickness: 1.6
+  origin:
+  - 125.025
+  - 66.125
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.025
+      - 12.625
+  - - - 0.025
+      - 12.625
+    - - 46.85
+      - 12.8
+  - - - 46.85
+      - 12.8
+    - - 46.95
+      - 0.275
+  - - - 46.95
+      - 0.275
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.05
+    y: 7.775
+  - reference: J1
+    pin: '2'
+    name: Net-(C1-Pad1)
+    net: Net-(C1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 4.05
+    y: 5.235
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 42.525
+    y: 7.725
+  - reference: J2
+    pin: '2'
+    name: Net-(C2-Pad1)
+    net: Net-(C2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 42.525
+    y: 5.185
+# END generated CAD

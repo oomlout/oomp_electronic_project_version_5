@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/tangent3D/Z-FIGHTER.git
+upstream_commit: e037d5c6ee7a2b4d4341282523836191bc1850df
+upstream_ref: e037d5c6ee7a2b4d4341282523836191bc1850df
+upstream_design: hardware/peripherals/cf_adapter/kicad/CF_Adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/hardware/peripherals/cf_adapter/kicad/CF_Adapter.kicad_pcb
+  sha256: 034012fe52f7e798e1db95f96329f09739ef47aceffb35ed4cae33ac9e610f4a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/hardware/peripherals/cf_adapter/kicad/CF_Adapter.sch
+  sha256: 0d5649c4248d3d772f80607d717d36c77bcbcf8338e36a855e7073f2a04c14ad
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/hardware/peripherals/cf_adapter/kicad/CF_Adapter.pro
+  sha256: ad56d696fa1da69980b61050d9818d35dac39298c5ea60d9b3c5df2af34c4417
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/hardware/peripherals/cf_adapter/kicad/CF_Adapter-cache.lib
+  sha256: 57b120a6736d8898ebcd90c404752cf6b16f4142ae5e044dbf430e62a2e5fd78
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/LICENSE.md
+  sha256: eb63f0bc4bd7cf430882951640574f59bb0d30f8be2908c39b8d6e23d069e373
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/tangent3D/Z-FIGHTER/e037d5c6ee7a2b4d4341282523836191bc1850df/readme.md
+  sha256: 41331aee55bf05c46e96c11d02e38c7a39aac76708a08020669a264bca900423
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

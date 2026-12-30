@@ -65,3 +65,442 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 33ceb60df54ca83435a4e45eeb0205f5bf3ac425ef332e5416935086bab640d1
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: cf737058671bb1e3475725f6942dac26a0dc4a1796d4ea86aceb8f5bcf827bdd
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: A1
+    value: ESP32-WROOM-32
+    footprint: esp32_dev_board:ESP32-WROOM-32D_30_Alternate
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: DCE
+    footprint: RND_DSUB:DSUB-9_Female_Horizontal_P2.77x2.84mm_EdgePinOffset7.70mm_Housed_MountingHolesOffset9.12mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R18
+    value: 10k
+    footprint: resistor:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_10000_ohm
+    candidate: null
+  - reference: U3
+    value: MAX232
+    footprint: Package_DIP:DIP-16_W7.62mm_Socket_LongPads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 1uF
+    footprint: BulkyModem:CP_Radial_D4.0mm_P2.00mm_Custom
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 1uF
+    footprint: BulkyModem:CP_Radial_D4.0mm_P2.00mm_Custom
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: BulkyModem:CP_Radial_D4.0mm_P2.00mm_Custom
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 1uF
+    footprint: BulkyModem:CP_Radial_D4.0mm_P2.00mm_Custom
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C8
+    value: 100nF
+    footprint: Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D14
+    value: 1N4148
+    footprint: Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 10k
+    footprint: resistor:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 2k2
+    footprint: resistor:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_2200_ohm
+    candidate: null
+  - reference: D4
+    value: CTS
+    footprint: LED_THT:LED_D3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 2k2
+    footprint: resistor:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_2200_ohm
+    candidate: null
+  - reference: D3
+    value: RTS
+    footprint: LED_THT:LED_D3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D5
+    value: DCD
+    footprint: LED_THT:LED_D3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U6
+    value: 74HCT32
+    footprint: Package_DIP:DIP-14_W7.62mm_Socket_LongPads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 2k2
+    footprint: resistor:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_2200_ohm
+    candidate: null
+  - reference: D15
+    value: 1N4148
+    footprint: Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: SD_CARD
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: D2
+    value: RX
+    footprint: LED_THT:LED_D3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: TX
+    footprint: LED_THT:LED_D3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 2k2
+    footprint: resistor:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_2200_ohm
+    candidate: null
+  - reference: R4
+    value: 2k2
+    footprint: resistor:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_2200_ohm
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 38.735
+  height: 73.025
+  thickness: 1.6
+  origin:
+  - 88.9
+  - 54.61
+  outline:
+  - - - 0.0
+      - 71.755
+    - - 0.0
+      - 17.78
+  - - - 1.27
+      - 73.025
+    - - 37.465
+      - 73.025
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 17.78
+  - - - 38.735
+      - 71.755
+    - - 38.735
+      - 1.27
+  - - - 1.27
+      - 73.025
+    - - 1.27
+      - 73.025
+    - - 1.1651
+      - 73.0207
+    - - 1.061
+      - 73.0077
+    - - 0.9582
+      - 72.9861
+    - - 0.8576
+      - 72.9562
+    - - 0.7598
+      - 72.918
+    - - 0.6655
+      - 72.8719
+    - - 0.5754
+      - 72.8182
+    - - 0.4899
+      - 72.7572
+    - - 0.4099
+      - 72.6894
+    - - 0.3356
+      - 72.6151
+    - - 0.2678
+      - 72.5351
+    - - 0.2068
+      - 72.4496
+    - - 0.1531
+      - 72.3595
+    - - 0.107
+      - 72.2652
+    - - 0.0688
+      - 72.1674
+    - - 0.0389
+      - 72.0668
+    - - 0.0173
+      - 71.964
+    - - 0.0043
+      - 71.8599
+    - - 0.0
+      - 71.755
+    - - 0.0
+      - 71.755
+  - - - 37.465
+      - 0.0
+    - - 37.465
+      - 0.0
+    - - 37.5699
+      - 0.0043
+    - - 37.674
+      - 0.0173
+    - - 37.7768
+      - 0.0389
+    - - 37.8774
+      - 0.0688
+    - - 37.9752
+      - 0.107
+    - - 38.0695
+      - 0.1531
+    - - 38.1596
+      - 0.2068
+    - - 38.2451
+      - 0.2678
+    - - 38.3251
+      - 0.3356
+    - - 38.3994
+      - 0.4099
+    - - 38.4672
+      - 0.4899
+    - - 38.5282
+      - 0.5754
+    - - 38.5819
+      - 0.6655
+    - - 38.628
+      - 0.7598
+    - - 38.6662
+      - 0.8576
+    - - 38.6961
+      - 0.9582
+    - - 38.7177
+      - 1.061
+    - - 38.7307
+      - 1.1651
+    - - 38.735
+      - 1.27
+    - - 38.735
+      - 1.27
+  - - - 38.735
+      - 71.755
+    - - 38.735
+      - 71.755
+    - - 38.7307
+      - 71.8599
+    - - 38.7177
+      - 71.964
+    - - 38.6961
+      - 72.0668
+    - - 38.6662
+      - 72.1674
+    - - 38.628
+      - 72.2652
+    - - 38.5819
+      - 72.3595
+    - - 38.5282
+      - 72.4496
+    - - 38.4672
+      - 72.5351
+    - - 38.3994
+      - 72.6151
+    - - 38.3251
+      - 72.6894
+    - - 38.2451
+      - 72.7572
+    - - 38.1596
+      - 72.8182
+    - - 38.0695
+      - 72.8719
+    - - 37.9752
+      - 72.918
+    - - 37.8774
+      - 72.9562
+    - - 37.7768
+      - 72.9861
+    - - 37.674
+      - 73.0077
+    - - 37.5699
+      - 73.0207
+    - - 37.465
+      - 73.025
+    - - 37.465
+      - 73.025
+  - - - 37.465
+      - 0.0
+    - - 1.27
+      - 0.0
+  - - - 0.0
+      - 1.27
+    - - 0.0
+      - 1.27
+    - - 0.0043
+      - 1.1651
+    - - 0.0173
+      - 1.061
+    - - 0.0389
+      - 0.9582
+    - - 0.0688
+      - 0.8576
+    - - 0.107
+      - 0.7598
+    - - 0.1531
+      - 0.6655
+    - - 0.2068
+      - 0.5754
+    - - 0.2678
+      - 0.4899
+    - - 0.3356
+      - 0.4099
+    - - 0.4099
+      - 0.3356
+    - - 0.4899
+      - 0.2678
+    - - 0.5754
+      - 0.2068
+    - - 0.6655
+      - 0.1531
+    - - 0.7598
+      - 0.107
+    - - 0.8576
+      - 0.0688
+    - - 0.9582
+      - 0.0389
+    - - 1.061
+      - 0.0173
+    - - 1.1651
+      - 0.0043
+    - - 1.27
+      - 0.0
+    - - 1.27
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 13.081
+    y: 70.358
+  - reference: J1
+    pin: '2'
+    name: SPI_CS
+    net: SPI_CS
+    description: Chip select (inferred)
+    side: front
+    x: 15.621
+    y: 70.358
+  - reference: J1
+    pin: '3'
+    name: SPI_MOSI
+    net: SPI_MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 18.161
+    y: 70.358
+  - reference: J1
+    pin: '4'
+    name: SPI_CLK
+    net: SPI_CLK
+    description: PCB net, function unverified
+    side: front
+    x: 20.701
+    y: 70.358
+  - reference: J1
+    pin: '5'
+    name: SPI_MISO
+    net: SPI_MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 23.241
+    y: 70.358
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.781
+    y: 70.358
+# END generated CAD

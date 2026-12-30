@@ -1,0 +1,251 @@
+================================================================================
+RAM Tester - Lizenzen / Licenses
+================================================================================
+
+Project:  RAM Tester for vintage DRAM / SRAM (ATmega328P)
+Author:   Andreas Hoffmann
+Source:   https://github.com/tops4u/Ram-Tester/
+
+This project is split into two licensing domains:
+
+  * FIRMWARE / SOFTWARE (the application code, all .cpp/.h/.ino sources)
+        -> GNU General Public License v3.0 or later   (SPDX: GPL-3.0-or-later)
+
+  * HARDWARE (schematics, PCB layout, Gerber files, KiCad project, BOM)
+        -> CERN Open Hardware Licence v2 - Strongly Reciprocal
+                                                      (SPDX: CERN-OHL-S-2.0)
+
+Software and hardware are licensed SEPARATELY and on purpose: the GPL is a
+software copyright licence and maps poorly onto a physical board, whereas the
+CERN-OHL-S is purpose-built for open hardware (it defines "Source", "Product"
+and the obligations that arise when someone manufactures a product from the
+design). Both are strongly reciprocal (copyleft), so the open spirit is the
+same across the whole project.
+
+The two canonical, unmodified licence texts ship alongside this file:
+        gpl-3.0.txt            (full GNU GPL v3 text)
+        cern_ohl_s_v2.txt      (full CERN-OHL-S v2 text)
+In any conflict, those canonical texts are authoritative over the summaries
+below.
+
+This file also lists the third-party components, routines and fonts that the
+FIRMWARE incorporates, with their respective licenses.
+
+--------------------------------------------------------------------------------
+Overview of components and their licenses
+--------------------------------------------------------------------------------
+  1. RAM Tester firmware / application code .... GNU GPL v3.0-or-later
+  2. RAM Tester hardware design files .......... CERN-OHL-S v2
+  3. avr-libc (AVR / ATmega routines) .......... 3-clause (modified) BSD
+     Arduino Core (Arduino.h) .................. GNU LGPL 2.1-or-later
+  4. U8g2 graphics library (HEAVILY MODIFIED) .. new-BSD (2-clause BSD)
+  5. Fonts:
+       - u8g2_font_7x14B_tr      (M_Font) ...... Public Domain (X11 misc-fixed)
+       - u8g2_font_version_custom (S_Font) ..... Public Domain (X11 misc-fixed)
+       - open_iconic_check_4x    (icons) ....... SIL Open Font License 1.1
+       - open_iconic_embedded_4x (icons) ....... SIL Open Font License 1.1
+
+NOTE on fonts: The Adobe X11 font-license section (COUR / HELV / NCEN / TIM /
+SYMB) that ships inside the U8g2 LICENSE file is reproduced in the APPENDIX at
+the very end for completeness ONLY. None of those Adobe-derived fonts are used
+by this project - the fonts actually used are the four listed above.
+
+
+================================================================================
+1) RAM Tester firmware / application code - GNU General Public License v3
+================================================================================
+
+Copyright (C) Andreas Hoffmann <https://github.com/tops4u/Ram-Tester/>
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with
+this program.  If not, see <https://www.gnu.org/licenses/>.
+
+The complete text of the GNU General Public License version 3 ships as
+"gpl-3.0.txt" next to this file and is also available at:
+    https://www.gnu.org/licenses/gpl-3.0.txt
+
+SPDX-License-Identifier: GPL-3.0-or-later
+
+Recommended per-file header for source files:
+    // SPDX-License-Identifier: GPL-3.0-or-later
+    // Copyright (C) <year> Andreas Hoffmann
+
+
+================================================================================
+2) RAM Tester hardware design files - CERN-OHL-S v2
+================================================================================
+
+Applies to all hardware design source: schematics, PCB layout, Gerber/drill
+files, the KiCad project, and the bill of materials.
+
+Copyright (C) Andreas Hoffmann <https://github.com/tops4u/Ram-Tester/>
+
+This source describes Open Hardware and is licensed under the CERN-OHL-S v2.
+
+You may redistribute and modify this source and make products using it under
+the terms of the CERN-OHL-S v2 (https://ohwr.org/cern_ohl_s_v2.txt).
+
+This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF
+MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE.
+Please see the CERN-OHL-S v2 for applicable conditions.
+
+Source location: https://github.com/tops4u/Ram-Tester/
+
+As per CERN-OHL-S v2 section 4, should You produce hardware based on this
+source, You must where practicable maintain the Source Location visible on the
+external case of the Gizmo (e.g. the tester PCB) or other products you make
+using this source.
+
+The complete text of the CERN-OHL-S v2 ships as "cern_ohl_s_v2.txt" next to this
+file and is also available at:
+    https://ohwr.org/cern_ohl_s_v2.txt
+
+SPDX-License-Identifier: CERN-OHL-S-2.0
+
+Recommended notice to keep inside the design files (e.g. KiCad text layer / a
+LICENSE note travelling with the Gerbers): the five lines above beginning
+"This source describes Open Hardware ...".
+
+
+================================================================================
+3) avr-libc (AVR / ATmega routines) and Arduino Core
+================================================================================
+
+This project uses avr-libc - the AVR / ATmega run-time routines and the
+register / peripheral definitions for the ATmega328P (e.g. <avr/io.h>,
+<avr/pgmspace.h>, <util/delay.h>, <avr/interrupt.h>).
+
+avr-libc is distributed under a 3-clause (modified) BSD license by its
+respective copyright holders. License and details:
+    https://www.nongnu.org/avr-libc/    (see the avr-libc "LICENSE" file)
+
+The project also uses components of the Arduino platform (Arduino.h), which are
+licensed under the GNU Lesser General Public License (LGPL), Version 2.1 or
+later:
+    https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+
+
+================================================================================
+4) U8g2 graphics library
+================================================================================
+
+IMPORTANT: This project does NOT ship the unmodified upstream U8g2 library. It
+contains a HEAVILY MODIFIED / stripped-down variant of U8g2 - reduced to the few
+parts needed for this tester and adapted with project-specific patches (e.g. an
+I2C 400 kHz timing fix). The original U8g2 new-BSD license below continues to
+apply to all U8g2-derived portions.
+
+------------ new-BSD License for U8g2lib Code ------------
+
+Universal 8bit Graphics Library (https://github.com/olikraus/u8g2)
+
+Copyright (c) 2016, olikraus@gmail.com
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this list
+  of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice, this
+  list of conditions and the following disclaimer in the documentation and/or other
+  materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND
+CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
+INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,
+STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF
+ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+================================================================================
+5) Fonts actually used by this project
+================================================================================
+
+5a) X11 "misc-fixed" fonts - Public Domain
+    Applies to:
+      - u8g2_font_7x14B_tr        (M_Font)
+      - u8g2_font_version_custom  (S_Font;  -Misc-Fixed-Medium-R-Normal--7-...)
+
+    Public domain font.  Share and enjoy.
+
+
+5b) Open Iconic icon fonts - SIL Open Font License, Version 1.1
+    Applies to:
+      - open_iconic_check_4x      (custom_check_icons)
+      - open_iconic_embedded_4x   (custom_embedded_icons)
+
+    Open Iconic - https://github.com/iconic/open-iconic
+    Copyright (c) 2014 Waybury.
+
+    This Font Software is licensed under the SIL Open Font License, Version 1.1.
+    This license is also available with a FAQ at: https://openfontlicense.org
+
+    The full license text (SIL OFL 1.1) for these fonts is available at:
+        https://github.com/iconic/open-iconic/blob/master/FONT-LICENSE
+
+
+================================================================================
+APPENDIX - U8g2 upstream font-license section (FOR REFERENCE ONLY)
+================================================================================
+
+The Adobe X11 font license below is part of the LICENSE file shipped with U8g2.
+It is reproduced here only for completeness. NOTE: this project does NOT use any
+of the Adobe-derived COUR / HELV / NCEN / TIM / SYMB fonts - see section 5 above
+for the fonts that are actually used.
+
+============ X11 Fonts COUR, HELV, NCEN, TIM, SYMB ============
+
+For fonts derived from the following files, the license below applies.
+COURB08.BDF COURB10.BDF COURB12.BDF COURB14.BDF COURB18.BDF
+COURB24.BDF COURR08.BDF COURR10.BDF COURR12.BDF COURR14.BDF
+COURR18.BDF COURR24.BDF HELVB08.BDF HELVB10.BDF HELVB12.BDF HELVB14.BDF
+HELVB18.BDF HELVB24.BDF HELVR08.BDF HELVR10.BDF HELVR12.BDF HELVR14.BDF
+HELVR18.BDF HELVR24.BDF NCENB08.BDF NCENB10.BDF NCENB12.BDF
+NCENB14.BDF NCENB18.BDF NCENB24.BDF NCENR08.BDF NCENR10.BDF
+NCENR12.BDF NCENR14.BDF NCENR18.BDF NCENR24.BDF SYMB08.BDF SYMB10.BDF
+SYMB12.BDF SYMB14.BDF SYMB18.BDF SYMB24.BDF TIMB08.BDF TIMB10.BDF
+TIMB12.BDF TIMB14.BDF TIMB18.BDF TIMB24.BDF TIMR08.BDF TIMR10.BDF
+TIMR12.BDF TIMR14.BDF TIMR18.BDF TIMR24.BDF
+
+Copyright 1984-1989, 1994 Adobe Systems Incorporated.
+Copyright 1988, 1994 Digital Equipment Corporation.
+
+Adobe is a trademark of Adobe Systems Incorporated which may be
+registered in certain jurisdictions.
+Permission to use these trademarks is hereby granted only in
+association with the images described in this file.
+
+Permission to use, copy, modify, distribute and sell this software
+and its documentation for any purpose and without fee is hereby
+granted, provided that the above copyright notices appear in all
+copies and that both those copyright notices and this permission
+notice appear in supporting documentation, and that the names of
+Adobe Systems and Digital Equipment Corporation not be used in
+advertising or publicity pertaining to distribution of the software
+without specific, written prior permission.  Adobe Systems and
+Digital Equipment Corporation make no representations about the
+suitability of this software for any purpose.  It is provided "as
+is" without express or implied warranty.
+
+================================================================================
+End of license file
+================================================================================

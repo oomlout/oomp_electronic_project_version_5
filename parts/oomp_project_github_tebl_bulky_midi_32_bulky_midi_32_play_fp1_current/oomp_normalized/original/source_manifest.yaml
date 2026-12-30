@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyMIDI-32.git
+upstream_commit: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_ref: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_design: faceplates/BulkyMIDI-32 Play FP1/BulkyMIDI-32 Play FP1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20Play%20FP1/BulkyMIDI-32%20Play%20FP1.kicad_pcb
+  sha256: 153880b4a1a120a55b62af0f5c236018cb22d2eb61ab18b17b5a6966ea144528
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20Play%20FP1/BulkyMIDI-32%20Play%20FP1.sch
+  sha256: f384dac2eaea4960c3f9e1fc3830690178ec09c78c3f344cbfd2f01dbb378aa4
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20Play%20FP1/BulkyMIDI-32%20Play%20FP1.pro
+  sha256: 3845567fb63f1404bf926ae67197e20be7e519a66e7a26b2e82b5a9f9ddf384e
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20Play%20FP1/BulkyMIDI-32%20Play%20FP1-cache.lib
+  sha256: 32cef9830ca23e34bbb4b2636205f7ed7d734d80df8b513dd3cd14a94899b3d6
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/LICENSE
+  sha256: bae5ccc863235f984a52c07d011e48a86c0c12f923be2dedd8624c7abdc22c6c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/README.md
+  sha256: ffb187a7d7dc5cbe2786f945ea9f76643ca3984da5ce86e1b8925489f5565354
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

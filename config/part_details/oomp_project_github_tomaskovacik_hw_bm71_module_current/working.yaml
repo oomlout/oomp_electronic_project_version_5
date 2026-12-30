@@ -61,3 +61,244 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 5220b700163b47f3172775f5e9d07ef9afdb0ca9e1c97b691182aa1d6861fdae
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: fec717976b3c59664bffcb7b4663b0c856645d2046d5d1061a8c04f63bf92836
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SW1
+    value: RESET
+    footprint: modules:3x6x2.5mm_tact_switch
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: MODE
+    footprint: Pin_Headers.pretty:Pin_Header_Straight_1x02
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: BM71
+    footprint: bluetooth:BM71
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x07
+    footprint: Pin_Headers.pretty:Pin_Header_Straight_1x07
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x07
+    footprint: Pin_Headers.pretty:Pin_Header_Straight_1x07
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 2k2
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_2200_ohm
+    candidate: null
+  - reference: R3
+    value: 1k
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: D1
+    value: DIODE
+    footprint: Diodes_SMD:D_MicroMELF_Hadsoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1k
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: C1
+    value: 10u/X5R
+    footprint: Capacitors_SMD.pretty:C_1206_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  status: ready
+  width: 19.558
+  height: 19.939
+  thickness: 1.6
+  origin:
+  - 135.001
+  - 68.58
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 19.939
+  - - - 0.0
+      - 19.939
+    - - 19.558
+      - 19.939
+  - - - 19.558
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 19.558
+      - 19.939
+    - - 19.558
+      - 0.0
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: /P2_0
+    net: /P2_0
+    description: PCB net, function unverified
+    side: front
+    x: 12.065
+    y: 11.049
+  - reference: JP1
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 14.605
+    y: 11.049
+  - reference: J2
+    pin: '1'
+    name: /P2_0
+    net: /P2_0
+    description: PCB net, function unverified
+    side: back
+    x: 2.159
+    y: 2.54
+  - reference: J2
+    pin: '2'
+    name: /P2_7
+    net: /P2_7
+    description: PCB net, function unverified
+    side: back
+    x: 2.159
+    y: 5.08
+  - reference: J2
+    pin: '3'
+    name: /5V
+    net: /5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 2.159
+    y: 7.62
+  - reference: J2
+    pin: '4'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 2.159
+    y: 10.16
+  - reference: J2
+    pin: '5'
+    name: /P0_2
+    net: /P0_2
+    description: PCB net, function unverified
+    side: back
+    x: 2.159
+    y: 12.7
+  - reference: J2
+    pin: '6'
+    name: /P0_0
+    net: /P0_0
+    description: PCB net, function unverified
+    side: back
+    x: 2.159
+    y: 15.24
+  - reference: J2
+    pin: '7'
+    name: /RST
+    net: /RST
+    description: Reset (inferred)
+    side: back
+    x: 2.159
+    y: 17.78
+  - reference: J1
+    pin: '1'
+    name: /P1_2
+    net: /P1_2
+    description: PCB net, function unverified
+    side: back
+    x: 17.399
+    y: 2.54
+  - reference: J1
+    pin: '2'
+    name: /P1_3
+    net: /P1_3
+    description: PCB net, function unverified
+    side: back
+    x: 17.399
+    y: 5.08
+  - reference: J1
+    pin: '3'
+    name: /P1_7
+    net: /P1_7
+    description: PCB net, function unverified
+    side: back
+    x: 17.399
+    y: 7.62
+  - reference: J1
+    pin: '4'
+    name: /P1_6
+    net: /P1_6
+    description: PCB net, function unverified
+    side: back
+    x: 17.399
+    y: 10.16
+  - reference: J1
+    pin: '5'
+    name: Net-(J1-Pad5)
+    net: Net-(J1-Pad5)
+    description: PCB net, function unverified
+    side: back
+    x: 17.399
+    y: 12.7
+  - reference: J1
+    pin: '6'
+    name: Net-(J1-Pad6)
+    net: Net-(J1-Pad6)
+    description: PCB net, function unverified
+    side: back
+    x: 17.399
+    y: 15.24
+  - reference: J1
+    pin: '7'
+    name: /P3_6
+    net: /P3_6
+    description: PCB net, function unverified
+    side: back
+    x: 17.399
+    y: 17.78
+# END generated CAD

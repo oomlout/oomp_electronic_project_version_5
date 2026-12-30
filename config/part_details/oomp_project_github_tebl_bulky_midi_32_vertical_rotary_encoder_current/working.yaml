@@ -61,3 +61,131 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4bf99f317466a8842469473951843f357a051d8198a50b1a7b9c1fb7fb6e5ae5
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: eb8f6e0a32f5e347c180bc44c62caea58db4fdc87a78c37d1af84555a1e2bd2a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: ENC1
+    value: Rotary_Encoder_Switch
+    footprint: Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x04
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  status: ready
+  width: 19.05
+  height: 23.2
+  thickness: 1.6
+  origin:
+  - 131.565
+  - 110.974
+  outline:
+  - - - 0.0
+      - 1.8
+    - - 0.0
+      - 21.4
+  - - - 0.0
+      - 1.8
+    - - 6.985
+      - 1.8
+  - - - 0.0
+      - 21.4
+    - - 6.985
+      - 21.4
+  - - - 6.985
+      - 1.8
+    - - 6.985
+      - 0.0
+  - - - 6.985
+      - 21.4
+    - - 6.985
+      - 23.2
+  - - - 6.985
+      - 23.2
+    - - 12.065
+      - 23.2
+  - - - 12.065
+      - 0.0
+    - - 6.985
+      - 0.0
+  - - - 12.065
+      - 1.8
+    - - 12.065
+      - 0.0
+  - - - 12.065
+      - 1.8
+    - - 19.05
+      - 1.8
+  - - - 12.065
+      - 21.4
+    - - 12.065
+      - 23.2
+  - - - 12.065
+      - 21.4
+    - - 19.05
+      - 21.4
+  - - - 19.05
+      - 21.4
+    - - 19.05
+      - 1.8
+  holes:
+  - reference: ENC1
+    role: shield_mount
+    x: 9.525
+    y: 16.205
+    drill_x: 2.8
+    drill_y: 1.5
+    plating: plated
+  - reference: ENC1
+    role: shield_mount
+    x: 9.525
+    y: 5.005
+    drill_x: 2.8
+    drill_y: 1.5
+    plating: plated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: DAT
+    net: DAT
+    description: PCB net, function unverified
+    side: front
+    x: 13.335
+    y: 19.836
+  - reference: J1
+    pin: '2'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 10.795
+    y: 19.836
+  - reference: J1
+    pin: '3'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 8.255
+    y: 19.836
+  - reference: J1
+    pin: '4'
+    name: BTN
+    net: BTN
+    description: PCB net, function unverified
+    side: front
+    x: 5.715
+    y: 19.836
+# END generated CAD

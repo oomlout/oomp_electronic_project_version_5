@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyMIDI-32.git
+upstream_commit: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_ref: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_design: adapters/BulkyMIDI-32 TRS MIDI/BulkyMIDI-32 TRS MIDI
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/adapters/BulkyMIDI-32%20TRS%20MIDI/BulkyMIDI-32%20TRS%20MIDI.kicad_pcb
+  sha256: d37368a2f39719f400f434a9025cfc7fd2b9fc659a99b37b76b5bc92fe7392d3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/adapters/BulkyMIDI-32%20TRS%20MIDI/BulkyMIDI-32%20TRS%20MIDI.sch
+  sha256: cc36cfb8e236d2135ef3decd310566d736f93a6403f5fefa994ccdfd355f8c9d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/adapters/BulkyMIDI-32%20TRS%20MIDI/BulkyMIDI-32%20TRS%20MIDI.pro
+  sha256: ba9d56b9aeaf73bd29d98b53acc454b32291d1845a7e3cdad4e796acf7a91d22
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/adapters/BulkyMIDI-32%20TRS%20MIDI/BulkyMIDI-32%20TRS%20MIDI-cache.lib
+  sha256: 7e62f66590ca2b012f6af25869dbd73e4a4fceb5faa4bff27a22e22c4407d942
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/LICENSE
+  sha256: bae5ccc863235f984a52c07d011e48a86c0c12f923be2dedd8624c7abdc22c6c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/README.md
+  sha256: ffb187a7d7dc5cbe2786f945ea9f76643ca3984da5ce86e1b8925489f5565354
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/adapters/BulkyMIDI-32%20TRS%20MIDI/README.md
+  sha256: 0781576fd2fefbf9d8be98bb87930123ba0ecf20a40c381d0ac3aeee1f1b98fa
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

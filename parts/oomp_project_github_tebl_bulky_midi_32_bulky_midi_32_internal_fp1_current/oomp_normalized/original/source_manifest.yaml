@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyMIDI-32.git
+upstream_commit: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_ref: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_design: faceplates/BulkyMIDI-32 Internal FP1/BulkyMIDI-32 Internal FP1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20Internal%20FP1/BulkyMIDI-32%20Internal%20FP1.kicad_pcb
+  sha256: 5ba5411dbcdcf378c058f330e4189b9a0749719a7c146047c316774de9edb0dc
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20Internal%20FP1/BulkyMIDI-32%20Internal%20FP1.sch
+  sha256: ebfaef9bca47262a7447172a110c1bb7b500abdab276337c622f31f623c753ca
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20Internal%20FP1/BulkyMIDI-32%20Internal%20FP1.pro
+  sha256: 5df4dfbd433df0d81b287896105ea6ecc7a5d61aa9987e94699777473e81b3e1
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/faceplates/BulkyMIDI-32%20Internal%20FP1/BulkyMIDI-32%20Internal%20FP1-cache.lib
+  sha256: 674d34c51d344271d0fc4ee0850be2837c873c1b8ea7e07309b61c3b8cd8897c
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/LICENSE
+  sha256: bae5ccc863235f984a52c07d011e48a86c0c12f923be2dedd8624c7abdc22c6c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/README.md
+  sha256: ffb187a7d7dc5cbe2786f945ea9f76643ca3984da5ce86e1b8925489f5565354
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

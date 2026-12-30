@@ -56,3 +56,131 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f019f5585f9519881a0533c91ff037c0bdcdafc1478d77b64e0168a51b0080f6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b333f2648ce09bd572b510b8e5762387a3a5512333f0e3aa6bda5c051690c19d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:4P-2.0-90D
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:4P-2.0-90D
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: working-import-fps:R1206
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_1000_ohm
+    candidate: null
+  - reference: Q1
+    value: ''
+    footprint: working-import-fps:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.07
+  height: 17.77
+  thickness: 1.6
+  origin:
+  - 197.4595
+  - 139.6161
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 17.77
+  - - - 0.0
+      - 17.77
+    - - 25.07
+      - 17.77
+  - - - 25.07
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 25.07
+      - 17.77
+    - - 25.07
+      - 0.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: PIN2/BUS
+    net: PIN2/BUS
+    description: PCB net, function unverified
+    side: front
+    x: 15.034
+    y: 8.88
+  - reference: J2
+    pin: '2'
+    name: PIN2/BUS
+    net: PIN2/BUS
+    description: PCB net, function unverified
+    side: front
+    x: 17.034
+    y: 8.88
+  - reference: J2
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.034
+    y: 8.88
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.034
+    y: 8.88
+  - reference: J1
+    pin: '1'
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 3.604
+    y: 8.88
+  - reference: J1
+    pin: '2'
+    name: PIN2/BUS
+    net: PIN2/BUS
+    description: PCB net, function unverified
+    side: front
+    x: 5.604
+    y: 8.88
+  - reference: J1
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.604
+    y: 8.88
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.604
+    y: 8.88
+# END generated CAD

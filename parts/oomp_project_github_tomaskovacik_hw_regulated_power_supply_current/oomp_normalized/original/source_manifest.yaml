@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/tomaskovacik/hw.git
+upstream_commit: b7d2674663122be453987875e13449d3cf13da8b
+upstream_ref: b7d2674663122be453987875e13449d3cf13da8b
+upstream_design: kicad/regulated_power_supply/regulated_power_supply
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/regulated_power_supply/regulated_power_supply.kicad_pcb
+  sha256: 0154a174a0e04af702e37c43ae33d01d6fcf2f882c4e058c4160f793d29dc1bb
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/regulated_power_supply/regulated_power_supply.sch
+  sha256: 0a556f8a910746c2297bf582daa979cdf4caef4e686ccd998450d9bf5c67e5f8
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/regulated_power_supply/regulated_power_supply.pro
+  sha256: 4f1a72ba8034d5be7b026a0d33f90657771f6c753b3dd4e29b55c9d42751a0a5
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/regulated_power_supply/regulated_power_supply-cache.lib
+  sha256: 92cb615ca0406b6ef6907f52de858b1e4d6ff1254c4ea4d88511481f6db80495
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/LICENSE.md
+  sha256: 04c115b982c1ff9beff16358b98685069bc9113f57fedaf94f3f44d3307271cc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/README.md
+  sha256: 2989216a282f67beb825405ca492154e1217c43d7d918074427978a82ae88fe5
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/README.md
+  sha256: 70323f208dfdcbc6bbbbec1c557bb989218b94d0d9345bd8b346ac7aa811cc39
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

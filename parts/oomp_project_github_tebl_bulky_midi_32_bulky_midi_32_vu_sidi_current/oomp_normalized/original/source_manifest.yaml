@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyMIDI-32.git
+upstream_commit: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_ref: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_design: BulkyMIDI-32 VU SIDi/BulkyMIDI-32 VU SIDi
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20VU%20SIDi/BulkyMIDI-32%20VU%20SIDi.kicad_pcb
+  sha256: 622b0cac4207402afc39db0bd6d926f7b1220b54383268ccf268cd2f4b891970
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20VU%20SIDi/BulkyMIDI-32%20VU%20SIDi.sch
+  sha256: 5e97d5d2d3c8728865074185aed8501d54bc0b7a4a8ef9ac86e12443f543ca63
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20VU%20SIDi/BulkyMIDI-32%20VU%20SIDi.pro
+  sha256: babc04c62b1a6193084f0b5e1856a40d2b7e250306b69ba75095533de321eef6
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20VU%20SIDi/BulkyMIDI-32%20VU%20SIDi-cache.lib
+  sha256: e89d54d4f214f70ca7603748442c199d8814e4ef4fea76bc4bb2cb79383e3d3e
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20VU%20SIDi/README.md
+  sha256: 9a0480fb5b411b2acd27c92b708bf3c43693518127273a552f1da8283b5ee767
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/LICENSE
+  sha256: bae5ccc863235f984a52c07d011e48a86c0c12f923be2dedd8624c7abdc22c6c
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/README.md
+  sha256: ffb187a7d7dc5cbe2786f945ea9f76643ca3984da5ce86e1b8925489f5565354
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

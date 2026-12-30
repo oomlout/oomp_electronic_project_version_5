@@ -60,3 +60,784 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a0fe320a126883cd1568b51d2009e413242e81bf72fa9e4b7528cad61d2f75eb
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5d1c58ec313400e102e6d32d36a87ee7f5471878d26bc6b2ca828c20a527a4a4
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: CON1
+    value: vectrex-edge-connector
+    footprint: vectrex-cartridge:vectrex-edge-connector-thinner-no-soldermask-no-silk
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: C_A15/A15/GND
+    footprint: vectrex-cartridge:R_0603_1608Metric_Jumper_12_Bridged
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 3.3k 0805
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_3300_ohm
+    candidate: null
+  - reference: U1
+    value: SST39SF010A/020A/040A
+    footprint: Package_LCC:PLCC-32_11.4x14.0mm_P1.27mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF 0805
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: 200 0805
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_200_ohm
+    candidate: null
+  - reference: SW1
+    value: SW_DIP_x03
+    footprint: vectrex-cartridge:SW_DIP_SPSTx03_Slide_6.7x9.18mm_W8.61mm_P2.54mm_LowProfile_NoSWSilk
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 150 0805
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_150_ohm
+    candidate: null
+  - reference: R2
+    value: 150 0805
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_150_ohm
+    candidate: null
+  - reference: D1
+    value: ASMB-MTB0-0A3A2
+    footprint: vectrex-cartridge:LED_Avago_PLCC4_3.2x2.8mm_CW
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R12
+    value: 0 0603
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  - reference: Q2
+    value: MMBT4403
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: matched
+    oomp_id: electronic_transistor_sot_23_bipolar_pnp_40_volt_600_milliamp_onsemi_mmbt4403
+    candidate: null
+  - reference: JP2
+    value: PB6/A16/GND
+    footprint: vectrex-cartridge:R_0603_1608Metric_Jumper_12_Bridged
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R22
+    value: 1k 0603
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: JP4
+    value: GND/A18/+5V
+    footprint: vectrex-cartridge:R_0603_1608Metric_Jumper_12_Bridged
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R13
+    value: 0 0603
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  - reference: R14
+    value: 0 0603
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  - reference: U2
+    value: NC7ST08M5X (Do Not Substitute)
+    footprint: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP3
+    value: IRQ/A17/GND
+    footprint: vectrex-cartridge:R_0603_1608Metric_Jumper_12_Bridged
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: SN74AHC1G04DBVR (Schmitt-Trigger)
+    footprint: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U5
+    value: DS2431G+ 2-SFN
+    footprint: vectrex-cartridge:2SFN_6mmx6mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R23
+    value: 1k 0603
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: Q3
+    value: MMBT4403
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: matched
+    oomp_id: electronic_transistor_sot_23_bipolar_pnp_40_volt_600_milliamp_onsemi_mmbt4403
+    candidate: null
+  - reference: Q4
+    value: MMBT4403
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: matched
+    oomp_id: electronic_transistor_sot_23_bipolar_pnp_40_volt_600_milliamp_onsemi_mmbt4403
+    candidate: null
+  - reference: U4
+    value: DS2431+ TO-92
+    footprint: vectrex-cartridge:TO-92_Inline_BW_SMT
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R24
+    value: 1k 0603
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  status: ready
+  width: 50.0
+  height: 47.1004
+  thickness: 1.6
+  origin:
+  - 116.7
+  - 89.6996
+  outline:
+  - - - 1.5
+      - 47.1004
+    - - 48.5
+      - 47.1004
+  - - - 47.0
+      - 0.0004
+    - - 3.0
+      - 0.0004
+  - - - 0.0
+      - 2.9504
+    - - 0.0
+      - 29.1004
+  - - - 50.0
+      - 29.1004
+    - - 50.0
+      - 3.0004
+  - - - 1.5
+      - 47.1004
+    - - 1.4587
+      - 47.0987
+    - - 1.4177
+      - 47.0936
+    - - 1.3773
+      - 47.0851
+    - - 1.3377
+      - 47.0733
+    - - 1.2992
+      - 47.0583
+    - - 1.262
+      - 47.0402
+    - - 1.2265
+      - 47.019
+    - - 1.1929
+      - 46.995
+    - - 1.1614
+      - 46.9683
+    - - 1.1321
+      - 46.9391
+    - - 1.1054
+      - 46.9075
+    - - 1.0814
+      - 46.8739
+    - - 1.0603
+      - 46.8384
+    - - 1.0421
+      - 46.8013
+    - - 1.0271
+      - 46.7628
+    - - 1.0153
+      - 46.7232
+    - - 1.0068
+      - 46.6827
+    - - 1.0017
+      - 46.6417
+    - - 1.0
+      - 46.6004
+  - - - 50.0
+      - 29.1004
+    - - 49.9985
+      - 29.1388
+    - - 49.9941
+      - 29.1769
+    - - 49.9868
+      - 29.2146
+    - - 49.9766
+      - 29.2517
+    - - 49.9636
+      - 29.2878
+    - - 49.9478
+      - 29.3228
+    - - 49.9294
+      - 29.3566
+    - - 49.9085
+      - 29.3888
+  - - - 1.0
+      - 31.1004
+    - - 1.0
+      - 46.6004
+  - - - 0.0
+      - 2.9504
+    - - 0.0141
+      - 2.7055
+    - - 0.0482
+      - 2.4625
+    - - 0.102
+      - 2.2231
+    - - 0.1752
+      - 1.9889
+    - - 0.2673
+      - 1.7615
+    - - 0.3777
+      - 1.5424
+    - - 0.5056
+      - 1.333
+    - - 0.6501
+      - 1.1348
+    - - 0.8104
+      - 0.949
+    - - 0.9854
+      - 0.777
+    - - 1.1738
+      - 0.6198
+    - - 1.3744
+      - 0.4785
+    - - 1.5859
+      - 0.3542
+    - - 1.8068
+      - 0.2475
+    - - 2.0357
+      - 0.1592
+    - - 2.2711
+      - 0.0899
+    - - 2.5113
+      - 0.0401
+    - - 2.7549
+      - 0.01
+    - - 3.0
+      - 0.0
+  - - - 49.0
+      - 31.1004
+    - - 49.0
+      - 31.1004
+    - - 49.0015
+      - 31.0623
+    - - 49.0058
+      - 31.0244
+    - - 49.0131
+      - 30.9869
+    - - 49.0231
+      - 30.9501
+    - - 49.036
+      - 30.9142
+    - - 49.0515
+      - 30.8793
+    - - 49.0697
+      - 30.8458
+    - - 49.0904
+      - 30.8137
+  - - - 47.0
+      - 0.0004
+    - - 47.2477
+      - 0.0107
+    - - 47.4938
+      - 0.0413
+    - - 47.7365
+      - 0.0922
+    - - 47.9741
+      - 0.163
+    - - 48.2051
+      - 0.2531
+    - - 48.4278
+      - 0.362
+    - - 48.6408
+      - 0.4889
+    - - 48.8426
+      - 0.633
+    - - 49.0318
+      - 0.7932
+    - - 49.2072
+      - 0.9686
+    - - 49.3674
+      - 1.1578
+    - - 49.5115
+      - 1.3596
+    - - 49.6384
+      - 1.5726
+    - - 49.7473
+      - 1.7953
+    - - 49.8375
+      - 2.0263
+    - - 49.9082
+      - 2.264
+    - - 49.9591
+      - 2.5066
+    - - 49.9898
+      - 2.7527
+    - - 50.0
+      - 3.0004
+  - - - 0.9069
+      - 30.8098
+    - - 0.0909
+      - 29.3879
+  - - - 49.0
+      - 46.6004
+    - - 48.9983
+      - 46.6417
+    - - 48.9932
+      - 46.6827
+    - - 48.9847
+      - 46.7232
+    - - 48.9729
+      - 46.7628
+    - - 48.9579
+      - 46.8013
+    - - 48.9397
+      - 46.8384
+    - - 48.9186
+      - 46.8739
+    - - 48.8946
+      - 46.9075
+    - - 48.8679
+      - 46.9391
+    - - 48.8386
+      - 46.9683
+    - - 48.8071
+      - 46.995
+    - - 48.7735
+      - 47.019
+    - - 48.738
+      - 47.0402
+    - - 48.7008
+      - 47.0583
+    - - 48.6623
+      - 47.0733
+    - - 48.6227
+      - 47.0851
+    - - 48.5823
+      - 47.0936
+    - - 48.5413
+      - 47.0987
+    - - 48.5
+      - 47.1004
+  - - - 0.9069
+      - 30.8098
+    - - 0.9282
+      - 30.8422
+    - - 0.9469
+      - 30.8761
+    - - 0.9629
+      - 30.9114
+    - - 0.9761
+      - 30.9478
+    - - 0.9865
+      - 30.9852
+    - - 0.994
+      - 31.0232
+    - - 0.9985
+      - 31.0617
+    - - 1.0
+      - 31.1004
+    - - 1.0
+      - 31.1004
+  - - - 0.0909
+      - 29.3879
+    - - 0.0701
+      - 29.3558
+    - - 0.0518
+      - 29.3221
+    - - 0.0362
+      - 29.2872
+    - - 0.0233
+      - 29.2512
+    - - 0.0131
+      - 29.2143
+    - - 0.0059
+      - 29.1767
+    - - 0.0015
+      - 29.1387
+    - - 0.0
+      - 29.1004
+    - - 0.0
+      - 29.1004
+  - - - 49.0904
+      - 30.8137
+    - - 49.9085
+      - 29.3888
+  - - - 49.0
+      - 46.6004
+    - - 49.0
+      - 31.1004
+  holes:
+  - reference: H1
+    role: mounting
+    x: 45.0
+    y: 27.9004
+    drill_x: 3.7
+    drill_y: 3.7
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 25.0
+    y: 27.9004
+    drill_x: 5.2
+    drill_y: 5.2
+    plating: unplated
+  - reference: H3
+    role: mounting
+    x: 5.0
+    y: 27.9004
+    drill_x: 3.7
+    drill_y: 3.7
+    plating: unplated
+  pins:
+  - reference: CON1
+    pin: '1'
+    name: V-HALT
+    net: V-HALT
+    description: PCB net, function unverified
+    side: back
+    x: 46.59
+    y: 41.5004
+  - reference: CON1
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 46.59
+    y: 41.5004
+  - reference: CON1
+    pin: '3'
+    name: C_A7
+    net: C_A7
+    description: PCB net, function unverified
+    side: back
+    x: 44.05
+    y: 41.5004
+  - reference: CON1
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 44.05
+    y: 41.5004
+  - reference: CON1
+    pin: '5'
+    name: C_A6
+    net: C_A6
+    description: PCB net, function unverified
+    side: back
+    x: 41.51
+    y: 41.5004
+  - reference: CON1
+    pin: '6'
+    name: C_A8
+    net: C_A8
+    description: PCB net, function unverified
+    side: front
+    x: 41.51
+    y: 41.5004
+  - reference: CON1
+    pin: '7'
+    name: C_A5
+    net: C_A5
+    description: PCB net, function unverified
+    side: back
+    x: 38.97
+    y: 41.5004
+  - reference: CON1
+    pin: '8'
+    name: C_A9
+    net: C_A9
+    description: PCB net, function unverified
+    side: front
+    x: 38.97
+    y: 41.5004
+  - reference: CON1
+    pin: '9'
+    name: C_A4
+    net: C_A4
+    description: PCB net, function unverified
+    side: back
+    x: 36.43
+    y: 41.5004
+  - reference: CON1
+    pin: '10'
+    name: C_A11
+    net: C_A11
+    description: PCB net, function unverified
+    side: front
+    x: 36.43
+    y: 41.5004
+  - reference: CON1
+    pin: '11'
+    name: C_A3
+    net: C_A3
+    description: PCB net, function unverified
+    side: back
+    x: 33.89
+    y: 41.5004
+  - reference: CON1
+    pin: '12'
+    name: V-OE
+    net: V-OE
+    description: PCB net, function unverified
+    side: front
+    x: 33.89
+    y: 41.5004
+  - reference: CON1
+    pin: '13'
+    name: C_A2
+    net: C_A2
+    description: PCB net, function unverified
+    side: back
+    x: 31.35
+    y: 41.5004
+  - reference: CON1
+    pin: '14'
+    name: C_A10
+    net: C_A10
+    description: PCB net, function unverified
+    side: front
+    x: 31.35
+    y: 41.5004
+  - reference: CON1
+    pin: '15'
+    name: C_A1
+    net: C_A1
+    description: PCB net, function unverified
+    side: back
+    x: 28.81
+    y: 41.5004
+  - reference: CON1
+    pin: '16'
+    name: C_A15
+    net: C_A15
+    description: PCB net, function unverified
+    side: front
+    x: 28.81
+    y: 41.5004
+  - reference: CON1
+    pin: '17'
+    name: C_A0
+    net: C_A0
+    description: PCB net, function unverified
+    side: back
+    x: 26.27
+    y: 41.5004
+  - reference: CON1
+    pin: '18'
+    name: C_D7
+    net: C_D7
+    description: PCB net, function unverified
+    side: front
+    x: 26.27
+    y: 41.5004
+  - reference: CON1
+    pin: '19'
+    name: C_D0
+    net: C_D0
+    description: PCB net, function unverified
+    side: back
+    x: 23.73
+    y: 41.5004
+  - reference: CON1
+    pin: '20'
+    name: C_D6
+    net: C_D6
+    description: PCB net, function unverified
+    side: front
+    x: 23.73
+    y: 41.5004
+  - reference: CON1
+    pin: '21'
+    name: C_D1
+    net: C_D1
+    description: PCB net, function unverified
+    side: back
+    x: 21.19
+    y: 41.5004
+  - reference: CON1
+    pin: '22'
+    name: C_D5
+    net: C_D5
+    description: PCB net, function unverified
+    side: front
+    x: 21.19
+    y: 41.5004
+  - reference: CON1
+    pin: '23'
+    name: C_D2
+    net: C_D2
+    description: PCB net, function unverified
+    side: back
+    x: 18.65
+    y: 41.5004
+  - reference: CON1
+    pin: '24'
+    name: C_D4
+    net: C_D4
+    description: PCB net, function unverified
+    side: front
+    x: 18.65
+    y: 41.5004
+  - reference: CON1
+    pin: '25'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 16.11
+    y: 41.5004
+  - reference: CON1
+    pin: '26'
+    name: C_D3
+    net: C_D3
+    description: PCB net, function unverified
+    side: front
+    x: 16.11
+    y: 41.5004
+  - reference: CON1
+    pin: '27'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 13.57
+    y: 41.5004
+  - reference: CON1
+    pin: '28'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.57
+    y: 41.5004
+  - reference: CON1
+    pin: '29'
+    name: C_A12
+    net: C_A12
+    description: PCB net, function unverified
+    side: back
+    x: 11.03
+    y: 41.5004
+  - reference: CON1
+    pin: '30'
+    name: V-RW
+    net: V-RW
+    description: PCB net, function unverified
+    side: front
+    x: 11.03
+    y: 41.5004
+  - reference: CON1
+    pin: '31'
+    name: C_A13
+    net: C_A13
+    description: PCB net, function unverified
+    side: back
+    x: 8.49
+    y: 41.5004
+  - reference: CON1
+    pin: '32'
+    name: V-CART
+    net: V-CART
+    description: PCB net, function unverified
+    side: front
+    x: 8.49
+    y: 41.5004
+  - reference: CON1
+    pin: '33'
+    name: C_A14
+    net: C_A14
+    description: PCB net, function unverified
+    side: back
+    x: 5.95
+    y: 41.5004
+  - reference: CON1
+    pin: '34'
+    name: V-NMI
+    net: V-NMI
+    description: PCB net, function unverified
+    side: front
+    x: 5.95
+    y: 41.5004
+  - reference: CON1
+    pin: '35'
+    name: V-PB6
+    net: V-PB6
+    description: PCB net, function unverified
+    side: back
+    x: 3.41
+    y: 41.5004
+  - reference: CON1
+    pin: '36'
+    name: V-IRQ
+    net: V-IRQ
+    description: PCB net, function unverified
+    side: front
+    x: 3.41
+    y: 41.5004
+# END generated CAD

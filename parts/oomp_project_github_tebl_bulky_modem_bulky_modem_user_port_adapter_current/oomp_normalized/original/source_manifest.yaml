@@ -1,0 +1,43 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyModem.git
+upstream_commit: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_ref: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_design: BulkyModem UserPort Adapter/BulkyModem UserPort Adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20UserPort%20Adapter/BulkyModem%20UserPort%20Adapter.kicad_pcb
+  sha256: 7bb6101ca53a5d925ce3fb435ac202ed6d06d7068574b6d06c89c02ca4a08043
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20UserPort%20Adapter/BulkyModem%20UserPort%20Adapter.kicad_sch
+  sha256: 339083062b197b5f90bbcf7e93b45ab227aa482d04dc63e8b272dfc245eda731
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20UserPort%20Adapter/BulkyModem%20UserPort%20Adapter.kicad_pro
+  sha256: cf53492617e2f9ad863fbdb61ad3fafc82a946c243ebcca6bb69df15d47b0411
+- path: Power.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20UserPort%20Adapter/Power.kicad_sch
+  sha256: 082ba71a445383d8a5fc055c6571f938aaeb1e8c0298694e27936f484902bce0
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20UserPort%20Adapter/fp-lib-table
+  sha256: ac37e3bc5a43d067200de50d1cc2894a85cbc5094396dca9bf357052a5e9e479
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20UserPort%20Adapter/sym-lib-table
+  sha256: d23456e0c778a87ee9ab87b5abf0ed29bc27d7a2865d272d9dea189483f057c9
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20UserPort%20Adapter/README.md
+  sha256: 8353966cc60de71244100e01a87e76ea90b838e28ce1286e2b0819638d18504a
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/LICENSE
+  sha256: 94e4835c8760715a365cf7ec0c182d97d4d9b0b3538cff1b48eb6401c2888cff
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/README.md
+  sha256: 72fff19a7c2eba1f040f40c44202a781a9f6cc6bea88b59843873d5f446062b0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - BulkyModem UserPort Adapter/fp-lib-table
+  - BulkyModem UserPort Adapter/sym-lib-table
+  footprints: 27
+  symbols: 47
+  sheets: 2
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

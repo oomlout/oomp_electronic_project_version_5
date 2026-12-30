@@ -61,3 +61,139 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7bad89d80180818be675f4193b2327194ac19b9c95ec0adebed28b5b0cf2efb6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a95e5aa195a723657eb9106a6e881fcaceac316ba0baf6a75169a2e503219a15
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: P1
+    value: CONN_1
+    footprint: SMD_Packages:1Pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: CONN_1
+    footprint: SMD_Packages:1Pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P3
+    value: CONN_1
+    footprint: SMD_Packages:1Pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P4
+    value: CONN_1
+    footprint: SMD_Packages:1Pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P5
+    value: CONN_1
+    footprint: SMD_Packages:1Pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 4k7
+    footprint: Resistors_SMD:R_1206_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_4700_ohm
+    candidate: null
+  - reference: IC1
+    value: ATTINY85-P
+    footprint: my_modules:SOIC-8-N_wide_pads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: C
+    footprint: Capacitors_SMD:C_1206_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_100_nano_farad
+    candidate: null
+  status: ready
+  width: 16.891
+  height: 17.399
+  thickness: 1.6002
+  origin:
+  - 78.74
+  - 49.53
+  outline:
+  - - - 0.0
+      - 17.399
+    - - 16.891
+      - 17.399
+  - - - 0.127
+      - 0.0
+    - - 0.127
+      - 17.399
+  - - - 0.127
+      - 17.399
+    - - 0.254
+      - 17.399
+  - - - 16.891
+      - 0.0
+    - - 0.127
+      - 0.0
+  - - - 16.891
+      - 17.399
+    - - 16.891
+      - 0.0
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.382
+    y: 14.478
+  - reference: P2
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.843
+    y: 14.478
+  - reference: P3
+    pin: '1'
+    name: /BUTTON
+    net: /BUTTON
+    description: PCB net, function unverified
+    side: front
+    x: 13.843
+    y: 3.683
+  - reference: P4
+    pin: '1'
+    name: /LED
+    net: /LED
+    description: PCB net, function unverified
+    side: front
+    x: 13.843
+    y: 9.017
+  - reference: P5
+    pin: '1'
+    name: /RC
+    net: /RC
+    description: PCB net, function unverified
+    side: front
+    x: 3.048
+    y: 14.478
+# END generated CAD

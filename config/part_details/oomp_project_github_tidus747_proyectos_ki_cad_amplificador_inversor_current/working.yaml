@@ -61,3 +61,168 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9bdb64f1c0bcc00e74e730e64fbf3fecce9449934781010d6777ddb7143ac271
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a2916aaeeae6207c5f72464c9fb54df74acfacae669e64aa4adfd4ab1692a901
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x02_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x01_P2.54mm_Vertical_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x02_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x01_P2.54mm_Vertical_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: Resistor_SMD:R_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_1000_ohm
+    candidate: null
+  - reference: R2
+    value: 4k
+    footprint: Resistor_SMD:R_1206_3216Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1206_4000_ohm
+  - reference: U1
+    value: LM741
+    footprint: Package_DFN_QFN:DFN-8_2x2mm_P0.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J4
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  status: ready
+  width: 29.0
+  height: 37.61
+  thickness: 1.6
+  origin:
+  - 113.17
+  - 49.63
+  outline:
+  - - - 0.0
+      - 0.14
+    - - 0.0
+      - 0.23
+  - - - 0.0
+      - 0.17
+    - - 0.2
+      - 37.61
+  - - - 0.2
+      - 37.61
+    - - 28.76
+      - 37.39
+  - - - 28.76
+      - 37.39
+    - - 29.0
+      - 0.0
+  - - - 29.0
+      - 0.0
+    - - 0.0
+      - 0.14
+  holes:
+  - reference: MH1
+    role: mounting
+    x: 3.83
+    y: 2.85
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  - reference: MH2
+    role: mounting
+    x: 3.82
+    y: 34.79
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  - reference: MH3
+    role: mounting
+    x: 25.33
+    y: 3.01
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  - reference: MH4
+    role: mounting
+    x: 25.33
+    y: 34.59
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.31
+    y: 15.855
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 25.31
+    y: 20.905
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.84
+    y: 20.785
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pad2)
+    net: Net-(J2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 3.84
+    y: 15.735
+  - reference: J3
+    pin: '1'
+    name: -15V
+    net: -15V
+    description: PCB net, function unverified
+    side: front
+    x: 12.48
+    y: 25.32
+  - reference: J4
+    pin: '1'
+    name: +15V
+    net: +15V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 11.5
+    y: 11.25
+# END generated CAD

@@ -1,0 +1,99 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "FTDI0",
+      "fields": {
+        "reference": "FTDI0",
+        "value": "FTDI_DEVICE",
+        "footprint": "FTDI_DEVICE_SIDE",
+        "library_id": "working-eagle-import:FTDI_DEVICE",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "FTDI_DEVICE",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/FTDI0.yaml"
+    },
+    {
+      "reference": "J1",
+      "fields": {
+        "reference": "J1",
+        "value": "CON_HEADER_1X06-PTH",
+        "footprint": "M1X6",
+        "library_id": "working-eagle-import:CON_HEADER_1X06-PTH",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "CON_HEADER_1X06-PTH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_header_2_mm_pitch_through_hole_40_pin",
+            "score": 0.2128,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_1_27_mm_pitch_through_hole_50_pin",
+            "score": 0.2122,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+            "score": 0.2094,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+            "score": 0.2051,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin",
+            "score": 0.2051,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J1.yaml"
+    }
+  ]
+}

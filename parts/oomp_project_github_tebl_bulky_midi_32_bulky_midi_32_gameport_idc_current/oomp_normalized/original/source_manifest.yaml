@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyMIDI-32.git
+upstream_commit: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_ref: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_design: adapters/BulkyMIDI-32 Gameport IDC/BulkyMIDI-32 Gameport IDC
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/adapters/BulkyMIDI-32%20Gameport%20IDC/BulkyMIDI-32%20Gameport%20IDC.kicad_pcb
+  sha256: b4674fa4d3420e297f22501f1511e9f9015af202ae59bb36df89d25185fbd520
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/adapters/BulkyMIDI-32%20Gameport%20IDC/BulkyMIDI-32%20Gameport%20IDC.sch
+  sha256: 9db32e7ab202f11f902fb403c447259585ae31c2765abe21ac06a1046202a641
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/adapters/BulkyMIDI-32%20Gameport%20IDC/BulkyMIDI-32%20Gameport%20IDC.pro
+  sha256: 3d7fe0bdc1ad70f1634ea9b6b6a1d746cb99d0de4b32478109b5abf2a49da6bd
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/adapters/BulkyMIDI-32%20Gameport%20IDC/BulkyMIDI-32%20Gameport%20IDC-cache.lib
+  sha256: b8ce8b3e22f963fcf835196f0eb59348416d13460088e8636c813062838dca9a
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/LICENSE
+  sha256: bae5ccc863235f984a52c07d011e48a86c0c12f923be2dedd8624c7abdc22c6c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/README.md
+  sha256: ffb187a7d7dc5cbe2786f945ea9f76643ca3984da5ce86e1b8925489f5565354
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/adapters/BulkyMIDI-32%20Gameport%20IDC/README.md
+  sha256: 90ee209a69a5f56984931b83205293d6b9c6df13f58d045efa70120ffd47aee3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

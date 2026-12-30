@@ -59,3 +59,453 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f34b0ac3637d58e37568f38252d9c9669b4427734f200af2ac663546125a43cf
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5be7ff53185146c51b0ec3e296649c42cbbe721f6dbda97cdab30f9e5239fd28
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 0.1μF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C4
+    value: 10μF
+    footprint: Capacitor_THT:CP_Radial_D4.0mm_P1.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: IRLZ44N
+    footprint: Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: SW3
+    value: RotaryEncoder_Switch
+    footprint: Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: BOOT
+    footprint: '!Custom:SW_PTS820'
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: J2
+    value: UART
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: J1
+    value: Conn_01x03
+    footprint: '!Custom:TerminalBlock_KF301-3P-5mm'
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 470μF
+    footprint: '!Custom:CP_Radial_D6.5mm_P2.00mm'
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: PWR
+    footprint: '!Custom:TerminalBlock_KF301-2P-5mm'
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: RST
+    footprint: '!Custom:SW_PTS820'
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 10K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: SW4
+    value: ON/OFF
+    footprint: Button_Switch_SMD:SW_SPST_TL3342
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: Jumper_2_Open
+    footprint: Connector_Wire:SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: AMS1117-3.3
+    footprint: Package_TO_SOT_SMD:SOT-223-3_TabPin2
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_advanced_monolithic_systems_ams1117_3_3
+    candidate: null
+  - reference: C5
+    value: 0.1μF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: ESP-12F
+    footprint: RF_Module:ESP-12E
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: '62'
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0603_62_ohm
+  status: ready
+  width: 64.008
+  height: 26.924
+  thickness: 1.6
+  origin:
+  - 123.444
+  - 93.98
+  outline:
+  - - - 61.468
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 61.468
+      - 0.0
+    - - 61.6778
+      - 0.0087
+    - - 61.8861
+      - 0.0346
+    - - 62.0915
+      - 0.0777
+    - - 62.2927
+      - 0.1376
+    - - 62.4883
+      - 0.2139
+    - - 62.6769
+      - 0.3061
+    - - 62.8572
+      - 0.4136
+    - - 63.0281
+      - 0.5356
+    - - 63.1883
+      - 0.6713
+    - - 63.3367
+      - 0.8197
+    - - 63.4724
+      - 0.9799
+    - - 63.5944
+      - 1.1508
+    - - 63.7019
+      - 1.3311
+    - - 63.7941
+      - 1.5197
+    - - 63.8704
+      - 1.7153
+    - - 63.9303
+      - 1.9165
+    - - 63.9734
+      - 2.1219
+    - - 63.9993
+      - 2.3302
+    - - 64.008
+      - 2.54
+  - - - 2.54
+      - 26.924
+    - - 61.468
+      - 26.924
+  - - - 2.54
+      - 26.924
+    - - 2.3302
+      - 26.9153
+    - - 2.1219
+      - 26.8894
+    - - 1.9165
+      - 26.8463
+    - - 1.7153
+      - 26.7864
+    - - 1.5197
+      - 26.7101
+    - - 1.3311
+      - 26.6179
+    - - 1.1508
+      - 26.5104
+    - - 0.9799
+      - 26.3884
+    - - 0.8197
+      - 26.2527
+    - - 0.6713
+      - 26.1043
+    - - 0.5356
+      - 25.9441
+    - - 0.4136
+      - 25.7732
+    - - 0.3061
+      - 25.5929
+    - - 0.2139
+      - 25.4043
+    - - 0.1376
+      - 25.2087
+    - - 0.0777
+      - 25.0075
+    - - 0.0346
+      - 24.8021
+    - - 0.0087
+      - 24.5938
+    - - 0.0
+      - 24.384
+  - - - 64.008
+      - 24.384
+    - - 64.008
+      - 2.54
+  - - - 64.008
+      - 24.384
+    - - 63.9993
+      - 24.5938
+    - - 63.9734
+      - 24.8021
+    - - 63.9303
+      - 25.0075
+    - - 63.8704
+      - 25.2087
+    - - 63.7941
+      - 25.4043
+    - - 63.7019
+      - 25.5929
+    - - 63.5944
+      - 25.7732
+    - - 63.4724
+      - 25.9441
+    - - 63.3367
+      - 26.1043
+    - - 63.1883
+      - 26.2527
+    - - 63.0281
+      - 26.3884
+    - - 62.8572
+      - 26.5104
+    - - 62.6769
+      - 26.6179
+    - - 62.4883
+      - 26.7101
+    - - 62.2927
+      - 26.7864
+    - - 62.0915
+      - 26.8463
+    - - 61.8861
+      - 26.8894
+    - - 61.6778
+      - 26.9153
+    - - 61.468
+      - 26.924
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 24.384
+  holes:
+  - reference: H2
+    role: mounting
+    x: 20.828
+    y: 23.876
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 59.944
+    y: 3.556
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: H3
+    role: mounting
+    x: 6.096
+    y: 5.08
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: SW3
+    role: shield_mount
+    x: 20.316
+    y: 4.052
+    drill_x: 2.8
+    drill_y: 1.5
+    plating: plated
+  - reference: SW3
+    role: shield_mount
+    x: 20.316
+    y: 15.252
+    drill_x: 2.8
+    drill_y: 1.5
+    plating: plated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 52.324
+    y: 1.788
+  - reference: J2
+    pin: '2'
+    name: /TXD
+    net: /TXD
+    description: PCB net, function unverified
+    side: front
+    x: 52.324
+    y: 4.328
+  - reference: J2
+    pin: '3'
+    name: /RXD
+    net: /RXD
+    description: PCB net, function unverified
+    side: front
+    x: 52.324
+    y: 6.868
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 52.324
+    y: 9.408
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.08
+    y: 12.7
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 17.7
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pad3)
+    net: Net-(J1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 22.7
+  - reference: J3
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 58.928
+    y: 14.412
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 58.928
+    y: 9.412
+# END generated CAD

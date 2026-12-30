@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/swetland/atari800xl-keyboard.git
+upstream_commit: a8d02ac3d4cf58a3c6f896226dee40b61647a2c6
+upstream_ref: a8d02ac3d4cf58a3c6f896226dee40b61647a2c6
+upstream_design: flex/kbdflex
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/swetland/atari800xl-keyboard/a8d02ac3d4cf58a3c6f896226dee40b61647a2c6/flex/kbdflex.kicad_pcb
+  sha256: c7a24a31d20c8696d2498faae19c696a07d72e23570633bedb0495eba04a4438
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/swetland/atari800xl-keyboard/a8d02ac3d4cf58a3c6f896226dee40b61647a2c6/flex/kbdflex.sch
+  sha256: fb77dac9900fab02fe11dc0d4f317a25834aa67bd67f8fff42e225623e7732c0
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/swetland/atari800xl-keyboard/a8d02ac3d4cf58a3c6f896226dee40b61647a2c6/flex/kbdflex.pro
+  sha256: bc78b6a42d993c75c5250f208a2d49f1531c5d3a1f7d5ab86331cff71d50df6f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/swetland/atari800xl-keyboard/a8d02ac3d4cf58a3c6f896226dee40b61647a2c6/flex/kbdflex-cache.lib
+  sha256: 979e16ff76fe91246c58dff04b55083b80c9f878571e00bd98920479c8615ead
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/swetland/atari800xl-keyboard/a8d02ac3d4cf58a3c6f896226dee40b61647a2c6/LICENSE
+  sha256: 76212d4beb2a573582d9199f36cb7261a6310bd786e769e19fdb0a7e74bad614
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/swetland/atari800xl-keyboard/a8d02ac3d4cf58a3c6f896226dee40b61647a2c6/README.md
+  sha256: 5ea9a7d5760a464636eb23cbcf239b852cceb5a60074216c77bf8950292c581d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyMIDI-32.git
+upstream_commit: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_ref: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_design: adapters/BulkyMIDI-32 Amiga/BulkyMIDI-32 Amiga
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/adapters/BulkyMIDI-32%20Amiga/BulkyMIDI-32%20Amiga.kicad_pcb
+  sha256: 10f5cbde03da66e3745094eb8c42b8b45afeb4e2e148aa69a464f5f4ee656d7e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/adapters/BulkyMIDI-32%20Amiga/BulkyMIDI-32%20Amiga.sch
+  sha256: c9432896b5ccbcefba6c04106ff1dcf196aa565ec0b6c6285509d8fee3a75363
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/adapters/BulkyMIDI-32%20Amiga/BulkyMIDI-32%20Amiga.pro
+  sha256: b07f2825c49d8bfa1e845b3fc36fb8a846c6e4c67a48b1fa9dc086003ebf9608
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/adapters/BulkyMIDI-32%20Amiga/BulkyMIDI-32%20Amiga-cache.lib
+  sha256: 28178d9f2138a45220cd55800e6c3016fae66d6e83bbe2d7d62ba16ef8147faf
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/LICENSE
+  sha256: bae5ccc863235f984a52c07d011e48a86c0c12f923be2dedd8624c7abdc22c6c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/README.md
+  sha256: ffb187a7d7dc5cbe2786f945ea9f76643ca3984da5ce86e1b8925489f5565354
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/adapters/BulkyMIDI-32%20Amiga/README.md
+  sha256: 6da45437c70e40e62217ee7356e3bd31e9fe9113b228d8a20c23a6d6df799a9d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,38 @@
+format: kicad
+upstream_repository: https://github.com/tjko/fanpico.git
+upstream_commit: a1e735690f03c2adc54664af2037a094a63683df
+upstream_ref: a1e735690f03c2adc54664af2037a094a63683df
+upstream_design: boards/fanpico-0200/kicad/fanpico
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tjko/fanpico/a1e735690f03c2adc54664af2037a094a63683df/boards/fanpico-0200/kicad/fanpico.kicad_pcb
+  sha256: 7bfa3e7dbdcab796b98d48f3282198945a181ec7eb59aa6036649bb4f563ac15
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/tjko/fanpico/a1e735690f03c2adc54664af2037a094a63683df/boards/fanpico-0200/kicad/fanpico.kicad_sch
+  sha256: a43253ff2ccee8fcedc80556c1bc632a0435a2765dd6627c5aa9b94b1f60ff08
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/tjko/fanpico/a1e735690f03c2adc54664af2037a094a63683df/boards/fanpico-0200/kicad/fanpico.kicad_pro
+  sha256: 71d1d9eb7602ca62de713168943330797b469f129bdbf4b6ea53a276a32ba547
+- path: power.kicad_sch
+  source_url: https://raw.githubusercontent.com/tjko/fanpico/a1e735690f03c2adc54664af2037a094a63683df/boards/fanpico-0200/kicad/power.kicad_sch
+  sha256: e48ca147d382929fa3b012491cbbeca5ea63a113a4257c8e95f001578fed8821
+- path: fan_channels.kicad_sch
+  source_url: https://raw.githubusercontent.com/tjko/fanpico/a1e735690f03c2adc54664af2037a094a63683df/boards/fanpico-0200/kicad/fan_channels.kicad_sch
+  sha256: c9d70a156c7542aabeb8945d0c9a5877a21f7b62511f694193921a5c75501eab
+- path: sensors.kicad_sch
+  source_url: https://raw.githubusercontent.com/tjko/fanpico/a1e735690f03c2adc54664af2037a094a63683df/boards/fanpico-0200/kicad/sensors.kicad_sch
+  sha256: c26a581a77dcc3c817573d97afc948cf19c12c5abacfd57e99d235ba3aa3cb6b
+- path: extra_fan_channel.kicad_sch
+  source_url: https://raw.githubusercontent.com/tjko/fanpico/a1e735690f03c2adc54664af2037a094a63683df/boards/fanpico-0200/kicad/extra_fan_channel.kicad_sch
+  sha256: 536778ccedffb660b2f3b87e866da3fe1c9c75683e7c6bdc36707409e0025a2e
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tjko/fanpico/a1e735690f03c2adc54664af2037a094a63683df/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tjko/fanpico/a1e735690f03c2adc54664af2037a094a63683df/README.md
+  sha256: b786b71372d4d4d4b5039135847f1849a922f29e314591450541cff93f4cf7ab
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tjko/fanpico/a1e735690f03c2adc54664af2037a094a63683df/boards/fanpico-0200/README.md
+  sha256: a698bcf4a875ed04c8052258d44fa7c3af8ef88b40753f2f2a50f4d025c72079
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

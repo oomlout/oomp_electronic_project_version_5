@@ -1,0 +1,55 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyModem.git
+upstream_commit: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_ref: c893de272a55cc21ec5741406988693ab88cebbe
+upstream_design: BulkyModem Terminal/BulkyModem Terminal
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Terminal/BulkyModem%20Terminal.kicad_pcb
+  sha256: d1d07aa374c32591f93948c6afa0a2a649d85c87f20fec87ae865eb511c14dda
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Terminal/BulkyModem%20Terminal.kicad_sch
+  sha256: 0b959c6742beeb6126916a680c2fe9606e6ef4f2326e33d9a40a654d299ecc50
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Terminal/BulkyModem%20Terminal.kicad_pro
+  sha256: 466ac949520ba0432a99785ffb7b4b05e4e006462e87a33816ae262dc0a29666
+- path: serial.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Terminal/serial.kicad_sch
+  sha256: 4737c1eb7f8dfe9f581e0d35806f5d513ecbef1a18d7a3bffa7f0053fd689c31
+- path: front_panel.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Terminal/front_panel.kicad_sch
+  sha256: ce1333fa6e3d32e4ad716478083c00ba782d8655e866eef6de6196724048cc58
+- path: power.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Terminal/power.kicad_sch
+  sha256: 515d90adda31547a56d45eb9e0a8d397de1d96061637376c937067c61674ebd1
+- path: buzzer.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Terminal/buzzer.kicad_sch
+  sha256: 4533a86bfb79cfdec56408f5edc7a6144970c34d6b2c3d71ce1fd0023b22a567
+- path: ps2_keyboard.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Terminal/ps2_keyboard.kicad_sch
+  sha256: 399a734ff59095af0c8b3d107672e38788aeb56af73369953341cf3e297b3d73
+- path: VGA.kicad_sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Terminal/VGA.kicad_sch
+  sha256: 466d69f31a178aa0a7fdfe58eac898e97c1122274ab91e3fdaad94a5d216ffc9
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Terminal/fp-lib-table
+  sha256: 3898a1df5d8791d31f84eb5540d42e9c78c149b08513aa37851684a31bc2908d
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/BulkyModem%20Terminal/sym-lib-table
+  sha256: 7ca81798ad25bda358c1191aff0a7a7121acc487568b9c275c469b3d91189aa4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/LICENSE
+  sha256: 94e4835c8760715a365cf7ec0c182d97d4d9b0b3538cff1b48eb6401c2888cff
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyModem/c893de272a55cc21ec5741406988693ab88cebbe/README.md
+  sha256: 72fff19a7c2eba1f040f40c44202a781a9f6cc6bea88b59843873d5f446062b0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - BulkyModem Terminal/fp-lib-table
+  - BulkyModem Terminal/sym-lib-table
+  footprints: 81
+  symbols: 137
+  sheets: 7
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

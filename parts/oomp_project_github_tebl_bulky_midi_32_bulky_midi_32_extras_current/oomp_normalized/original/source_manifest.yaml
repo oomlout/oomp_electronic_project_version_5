@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/tebl/BulkyMIDI-32.git
+upstream_commit: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_ref: 7e11589d5d4ea5abc92a7c7c64b2eae123c339ad
+upstream_design: BulkyMIDI-32 Extras/BulkyMIDI-32 Extras
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20Extras/BulkyMIDI-32%20Extras.kicad_pcb
+  sha256: 846fce19ae1fa38f915020bb5c755eba8851e0bc45e4b8b62756178f16348687
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20Extras/BulkyMIDI-32%20Extras.sch
+  sha256: d89ea15fb81e940def8b5b0624fb6a61fda31d9049e91f39629f35e52084241d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20Extras/BulkyMIDI-32%20Extras.pro
+  sha256: 8bacfd4b047b58571567de32de63a0f81211da5f903233f5d885f5e13c84ee87
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20Extras/BulkyMIDI-32%20Extras-cache.lib
+  sha256: 304fc7da7522402b9173e38e67a4dbe8c957d52ae697779306d6d2c8d97c6b0c
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/BulkyMIDI-32%20Extras/README.md
+  sha256: e779923b660e5be5dd7f7902c79ef41e1f49ea6f978a607d160f7a69b0d0cf11
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/LICENSE
+  sha256: bae5ccc863235f984a52c07d011e48a86c0c12f923be2dedd8624c7abdc22c6c
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tebl/BulkyMIDI-32/7e11589d5d4ea5abc92a7c7c64b2eae123c339ad/README.md
+  sha256: ffb187a7d7dc5cbe2786f945ea9f76643ca3984da5ce86e1b8925489f5565354
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4
