@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Power stuff/2lane_power_arc_4cm/2lane_power_arc_4cm
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Power%20stuff/2lane_power_arc_4cm/2lane_power_arc_4cm.kicad_pcb
+  sha256: a0a89e50c3cc794ddccbd38feec3fe0e04a3a82fc367ef79e991c9510a791938
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Power%20stuff/2lane_power_arc_4cm/2lane_power_arc_4cm.sch
+  sha256: fabbd40e7f67e187bbde89c6c3289a9f6b6412a4d225d335fdc3c52cee14d31c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Power%20stuff/2lane_power_arc_4cm/2lane_power_arc_4cm.pro
+  sha256: f2095d7ab9332afe41483897d15b436df8c74fa1ec3e0868c4501b897dd07415
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Power%20stuff/2lane_power_arc_4cm/2lane_power_arc_4cm-cache.lib
+  sha256: 731fb27140e164b6153a31f0d73825403d8a060e4960b6387565242ea8f25755
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

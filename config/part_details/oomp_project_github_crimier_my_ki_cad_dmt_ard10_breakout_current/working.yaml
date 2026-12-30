@@ -61,3 +61,176 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 37f0d5ac9de0a13f6b811a19d51ab6f77eb1cd5dc06098d89daa55b5e52ede57
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a72c93a511e6080505955cbbe24fc3d61996d6d7746706541c28961fe6b48513
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: I2C
+    footprint: Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: DVCC
+    footprint: dmt_ard10_breakout:GS2_SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP3
+    value: AVCC
+    footprint: dmt_ard10_breakout:GS2_SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ARD10
+    footprint: dmt_ard10_breakout:DFN-10_3x3mm_Pitch0.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: INT
+    footprint: dmt_ard10_breakout:GS2_SMALL
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 14.0
+  height: 10.0
+  thickness: 1.6
+  origin:
+  - 141.0
+  - 101.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 10.0
+  - - - 0.0
+      - 10.0
+    - - 14.0
+      - 10.0
+  - - - 14.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 14.0
+      - 10.0
+    - - 14.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.81
+    y: 8.69
+  - reference: J1
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 4.35
+    y: 8.69
+  - reference: J1
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 6.89
+    y: 8.69
+  - reference: J1
+    pin: '4'
+    name: Net-(J1-Pad4)
+    net: Net-(J1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 9.43
+    y: 8.69
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.97
+    y: 8.69
+  - reference: JP1
+    pin: '1'
+    name: Net-(C1-Pad2)
+    net: Net-(C1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 5.9
+  - reference: JP1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.7
+    y: 6.6
+  - reference: JP3
+    pin: '1'
+    name: Net-(C2-Pad2)
+    net: Net-(C2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 1.75
+    y: 5.9
+  - reference: JP3
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.75
+    y: 6.6
+  - reference: JP2
+    pin: '1'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: back
+    x: 9.45
+    y: 6.3
+  - reference: JP2
+    pin: '2'
+    name: Net-(J1-Pad4)
+    net: Net-(J1-Pad4)
+    description: PCB net, function unverified
+    side: back
+    x: 9.45
+    y: 7.0
+# END generated CAD

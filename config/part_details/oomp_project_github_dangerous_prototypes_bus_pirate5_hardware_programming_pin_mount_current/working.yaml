@@ -60,3 +60,113 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9d74e3a0d7ce004baf409f785ca5b618da5bf321f355a7a28d756cdb7dc1dd6a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: def41f1379168e8d5ac74873a15ba9ff8a75d52258d4c6c1885a5860898c9b8b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: H1
+    value: MountingHole_Pad
+    footprint: Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: H2
+    value: MountingHole_Pad
+    footprint: Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: H3
+    value: MountingHole_Pad
+    footprint: Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x03
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  status: ready
+  width: 23.4
+  height: 13.0
+  thickness: 1.6
+  origin:
+  - 130.55
+  - 91.25
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 11.7
+      - 0.0
+  - - - 0.0
+      - 13.0
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 13.0
+    - - 11.69
+      - 13.0
+  - - - 11.69
+      - 13.0
+    - - 23.4
+      - 13.0
+  - - - 11.7
+      - 0.0
+    - - 23.4
+      - 0.0
+  - - - 23.4
+      - 0.0
+    - - 23.4
+      - 13.0
+  holes:
+  - reference: H4
+    role: mounting
+    x: 3.19
+    y: 4.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: H5
+    role: mounting
+    x: 20.19
+    y: 4.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(H1-Pad1)
+    net: Net-(H1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 14.23
+    y: 9.08
+  - reference: J1
+    pin: '2'
+    name: Net-(H2-Pad1)
+    net: Net-(H2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 11.69
+    y: 9.08
+  - reference: J1
+    pin: '3'
+    name: Net-(H3-Pad1)
+    net: Net-(H3-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 9.15
+    y: 9.08
+# END generated CAD

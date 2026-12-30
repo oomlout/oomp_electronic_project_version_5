@@ -62,3 +62,450 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 26107fbcbcd3692cc5845f3f9d4675ed60afbd46a9e1cbdfecd07188176c42d8
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9c41683e69aad455465c0208ae4a8022abb491ba290b70359cccb16cc2bc3ac9
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: RV1
+    value: POT
+    footprint: POT_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RV2
+    value: POT
+    footprint: POT_3_Naked
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CONN1
+    value: RGB LED
+    footprint: PIN_ARRAY_4x1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: UC1
+    value: ARDUINO_NANO
+    footprint: arduino_nano
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: QB1
+    value: IRF520N FET
+    footprint: IRF520N
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: QR1
+    value: IRF520N FET
+    footprint: IRF520N
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: SPST
+    footprint: rgbled-custom:KCD3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: F1
+    value: FUSE
+    footprint: FUSE5-20
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: QG1
+    value: IRF520N FET
+    footprint: IRF520N
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RV3
+    value: POT
+    footprint: POT_3_Naked
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CON1
+    value: BARREL_JACK
+    footprint: Connect:BARREL_JACK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: CONN_01X15
+    footprint: rgbled-custom:Pin_Header_Straight_1x15_Pitch2.54mm_Noborder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: CONN_01X15
+    footprint: rgbled-custom:Pin_Header_Straight_1x15_Pitch2.54mm_Noborder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BTN1
+    value: SPST
+    footprint: rgbled-custom:PUSHBUTTON_TS044S
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BTN2
+    value: SPST
+    footprint: rgbled-custom:PUSHBUTTON_TS044S
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: R
+    footprint: Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: R
+    footprint: Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 90.0
+  height: 50.0
+  thickness: 1.6
+  origin:
+  - 18.73
+  - 20.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 50.0
+  - - - 0.0
+      - 0.0
+    - - 90.0
+      - 0.0
+  - - - 0.0
+      - 50.0
+    - - 90.0
+      - 50.0
+  - - - 90.0
+      - 0.0
+    - - 90.0
+      - 50.0
+  holes:
+  - reference: REF**
+    role: mounting
+    x: 84.14
+    y: 4.765
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 26.355
+    y: 38.42
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 84.14
+    y: 38.42
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 4.003
+    y: 3.622
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: CON1
+    pin: '1'
+    name: Net-(CON1-Pad1)
+    net: Net-(CON1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 10.3301
+    y: 11.75
+  - reference: CON1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.3307
+    y: 11.75
+  - reference: CON1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.3304
+    y: 16.449
+  - reference: P1
+    pin: '1'
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 69.154
+    y: 2.352
+  - reference: P1
+    pin: '2'
+    name: 3.3V
+    net: 3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 66.614
+    y: 2.352
+  - reference: P1
+    pin: '3'
+    name: A3
+    net: A3
+    description: PCB net, function unverified
+    side: front
+    x: 64.074
+    y: 2.352
+  - reference: P1
+    pin: '4'
+    name: A4
+    net: A4
+    description: PCB net, function unverified
+    side: front
+    x: 61.534
+    y: 2.352
+  - reference: P1
+    pin: '5'
+    name: A5
+    net: A5
+    description: PCB net, function unverified
+    side: front
+    x: 58.994
+    y: 2.352
+  - reference: P1
+    pin: '6'
+    name: A6
+    net: A6
+    description: PCB net, function unverified
+    side: front
+    x: 56.454
+    y: 2.352
+  - reference: P1
+    pin: '7'
+    name: A7
+    net: A7
+    description: PCB net, function unverified
+    side: front
+    x: 53.914
+    y: 2.352
+  - reference: P1
+    pin: '8'
+    name: A8
+    net: A8
+    description: PCB net, function unverified
+    side: front
+    x: 51.374
+    y: 2.352
+  - reference: P1
+    pin: '9'
+    name: A9
+    net: A9
+    description: PCB net, function unverified
+    side: front
+    x: 48.834
+    y: 2.352
+  - reference: P1
+    pin: '10'
+    name: A10
+    net: A10
+    description: PCB net, function unverified
+    side: front
+    x: 46.294
+    y: 2.352
+  - reference: P1
+    pin: '11'
+    name: A11
+    net: A11
+    description: PCB net, function unverified
+    side: front
+    x: 43.754
+    y: 2.352
+  - reference: P1
+    pin: '12'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 41.214
+    y: 2.352
+  - reference: P1
+    pin: '13'
+    name: A13
+    net: A13
+    description: PCB net, function unverified
+    side: front
+    x: 38.674
+    y: 2.352
+  - reference: P1
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.134
+    y: 2.352
+  - reference: P1
+    pin: '15'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 33.594
+    y: 2.352
+  - reference: P2
+    pin: '1'
+    name: A16
+    net: A16
+    description: PCB net, function unverified
+    side: front
+    x: 33.594
+    y: 25.72
+  - reference: P2
+    pin: '2'
+    name: A17
+    net: A17
+    description: PCB net, function unverified
+    side: front
+    x: 36.134
+    y: 25.72
+  - reference: P2
+    pin: '3'
+    name: A18
+    net: A18
+    description: PCB net, function unverified
+    side: front
+    x: 38.674
+    y: 25.72
+  - reference: P2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 41.214
+    y: 25.72
+  - reference: P2
+    pin: '5'
+    name: A20
+    net: A20
+    description: PCB net, function unverified
+    side: front
+    x: 43.754
+    y: 25.72
+  - reference: P2
+    pin: '6'
+    name: A21
+    net: A21
+    description: PCB net, function unverified
+    side: front
+    x: 46.294
+    y: 25.72
+  - reference: P2
+    pin: '7'
+    name: A22
+    net: A22
+    description: PCB net, function unverified
+    side: front
+    x: 48.834
+    y: 25.72
+  - reference: P2
+    pin: '8'
+    name: A23
+    net: A23
+    description: PCB net, function unverified
+    side: front
+    x: 51.374
+    y: 25.72
+  - reference: P2
+    pin: '9'
+    name: A24
+    net: A24
+    description: PCB net, function unverified
+    side: front
+    x: 53.914
+    y: 25.72
+  - reference: P2
+    pin: '10'
+    name: A25
+    net: A25
+    description: PCB net, function unverified
+    side: front
+    x: 56.454
+    y: 25.72
+  - reference: P2
+    pin: '11'
+    name: A26
+    net: A26
+    description: PCB net, function unverified
+    side: front
+    x: 58.994
+    y: 25.72
+  - reference: P2
+    pin: '12'
+    name: A27
+    net: A27
+    description: PCB net, function unverified
+    side: front
+    x: 61.534
+    y: 25.72
+  - reference: P2
+    pin: '13'
+    name: A28
+    net: A28
+    description: PCB net, function unverified
+    side: front
+    x: 64.074
+    y: 25.72
+  - reference: P2
+    pin: '14'
+    name: A29
+    net: A29
+    description: PCB net, function unverified
+    side: front
+    x: 66.614
+    y: 25.72
+  - reference: P2
+    pin: '15'
+    name: A30
+    net: A30
+    description: PCB net, function unverified
+    side: front
+    x: 69.154
+    y: 25.72
+# END generated CAD

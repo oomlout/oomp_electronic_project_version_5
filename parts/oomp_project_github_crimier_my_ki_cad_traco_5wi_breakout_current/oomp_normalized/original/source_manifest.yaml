@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Breakouts/traco_5wi_breakout/traco_5wi_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Breakouts/traco_5wi_breakout/traco_5wi_breakout.kicad_pcb
+  sha256: a1c8ba73a046e722ebfbf3e7bca964011298268bd2ff8c67fcc7f9943ac4225a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Breakouts/traco_5wi_breakout/traco_5wi_breakout.sch
+  sha256: 8cc1e4db02caf234f3033e317be6ae901fa02d0a6a1dab2c46b088606f1f2ffe
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Breakouts/traco_5wi_breakout/traco_5wi_breakout.pro
+  sha256: 4b0017655be149cc7acbb2cb225d3cc977ec73cd732a072356e6fed3728f752d
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Breakouts/traco_5wi_breakout/traco_5wi_breakout-cache.lib
+  sha256: dee8721669cf229fce499f4180f96e014205b9e49a79d635803f62f42b00de94
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

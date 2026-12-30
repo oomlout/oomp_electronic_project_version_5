@@ -63,3 +63,505 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7a93f7cd874a7caf06ea12fe651439c3ec579273a80e457b5b393fbb4c686e9e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8d468df4c01f8cc9921178f6f0c5cbc2788b68f7c19420588fb96f0b646d9b6e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: USB_C_Receptacle_USB2.0
+    footprint: Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: J2
+    value: USB_C_Receptacle_USB2.0
+    footprint: Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: R1
+    value: 0R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  - reference: R2
+    value: 0R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  - reference: R4
+    value: 0R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  - reference: R3
+    value: 0R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  - reference: J4
+    value: TAP
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_4_pin
+  - reference: J3
+    value: PWR
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R5
+    value: 0R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  - reference: R6
+    value: 0R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  status: ready
+  width: 28.0
+  height: 10.6
+  thickness: 1.6
+  origin:
+  - 121.0
+  - 67.2
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 10.6
+  - - - 0.0
+      - 10.6
+    - - 28.0
+      - 10.6
+  - - - 28.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 28.0
+      - 10.6
+    - - 28.0
+      - 0.0
+  holes:
+  - reference: J1
+    role: locating
+    x: 6.6
+    y: 2.41
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 6.6
+    y: 8.19
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 21.4
+    y: 8.19
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 21.4
+    y: 2.41
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.045
+    y: 2.05
+  - reference: J1
+    pin: A4
+    name: /VBUS
+    net: /VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.045
+    y: 2.85
+  - reference: J1
+    pin: A5
+    name: Net-(J1-PadA5)
+    net: Net-(J1-PadA5)
+    description: PCB net, function unverified
+    side: front
+    x: 8.045
+    y: 4.05
+  - reference: J1
+    pin: A6
+    name: Net-(J1-PadA6)
+    net: Net-(J1-PadA6)
+    description: PCB net, function unverified
+    side: front
+    x: 8.045
+    y: 5.05
+  - reference: J1
+    pin: A7
+    name: Net-(J1-PadA7)
+    net: Net-(J1-PadA7)
+    description: PCB net, function unverified
+    side: front
+    x: 8.045
+    y: 5.55
+  - reference: J1
+    pin: A8
+    name: Net-(J1-PadA8)
+    net: Net-(J1-PadA8)
+    description: PCB net, function unverified
+    side: front
+    x: 8.045
+    y: 6.55
+  - reference: J1
+    pin: A9
+    name: /VBUS
+    net: /VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.045
+    y: 7.75
+  - reference: J1
+    pin: A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.045
+    y: 8.55
+  - reference: J1
+    pin: B1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.045
+    y: 8.55
+  - reference: J1
+    pin: B4
+    name: /VBUS
+    net: /VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.045
+    y: 7.75
+  - reference: J1
+    pin: B5
+    name: Net-(J1-PadB5)
+    net: Net-(J1-PadB5)
+    description: PCB net, function unverified
+    side: front
+    x: 8.045
+    y: 7.05
+  - reference: J1
+    pin: B6
+    name: Net-(J1-PadA6)
+    net: Net-(J1-PadA6)
+    description: PCB net, function unverified
+    side: front
+    x: 8.045
+    y: 6.05
+  - reference: J1
+    pin: B7
+    name: Net-(J1-PadA7)
+    net: Net-(J1-PadA7)
+    description: PCB net, function unverified
+    side: front
+    x: 8.045
+    y: 4.55
+  - reference: J1
+    pin: B8
+    name: Net-(J1-PadB8)
+    net: Net-(J1-PadB8)
+    description: PCB net, function unverified
+    side: front
+    x: 8.045
+    y: 3.55
+  - reference: J1
+    pin: B9
+    name: /VBUS
+    net: /VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.045
+    y: 2.85
+  - reference: J1
+    pin: B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.045
+    y: 2.05
+  - reference: J1
+    pin: S1
+    name: GNDS
+    net: GNDS
+    description: PCB net, function unverified
+    side: front
+    x: 7.13
+    y: 0.98
+  - reference: J1
+    pin: S1
+    name: GNDS
+    net: GNDS
+    description: PCB net, function unverified
+    side: front
+    x: 2.95
+    y: 0.98
+  - reference: J1
+    pin: S1
+    name: GNDS
+    net: GNDS
+    description: PCB net, function unverified
+    side: front
+    x: 7.13
+    y: 9.62
+  - reference: J1
+    pin: S1
+    name: GNDS
+    net: GNDS
+    description: PCB net, function unverified
+    side: front
+    x: 2.95
+    y: 9.62
+  - reference: J2
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.955
+    y: 8.55
+  - reference: J2
+    pin: A4
+    name: /VBUS
+    net: /VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.955
+    y: 7.75
+  - reference: J2
+    pin: A5
+    name: /CC1
+    net: /CC1
+    description: PCB net, function unverified
+    side: front
+    x: 19.955
+    y: 6.55
+  - reference: J2
+    pin: A6
+    name: /D+
+    net: /D+
+    description: PCB net, function unverified
+    side: front
+    x: 19.955
+    y: 5.55
+  - reference: J2
+    pin: A7
+    name: /D-
+    net: /D-
+    description: PCB net, function unverified
+    side: front
+    x: 19.955
+    y: 5.05
+  - reference: J2
+    pin: A8
+    name: /SBU1
+    net: /SBU1
+    description: PCB net, function unverified
+    side: front
+    x: 19.955
+    y: 4.05
+  - reference: J2
+    pin: A9
+    name: /VBUS
+    net: /VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.955
+    y: 2.85
+  - reference: J2
+    pin: A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.955
+    y: 2.05
+  - reference: J2
+    pin: B1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.955
+    y: 2.05
+  - reference: J2
+    pin: B4
+    name: /VBUS
+    net: /VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.955
+    y: 2.85
+  - reference: J2
+    pin: B5
+    name: /CC2
+    net: /CC2
+    description: PCB net, function unverified
+    side: front
+    x: 19.955
+    y: 3.55
+  - reference: J2
+    pin: B6
+    name: /D+
+    net: /D+
+    description: PCB net, function unverified
+    side: front
+    x: 19.955
+    y: 4.55
+  - reference: J2
+    pin: B7
+    name: /D-
+    net: /D-
+    description: PCB net, function unverified
+    side: front
+    x: 19.955
+    y: 6.05
+  - reference: J2
+    pin: B8
+    name: /SBU2
+    net: /SBU2
+    description: PCB net, function unverified
+    side: front
+    x: 19.955
+    y: 7.05
+  - reference: J2
+    pin: B9
+    name: /VBUS
+    net: /VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.955
+    y: 7.75
+  - reference: J2
+    pin: B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.955
+    y: 8.55
+  - reference: J2
+    pin: S1
+    name: GNDS
+    net: GNDS
+    description: PCB net, function unverified
+    side: front
+    x: 20.87
+    y: 9.62
+  - reference: J2
+    pin: S1
+    name: GNDS
+    net: GNDS
+    description: PCB net, function unverified
+    side: front
+    x: 25.05
+    y: 9.62
+  - reference: J2
+    pin: S1
+    name: GNDS
+    net: GNDS
+    description: PCB net, function unverified
+    side: front
+    x: 20.87
+    y: 0.98
+  - reference: J2
+    pin: S1
+    name: GNDS
+    net: GNDS
+    description: PCB net, function unverified
+    side: front
+    x: 25.05
+    y: 0.98
+  - reference: J4
+    pin: '1'
+    name: /D+
+    net: /D+
+    description: PCB net, function unverified
+    side: front
+    x: 15.03
+    y: 4.35
+  - reference: J4
+    pin: '2'
+    name: /CC2
+    net: /CC2
+    description: PCB net, function unverified
+    side: front
+    x: 17.57
+    y: 4.35
+  - reference: J4
+    pin: '3'
+    name: /D-
+    net: /D-
+    description: PCB net, function unverified
+    side: front
+    x: 15.03
+    y: 6.89
+  - reference: J4
+    pin: '4'
+    name: /CC1
+    net: /CC1
+    description: PCB net, function unverified
+    side: front
+    x: 17.57
+    y: 6.89
+  - reference: J3
+    pin: '1'
+    name: /VBUS
+    net: /VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.48
+    y: 1.55
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.02
+    y: 1.55
+# END generated CAD

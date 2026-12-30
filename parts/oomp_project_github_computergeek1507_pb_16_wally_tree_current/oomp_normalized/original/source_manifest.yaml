@@ -1,0 +1,43 @@
+format: kicad
+upstream_repository: https://github.com/computergeek1507/PB_16.git
+upstream_commit: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_ref: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_design: Wally_Tree_SMD/Wally_Tree
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Wally_Tree_SMD/Wally_Tree.kicad_pcb
+  sha256: d93f836be693c70c52b11ce3110aaf1cb3d953b56573285940aa37c1d5c770a0
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Wally_Tree_SMD/Wally_Tree.kicad_sch
+  sha256: 6b7443d725333a0c58c77ede9bf642e43d8b7e35bdd37b1e7862156c5eb934d0
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Wally_Tree_SMD/Wally_Tree.kicad_pro
+  sha256: 5f921321aef85f70e9a89a2efb1e9d667a351536bcd3b0160f85fa6d8016f9a8
+- path: Diff_In.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Wally_Tree_SMD/Diff_In.kicad_sch
+  sha256: 799ae24691b5d300c089b1c5a1cf775ff7b0e28d4cd089c77783a8b1d423908c
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Wally_Tree_SMD/fp-lib-table
+  sha256: 40258cd65c19e4fe58aff00f3d3637c1b788febd2c4db61ef85f65c72fe483ec
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Wally_Tree_SMD/sym-lib-table
+  sha256: e5552e4f69bad99cb7fc11d1560734fc68f9e94eed936ce5340fdfe6adfe9549
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/README.md
+  sha256: 880ad14401f1151bfe9037cd34cc5063bfa005185bbdd6e89fd7b1a94944f925
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Wally_Tree_SMD/README.md
+  sha256: 08c52f458c5a8dccf33d1091d37277f4c2f2342d980a0462670bf4db49c16259
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - Wally_Tree_SMD/fp-lib-table
+  - Wally_Tree_SMD/sym-lib-table
+  footprints: 29
+  symbols: 57
+  sheets: 2
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

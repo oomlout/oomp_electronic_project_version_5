@@ -62,3 +62,287 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4f29ff1bccb9e2f6c86eccb267264c2ecf47c951b8699a2e3feac3d067ebea71
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 63037a0abfba8d8dd2d8a68e46e371be26e9621e2f89a02b50eda0e316e80ccc
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: CONN
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_9_pin
+    candidate: null
+  - reference: RN1
+    value: 10K
+    footprint: Resistor_SMD:R_Array_Convex_4x0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RN2
+    value: 10K
+    footprint: Resistor_SMD:R_Array_Convex_4x0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Micro_SD_Card_Det
+    footprint: microsd_sdio_breakout:microSD-Receptacle-SelfEject
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: SHD
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 23.5
+  height: 23.5
+  thickness: 1.6
+  origin:
+  - 98.5
+  - 110.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 8.5
+      - 0.0
+  - - - 0.0
+      - 23.5
+    - - 0.0
+      - 0.0
+  - - - 8.5
+      - 0.0
+    - - 8.5
+      - 2.5
+  - - - 8.5
+      - 2.5
+    - - 23.5
+      - 2.5
+  - - - 8.5
+      - 21.0
+    - - 8.5
+      - 23.5
+  - - - 8.5
+      - 23.5
+    - - 0.0
+      - 23.5
+  - - - 23.5
+      - 2.5
+    - - 23.5
+      - 21.0
+  - - - 23.5
+      - 21.0
+    - - 8.5
+      - 21.0
+  holes:
+  - reference: J2
+    role: locating
+    x: 18.8
+    y: 16.68
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 18.8
+    y: 8.7
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /D2
+    net: /D2
+    description: PCB net, function unverified
+    side: front
+    x: 1.5
+    y: 1.5
+  - reference: J1
+    pin: '2'
+    name: /D3
+    net: /D3
+    description: PCB net, function unverified
+    side: front
+    x: 1.5
+    y: 4.04
+  - reference: J1
+    pin: '3'
+    name: /CM
+    net: /CM
+    description: PCB net, function unverified
+    side: front
+    x: 1.5
+    y: 6.58
+  - reference: J1
+    pin: '4'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.5
+    y: 9.12
+  - reference: J1
+    pin: '5'
+    name: /CK
+    net: /CK
+    description: PCB net, function unverified
+    side: front
+    x: 1.5
+    y: 11.66
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.5
+    y: 14.2
+  - reference: J1
+    pin: '7'
+    name: /D0
+    net: /D0
+    description: PCB net, function unverified
+    side: front
+    x: 1.5
+    y: 16.74
+  - reference: J1
+    pin: '8'
+    name: /D1
+    net: /D1
+    description: PCB net, function unverified
+    side: front
+    x: 1.5
+    y: 19.28
+  - reference: J1
+    pin: '9'
+    name: /CD
+    net: /CD
+    description: PCB net, function unverified
+    side: front
+    x: 1.5
+    y: 21.82
+  - reference: J2
+    pin: '1'
+    name: /D2
+    net: /D2
+    description: PCB net, function unverified
+    side: front
+    x: 8.3
+    y: 9.5
+  - reference: J2
+    pin: '2'
+    name: /D3
+    net: /D3
+    description: PCB net, function unverified
+    side: front
+    x: 8.3
+    y: 10.6
+  - reference: J2
+    pin: '3'
+    name: /CM
+    net: /CM
+    description: PCB net, function unverified
+    side: front
+    x: 8.3
+    y: 11.7
+  - reference: J2
+    pin: '4'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.3
+    y: 12.8
+  - reference: J2
+    pin: '5'
+    name: /CK
+    net: /CK
+    description: PCB net, function unverified
+    side: front
+    x: 8.3
+    y: 13.9
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.3
+    y: 15.0
+  - reference: J2
+    pin: '7'
+    name: /D0
+    net: /D0
+    description: PCB net, function unverified
+    side: front
+    x: 8.3
+    y: 16.1
+  - reference: J2
+    pin: '8'
+    name: /D1
+    net: /D1
+    description: PCB net, function unverified
+    side: front
+    x: 8.3
+    y: 17.2
+  - reference: J2
+    pin: '10'
+    name: /CD
+    net: /CD
+    description: PCB net, function unverified
+    side: front
+    x: 8.3
+    y: 18.3
+  - reference: J2
+    pin: '11'
+    name: GNDS
+    net: GNDS
+    description: PCB net, function unverified
+    side: front
+    x: 8.8
+    y: 19.5
+  - reference: J2
+    pin: '11'
+    name: GNDS
+    net: GNDS
+    description: PCB net, function unverified
+    side: front
+    x: 18.8
+    y: 19.5
+  - reference: J2
+    pin: '11'
+    name: GNDS
+    net: GNDS
+    description: PCB net, function unverified
+    side: front
+    x: 8.8
+    y: 4.9
+  - reference: J2
+    pin: '11'
+    name: GNDS
+    net: GNDS
+    description: PCB net, function unverified
+    side: front
+    x: 19.15
+    y: 3.65
+# END generated CAD

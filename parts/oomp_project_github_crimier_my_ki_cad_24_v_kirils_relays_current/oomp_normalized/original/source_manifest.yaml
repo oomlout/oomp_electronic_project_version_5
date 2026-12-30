@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Breakouts/24V-kirils-relays/24V-kirils-relays
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Breakouts/24V-kirils-relays/24V-kirils-relays.kicad_pcb
+  sha256: c9baf09bd1cea1603dc55ec5700c6e9c2e3e49214b64fe329a90b95177c26d63
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Breakouts/24V-kirils-relays/24V-kirils-relays.sch
+  sha256: d82ef3e446473264a13db0b00f49071b14b6a69f304a665d4e4c49ffed6c4fb5
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Breakouts/24V-kirils-relays/24V-kirils-relays.pro
+  sha256: 09db4dfa72035f4bf29989a99f2e80ee93ec57c296dd36fc02285cc8c65fd9a5
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Breakouts/24V-kirils-relays/24V-kirils-relays-cache.lib
+  sha256: 3c9fe26c4aa36060b015575f698a6b65e9b17ce99a7eae9c9be04f03c762a7ef
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

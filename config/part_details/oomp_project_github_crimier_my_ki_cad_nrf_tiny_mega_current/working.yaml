@@ -62,3 +62,256 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 3f3efd2bc6897146112b7f587e79cc372a1465574797f834bc0c8391dd1036be
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f0537fd2d4b4a73b94e6fca56e4ba6e46cd683956368101f5162b11e6613e31a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: CON1
+    value: AVR-ISP-6
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
+    candidate: null
+  - reference: D1
+    value: 1N4148
+    footprint: Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: ATtiny85-20SU
+    footprint: Package_SO:SOIJ-8_5.3x5.3mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: C_Small
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: C_Small
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: C_Small
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: C_Small
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_02x04_Odd_Even
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_8_pin
+  - reference: R1
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: U1
+    value: AP1117-33
+    footprint: Package_TO_SOT_SMD:SOT-223-3_TabPin2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: C_Small
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: C4
+    value: CP_Small
+    footprint: Capacitor_THT:CP_Radial_D10.0mm_P2.50mm_P5.00mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C7
+    value: C_Small
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  status: ready
+  width: 31.0
+  height: 13.0
+  thickness: 1.6
+  origin:
+  - 132.0
+  - 95.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 13.0
+  - - - 0.0
+      - 13.0
+    - - 31.0
+      - 13.0
+  - - - 31.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 31.0
+      - 13.0
+    - - 31.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: CON1
+    pin: '1'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 16.4
+    y: 5.0
+  - reference: CON1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.4
+    y: 2.46
+  - reference: CON1
+    pin: '3'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 18.94
+    y: 5.0
+  - reference: CON1
+    pin: '4'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 18.94
+    y: 2.46
+  - reference: CON1
+    pin: '5'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 21.48
+    y: 5.0
+  - reference: CON1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.48
+    y: 2.46
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.6
+    y: 3.8
+  - reference: J1
+    pin: '2'
+    name: Net-(C1-Pad1)
+    net: Net-(C1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 29.14
+    y: 3.8
+  - reference: J1
+    pin: '3'
+    name: CE
+    net: CE
+    description: PCB net, function unverified
+    side: front
+    x: 26.6
+    y: 6.34
+  - reference: J1
+    pin: '4'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 29.14
+    y: 6.34
+  - reference: J1
+    pin: '5'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 26.6
+    y: 8.88
+  - reference: J1
+    pin: '6'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 29.14
+    y: 8.88
+  - reference: J1
+    pin: '7'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 26.6
+    y: 11.42
+  - reference: J1
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 29.14
+    y: 11.42
+# END generated CAD

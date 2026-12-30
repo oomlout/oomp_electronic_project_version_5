@@ -1,0 +1,52 @@
+format: kicad
+upstream_repository: https://github.com/computergeek1507/PB_16.git
+upstream_commit: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_ref: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_design: Pi_Zero_24_Diff_SMD/Pi_Zero_24_Diff
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_24_Diff_SMD/Pi_Zero_24_Diff.kicad_pcb
+  sha256: 43920f2414b3284ea674f285b8ffd26bd9b10cf9526daee9debc751c621656a5
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_24_Diff_SMD/Pi_Zero_24_Diff.kicad_sch
+  sha256: 3888d7da4fd40efccec1a1d51d3e1d09abe246d489edabf814cd83e69fed6d00
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_24_Diff_SMD/Pi_Zero_24_Diff.kicad_pro
+  sha256: 56daf30d6fbf87e45aaef7d0c9f62db03e10b2f5dcef7760acb6dfb5b8f32c7b
+- path: Pi_Zero.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_24_Diff_SMD/Pi_Zero.kicad_sch
+  sha256: 657dc80661acbd47f51417c6b8b7c8016c08c30d3a3071ac40b821022a80d42b
+- path: Diff1.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_24_Diff_SMD/Diff1.kicad_sch
+  sha256: 626422457e7127b1525426cf3e15cc88a73830998a0117175b92db6f1749be0a
+- path: Diff2.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_24_Diff_SMD/Diff2.kicad_sch
+  sha256: 52ab0e79c4819db2d67d712cfaeac275998b4cbb43fbb422056c386a1343d3cd
+- path: Diff3.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_24_Diff_SMD/Diff3.kicad_sch
+  sha256: 0c2f24e2c0edca443336568f044c91fe8eca747b9ceb604cce2102e0036266db
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_24_Diff_SMD/fp-lib-table
+  sha256: 4cbb3faae6d4e01298dd535f6aa013baf60f6b59f16f9c1b7cd9b6ee4a70d6da
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_24_Diff_SMD/sym-lib-table
+  sha256: a1c480620b3d0ac731d7453f4d6bd99b9e273736f8688f227245c8c94b3fed3d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Pi_Zero_24_Diff_SMD/README.md
+  sha256: 17f9b5bd29ecc4232979a177a3b90170d4b22523fb2573256f4b2156b0d9be7e
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/README.md
+  sha256: 880ad14401f1151bfe9037cd34cc5063bfa005185bbdd6e89fd7b1a94944f925
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - Pi_Zero_24_Diff_SMD/fp-lib-table
+  - Pi_Zero_24_Diff_SMD/sym-lib-table
+  footprints: 62
+  symbols: 109
+  sheets: 5
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

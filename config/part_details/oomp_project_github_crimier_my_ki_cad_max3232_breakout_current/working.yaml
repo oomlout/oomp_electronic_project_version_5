@@ -62,3 +62,223 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6daf224799201f526301d9e6468b9fd79a8d52acd5f87d61a03da5e235aca2f6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ee5843d02be751027e86702b9db9658f0a7eda43a9d155f04b267ed1d26d8617
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: MAX3232
+    footprint: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: RS232
+    footprint: max3232_breakout:Side_2x4_Connector_SMD
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: LOGIC
+    footprint: max3232_breakout:Side_2x4_Connector_SMD
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 8.6
+  height: 17.5
+  thickness: 1.6
+  origin:
+  - 146.0
+  - 149.8
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 8.6
+      - 0.0
+  - - - 0.0
+      - 17.5
+    - - 0.0
+      - 0.0
+  - - - 8.6
+      - 0.0
+    - - 8.6
+      - 17.5
+  - - - 8.6
+      - 17.5
+    - - 0.0
+      - 17.5
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 0.5
+    y: 1.2
+  - reference: J1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 0.5
+    y: 1.2
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.05
+    y: 1.2
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.05
+    y: 1.2
+  - reference: J1
+    pin: '5'
+    name: T1O
+    net: T1O
+    description: PCB net, function unverified
+    side: back
+    x: 5.55
+    y: 1.2
+  - reference: J1
+    pin: '6'
+    name: T2O
+    net: T2O
+    description: PCB net, function unverified
+    side: front
+    x: 5.55
+    y: 1.2
+  - reference: J1
+    pin: '7'
+    name: R1I
+    net: R1I
+    description: PCB net, function unverified
+    side: back
+    x: 8.1
+    y: 1.2
+  - reference: J1
+    pin: '8'
+    name: R2I
+    net: R2I
+    description: PCB net, function unverified
+    side: front
+    x: 8.1
+    y: 1.2
+  - reference: J2
+    pin: '1'
+    name: R1O
+    net: R1O
+    description: PCB net, function unverified
+    side: back
+    x: 8.1
+    y: 16.4
+  - reference: J2
+    pin: '2'
+    name: R2O
+    net: R2O
+    description: PCB net, function unverified
+    side: front
+    x: 8.1
+    y: 16.4
+  - reference: J2
+    pin: '3'
+    name: T1I
+    net: T1I
+    description: PCB net, function unverified
+    side: back
+    x: 5.55
+    y: 16.4
+  - reference: J2
+    pin: '4'
+    name: T2I
+    net: T2I
+    description: PCB net, function unverified
+    side: front
+    x: 5.55
+    y: 16.4
+  - reference: J2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.05
+    y: 16.4
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.05
+    y: 16.4
+  - reference: J2
+    pin: '7'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 0.5
+    y: 16.4
+  - reference: J2
+    pin: '8'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 0.5
+    y: 16.4
+# END generated CAD

@@ -61,3 +61,201 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 631fe81bdb18d78383ec14f624760f1fa3869d1bcc312f19d40b8ef1a925fb00
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: fb0e6ced056a06d71bbc54895bdb68ce13ae14756b719bc8f3dc81d60611884a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: '0'
+    footprint: LEDs:LED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D2
+    value: '1'
+    footprint: LEDs:LED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D3
+    value: '2'
+    footprint: LEDs:LED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D4
+    value: '3'
+    footprint: LEDs:LED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D5
+    value: '4'
+    footprint: LEDs:LED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: RN1
+    value: 1K
+    footprint: Resistors_SMD:R_Array_Convex_4x0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_array_4_x_0402_convex_1000_ohm_8_pin
+  - reference: RN2
+    value: 10K
+    footprint: Resistors_SMD:R_Array_Convex_4x0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0402_convex_10000_ohm_8_pin
+    candidate: null
+  - reference: RN3
+    value: 10K
+    footprint: Resistors_SMD:R_Array_Convex_4x0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0402_convex_10000_ohm_8_pin
+    candidate: null
+  - reference: RN4
+    value: 1K
+    footprint: Resistors_SMD:R_Array_Convex_4x0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_array_4_x_0402_convex_1000_ohm_8_pin
+  - reference: U1
+    value: LM339
+    footprint: Housings_SOIC:SOIC-14_3.9x8.7mm_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x04
+    footprint: lm339_battery_monitor:Pin_Header_Straight_NoSilk_1x04_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x04
+    footprint: lm339_battery_monitor:Pin_Header_Straight_NoSilk_1x04_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: Capacitors_SMD:C_0805
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: RN5
+    value: 10K
+    footprint: Resistors_SMD:R_Array_Convex_4x0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_array_4_x_0402_convex_10000_ohm_8_pin
+    candidate: null
+  status: ready
+  width: 10.0
+  height: 25.0
+  thickness: 1.6
+  origin:
+  - 121.746
+  - 77.456
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 10.0
+      - 0.0
+  - - - 0.0
+      - 25.0
+    - - 0.0
+      - 0.0
+  - - - 10.0
+      - 0.0
+    - - 10.0
+      - 25.0
+  - - - 10.0
+      - 25.0
+    - - 0.0
+      - 25.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: OUT1
+    net: OUT1
+    description: PCB net, function unverified
+    side: front
+    x: 1.19
+    y: 1.665
+  - reference: J2
+    pin: '2'
+    name: OUT2
+    net: OUT2
+    description: PCB net, function unverified
+    side: front
+    x: 3.73
+    y: 1.665
+  - reference: J2
+    pin: '3'
+    name: OUT3
+    net: OUT3
+    description: PCB net, function unverified
+    side: front
+    x: 6.27
+    y: 1.665
+  - reference: J2
+    pin: '4'
+    name: OUT4
+    net: OUT4
+    description: PCB net, function unverified
+    side: front
+    x: 8.81
+    y: 1.665
+  - reference: J1
+    pin: '1'
+    name: +BATT
+    net: +BATT
+    description: PCB net, function unverified
+    side: front
+    x: 1.19
+    y: 23.89
+  - reference: J1
+    pin: '2'
+    name: +BATT
+    net: +BATT
+    description: PCB net, function unverified
+    side: front
+    x: 3.73
+    y: 23.89
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.27
+    y: 23.89
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.81
+    y: 23.89
+# END generated CAD

@@ -1,0 +1,49 @@
+format: kicad
+upstream_repository: https://github.com/computergeek1507/PB_16.git
+upstream_commit: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_ref: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_design: WingsStation/WingsStation
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/WingsStation/WingsStation.kicad_pcb
+  sha256: b972ceecf97048747408d25b21c1eed732391a5ecb0b36e6bc2f70a13b65a215
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/WingsStation/WingsStation.kicad_sch
+  sha256: 909a2ea37cd049de58293117eafa032b098ddd5826277438df41c53115c1f82e
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/WingsStation/WingsStation.kicad_pro
+  sha256: f1f0ca38f0f27094253922ebb9d808ef4127cbcb52827e2319419ca383fc11ff
+- path: Outputs.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/WingsStation/Outputs.kicad_sch
+  sha256: 553427d4ad91fbc5e5e7fa38d05ca0ee7675c4a8279e457dabe9ee4b2f2bcf75
+- path: Diff_In.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/WingsStation/Diff_In.kicad_sch
+  sha256: 2aa9321e3b0cf4258346a85802b4f700e8e9c64b7f59219a34acfb498cf699f9
+- path: Micro.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/WingsStation/Micro.kicad_sch
+  sha256: 2728ed5d9636d4fcb2a21175b7f6505b44adb2bb8d75e8e11e26e0edd28fdda4
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/WingsStation/fp-lib-table
+  sha256: 2a2a49c86bbbdc1452e0bbce10bb6775233dea701607e7cb40222a0f2d0ae456
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/WingsStation/sym-lib-table
+  sha256: fdc75130e0ec18c12c5c7da53c2878350913805573b41943fd387e1fce4e4eb1
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/README.md
+  sha256: 880ad14401f1151bfe9037cd34cc5063bfa005185bbdd6e89fd7b1a94944f925
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/WingsStation/README.md
+  sha256: 7049842aa9bb8d2d0d595ce66146cc447c98ebd3cbff0808f413f99d444b3867
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - WingsStation/fp-lib-table
+  - WingsStation/sym-lib-table
+  footprints: 57
+  symbols: 100
+  sheets: 4
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

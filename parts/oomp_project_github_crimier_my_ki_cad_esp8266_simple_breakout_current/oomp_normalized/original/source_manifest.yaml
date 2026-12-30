@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: ESP8266/esp8266_simple_breakout/esp8266_simple_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/ESP8266/esp8266_simple_breakout/esp8266_simple_breakout.kicad_pcb
+  sha256: 87f407ab384a9236f07c8a62fd3beb097f68a8844367f5232f987ddaabcffd55
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/ESP8266/esp8266_simple_breakout/esp8266_simple_breakout.sch
+  sha256: e7c57c0b52767e1adfc4c501725a6a4c6dcc42286ab202c03fdecdaa5f94a5e2
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/ESP8266/esp8266_simple_breakout/esp8266_simple_breakout.pro
+  sha256: c6a0c175ccd49294a80e30a6d1666a3a970c0b4c60519cd5ded63ea8689c40d3
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/ESP8266/esp8266_simple_breakout/esp8266_simple_breakout-cache.lib
+  sha256: 9f728340e00cfe13f8ec77e93c0404d175cc3ee0fca01c56e41a82d9262849ff
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

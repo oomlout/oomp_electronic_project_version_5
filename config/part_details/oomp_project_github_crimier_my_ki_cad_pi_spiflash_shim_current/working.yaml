@@ -59,3 +59,140 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4acd8d3f278d5ba90e76c1638ad05053353141e11f7fc7335e3c0668c2524580
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1e529928f27a09d651c1f5fe6bd2303183f9b1fea91236fe83a9170a54127dbd
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: W25Q32JVSS
+    footprint: Package_SO:SOIC-8_5.23x5.23mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: Conn_02x05_Odd_Even
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_10_pin
+  status: ready
+  width: 19.05
+  height: 12.7
+  thickness: 1.6
+  origin:
+  - 152.4
+  - 74.93
+  outline:
+  - - - 19.05
+      - 12.7
+    - - 0.0
+      - 12.7
+  - - - 19.05
+      - 0.0
+    - - 19.05
+      - 12.7
+  - - - 0.0
+      - 0.0
+    - - 19.05
+      - 0.0
+  - - - 0.0
+      - 12.7
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 1.42
+    y: 1.27
+  - reference: J1
+    pin: '2'
+    name: unconnected-(J1-Pad2)
+    net: unconnected-(J1-Pad2)
+    description: No named connection in PCB
+    side: front
+    x: 3.92
+    y: 1.27
+  - reference: J1
+    pin: '3'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 1.12
+    y: 3.81
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.62
+    y: 3.81
+  - reference: J1
+    pin: '5'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 1.42
+    y: 6.35
+  - reference: J1
+    pin: '6'
+    name: unconnected-(J1-Pad6)
+    net: unconnected-(J1-Pad6)
+    description: No named connection in PCB
+    side: front
+    x: 3.92
+    y: 6.35
+  - reference: J1
+    pin: '7'
+    name: SCLK
+    net: SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 1.12
+    y: 8.89
+  - reference: J1
+    pin: '8'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 3.62
+    y: 8.89
+  - reference: J1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.42
+    y: 11.42
+  - reference: J1
+    pin: '10'
+    name: unconnected-(J1-Pad10)
+    net: unconnected-(J1-Pad10)
+    description: No named connection in PCB
+    side: front
+    x: 3.92
+    y: 11.42
+# END generated CAD

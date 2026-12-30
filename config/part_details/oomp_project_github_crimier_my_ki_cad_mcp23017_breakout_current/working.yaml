@@ -61,3 +61,411 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0240a692a43459b2d1d6ecc9bbe37b732ce0dc54f2a063e4bdac8fa77dd8a72c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: bb0067dc6620fdb325b48876f86c7d6b49717f7bd002a07d75e6a172341028c9
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: Conn_01x10
+    footprint: Pin_Headers:Pin_Header_Straight_1x10_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x10
+    footprint: Pin_Headers:Pin_Header_Straight_1x10_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: Conn_01x05
+    footprint: Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: MCP23017
+    footprint: Housings_SSOP:SSOP-28_5.3x10.2mm_Pitch0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: A0
+    footprint: Connect:GS3
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: A1
+    footprint: Connect:GS3
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: A2
+    footprint: Connect:GS3
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: JMP
+    footprint: Connect:GS2
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 137.16
+  - 95.25
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 25.4
+  - - - 0.0
+      - 25.4
+    - - 20.32
+      - 25.4
+  - - - 20.32
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 20.32
+      - 25.4
+    - - 20.32
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 24.13
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 21.59
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pad3)
+    net: Net-(J1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 19.05
+  - reference: J1
+    pin: '4'
+    name: Net-(J1-Pad4)
+    net: Net-(J1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 16.51
+  - reference: J1
+    pin: '5'
+    name: Net-(J1-Pad5)
+    net: Net-(J1-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 13.97
+  - reference: J1
+    pin: '6'
+    name: Net-(J1-Pad6)
+    net: Net-(J1-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 11.43
+  - reference: J1
+    pin: '7'
+    name: Net-(J1-Pad7)
+    net: Net-(J1-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 8.89
+  - reference: J1
+    pin: '8'
+    name: Net-(J1-Pad8)
+    net: Net-(J1-Pad8)
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 6.35
+  - reference: J1
+    pin: '9'
+    name: Net-(J1-Pad9)
+    net: Net-(J1-Pad9)
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 3.81
+  - reference: J1
+    pin: '10'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 1.27
+  - reference: J2
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.05
+    y: 1.27
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pad2)
+    net: Net-(J2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 3.81
+  - reference: J2
+    pin: '3'
+    name: Net-(J2-Pad3)
+    net: Net-(J2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 6.35
+  - reference: J2
+    pin: '4'
+    name: Net-(J2-Pad4)
+    net: Net-(J2-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 8.89
+  - reference: J2
+    pin: '5'
+    name: Net-(J2-Pad5)
+    net: Net-(J2-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 11.43
+  - reference: J2
+    pin: '6'
+    name: Net-(J2-Pad6)
+    net: Net-(J2-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 13.97
+  - reference: J2
+    pin: '7'
+    name: Net-(J2-Pad7)
+    net: Net-(J2-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 16.51
+  - reference: J2
+    pin: '8'
+    name: Net-(J2-Pad8)
+    net: Net-(J2-Pad8)
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 19.05
+  - reference: J2
+    pin: '9'
+    name: Net-(J2-Pad9)
+    net: Net-(J2-Pad9)
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 21.59
+  - reference: J2
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 24.13
+  - reference: J6
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.24
+    y: 1.27
+  - reference: J6
+    pin: '2'
+    name: Net-(J6-Pad2)
+    net: Net-(J6-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 1.27
+  - reference: J6
+    pin: '3'
+    name: Net-(J6-Pad3)
+    net: Net-(J6-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 1.27
+  - reference: J6
+    pin: '4'
+    name: Net-(J6-Pad4)
+    net: Net-(J6-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 1.27
+  - reference: J6
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 1.27
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.62
+    y: 22.225
+  - reference: J3
+    pin: '2'
+    name: Net-(J3-Pad2)
+    net: Net-(J3-Pad2)
+    description: PCB net, function unverified
+    side: back
+    x: 7.62
+    y: 20.955
+  - reference: J3
+    pin: '3'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 7.62
+    y: 19.685
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 10.16
+    y: 22.225
+  - reference: J4
+    pin: '2'
+    name: Net-(J4-Pad2)
+    net: Net-(J4-Pad2)
+    description: PCB net, function unverified
+    side: back
+    x: 10.16
+    y: 20.955
+  - reference: J4
+    pin: '3'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 10.16
+    y: 19.685
+  - reference: J5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 12.7
+    y: 22.225
+  - reference: J5
+    pin: '2'
+    name: Net-(J5-Pad2)
+    net: Net-(J5-Pad2)
+    description: PCB net, function unverified
+    side: back
+    x: 12.7
+    y: 20.955
+  - reference: J5
+    pin: '3'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 12.7
+    y: 19.685
+  - reference: JP1
+    pin: '1'
+    name: Net-(J6-Pad4)
+    net: Net-(J6-Pad4)
+    description: PCB net, function unverified
+    side: back
+    x: 12.2936
+    y: 14.4576
+  - reference: JP1
+    pin: '2'
+    name: Net-(J6-Pad4)
+    net: Net-(J6-Pad4)
+    description: PCB net, function unverified
+    side: back
+    x: 12.2936
+    y: 13.1776
+# END generated CAD

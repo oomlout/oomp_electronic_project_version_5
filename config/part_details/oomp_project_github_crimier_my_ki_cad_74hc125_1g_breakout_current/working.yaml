@@ -61,3 +61,122 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 07c663a66104fa682d13533da6831655e187f61f68c55448bd63b2c195f8c9cd
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ef5f8913ab5f85c0bc7dfc5f2cd210f1e40997ad26d9e761e00a4c7400642b19
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: Conn_01x03
+    footprint: 74hc125_1g_breakout:PinHeader_1x03_P2.54mm_Vertical_NoSilk
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: J2
+    value: Conn_01x03
+    footprint: 74hc125_1g_breakout:PinHeader_1x03_P2.54mm_Vertical_NoSilk
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: R1
+    value: PU
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: 74AHC1G125
+    footprint: Package_TO_SOT_SMD:SOT-353_SC-70-5_Handsoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 10.16
+  height: 7.62
+  thickness: 1.6
+  origin:
+  - 151.13
+  - 100.33
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 10.16
+      - 0.0
+  - - - 0.0
+      - 7.62
+    - - 0.0
+      - 0.0
+  - - - 10.16
+      - 0.0
+    - - 10.16
+      - 7.62
+  - - - 10.16
+      - 7.62
+    - - 0.0
+      - 7.62
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 1.27
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 3.81
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pad3)
+    net: Net-(J1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 6.35
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 1.27
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.89
+    y: 3.81
+  - reference: J2
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.89
+    y: 6.35
+# END generated CAD

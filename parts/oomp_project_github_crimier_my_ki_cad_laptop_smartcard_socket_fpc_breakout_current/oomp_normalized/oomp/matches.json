@@ -1,0 +1,77 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "0baaadd905a0569989cb81caaeeb9d00782b54102f6834e32a8b8a30bac3cd4a",
+  "pcb_sha256": "10eab30f3abe6e36904b877c8fceb7eb242fe0a8824570ac83eceee178c7ae76",
+  "references": {
+    "J1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_10_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_10_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "BRKT",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "J2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "connector",
+        "package_size": null,
+        "value": "FPC_CONN",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_right_angle_10_pin_jst_sm10b_srss_tb",
+          "score": 0.1877,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_2_pin_jst_bm02b_srss_tb",
+          "score": 0.1655,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_3_pin_jst_bm03b_srss_tb",
+          "score": 0.1655,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_4_pin_jst_bm04b_srss_tb",
+          "score": 0.1655,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_5_pin_jst_bm05b_srss_tb",
+          "score": 0.1655,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    }
+  }
+}

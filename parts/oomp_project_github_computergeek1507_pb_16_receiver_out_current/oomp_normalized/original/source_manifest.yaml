@@ -1,0 +1,46 @@
+format: kicad
+upstream_repository: https://github.com/computergeek1507/PB_16.git
+upstream_commit: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_ref: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_design: Receiver_Out/Receiver_Out
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Receiver_Out/Receiver_Out.kicad_pcb
+  sha256: eb8742c1cee832e8baae7388b47fb1f2ef1fedbe10280cf95ed026868e4a5249
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Receiver_Out/Receiver_Out.kicad_sch
+  sha256: 3b964ff954f9955895d5b5c7209afc3b61c5ea60d77697738e18edd3211446c7
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Receiver_Out/Receiver_Out.kicad_pro
+  sha256: e87e77fdbddc841bf9ad9926aa25bb18ceec322c64aca94e6f34a862c32b8279
+- path: Outputs.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Receiver_Out/Outputs.kicad_sch
+  sha256: d796f9a023fb433546e2580431eaaa33d0d5e068d3769f6436ab3e72155d81d0
+- path: Diff_In.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Receiver_Out/Diff_In.kicad_sch
+  sha256: 6854e4a35e95b26d3440297f2278b7943ceb699b89fbce371e493009c9c75a3b
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Receiver_Out/fp-lib-table
+  sha256: 44bbaa37bf6479158547858d95eab2059b153567911a89ecbbdad7e8f219f22c
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Receiver_Out/sym-lib-table
+  sha256: 8ed69e1b9043e1d4a5998bb460ab05d2c7f8a5227de1a23c6405f3ecf52c78b7
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/README.md
+  sha256: 880ad14401f1151bfe9037cd34cc5063bfa005185bbdd6e89fd7b1a94944f925
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Receiver_Out/README.md
+  sha256: fbbb7c72154241a7ee1f5851bfd7f92c13f5b6d4ed680bb5cda688f7b585d1d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - Receiver_Out/fp-lib-table
+  - Receiver_Out/sym-lib-table
+  footprints: 33
+  symbols: 57
+  sheets: 3
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

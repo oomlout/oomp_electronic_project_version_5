@@ -61,3 +61,180 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d7ea0bcc1765095ff7803a40d8de591d0ab224f4eac4051826110d2205cb0a3b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b306e1174c86d55503ca06ac40b24a5f22c7dd986dc25c391a44e27a79ef055c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: G990
+    footprint: Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 100p
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_pico_farad
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R5
+    value: 10K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R3
+    value: Rt1
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: Rt1
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 0R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R1
+    value: Rt1
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: FAN
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: J2
+    value: IN
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  status: ready
+  width: 16.0
+  height: 14.0
+  thickness: 1.6
+  origin:
+  - 166.0
+  - 59.0
+  outline:
+  - - - 16.0
+      - 14.0
+    - - 16.0
+      - 0.0
+  - - - 0.0
+      - 14.0
+    - - 16.0
+      - 14.0
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 14.0
+  - - - 0.0
+      - 0.0
+    - - 16.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 14.34
+    y: 1.96
+  - reference: J1
+    pin: '2'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 14.34
+    y: 4.5
+  - reference: J1
+    pin: '3'
+    name: TACH_F
+    net: TACH_F
+    description: PCB net, function unverified
+    side: back
+    x: 14.34
+    y: 7.04
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.64
+    y: 1.96
+  - reference: J2
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 1.64
+    y: 4.5
+  - reference: J2
+    pin: '3'
+    name: VSET_H
+    net: VSET_H
+    description: PCB net, function unverified
+    side: back
+    x: 1.64
+    y: 7.04
+  - reference: J2
+    pin: '4'
+    name: TACH_H
+    net: TACH_H
+    description: PCB net, function unverified
+    side: back
+    x: 1.64
+    y: 9.58
+  - reference: J2
+    pin: '5'
+    name: VEN
+    net: VEN
+    description: PCB net, function unverified
+    side: back
+    x: 1.64
+    y: 12.12
+# END generated CAD

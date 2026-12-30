@@ -61,3 +61,499 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: dbdbd8bb447b860b11a6b23d3ae4c0cc0cc2c181d42d6be9364e701f98b87f3c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b309a1ef0cfbdb09faed04af3890c49c862733051db1e5398d2225fde4455906
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x12
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x12_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: USB
+    footprint: Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: UART0
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: J6
+    value: UART1
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: J8
+    value: Conn_01x08
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: SW1
+    value: RST
+    footprint: omega_2_breakout:SW_SPST_EVQPE1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: FW_RST
+    footprint: omega_2_breakout:SW_SPST_EVQPE1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: Omega2+
+    footprint: Module:Onion_Omega2+
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J7
+    value: ETH
+    footprint: Connector_JST:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: I2C
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x02
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  status: ready
+  width: 51.0
+  height: 51.0
+  thickness: 1.6
+  origin:
+  - 55.0
+  - 45.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 51.0
+      - 0.0
+  - - - 0.0
+      - 51.0
+    - - 0.0
+      - 0.0
+  - - - 51.0
+      - 0.0
+    - - 51.0
+      - 51.0
+  - - - 51.0
+      - 51.0
+    - - 0.0
+      - 51.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 11.0
+    y: 8.0
+  - reference: J1
+    pin: '2'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 11.0
+    y: 10.54
+  - reference: J1
+    pin: '3'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 11.0
+    y: 13.08
+  - reference: J1
+    pin: '4'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 11.0
+    y: 15.62
+  - reference: J1
+    pin: '5'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 11.0
+    y: 18.16
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.0
+    y: 20.7
+  - reference: J1
+    pin: '7'
+    name: PCM_CLK
+    net: PCM_CLK
+    description: PCB net, function unverified
+    side: front
+    x: 11.0
+    y: 23.24
+  - reference: J1
+    pin: '8'
+    name: PCM_DIN
+    net: PCM_DIN
+    description: PCB net, function unverified
+    side: front
+    x: 11.0
+    y: 25.78
+  - reference: J1
+    pin: '9'
+    name: PCM_DOUT
+    net: PCM_DOUT
+    description: PCB net, function unverified
+    side: front
+    x: 11.0
+    y: 28.32
+  - reference: J1
+    pin: '10'
+    name: PCM_FS
+    net: PCM_FS
+    description: PCB net, function unverified
+    side: front
+    x: 11.0
+    y: 30.86
+  - reference: J1
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.0
+    y: 33.4
+  - reference: J1
+    pin: '12'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.0
+    y: 35.94
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 45.25
+    y: 14.25
+  - reference: J2
+    pin: '2'
+    name: /U_D-
+    net: /U_D-
+    description: PCB net, function unverified
+    side: front
+    x: 45.25
+    y: 13.25
+  - reference: J2
+    pin: '3'
+    name: /U_D+
+    net: /U_D+
+    description: PCB net, function unverified
+    side: front
+    x: 45.25
+    y: 12.25
+  - reference: J2
+    pin: '4'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 45.25
+    y: 11.25
+  - reference: J2
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 49.125
+    y: 15.55
+  - reference: J2
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 49.125
+    y: 9.95
+  - reference: J5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 48.54
+    y: 40.0
+  - reference: J5
+    pin: '2'
+    name: Net-(J5-Pad2)
+    net: Net-(J5-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 46.0
+    y: 40.0
+  - reference: J5
+    pin: '3'
+    name: Net-(J5-Pad3)
+    net: Net-(J5-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 43.46
+    y: 40.0
+  - reference: J6
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.0
+    y: 1.35
+  - reference: J6
+    pin: '2'
+    name: Net-(J6-Pad2)
+    net: Net-(J6-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 5.54
+    y: 1.35
+  - reference: J6
+    pin: '3'
+    name: Net-(J6-Pad3)
+    net: Net-(J6-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 8.08
+    y: 1.35
+  - reference: J8
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 40.5
+    y: 19.0
+  - reference: J8
+    pin: '2'
+    name: G15
+    net: G15
+    description: PCB net, function unverified
+    side: front
+    x: 40.5
+    y: 21.54
+  - reference: J8
+    pin: '3'
+    name: G16
+    net: G16
+    description: PCB net, function unverified
+    side: front
+    x: 40.5
+    y: 24.08
+  - reference: J8
+    pin: '4'
+    name: G17
+    net: G17
+    description: PCB net, function unverified
+    side: front
+    x: 40.5
+    y: 26.62
+  - reference: J8
+    pin: '5'
+    name: G11
+    net: G11
+    description: PCB net, function unverified
+    side: front
+    x: 40.5
+    y: 29.16
+  - reference: J8
+    pin: '6'
+    name: G18
+    net: G18
+    description: PCB net, function unverified
+    side: front
+    x: 40.5
+    y: 31.7
+  - reference: J8
+    pin: '7'
+    name: G19
+    net: G19
+    description: PCB net, function unverified
+    side: front
+    x: 40.5
+    y: 34.24
+  - reference: J8
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 40.5
+    y: 36.78
+  - reference: J7
+    pin: '1'
+    name: VCCQ
+    net: VCCQ
+    description: PCB net, function unverified
+    side: front
+    x: 27.5
+    y: 38.0
+  - reference: J7
+    pin: '2'
+    name: /E_TX-
+    net: /E_TX-
+    description: Serial transmit (inferred)
+    side: front
+    x: 28.5
+    y: 38.0
+  - reference: J7
+    pin: '3'
+    name: /E_TX+
+    net: /E_TX+
+    description: Serial transmit (inferred)
+    side: front
+    x: 29.5
+    y: 38.0
+  - reference: J7
+    pin: '4'
+    name: /E_RX-
+    net: /E_RX-
+    description: Serial receive (inferred)
+    side: front
+    x: 30.5
+    y: 38.0
+  - reference: J7
+    pin: '5'
+    name: /E_RX+
+    net: /E_RX+
+    description: Serial receive (inferred)
+    side: front
+    x: 31.5
+    y: 38.0
+  - reference: J7
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.5
+    y: 38.0
+  - reference: J7
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.2
+    y: 41.875
+  - reference: J7
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.8
+    y: 41.875
+  - reference: J4
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 11.0
+    y: 38.75
+  - reference: J4
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 11.0
+    y: 41.29
+  - reference: J4
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 11.0
+    y: 43.83
+  - reference: J4
+    pin: '4'
+    name: G17
+    net: G17
+    description: PCB net, function unverified
+    side: front
+    x: 11.0
+    y: 46.37
+  - reference: J4
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.0
+    y: 48.91
+  - reference: J3
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 33.75
+    y: 49.25
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.29
+    y: 49.25
+# END generated CAD

@@ -62,3 +62,311 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 043f1e96fd05f56be42bd5778c7dba39d7a9d3b2ab7988094258c1132059d555
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a2a55762785c741e75d53b2f8c00e4fb275b13ea5e406e0cc50dc1125c5023fd
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 2200pF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_nano_farad
+    candidate: null
+  - reference: C2
+    value: 2200pF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_nano_farad
+    candidate: null
+  - reference: C3
+    value: 2200pF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_nano_farad
+    candidate: null
+  - reference: C4
+    value: 2200pF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_nano_farad
+    candidate: null
+  - reference: C5
+    value: 2200pF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_nano_farad
+    candidate: null
+  - reference: C6
+    value: 2200pF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_nano_farad
+    candidate: null
+  - reference: C7
+    value: 100nF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J2
+    value: Conn_01x03
+    footprint: Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: I2C
+    footprint: Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: MAX6636
+    footprint: Housings_SSOP:TSSOP-20_4.4x6.5mm_Pitch0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x12
+    footprint: Pin_Headers:Pin_Header_Straight_2x06_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: SD
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: SC
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: AL
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: OV
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: ST
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 21.0
+  height: 17.0
+  thickness: 1.6
+  origin:
+  - 136.0
+  - 97.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 21.0
+      - 0.0
+  - - - 0.0
+      - 17.0
+    - - 0.0
+      - 0.0
+  - - - 21.0
+      - 0.0
+    - - 21.0
+      - 17.0
+  - - - 21.0
+      - 17.0
+    - - 0.0
+      - 17.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: ~{OVERT}
+    net: ~{OVERT}
+    description: PCB net, function unverified
+    side: front
+    x: 13.86
+    y: 2.06
+  - reference: J2
+    pin: '2'
+    name: ~{STBY}
+    net: ~{STBY}
+    description: PCB net, function unverified
+    side: front
+    x: 16.4
+    y: 2.06
+  - reference: J2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.94
+    y: 2.06
+  - reference: J3
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 18.94
+    y: 4.6
+  - reference: J3
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 18.94
+    y: 7.14
+  - reference: J3
+    pin: '3'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 18.94
+    y: 9.68
+  - reference: J3
+    pin: '4'
+    name: ~{ALRT}
+    net: ~{ALRT}
+    description: PCB net, function unverified
+    side: front
+    x: 18.94
+    y: 12.22
+  - reference: J3
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.94
+    y: 14.76
+  - reference: J1
+    pin: '1'
+    name: /1-
+    net: /1-
+    description: PCB net, function unverified
+    side: front
+    x: 1.16
+    y: 2.06
+  - reference: J1
+    pin: '2'
+    name: /1+
+    net: /1+
+    description: PCB net, function unverified
+    side: front
+    x: 3.7
+    y: 2.06
+  - reference: J1
+    pin: '3'
+    name: /2-
+    net: /2-
+    description: PCB net, function unverified
+    side: front
+    x: 1.16
+    y: 4.6
+  - reference: J1
+    pin: '4'
+    name: /2+
+    net: /2+
+    description: PCB net, function unverified
+    side: front
+    x: 3.7
+    y: 4.6
+  - reference: J1
+    pin: '5'
+    name: /3-
+    net: /3-
+    description: PCB net, function unverified
+    side: front
+    x: 1.16
+    y: 7.14
+  - reference: J1
+    pin: '6'
+    name: /3+
+    net: /3+
+    description: PCB net, function unverified
+    side: front
+    x: 3.7
+    y: 7.14
+  - reference: J1
+    pin: '7'
+    name: /4-
+    net: /4-
+    description: PCB net, function unverified
+    side: front
+    x: 1.16
+    y: 9.68
+  - reference: J1
+    pin: '8'
+    name: /4+
+    net: /4+
+    description: PCB net, function unverified
+    side: front
+    x: 3.7
+    y: 9.68
+  - reference: J1
+    pin: '9'
+    name: /5-
+    net: /5-
+    description: PCB net, function unverified
+    side: front
+    x: 1.16
+    y: 12.22
+  - reference: J1
+    pin: '10'
+    name: /5+
+    net: /5+
+    description: PCB net, function unverified
+    side: front
+    x: 3.7
+    y: 12.22
+  - reference: J1
+    pin: '11'
+    name: /6-
+    net: /6-
+    description: PCB net, function unverified
+    side: front
+    x: 1.16
+    y: 14.76
+  - reference: J1
+    pin: '12'
+    name: /6+
+    net: /6+
+    description: PCB net, function unverified
+    side: front
+    x: 3.7
+    y: 14.76
+# END generated CAD

@@ -62,3 +62,177 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6c5dbc21a6fbff958aa94b64e6c57a5174f844389abf29535508a2a8879d1311
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 3afa101c95122e9d7a3f36df0946af536afe5c5e4320fc11def8c2fefb436580
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 470nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_470_nano_farad
+    candidate: null
+  - reference: C3
+    value: 1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: C4
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C6
+    value: 470nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_470_nano_farad
+    candidate: null
+  - reference: C7
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: I2C
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: R1
+    value: 4.7K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_4700_ohm
+    candidate: null
+  - reference: R2
+    value: RA
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: RB
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 4.7K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_4700_ohm
+    candidate: null
+  - reference: R5
+    value: 820K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_820000_ohm
+    candidate: null
+  - reference: U1
+    value: 069_display
+    footprint: 0:069_display
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 470nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_470_nano_farad
+    candidate: null
+  status: ready
+  width: 16.0
+  height: 15.0
+  thickness: 1.6
+  origin:
+  - 130.5
+  - 81.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 16.0
+      - 0.0
+  - - - 0.0
+      - 15.0
+    - - 0.0
+      - 0.0
+  - - - 16.0
+      - 0.0
+    - - 16.0
+      - 15.0
+  - - - 16.0
+      - 15.0
+    - - 0.0
+      - 15.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.57
+    y: 2.32
+  - reference: J1
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 1.57
+    y: 4.86
+  - reference: J1
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 1.57
+    y: 7.4
+  - reference: J1
+    pin: '4'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 1.57
+    y: 9.94
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.57
+    y: 12.48
+# END generated CAD

@@ -62,3 +62,298 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4b54d9608d23a0aabbd3c4a87179487be7fb6108b5e6f9a21ec7b6e5de811c3c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 373ab80d5b3efe86865933d004b98decef5ae7a5945b71b90c0659bc045e2ad8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: IN
+    footprint: Connector_PinHeader_2.00mm:PinHeader_1x04_P2.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: OUT
+    footprint: Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: EN
+    footprint: Connector_PinHeader_2.00mm:PinHeader_1x02_P2.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: 74AHC1G125
+    footprint: Package_TO_SOT_SMD:SOT-353_SC-70-5_Handsoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: J4
+    value: SW
+    footprint: Connector_PinHeader_2.00mm:PinHeader_1x04_P2.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: SW1
+    value: SW_SPST
+    footprint: Button_Switch_SMD:SW_SPDT_PCM12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 36.25
+  height: 8.25
+  thickness: 1.6
+  origin:
+  - 130.5
+  - 83.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 8.25
+  - - - 0.0
+      - 0.0
+    - - 36.25
+      - 0.0
+  - - - 0.0
+      - 8.25
+    - - 36.25
+      - 8.25
+  - - - 36.25
+      - 8.25
+    - - 36.25
+      - 0.0
+  holes:
+  - reference: J1
+    role: locating
+    x: 1.4
+    y: 1.15
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 1.4
+    y: 3.15
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 1.4
+    y: 5.15
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 1.4
+    y: 7.15
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: J4
+    role: locating
+    x: 35.14
+    y: 3.1
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: J4
+    role: locating
+    x: 35.14
+    y: 1.1
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 30.2
+    y: 6.73
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 33.2
+    y: 6.73
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 26.1
+    y: 1.0
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 26.1
+    y: 7.3
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: H3
+    role: mounting
+    x: 26.1
+    y: 3.2
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: H4
+    role: mounting
+    x: 26.1
+    y: 5.3
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 3.4
+    y: 1.15
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 3.4
+    y: 3.15
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pad3)
+    net: Net-(J1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 3.4
+    y: 5.15
+  - reference: J1
+    pin: '4'
+    name: Net-(J1-Pad4)
+    net: Net-(J1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 3.4
+    y: 7.15
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 18.5
+    y: 5.8
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pad2)
+    net: Net-(J2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 18.5
+    y: 4.75
+  - reference: J2
+    pin: '3'
+    name: Net-(J2-Pad3)
+    net: Net-(J2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 18.5
+    y: 3.65
+  - reference: J2
+    pin: '4'
+    name: Net-(J2-Pad4)
+    net: Net-(J2-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 18.5
+    y: 2.6
+  - reference: J2
+    pin: MP
+    name: SHD1
+    net: SHD1
+    description: PCB net, function unverified
+    side: front
+    x: 23.1
+    y: 7.2
+  - reference: J2
+    pin: MP
+    name: SHD1
+    net: SHD1
+    description: PCB net, function unverified
+    side: front
+    x: 23.1
+    y: 1.2
+  - reference: J3
+    pin: '1'
+    name: PWM_DIS
+    net: PWM_DIS
+    description: PCB net, function unverified
+    side: front
+    x: 11.45
+    y: 1.05
+  - reference: J3
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.45
+    y: 1.05
+  - reference: J4
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 32.6
+    y: 3.1
+  - reference: J4
+    pin: '2'
+    name: PWM_DIS
+    net: PWM_DIS
+    description: PCB net, function unverified
+    side: front
+    x: 32.6
+    y: 1.1
+# END generated CAD

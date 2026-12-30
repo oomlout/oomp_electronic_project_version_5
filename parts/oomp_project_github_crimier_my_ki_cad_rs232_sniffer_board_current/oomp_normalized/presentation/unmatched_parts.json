@@ -1,0 +1,747 @@
+{
+  "count": 13,
+  "components": [
+    {
+      "reference": "IC1",
+      "fields": {
+        "reference": "IC1",
+        "value": "MAX3243",
+        "footprint": "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm",
+        "library_id": "max3243:MAX3243",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "MAX3243",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/IC1.yaml"
+    },
+    {
+      "reference": "J1",
+      "fields": {
+        "reference": "J1",
+        "value": "DB9_Male",
+        "footprint": "Connector_Dsub:DSUB-9_Male_Horizontal_P2.77x2.84mm_EdgePinOffset4.94mm_Housed_MountingHolesOffset7.48mm",
+        "library_id": "rs232_sniffer_board-rescue:DB9_Male_MountingHoles-Connector",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "DB9_Male",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J1.yaml"
+    },
+    {
+      "reference": "J2",
+      "fields": {
+        "reference": "J2",
+        "value": "DB9_Female",
+        "footprint": "Connector_Dsub:DSUB-9_Female_Horizontal_P2.77x2.84mm_EdgePinOffset4.94mm_Housed_MountingHolesOffset7.48mm",
+        "library_id": "rs232_sniffer_board-rescue:DB9_Female_MountingHoles-Connector",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "DB9_Female",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J2.yaml"
+    },
+    {
+      "reference": "J9",
+      "fields": {
+        "reference": "J9",
+        "value": "SWAP_641",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical",
+        "library_id": "Connector_Generic:Conn_02x04_Odd_Even",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_8_pin",
+        "inferred": {
+          "kind": "connector_header",
+          "package_size": null,
+          "value": "SWAP_641",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_80_pin",
+            "score": 0.4255,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+            "score": 0.4229,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin",
+            "score": 0.421,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin",
+            "score": 0.4204,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_14_pin",
+            "score": 0.4204,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J9.yaml"
+    },
+    {
+      "reference": "JP1",
+      "fields": {
+        "reference": "JP1",
+        "value": "T1",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+        "library_id": "jumper_3_sane:Jumper_3_Open",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "T1",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact",
+            "score": 0.1265,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_3_pin_jst_b3b_ph_k_s",
+            "score": 0.1215,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_3_pin_jst_b3b_ph_sm4_tb",
+            "score": 0.1211,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jumper_shunt_2_mm_pitch_open_style_2_pin_boomele_boom_precision_elec_2_0_short_circuitcap",
+            "score": 0.1103,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.1098,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/JP1.yaml"
+    },
+    {
+      "reference": "JP2",
+      "fields": {
+        "reference": "JP2",
+        "value": "T2",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+        "library_id": "jumper_3_sane:Jumper_3_Open",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "T2",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact",
+            "score": 0.1348,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_3_pin_jst_b3b_ph_k_s",
+            "score": 0.1299,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_3_pin_jst_b3b_ph_sm4_tb",
+            "score": 0.1291,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.1221,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin",
+            "score": 0.1201,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/JP2.yaml"
+    },
+    {
+      "reference": "JP3",
+      "fields": {
+        "reference": "JP3",
+        "value": "T3",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+        "library_id": "jumper_3_sane:Jumper_3_Open",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "T3",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact",
+            "score": 0.1348,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_3_pin_jst_b3b_ph_k_s",
+            "score": 0.1299,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_3_pin_jst_b3b_ph_sm4_tb",
+            "score": 0.1291,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.1221,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin",
+            "score": 0.1201,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/JP3.yaml"
+    },
+    {
+      "reference": "JP4",
+      "fields": {
+        "reference": "JP4",
+        "value": "R1",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+        "library_id": "jumper_3_sane:Jumper_3_Open",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "R1",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact",
+            "score": 0.1265,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_3_pin_jst_b3b_ph_k_s",
+            "score": 0.1215,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_3_pin_jst_b3b_ph_sm4_tb",
+            "score": 0.1211,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jumper_shunt_2_mm_pitch_open_style_2_pin_boomele_boom_precision_elec_2_0_short_circuitcap",
+            "score": 0.1103,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.1098,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/JP4.yaml"
+    },
+    {
+      "reference": "JP5",
+      "fields": {
+        "reference": "JP5",
+        "value": "R2",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+        "library_id": "jumper_3_sane:Jumper_3_Open",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "R2",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact",
+            "score": 0.1348,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_3_pin_jst_b3b_ph_k_s",
+            "score": 0.1299,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_3_pin_jst_b3b_ph_sm4_tb",
+            "score": 0.1291,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.1221,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin",
+            "score": 0.1201,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/JP5.yaml"
+    },
+    {
+      "reference": "JP6",
+      "fields": {
+        "reference": "JP6",
+        "value": "R3",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+        "library_id": "jumper_3_sane:Jumper_3_Open",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "R3",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact",
+            "score": 0.1348,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_3_pin_jst_b3b_ph_k_s",
+            "score": 0.1299,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_3_pin_jst_b3b_ph_sm4_tb",
+            "score": 0.1291,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.1221,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin",
+            "score": 0.1201,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/JP6.yaml"
+    },
+    {
+      "reference": "JP7",
+      "fields": {
+        "reference": "JP7",
+        "value": "R4",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+        "library_id": "jumper_3_sane:Jumper_3_Open",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "R4",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact",
+            "score": 0.1348,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_3_pin_jst_b3b_ph_sm4_tb",
+            "score": 0.1291,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_3_pin_jst_b3b_ph_k_s",
+            "score": 0.1215,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin",
+            "score": 0.1201,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_3_pin",
+            "score": 0.1138,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/JP7.yaml"
+    },
+    {
+      "reference": "JP8",
+      "fields": {
+        "reference": "JP8",
+        "value": "R5",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+        "library_id": "jumper_3_sane:Jumper_3_Open",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "R5",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact",
+            "score": 0.1348,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.1221,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_3_pin_jst_b3b_ph_k_s",
+            "score": 0.1215,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_3_pin_jst_b3b_ph_sm4_tb",
+            "score": 0.1211,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin",
+            "score": 0.1201,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/JP8.yaml"
+    },
+    {
+      "reference": "R19",
+      "fields": {
+        "reference": "R19",
+        "value": "NC",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "library_id": "Device:R_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0805",
+          "value": "NC",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0805_0_ohm",
+            "score": 0.1619,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_1_ohm",
+            "score": 0.1619,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_2_ohm",
+            "score": 0.1619,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_3_ohm",
+            "score": 0.1619,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_10_ohm",
+            "score": 0.1606,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R19.yaml"
+    }
+  ]
+}

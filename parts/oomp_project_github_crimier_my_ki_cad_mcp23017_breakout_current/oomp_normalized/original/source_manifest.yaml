@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Peripherals/mcp23017_breakout/mcp23017_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Peripherals/mcp23017_breakout/mcp23017_breakout.kicad_pcb
+  sha256: 6c0c71a63404f8b13f381abd3f2c144000b6a1bfc85387f582ac4f4db21922bd
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Peripherals/mcp23017_breakout/mcp23017_breakout.sch
+  sha256: 4b3d9878e37636aa809046ba224303cfc4b07ecc186e8f9cb22e9a854ceffd6e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Peripherals/mcp23017_breakout/mcp23017_breakout.pro
+  sha256: 193aaaa05a1a1570603ab12cecd471ce40289df10641f57632a7f57cfc81fad4
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Peripherals/mcp23017_breakout/mcp23017_breakout-cache.lib
+  sha256: 5443076253502b30b1173deb3234f372e63e8111df7d2817c267f819628323af
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

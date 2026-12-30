@@ -61,3 +61,194 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e21a0b3ad9bd558c6d4d366ad0ecf4846b7ac4764b5efe18d77251392fffaaf6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: db3cb36cb9517ccd0d45f365a190c06ce945fc9abd743314c919616d4dcdc80e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x03
+    footprint: Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x03
+    footprint: Terminal_Blocks:TerminalBlock_bornier-3_P5.08mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: PC817
+    footprint: Housings_DIP:DIP-4_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x01
+    footprint: Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: Conn_01x01
+    footprint: Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: K1
+    value: FINDER-40.31
+    footprint: Relays_ThroughHole:Relay_1-Form-C_Schrack-RYII_RM3.2mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1k
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: JP1
+    value: Jumper
+    footprint: Connect:GS2
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: Jumper
+    footprint: Connect:GS2
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: D1
+    value: D_Small
+    footprint: Diodes_SMD:D_MiniMELF
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: Q_PNP_BEC
+    footprint: TO_SOT_Packages_SMD:SOT-23
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 1k
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  status: ready
+  width: 51.435
+  height: 13.97
+  thickness: 1.6
+  origin:
+  - 132.08
+  - 102.235
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 51.435
+      - 0.0
+  - - - 0.0
+      - 13.97
+    - - 0.0
+      - 0.0
+  - - - 51.435
+      - 0.0
+    - - 51.435
+      - 13.97
+  - - - 51.435
+      - 13.97
+    - - 0.0
+      - 13.97
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 9.525
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 6.985
+  - reference: J1
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 4.445
+  - reference: J3
+    pin: '1'
+    name: Net-(J3-Pad1)
+    net: Net-(J3-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 48.5902
+    y: 1.905
+  - reference: J3
+    pin: '2'
+    name: Net-(J3-Pad2)
+    net: Net-(J3-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 48.5902
+    y: 6.985
+  - reference: J3
+    pin: '3'
+    name: Net-(J3-Pad3)
+    net: Net-(J3-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 48.5902
+    y: 12.065
+  - reference: J2
+    pin: '1'
+    name: Net-(D1-Pad2)
+    net: Net-(D1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 10.795
+  - reference: J4
+    pin: '1'
+    name: Net-(J4-Pad1)
+    net: Net-(J4-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 3.175
+# END generated CAD

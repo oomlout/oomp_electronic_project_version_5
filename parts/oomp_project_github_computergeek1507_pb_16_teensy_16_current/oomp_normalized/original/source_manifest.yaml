@@ -1,0 +1,52 @@
+format: kicad
+upstream_repository: https://github.com/computergeek1507/PB_16.git
+upstream_commit: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_ref: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_design: Teensy_16_SMD/Teensy_16
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Teensy_16_SMD/Teensy_16.kicad_pcb
+  sha256: 9144ce22ca75ffe4130f296dad737e02d59b79c654261de734067394f4aaa5e0
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Teensy_16_SMD/Teensy_16.kicad_sch
+  sha256: 01a853a646550cee641b3f106e12620ee3bd2af2e3e8e6a6346c3a42fbfda3c0
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Teensy_16_SMD/Teensy_16.kicad_pro
+  sha256: 5e825e46857e97db80acd3b79bdc1cc7e5a5247185fd64e1105a1086d5dc3b14
+- path: Teensy.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Teensy_16_SMD/Teensy.kicad_sch
+  sha256: 667e4812c3113f8c80b7f4d295f30219d9528c9bd132ea8645c02b4ff88c259e
+- path: Output1_8.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Teensy_16_SMD/Output1_8.kicad_sch
+  sha256: 4d5d9485effef8fad35607fa64ef0f0287aa41ca968433db0e8f8e1a22d5c9e6
+- path: Output9_16.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Teensy_16_SMD/Output9_16.kicad_sch
+  sha256: f84bcbd6bfa9b55b3cb450f8549dbde65e53073c1869696714285246665dde69
+- path: Serial.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Teensy_16_SMD/Serial.kicad_sch
+  sha256: 80197b14582a0d6287949b0a413e412b57ed550aa22f7acd91c1b98a36c5f62c
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Teensy_16_SMD/fp-lib-table
+  sha256: 08c15d4eeae2cdf27baa0db1fa7ff388e13ec5bef1325525c84ee63e8ea66f40
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Teensy_16_SMD/sym-lib-table
+  sha256: e38a27ac61cb526351ffc80e315b425ef8f2ce8166663dea7a4d7a6f92945fb3
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/README.md
+  sha256: 880ad14401f1151bfe9037cd34cc5063bfa005185bbdd6e89fd7b1a94944f925
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Teensy_16_SMD/README.md
+  sha256: 61ac890a837d17ed22c47cf681c3b052d44c0435d516911b6179682c1d782e81
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - Teensy_16_SMD/fp-lib-table
+  - Teensy_16_SMD/sym-lib-table
+  footprints: 93
+  symbols: 156
+  sheets: 5
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

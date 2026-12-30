@@ -61,3 +61,164 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2334e85f153b480474d27264886b19efb28b664cdfb80611f2507f5ed5f42218
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2d892b0f936f3f9af6053c195f4d8283dfbf7eaf9f8dfa96dbbb36df45deef87
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: BT1
+    value: Battery
+    footprint: Connect:CR2032H
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: CONN_01X06
+    footprint: Pin_Headers:Pin_Header_Straight_1x06_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: xpF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: xpF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 100nF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: JP1
+    value: Jumper_NC_Small
+    footprint: footprints:GS2_SMALL
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP2
+    value: Jumper_NC_Small
+    footprint: footprints:GS2_SMALL
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 4K7
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R2
+    value: 4K7
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: U1
+    value: RTC
+    footprint: Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y1
+    value: 32.768KHz
+    footprint: Crystals:Crystal_SMD_G8-2pin_3.2x1.5mm_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 26.2382
+  height: 29.4386
+  thickness: 1.6
+  origin:
+  - 147.574
+  - 92.1258
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 29.3116
+  - - - 0.3556
+      - 29.4132
+    - - 26.2382
+      - 29.4386
+  - - - 26.2382
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 26.2382
+      - 29.4386
+    - - 26.2382
+      - 0.0
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.7018
+    y: 12.9032
+  - reference: P1
+    pin: '2'
+    name: IRQ
+    net: IRQ
+    description: PCB net, function unverified
+    side: front
+    x: 1.7018
+    y: 15.4432
+  - reference: P1
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 1.7018
+    y: 17.9832
+  - reference: P1
+    pin: '4'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 1.7018
+    y: 20.5232
+  - reference: P1
+    pin: '5'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.7018
+    y: 23.0632
+  - reference: P1
+    pin: '6'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.7018
+    y: 25.6032
+# END generated CAD

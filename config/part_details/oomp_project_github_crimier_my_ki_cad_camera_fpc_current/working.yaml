@@ -62,3 +62,133 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8d059f92114cd5001c369e8aa79791bc12504b815cbb405126b28cf8f0a94f5d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f7557e9bca48e75aedc1e339aabf1837b034eb679c46682efb286139929034d2
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x06
+    footprint: .pretty:FPC_6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x04
+    footprint: Pin_Headers:Pin_Header_Straight_1x04_Pitch2.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 200.0
+  height: 3.5
+  thickness: 1.6
+  origin:
+  - 50.0
+  - 155.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 3.5
+  - - - 0.0
+      - 0.0
+    - - 200.0
+      - 0.0
+  - - - 0.0
+      - 3.5
+    - - 200.0
+      - 3.5
+  - - - 200.0
+      - 0.0
+    - - 200.0
+      - 3.5
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.2
+    y: 0.5
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.2
+    y: 1.0
+  - reference: J1
+    pin: '3'
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 1.2
+    y: 1.5
+  - reference: J1
+    pin: '4'
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 1.2
+    y: 2.0
+  - reference: J1
+    pin: '5'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.2
+    y: 2.5
+  - reference: J1
+    pin: '6'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.2
+    y: 3.0
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 192.85
+    y: 1.75
+  - reference: J2
+    pin: '2'
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 194.85
+    y: 1.75
+  - reference: J2
+    pin: '3'
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 196.85
+    y: 1.75
+  - reference: J2
+    pin: '4'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 198.85
+    y: 1.75
+# END generated CAD

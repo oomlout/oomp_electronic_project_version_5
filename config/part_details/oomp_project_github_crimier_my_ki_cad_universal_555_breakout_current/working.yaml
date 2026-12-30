@@ -61,3 +61,294 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ca42c5fed9e12b8febce4cb0599cc36d30798faf6bc71f0845899191f7851ae3
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8637c5a36219b473f6885de353eddfd4d979083df6ece46b4671af784ac7697d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: LED
+    footprint: LEDs:LED_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D2
+    value: LED
+    footprint: LEDs:LED_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: J1
+    value: PWR
+    footprint: Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: OUT
+    footprint: Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: R_Small
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: R_Small
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: LM555
+    footprint: Housings_DIP:DIP-8_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: C_Small
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 100nF
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: x1
+    value: R_Small
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: x2
+    value: R_Small
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: x3
+    value: R_Small
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: x4
+    value: R_Small
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: x5
+    value: R_Small
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: x6
+    value: R_Small
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 23.495
+  height: 10.16
+  thickness: 1.6
+  origin:
+  - 121.92
+  - 104.14
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 10.16
+  - - - 0.0
+      - 10.16
+    - - 23.495
+      - 10.16
+  - - - 23.495
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 23.495
+      - 10.16
+    - - 23.495
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 3.81
+  - reference: J1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.05
+    y: 1.27
+  - reference: J2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 7.62
+  - reference: J2
+    pin: '2'
+    name: OUT
+    net: OUT
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 5.08
+  - reference: J2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 2.54
+  - reference: x1
+    pin: '1'
+    name: THRESHOLD
+    net: THRESHOLD
+    description: PCB net, function unverified
+    side: back
+    x: 11.43
+    y: 5.08
+  - reference: x1
+    pin: '2'
+    name: DISCHARGE
+    net: DISCHARGE
+    description: PCB net, function unverified
+    side: back
+    x: 14.13
+    y: 5.08
+  - reference: x2
+    pin: '1'
+    name: THRESHOLD
+    net: THRESHOLD
+    description: PCB net, function unverified
+    side: back
+    x: 14.05
+    y: 6.985
+  - reference: x2
+    pin: '2'
+    name: TRIGGER
+    net: TRIGGER
+    description: PCB net, function unverified
+    side: back
+    x: 11.35
+    y: 6.985
+  - reference: x3
+    pin: '1'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: back
+    x: 11.43
+    y: 8.89
+  - reference: x3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 14.13
+    y: 8.89
+  - reference: x4
+    pin: '1'
+    name: DISCHARGE
+    net: DISCHARGE
+    description: PCB net, function unverified
+    side: back
+    x: 21.59
+    y: 4.445
+  - reference: x4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 21.59
+    y: 1.745
+  - reference: x5
+    pin: '1'
+    name: TRIGGER
+    net: TRIGGER
+    description: PCB net, function unverified
+    side: back
+    x: 6.51
+    y: 3.81
+  - reference: x5
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 3.81
+    y: 3.81
+  - reference: x6
+    pin: '1'
+    name: DISCHARGE
+    net: DISCHARGE
+    description: PCB net, function unverified
+    side: back
+    x: 14.05
+    y: 3.175
+  - reference: x6
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 11.35
+    y: 3.175
+# END generated CAD

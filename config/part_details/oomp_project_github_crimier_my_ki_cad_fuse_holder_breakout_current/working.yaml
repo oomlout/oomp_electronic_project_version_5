@@ -61,3 +61,99 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 893351353242453db6d6591345c84d00c30ea87d8abb5ecacbfeebd5bef8abaa
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 19197054f072de30c4bbafd6e0043446a1d509d197bcf4bb9439d35c01f4c505
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: F1
+    value: Fuse
+    footprint: fuse_holder_breakout:Fuseholder5x20_horiz_open_universal_Type-III
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: F2
+    value: Fuse
+    footprint: fuse_holder_breakout:Fuseholder5x20_horiz_SemiClosed_Casing10x25mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: '1'
+    footprint: fuse_holder_breakout:WireConnection_2mmDrill
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: '1'
+    footprint: fuse_holder_breakout:WireConnection_2mmDrill
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 31.5
+  height: 8.0
+  thickness: 1.6
+  origin:
+  - 87.0
+  - 71.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 31.5
+      - 0.0
+  - - - 0.0
+      - 8.0
+    - - 0.0
+      - 0.0
+  - - - 31.5
+      - 0.0
+    - - 31.5
+      - 8.0
+  - - - 31.5
+      - 8.0
+    - - 0.0
+      - 8.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(F1-Pad2)
+    net: Net-(F1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 30.0
+    y: 6.5
+  - reference: J1
+    pin: '2'
+    name: Net-(F1-Pad2)
+    net: Net-(F1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 30.0
+    y: 1.5
+  - reference: J2
+    pin: '1'
+    name: Net-(F1-Pad1)
+    net: Net-(F1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 1.5
+    y: 6.5
+  - reference: J2
+    pin: '2'
+    name: Net-(F1-Pad1)
+    net: Net-(F1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 1.5
+    y: 1.5
+# END generated CAD
