@@ -62,3 +62,193 @@ hardware_intake:
   notices: 4
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 5c373a2096cae1041c467db2b5ba0a415ba22d818ee102eec73598fc85d4afc9
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f17229f6731c5b3a410f2cf444d066eb61d88d9b56e2a684a81c5dbf4093a10d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: X1
+    value: 4Mhz
+    footprint: Crystals:Crystal_HC49-U_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P3
+    value: RTS
+    footprint: Pin_Headers:Pin_Header_Straight_1x01
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: 68HC05_PLCC
+    footprint: Sockets:PLCC52
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: JUMPER3
+    footprint: Pin_Headers:Pin_Header_Straight_1x03
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: UART
+    footprint: Pin_Headers:Pin_Header_Straight_1x04
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: +12V
+    footprint: Socket_Strips:Socket_Strip_Straight_1x02
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 22p
+    footprint: Capacitors_SMD:C_1206
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_1206_22_pico_farad
+    candidate: null
+  - reference: C3
+    value: 22p
+    footprint: Capacitors_SMD:C_1206
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_1206_22_pico_farad
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistors_SMD:R_1206
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_1206_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 100M
+    footprint: Resistors_SMD:R_1206
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1206_100000000_ohm
+  - reference: R7
+    value: 10k
+    footprint: Resistors_SMD:R_1206
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_1206_10000_ohm
+    candidate: null
+  - reference: R8
+    value: 1k
+    footprint: Resistors_SMD:R_1206
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_1206_1000_ohm
+    candidate: null
+  - reference: R9
+    value: 1k
+    footprint: Resistors_SMD:R_1206
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_1206_1000_ohm
+    candidate: null
+  status: ready
+  width: 29.464
+  height: 31.623
+  thickness: 1.6002
+  origin:
+  - 187.2615
+  - 84.5185
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 31.623
+  - - - 0.0
+      - 31.623
+    - - 29.464
+      - 31.623
+  - - - 29.464
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 29.464
+      - 31.623
+    - - 29.464
+      - 0.0
+  holes:
+  - reference: U2
+    role: locating
+    x: 8.763
+    y: 23.368
+    drill_x: 0.8128
+    drill_y: 0.8128
+    plating: unplated
+  pins:
+  - reference: P3
+    pin: '1'
+    name: /RESET
+    net: /RESET
+    description: Reset (inferred)
+    side: front
+    x: 21.3995
+    y: 29.0195
+  - reference: P1
+    pin: '1'
+    name: /TX
+    net: /TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 1.8669
+    y: 10.5791
+  - reference: P1
+    pin: '2'
+    name: /RX
+    net: /RX
+    description: Serial receive (inferred)
+    side: front
+    x: 1.8669
+    y: 8.0391
+  - reference: P1
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.8669
+    y: 5.4991
+  - reference: P1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.8669
+    y: 2.9591
+  - reference: P2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.3873
+    y: 28.9179
+  - reference: P2
+    pin: '2'
+    name: /+12V
+    net: /+12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 27.9273
+    y: 28.9179
+# END generated CAD

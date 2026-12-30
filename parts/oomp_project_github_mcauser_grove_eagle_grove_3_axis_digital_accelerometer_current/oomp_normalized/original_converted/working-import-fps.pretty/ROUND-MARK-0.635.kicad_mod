@@ -1,0 +1,108 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "ROUND-MARK-0.635"
+		(layer "F.Cu")
+		(property "Reference" "REF**"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "c55c4486-a898-4fca-ab0e-74c7de4eef22")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "112b0a51-dbc9-4dbe-8204-afc5abac5167")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4cb5fc2d-98a3-438a-96fa-82e87b3398a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10ce927b-4ffc-48dc-b825-5780416901f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 0.3175 0)
+			(stroke
+				(width 0.635)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.Mask")
+			(uuid "05a3a081-2f89-4b37-a814-1797b37f4de3")
+		)
+		(pad "P$1" smd roundrect
+			(at 0 0)
+			(size 0.635 0.635)
+			(layers "F.Cu")
+			(roundrect_rratio 0.5)
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "3587fedc-afde-40a8-95bf-a282423a94b3")
+		)
+		(zone
+			(layer "F.Cu")
+			(uuid "14e3e1c9-9c85-474e-a3e3-f0e5d0a42ec4")
+			(hatch edge 0.5)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.25)
+			(keepout
+				(tracks not_allowed)
+				(vias not_allowed)
+				(pads not_allowed)
+				(copperpour not_allowed)
+				(footprints allowed)
+			)
+			(placement
+				(enabled no)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.5)
+				(thermal_bridge_width 0.5)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy 0.635 0) (xy 0.61505 -0.157918) (xy 0.556455 -0.305914) (xy 0.462895 -0.434687) (xy 0.34025 -0.536148)
+					(xy 0.196226 -0.603921) (xy 0.039872 -0.633747) (xy -0.118987 -0.623752) (xy -0.27037 -0.574565)
+					(xy -0.404764 -0.489276) (xy -0.513726 -0.373244) (xy -0.590408 -0.233759) (xy -0.629993 -0.079587)
+					(xy -0.629993 0.079587) (xy -0.590408 0.233759) (xy -0.513726 0.373244) (xy -0.404764 0.489276)
+					(xy -0.27037 0.574565) (xy -0.118987 0.623752) (xy 0.039872 0.633747) (xy 0.196226 0.603921) (xy 0.34025 0.536148)
+					(xy 0.462895 0.434687) (xy 0.556455 0.305914) (xy 0.61505 0.157918) (xy 0.635 0)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

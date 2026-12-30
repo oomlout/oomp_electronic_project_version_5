@@ -50,3 +50,217 @@ catalogue_expansion:
   linked_cad: true
   batch: 55
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: fb53bcc9ecfc7ea051064aa59bb7aa92bbb921d8bbadab3d783fbe09639bfdaa
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c294c8be8677b1a6c2ac4b4109ccbef19d3ca10a65d8c553d0717f54a9d5eff9
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R3
+    value: 10k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R6
+    value: 10k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: U1
+    value: mini_esp32
+    footprint: ESP32_mini:ESP32_mini
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Screw_Terminal_01x03
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q2
+    value: AO3400A
+    footprint: Package_TO_SOT_SMD:SOT-23_Handsoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: 2N7002
+    footprint: Package_TO_SOT_SMD:SOT-23_Handsoldering
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002
+    candidate: null
+  - reference: J2
+    value: Screw_Terminal_01x03
+    footprint: Connector_Phoenix_MC:PhoenixContact_MCV_1,5_3-G-3.5_1x03_P3.50mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Screw_Terminal_01x03
+    footprint: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3_1x03_P5.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R4
+    value: 1k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R5
+    value: 10k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  status: ready
+  width: 51.825
+  height: 63.396
+  thickness: 1.6
+  origin:
+  - 113.021
+  - 57.531
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 51.825
+      - 0.0
+    - - 51.825
+      - 63.396
+    - - 0.0
+      - 63.396
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: H1
+    role: mounting
+    x: 46.491
+    y: 5.334
+    drill_x: 5.0
+    drill_y: 5.0
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 46.491
+    y: 58.039
+    drill_x: 5.0
+    drill_y: 5.0
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 5.343
+    y: 58.039
+    drill_x: 5.0
+    drill_y: 5.0
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 5.343
+    y: 5.334
+    drill_x: 5.0
+    drill_y: 5.0
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: BLK{slash}OBST
+    net: BLK{slash}OBST
+    description: PCB net, function unverified
+    side: front
+    x: 23.631
+    y: 56.261
+  - reference: J3
+    pin: '2'
+    name: RED{slash}CTRL
+    net: RED{slash}CTRL
+    description: PCB net, function unverified
+    side: front
+    x: 26.171
+    y: 56.261
+  - reference: J3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.711
+    y: 56.261
+  - reference: J2
+    pin: '1'
+    name: BLK{slash}OBST
+    net: BLK{slash}OBST
+    description: PCB net, function unverified
+    side: front
+    x: 44.459
+    y: 47.061
+  - reference: J2
+    pin: '2'
+    name: RED{slash}CTRL
+    net: RED{slash}CTRL
+    description: PCB net, function unverified
+    side: front
+    x: 44.459
+    y: 43.561
+  - reference: J2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 44.459
+    y: 40.061
+  - reference: J1
+    pin: '1'
+    name: BLK{slash}OBST
+    net: BLK{slash}OBST
+    description: PCB net, function unverified
+    side: front
+    x: 8.899
+    y: 39.751
+  - reference: J1
+    pin: '2'
+    name: RED{slash}CTRL
+    net: RED{slash}CTRL
+    description: PCB net, function unverified
+    side: front
+    x: 8.899
+    y: 44.751
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.899
+    y: 49.751
+# END generated CAD

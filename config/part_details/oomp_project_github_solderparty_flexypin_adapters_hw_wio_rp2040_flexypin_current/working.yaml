@@ -58,3 +58,570 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f64316310116a47a8bee1eacec38224534476d035e4902e3ce31bb0e7d0d0061
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 720f9fabe6b5a926e53c376e1dbdb6573ca18d6a9b6d37b9a8c4722195a96919
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x15
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+    candidate: null
+  - reference: J5
+    value: Conn_01x15
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+    candidate: null
+  - reference: J4
+    value: Conn_01x12
+    footprint: FlexyPin:FlexyPin_1x12_P2.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x08
+    footprint: FlexyPin:FlexyPin_1x08_P2.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x12
+    footprint: FlexyPin:FlexyPin_1x12_P2.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 30.988
+  height: 47.7
+  thickness: 1.6
+  origin:
+  - 132.588
+  - 80.2
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 30.988
+      - 0.0
+  - - - 30.988
+      - 47.7
+    - - 0.0
+      - 47.7
+  - - - 30.988
+      - 0.0
+    - - 30.988
+      - 47.7
+  - - - 0.0
+      - 47.7
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 1.524
+    y: 1.588
+  - reference: J1
+    pin: '2'
+    name: /VIN
+    net: /VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.524
+    y: 4.128
+  - reference: J1
+    pin: '3'
+    name: /GP29
+    net: /GP29
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 6.668
+  - reference: J1
+    pin: '4'
+    name: /GP28
+    net: /GP28
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 9.208
+  - reference: J1
+    pin: '5'
+    name: /GP27
+    net: /GP27
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 11.748
+  - reference: J1
+    pin: '6'
+    name: /GP26
+    net: /GP26
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 14.288
+  - reference: J1
+    pin: '7'
+    name: /3.3V
+    net: /3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 16.828
+  - reference: J1
+    pin: '8'
+    name: /USB_D-
+    net: /USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 19.368
+  - reference: J1
+    pin: '9'
+    name: /USB_D+
+    net: /USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 21.908
+  - reference: J1
+    pin: '10'
+    name: /BOOT
+    net: /BOOT
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 24.448
+  - reference: J1
+    pin: '11'
+    name: /RUN
+    net: /RUN
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 26.988
+  - reference: J1
+    pin: '12'
+    name: /GP0
+    net: /GP0
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 29.528
+  - reference: J1
+    pin: '13'
+    name: /GP1
+    net: /GP1
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 32.068
+  - reference: J1
+    pin: '14'
+    name: /GP2
+    net: /GP2
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 34.608
+  - reference: J1
+    pin: '15'
+    name: /GP3
+    net: /GP3
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 37.148
+  - reference: J5
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 29.464
+    y: 1.588
+  - reference: J5
+    pin: '2'
+    name: /GP19
+    net: /GP19
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 4.128
+  - reference: J5
+    pin: '3'
+    name: /GP18
+    net: /GP18
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 6.668
+  - reference: J5
+    pin: '4'
+    name: /GP17
+    net: /GP17
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 9.208
+  - reference: J5
+    pin: '5'
+    name: /GP16
+    net: /GP16
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 11.748
+  - reference: J5
+    pin: '6'
+    name: /GP15
+    net: /GP15
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 14.288
+  - reference: J5
+    pin: '7'
+    name: /GP14
+    net: /GP14
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 16.828
+  - reference: J5
+    pin: '8'
+    name: /GP13
+    net: /GP13
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 19.368
+  - reference: J5
+    pin: '9'
+    name: /GP12
+    net: /GP12
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 21.908
+  - reference: J5
+    pin: '10'
+    name: /SWDIO
+    net: /SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 24.448
+  - reference: J5
+    pin: '11'
+    name: /SWDCLK
+    net: /SWDCLK
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 26.988
+  - reference: J5
+    pin: '12'
+    name: /GP7
+    net: /GP7
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 29.528
+  - reference: J5
+    pin: '13'
+    name: /GP6
+    net: /GP6
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 32.068
+  - reference: J5
+    pin: '14'
+    name: /GP5
+    net: /GP5
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 34.608
+  - reference: J5
+    pin: '15'
+    name: /GP4
+    net: /GP4
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 37.148
+  - reference: J4
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 26.012
+    y: 23.2
+  - reference: J4
+    pin: '2'
+    name: /SWDCLK
+    net: /SWDCLK
+    description: PCB net, function unverified
+    side: front
+    x: 26.012
+    y: 21.2
+  - reference: J4
+    pin: '3'
+    name: /SWDIO
+    net: /SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 26.012
+    y: 19.2
+  - reference: J4
+    pin: '4'
+    name: /GP12
+    net: /GP12
+    description: PCB net, function unverified
+    side: front
+    x: 26.012
+    y: 17.2
+  - reference: J4
+    pin: '5'
+    name: /GP13
+    net: /GP13
+    description: PCB net, function unverified
+    side: front
+    x: 26.012
+    y: 15.2
+  - reference: J4
+    pin: '6'
+    name: /GP14
+    net: /GP14
+    description: PCB net, function unverified
+    side: front
+    x: 26.012
+    y: 13.2
+  - reference: J4
+    pin: '7'
+    name: /GP15
+    net: /GP15
+    description: PCB net, function unverified
+    side: front
+    x: 26.012
+    y: 11.2
+  - reference: J4
+    pin: '8'
+    name: /GP16
+    net: /GP16
+    description: PCB net, function unverified
+    side: front
+    x: 26.012
+    y: 9.2
+  - reference: J4
+    pin: '9'
+    name: /GP17
+    net: /GP17
+    description: PCB net, function unverified
+    side: front
+    x: 26.012
+    y: 7.2
+  - reference: J4
+    pin: '10'
+    name: /GP18
+    net: /GP18
+    description: PCB net, function unverified
+    side: front
+    x: 26.012
+    y: 5.2
+  - reference: J4
+    pin: '11'
+    name: /GP19
+    net: /GP19
+    description: PCB net, function unverified
+    side: front
+    x: 26.012
+    y: 3.2
+  - reference: J4
+    pin: '12'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 26.012
+    y: 1.2
+  - reference: J3
+    pin: '1'
+    name: /GP0
+    net: /GP0
+    description: PCB net, function unverified
+    side: front
+    x: 8.462
+    y: 25.75
+  - reference: J3
+    pin: '2'
+    name: /GP1
+    net: /GP1
+    description: PCB net, function unverified
+    side: front
+    x: 10.462
+    y: 25.75
+  - reference: J3
+    pin: '3'
+    name: /GP2
+    net: /GP2
+    description: PCB net, function unverified
+    side: front
+    x: 12.462
+    y: 25.75
+  - reference: J3
+    pin: '4'
+    name: /GP3
+    net: /GP3
+    description: PCB net, function unverified
+    side: front
+    x: 14.462
+    y: 25.75
+  - reference: J3
+    pin: '5'
+    name: /GP4
+    net: /GP4
+    description: PCB net, function unverified
+    side: front
+    x: 16.462
+    y: 25.75
+  - reference: J3
+    pin: '6'
+    name: /GP5
+    net: /GP5
+    description: PCB net, function unverified
+    side: front
+    x: 18.462
+    y: 25.75
+  - reference: J3
+    pin: '7'
+    name: /GP6
+    net: /GP6
+    description: PCB net, function unverified
+    side: front
+    x: 20.462
+    y: 25.75
+  - reference: J3
+    pin: '8'
+    name: /GP7
+    net: /GP7
+    description: PCB net, function unverified
+    side: front
+    x: 22.462
+    y: 25.75
+  - reference: J2
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 4.912
+    y: 1.2
+  - reference: J2
+    pin: '2'
+    name: /VIN
+    net: /VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.912
+    y: 3.2
+  - reference: J2
+    pin: '3'
+    name: /GP29
+    net: /GP29
+    description: PCB net, function unverified
+    side: front
+    x: 4.912
+    y: 5.2
+  - reference: J2
+    pin: '4'
+    name: /GP28
+    net: /GP28
+    description: PCB net, function unverified
+    side: front
+    x: 4.912
+    y: 7.2
+  - reference: J2
+    pin: '5'
+    name: /GP27
+    net: /GP27
+    description: PCB net, function unverified
+    side: front
+    x: 4.912
+    y: 9.2
+  - reference: J2
+    pin: '6'
+    name: /GP26
+    net: /GP26
+    description: PCB net, function unverified
+    side: front
+    x: 4.912
+    y: 11.2
+  - reference: J2
+    pin: '7'
+    name: /3.3V
+    net: /3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 4.912
+    y: 13.2
+  - reference: J2
+    pin: '8'
+    name: /USB_D-
+    net: /USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 4.912
+    y: 15.2
+  - reference: J2
+    pin: '9'
+    name: /USB_D+
+    net: /USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 4.912
+    y: 17.2
+  - reference: J2
+    pin: '10'
+    name: /BOOT
+    net: /BOOT
+    description: PCB net, function unverified
+    side: front
+    x: 4.912
+    y: 19.2
+  - reference: J2
+    pin: '11'
+    name: /RUN
+    net: /RUN
+    description: PCB net, function unverified
+    side: front
+    x: 4.912
+    y: 21.2
+  - reference: J2
+    pin: '12'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 4.912
+    y: 23.2
+# END generated CAD

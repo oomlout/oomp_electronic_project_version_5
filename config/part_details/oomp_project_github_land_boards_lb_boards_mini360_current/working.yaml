@@ -55,3 +55,300 @@ hardware_intake:
   notices: 0
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: bd3f8f2173f0fd21446b18eba0921d745b16b44eac9550a32aa344e61972dc73
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 26d49381956fe9999865d1ce1180296a7b0c1cd7432973483ebad1729b80a0fc
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: MTG1
+    value: CONN_1
+    footprint: MTG-4-40
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: MTG2
+    value: CONN_1
+    footprint: MTG-4-40
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: Capacitor_SMD:C_1210_3225Metric_Pad1.42x2.65mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1210_10_micro_farad
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: DCJ0202
+    footprint: LandBoards_Conns:DCJ-NEW-Slotted
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: MINI-360
+    value: MINI-360
+    footprint: LandBoards_BoardOutlines:MINI-360
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_02x10_Odd_Even
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_20_pin
+  - reference: C4
+    value: 0.1uF
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: FB1
+    value: Ferrite_Bead_Small
+    footprint: Inductor_SMD:L_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 28.575
+  height: 30.48
+  thickness: 1.6002
+  origin:
+  - 86.36
+  - 0.0
+  outline:
+  - - - 0.0
+      - 30.48
+    - - 0.0
+      - 0.0
+  - - - 28.575
+      - 30.48
+    - - 0.0
+      - 30.48
+  - - - 0.0
+      - 0.0
+    - - 28.575
+      - 0.0
+  - - - 28.575
+      - 0.0
+    - - 28.575
+      - 30.48
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(C1-Pad1)
+    net: Net-(C1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 20.57
+    y: 15.24
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.67
+    y: 15.24
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.47
+    y: 10.64
+  - reference: J2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 2.54
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 2.54
+  - reference: J2
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 5.08
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 5.08
+  - reference: J2
+    pin: '5'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 7.62
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 7.62
+  - reference: J2
+    pin: '7'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 10.16
+  - reference: J2
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 10.16
+  - reference: J2
+    pin: '9'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 12.7
+  - reference: J2
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 12.7
+  - reference: J2
+    pin: '11'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 15.24
+  - reference: J2
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 15.24
+  - reference: J2
+    pin: '13'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 17.78
+  - reference: J2
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 17.78
+  - reference: J2
+    pin: '15'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 20.32
+  - reference: J2
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 20.32
+  - reference: J2
+    pin: '17'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 22.86
+  - reference: J2
+    pin: '18'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 22.86
+  - reference: J2
+    pin: '19'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 25.4
+  - reference: J2
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 25.4
+# END generated CAD

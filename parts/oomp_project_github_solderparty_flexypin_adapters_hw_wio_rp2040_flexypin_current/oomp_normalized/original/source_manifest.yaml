@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/solderparty/flexypin_adapters_hw.git
+upstream_commit: 26e1c15af284cbf2a308c0afe12047f72138a0f3
+upstream_ref: 26e1c15af284cbf2a308c0afe12047f72138a0f3
+upstream_design: Wio-RP2040_flexypin/Wio-RP2040_flexypin
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/Wio-RP2040_flexypin/Wio-RP2040_flexypin.kicad_pcb
+  sha256: 720f9fabe6b5a926e53c376e1dbdb6573ca18d6a9b6d37b9a8c4722195a96919
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/Wio-RP2040_flexypin/Wio-RP2040_flexypin.kicad_sch
+  sha256: 09dde9ce58bf5ed5ad14988bc470849b103ab5a8d93b2093bafa87e6e179de78
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/Wio-RP2040_flexypin/Wio-RP2040_flexypin.kicad_pro
+  sha256: 11018f81a8741e88a050eab12c2e0ee67a5110d24e0a216f98b2df7caeadca6f
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/Wio-RP2040_flexypin/fp-lib-table
+  sha256: fef87fed451cc930fba5a2839220fda77494660f122c51d3638bd836fa5934da
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/LICENSE.md
+  sha256: 80b532e977fd4609b67f3fb86f1a234308d7ab3263441e66f02b421ff81ca213
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/README.md
+  sha256: bfd6edbc1f6377682013730548c64f1ba5e537839c466db74e668015cfaba557
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - Wio-RP2040_flexypin/fp-lib-table
+  footprints: 9
+  symbols: 5
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

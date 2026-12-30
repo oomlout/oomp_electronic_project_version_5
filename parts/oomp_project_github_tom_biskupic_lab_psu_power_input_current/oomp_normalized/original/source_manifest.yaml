@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/tom-biskupic/LabPSU.git
+upstream_commit: 668298b7c3f3614316c86f4c32ee369d7e9978a1
+upstream_ref: 668298b7c3f3614316c86f4c32ee369d7e9978a1
+upstream_design: KiCAD/PowerInput/PowerInput
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tom-biskupic/LabPSU/668298b7c3f3614316c86f4c32ee369d7e9978a1/KiCAD/PowerInput/PowerInput.kicad_pcb
+  sha256: 142a6ffd1ce39197021556222505ceb20a2d5dc9db922977f3aff82818631a56
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tom-biskupic/LabPSU/668298b7c3f3614316c86f4c32ee369d7e9978a1/KiCAD/PowerInput/PowerInput.sch
+  sha256: 0a8cfaec9f571a5502c1cfef9765f11773b88377b55e912ab5f37d5f3a1375e6
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tom-biskupic/LabPSU/668298b7c3f3614316c86f4c32ee369d7e9978a1/KiCAD/PowerInput/PowerInput.pro
+  sha256: ae53a194426f02f45e035ad118df3a121b7b7f03ad6d04b80c4f732bde72e6d8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tom-biskupic/LabPSU/668298b7c3f3614316c86f4c32ee369d7e9978a1/KiCAD/PowerInput/PowerInput-cache.lib
+  sha256: 02687f8c58e0f0ffd26ced03315adfc7908c874d5fe42fb071cece5933f227b1
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/tom-biskupic/LabPSU/668298b7c3f3614316c86f4c32ee369d7e9978a1/README.md
+  sha256: b6d981a467f90c10b6686507d000b41b86bc0d236a0041fec2d2d4dda14ba050
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

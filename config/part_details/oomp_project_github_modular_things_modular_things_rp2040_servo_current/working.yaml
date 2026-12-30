@@ -50,3 +50,412 @@ catalogue_expansion:
   linked_cad: true
   batch: 57
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 24ace91b8bafd88fa88cbab2b17a1d13102bc348ec52cb6a7e3059161bfd3b6d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f4297cbfafca5ffb26e2c0d7a0624d27086b4b0096c5335a4ec1f7a4a413373a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: M1
+    value: Module_XIAO-RP2040
+    footprint: fab:SeeedStudio_XIAO_RP2040_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x03
+    footprint: fab:PinHeader_1x03_P2.54mm_Vertical_pinch
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: fab:C_1206
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_1_micro_farad
+    candidate: null
+  - reference: PS2
+    value: R-78B5.0-2.0
+    footprint: R-78B5.0-2.0:CONV_R-78B5.0-2.0
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: Conn_02x04_Odd_Even
+    footprint: fab:PinHeader_2x04_P2.54mm_Vertical_pinch
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_8_pin
+  - reference: C1
+    value: 10uF
+    footprint: fab:C_1206
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: J6
+    value: Conn_01x03
+    footprint: fab:PinHeader_1x03_P2.54mm_Vertical_pinch
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  status: ready
+  width: 37.0056
+  height: 37.0056
+  thickness: 1.6
+  origin:
+  - 121.1972
+  - 44.9972
+  outline:
+  - - - 34.1328
+      - 0.0028
+    - - 18.5028
+      - 0.0028
+  - - - 0.0028
+      - 18.5028
+    - - 0.0028
+      - 33.8728
+  - - - 18.5028
+      - 0.0028
+    - - 3.1328
+      - 0.0028
+  - - - 0.0028
+      - 2.8728
+    - - 0.0238
+      - 2.6255
+    - - 0.0651
+      - 2.3808
+    - - 0.1265
+      - 2.1403
+    - - 0.2076
+      - 1.9058
+    - - 0.3077
+      - 1.6787
+    - - 0.4263
+      - 1.4606
+    - - 0.5624
+      - 1.2531
+    - - 0.7152
+      - 1.0576
+    - - 0.8837
+      - 0.8753
+    - - 1.0666
+      - 0.7076
+    - - 1.2628
+      - 0.5555
+    - - 1.4708
+      - 0.4202
+    - - 1.6893
+      - 0.3025
+    - - 1.9168
+      - 0.2033
+    - - 2.1517
+      - 0.1232
+    - - 2.3924
+      - 0.0627
+    - - 2.6373
+      - 0.0223
+    - - 2.8846
+      - 0.0023
+    - - 3.0028
+      - 0.0
+    - - 3.1328
+      - 0.0028
+  - - - 37.0028
+      - 18.5028
+    - - 37.0028
+      - 3.1328
+  - - - 2.8728
+      - 37.0028
+    - - 18.5028
+      - 37.0028
+  - - - 37.0028
+      - 34.1328
+    - - 37.0028
+      - 18.5028
+  - - - 2.8728
+      - 37.0028
+    - - 2.6255
+      - 36.9818
+    - - 2.3808
+      - 36.9405
+    - - 2.1403
+      - 36.8791
+    - - 1.9058
+      - 36.7981
+    - - 1.6787
+      - 36.6979
+    - - 1.4606
+      - 36.5794
+    - - 1.2531
+      - 36.4432
+    - - 1.0576
+      - 36.2904
+    - - 0.8753
+      - 36.1219
+    - - 0.7076
+      - 35.939
+    - - 0.5555
+      - 35.7429
+    - - 0.4202
+      - 35.5348
+    - - 0.3025
+      - 35.3163
+    - - 0.2033
+      - 35.0889
+    - - 0.1232
+      - 34.854
+    - - 0.0627
+      - 34.6132
+    - - 0.0223
+      - 34.3684
+    - - 0.0023
+      - 34.121
+    - - 0.0
+      - 34.0028
+    - - 0.0028
+      - 33.8728
+  - - - 0.0028
+      - 2.8728
+    - - 0.0028
+      - 18.5028
+  - - - 34.1328
+      - 0.0028
+    - - 34.3801
+      - 0.0238
+    - - 34.6248
+      - 0.0651
+    - - 34.8653
+      - 0.1265
+    - - 35.0999
+      - 0.2076
+    - - 35.327
+      - 0.3077
+    - - 35.545
+      - 0.4263
+    - - 35.7525
+      - 0.5624
+    - - 35.948
+      - 0.7152
+    - - 36.1303
+      - 0.8837
+    - - 36.298
+      - 1.0666
+    - - 36.4501
+      - 1.2628
+    - - 36.5854
+      - 1.4708
+    - - 36.7031
+      - 1.6893
+    - - 36.8024
+      - 1.9168
+    - - 36.8825
+      - 2.1517
+    - - 36.9429
+      - 2.3924
+    - - 36.9833
+      - 2.6373
+    - - 37.0033
+      - 2.8846
+    - - 37.0056
+      - 3.0028
+    - - 37.0028
+      - 3.1328
+  - - - 37.0028
+      - 34.1328
+    - - 36.9818
+      - 34.3801
+    - - 36.9405
+      - 34.6248
+    - - 36.8791
+      - 34.8653
+    - - 36.7981
+      - 35.0999
+    - - 36.6979
+      - 35.327
+    - - 36.5794
+      - 35.545
+    - - 36.4432
+      - 35.7525
+    - - 36.2904
+      - 35.948
+    - - 36.1219
+      - 36.1303
+    - - 35.939
+      - 36.298
+    - - 35.7429
+      - 36.4501
+    - - 35.5348
+      - 36.5854
+    - - 35.3163
+      - 36.7031
+    - - 35.0889
+      - 36.8024
+    - - 34.854
+      - 36.8825
+    - - 34.6132
+      - 36.9429
+    - - 34.3684
+      - 36.9833
+    - - 34.121
+      - 37.0033
+    - - 34.0028
+      - 37.0056
+    - - 33.8728
+      - 37.0028
+  - - - 18.5028
+      - 37.0028
+    - - 33.8728
+      - 37.0028
+  holes:
+  - reference: REF**
+    role: locating
+    x: 3.0028
+    y: 3.0028
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 3.0028
+    y: 34.0028
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 34.0028
+    y: 3.0028
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 34.0028
+    y: 34.0028
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: SERVO_SIG
+    net: SERVO_SIG
+    description: PCB net, function unverified
+    side: front
+    x: 15.0588
+    y: 5.4218
+  - reference: J1
+    pin: '2'
+    name: SERVO_VCC
+    net: SERVO_VCC
+    description: PCB net, function unverified
+    side: front
+    x: 12.5188
+    y: 5.1678
+  - reference: J1
+    pin: '3'
+    name: PWR_GND
+    net: PWR_GND
+    description: PCB net, function unverified
+    side: front
+    x: 9.9788
+    y: 5.4218
+  - reference: J5
+    pin: '1'
+    name: B_P3
+    net: B_P3
+    description: PCB net, function unverified
+    side: front
+    x: 4.9098
+    y: 27.7928
+  - reference: J5
+    pin: '2'
+    name: PWR_5V
+    net: PWR_5V
+    description: PCB net, function unverified
+    side: front
+    x: 2.1158
+    y: 27.7928
+  - reference: J5
+    pin: '3'
+    name: B_TX
+    net: B_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 4.9098
+    y: 25.2528
+  - reference: J5
+    pin: '4'
+    name: PWR_GND
+    net: PWR_GND
+    description: PCB net, function unverified
+    side: front
+    x: 2.1158
+    y: 25.2528
+  - reference: J5
+    pin: '5'
+    name: B_P2
+    net: B_P2
+    description: PCB net, function unverified
+    side: front
+    x: 4.9098
+    y: 22.7128
+  - reference: J5
+    pin: '6'
+    name: PWR_GND
+    net: PWR_GND
+    description: PCB net, function unverified
+    side: front
+    x: 2.1158
+    y: 22.7128
+  - reference: J5
+    pin: '7'
+    name: B_RX
+    net: B_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 4.9098
+    y: 20.1728
+  - reference: J5
+    pin: '8'
+    name: VCC_HIGH
+    net: VCC_HIGH
+    description: PCB net, function unverified
+    side: front
+    x: 2.1158
+    y: 20.1728
+  - reference: J6
+    pin: '1'
+    name: VCC_HIGH
+    net: VCC_HIGH
+    description: PCB net, function unverified
+    side: front
+    x: 2.1158
+    y: 14.7118
+  - reference: J6
+    pin: '2'
+    name: SERVO_VCC
+    net: SERVO_VCC
+    description: PCB net, function unverified
+    side: front
+    x: 2.3698
+    y: 12.1718
+  - reference: J6
+    pin: '3'
+    name: PWR_5V
+    net: PWR_5V
+    description: PCB net, function unverified
+    side: front
+    x: 2.1158
+    y: 9.6318
+# END generated CAD

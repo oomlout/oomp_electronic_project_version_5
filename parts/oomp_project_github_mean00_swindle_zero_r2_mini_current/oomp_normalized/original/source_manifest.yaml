@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/mean00/swindle.git
+upstream_commit: 14e95acf5f6f54420b1685872c2aa596d204f512
+upstream_ref: 14e95acf5f6f54420b1685872c2aa596d204f512
+upstream_design: kicad/rp2040_zero/rev2_mini/zero_r2_mini
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mean00/swindle/14e95acf5f6f54420b1685872c2aa596d204f512/kicad/rp2040_zero/rev2_mini/zero_r2_mini.kicad_pcb
+  sha256: 6abd788cfcb3002a72ea3e31579270193ffea27ed229b12597bc146a7d7cefea
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/mean00/swindle/14e95acf5f6f54420b1685872c2aa596d204f512/kicad/rp2040_zero/rev2_mini/zero_r2_mini.kicad_sch
+  sha256: 0ec59be9f028de95ba894507562adb05daf7dfe4023dad550108a061a52e6b44
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/mean00/swindle/14e95acf5f6f54420b1685872c2aa596d204f512/kicad/rp2040_zero/rev2_mini/zero_r2_mini.kicad_pro
+  sha256: 31aeae97c2a6c7c93c5cea1145942c504c018c897bc45813cabae122397f4a89
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/mean00/swindle/14e95acf5f6f54420b1685872c2aa596d204f512/kicad/rp2040_zero/rev2_mini/sym-lib-table
+  sha256: 54046af44395f3ca786e6c43469fc48f267ad1f165954c1020b01459ca030c63
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mean00/swindle/14e95acf5f6f54420b1685872c2aa596d204f512/README.md
+  sha256: 007f3bbfe97debf19a10b78ccd649b3e5abe7a359595c545741e29d775fadd90
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

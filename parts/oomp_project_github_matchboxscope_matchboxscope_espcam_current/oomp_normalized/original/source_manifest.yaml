@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/Matchboxscope/Matchboxscope.git
+upstream_commit: 1df17f75b73bf3264067642cdbdfa2d5d9d0caa5
+upstream_ref: 1df17f75b73bf3264067642cdbdfa2d5d9d0caa5
+upstream_design: KiCAD/ESP32Anglerfish/libraries/espcam
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Matchboxscope/Matchboxscope/1df17f75b73bf3264067642cdbdfa2d5d9d0caa5/KiCAD/ESP32Anglerfish/libraries/espcam.kicad_pcb
+  sha256: d290740d31b47efa3a6167de95e56f3d3d861cf8c023fc9bf783e1b3fbd13453
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Matchboxscope/Matchboxscope/1df17f75b73bf3264067642cdbdfa2d5d9d0caa5/KiCAD/ESP32Anglerfish/libraries/espcam.sch
+  sha256: fa756d903611d81eb7baf6100a73b2252aeb5bc9edd7a3ade2c84d7af5105972
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Matchboxscope/Matchboxscope/1df17f75b73bf3264067642cdbdfa2d5d9d0caa5/KiCAD/ESP32Anglerfish/libraries/espcam.pro
+  sha256: cf34312f3685a3cbe77dc7d15dc438b69b212577a88c042b5688c8bce60b9ade
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Matchboxscope/Matchboxscope/1df17f75b73bf3264067642cdbdfa2d5d9d0caa5/KiCAD/ESP32Anglerfish/libraries/espcam-cache.lib
+  sha256: 75e2307e2a924548a29bd26a1a94a2d0cbbbb014cf833ad507076dd34f757fb7
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Matchboxscope/Matchboxscope/1df17f75b73bf3264067642cdbdfa2d5d9d0caa5/README.md
+  sha256: 9914e4bb05acbf02f5deaa261d561f1b1d2ea7961d660802fb80f6164d674e7c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

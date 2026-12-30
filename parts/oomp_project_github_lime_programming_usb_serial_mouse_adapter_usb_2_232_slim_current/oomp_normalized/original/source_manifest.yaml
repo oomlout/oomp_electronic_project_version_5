@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/LimeProgramming/USB-serial-mouse-adapter.git
+upstream_commit: 9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab
+upstream_ref: 9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab
+upstream_design: KiCad/Slim/USB-2-232-slim
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/LimeProgramming/USB-serial-mouse-adapter/9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab/KiCad/Slim/USB-2-232-slim.kicad_pcb
+  sha256: feb41341e9b972bbafa3fa6065152769cdfa6db09407b5785b52d2832813fe17
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/LimeProgramming/USB-serial-mouse-adapter/9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab/KiCad/Slim/USB-2-232-slim.sch
+  sha256: 5b464fc6d7ece661b38a675a04450118792aab317ce4fef25aa3c6aa5ebdcf39
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/LimeProgramming/USB-serial-mouse-adapter/9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab/KiCad/Slim/USB-2-232-slim.pro
+  sha256: c35e2ffd7dfc789f98270040d1461aee5dbd41427dc4f26e7f548fbeb3cf0477
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/LimeProgramming/USB-serial-mouse-adapter/9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab/KiCad/Slim/USB-2-232-slim-cache.lib
+  sha256: 4a00e98018bb163dd496cca03cd369c8755643586f8068b284eef7750d6c69fe
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/LimeProgramming/USB-serial-mouse-adapter/9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab/LICENSE
+  sha256: 1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/LimeProgramming/USB-serial-mouse-adapter/9d8004c8cc5f0a4b19f4dc7db74506b0b48741ab/README.md
+  sha256: 8ff5f5ab49ad9cdd1782f5560a5cb5e01ff37dcecf3b2f28ed473cb50d8b0bf7
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

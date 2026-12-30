@@ -1,0 +1,162 @@
+{
+  "count": 4,
+  "components": [
+    {
+      "reference": "IC1",
+      "fields": {
+        "reference": "IC1",
+        "value": "MAX98357AETE+T",
+        "footprint": "NB3_mouth:I2S_DAC-AMP_MAX98357A",
+        "library_id": "NB3_mouth:I2S_DAC-AMP_MAX98357A",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "MAX98357AETE+T",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/IC1.yaml"
+    },
+    {
+      "reference": "J1",
+      "fields": {
+        "reference": "J1",
+        "value": "Conn_02x03_Odd_Even",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical_SMD",
+        "library_id": "Connector_Generic:Conn_02x03_Odd_Even",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector_header",
+          "package_size": null,
+          "value": "Conn_02x03_Odd_Even",
+          "mpn": null
+        },
+        "reasons": [
+          "PCB pad count or mounting type conflicts with the inferred part."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J1.yaml"
+    },
+    {
+      "reference": "J2",
+      "fields": {
+        "reference": "J2",
+        "value": "Conn_02x03_Odd_Even",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical_SMD",
+        "library_id": "Connector_Generic:Conn_02x03_Odd_Even",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector_header",
+          "package_size": null,
+          "value": "Conn_02x03_Odd_Even",
+          "mpn": null
+        },
+        "reasons": [
+          "PCB pad count or mounting type conflicts with the inferred part."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J2.yaml"
+    },
+    {
+      "reference": "R1",
+      "fields": {
+        "reference": "R1",
+        "value": "634k",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "Device:R",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0402_634000_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "634k",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_680000_ohm",
+            "score": 0.7106,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_560000_ohm",
+            "score": 0.693,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_750000_ohm",
+            "score": 0.6797,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_510000_ohm",
+            "score": 0.6646,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_820000_ohm",
+            "score": 0.6526,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R1.yaml"
+    }
+  ]
+}

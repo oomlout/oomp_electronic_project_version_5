@@ -1,0 +1,139 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "DO-214AC"
+		(layer "F.Cu")
+		(descr "http://www.sycelectronica.com.ar/semiconductores/1N4007-SMD.pdf")
+		(property "Reference" "REF**"
+			(at -1.905 -1.905 0)
+			(layer "F.SilkS")
+			(uuid "c2123cb7-8466-4ae0-89be-5249dc4f3a38")
+			(effects
+				(font
+					(size 0.79121 0.79121)
+					(thickness 0.09779)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "DO-214AC"
+			(at -1.143 0.127 0)
+			(layer "F.Fab")
+			(uuid "d3e5f8fa-deb1-4ab5-b92a-9df5afb8b220")
+			(effects
+				(font
+					(size 0.361696 0.361696)
+					(thickness 0.044704)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b90b87f-8e56-46bf-912d-3b2ea049a9fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aac68754-5bcb-48de-b505-ca777e6a5f20")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2.145 -1.35)
+			(end 2.145 -1.35)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4afc251d-0478-49b6-8de1-9ecab3848993")
+		)
+		(fp_line
+			(start -2.145 1.35)
+			(end -2.145 -1.35)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "65c7100d-d5a8-4825-b217-4cf65f134cd1")
+		)
+		(fp_line
+			(start 2.145 -1.35)
+			(end 2.145 1.35)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b1d00ac5-7402-4cf0-a61e-453ee70899f2")
+		)
+		(fp_line
+			(start 2.145 1.35)
+			(end -2.145 1.35)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3272f627-8693-4111-8178-f55243c6d4ef")
+		)
+		(fp_poly
+			(pts
+				(xy -0.381 -0.762) (xy 0.508 0) (xy -0.381 0.762)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "ed9d36c4-000a-44b9-8529-77c65e27b9f0")
+		)
+		(fp_poly
+			(pts
+				(xy -2.159 1.27) (xy 2.159 1.27) (xy 2.159 -1.27) (xy -2.159 -1.27)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.CrtYd")
+			(uuid "9de85e41-4e4c-4a27-a56b-8b3c98c0a625")
+		)
+		(pad "1" smd rect
+			(at -2.042 0 90)
+			(size 1.77 1.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "05cac03f-316b-4dbc-aefe-cc57ebc373f6")
+		)
+		(pad "2" smd rect
+			(at 2.042 0 90)
+			(size 1.77 1.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "787c810a-d651-4ed1-9817-6e9aafc2172e")
+		)
+		(embedded_fonts no)
+	)
+)
