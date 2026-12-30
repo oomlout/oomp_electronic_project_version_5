@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/CoreElectronics/CE-PiicoDev-Expansion-Board-for-Raspberry-Pi-Pico-Non-Recharging.git
+upstream_commit: dee9f61c665bb519afb28b37d82f53a53e063133
+upstream_ref: dee9f61c665bb519afb28b37d82f53a53e063133
+upstream_design: PCB/PiicoDev-Expansion-Board-for-Raspberry-Pi-Pico
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Expansion-Board-for-Raspberry-Pi-Pico-Non-Recharging/dee9f61c665bb519afb28b37d82f53a53e063133/PCB/PiicoDev-Expansion-Board-for-Raspberry-Pi-Pico.kicad_pcb
+  sha256: ff9484bb9cf7c4b8e8afabd302f756e12109a23ecc729d72e668ad1265c75657
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Expansion-Board-for-Raspberry-Pi-Pico-Non-Recharging/dee9f61c665bb519afb28b37d82f53a53e063133/PCB/PiicoDev-Expansion-Board-for-Raspberry-Pi-Pico.kicad_sch
+  sha256: a7ea6d00bce02cf9677bc0eb3d81a9206c552dda62066dcd7a0fec7b02c648c2
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Expansion-Board-for-Raspberry-Pi-Pico-Non-Recharging/dee9f61c665bb519afb28b37d82f53a53e063133/PCB/PiicoDev-Expansion-Board-for-Raspberry-Pi-Pico.kicad_pro
+  sha256: 91de8ad84af3deec7c8d13176841502a3d17a23a148032da40aaf7dd35c85f98
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Expansion-Board-for-Raspberry-Pi-Pico-Non-Recharging/dee9f61c665bb519afb28b37d82f53a53e063133/PCB/sym-lib-table
+  sha256: dd97589c78d00bcc2aed54a6c17a70993015e772f139b96db4ff2d492f5e1ab5
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Expansion-Board-for-Raspberry-Pi-Pico-Non-Recharging/dee9f61c665bb519afb28b37d82f53a53e063133/LICENSE.md
+  sha256: 9c1de95396fd2b522c2f117f5ed07edc0abc4f90f40dc29c53161019b9c9e4a4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-PiicoDev-Expansion-Board-for-Raspberry-Pi-Pico-Non-Recharging/dee9f61c665bb519afb28b37d82f53a53e063133/README.md
+  sha256: 3e53e65b5825ba552ce3b82c10cd8e792a5bede31f0a2112b2256d0742b97b54
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PCB/sym-lib-table
+  footprints: 34
+  symbols: 33
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -49,3 +49,318 @@ catalogue_expansion:
   linked_cad: true
   batch: 29
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d987268a2a99fa8fa846cc7fdb62fcfa1f4d5152e84cbf7b96957c8b583b268b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: be399cc2980f00abd79712e35488ac3c6960749b6f5c3e7f68b62b741ddd3093
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: 'ON'
+    value: LED
+    footprint: LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: U1
+    value: ATECC608A-SSHDA
+    footprint: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 4K7
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_4700_ohm
+    candidate: null
+  - reference: R3
+    value: 4K7
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_4700_ohm
+    candidate: null
+  - reference: R1
+    value: '180'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_180_ohm
+    candidate: null
+  - reference: J1
+    value: Conn_01x04
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  status: ready
+  width: 26.6954
+  height: 22.8219
+  thickness: 1.6
+  origin:
+  - 151.13
+  - 30.48
+  outline:
+  - - - 24.13
+      - 0.0
+    - - 2.54
+      - 0.0
+  - - - 24.1681
+      - 22.8218
+    - - 2.5401
+      - 22.8219
+  - - - 0.0127
+      - 20.32
+    - - 0.0
+      - 2.54
+  - - - 26.6827
+      - 20.3073
+    - - 26.6827
+      - 20.32
+  - - - 24.13
+      - 0.0
+    - - 24.13
+      - 0.0
+    - - 24.3418
+      - 0.0088
+    - - 24.5523
+      - 0.035
+    - - 24.7598
+      - 0.0785
+    - - 24.963
+      - 0.139
+    - - 25.1605
+      - 0.2161
+    - - 25.351
+      - 0.3092
+    - - 25.5331
+      - 0.4177
+    - - 25.7057
+      - 0.5409
+    - - 25.8675
+      - 0.678
+    - - 26.0174
+      - 0.8279
+    - - 26.1545
+      - 0.9897
+    - - 26.2777
+      - 1.1623
+    - - 26.3862
+      - 1.3444
+    - - 26.4793
+      - 1.5349
+    - - 26.5564
+      - 1.7324
+    - - 26.6169
+      - 1.9356
+    - - 26.6604
+      - 2.1431
+    - - 26.6866
+      - 2.3536
+    - - 26.6954
+      - 2.5654
+    - - 26.6954
+      - 2.5654
+  - - - 2.5401
+      - 22.8219
+    - - 2.5273
+      - 22.8219
+    - - 2.3324
+      - 22.8144
+    - - 2.126
+      - 22.7897
+    - - 1.9224
+      - 22.7481
+    - - 1.7229
+      - 22.6898
+    - - 1.5289
+      - 22.6152
+    - - 1.3417
+      - 22.5249
+    - - 1.1626
+      - 22.4194
+    - - 0.9929
+      - 22.2995
+    - - 0.8336
+      - 22.166
+    - - 0.6859
+      - 22.0198
+    - - 0.5507
+      - 21.8618
+    - - 0.4291
+      - 21.6933
+    - - 0.3218
+      - 21.5153
+    - - 0.2296
+      - 21.329
+    - - 0.1531
+      - 21.1358
+    - - 0.0928
+      - 20.9369
+    - - 0.0491
+      - 20.7337
+    - - 0.0223
+      - 20.5276
+    - - 0.0127
+      - 20.32
+  - - - 26.6827
+      - 20.32
+    - - 26.6731
+      - 20.5269
+    - - 26.6465
+      - 20.7324
+    - - 26.6031
+      - 20.9349
+    - - 26.5432
+      - 21.1332
+    - - 26.4671
+      - 21.3259
+    - - 26.3755
+      - 21.5117
+    - - 26.2689
+      - 21.6893
+    - - 26.148
+      - 21.8576
+    - - 26.0136
+      - 22.0153
+    - - 25.8668
+      - 22.1614
+    - - 25.7084
+      - 22.2949
+    - - 25.5395
+      - 22.4149
+    - - 25.3614
+      - 22.5207
+    - - 25.1752
+      - 22.6114
+    - - 24.9821
+      - 22.6865
+    - - 24.7835
+      - 22.7454
+    - - 24.5807
+      - 22.7878
+    - - 24.3751
+      - 22.8133
+    - - 24.1681
+      - 22.8218
+  - - - 26.6954
+      - 2.5654
+    - - 26.6827
+      - 20.3073
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  holes:
+  - reference: REF**
+    role: mounting
+    x: 23.4569
+    y: 3.7211
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  - reference: REF**
+    role: mounting
+    x: 23.2791
+    y: 19.0119
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  - reference: REF**
+    role: mounting
+    x: 3.7338
+    y: 18.9992
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  - reference: REF**
+    role: mounting
+    x: 3.5687
+    y: 3.7338
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 9.906
+    y: 19.304
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 12.446
+    y: 19.304
+  - reference: J1
+    pin: '3'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 14.986
+    y: 19.304
+  - reference: J1
+    pin: '4'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: back
+    x: 17.526
+    y: 19.304
+# END generated CAD

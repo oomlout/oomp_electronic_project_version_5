@@ -1,0 +1,30 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/badge-EKOParty-2024.git
+upstream_commit: 031b11f44fd72afa7243a245d55fa275a200ff34
+upstream_ref: 031b11f44fd72afa7243a245d55fa275a200ff34
+upstream_design: hardware/eko-badge-2024/eko-badge-2024
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-EKOParty-2024/031b11f44fd72afa7243a245d55fa275a200ff34/hardware/eko-badge-2024/eko-badge-2024.kicad_pcb
+  sha256: 75eb714d8f21051023a61cc0f6f192887675af95fccb37f77fc822a9c3638781
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-EKOParty-2024/031b11f44fd72afa7243a245d55fa275a200ff34/hardware/eko-badge-2024/eko-badge-2024.kicad_sch
+  sha256: 25b56f7bb6e1d1f611d69204e8c3b86cd6150b6444dc96841920bd8c6d348ab4
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-EKOParty-2024/031b11f44fd72afa7243a245d55fa275a200ff34/hardware/eko-badge-2024/eko-badge-2024.kicad_pro
+  sha256: ebd3b07441bae1c1525f36f2ad7bda378400a2a246f9f97de7dc60e6a7892677
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-EKOParty-2024/031b11f44fd72afa7243a245d55fa275a200ff34/hardware/eko-badge-2024/fp-lib-table
+  sha256: 5f6a8f0f63b8138cbf07d9a740c36b218df7508c743dc1bdbf49e63a56d6c37e
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-EKOParty-2024/031b11f44fd72afa7243a245d55fa275a200ff34/README.md
+  sha256: 70aa6acc50bb85b9bff0bbe64a44d40e90c53c5fe080bd87ea623270d0e0fd69
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/eko-badge-2024/fp-lib-table
+  footprints: 63
+  symbols: 90
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

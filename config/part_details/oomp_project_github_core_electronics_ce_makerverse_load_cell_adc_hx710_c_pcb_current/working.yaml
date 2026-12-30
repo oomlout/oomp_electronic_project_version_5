@@ -48,3 +48,210 @@ catalogue_expansion:
   linked_cad: true
   batch: 28
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 56db6e24afc10e18327f0f83453ff44763fc991afbaa47db51aa98bc12cebe7d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: cb6d7906926fc6bb0175c3db85e08ff82e07d141eb5e1f62d6580f4888342fa5
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 200R
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_200_ohm
+    candidate: null
+  - reference: R2
+    value: 200R
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_200_ohm
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: U2
+    value: HX710C
+    footprint: Package_SO:SOP-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 200R
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_200_ohm
+    candidate: null
+  - reference: U1
+    value: ME431
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x04
+    footprint: lib:2.54mm_screw_terminal-4-pin-right-entry
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x04
+    footprint: lib:2.54mm_screw_terminal-4-pin-left-entry
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 10u
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: C4
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: 4k7
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: J3
+    value: Conn_01x02
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 16.0
+  thickness: 1.6
+  origin:
+  - 148.9395
+  - 118.878
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 25.4
+      - 0.0
+  - - - 25.4
+      - 0.0
+    - - 25.4
+      - 16.0
+  - - - 0.0
+      - 16.0
+    - - 0.0
+      - 0.0
+  - - - 25.4
+      - 16.0
+    - - 0.0
+      - 16.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: Net-(C4-Pad1)
+    net: Net-(C4-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 1.395
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pad2)
+    net: Net-(J2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 3.935
+  - reference: J2
+    pin: '3'
+    name: Net-(J2-Pad3)
+    net: Net-(J2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 6.475
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.13
+    y: 9.015
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 1.395
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 3.935
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pad3)
+    net: Net-(J1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 6.475
+  - reference: J1
+    pin: '4'
+    name: Net-(J1-Pad4)
+    net: Net-(J1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 9.015
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 14.095
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 11.555
+# END generated CAD

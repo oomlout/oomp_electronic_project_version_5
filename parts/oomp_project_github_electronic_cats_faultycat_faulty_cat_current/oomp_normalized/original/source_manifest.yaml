@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/faultycat.git
+upstream_commit: 0f9a9019314d3eadd4eb2e3ed2bb478396307d0f
+upstream_ref: 0f9a9019314d3eadd4eb2e3ed2bb478396307d0f
+upstream_design: Hardware/FaultyCat
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/faultycat/0f9a9019314d3eadd4eb2e3ed2bb478396307d0f/Hardware/FaultyCat.kicad_pcb
+  sha256: a86844ad4921e5e6742bafa24774e4bd7dc583066bba2ead899ff0e85bb5434d
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/faultycat/0f9a9019314d3eadd4eb2e3ed2bb478396307d0f/Hardware/FaultyCat.kicad_sch
+  sha256: cd68ae116a4b2c1e48d34d962e096f6747b0fa5692709ea1df15abd094f62742
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/faultycat/0f9a9019314d3eadd4eb2e3ed2bb478396307d0f/Hardware/FaultyCat.kicad_pro
+  sha256: 5a0a63c626d3694d1b0ddc99958895378be717143e88031f1b968be4cec49b6d
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/ElectronicCats/faultycat/0f9a9019314d3eadd4eb2e3ed2bb478396307d0f/Hardware/fp-lib-table
+  sha256: 32c8f85f775811087b11a43af179f63336d8f109afd3fd17d33f3421790e9b31
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ElectronicCats/faultycat/0f9a9019314d3eadd4eb2e3ed2bb478396307d0f/LICENSE
+  sha256: 3873dd660d4f2023c5376a213f43948f859b551e0b01fd155befdb7a3597e81b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/faultycat/0f9a9019314d3eadd4eb2e3ed2bb478396307d0f/README.md
+  sha256: 6fa2eae62f9e593ef1d075dd49f07cadb7e7308721851e4a1fa71d81fe0b9e7e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

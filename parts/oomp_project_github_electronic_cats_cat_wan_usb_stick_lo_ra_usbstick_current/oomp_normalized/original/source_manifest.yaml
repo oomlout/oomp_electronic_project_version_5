@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/CatWAN_USB_Stick.git
+upstream_commit: 3312726e9631298836b42776da977647ae35600d
+upstream_ref: 3312726e9631298836b42776da977647ae35600d
+upstream_design: Hw/LoRA_USBStick
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatWAN_USB_Stick/3312726e9631298836b42776da977647ae35600d/Hw/LoRA_USBStick.kicad_pcb
+  sha256: 04360a407423692eca9c513a7c69f64a52cb26cc1732333cdb494f24a4f82287
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatWAN_USB_Stick/3312726e9631298836b42776da977647ae35600d/Hw/LoRA_USBStick.kicad_sch
+  sha256: 453c176b7ab29667e90dd27a676b40d418f4f0c37663a95d16e634bb8cbb375e
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatWAN_USB_Stick/3312726e9631298836b42776da977647ae35600d/Hw/LoRA_USBStick.kicad_pro
+  sha256: 336c06886f153b8f30162f6b5247929586a731ca8aeb35850392f1d24c52f8ce
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatWAN_USB_Stick/3312726e9631298836b42776da977647ae35600d/Hw/fp-lib-table
+  sha256: a08000d240736d3271f3a7255b493365fd6f8035138e3db2411f04e801f24f6d
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatWAN_USB_Stick/3312726e9631298836b42776da977647ae35600d/Hw/sym-lib-table
+  sha256: c14bc368c2e4afcbc5d7e8b64aa15255e16a1ccd6fdfce1d5ba6ce57cdaa152e
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatWAN_USB_Stick/3312726e9631298836b42776da977647ae35600d/LICENSE
+  sha256: 54e404a522e78812a3e2e37f4c293f7cfef167284bdfd95b16453feac4b89071
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatWAN_USB_Stick/3312726e9631298836b42776da977647ae35600d/README.md
+  sha256: 9e3c4827f610136770c65b094a61a52b3b1c71a7cdaeede00cd489d59b893537
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - Hw/fp-lib-table
+  - Hw/sym-lib-table
+  footprints: 36
+  symbols: 84
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

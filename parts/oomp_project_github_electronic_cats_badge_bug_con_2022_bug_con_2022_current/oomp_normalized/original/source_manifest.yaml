@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/Badge-BugCON-2022.git
+upstream_commit: f5a543de0415bf51a27812322a48d341e7c8d7b2
+upstream_ref: f5a543de0415bf51a27812322a48d341e7c8d7b2
+upstream_design: Hardware/BugCON-2022
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Badge-BugCON-2022/f5a543de0415bf51a27812322a48d341e7c8d7b2/Hardware/BugCON-2022.kicad_pcb
+  sha256: 7cbead0d6c92ab23bdde29a9849997c95b0c0d9c9c70cb80ba9f6dcca987c6a7
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Badge-BugCON-2022/f5a543de0415bf51a27812322a48d341e7c8d7b2/Hardware/BugCON-2022.kicad_sch
+  sha256: d681f4946aa4d93237ed0408c5b88ad78ceedd82b05e02446814f23251a4249b
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Badge-BugCON-2022/f5a543de0415bf51a27812322a48d341e7c8d7b2/Hardware/BugCON-2022.kicad_pro
+  sha256: 52e6fd182f076cdbad5dac10affbe3a8b40eae735a846c2b57034d5a8392a7be
+- path: BugCON.pretty/CAPAE1050X250N.kicad_mod
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Badge-BugCON-2022/f5a543de0415bf51a27812322a48d341e7c8d7b2/Hardware/BugCON.pretty/CAPAE1050X250N.kicad_mod
+  sha256: ce930b705647177adddef6e3bd3561fce865502a534c8aa02aad6335048c18d3
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Badge-BugCON-2022/f5a543de0415bf51a27812322a48d341e7c8d7b2/Hardware/fp-lib-table
+  sha256: 39e09b960f12080410534a74200e768fb6b62da08d99e766545707d2107b6be9
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Badge-BugCON-2022/f5a543de0415bf51a27812322a48d341e7c8d7b2/README.md
+  sha256: 6fb2e4403350274bf1980cd13bc7dbc08730d8bec81c7bbabec7397352dee598
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - Hardware/fp-lib-table
+  footprints: 64
+  symbols: 117
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

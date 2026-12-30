@@ -1,0 +1,596 @@
+{
+  "count": 14,
+  "components": [
+    {
+      "reference": "AE1",
+      "fields": {
+        "reference": "AE1",
+        "value": "Antenna_Shield",
+        "footprint": "Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical",
+        "library_id": "Device:Antenna_Shield",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "Antenna_Shield",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/AE1"
+    },
+    {
+      "reference": "F1",
+      "fields": {
+        "reference": "F1",
+        "value": "0.75A",
+        "footprint": "Fuse:Fuse_0603_1608Metric",
+        "library_id": "Device:Fuse_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_fuse_0603_resettable",
+        "inferred": {
+          "kind": "fuse",
+          "package_size": "0603",
+          "value": "0.75A",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_fuse_0402_resettable",
+            "score": 0.3924,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_fuse_0805_resettable",
+            "score": 0.3924,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_fuse_1206_resettable",
+            "score": 0.3924,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_fuse_0603_resettable_bourns_mf_fsmf",
+            "score": 0.3902,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_fuse_1210_resettable",
+            "score": 0.3811,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/F1"
+    },
+    {
+      "reference": "L2",
+      "fields": {
+        "reference": "L2",
+        "value": "6.8nH",
+        "footprint": "Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder",
+        "library_id": "Device:L_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_inductor_0603_6_8_nano_henry",
+        "inferred": {
+          "kind": "inductor",
+          "package_size": "0603",
+          "value": "6.8nH",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0603_56_nano_henry",
+            "score": 0.4128,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0402_6_8_nano_henry",
+            "score": 0.4043,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_15_nano_henry",
+            "score": 0.4037,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_33_nano_henry",
+            "score": 0.4037,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_39_nano_henry",
+            "score": 0.4037,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/L2"
+    },
+    {
+      "reference": "P1",
+      "fields": {
+        "reference": "P1",
+        "value": "USB_C_Plug_USB2.0",
+        "footprint": "Connectors:C393939",
+        "library_id": "HunterCat-NFC-rescue:USB_C_Plug_USB2.0-Connector",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "USB_C_Plug_USB2.0",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+            "score": 0.3947,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
+            "score": 0.3586,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
+            "score": 0.354,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
+            "score": 0.3231,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+            "score": 0.3107,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/P1"
+    },
+    {
+      "reference": "Q1",
+      "fields": {
+        "reference": "Q1",
+        "value": "DMP2004TK-7",
+        "footprint": "Package_TO_SOT_SMD:SOT-523",
+        "library_id": "Device:Q_NMOS_GSD",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "transistor",
+          "package_size": null,
+          "value": "DMP2004TK-7",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_transistor_sot_26_mosfet_complementary_pair_enhancement_mode_20_volt_diodes_incorporated_dmc2700udm_7",
+            "score": 0.1211,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_523_mosfet_p_channel_enhancement_mode_20_volt_2_8_amp_cbi_bc2301t_2_8a",
+            "score": 0.1208,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
+            "score": 0.1187,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_diodes_incorporated_dmg2305ux_7",
+            "score": 0.1184,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_diodes_incorporated_dmg3415u_7",
+            "score": 0.1125,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/Q1"
+    },
+    {
+      "reference": "Q2",
+      "fields": {
+        "reference": "Q2",
+        "value": "DMP2004TK-7",
+        "footprint": "Package_TO_SOT_SMD:SOT-523",
+        "library_id": "Device:Q_NMOS_GSD",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "transistor",
+          "package_size": null,
+          "value": "DMP2004TK-7",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_transistor_sot_26_mosfet_complementary_pair_enhancement_mode_20_volt_diodes_incorporated_dmc2700udm_7",
+            "score": 0.1211,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_523_mosfet_p_channel_enhancement_mode_20_volt_2_8_amp_cbi_bc2301t_2_8a",
+            "score": 0.1208,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_30_volt_diodes_incorporated_dmg2307l_7",
+            "score": 0.1187,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_diodes_incorporated_dmg2305ux_7",
+            "score": 0.1184,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_p_channel_enhancement_mode_20_volt_diodes_incorporated_dmg3415u_7",
+            "score": 0.1125,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/Q2"
+    },
+    {
+      "reference": "SW1",
+      "fields": {
+        "reference": "SW1",
+        "value": "RESET",
+        "footprint": "Button_Switch_SMD:SW_SPST_TL3342",
+        "library_id": "Switch:SW_Push",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "RESET",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/SW1"
+    },
+    {
+      "reference": "SW2",
+      "fields": {
+        "reference": "SW2",
+        "value": "GPIO",
+        "footprint": "Button_Switch_SMD:SW_SPST_TL3342",
+        "library_id": "Switch:SW_Push",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "GPIO",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/SW2"
+    },
+    {
+      "reference": "SW3",
+      "fields": {
+        "reference": "SW3",
+        "value": "On",
+        "footprint": "Footprints:MSK12C02",
+        "library_id": "Switch:SW_DPDT_x2",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "On",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/SW3"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "ESP32-C5-WROOM-1-N4",
+        "footprint": "Footprints:esp32c5wroom1n4",
+        "library_id": "ESP32-C5-WROOM-1U-N8R8:ESP32-C5-WROOM-1U-N8R8",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "ESP32-C5-WROOM-1-N4",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U1"
+    },
+    {
+      "reference": "U3",
+      "fields": {
+        "reference": "U3",
+        "value": "NT3H2111W0FHK",
+        "footprint": "Footprints:XQFN8_NT3H2111_NXP-L",
+        "library_id": "2025-07-29_21-59-33:NT3H2111W0FHK",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "NT3H2111W0FHK",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U3"
+    },
+    {
+      "reference": "U4",
+      "fields": {
+        "reference": "U4",
+        "value": "LNA",
+        "footprint": "Footprints:AT2659S-LSA",
+        "library_id": "Minino:AT2659S_LSA",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "LNA",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U4"
+    },
+    {
+      "reference": "U5",
+      "fields": {
+        "reference": "U5",
+        "value": "GPS",
+        "footprint": "Footprints:GPSM-SMD_ATGM336H",
+        "library_id": "Minino:ATGM336H-6N-74",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "GPS",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U5"
+    },
+    {
+      "reference": "U7",
+      "fields": {
+        "reference": "U7",
+        "value": "TPS2116DRL",
+        "footprint": "Package_TO_SOT_SMD:SOT-583-8",
+        "library_id": "Power_Management:TPS2116DRL",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPS2116DRL",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U7"
+    }
+  ]
+}

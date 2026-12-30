@@ -1,0 +1,31 @@
+# Badge pnwCON 2024
+
+## Getting started
+
+1. Connect Badge via USB to your computer.
+2. Open the serial port indicated for the badge on your computer through a program such as Arduino IDE, Putty or Screen at 115200 bauds.
+3. The badge text should appear in the terminal.
+
+## Tecnologia
+
+- ESP32C6
+- LEDs
+- USB
+
+## Gratitude
+Do you want to say thank you? Tag these companies on social networks and show them your badge, thanks to them it is possible
+
+- [WebSEC](https://www.websec.ca)
+- [ElectronicCats](https://electroniccats.com/)
+
+## License
+
+Electronic Cats invests time and resources providing this open source design, please support Electronic Cats and open-source hardware by purchasing products from Electronic Cats!
+
+Designed by Electronic Cats.
+
+Hardware released under an CERN Open Hardware Licence v1.2. See the LICENSE_HARDWARE file for more information.
+
+Electronic Cats is a registered trademark, please do not use if you sell these PCBs.
+
+May 2024

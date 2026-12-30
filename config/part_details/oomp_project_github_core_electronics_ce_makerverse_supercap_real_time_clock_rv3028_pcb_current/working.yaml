@@ -50,3 +50,193 @@ catalogue_expansion:
   linked_cad: true
   batch: 29
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a18a5c552161c437461c1d2e2135457cd6cae0fccc2402ee921388f56a2f85f0
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 3fa68eaa89176642921f81b3dee6915fb35a691bb7931e4263207e43aedbff2f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C3
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 100k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: R3
+    value: 4k7
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R4
+    value: 4k7
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: Y1
+    value: RV-3028-C7_32.768kHz_1ppm_TA_QC
+    footprint: RTC:RV3028C732768kHz1ppmTAQC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x07_Male
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 4k7
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: C2
+    value: 100mF
+    footprint: RTC:FC_10.5X5.5_
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 4k7
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R6
+    value: 4k7
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  status: ready
+  width: 22.5
+  height: 24.0
+  thickness: 1.6
+  origin:
+  - 106.405
+  - 85.852
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 22.5
+      - 0.0
+  - - - 0.0
+      - 24.0
+    - - 0.0
+      - 0.0
+  - - - 22.5
+      - 24.0
+    - - 0.0
+      - 24.0
+  - - - 22.5
+      - 0.0
+    - - 22.5
+      - 24.0
+  holes:
+  - reference: H1
+    role: mounting
+    x: 2.815
+    y: 3.048
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 2.815
+    y: 20.828
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.595
+    y: 18.288
+  - reference: J1
+    pin: '2'
+    name: EVI
+    net: EVI
+    description: PCB net, function unverified
+    side: front
+    x: 20.595
+    y: 15.748
+  - reference: J1
+    pin: '3'
+    name: CLKOUT
+    net: CLKOUT
+    description: PCB net, function unverified
+    side: front
+    x: 20.595
+    y: 13.208
+  - reference: J1
+    pin: '4'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: front
+    x: 20.595
+    y: 10.668
+  - reference: J1
+    pin: '5'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 20.595
+    y: 8.128
+  - reference: J1
+    pin: '6'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 20.595
+    y: 5.588
+  - reference: J1
+    pin: '7'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 20.595
+    y: 3.048
+# END generated CAD

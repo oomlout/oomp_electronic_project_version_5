@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/CoreElectronics/CE-Makerverse-Motor-Driver-2ch-Bipolar.git
+upstream_commit: 022864618d73be1eac5a2b2c991e826ced1aa790
+upstream_ref: 022864618d73be1eac5a2b2c991e826ced1aa790
+upstream_design: pcb/pcb
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Makerverse-Motor-Driver-2ch-Bipolar/022864618d73be1eac5a2b2c991e826ced1aa790/pcb/pcb.kicad_pcb
+  sha256: b7c2f95ba5647fc55b6f75d58f1d44ea7d1973caef5b9f0a56c13ab9be8091f1
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Makerverse-Motor-Driver-2ch-Bipolar/022864618d73be1eac5a2b2c991e826ced1aa790/pcb/pcb.kicad_sch
+  sha256: a7ed1ff75084ada402491a3c4021ca03b3d7b2cfc698b8ab67759974ddeaaf93
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Makerverse-Motor-Driver-2ch-Bipolar/022864618d73be1eac5a2b2c991e826ced1aa790/pcb/pcb.kicad_pro
+  sha256: d17a1af96f8d5f3842444e0d6ce9f61976ac5bd9f57a115edc3a4c94e075d026
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Makerverse-Motor-Driver-2ch-Bipolar/022864618d73be1eac5a2b2c991e826ced1aa790/pcb/fp-lib-table
+  sha256: 0d0bced62959d2f6e18c95a73166a7658be2ac78561e04520174ab435818d732
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Makerverse-Motor-Driver-2ch-Bipolar/022864618d73be1eac5a2b2c991e826ced1aa790/pcb/sym-lib-table
+  sha256: c326f9514d6c13fd7be1540ed31564a477793e6274986220ab4dbfdcae804308
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Makerverse-Motor-Driver-2ch-Bipolar/022864618d73be1eac5a2b2c991e826ced1aa790/LICENSE.md
+  sha256: 9c1de95396fd2b522c2f117f5ed07edc0abc4f90f40dc29c53161019b9c9e4a4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Makerverse-Motor-Driver-2ch-Bipolar/022864618d73be1eac5a2b2c991e826ced1aa790/README.md
+  sha256: f15c813f9b58040c71e8c9ec61b56a7bd51379b701fbd0f42fd883ca80db1220
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - pcb/fp-lib-table
+  - pcb/sym-lib-table
+  footprints: 45
+  symbols: 58
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

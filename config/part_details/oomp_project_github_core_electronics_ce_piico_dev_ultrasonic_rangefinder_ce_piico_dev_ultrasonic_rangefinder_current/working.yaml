@@ -48,3 +48,443 @@ catalogue_expansion:
   linked_cad: true
   batch: 29
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: fd6522bf2fd11ca55041f352123c19b8e800bd889a619ceecaef2356013e1684
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a9d2084169420ebdc1d396fd3604e13b042e34f4038b885af519edee8fbc2054
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: J1
+    value: ' '
+    footprint: CoreElectronics_Components:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: U1
+    value: ATtiny1616-M
+    footprint: Package_DFN_QFN:VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: J2
+    value: ' '
+    footprint: CoreElectronics_Components:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 120R
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_120_ohm
+    candidate: null
+  - reference: J6
+    value: Conn_01x04_Female
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical_SMD_Pin1Left
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: ID
+    footprint: CoreElectronics_Components:SW_DIP_x04_Slide_CHS-04A1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x05_Male
+    footprint: CoreElectronics_Components:TestPoint_Pad_D1.0mm_x05_Pattern1
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 84.582
+  - 88.646
+  outline:
+  - - - 25.4
+      - 22.4028
+    - - 25.4
+      - 22.4134
+    - - 25.3906
+      - 22.6506
+    - - 25.3606
+      - 22.8967
+    - - 25.3104
+      - 23.1395
+    - - 25.2402
+      - 23.3773
+    - - 25.1505
+      - 23.6085
+    - - 25.0419
+      - 23.8314
+    - - 24.9152
+      - 24.0446
+    - - 24.7713
+      - 24.2465
+    - - 24.6111
+      - 24.4358
+    - - 24.4358
+      - 24.6111
+    - - 24.2465
+      - 24.7713
+    - - 24.0446
+      - 24.9152
+    - - 23.8314
+      - 25.0419
+    - - 23.6085
+      - 25.1505
+    - - 23.3773
+      - 25.2402
+    - - 23.1395
+      - 25.3104
+    - - 22.8967
+      - 25.3606
+    - - 22.6506
+      - 25.3906
+    - - 22.4134
+      - 25.4
+    - - 22.4028
+      - 25.4
+  - - - 2.9464
+      - 25.4
+    - - 2.702
+      - 25.3852
+    - - 2.4595
+      - 25.3506
+    - - 2.2207
+      - 25.2963
+    - - 1.9871
+      - 25.2228
+    - - 1.7603
+      - 25.1305
+    - - 1.5417
+      - 25.0201
+    - - 1.3329
+      - 24.8922
+    - - 1.1351
+      - 24.7477
+    - - 0.9498
+      - 24.5876
+    - - 0.7781
+      - 24.413
+    - - 0.6212
+      - 24.225
+    - - 0.4802
+      - 24.0248
+    - - 0.3559
+      - 23.8138
+    - - 0.2492
+      - 23.5934
+    - - 0.1608
+      - 23.365
+    - - 0.0912
+      - 23.1302
+    - - 0.0411
+      - 22.8905
+    - - 0.0106
+      - 22.6475
+    - - 0.0
+      - 22.4028
+  - - - 22.4028
+      - 25.4
+    - - 2.9464
+      - 25.4
+  - - - 0.0
+      - 22.4028
+    - - 0.0
+      - 3.0
+  - - - 0.0
+      - 3.0
+    - - 0.0102
+      - 2.7523
+    - - 0.0409
+      - 2.5062
+    - - 0.0918
+      - 2.2635
+    - - 0.1625
+      - 2.0259
+    - - 0.2527
+      - 1.7949
+    - - 0.3616
+      - 1.5722
+    - - 0.4885
+      - 1.3592
+    - - 0.6326
+      - 1.1574
+    - - 0.7928
+      - 0.9682
+    - - 0.9682
+      - 0.7928
+    - - 1.1574
+      - 0.6326
+    - - 1.3592
+      - 0.4885
+    - - 1.5722
+      - 0.3616
+    - - 1.7949
+      - 0.2527
+    - - 2.0259
+      - 0.1625
+    - - 2.2635
+      - 0.0918
+    - - 2.5062
+      - 0.0409
+    - - 2.7523
+      - 0.0102
+    - - 3.0
+      - 0.0
+  - - - 22.4
+      - 0.0
+    - - 22.6466
+      - 0.0105
+    - - 22.8915
+      - 0.0412
+    - - 23.133
+      - 0.0919
+    - - 23.3696
+      - 0.1622
+    - - 23.5996
+      - 0.2518
+    - - 23.8214
+      - 0.3599
+    - - 24.0337
+      - 0.4858
+    - - 24.2349
+      - 0.6288
+    - - 24.4237
+      - 0.7877
+    - - 24.5988
+      - 0.9617
+    - - 24.759
+      - 1.1494
+    - - 24.9033
+      - 1.3496
+    - - 25.0306
+      - 1.561
+    - - 25.1402
+      - 1.7821
+    - - 25.2313
+      - 2.0115
+    - - 25.3032
+      - 2.2476
+    - - 25.3555
+      - 2.4888
+    - - 25.3879
+      - 2.7335
+    - - 25.4
+      - 2.98
+  - - - 3.0
+      - 0.0
+    - - 22.4
+      - 0.0
+  - - - 25.4
+      - 2.98
+    - - 25.4
+      - 22.4028
+  holes:
+  - reference: H1
+    role: mounting
+    x: 3.0
+    y: 3.0
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 22.4
+    y: 3.0
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: unplated
+  - reference: H3
+    role: mounting
+    x: 3.0
+    y: 22.4028
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: unplated
+  - reference: H4
+    role: mounting
+    x: 22.4
+    y: 22.4028
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.2766
+    y: 11.2
+  - reference: J1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.2766
+    y: 12.2
+  - reference: J1
+    pin: '3'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.2766
+    y: 13.2
+  - reference: J1
+    pin: '4'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.2766
+    y: 14.2
+  - reference: J1
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.4016
+    y: 15.5
+  - reference: J1
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.4016
+    y: 9.9
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.1234
+    y: 14.2
+  - reference: J2
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 20.1234
+    y: 13.2
+  - reference: J2
+    pin: '3'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 20.1234
+    y: 12.2
+  - reference: J2
+    pin: '4'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 20.1234
+    y: 11.2
+  - reference: J2
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.9984
+    y: 9.9
+  - reference: J2
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.9984
+    y: 15.5
+  - reference: J6
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.89
+    y: 4.935
+  - reference: J6
+    pin: '2'
+    name: /ECHO
+    net: /ECHO
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 1.635
+  - reference: J6
+    pin: '3'
+    name: /TRIG
+    net: /TRIG
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 4.935
+  - reference: J6
+    pin: '4'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.51
+    y: 1.635
+# END generated CAD

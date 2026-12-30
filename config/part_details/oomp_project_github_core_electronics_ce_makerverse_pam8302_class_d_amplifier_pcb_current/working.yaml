@@ -48,3 +48,207 @@ catalogue_expansion:
   linked_cad: true
   batch: 28
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7108b7c8dd1b7314f78e2c51c011a22b61a3b9afb13e5d98256a2a3119735694
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1c5b9d3def21300f4b2e5c194787ffcff5600caddf29a1d8d3ffbf2597e0e6fc
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: FB2
+    value: Ferrite_Bead
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C7
+    value: 1nF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_nano_farad
+    candidate: null
+  - reference: C6
+    value: 1nF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_nano_farad
+    candidate: null
+  - reference: FB1
+    value: Ferrite_Bead
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 4k7
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: U1
+    value: PAM8302AAD
+    footprint: Package_SO:SOP-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x05
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: J2
+    value: Conn_01x02
+    footprint: TerminalBlock_MetzConnect:TerminalBlock_MetzConnect_Type055_RT01502HDWU_1x02_P5.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RV1
+    value: 50k
+    footprint: lib:smdPot
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C3
+    value: 1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R2
+    value: 4k7
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 17.75
+  thickness: 1.6
+  origin:
+  - 10.795
+  - -34.895
+  outline:
+  - - - 25.4
+      - 17.75
+    - - 25.4
+      - 0.0
+  - - - 0.0
+      - 17.75
+    - - 25.4
+      - 17.75
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 17.75
+  - - - 25.4
+      - 0.0
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: H1
+    role: mounting
+    x: 21.59
+    y: 3.145
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /IN
+    net: /IN
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 5.685
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 8.225
+  - reference: J1
+    pin: '3'
+    name: /\SD
+    net: /\SD
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 10.765
+  - reference: J1
+    pin: '4'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 13.305
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 15.845
+  - reference: J2
+    pin: '1'
+    name: Net-(C6-Pad1)
+    net: Net-(C6-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 14.575
+  - reference: J2
+    pin: '2'
+    name: Net-(C7-Pad2)
+    net: Net-(C7-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 9.575
+# END generated CAD

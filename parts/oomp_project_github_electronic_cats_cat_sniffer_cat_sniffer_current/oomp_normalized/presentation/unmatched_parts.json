@@ -1,0 +1,958 @@
+{
+  "count": 20,
+  "components": [
+    {
+      "reference": "BOOT1",
+      "fields": {
+        "reference": "BOOT1",
+        "value": "SW",
+        "footprint": "CatSniffer:TS1088R02026",
+        "library_id": "CatSniffer-rescue:SW_Push-Switch-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "SW",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/BOOT1"
+    },
+    {
+      "reference": "J1",
+      "fields": {
+        "reference": "J1",
+        "value": "Antenna",
+        "footprint": "bast-wan:SMA_EDGE",
+        "library_id": "CatSniffer-rescue:Conn_Coaxial-Connector-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "Antenna",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_sma_edge_mount",
+            "score": 0.2,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_rf_cable_assembly_ipx_to_sma_ipx_connector_with_sma",
+            "score": 0.1077,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header",
+            "score": 0.0923,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_micro_sd_push_push_micro_sd_external_pin",
+            "score": 0.0897,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+            "score": 0.0809,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/J1"
+    },
+    {
+      "reference": "L2",
+      "fields": {
+        "reference": "L2",
+        "value": "6.8uH",
+        "footprint": "Inductor_SMD:L_0603_1608Metric",
+        "library_id": "CatSniffer-rescue:L-Device-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_inductor_0603_6_8_micro_henry",
+        "inferred": {
+          "kind": "inductor",
+          "package_size": "0603",
+          "value": "6.8uH",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0603_10_micro_henry",
+            "score": 0.4145,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
+            "score": 0.4137,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0805_5_6_micro_henry",
+            "score": 0.3962,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_5_6_micro_henry",
+            "score": 0.3962,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_56_nano_henry",
+            "score": 0.3918,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/L2"
+    },
+    {
+      "reference": "L3",
+      "fields": {
+        "reference": "L3",
+        "value": "9.1nH",
+        "footprint": "Inductor_SMD:L_0603_1608Metric",
+        "library_id": "CatSniffer-rescue:L-Device-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_inductor_0603_9_1_nano_henry",
+        "inferred": {
+          "kind": "inductor",
+          "package_size": "0603",
+          "value": "9.1nH",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0603_15_nano_henry",
+            "score": 0.423,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_39_nano_henry",
+            "score": 0.423,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_120_nano_henry",
+            "score": 0.4187,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_33_nano_henry",
+            "score": 0.4139,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_47_nano_henry",
+            "score": 0.4139,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/L3"
+    },
+    {
+      "reference": "L5",
+      "fields": {
+        "reference": "L5",
+        "value": "15uH",
+        "footprint": "Inductor_SMD:L_0603_1608Metric",
+        "library_id": "CatSniffer-rescue:L_Small-Device-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_inductor_0603_15_micro_henry",
+        "inferred": {
+          "kind": "inductor",
+          "package_size": "0603",
+          "value": "15uH",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0603_10_micro_henry",
+            "score": 0.4277,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
+            "score": 0.4091,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_15_nano_henry",
+            "score": 0.4048,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_56_nano_henry",
+            "score": 0.3958,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_120_nano_henry",
+            "score": 0.3918,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/L5"
+    },
+    {
+      "reference": "P1",
+      "fields": {
+        "reference": "P1",
+        "value": "USB_C_Plug_USB2.0",
+        "footprint": "Connectors:C393939",
+        "library_id": "CatSniffer-rescue:USB_C_Plug_USB2.0-Connector-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "USB_C_Plug_USB2.0",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+            "score": 0.3947,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
+            "score": 0.3586,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
+            "score": 0.354,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
+            "score": 0.3231,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+            "score": 0.3107,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/P1"
+    },
+    {
+      "reference": "REF**",
+      "fields": {
+        "reference": "REF**",
+        "value": "HOLE",
+        "footprint": "CatSniffer:HOLE",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "HOLE",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/REF_"
+    },
+    {
+      "reference": "RESET1",
+      "fields": {
+        "reference": "RESET1",
+        "value": "SW",
+        "footprint": "CatSniffer:TS1088R02026",
+        "library_id": "CatSniffer-rescue:SW_Push-Switch-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": null,
+          "value": "SW",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0201_0_ohm",
+            "score": 0.076,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_0_ohm",
+            "score": 0.076,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_ohm",
+            "score": 0.076,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_1_ohm",
+            "score": 0.076,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_2_ohm",
+            "score": 0.076,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/RESET1"
+    },
+    {
+      "reference": "RESET_CC1",
+      "fields": {
+        "reference": "RESET_CC1",
+        "value": "SW",
+        "footprint": "CatSniffer:TS1088R02026",
+        "library_id": "CatSniffer-rescue:SW_Push-Switch-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": null,
+          "value": "SW",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0201_0_ohm",
+            "score": 0.076,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_0_ohm",
+            "score": 0.076,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_ohm",
+            "score": 0.076,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_1_ohm",
+            "score": 0.076,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_2_ohm",
+            "score": 0.076,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/RESET_CC1"
+    },
+    {
+      "reference": "SW1",
+      "fields": {
+        "reference": "SW1",
+        "value": "SW",
+        "footprint": "CatSniffer:TS1088R02026",
+        "library_id": "CatSniffer-rescue:SW_Push-Switch-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "SW",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/SW1"
+    },
+    {
+      "reference": "U2",
+      "fields": {
+        "reference": "U2",
+        "value": "RFSW8006QTR7",
+        "footprint": "CatSniffer:SON50P200X200X90-9N",
+        "library_id": "CatSniffer-rescue:RFSW8006QTR7-electroniccats-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "RFSW8006QTR7",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U2"
+    },
+    {
+      "reference": "U4",
+      "fields": {
+        "reference": "U4",
+        "value": "0900PC15A0036",
+        "footprint": "CatSniffer:0900FM15D0039E",
+        "library_id": "CatSniffer-rescue:0900PC15A0036-Electronic_Cats-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "0900PC15A0036",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U4"
+    },
+    {
+      "reference": "U5",
+      "fields": {
+        "reference": "U5",
+        "value": "0900FM15D0039",
+        "footprint": "CatSniffer:0900FM15D0039E",
+        "library_id": "CatSniffer-rescue:0900FM15D0039-Electronic_Cats-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "0900FM15D0039",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U5"
+    },
+    {
+      "reference": "U6",
+      "fields": {
+        "reference": "U6",
+        "value": "PE42421",
+        "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+        "library_id": "CatSniffer-rescue:MASWSS0115-RF_Switch-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "PE42421",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U6"
+    },
+    {
+      "reference": "U7",
+      "fields": {
+        "reference": "U7",
+        "value": "SX1262IMLTRT",
+        "footprint": "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.65x2.65mm",
+        "library_id": "SX1262IMLTRT:SX1262IMLTRT",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "SX1262IMLTRT",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U7"
+    },
+    {
+      "reference": "U8",
+      "fields": {
+        "reference": "U8",
+        "value": "CC1352P1F3RGZT",
+        "footprint": "Package_DFN_QFN:VQFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm_ThermalVias",
+        "library_id": "CC1352P1F3RGZT:CC1352P1F3RGZT",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "CC1352P1F3RGZT",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U8"
+    },
+    {
+      "reference": "U9",
+      "fields": {
+        "reference": "U9",
+        "value": "W25Q16JV",
+        "footprint": "CatSniffer:W25Q16JVUUIQ",
+        "library_id": "Memory_Flash:W25Q128JVS",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "W25Q16JV",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U9"
+    },
+    {
+      "reference": "Y1",
+      "fields": {
+        "reference": "Y1",
+        "value": "48MHz",
+        "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+        "library_id": "CatSniffer-rescue:Crystal_GND24-Device-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_crystal_3225_surface_mount_4_pin_48_mhz_20_pf",
+        "inferred": {
+          "kind": "crystal",
+          "package_size": null,
+          "value": "48MHz",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_3_579545_mhz_20_pf",
+            "score": 0.4149,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf",
+            "score": 0.3966,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_16_mhz_20_pf",
+            "score": 0.3966,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf_80_ohm_esr",
+            "score": 0.3593,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf",
+            "score": 0.3562,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/Y1"
+    },
+    {
+      "reference": "Y2",
+      "fields": {
+        "reference": "Y2",
+        "value": "32.768kHz",
+        "footprint": "Crystal:Crystal_SMD_2012-2Pin_2.0x1.2mm",
+        "library_id": "CatSniffer-rescue:Crystal-Device-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_crystal_2012_surface_mount_2_pin_32_768_khz_12_5_pf",
+        "inferred": {
+          "kind": "crystal",
+          "package_size": null,
+          "value": "32.768kHz",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf",
+            "score": 0.4235,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf",
+            "score": 0.3642,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_24_576_mhz_20_pf_35_ohm_esr",
+            "score": 0.3341,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_3_6864_mhz_20_pf_160_ohm_esr",
+            "score": 0.3322,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_8_mhz_20_pf_70_ohm_esr",
+            "score": 0.331,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/Y2"
+    },
+    {
+      "reference": "Y3",
+      "fields": {
+        "reference": "Y3",
+        "value": "32Mhz",
+        "footprint": "Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm",
+        "library_id": "CatSniffer-rescue:Crystal_GND24-Device-CatStick-rescue-CatSniffer-rescue",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_crystal_2520_surface_mount_4_pin_32_mhz_20_pf",
+        "inferred": {
+          "kind": "crystal",
+          "package_size": null,
+          "value": "32Mhz",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf",
+            "score": 0.3744,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf",
+            "score": 0.3595,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf",
+            "score": 0.3567,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_16_mhz_20_pf",
+            "score": 0.3533,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_24_mhz_20_pf_35_ohm_esr",
+            "score": 0.3463,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/Y3"
+    }
+  ]
+}

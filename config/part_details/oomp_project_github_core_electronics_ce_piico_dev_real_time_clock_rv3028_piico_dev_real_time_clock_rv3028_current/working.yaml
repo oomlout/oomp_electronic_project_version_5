@@ -61,3 +61,485 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ff5c8be623fb864d05eae7f7cd42b797d8a03f5bd2c11bc3489b734417538088
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: bcb6bbdae0639d598795ea20fc103bc75f934b80cc8641ced0eb393acf2e8b1e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: ' '
+    footprint: Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: J1
+    value: ' '
+    footprint: Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: J4
+    value: Conn_01x07_Male
+    footprint: PiicoDev Real Time Clock RV3028:PinHeader_1x07_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: C2
+    value: 100m, 5V5
+    footprint: CoreElectronics_Components:Kemet_FC_10.5X5.5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 120R
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_120_ohm
+    candidate: null
+  - reference: R7
+    value: 100k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R6
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: Y1
+    value: RV-3028-C7_32.768kHz_1ppm_TA_QC
+    footprint: CoreElectronics_Components:MicroCrystal_RV3028C7
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP1
+    value: TestPoint
+    footprint: PiicoDev Real Time Clock RV3028:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 84.582
+  - 88.646
+  outline:
+  - - - 25.4
+      - 24.13
+    - - 25.4
+      - 24.13
+    - - 25.3957
+      - 24.2349
+    - - 25.3827
+      - 24.339
+    - - 25.3611
+      - 24.4418
+    - - 25.3312
+      - 24.5424
+    - - 25.293
+      - 24.6402
+    - - 25.2469
+      - 24.7345
+    - - 25.1932
+      - 24.8246
+    - - 25.1322
+      - 24.9101
+    - - 25.0644
+      - 24.9901
+    - - 24.9901
+      - 25.0644
+    - - 24.9101
+      - 25.1322
+    - - 24.8246
+      - 25.1932
+    - - 24.7345
+      - 25.2469
+    - - 24.6402
+      - 25.293
+    - - 24.5424
+      - 25.3312
+    - - 24.4418
+      - 25.3611
+    - - 24.339
+      - 25.3827
+    - - 24.2349
+      - 25.3957
+    - - 24.13
+      - 25.4
+    - - 24.13
+      - 25.4
+  - - - 1.27
+      - 25.4
+    - - 1.27
+      - 25.4
+    - - 1.1651
+      - 25.3957
+    - - 1.061
+      - 25.3827
+    - - 0.9582
+      - 25.3611
+    - - 0.8576
+      - 25.3312
+    - - 0.7598
+      - 25.293
+    - - 0.6655
+      - 25.2469
+    - - 0.5754
+      - 25.1932
+    - - 0.4899
+      - 25.1322
+    - - 0.4099
+      - 25.0644
+    - - 0.3356
+      - 24.9901
+    - - 0.2678
+      - 24.9101
+    - - 0.2068
+      - 24.8246
+    - - 0.1531
+      - 24.7345
+    - - 0.107
+      - 24.6402
+    - - 0.0688
+      - 24.5424
+    - - 0.0389
+      - 24.4418
+    - - 0.0173
+      - 24.339
+    - - 0.0043
+      - 24.2349
+    - - 0.0
+      - 24.13
+    - - 0.0
+      - 24.13
+  - - - 24.13
+      - 25.4
+    - - 1.27
+      - 25.4
+  - - - 22.4
+      - 0.0
+    - - 22.6477
+      - 0.0102
+    - - 22.8938
+      - 0.0409
+    - - 23.1365
+      - 0.0918
+    - - 23.3741
+      - 0.1625
+    - - 23.6051
+      - 0.2527
+    - - 23.8278
+      - 0.3616
+    - - 24.0408
+      - 0.4885
+    - - 24.2426
+      - 0.6326
+    - - 24.4318
+      - 0.7928
+    - - 24.6072
+      - 0.9682
+    - - 24.7674
+      - 1.1574
+    - - 24.9115
+      - 1.3592
+    - - 25.0384
+      - 1.5722
+    - - 25.1473
+      - 1.7949
+    - - 25.2375
+      - 2.0259
+    - - 25.3082
+      - 2.2635
+    - - 25.3591
+      - 2.5062
+    - - 25.3898
+      - 2.7523
+    - - 25.4
+      - 3.0
+  - - - 25.4
+      - 3.0
+    - - 25.4
+      - 24.13
+  - - - 3.0
+      - 0.0
+    - - 22.4
+      - 0.0
+  - - - 0.0
+      - 24.13
+    - - 0.0
+      - 3.0
+  - - - 0.0
+      - 3.0
+    - - 0.0102
+      - 2.7523
+    - - 0.0409
+      - 2.5062
+    - - 0.0918
+      - 2.2635
+    - - 0.1625
+      - 2.0259
+    - - 0.2527
+      - 1.7949
+    - - 0.3616
+      - 1.5722
+    - - 0.4885
+      - 1.3592
+    - - 0.6326
+      - 1.1574
+    - - 0.7928
+      - 0.9682
+    - - 0.9682
+      - 0.7928
+    - - 1.1574
+      - 0.6326
+    - - 1.3592
+      - 0.4885
+    - - 1.5722
+      - 0.3616
+    - - 1.7949
+      - 0.2527
+    - - 2.0259
+      - 0.1625
+    - - 2.2635
+      - 0.0918
+    - - 2.5062
+      - 0.0409
+    - - 2.7523
+      - 0.0102
+    - - 3.0
+      - 0.0
+  holes:
+  - reference: H1
+    role: mounting
+    x: 3.0
+    y: 3.0
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 22.4
+    y: 3.0
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.1234
+    y: 14.2
+  - reference: J2
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 20.1234
+    y: 13.2
+  - reference: J2
+    pin: '3'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 20.1234
+    y: 12.2
+  - reference: J2
+    pin: '4'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 20.1234
+    y: 11.2
+  - reference: J2
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.9984
+    y: 15.5
+  - reference: J2
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.9984
+    y: 9.9
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.2766
+    y: 11.2
+  - reference: J1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.2766
+    y: 12.2
+  - reference: J1
+    pin: '3'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.2766
+    y: 13.2
+  - reference: J1
+    pin: '4'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.2766
+    y: 14.2
+  - reference: J1
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.4016
+    y: 15.5
+  - reference: J1
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.4016
+    y: 9.9
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.088
+    y: 24.084
+  - reference: J4
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.628
+    y: 24.084
+  - reference: J4
+    pin: '3'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 10.168
+    y: 24.084
+  - reference: J4
+    pin: '4'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 12.708
+    y: 24.084
+  - reference: J4
+    pin: '5'
+    name: /~{INT}
+    net: /~{INT}
+    description: Interrupt (inferred)
+    side: front
+    x: 15.248
+    y: 24.084
+  - reference: J4
+    pin: '6'
+    name: /CLK
+    net: /CLK
+    description: PCB net, function unverified
+    side: front
+    x: 17.788
+    y: 24.084
+  - reference: J4
+    pin: '7'
+    name: /EVI
+    net: /EVI
+    description: PCB net, function unverified
+    side: front
+    x: 20.328
+    y: 24.084
+# END generated CAD
