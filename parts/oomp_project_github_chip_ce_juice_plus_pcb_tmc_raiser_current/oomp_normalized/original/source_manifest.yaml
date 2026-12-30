@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ChipCE/juice-plus-pcb.git
+upstream_commit: a638b20197b43b7a7d0f0bab76df47310941f46d
+upstream_ref: a638b20197b43b7a7d0f0bab76df47310941f46d
+upstream_design: tmc-raiser/tmc-raiser
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/tmc-raiser/tmc-raiser.kicad_pcb
+  sha256: 6ba1ec0ca5d657ab1d09b5a30d9cda393c60163ac16f1dc0fcf03882bfea4e69
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/tmc-raiser/tmc-raiser.sch
+  sha256: accf83229b2b9024c29c42802f24645274e4580ab23650249d7a5d43ff108a82
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/tmc-raiser/tmc-raiser.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/tmc-raiser/tmc-raiser-cache.lib
+  sha256: afb22d59d6696c92643bbcf423cb4cc7b35b55846f6488fa18fab5e328a04359
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/README.md
+  sha256: 4ac99288191359a4b90229ddbb9b0c5661bbaf146a539df4307bbc62dd8819b4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

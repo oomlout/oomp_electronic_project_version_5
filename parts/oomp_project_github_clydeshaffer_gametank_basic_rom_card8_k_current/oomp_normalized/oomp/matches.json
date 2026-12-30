@@ -1,0 +1,133 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "a8ff468d784ac2fd8e7583328ad5b49f72203ff32e90507e3349c996acdec2f3",
+  "pcb_sha256": "37aa6f6765bd4b741093977b5dbbf60beaac475fbf95e95bc624d429b4a6ee4c",
+  "references": {
+    "#GND1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#P+1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "VCC",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "C1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0805",
+        "value": "C-USC0805",
+        "mpn": null
+      },
+      "reasons": [
+        "The component value could not be normalized into an OOMP ID."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_0805_1_nano_farad",
+          "score": 0.2126,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_1_pico_farad",
+          "score": 0.2126,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_2_nano_farad",
+          "score": 0.2126,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_2_pico_farad",
+          "score": 0.2126,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_3_nano_farad",
+          "score": 0.2126,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        }
+      ]
+    },
+    "ROM0": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": null,
+        "value": "28C64SOIC28",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB pad count or mounting type conflicts with the inferred part."
+      ],
+      "candidates": []
+    },
+    "U$1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GT_CARTGT_CARD",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    }
+  }
+}

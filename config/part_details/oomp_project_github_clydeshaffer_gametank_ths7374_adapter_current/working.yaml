@@ -55,3 +55,115 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 781a40c5b94a3242be46f8f26bed837d9b3bce62cb83084d5cd1c13f39052c42
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 20a3352dabd3c76e255603ba219147b170b64ab8ebd2724a9caab7488fb9c2d8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U$2
+    value: TSH122SID-ADAPTER
+    footprint: working-import-fps:1X06
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: C1
+    value: ''
+    footprint: working-import-fps:C025-024X044
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$1
+    value: THS7374
+    footprint: working-import-fps:TSSOP14
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: ''
+    footprint: working-import-fps:0204_7
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 17.76
+  height: 17.45
+  thickness: 1.6
+  origin:
+  - 201.1145
+  - 139.7761
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 17.45
+  - - - 0.0
+      - 17.45
+    - - 17.76
+      - 17.45
+  - - - 17.76
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 17.76
+      - 17.45
+    - - 17.76
+      - 0.0
+  holes: []
+  pins:
+  - reference: U$2
+    pin: '1'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 3.48
+  - reference: U$2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 3.48
+  - reference: U$2
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 7.62
+    y: 3.48
+  - reference: U$2
+    pin: '4'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 3.48
+  - reference: U$2
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 12.7
+    y: 3.48
+  - reference: U$2
+    pin: '6'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.24
+    y: 3.48
+# END generated CAD

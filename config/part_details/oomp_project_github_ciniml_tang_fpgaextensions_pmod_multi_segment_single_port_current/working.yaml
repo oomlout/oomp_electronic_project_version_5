@@ -59,3 +59,234 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 53445ea578c597f64d869275e93e151aeaba3985a1f8378e4d8303d42c4bc10e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 73665bbe97ba28565d37c25e9fcf1e64ce4178ae6289a7d8637f38a5484192c1
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_02x06_Top_Bottom
+    footprint: local:Conn_Pmod_Spec_B_Thin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: 74HC595
+    footprint: Package_SO:SOIC-16W_5.3x10.2mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: 74HC595
+    footprint: Package_SO:SOIC-16W_5.3x10.2mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: '470'
+    footprint: local:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal_with_1608metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: '470'
+    footprint: local:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal_with_1608metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: OSL60362-LX
+    footprint: local:OSL60362
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: '470'
+    footprint: local:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal_with_1608metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: '470'
+    footprint: local:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal_with_1608metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '470'
+    footprint: local:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal_with_1608metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: '470'
+    footprint: local:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal_with_1608metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 76.56
+  thickness: 1.6
+  origin:
+  - 1.27
+  - -35.56
+  outline:
+  - - - 0.0
+      - 76.56
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 0.0
+      - 2.54
+  - - - 0.0
+      - 76.56
+    - - 20.32
+      - 76.56
+  - - - 17.78
+      - 0.0
+    - - 20.32
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 17.78
+      - 0.0
+  - - - 20.32
+      - 76.56
+    - - 20.32
+      - 2.54
+  holes:
+  - reference: H1
+    role: mounting
+    x: 10.16
+    y: 5.08
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /PMOD0_P1_COM_SER
+    net: /PMOD0_P1_COM_SER
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 70.05
+  - reference: J1
+    pin: '2'
+    name: /PMOD_P2_COM_RCLK
+    net: /PMOD_P2_COM_RCLK
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 70.05
+  - reference: J1
+    pin: '3'
+    name: /PMOD0_P3_SEG_SER
+    net: /PMOD0_P3_SEG_SER
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 70.05
+  - reference: J1
+    pin: '4'
+    name: /PMOD0_P4_SEG_RCLK
+    net: /PMOD0_P4_SEG_RCLK
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 70.05
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 70.05
+  - reference: J1
+    pin: '6'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.51
+    y: 70.05
+  - reference: J1
+    pin: '7'
+    name: /PMOD0_P7_COM_SRCLK
+    net: /PMOD0_P7_COM_SRCLK
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 72.59
+  - reference: J1
+    pin: '8'
+    name: /PMOD0_P8_COM_OE
+    net: /PMOD0_P8_COM_OE
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 72.59
+  - reference: J1
+    pin: '9'
+    name: /PMOD0_P9_SEG_SRCLK
+    net: /PMOD0_P9_SEG_SRCLK
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 72.59
+  - reference: J1
+    pin: '10'
+    name: /PMOD0_P10_SEG_OE
+    net: /PMOD0_P10_SEG_OE
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 72.59
+  - reference: J1
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 72.59
+  - reference: J1
+    pin: '12'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.51
+    y: 72.59
+# END generated CAD

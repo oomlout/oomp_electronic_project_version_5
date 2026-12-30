@@ -61,3 +61,133 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: afa10ef8c1e1f11ec40a6a79c32247d1d44b2839fb2b7afb14cd12569e439853
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7848c225f463cafcc64e94e6664b042d86aa8779eacf0c16211f10c70c1f593d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_02x05_Odd_Even
+    footprint: Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: TMC-step-stick
+    footprint: custom-footprints:TMC-step-stick
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 15.24
+  height: 20.32
+  thickness: 1.6
+  origin:
+  - 152.4
+  - 114.935
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 15.24
+      - 0.0
+  - - - 0.0
+      - 20.32
+    - - 0.0
+      - 0.0
+  - - - 15.24
+      - 0.0
+    - - 15.24
+      - 20.32
+  - - - 15.24
+      - 20.32
+    - - 0.0
+      - 20.32
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: EN
+    net: EN
+    description: Enable (inferred)
+    side: front
+    x: 6.35
+    y: 5.08
+  - reference: J1
+    pin: '2'
+    name: DIAG
+    net: DIAG
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 5.08
+  - reference: J1
+    pin: '3'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 6.35
+    y: 7.62
+  - reference: J1
+    pin: '4'
+    name: STEP
+    net: STEP
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 7.62
+  - reference: J1
+    pin: '5'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 6.35
+    y: 10.16
+  - reference: J1
+    pin: '6'
+    name: DIR
+    net: DIR
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 10.16
+  - reference: J1
+    pin: '7'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 6.35
+    y: 12.7
+  - reference: J1
+    pin: '8'
+    name: VIO
+    net: VIO
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 12.7
+  - reference: J1
+    pin: '9'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 6.35
+    y: 15.24
+  - reference: J1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.89
+    y: 15.24
+# END generated CAD

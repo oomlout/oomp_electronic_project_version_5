@@ -57,3 +57,137 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9541b14f038013f117494eda05cd205441a9aa9c3b56bf118a686fc35fa32c3a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2804d19bae97c9a873b4158e8035e898119f394a8ba69cc860bddb1a86b79418
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J10
+    value: VBUS
+    footprint: ''
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: PWR
+    footprint: cnhardware:SW_SPDT_PCM12
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: LED
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: C7
+    value: 4.7u
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: U3
+    value: '~'
+    footprint: Package_TO_SOT_SMD:SOT-23-5
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R14
+    value: 1k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: C6
+    value: 4.7u
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: R15
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_15000_ohm
+    candidate: null
+  status: ready
+  width: 16.5
+  height: 16.2
+  thickness: 1.6
+  origin:
+  - 101.0
+  - 61.0
+  outline:
+  - - - 0.0
+      - 16.2
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 16.2
+    - - 16.5
+      - 16.2
+  - - - 1.55
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 3.63
+      - 0.0
+    - - 1.55
+      - 0.0
+  - - - 12.87
+      - 0.0
+    - - 3.63
+      - 0.0
+  - - - 14.95
+      - 0.0
+    - - 12.87
+      - 0.0
+  - - - 14.95
+      - 0.0
+    - - 16.5
+      - 0.0
+  - - - 16.5
+      - 0.0
+    - - 16.5
+      - 4.2
+  - - - 16.5
+      - 4.2
+    - - 16.5
+      - 16.2
+  holes:
+  - reference: SW1
+    role: locating
+    x: 5.0
+    y: 2.31
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 8.0
+    y: 2.31
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  pins:
+  - reference: J10
+    pin: '1'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.41
+    y: 1.185
+# END generated CAD

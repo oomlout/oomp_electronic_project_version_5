@@ -57,3 +57,130 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4d8a9016b3d346ec25ec75a740c3fb20c38bf91a69f8f140df8b34ae9fda9980
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0989c45680d454eceba5d066932fe4d66a1cb00e8fd8dc541e9d24eafeedd353
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J10
+    value: VBUS
+    footprint: ''
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 5.1k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_5100_ohm
+    candidate: null
+  - reference: U1
+    value: '~'
+    footprint: cnhardware:WLCSP-9-P0.5mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 1u
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: SW1
+    value: TS
+    footprint: Button_Switch_SMD:SW_SPST_TS-1088-xR020
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: CH32V005D6U6
+    footprint: cnhardware:QFN-12-P0.4-WCH
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  status: ready
+  width: 16.5
+  height: 16.2
+  thickness: 1.6
+  origin:
+  - 101.0
+  - 61.0
+  outline:
+  - - - 0.0
+      - 16.2
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 16.2
+    - - 16.5
+      - 16.2
+  - - - 1.55
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 3.63
+      - 0.0
+    - - 1.55
+      - 0.0
+  - - - 12.87
+      - 0.0
+    - - 3.63
+      - 0.0
+  - - - 14.95
+      - 0.0
+    - - 12.87
+      - 0.0
+  - - - 14.95
+      - 0.0
+    - - 16.5
+      - 0.0
+  - - - 16.5
+      - 0.0
+    - - 16.5
+      - 4.2
+  - - - 16.5
+      - 4.2
+    - - 16.5
+      - 16.2
+  holes: []
+  pins:
+  - reference: J10
+    pin: '1'
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.41
+    y: 1.185
+# END generated CAD

@@ -59,3 +59,210 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 69b4f28673a8d48eaa49145cd60c49d9de171a606b0d41e0af6cecc49f12bd25
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8379617074a3d5fcdac5396a487840ac72b3b2fd3c1242eb8f557fc7fbbc659b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 0,1uF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0603_0_pico_farad
+  - reference: C2
+    value: 10uF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: C3
+    value: 1nF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_nano_farad
+    candidate: null
+  - reference: C4
+    value: 0,1nF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0603_0_pico_farad
+  - reference: C5
+    value: 1nF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_nano_farad
+    candidate: null
+  - reference: J1
+    value: UART
+    footprint: PonchoEDUCIAA_WIFI_BLTH:CON_PALETA_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: Reset
+    footprint: Buttons_Switches_THT:SW_PUSH_6mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: Boot
+    footprint: Buttons_Switches_THT:SW_Micro_SPST
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ESP32-WROOM
+    footprint: PonchoEDUCIAA_WIFI_BLTH:ESP32-WROOM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: XA1
+    value: Conn_Poncho2P_2x_20x2
+    footprint: PonchoEDUCIAA_WIFI_BLTH:Conn_Poncho_Derecha
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '402'
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_402_ohm
+  - reference: R2
+    value: 10k
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R3
+    value: '470'
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_470_ohm
+    candidate: null
+  - reference: R4
+    value: '402'
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_402_ohm
+  - reference: R5
+    value: '402'
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_402_ohm
+  - reference: R6
+    value: '470'
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_470_ohm
+    candidate: null
+  - reference: R7
+    value: 5k
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_5000_ohm
+  - reference: R8
+    value: 5k
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_5000_ohm
+  - reference: D1
+    value: LED_Rojo
+    footprint: LEDs:LED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D2
+    value: LED_Verde
+    footprint: LEDs:LED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D3
+    value: LED_Amarillo
+    footprint: LEDs:LED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  status: ready
+  width: 51.689
+  height: 57.15
+  thickness: 1.6
+  origin:
+  - 134.493
+  - 75.565
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 51.689
+      - 0.0
+  - - - 0.0
+      - 57.15
+    - - 0.0
+      - 0.0
+  - - - 51.689
+      - 0.0
+    - - 51.689
+      - 57.15
+  - - - 51.689
+      - 57.15
+    - - 0.0
+      - 57.15
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 29.337
+    y: 4.445
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 31.877
+    y: 4.445
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 34.417
+    y: 4.445
+# END generated CAD

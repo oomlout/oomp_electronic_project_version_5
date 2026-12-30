@@ -55,3 +55,774 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2b07b7be1e2ff4c42bbbf677ea193755aa0036ee068ce257f0d5e35e5f5e7f02
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: d4efbe3c2f4808bef912ab8453325f3b01cf3f42c6becbf11ff0b27b4e123b0d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: TX24-40R-12ST-H1E
+    footprint: working-import-fps:CON40_2X20_MU_TX24_JAE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: B1
+    value: ARDUINO_MEGA_R3FULL
+    footprint: working-import-fps:ARDUINO_MEGA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: TX25-40P-6ST-H1E
+    footprint: working-import-fps:CON40_2X20_MU_TX25_JAE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 91.44
+  height: 76.2
+  thickness: 1.6
+  origin:
+  - 164.2745
+  - 110.4011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 76.2
+  - - - 0.0
+      - 76.2
+    - - 91.44
+      - 76.2
+  - - - 91.44
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 91.44
+      - 76.2
+    - - 91.44
+      - 0.0
+  holes:
+  - reference: B1
+    role: locating
+    x: 2.54
+    y: 73.66
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: B1
+    role: locating
+    x: 3.81
+    y: 25.4
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: B1
+    role: locating
+    x: 54.61
+    y: 40.64
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: B1
+    role: locating
+    x: 54.61
+    y: 68.58
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: B1
+    role: locating
+    x: 78.74
+    y: 25.4
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: B1
+    role: locating
+    x: 85.09
+    y: 73.66
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 36.83
+    y: 3.175
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.56
+    y: 5.08
+  - reference: J1
+    pin: '3'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 34.29
+    y: 3.175
+  - reference: J1
+    pin: '4'
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 33.02
+    y: 5.08
+  - reference: J1
+    pin: '5'
+    name: N$5
+    net: N$5
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 3.175
+  - reference: J1
+    pin: '6'
+    name: N$6
+    net: N$6
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 5.08
+  - reference: J1
+    pin: '7'
+    name: N$7
+    net: N$7
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 3.175
+  - reference: J1
+    pin: '8'
+    name: N$8
+    net: N$8
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 5.08
+  - reference: J1
+    pin: '9'
+    name: N$9
+    net: N$9
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 3.175
+  - reference: J1
+    pin: '10'
+    name: N$10
+    net: N$10
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 5.08
+  - reference: J1
+    pin: '11'
+    name: N$11
+    net: N$11
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 3.175
+  - reference: J1
+    pin: '12'
+    name: N$12
+    net: N$12
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 5.08
+  - reference: J1
+    pin: '13'
+    name: N$13
+    net: N$13
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 3.175
+  - reference: J1
+    pin: '14'
+    name: N$14
+    net: N$14
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 5.08
+  - reference: J1
+    pin: '15'
+    name: N$15
+    net: N$15
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 3.175
+  - reference: J1
+    pin: '16'
+    name: N$16
+    net: N$16
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 5.08
+  - reference: J1
+    pin: '17'
+    name: N$17
+    net: N$17
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 3.175
+  - reference: J1
+    pin: '18'
+    name: N$18
+    net: N$18
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 5.08
+  - reference: J1
+    pin: '19'
+    name: N$19
+    net: N$19
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 3.175
+  - reference: J1
+    pin: '20'
+    name: N$20
+    net: N$20
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 5.08
+  - reference: J1
+    pin: '21'
+    name: N$21
+    net: N$21
+    description: PCB net, function unverified
+    side: front
+    x: 36.83
+    y: 6.985
+  - reference: J1
+    pin: '22'
+    name: N$22
+    net: N$22
+    description: PCB net, function unverified
+    side: front
+    x: 35.56
+    y: 8.89
+  - reference: J1
+    pin: '23'
+    name: N$23
+    net: N$23
+    description: PCB net, function unverified
+    side: front
+    x: 34.29
+    y: 6.985
+  - reference: J1
+    pin: '24'
+    name: N$24
+    net: N$24
+    description: PCB net, function unverified
+    side: front
+    x: 33.02
+    y: 8.89
+  - reference: J1
+    pin: '25'
+    name: N$25
+    net: N$25
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 6.985
+  - reference: J1
+    pin: '26'
+    name: N$26
+    net: N$26
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 8.89
+  - reference: J1
+    pin: '27'
+    name: N$27
+    net: N$27
+    description: PCB net, function unverified
+    side: front
+    x: 29.21
+    y: 6.985
+  - reference: J1
+    pin: '28'
+    name: N$28
+    net: N$28
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 8.89
+  - reference: J1
+    pin: '29'
+    name: N$29
+    net: N$29
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 6.985
+  - reference: J1
+    pin: '30'
+    name: N$30
+    net: N$30
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 8.89
+  - reference: J1
+    pin: '31'
+    name: N$31
+    net: N$31
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 6.985
+  - reference: J1
+    pin: '32'
+    name: N$32
+    net: N$32
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 8.89
+  - reference: J1
+    pin: '33'
+    name: N$33
+    net: N$33
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 6.985
+  - reference: J1
+    pin: '34'
+    name: N$34
+    net: N$34
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 8.89
+  - reference: J1
+    pin: '35'
+    name: N$35
+    net: N$35
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 6.985
+  - reference: J1
+    pin: '36'
+    name: N$36
+    net: N$36
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 8.89
+  - reference: J1
+    pin: '37'
+    name: N$37
+    net: N$37
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 6.985
+  - reference: J1
+    pin: '38'
+    name: N$38
+    net: N$38
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 8.89
+  - reference: J1
+    pin: '39'
+    name: N$39
+    net: N$39
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 6.985
+  - reference: J1
+    pin: '40'
+    name: N$40
+    net: N$40
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 8.89
+  - reference: J1
+    pin: '41'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.255
+    y: 6.0198
+  - reference: J1
+    pin: '42'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 42.545
+    y: 6.0198
+  - reference: J2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 77.47
+    y: 3.302
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 76.2
+    y: 5.207
+  - reference: J2
+    pin: '3'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: back
+    x: 74.93
+    y: 3.302
+  - reference: J2
+    pin: '4'
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: back
+    x: 73.66
+    y: 5.207
+  - reference: J2
+    pin: '5'
+    name: N$5
+    net: N$5
+    description: PCB net, function unverified
+    side: back
+    x: 72.39
+    y: 3.302
+  - reference: J2
+    pin: '6'
+    name: N$6
+    net: N$6
+    description: PCB net, function unverified
+    side: back
+    x: 71.12
+    y: 5.207
+  - reference: J2
+    pin: '7'
+    name: N$7
+    net: N$7
+    description: PCB net, function unverified
+    side: back
+    x: 69.85
+    y: 3.302
+  - reference: J2
+    pin: '8'
+    name: N$8
+    net: N$8
+    description: PCB net, function unverified
+    side: back
+    x: 68.58
+    y: 5.207
+  - reference: J2
+    pin: '9'
+    name: N$9
+    net: N$9
+    description: PCB net, function unverified
+    side: back
+    x: 67.31
+    y: 3.302
+  - reference: J2
+    pin: '10'
+    name: N$10
+    net: N$10
+    description: PCB net, function unverified
+    side: back
+    x: 66.04
+    y: 5.207
+  - reference: J2
+    pin: '11'
+    name: N$11
+    net: N$11
+    description: PCB net, function unverified
+    side: back
+    x: 64.77
+    y: 3.302
+  - reference: J2
+    pin: '12'
+    name: N$12
+    net: N$12
+    description: PCB net, function unverified
+    side: back
+    x: 63.5
+    y: 5.207
+  - reference: J2
+    pin: '13'
+    name: N$13
+    net: N$13
+    description: PCB net, function unverified
+    side: back
+    x: 62.23
+    y: 3.302
+  - reference: J2
+    pin: '14'
+    name: N$14
+    net: N$14
+    description: PCB net, function unverified
+    side: back
+    x: 60.96
+    y: 5.207
+  - reference: J2
+    pin: '15'
+    name: N$15
+    net: N$15
+    description: PCB net, function unverified
+    side: back
+    x: 59.69
+    y: 3.302
+  - reference: J2
+    pin: '16'
+    name: N$16
+    net: N$16
+    description: PCB net, function unverified
+    side: back
+    x: 58.42
+    y: 5.207
+  - reference: J2
+    pin: '17'
+    name: N$17
+    net: N$17
+    description: PCB net, function unverified
+    side: back
+    x: 57.15
+    y: 3.302
+  - reference: J2
+    pin: '18'
+    name: N$18
+    net: N$18
+    description: PCB net, function unverified
+    side: back
+    x: 55.88
+    y: 5.207
+  - reference: J2
+    pin: '19'
+    name: N$19
+    net: N$19
+    description: PCB net, function unverified
+    side: back
+    x: 54.61
+    y: 3.302
+  - reference: J2
+    pin: '20'
+    name: N$20
+    net: N$20
+    description: PCB net, function unverified
+    side: back
+    x: 53.34
+    y: 5.207
+  - reference: J2
+    pin: '21'
+    name: N$21
+    net: N$21
+    description: PCB net, function unverified
+    side: back
+    x: 77.47
+    y: 7.112
+  - reference: J2
+    pin: '22'
+    name: N$22
+    net: N$22
+    description: PCB net, function unverified
+    side: back
+    x: 76.2
+    y: 9.017
+  - reference: J2
+    pin: '23'
+    name: N$23
+    net: N$23
+    description: PCB net, function unverified
+    side: back
+    x: 74.93
+    y: 7.112
+  - reference: J2
+    pin: '24'
+    name: N$24
+    net: N$24
+    description: PCB net, function unverified
+    side: back
+    x: 73.66
+    y: 9.017
+  - reference: J2
+    pin: '25'
+    name: N$25
+    net: N$25
+    description: PCB net, function unverified
+    side: back
+    x: 72.39
+    y: 7.112
+  - reference: J2
+    pin: '26'
+    name: N$26
+    net: N$26
+    description: PCB net, function unverified
+    side: back
+    x: 71.12
+    y: 9.017
+  - reference: J2
+    pin: '27'
+    name: N$27
+    net: N$27
+    description: PCB net, function unverified
+    side: back
+    x: 69.85
+    y: 7.112
+  - reference: J2
+    pin: '28'
+    name: N$28
+    net: N$28
+    description: PCB net, function unverified
+    side: back
+    x: 68.58
+    y: 9.017
+  - reference: J2
+    pin: '29'
+    name: N$29
+    net: N$29
+    description: PCB net, function unverified
+    side: back
+    x: 67.31
+    y: 7.112
+  - reference: J2
+    pin: '30'
+    name: N$30
+    net: N$30
+    description: PCB net, function unverified
+    side: back
+    x: 66.04
+    y: 9.017
+  - reference: J2
+    pin: '31'
+    name: N$31
+    net: N$31
+    description: PCB net, function unverified
+    side: back
+    x: 64.77
+    y: 7.112
+  - reference: J2
+    pin: '32'
+    name: N$32
+    net: N$32
+    description: PCB net, function unverified
+    side: back
+    x: 63.5
+    y: 9.017
+  - reference: J2
+    pin: '33'
+    name: N$33
+    net: N$33
+    description: PCB net, function unverified
+    side: back
+    x: 62.23
+    y: 7.112
+  - reference: J2
+    pin: '34'
+    name: N$34
+    net: N$34
+    description: PCB net, function unverified
+    side: back
+    x: 60.96
+    y: 9.017
+  - reference: J2
+    pin: '35'
+    name: N$35
+    net: N$35
+    description: PCB net, function unverified
+    side: back
+    x: 59.69
+    y: 7.112
+  - reference: J2
+    pin: '36'
+    name: N$36
+    net: N$36
+    description: PCB net, function unverified
+    side: back
+    x: 58.42
+    y: 9.017
+  - reference: J2
+    pin: '37'
+    name: N$37
+    net: N$37
+    description: PCB net, function unverified
+    side: back
+    x: 57.15
+    y: 7.112
+  - reference: J2
+    pin: '38'
+    name: N$38
+    net: N$38
+    description: PCB net, function unverified
+    side: back
+    x: 55.88
+    y: 9.017
+  - reference: J2
+    pin: '39'
+    name: N$39
+    net: N$39
+    description: PCB net, function unverified
+    side: back
+    x: 54.61
+    y: 7.112
+  - reference: J2
+    pin: '40'
+    name: N$40
+    net: N$40
+    description: PCB net, function unverified
+    side: back
+    x: 53.34
+    y: 9.017
+  - reference: J2
+    pin: '41'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 48.895
+    y: 6.1722
+  - reference: J2
+    pin: '42'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 83.185
+    y: 6.1722
+# END generated CAD

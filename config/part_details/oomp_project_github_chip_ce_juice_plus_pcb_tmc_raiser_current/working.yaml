@@ -61,3 +61,205 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 3fc9d90a0ae014f7ed64bc907f03ddcfdf60ba52b8d6de45c3c11de84a27cf44
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 329b973cfbe6f0bc6f27bd15b37fd64f9e7cf0bc50e8966d040b0fa6fa70631d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100u
+    footprint: Capacitor_SMD:C_Elec_10x10.2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CONN1
+    value: header_2x4
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_8_pin
+  - reference: J1
+    value: Conn_01x02_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: U1
+    value: TMC-step-stick
+    footprint: custom-footprints:TMC-step-stick
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J3
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  status: ready
+  width: 15.748
+  height: 23.368
+  thickness: 1.6
+  origin:
+  - 100.076
+  - 49.276
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 15.748
+      - 0.0
+  - - - 0.0
+      - 23.368
+    - - 0.0
+      - 0.0
+  - - - 15.748
+      - 0.0
+    - - 15.748
+      - 23.368
+  - - - 15.748
+      - 23.368
+    - - 0.0
+      - 23.368
+  holes: []
+  pins:
+  - reference: CONN1
+    pin: '1'
+    name: Net-(CONN1-Pad1)
+    net: Net-(CONN1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 11.684
+    y: 19.304
+  - reference: CONN1
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.684
+    y: 21.844
+  - reference: CONN1
+    pin: '3'
+    name: Net-(CONN1-Pad3)
+    net: Net-(CONN1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 9.144
+    y: 19.304
+  - reference: CONN1
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 9.144
+    y: 21.844
+  - reference: CONN1
+    pin: '5'
+    name: Net-(CONN1-Pad5)
+    net: Net-(CONN1-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 6.604
+    y: 19.304
+  - reference: CONN1
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.604
+    y: 21.844
+  - reference: CONN1
+    pin: '7'
+    name: Net-(CONN1-Pad7)
+    net: Net-(CONN1-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 4.064
+    y: 19.304
+  - reference: CONN1
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.064
+    y: 21.844
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 9.144
+    y: 1.524
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 11.684
+    y: 1.524
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.224
+    y: 21.844
+  - reference: J3
+    pin: '1'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 21.844
+# END generated CAD

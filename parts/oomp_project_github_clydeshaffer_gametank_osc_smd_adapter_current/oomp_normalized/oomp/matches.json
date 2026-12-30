@@ -1,0 +1,94 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "09dd2062113f2fa64266c09d0849bf1e2624e8a0f9d5d06ecebb5f565135bd56",
+  "pcb_sha256": "f19a1dbbe1b461359a476806c70da78330065d6b95ff2d345bd4ad2265a17990",
+  "references": {
+    "SJ1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "SJ",
+        "mpn": null
+      },
+      "reasons": [
+        "Two exposed solder-jumper lands."
+      ],
+      "candidates": []
+    },
+    "U$1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "OSC2",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "U$2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "OSCILLATORMODULEDIL14",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_led_0201",
+          "score": 0.1862,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0402",
+          "score": 0.1862,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_1206",
+          "score": 0.1862,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_10_mm",
+          "score": 0.1747,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0603",
+          "score": 0.1688,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    }
+  }
+}

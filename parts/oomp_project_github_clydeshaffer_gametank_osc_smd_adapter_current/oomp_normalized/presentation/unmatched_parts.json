@@ -1,0 +1,99 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "U$1",
+      "fields": {
+        "reference": "U$1",
+        "value": "OSC2",
+        "footprint": "OSCPADS",
+        "library_id": "working-eagle-import:OSC2",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "OSC2",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U_1.yaml"
+    },
+    {
+      "reference": "U$2",
+      "fields": {
+        "reference": "U$2",
+        "value": "OSCILLATORMODULEDIL14",
+        "footprint": "CRYSTAL800MIL",
+        "library_id": "working-eagle-import:OSCILLATORMODULEDIL14",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "led",
+          "package_size": null,
+          "value": "OSCILLATORMODULEDIL14",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_led_0201",
+            "score": 0.1862,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_0402",
+            "score": 0.1862,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_1206",
+            "score": 0.1862,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_10_mm",
+            "score": 0.1747,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_0603",
+            "score": 0.1688,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/U_2.yaml"
+    }
+  ]
+}

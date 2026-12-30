@@ -59,3 +59,1322 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6c9e073b528067ecbbb23be1885dea31cad9998eb6615a8f7e4fb5bd31bda589
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: d15373f43f4eb272a324e8e30993a10b335bb1310d59231a623403274a8a61b0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J5
+    value: Conn_01x20
+    footprint: Library:TE_5-5530843-0
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x20
+    footprint: Library:TE_5-5530843-0
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J7
+    value: Conn_01x26_Shielded
+    footprint: Library:DB26MALE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x20
+    footprint: Library:TE_5-5530843-0
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x20
+    footprint: Library:TE_5-5530843-0
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: Conn_01x20
+    footprint: Library:TE_5-5530843-0
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: Conn_01x20
+    footprint: Library:TE_5-5530843-0
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 160.0
+  height: 52.0
+  thickness: 1.6
+  origin:
+  - 50.0
+  - 75.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 160.0
+      - 0.0
+    - - 160.0
+      - 52.0
+    - - 0.0
+      - 52.0
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: H1
+    role: mounting
+    x: 5.0
+    y: 25.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: H5
+    role: mounting
+    x: 140.0
+    y: 5.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: H6
+    role: mounting
+    x: 100.0
+    y: 5.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: H8
+    role: mounting
+    x: 20.0
+    y: 5.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: H3
+    role: mounting
+    x: 100.0
+    y: 45.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: H4
+    role: mounting
+    x: 140.0
+    y: 45.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: H7
+    role: mounting
+    x: 60.0
+    y: 5.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: H2
+    role: mounting
+    x: 60.0
+    y: 45.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  pins:
+  - reference: J5
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 132.4257
+    y: 36.43
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 127.5743
+    y: 36.43
+  - reference: J5
+    pin: '3'
+    name: VNMI
+    net: VNMI
+    description: PCB net, function unverified
+    side: front
+    x: 132.4257
+    y: 33.89
+  - reference: J5
+    pin: '4'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 127.5743
+    y: 33.89
+  - reference: J5
+    pin: '5'
+    name: /PA3
+    net: /PA3
+    description: PCB net, function unverified
+    side: front
+    x: 132.4257
+    y: 31.35
+  - reference: J5
+    pin: '6'
+    name: /PA4
+    net: /PA4
+    description: PCB net, function unverified
+    side: front
+    x: 127.5743
+    y: 31.35
+  - reference: J5
+    pin: '7'
+    name: /PA5
+    net: /PA5
+    description: PCB net, function unverified
+    side: front
+    x: 132.4257
+    y: 28.81
+  - reference: J5
+    pin: '8'
+    name: /PA6
+    net: /PA6
+    description: PCB net, function unverified
+    side: front
+    x: 127.5743
+    y: 28.81
+  - reference: J5
+    pin: '9'
+    name: /CA1
+    net: /CA1
+    description: PCB net, function unverified
+    side: front
+    x: 132.4257
+    y: 26.27
+  - reference: J5
+    pin: '10'
+    name: /CA2
+    net: /CA2
+    description: PCB net, function unverified
+    side: front
+    x: 127.5743
+    y: 26.27
+  - reference: J5
+    pin: '11'
+    name: /CB1
+    net: /CB1
+    description: PCB net, function unverified
+    side: front
+    x: 132.4257
+    y: 23.73
+  - reference: J5
+    pin: '12'
+    name: /CB2
+    net: /CB2
+    description: PCB net, function unverified
+    side: front
+    x: 127.5743
+    y: 23.73
+  - reference: J5
+    pin: '13'
+    name: /PB0
+    net: /PB0
+    description: PCB net, function unverified
+    side: front
+    x: 132.4257
+    y: 21.19
+  - reference: J5
+    pin: '14'
+    name: /PB1
+    net: /PB1
+    description: PCB net, function unverified
+    side: front
+    x: 127.5743
+    y: 21.19
+  - reference: J5
+    pin: '15'
+    name: /PB2
+    net: /PB2
+    description: PCB net, function unverified
+    side: front
+    x: 132.4257
+    y: 18.65
+  - reference: J5
+    pin: '16'
+    name: /PB3
+    net: /PB3
+    description: PCB net, function unverified
+    side: front
+    x: 127.5743
+    y: 18.65
+  - reference: J5
+    pin: '17'
+    name: /PB4
+    net: /PB4
+    description: PCB net, function unverified
+    side: front
+    x: 132.4257
+    y: 16.11
+  - reference: J5
+    pin: '18'
+    name: /PB5
+    net: /PB5
+    description: PCB net, function unverified
+    side: front
+    x: 127.5743
+    y: 16.11
+  - reference: J5
+    pin: '19'
+    name: /PB6
+    net: /PB6
+    description: PCB net, function unverified
+    side: front
+    x: 132.4257
+    y: 13.57
+  - reference: J5
+    pin: '20'
+    name: /PB7
+    net: /PB7
+    description: PCB net, function unverified
+    side: front
+    x: 127.5743
+    y: 13.57
+  - reference: J2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 72.4257
+    y: 36.43
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 67.5743
+    y: 36.43
+  - reference: J2
+    pin: '3'
+    name: VNMI
+    net: VNMI
+    description: PCB net, function unverified
+    side: front
+    x: 72.4257
+    y: 33.89
+  - reference: J2
+    pin: '4'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 67.5743
+    y: 33.89
+  - reference: J2
+    pin: '5'
+    name: /PA3
+    net: /PA3
+    description: PCB net, function unverified
+    side: front
+    x: 72.4257
+    y: 31.35
+  - reference: J2
+    pin: '6'
+    name: /PA4
+    net: /PA4
+    description: PCB net, function unverified
+    side: front
+    x: 67.5743
+    y: 31.35
+  - reference: J2
+    pin: '7'
+    name: /PA5
+    net: /PA5
+    description: PCB net, function unverified
+    side: front
+    x: 72.4257
+    y: 28.81
+  - reference: J2
+    pin: '8'
+    name: /PA6
+    net: /PA6
+    description: PCB net, function unverified
+    side: front
+    x: 67.5743
+    y: 28.81
+  - reference: J2
+    pin: '9'
+    name: /CA1
+    net: /CA1
+    description: PCB net, function unverified
+    side: front
+    x: 72.4257
+    y: 26.27
+  - reference: J2
+    pin: '10'
+    name: /CA2
+    net: /CA2
+    description: PCB net, function unverified
+    side: front
+    x: 67.5743
+    y: 26.27
+  - reference: J2
+    pin: '11'
+    name: /CB1
+    net: /CB1
+    description: PCB net, function unverified
+    side: front
+    x: 72.4257
+    y: 23.73
+  - reference: J2
+    pin: '12'
+    name: /CB2
+    net: /CB2
+    description: PCB net, function unverified
+    side: front
+    x: 67.5743
+    y: 23.73
+  - reference: J2
+    pin: '13'
+    name: /PB0
+    net: /PB0
+    description: PCB net, function unverified
+    side: front
+    x: 72.4257
+    y: 21.19
+  - reference: J2
+    pin: '14'
+    name: /PB1
+    net: /PB1
+    description: PCB net, function unverified
+    side: front
+    x: 67.5743
+    y: 21.19
+  - reference: J2
+    pin: '15'
+    name: /PB2
+    net: /PB2
+    description: PCB net, function unverified
+    side: front
+    x: 72.4257
+    y: 18.65
+  - reference: J2
+    pin: '16'
+    name: /PB3
+    net: /PB3
+    description: PCB net, function unverified
+    side: front
+    x: 67.5743
+    y: 18.65
+  - reference: J2
+    pin: '17'
+    name: /PB4
+    net: /PB4
+    description: PCB net, function unverified
+    side: front
+    x: 72.4257
+    y: 16.11
+  - reference: J2
+    pin: '18'
+    name: /PB5
+    net: /PB5
+    description: PCB net, function unverified
+    side: front
+    x: 67.5743
+    y: 16.11
+  - reference: J2
+    pin: '19'
+    name: /PB6
+    net: /PB6
+    description: PCB net, function unverified
+    side: front
+    x: 72.4257
+    y: 13.57
+  - reference: J2
+    pin: '20'
+    name: /PB7
+    net: /PB7
+    description: PCB net, function unverified
+    side: front
+    x: 67.5743
+    y: 13.57
+  - reference: J7
+    pin: '1'
+    name: /R{slash}~{W}
+    net: /R{slash}~{W}
+    description: PCB net, function unverified
+    side: front
+    x: 11.565
+    y: 38.38
+  - reference: J7
+    pin: '2'
+    name: /sync
+    net: /sync
+    description: PCB net, function unverified
+    side: front
+    x: 13.855
+    y: 38.38
+  - reference: J7
+    pin: '3'
+    name: CLK28
+    net: CLK28
+    description: PCB net, function unverified
+    side: front
+    x: 16.145
+    y: 38.38
+  - reference: J7
+    pin: '4'
+    name: VNMI
+    net: VNMI
+    description: PCB net, function unverified
+    side: front
+    x: 18.435
+    y: 38.38
+  - reference: J7
+    pin: '5'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 20.725
+    y: 38.38
+  - reference: J7
+    pin: '6'
+    name: /BusEnable
+    net: /BusEnable
+    description: PCB net, function unverified
+    side: front
+    x: 23.015
+    y: 38.38
+  - reference: J7
+    pin: '7'
+    name: /MemLock
+    net: /MemLock
+    description: PCB net, function unverified
+    side: front
+    x: 25.305
+    y: 38.38
+  - reference: J7
+    pin: '8'
+    name: /A15
+    net: /A15
+    description: PCB net, function unverified
+    side: front
+    x: 27.595
+    y: 38.38
+  - reference: J7
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.885
+    y: 38.38
+  - reference: J7
+    pin: '10'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.42
+    y: 40.92
+  - reference: J7
+    pin: '11'
+    name: /PA3
+    net: /PA3
+    description: PCB net, function unverified
+    side: front
+    x: 12.71
+    y: 40.92
+  - reference: J7
+    pin: '12'
+    name: /PA4
+    net: /PA4
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 40.92
+  - reference: J7
+    pin: '13'
+    name: /PA5
+    net: /PA5
+    description: PCB net, function unverified
+    side: front
+    x: 17.29
+    y: 40.92
+  - reference: J7
+    pin: '14'
+    name: /PA6
+    net: /PA6
+    description: PCB net, function unverified
+    side: front
+    x: 19.58
+    y: 40.92
+  - reference: J7
+    pin: '15'
+    name: /CA1
+    net: /CA1
+    description: PCB net, function unverified
+    side: front
+    x: 21.87
+    y: 40.92
+  - reference: J7
+    pin: '16'
+    name: /CA2
+    net: /CA2
+    description: PCB net, function unverified
+    side: front
+    x: 24.16
+    y: 40.92
+  - reference: J7
+    pin: '17'
+    name: /CB1
+    net: /CB1
+    description: PCB net, function unverified
+    side: front
+    x: 26.45
+    y: 40.92
+  - reference: J7
+    pin: '18'
+    name: /CB2
+    net: /CB2
+    description: PCB net, function unverified
+    side: front
+    x: 28.74
+    y: 40.92
+  - reference: J7
+    pin: '19'
+    name: /PB0
+    net: /PB0
+    description: PCB net, function unverified
+    side: front
+    x: 11.565
+    y: 43.46
+  - reference: J7
+    pin: '20'
+    name: /PB1
+    net: /PB1
+    description: PCB net, function unverified
+    side: front
+    x: 13.855
+    y: 43.46
+  - reference: J7
+    pin: '21'
+    name: /PB2
+    net: /PB2
+    description: PCB net, function unverified
+    side: front
+    x: 16.145
+    y: 43.46
+  - reference: J7
+    pin: '22'
+    name: /PB3
+    net: /PB3
+    description: PCB net, function unverified
+    side: front
+    x: 18.435
+    y: 43.46
+  - reference: J7
+    pin: '23'
+    name: /PB4
+    net: /PB4
+    description: PCB net, function unverified
+    side: front
+    x: 20.725
+    y: 43.46
+  - reference: J7
+    pin: '24'
+    name: /PB5
+    net: /PB5
+    description: PCB net, function unverified
+    side: front
+    x: 23.015
+    y: 43.46
+  - reference: J7
+    pin: '25'
+    name: /PB6
+    net: /PB6
+    description: PCB net, function unverified
+    side: front
+    x: 25.305
+    y: 43.46
+  - reference: J7
+    pin: '26'
+    name: /PB7
+    net: /PB7
+    description: PCB net, function unverified
+    side: front
+    x: 27.595
+    y: 43.46
+  - reference: J7
+    pin: SH
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.55
+    y: 40.92
+  - reference: J7
+    pin: SH
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.875
+    y: 40.92
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 52.4257
+    y: 36.43
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 47.5743
+    y: 36.43
+  - reference: J1
+    pin: '3'
+    name: VNMI
+    net: VNMI
+    description: PCB net, function unverified
+    side: front
+    x: 52.4257
+    y: 33.89
+  - reference: J1
+    pin: '4'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 47.5743
+    y: 33.89
+  - reference: J1
+    pin: '5'
+    name: /PA3
+    net: /PA3
+    description: PCB net, function unverified
+    side: front
+    x: 52.4257
+    y: 31.35
+  - reference: J1
+    pin: '6'
+    name: /PA4
+    net: /PA4
+    description: PCB net, function unverified
+    side: front
+    x: 47.5743
+    y: 31.35
+  - reference: J1
+    pin: '7'
+    name: /PA5
+    net: /PA5
+    description: PCB net, function unverified
+    side: front
+    x: 52.4257
+    y: 28.81
+  - reference: J1
+    pin: '8'
+    name: /PA6
+    net: /PA6
+    description: PCB net, function unverified
+    side: front
+    x: 47.5743
+    y: 28.81
+  - reference: J1
+    pin: '9'
+    name: /CA1
+    net: /CA1
+    description: PCB net, function unverified
+    side: front
+    x: 52.4257
+    y: 26.27
+  - reference: J1
+    pin: '10'
+    name: /CA2
+    net: /CA2
+    description: PCB net, function unverified
+    side: front
+    x: 47.5743
+    y: 26.27
+  - reference: J1
+    pin: '11'
+    name: /CB1
+    net: /CB1
+    description: PCB net, function unverified
+    side: front
+    x: 52.4257
+    y: 23.73
+  - reference: J1
+    pin: '12'
+    name: /CB2
+    net: /CB2
+    description: PCB net, function unverified
+    side: front
+    x: 47.5743
+    y: 23.73
+  - reference: J1
+    pin: '13'
+    name: /PB0
+    net: /PB0
+    description: PCB net, function unverified
+    side: front
+    x: 52.4257
+    y: 21.19
+  - reference: J1
+    pin: '14'
+    name: /PB1
+    net: /PB1
+    description: PCB net, function unverified
+    side: front
+    x: 47.5743
+    y: 21.19
+  - reference: J1
+    pin: '15'
+    name: /PB2
+    net: /PB2
+    description: PCB net, function unverified
+    side: front
+    x: 52.4257
+    y: 18.65
+  - reference: J1
+    pin: '16'
+    name: /PB3
+    net: /PB3
+    description: PCB net, function unverified
+    side: front
+    x: 47.5743
+    y: 18.65
+  - reference: J1
+    pin: '17'
+    name: /PB4
+    net: /PB4
+    description: PCB net, function unverified
+    side: front
+    x: 52.4257
+    y: 16.11
+  - reference: J1
+    pin: '18'
+    name: /PB5
+    net: /PB5
+    description: PCB net, function unverified
+    side: front
+    x: 47.5743
+    y: 16.11
+  - reference: J1
+    pin: '19'
+    name: /PB6
+    net: /PB6
+    description: PCB net, function unverified
+    side: front
+    x: 52.4257
+    y: 13.57
+  - reference: J1
+    pin: '20'
+    name: /PB7
+    net: /PB7
+    description: PCB net, function unverified
+    side: front
+    x: 47.5743
+    y: 13.57
+  - reference: J3
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 92.4257
+    y: 36.43
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 87.5743
+    y: 36.43
+  - reference: J3
+    pin: '3'
+    name: VNMI
+    net: VNMI
+    description: PCB net, function unverified
+    side: front
+    x: 92.4257
+    y: 33.89
+  - reference: J3
+    pin: '4'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 87.5743
+    y: 33.89
+  - reference: J3
+    pin: '5'
+    name: /PA3
+    net: /PA3
+    description: PCB net, function unverified
+    side: front
+    x: 92.4257
+    y: 31.35
+  - reference: J3
+    pin: '6'
+    name: /PA4
+    net: /PA4
+    description: PCB net, function unverified
+    side: front
+    x: 87.5743
+    y: 31.35
+  - reference: J3
+    pin: '7'
+    name: /PA5
+    net: /PA5
+    description: PCB net, function unverified
+    side: front
+    x: 92.4257
+    y: 28.81
+  - reference: J3
+    pin: '8'
+    name: /PA6
+    net: /PA6
+    description: PCB net, function unverified
+    side: front
+    x: 87.5743
+    y: 28.81
+  - reference: J3
+    pin: '9'
+    name: /CA1
+    net: /CA1
+    description: PCB net, function unverified
+    side: front
+    x: 92.4257
+    y: 26.27
+  - reference: J3
+    pin: '10'
+    name: /CA2
+    net: /CA2
+    description: PCB net, function unverified
+    side: front
+    x: 87.5743
+    y: 26.27
+  - reference: J3
+    pin: '11'
+    name: /CB1
+    net: /CB1
+    description: PCB net, function unverified
+    side: front
+    x: 92.4257
+    y: 23.73
+  - reference: J3
+    pin: '12'
+    name: /CB2
+    net: /CB2
+    description: PCB net, function unverified
+    side: front
+    x: 87.5743
+    y: 23.73
+  - reference: J3
+    pin: '13'
+    name: /PB0
+    net: /PB0
+    description: PCB net, function unverified
+    side: front
+    x: 92.4257
+    y: 21.19
+  - reference: J3
+    pin: '14'
+    name: /PB1
+    net: /PB1
+    description: PCB net, function unverified
+    side: front
+    x: 87.5743
+    y: 21.19
+  - reference: J3
+    pin: '15'
+    name: /PB2
+    net: /PB2
+    description: PCB net, function unverified
+    side: front
+    x: 92.4257
+    y: 18.65
+  - reference: J3
+    pin: '16'
+    name: /PB3
+    net: /PB3
+    description: PCB net, function unverified
+    side: front
+    x: 87.5743
+    y: 18.65
+  - reference: J3
+    pin: '17'
+    name: /PB4
+    net: /PB4
+    description: PCB net, function unverified
+    side: front
+    x: 92.4257
+    y: 16.11
+  - reference: J3
+    pin: '18'
+    name: /PB5
+    net: /PB5
+    description: PCB net, function unverified
+    side: front
+    x: 87.5743
+    y: 16.11
+  - reference: J3
+    pin: '19'
+    name: /PB6
+    net: /PB6
+    description: PCB net, function unverified
+    side: front
+    x: 92.4257
+    y: 13.57
+  - reference: J3
+    pin: '20'
+    name: /PB7
+    net: /PB7
+    description: PCB net, function unverified
+    side: front
+    x: 87.5743
+    y: 13.57
+  - reference: J4
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 112.4257
+    y: 36.43
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 107.5743
+    y: 36.43
+  - reference: J4
+    pin: '3'
+    name: VNMI
+    net: VNMI
+    description: PCB net, function unverified
+    side: front
+    x: 112.4257
+    y: 33.89
+  - reference: J4
+    pin: '4'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 107.5743
+    y: 33.89
+  - reference: J4
+    pin: '5'
+    name: /PA3
+    net: /PA3
+    description: PCB net, function unverified
+    side: front
+    x: 112.4257
+    y: 31.35
+  - reference: J4
+    pin: '6'
+    name: /PA4
+    net: /PA4
+    description: PCB net, function unverified
+    side: front
+    x: 107.5743
+    y: 31.35
+  - reference: J4
+    pin: '7'
+    name: /PA5
+    net: /PA5
+    description: PCB net, function unverified
+    side: front
+    x: 112.4257
+    y: 28.81
+  - reference: J4
+    pin: '8'
+    name: /PA6
+    net: /PA6
+    description: PCB net, function unverified
+    side: front
+    x: 107.5743
+    y: 28.81
+  - reference: J4
+    pin: '9'
+    name: /CA1
+    net: /CA1
+    description: PCB net, function unverified
+    side: front
+    x: 112.4257
+    y: 26.27
+  - reference: J4
+    pin: '10'
+    name: /CA2
+    net: /CA2
+    description: PCB net, function unverified
+    side: front
+    x: 107.5743
+    y: 26.27
+  - reference: J4
+    pin: '11'
+    name: /CB1
+    net: /CB1
+    description: PCB net, function unverified
+    side: front
+    x: 112.4257
+    y: 23.73
+  - reference: J4
+    pin: '12'
+    name: /CB2
+    net: /CB2
+    description: PCB net, function unverified
+    side: front
+    x: 107.5743
+    y: 23.73
+  - reference: J4
+    pin: '13'
+    name: /PB0
+    net: /PB0
+    description: PCB net, function unverified
+    side: front
+    x: 112.4257
+    y: 21.19
+  - reference: J4
+    pin: '14'
+    name: /PB1
+    net: /PB1
+    description: PCB net, function unverified
+    side: front
+    x: 107.5743
+    y: 21.19
+  - reference: J4
+    pin: '15'
+    name: /PB2
+    net: /PB2
+    description: PCB net, function unverified
+    side: front
+    x: 112.4257
+    y: 18.65
+  - reference: J4
+    pin: '16'
+    name: /PB3
+    net: /PB3
+    description: PCB net, function unverified
+    side: front
+    x: 107.5743
+    y: 18.65
+  - reference: J4
+    pin: '17'
+    name: /PB4
+    net: /PB4
+    description: PCB net, function unverified
+    side: front
+    x: 112.4257
+    y: 16.11
+  - reference: J4
+    pin: '18'
+    name: /PB5
+    net: /PB5
+    description: PCB net, function unverified
+    side: front
+    x: 107.5743
+    y: 16.11
+  - reference: J4
+    pin: '19'
+    name: /PB6
+    net: /PB6
+    description: PCB net, function unverified
+    side: front
+    x: 112.4257
+    y: 13.57
+  - reference: J4
+    pin: '20'
+    name: /PB7
+    net: /PB7
+    description: PCB net, function unverified
+    side: front
+    x: 107.5743
+    y: 13.57
+  - reference: J6
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 152.4257
+    y: 36.43
+  - reference: J6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 147.5743
+    y: 36.43
+  - reference: J6
+    pin: '3'
+    name: VNMI
+    net: VNMI
+    description: PCB net, function unverified
+    side: front
+    x: 152.4257
+    y: 33.89
+  - reference: J6
+    pin: '4'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 147.5743
+    y: 33.89
+  - reference: J6
+    pin: '5'
+    name: /PA3
+    net: /PA3
+    description: PCB net, function unverified
+    side: front
+    x: 152.4257
+    y: 31.35
+  - reference: J6
+    pin: '6'
+    name: /PA4
+    net: /PA4
+    description: PCB net, function unverified
+    side: front
+    x: 147.5743
+    y: 31.35
+  - reference: J6
+    pin: '7'
+    name: /PA5
+    net: /PA5
+    description: PCB net, function unverified
+    side: front
+    x: 152.4257
+    y: 28.81
+  - reference: J6
+    pin: '8'
+    name: /PA6
+    net: /PA6
+    description: PCB net, function unverified
+    side: front
+    x: 147.5743
+    y: 28.81
+  - reference: J6
+    pin: '9'
+    name: /CA1
+    net: /CA1
+    description: PCB net, function unverified
+    side: front
+    x: 152.4257
+    y: 26.27
+  - reference: J6
+    pin: '10'
+    name: /CA2
+    net: /CA2
+    description: PCB net, function unverified
+    side: front
+    x: 147.5743
+    y: 26.27
+  - reference: J6
+    pin: '11'
+    name: /CB1
+    net: /CB1
+    description: PCB net, function unverified
+    side: front
+    x: 152.4257
+    y: 23.73
+  - reference: J6
+    pin: '12'
+    name: /CB2
+    net: /CB2
+    description: PCB net, function unverified
+    side: front
+    x: 147.5743
+    y: 23.73
+  - reference: J6
+    pin: '13'
+    name: /PB0
+    net: /PB0
+    description: PCB net, function unverified
+    side: front
+    x: 152.4257
+    y: 21.19
+  - reference: J6
+    pin: '14'
+    name: /PB1
+    net: /PB1
+    description: PCB net, function unverified
+    side: front
+    x: 147.5743
+    y: 21.19
+  - reference: J6
+    pin: '15'
+    name: /PB2
+    net: /PB2
+    description: PCB net, function unverified
+    side: front
+    x: 152.4257
+    y: 18.65
+  - reference: J6
+    pin: '16'
+    name: /PB3
+    net: /PB3
+    description: PCB net, function unverified
+    side: front
+    x: 147.5743
+    y: 18.65
+  - reference: J6
+    pin: '17'
+    name: /PB4
+    net: /PB4
+    description: PCB net, function unverified
+    side: front
+    x: 152.4257
+    y: 16.11
+  - reference: J6
+    pin: '18'
+    name: /PB5
+    net: /PB5
+    description: PCB net, function unverified
+    side: front
+    x: 147.5743
+    y: 16.11
+  - reference: J6
+    pin: '19'
+    name: /PB6
+    net: /PB6
+    description: PCB net, function unverified
+    side: front
+    x: 152.4257
+    y: 13.57
+  - reference: J6
+    pin: '20'
+    name: /PB7
+    net: /PB7
+    description: PCB net, function unverified
+    side: front
+    x: 147.5743
+    y: 13.57
+# END generated CAD

@@ -55,3 +55,322 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6951bce22211ea31f1a944381c6c2c97067356cfccdc0ffe5fcfe5e3a710357e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8b294e0822401a1afce301f976fa5214ecd818c6e28ac0112dfc2d0e99711a77
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: PORT1
+    value: ''
+    footprint: working-import-fps:182-009-MALE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC2
+    value: 74HC573N
+    footprint: working-import-fps:DIL20
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: 74LS74N
+    footprint: working-import-fps:DIL14
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 3.3k
+    footprint: working-import-fps:0204_7
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: POWERRAIL0
+    value: ''
+    footprint: working-import-fps:1X02_90
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R2
+    value: 3.3k
+    footprint: working-import-fps:0204_7
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: EXTRA1
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: SYSDATA0
+    value: ''
+    footprint: working-import-fps:1X10_90
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: IC3
+    value: 74HC573N
+    footprint: working-import-fps:DIL20
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: EXTRA2
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: PAD1_SEL0
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: PORT2
+    value: ''
+    footprint: working-import-fps:182-009-MALE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: PAD2_SEL0
+    value: ''
+    footprint: working-import-fps:1X02
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  status: ready
+  width: 57.13
+  height: 89.84
+  thickness: 1.6
+  origin:
+  - 181.4295
+  - 103.5811
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 89.84
+  - - - 0.0
+      - 89.84
+    - - 57.13
+      - 89.84
+  - - - 30.81
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 57.13
+      - 26.32
+    - - 30.81
+      - 0.0
+  - - - 57.13
+      - 89.84
+    - - 57.13
+      - 26.32
+  holes:
+  - reference: PORT1
+    role: locating
+    x: 6.9609
+    y: 48.184
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: PORT1
+    role: locating
+    x: 6.9609
+    y: 73.076
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: PORT2
+    role: locating
+    x: 6.9609
+    y: 10.084
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  - reference: PORT2
+    role: locating
+    x: 6.9609
+    y: 34.976
+    drill_x: 3.048
+    drill_y: 3.048
+    plating: unplated
+  pins:
+  - reference: POWERRAIL0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.89
+    y: 86.03
+  - reference: POWERRAIL0
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.35
+    y: 86.03
+  - reference: EXTRA1
+    pin: '1'
+    name: N$27
+    net: N$27
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 49.2
+  - reference: EXTRA1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 49.2
+  - reference: SYSDATA0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 52.07
+    y: 86.03
+  - reference: SYSDATA0
+    pin: '2'
+    name: N$3
+    net: N$3
+    description: PCB net, function unverified
+    side: front
+    x: 49.53
+    y: 86.03
+  - reference: SYSDATA0
+    pin: '3'
+    name: N$4
+    net: N$4
+    description: PCB net, function unverified
+    side: front
+    x: 46.99
+    y: 86.03
+  - reference: SYSDATA0
+    pin: '4'
+    name: N$5
+    net: N$5
+    description: PCB net, function unverified
+    side: front
+    x: 44.45
+    y: 86.03
+  - reference: SYSDATA0
+    pin: '5'
+    name: N$6
+    net: N$6
+    description: PCB net, function unverified
+    side: front
+    x: 41.91
+    y: 86.03
+  - reference: SYSDATA0
+    pin: '6'
+    name: N$7
+    net: N$7
+    description: PCB net, function unverified
+    side: front
+    x: 39.37
+    y: 86.03
+  - reference: SYSDATA0
+    pin: '7'
+    name: N$16
+    net: N$16
+    description: PCB net, function unverified
+    side: front
+    x: 36.83
+    y: 86.03
+  - reference: SYSDATA0
+    pin: '8'
+    name: N$9
+    net: N$9
+    description: PCB net, function unverified
+    side: front
+    x: 34.29
+    y: 86.03
+  - reference: SYSDATA0
+    pin: '9'
+    name: N$10
+    net: N$10
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 86.03
+  - reference: SYSDATA0
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.21
+    y: 86.03
+  - reference: EXTRA2
+    pin: '1'
+    name: N$28
+    net: N$28
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 11.1
+  - reference: EXTRA2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 11.1
+  - reference: PAD1_SEL0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 69.52
+  - reference: PAD1_SEL0
+    pin: '2'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 69.52
+  - reference: PAD2_SEL0
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 31.42
+  - reference: PAD2_SEL0
+    pin: '2'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 31.42
+# END generated CAD

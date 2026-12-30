@@ -55,3 +55,128 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e7b004bd47da86cb5d0c4b54714a304ddb23189380eaa4b52abed7fe39cca1ec
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1fcbec540d410750958f64446ea4063c62c19736e9747cbb2437be49557114f2
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: TP1
+    value: PTR1PAD1-13Y
+    footprint: working-import-fps:P1-13Y
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$1
+    value: GT_CART3GT_CARD
+    footprint: working-import-fps:CARD36
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP2
+    value: PTR1PAD1-13Y
+    footprint: working-import-fps:P1-13Y
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: ''
+    footprint: working-import-fps:DIL28-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 47.9044
+  height: 47.9044
+  thickness: 1.6
+  origin:
+  - 186.0423
+  - 124.5489
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 46.6344
+  - - - 0.0
+      - 46.6344
+    - - 1.27
+      - 47.9044
+  - - - 1.27
+      - 47.9044
+    - - 46.6344
+      - 47.9044
+  - - - 46.6344
+      - 47.9044
+    - - 47.9044
+      - 46.6344
+  - - - 47.9044
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 47.9044
+      - 46.6344
+    - - 47.9044
+      - 0.0
+  holes:
+  - reference: U$1
+    role: locating
+    x: 3.81
+    y: 3.81
+    drill_x: 3.399993
+    drill_y: 3.399993
+    plating: unplated
+  - reference: U$1
+    role: locating
+    x: 44.0944
+    y: 3.81
+    drill_x: 3.399993
+    drill_y: 3.399993
+    plating: unplated
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 20.32
+    y: 4.7244
+  - reference: JP1
+    pin: '2'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 17.78
+    y: 4.7244
+  - reference: JP1
+    pin: '3'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 15.24
+    y: 4.7244
+  - reference: JP1
+    pin: '4'
+    name: ~{SSEL}
+    net: ~{SSEL}
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 4.7244
+# END generated CAD

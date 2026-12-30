@@ -61,3 +61,229 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 59de206ffb7aa8ca43a2570fe358c3f21bbbd8ad97a243402ba65eb8082f9554
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 329367cfe1eb05082ff5cd600a9227bd534e867fe382ad44cd88560d602d34b7
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 100n
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D2
+    value: LED
+    footprint: LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: F1
+    value: Fuse
+    footprint: Fuse:Fuse_2920_7451Metric_Pad2.10x5.45mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: PWR_IN
+    footprint: Connector_JST:JST_XH_S02B-XH-A_1x02_P2.50mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: FAN1
+    footprint: Connector_JST:JST_XH_S02B-XH-A_1x02_P2.50mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: FAN2
+    footprint: Connector_JST:JST_XH_S02B-XH-A_1x02_P2.50mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: BATT
+    footprint: Connector_JST:JST_XH_S02B-XH-A_1x02_P2.50mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 4k7
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_4700_ohm
+    candidate: null
+  - reference: R2
+    value: 2k2
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2200_ohm
+    candidate: null
+  - reference: U1
+    value: buck-converter-3A
+    footprint: custom-footprints:Buck-converter-3A
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 1000u
+    footprint: custom-footprints:capacitor-12p5-20mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 1000u
+    footprint: custom-footprints:capacitor-12p5-20mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 1000u
+    footprint: custom-footprints:capacitor-12p5-20mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C7
+    value: 100n
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  status: ready
+  width: 41.656
+  height: 52.324
+  thickness: 1.6
+  origin:
+  - 96.52
+  - 70.104
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 52.324
+  - - - 0.0
+      - 0.0
+    - - 41.656
+      - 0.0
+  - - - 0.0
+      - 52.324
+    - - 41.656
+      - 52.324
+  - - - 41.656
+      - 0.0
+    - - 41.656
+      - 52.324
+  holes:
+  - reference: REF**
+    role: mounting
+    x: 4.572
+    y: 12.7
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: REF**
+    role: mounting
+    x: 4.572
+    y: 39.624
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: REF**
+    role: mounting
+    x: 35.052
+    y: 26.162
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.652
+    y: 3.088
+  - reference: J1
+    pin: '2'
+    name: Net-(F1-Pad2)
+    net: Net-(F1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 9.652
+    y: 5.588
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.652
+    y: 19.812
+  - reference: J2
+    pin: '2'
+    name: 12V
+    net: 12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 9.652
+    y: 22.312
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.652
+    y: 29.972
+  - reference: J3
+    pin: '2'
+    name: 12V
+    net: 12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 9.652
+    y: 32.472
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.652
+    y: 46.736
+  - reference: J4
+    pin: '2'
+    name: VBATT
+    net: VBATT
+    description: PCB net, function unverified
+    side: front
+    x: 9.652
+    y: 49.236
+# END generated CAD

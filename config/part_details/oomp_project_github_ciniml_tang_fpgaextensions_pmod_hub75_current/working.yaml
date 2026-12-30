@@ -59,3 +59,528 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8e21f3bd88f202428ab5fa8ef1d691e9ab7d63c35c7ada257de15e2a9a8c03d1
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4171cbf3933cefecdae389db7aa9b6130d3101cf7669f42de959698a23b379a5
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_02x06_Top_Bottom
+    footprint: local:Conn_Pmod_Spec_B_Thin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: Conn_01x02
+    footprint: Connector_PinHeader_2.54mm_thin:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J3
+    value: Conn_02x08_Odd_Even
+    footprint: Connector_PinHeader_2.54mm_thin:PinHeader_2x08_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_16_pin
+  - reference: J2
+    value: Conn_02x06_Top_Bottom
+    footprint: local:Conn_Pmod_Spec_B_Thin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: Conn_01x02
+    footprint: Connector_PinHeader_2.54mm_thin:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  status: ready
+  width: 40.0
+  height: 33.0
+  thickness: 1.6
+  origin:
+  - -20.0
+  - 8.0
+  outline:
+  - - - 0.0
+      - 33.0
+    - - 0.0
+      - 2.0
+  - - - 0.0
+      - 33.0
+    - - 40.0
+      - 33.0
+  - - - 38.0
+      - 0.0
+    - - 38.0
+      - 0.0
+    - - 38.1652
+      - 0.0068
+    - - 38.3292
+      - 0.0273
+    - - 38.491
+      - 0.0612
+    - - 38.6494
+      - 0.1084
+    - - 38.8034
+      - 0.1685
+    - - 38.9519
+      - 0.2411
+    - - 39.0939
+      - 0.3257
+    - - 39.2284
+      - 0.4217
+    - - 39.3546
+      - 0.5286
+    - - 39.4714
+      - 0.6454
+    - - 39.5783
+      - 0.7716
+    - - 39.6743
+      - 0.9061
+    - - 39.7589
+      - 1.0481
+    - - 39.8315
+      - 1.1966
+    - - 39.8916
+      - 1.3506
+    - - 39.9388
+      - 1.509
+    - - 39.9727
+      - 1.6708
+    - - 39.9932
+      - 1.8348
+    - - 40.0
+      - 2.0
+    - - 40.0
+      - 2.0
+  - - - 0.0
+      - 2.0
+    - - 0.0
+      - 2.0
+    - - 0.0068
+      - 1.8348
+    - - 0.0273
+      - 1.6708
+    - - 0.0612
+      - 1.509
+    - - 0.1084
+      - 1.3506
+    - - 0.1685
+      - 1.1966
+    - - 0.2411
+      - 1.0481
+    - - 0.3257
+      - 0.9061
+    - - 0.4217
+      - 0.7716
+    - - 0.5286
+      - 0.6454
+    - - 0.6454
+      - 0.5286
+    - - 0.7716
+      - 0.4217
+    - - 0.9061
+      - 0.3257
+    - - 1.0481
+      - 0.2411
+    - - 1.1966
+      - 0.1685
+    - - 1.3506
+      - 0.1084
+    - - 1.509
+      - 0.0612
+    - - 1.6708
+      - 0.0273
+    - - 1.8348
+      - 0.0068
+    - - 2.0
+      - 0.0
+    - - 2.0
+      - 0.0
+  - - - 2.0
+      - 0.0
+    - - 38.0
+      - 0.0
+  - - - 40.0
+      - 33.0
+    - - 40.0
+      - 2.0
+  holes:
+  - reference: H1
+    role: mounting
+    x: 5.0
+    y: 5.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 35.0
+    y: 5.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /PMOD1_P1_D
+    net: /PMOD1_P1_D
+    description: PCB net, function unverified
+    side: front
+    x: 25.08
+    y: 26.49
+  - reference: J1
+    pin: '2'
+    name: /PMOD1_P2_LAT
+    net: /PMOD1_P2_LAT
+    description: PCB net, function unverified
+    side: front
+    x: 27.62
+    y: 26.49
+  - reference: J1
+    pin: '3'
+    name: unconnected-(J1-Pin_3-Pad3)
+    net: unconnected-(J1-Pin_3-Pad3)
+    description: No named connection in PCB
+    side: front
+    x: 30.16
+    y: 26.49
+  - reference: J1
+    pin: '4'
+    name: unconnected-(J1-Pin_4-Pad4)
+    net: unconnected-(J1-Pin_4-Pad4)
+    description: No named connection in PCB
+    side: front
+    x: 32.7
+    y: 26.49
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.24
+    y: 26.49
+  - reference: J1
+    pin: '6'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 37.78
+    y: 26.49
+  - reference: J1
+    pin: '7'
+    name: /PMOD1_P7_A
+    net: /PMOD1_P7_A
+    description: PCB net, function unverified
+    side: front
+    x: 25.08
+    y: 29.03
+  - reference: J1
+    pin: '8'
+    name: /PMOD1_P8_C
+    net: /PMOD1_P8_C
+    description: PCB net, function unverified
+    side: front
+    x: 27.62
+    y: 29.03
+  - reference: J1
+    pin: '9'
+    name: /PMOD1_P9_CLK
+    net: /PMOD1_P9_CLK
+    description: PCB net, function unverified
+    side: front
+    x: 30.16
+    y: 29.03
+  - reference: J1
+    pin: '10'
+    name: /PMOD1_P10_OE
+    net: /PMOD1_P10_OE
+    description: PCB net, function unverified
+    side: front
+    x: 32.7
+    y: 29.03
+  - reference: J1
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.24
+    y: 29.03
+  - reference: J1
+    pin: '12'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 37.78
+    y: 29.03
+  - reference: J5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.24
+    y: 14.86
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 37.78
+    y: 14.86
+  - reference: J3
+    pin: '1'
+    name: /PMOD0_P1_R1
+    net: /PMOD0_P1_R1
+    description: PCB net, function unverified
+    side: front
+    x: 7.315
+    y: 17.405
+  - reference: J3
+    pin: '2'
+    name: /PMOD0_P7_G1
+    net: /PMOD0_P7_G1
+    description: PCB net, function unverified
+    side: front
+    x: 7.315
+    y: 14.865
+  - reference: J3
+    pin: '3'
+    name: /PMOD0_P2_B1
+    net: /PMOD0_P2_B1
+    description: PCB net, function unverified
+    side: front
+    x: 9.855
+    y: 17.405
+  - reference: J3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.855
+    y: 14.865
+  - reference: J3
+    pin: '5'
+    name: /PMOD0_P3_R2
+    net: /PMOD0_P3_R2
+    description: PCB net, function unverified
+    side: front
+    x: 12.395
+    y: 17.405
+  - reference: J3
+    pin: '6'
+    name: /PMOD0_P8_G2
+    net: /PMOD0_P8_G2
+    description: PCB net, function unverified
+    side: front
+    x: 12.395
+    y: 14.865
+  - reference: J3
+    pin: '7'
+    name: /PMOD0_P4_B2
+    net: /PMOD0_P4_B2
+    description: PCB net, function unverified
+    side: front
+    x: 14.935
+    y: 17.405
+  - reference: J3
+    pin: '8'
+    name: /PMOD0_P9_E
+    net: /PMOD0_P9_E
+    description: PCB net, function unverified
+    side: front
+    x: 14.935
+    y: 14.865
+  - reference: J3
+    pin: '9'
+    name: /PMOD1_P7_A
+    net: /PMOD1_P7_A
+    description: PCB net, function unverified
+    side: front
+    x: 17.475
+    y: 17.405
+  - reference: J3
+    pin: '10'
+    name: /PMOD0_P10_B
+    net: /PMOD0_P10_B
+    description: PCB net, function unverified
+    side: front
+    x: 17.475
+    y: 14.865
+  - reference: J3
+    pin: '11'
+    name: /PMOD1_P8_C
+    net: /PMOD1_P8_C
+    description: PCB net, function unverified
+    side: front
+    x: 20.015
+    y: 17.405
+  - reference: J3
+    pin: '12'
+    name: /PMOD1_P1_D
+    net: /PMOD1_P1_D
+    description: PCB net, function unverified
+    side: front
+    x: 20.015
+    y: 14.865
+  - reference: J3
+    pin: '13'
+    name: /PMOD1_P9_CLK
+    net: /PMOD1_P9_CLK
+    description: PCB net, function unverified
+    side: front
+    x: 22.555
+    y: 17.405
+  - reference: J3
+    pin: '14'
+    name: /PMOD1_P2_LAT
+    net: /PMOD1_P2_LAT
+    description: PCB net, function unverified
+    side: front
+    x: 22.555
+    y: 14.865
+  - reference: J3
+    pin: '15'
+    name: /PMOD1_P10_OE
+    net: /PMOD1_P10_OE
+    description: PCB net, function unverified
+    side: front
+    x: 25.095
+    y: 17.405
+  - reference: J3
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.095
+    y: 14.865
+  - reference: J2
+    pin: '1'
+    name: /PMOD0_P1_R1
+    net: /PMOD0_P1_R1
+    description: PCB net, function unverified
+    side: front
+    x: 2.22
+    y: 26.49
+  - reference: J2
+    pin: '2'
+    name: /PMOD0_P2_B1
+    net: /PMOD0_P2_B1
+    description: PCB net, function unverified
+    side: front
+    x: 4.76
+    y: 26.49
+  - reference: J2
+    pin: '3'
+    name: /PMOD0_P3_R2
+    net: /PMOD0_P3_R2
+    description: PCB net, function unverified
+    side: front
+    x: 7.3
+    y: 26.49
+  - reference: J2
+    pin: '4'
+    name: /PMOD0_P4_B2
+    net: /PMOD0_P4_B2
+    description: PCB net, function unverified
+    side: front
+    x: 9.84
+    y: 26.49
+  - reference: J2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.38
+    y: 26.49
+  - reference: J2
+    pin: '6'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.92
+    y: 26.49
+  - reference: J2
+    pin: '7'
+    name: /PMOD0_P7_G1
+    net: /PMOD0_P7_G1
+    description: PCB net, function unverified
+    side: front
+    x: 2.22
+    y: 29.03
+  - reference: J2
+    pin: '8'
+    name: /PMOD0_P8_G2
+    net: /PMOD0_P8_G2
+    description: PCB net, function unverified
+    side: front
+    x: 4.76
+    y: 29.03
+  - reference: J2
+    pin: '9'
+    name: /PMOD0_P9_E
+    net: /PMOD0_P9_E
+    description: PCB net, function unverified
+    side: front
+    x: 7.3
+    y: 29.03
+  - reference: J2
+    pin: '10'
+    name: /PMOD0_P10_B
+    net: /PMOD0_P10_B
+    description: PCB net, function unverified
+    side: front
+    x: 9.84
+    y: 29.03
+  - reference: J2
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.38
+    y: 29.03
+  - reference: J2
+    pin: '12'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.92
+    y: 29.03
+  - reference: J4
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 35.24
+    y: 19.94
+  - reference: J4
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 37.78
+    y: 19.94
+# END generated CAD

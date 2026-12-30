@@ -1,0 +1,17 @@
+format: eagle
+upstream_repository: https://github.com/clydeshaffer/gametank.git
+upstream_commit: 4cc312f710121f0eeefe4d9f987e111ff3c2c484
+upstream_ref: 4cc312f710121f0eeefe4d9f987e111ff3c2c484
+upstream_design: Hardware/Motherboard/sync-clock-patch
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/clydeshaffer/gametank/4cc312f710121f0eeefe4d9f987e111ff3c2c484/Hardware/Motherboard/sync-clock-patch.brd
+  sha256: bf07a9b9d4d5f5512251ccdbcc9ed0fa95f0ee1765320803b1d37fbaf5bc8956
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/clydeshaffer/gametank/4cc312f710121f0eeefe4d9f987e111ff3c2c484/Hardware/Motherboard/sync-clock-patch.sch
+  sha256: 1e561358b6b48b920e5fbee88aef83aa8acbe9ecaaa81614d66d5090e01c157d
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/clydeshaffer/gametank/4cc312f710121f0eeefe4d9f987e111ff3c2c484/Hardware/README.md
+  sha256: 27864c95af533e38b37afbd83dc5716536241917941093a10864ec5eba23c0ef
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

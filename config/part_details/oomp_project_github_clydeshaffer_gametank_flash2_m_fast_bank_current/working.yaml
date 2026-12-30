@@ -66,3 +66,163 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4bd19b3d2ac107636430f8dc08d8ba8e8b333ac39dcfeb72da12ed9e12bbde7a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e6e8d7c7ff61f551a60947742970854cfebec2172aeac87f6f0bdb3cc231dff3
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C3
+    value: C-USC0805
+    footprint: FlashCardBanked2M:C0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: C-USC0805
+    footprint: FlashCardBanked2M:C0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: C-USC0805
+    footprint: FlashCardBanked2M:C0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: 74HC374
+    footprint: Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x04
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: IC3
+    value: 74244DW
+    footprint: FlashCardBanked2M:SO20W
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: AS29CF160B-55TIN
+    footprint: FlashCardBanked2M:SOP50P2000X120-48N
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$1
+    value: GT_CART3GT_CARD
+    footprint: FlashCardBanked2M:CARD36
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC4
+    value: 74HC1G04GW
+    footprint: FlashCardBanked2M:TSSOP5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: C-USC0805
+    footprint: FlashCardBanked2M:C0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 47.9044
+  height: 47.9044
+  thickness: 1.6
+  origin:
+  - 124.5489
+  - 81.0514
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 46.6344
+  - - - 0.0
+      - 46.6344
+    - - 1.27
+      - 47.9044
+  - - - 1.27
+      - 47.9044
+    - - 46.6344
+      - 47.9044
+  - - - 46.6344
+      - 47.9044
+    - - 47.9044
+      - 46.6344
+  - - - 47.9044
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 47.9044
+      - 46.6344
+    - - 47.9044
+      - 0.0
+  holes:
+  - reference: U$1
+    role: locating
+    x: 3.81
+    y: 3.81
+    drill_x: 3.399993
+    drill_y: 3.399993
+    plating: unplated
+  - reference: U$1
+    role: locating
+    x: 44.0944
+    y: 3.81
+    drill_x: 3.399993
+    drill_y: 3.399993
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 3.7011
+    y: 10.6486
+  - reference: J1
+    pin: '2'
+    name: /SDO
+    net: /SDO
+    description: PCB net, function unverified
+    side: front
+    x: 3.7011
+    y: 13.1886
+  - reference: J1
+    pin: '3'
+    name: /SDI
+    net: /SDI
+    description: PCB net, function unverified
+    side: front
+    x: 3.7011
+    y: 15.7286
+  - reference: J1
+    pin: '4'
+    name: /SCS
+    net: /SCS
+    description: PCB net, function unverified
+    side: front
+    x: 3.7011
+    y: 18.2686
+# END generated CAD

@@ -56,3 +56,523 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: da78eddb4792c3dacf59908050002994731e914c1da7ccf882bac2141117f1cd
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9884835f79f1b661a8b41896df1caf0ba2e4ff3b3815889a0b42497f23d070ca
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C39
+    value: ''
+    footprint: C025-024X044_334
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x26_Socket
+    footprint: connector:HDL26-SL-B
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: H3
+    value: GND
+    footprint: TestPoint:TestPoint_Loop_D3.80mm_Drill2.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: W65C02SP
+    footprint: DIP-40
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: VIA
+    footprint: DIP-40
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$5
+    value: SRAM_32K
+    footprint: DIL28-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: H2
+    value: CLK28
+    footprint: TestPoint:TestPoint_Loop_D3.80mm_Drill2.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: VIAPORT1
+    value: ''
+    footprint: 1X14_325
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 40.725
+  height: 129.7279
+  thickness: 1.6
+  origin:
+  - 113.4
+  - 64.5971
+  outline:
+  - - - 0.0
+      - 0.1779
+    - - 40.05
+      - 0.0029
+  - - - 0.0
+      - 43.8529
+    - - 0.0
+      - 0.0029
+  - - - 5.2
+      - 77.9529
+    - - 5.45
+      - 77.9529
+  - - - 5.2
+      - 129.7279
+    - - 5.2
+      - 77.9529
+  - - - 5.45
+      - 43.8529
+    - - 0.0
+      - 43.8529
+  - - - 5.45
+      - 77.9529
+    - - 5.45
+      - 43.8529
+  - - - 25.0
+      - 58.6361
+    - - 25.0
+      - 84.9029
+  - - - 25.0
+      - 58.6361
+    - - 37.725
+      - 58.6361
+  - - - 25.0
+      - 84.9029
+    - - 25.0
+      - 84.9029
+  - - - 25.0
+      - 84.9029
+    - - 25.6
+      - 86.2529
+  - - - 25.0
+      - 87.2529
+    - - 25.0
+      - 95.4029
+  - - - 25.0
+      - 95.4029
+    - - 25.6
+      - 96.4029
+  - - - 25.0
+      - 97.4029
+    - - 25.0
+      - 129.7279
+  - - - 25.0
+      - 129.7279
+    - - 5.2
+      - 129.7279
+  - - - 25.6
+      - 86.2529
+    - - 25.0
+      - 87.2529
+  - - - 25.6
+      - 96.4029
+    - - 25.0
+      - 97.4029
+  - - - 37.725
+      - 58.6361
+    - - 40.725
+      - 55.6361
+  - - - 40.725
+      - 0.0
+    - - 40.05
+      - 0.0029
+  - - - 40.725
+      - 16.3529
+    - - 40.725
+      - 0.0
+  - - - 40.725
+      - 16.3529
+    - - 40.725
+      - 55.6361
+  holes:
+  - reference: R1
+    role: locating
+    x: 24.225
+    y: 96.3829
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: R1
+    role: locating
+    x: 24.225
+    y: 86.2229
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: R1
+    role: locating
+    x: 12.785
+    y: 76.0429
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: R1
+    role: locating
+    x: 22.945
+    y: 76.0429
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /R{slash}~{W}
+    net: /R{slash}~{W}
+    description: PCB net, function unverified
+    side: front
+    x: 11.025
+    y: 13.9579
+  - reference: J1
+    pin: '2'
+    name: /sync
+    net: /sync
+    description: PCB net, function unverified
+    side: front
+    x: 13.315
+    y: 13.9579
+  - reference: J1
+    pin: '3'
+    name: CLK28
+    net: CLK28
+    description: PCB net, function unverified
+    side: front
+    x: 15.605
+    y: 13.9579
+  - reference: J1
+    pin: '4'
+    name: VNMI
+    net: VNMI
+    description: PCB net, function unverified
+    side: front
+    x: 17.895
+    y: 13.9579
+  - reference: J1
+    pin: '5'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 20.185
+    y: 13.9579
+  - reference: J1
+    pin: '6'
+    name: /BusEnable
+    net: /BusEnable
+    description: PCB net, function unverified
+    side: front
+    x: 22.475
+    y: 13.9579
+  - reference: J1
+    pin: '7'
+    name: /MemLock
+    net: /MemLock
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 13.9579
+  - reference: J1
+    pin: '8'
+    name: /A15
+    net: /A15
+    description: PCB net, function unverified
+    side: front
+    x: 27.055
+    y: 13.9579
+  - reference: J1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.345
+    y: 13.9579
+  - reference: J1
+    pin: '10'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 9.88
+    y: 11.4179
+  - reference: J1
+    pin: '11'
+    name: Net-(J1-Pin_11)
+    net: Net-(J1-Pin_11)
+    description: PCB net, function unverified
+    side: front
+    x: 12.17
+    y: 11.4179
+  - reference: J1
+    pin: '12'
+    name: Net-(J1-Pin_12)
+    net: Net-(J1-Pin_12)
+    description: PCB net, function unverified
+    side: front
+    x: 14.46
+    y: 11.4179
+  - reference: J1
+    pin: '13'
+    name: Net-(J1-Pin_13)
+    net: Net-(J1-Pin_13)
+    description: PCB net, function unverified
+    side: front
+    x: 16.75
+    y: 11.4179
+  - reference: J1
+    pin: '14'
+    name: Net-(J1-Pin_14)
+    net: Net-(J1-Pin_14)
+    description: PCB net, function unverified
+    side: front
+    x: 19.04
+    y: 11.4179
+  - reference: J1
+    pin: '15'
+    name: Net-(J1-Pin_15)
+    net: Net-(J1-Pin_15)
+    description: PCB net, function unverified
+    side: front
+    x: 21.33
+    y: 11.4179
+  - reference: J1
+    pin: '16'
+    name: Net-(J1-Pin_16)
+    net: Net-(J1-Pin_16)
+    description: PCB net, function unverified
+    side: front
+    x: 23.62
+    y: 11.4179
+  - reference: J1
+    pin: '17'
+    name: Net-(J1-Pin_17)
+    net: Net-(J1-Pin_17)
+    description: PCB net, function unverified
+    side: front
+    x: 25.91
+    y: 11.4179
+  - reference: J1
+    pin: '18'
+    name: Net-(J1-Pin_18)
+    net: Net-(J1-Pin_18)
+    description: PCB net, function unverified
+    side: front
+    x: 28.2
+    y: 11.4179
+  - reference: J1
+    pin: '19'
+    name: Net-(J1-Pin_19)
+    net: Net-(J1-Pin_19)
+    description: PCB net, function unverified
+    side: front
+    x: 11.025
+    y: 8.8779
+  - reference: J1
+    pin: '20'
+    name: Net-(J1-Pin_20)
+    net: Net-(J1-Pin_20)
+    description: PCB net, function unverified
+    side: front
+    x: 13.315
+    y: 8.8779
+  - reference: J1
+    pin: '21'
+    name: Net-(J1-Pin_21)
+    net: Net-(J1-Pin_21)
+    description: PCB net, function unverified
+    side: front
+    x: 15.605
+    y: 8.8779
+  - reference: J1
+    pin: '22'
+    name: Net-(J1-Pin_22)
+    net: Net-(J1-Pin_22)
+    description: PCB net, function unverified
+    side: front
+    x: 17.895
+    y: 8.8779
+  - reference: J1
+    pin: '23'
+    name: Net-(J1-Pin_23)
+    net: Net-(J1-Pin_23)
+    description: PCB net, function unverified
+    side: front
+    x: 20.185
+    y: 8.8779
+  - reference: J1
+    pin: '24'
+    name: Net-(J1-Pin_24)
+    net: Net-(J1-Pin_24)
+    description: PCB net, function unverified
+    side: front
+    x: 22.475
+    y: 8.8779
+  - reference: J1
+    pin: '25'
+    name: Net-(J1-Pin_25)
+    net: Net-(J1-Pin_25)
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 8.8779
+  - reference: J1
+    pin: '26'
+    name: Net-(J1-Pin_26)
+    net: Net-(J1-Pin_26)
+    description: PCB net, function unverified
+    side: front
+    x: 27.055
+    y: 8.8779
+  - reference: J1
+    pin: G
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.0
+    y: 11.4179
+  - reference: J1
+    pin: G
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.3
+    y: 11.4179
+  - reference: VIAPORT1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.165
+    y: 20.1629
+  - reference: VIAPORT1
+    pin: '2'
+    name: N$120
+    net: N$120
+    description: PCB net, function unverified
+    side: front
+    x: 7.705
+    y: 20.1629
+  - reference: VIAPORT1
+    pin: '3'
+    name: N$126
+    net: N$126
+    description: PCB net, function unverified
+    side: front
+    x: 10.245
+    y: 20.1629
+  - reference: VIAPORT1
+    pin: '4'
+    name: N$127
+    net: N$127
+    description: PCB net, function unverified
+    side: front
+    x: 12.785
+    y: 20.1629
+  - reference: VIAPORT1
+    pin: '5'
+    name: N$128
+    net: N$128
+    description: PCB net, function unverified
+    side: front
+    x: 15.325
+    y: 20.1629
+  - reference: VIAPORT1
+    pin: '6'
+    name: N$103
+    net: N$103
+    description: PCB net, function unverified
+    side: front
+    x: 17.865
+    y: 20.1629
+  - reference: VIAPORT1
+    pin: '7'
+    name: N$104
+    net: N$104
+    description: PCB net, function unverified
+    side: front
+    x: 20.405
+    y: 20.1629
+  - reference: VIAPORT1
+    pin: '8'
+    name: N$110
+    net: N$110
+    description: PCB net, function unverified
+    side: front
+    x: 22.945
+    y: 20.1629
+  - reference: VIAPORT1
+    pin: '9'
+    name: N$112
+    net: N$112
+    description: PCB net, function unverified
+    side: front
+    x: 25.485
+    y: 20.1629
+  - reference: VIAPORT1
+    pin: '10'
+    name: N$105
+    net: N$105
+    description: PCB net, function unverified
+    side: front
+    x: 28.025
+    y: 20.1629
+  - reference: VIAPORT1
+    pin: '11'
+    name: N$106
+    net: N$106
+    description: PCB net, function unverified
+    side: front
+    x: 30.565
+    y: 20.1629
+  - reference: VIAPORT1
+    pin: '12'
+    name: N$107
+    net: N$107
+    description: PCB net, function unverified
+    side: front
+    x: 33.105
+    y: 20.1629
+  - reference: VIAPORT1
+    pin: '13'
+    name: N$109
+    net: N$109
+    description: PCB net, function unverified
+    side: front
+    x: 35.645
+    y: 20.1629
+  - reference: VIAPORT1
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 38.185
+    y: 20.1629
+# END generated CAD

@@ -61,3 +61,104 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c196f69c070d1e560e6493961c91c6c9cdfbc4d7d2386f256c240da2d4e95697
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 845237316ffc5abc30a188c224179c311c629f36a7d245f264ac689a71fb8236
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J2
+    value: Conn_01x01_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: U1
+    value: Raspberry-pico-smd
+    footprint: custom-footprints:Raspberry-pico-smd
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 21.59
+  height: 53.34
+  thickness: 1.6
+  origin:
+  - 128.905
+  - 57.15
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 21.59
+      - 0.0
+  - - - 0.0
+      - 53.34
+    - - 0.0
+      - 0.0
+  - - - 21.59
+      - 0.0
+    - - 21.59
+      - 53.34
+  - - - 21.59
+      - 53.34
+    - - 0.0
+      - 53.34
+  holes:
+  - reference: U1
+    role: locating
+    x: 8.07
+    y: 1.4
+    drill_x: 1.8
+    drill_y: 1.8
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 8.37
+    y: 4.43
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 13.22
+    y: 4.43
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 13.52
+    y: 1.4
+    drill_x: 1.8
+    drill_y: 1.8
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 52.07
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 19.685
+    y: 52.07
+# END generated CAD
