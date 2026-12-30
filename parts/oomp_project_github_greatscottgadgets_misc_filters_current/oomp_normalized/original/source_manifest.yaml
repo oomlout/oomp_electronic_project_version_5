@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/greatscottgadgets/misc.git
+upstream_commit: 219830f3ff276ea2280d2f955ffb787c41baa436
+upstream_ref: 219830f3ff276ea2280d2f955ffb787c41baa436
+upstream_design: evaluation-boards/filters/filters
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/filters/filters.kicad_pcb
+  sha256: e5077d81b2e32c2f010473e9c13dd25f4c3b61809da9c930ecbbf2eb90ab1dfd
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/filters/filters.kicad_sch
+  sha256: 558462142af150491023b57e7a8b486e9eefa7da7bd2a71d3fdb7ca411277bfc
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/filters/filters.kicad_pro
+  sha256: e575f04731617088f70a0727b557a25f37f4c1a0e789ee317d131d19b50504b2
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/filters/fp-lib-table
+  sha256: 2f40003b9fa4c084528eeb8ccd0b245977d9b2ae46dcc39c16b248c257cd6904
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/filters/sym-lib-table
+  sha256: ae6a3ea35ae71104c2b491ada82ccebdcae9a413a8d6df0d6953f8dde817f649
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/LICENSE
+  sha256: 39db8f9acf036595a2566ea3fe560bc7bd65d8749f088e0f4a4ef2f8a6cb4b34
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/README.md
+  sha256: c2ebbfe3280fe0b4d1fb6b5cdb3b2d5918a83a17ce08661eb3f16eb92ac7f967
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - evaluation-boards/filters/fp-lib-table
+  - evaluation-boards/filters/sym-lib-table
+  footprints: 32
+  symbols: 62
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

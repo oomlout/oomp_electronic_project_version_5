@@ -59,3 +59,280 @@ hardware_intake:
   notices: 4
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 57eb7e08a0ac748c74d671b0543d0efb645f91830e34c154fe6b764c8e620441
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2ee99901ae6db15b1a2a812b333a7e9c1e880be6087534c929264c29ca937d06
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: POGO-PIN-SMD
+    footprint: working-import-fps:POGO-PIN
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: POGO-PIN-SMD
+    footprint: working-import-fps:POGO-PIN
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: ORANGE
+    footprint: working-import-fps:SMD0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: J5
+    value: POGO-PIN-SMD
+    footprint: working-import-fps:POGO-PIN
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: ''
+    footprint: working-import-fps:USB-B-MICRO-SMT-SHELL-TH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: POGO-PIN-SMD
+    footprint: working-import-fps:POGO-PIN
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP2
+    value: ''
+    footprint: working-import-fps:TP-1.27MM
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP4
+    value: ''
+    footprint: working-import-fps:TP-1.27MM
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP3
+    value: SIO
+    footprint: working-import-fps:TP-1.27MM
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: MIC5504-3.3
+    footprint: working-import-fps:SOT23-5
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC2
+    value: ATSAMD11C
+    footprint: working-import-fps:SO-14
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: working-import-fps:SMD0603
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: working-import-fps:SMD0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: TP1
+    value: ''
+    footprint: working-import-fps:TP-1.27MM
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: working-import-fps:SMD0603
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  status: ready
+  width: 31.75
+  height: 11.176
+  thickness: 1.6
+  origin:
+  - 194.1195
+  - 142.9131
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 11.176
+  - - - 0.0
+      - 11.176
+    - - 31.75
+      - 11.176
+  - - - 31.75
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 31.75
+      - 11.176
+    - - 31.75
+      - 0.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: T_SWCLK
+    net: T_SWCLK
+    description: PCB net, function unverified
+    side: front
+    x: 28.067
+    y: 9.398
+  - reference: J2
+    pin: '2'
+    name: T_SWCLK
+    net: T_SWCLK
+    description: PCB net, function unverified
+    side: front
+    x: 10.033
+    y: 9.398
+  - reference: J4
+    pin: '1'
+    name: T_SWDIO
+    net: T_SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 28.067
+    y: 4.318
+  - reference: J4
+    pin: '2'
+    name: T_SWDIO
+    net: T_SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 10.033
+    y: 4.318
+  - reference: J5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.067
+    y: 1.778
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.033
+    y: 1.778
+  - reference: J1
+    pin: '1'
+    name: V_USB
+    net: V_USB
+    description: PCB net, function unverified
+    side: front
+    x: 4.825
+    y: 4.288
+  - reference: J1
+    pin: '2'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 4.825
+    y: 4.938
+  - reference: J1
+    pin: '3'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 4.825
+    y: 5.588
+  - reference: J1
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.825
+    y: 6.238
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.825
+    y: 6.888
+  - reference: J1
+    pin: M1
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 2.15
+    y: 9.188
+  - reference: J1
+    pin: M2
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 2.15
+    y: 1.988
+  - reference: J1
+    pin: M3
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.05
+    y: 3.163
+  - reference: J1
+    pin: M4
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.05
+    y: 8.013
+  - reference: J3
+    pin: '1'
+    name: T_RESET
+    net: T_RESET
+    description: Reset (inferred)
+    side: front
+    x: 28.067
+    y: 6.858
+  - reference: J3
+    pin: '2'
+    name: T_RESET
+    net: T_RESET
+    description: Reset (inferred)
+    side: front
+    x: 10.033
+    y: 6.858
+# END generated CAD

@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/Vein-Finder.git
+upstream_commit: 8afc9cca2d11d9601958a7bf09558534bbbd24a6
+upstream_ref: 8afc9cca2d11d9601958a7bf09558534bbbd24a6
+upstream_design: hardware/VeinFinder_SMDLedBoard/VeinFinder_SMDLedBoard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Vein-Finder/8afc9cca2d11d9601958a7bf09558534bbbd24a6/hardware/VeinFinder_SMDLedBoard/VeinFinder_SMDLedBoard.kicad_pcb
+  sha256: bad84c9e9160816b22b3d19d8276b1e05235de5def237c6f4724280731cb4ee1
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Vein-Finder/8afc9cca2d11d9601958a7bf09558534bbbd24a6/hardware/VeinFinder_SMDLedBoard/VeinFinder_SMDLedBoard.kicad_sch
+  sha256: daf2cd8822514d0ef1e2264ab5152cd92df3b5b41d4f8381481aee995f050243
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Vein-Finder/8afc9cca2d11d9601958a7bf09558534bbbd24a6/hardware/VeinFinder_SMDLedBoard/VeinFinder_SMDLedBoard.kicad_pro
+  sha256: e0835cce1debd75dbd1f24168b86246d78f4bb72b6cdb2acb4a44216f1ce9836
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Vein-Finder/8afc9cca2d11d9601958a7bf09558534bbbd24a6/hardware/VeinFinder_SMDLedBoard/fp-lib-table
+  sha256: de99ee68adc390457c52c4be53ad1614287d7af0365af15fd6d904dc9f33cb67
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Vein-Finder/8afc9cca2d11d9601958a7bf09558534bbbd24a6/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/Vein-Finder/8afc9cca2d11d9601958a7bf09558534bbbd24a6/README.md
+  sha256: acbf1fc3f9467bfd2d2c1e83f1b020953d82aa36af4be941a87fe46e625ba3db
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/VeinFinder_SMDLedBoard/fp-lib-table
+  footprints: 43
+  symbols: 44
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

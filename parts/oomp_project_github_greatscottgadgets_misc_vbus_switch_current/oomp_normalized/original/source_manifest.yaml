@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/greatscottgadgets/misc.git
+upstream_commit: 219830f3ff276ea2280d2f955ffb787c41baa436
+upstream_ref: 219830f3ff276ea2280d2f955ffb787c41baa436
+upstream_design: evaluation-boards/vbus-switch/vbus-switch
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/vbus-switch/vbus-switch.kicad_pcb
+  sha256: 6723ee564604430b6284e208938c5ad6c6be7ada667f24f49f5a8a693b8b27a8
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/vbus-switch/vbus-switch.kicad_sch
+  sha256: 75ed52bd2f4348f5cd1685c9cc611df4c6c173f776ccf801aa401dc47f314bd7
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/vbus-switch/vbus-switch.kicad_pro
+  sha256: d106bc8a2ab5371144b75b956b38445621611f44ab0f7ebe4be43a6707342039
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/vbus-switch/fp-lib-table
+  sha256: a50570afa2941f9df7ffd914d176b092028114a6c419cfc304f8f3c5dcf6183b
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/evaluation-boards/vbus-switch/sym-lib-table
+  sha256: a805844d7d5c37f6b1f9d0e50cbb8f33daf78068939e04e94894d253037f8545
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/LICENSE
+  sha256: 39db8f9acf036595a2566ea3fe560bc7bd65d8749f088e0f4a4ef2f8a6cb4b34
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/misc/219830f3ff276ea2280d2f955ffb787c41baa436/README.md
+  sha256: c2ebbfe3280fe0b4d1fb6b5cdb3b2d5918a83a17ce08661eb3f16eb92ac7f967
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - evaluation-boards/vbus-switch/fp-lib-table
+  - evaluation-boards/vbus-switch/sym-lib-table
+  footprints: 125
+  symbols: 203
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/alvium-flexible-csi-adapter.git
+upstream_commit: 7c5c0b478f7f18a83ab69071e3e5975728fc81a4
+upstream_ref: 7c5c0b478f7f18a83ab69071e3e5975728fc81a4
+upstream_design: 200mm-single-opposite-sides/antmicro-alvium-flex-csi-adapter-200mm-single-opposite-sides
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/alvium-flexible-csi-adapter/7c5c0b478f7f18a83ab69071e3e5975728fc81a4/200mm-single-opposite-sides/antmicro-alvium-flex-csi-adapter-200mm-single-opposite-sides.kicad_pcb
+  sha256: 27dc020bfd27d145e2c0a3bc201128238e901dab7500f55e0b8e6ca6111fa820
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/antmicro/alvium-flexible-csi-adapter/7c5c0b478f7f18a83ab69071e3e5975728fc81a4/200mm-single-opposite-sides/antmicro-alvium-flex-csi-adapter-200mm-single-opposite-sides.sch
+  sha256: 14ce934c5dc70e954bc54fd443bc3b5b51f9a75a976015ce792d788d27e0164a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/antmicro/alvium-flexible-csi-adapter/7c5c0b478f7f18a83ab69071e3e5975728fc81a4/200mm-single-opposite-sides/antmicro-alvium-flex-csi-adapter-200mm-single-opposite-sides.pro
+  sha256: 2dbbec6b6f228419ceb1aa145796de59a8f3a408aea1b34915470b0859f656aa
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/antmicro/alvium-flexible-csi-adapter/7c5c0b478f7f18a83ab69071e3e5975728fc81a4/200mm-single-opposite-sides/antmicro-alvium-flex-csi-adapter-200mm-single-opposite-sides-cache.lib
+  sha256: 95e540f5c1138740be7db1a1769fc424aa1f79716d00589aa596208a980b4881
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/alvium-flexible-csi-adapter/7c5c0b478f7f18a83ab69071e3e5975728fc81a4/LICENSE
+  sha256: c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/antmicro/alvium-flexible-csi-adapter/7c5c0b478f7f18a83ab69071e3e5975728fc81a4/README.md
+  sha256: 4c67ae9590c3b3fd5c88db3ef8db5495940dcf7a0a759a41fe5b62b6cb1d077e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

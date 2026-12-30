@@ -1,0 +1,104 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "C1",
+      "fields": {
+        "reference": "C1",
+        "value": "100uF",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "library_id": "Device:C_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_capacitor_0805_100_micro_farad",
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": "0805",
+          "value": "100uF",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_8_mm_diameter_12_mm_tall_electrolytic_100_micro_farad_50_volt",
+            "score": 0.7309,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_8_mm_diameter_12_mm_tall_electrolytic_100_micro_farad_63_volt",
+            "score": 0.7309,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_5_mm_diameter_5_4_mm_tall_electrolytic_100_micro_farad_10_volt",
+            "score": 0.7306,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_10_mm_diameter_17_mm_tall_electrolytic_100_micro_farad_100_volt",
+            "score": 0.7304,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_18_mm_diameter_30_mm_tall_electrolytic_100_micro_farad_400_volt",
+            "score": 0.7304,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C1.yaml"
+    },
+    {
+      "reference": "IC1",
+      "fields": {
+        "reference": "IC1",
+        "value": "DWM1000",
+        "footprint": "RF_Module:DWM1000",
+        "library_id": "DW1000:DWM1000",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "DWM1000",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/IC1.yaml"
+    }
+  ]
+}
