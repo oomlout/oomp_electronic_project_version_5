@@ -1,0 +1,762 @@
+{
+  "count": 16,
+  "components": [
+    {
+      "reference": "3/3/GND/GND",
+      "fields": {
+        "reference": "3/3/GND/GND",
+        "value": "PinSocket_1x04_P1.00mm_Vertical",
+        "footprint": "Connector_PinSocket_1.00mm:PinSocket_1x04_P1.00mm_Vertical",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "PinSocket_1x04_P1.00mm_Vertical",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/3_3_GND_GND.yaml"
+    },
+    {
+      "reference": "BOT1",
+      "fields": {
+        "reference": "BOT1",
+        "value": "SW_DIP_x01",
+        "footprint": "Button_Switch_SMD:SW_SPST_CK_RS282G05A3",
+        "library_id": "Switch:SW_DIP_x01",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "SW_DIP_x01",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/BOT1.yaml"
+    },
+    {
+      "reference": "C4",
+      "fields": {
+        "reference": "C4",
+        "value": "100u",
+        "footprint": "Capacitor_THT:CP_Radial_D4.0mm_P2.00mm",
+        "library_id": "Device:C_Polarized",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": null,
+          "value": "100u",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_8_mm_diameter_12_mm_tall_electrolytic_100_micro_farad_50_volt",
+            "score": 0.7035,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_8_mm_diameter_12_mm_tall_electrolytic_100_micro_farad_63_volt",
+            "score": 0.7035,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_10_mm_diameter_17_mm_tall_electrolytic_100_micro_farad_100_volt",
+            "score": 0.7034,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_18_mm_diameter_30_mm_tall_electrolytic_100_micro_farad_400_volt",
+            "score": 0.7034,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_100_micro_farad_10_volt_avx_tajb107m010rnej",
+            "score": 0.7034,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C4.yaml"
+    },
+    {
+      "reference": "DFU1",
+      "fields": {
+        "reference": "DFU1",
+        "value": "SWDFU",
+        "footprint": "Button_Switch_SMD:SW_SPST_CK_RS282G05A3",
+        "library_id": "Switch:SW_DIP_x01",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "diode",
+          "package_size": null,
+          "value": "SWDFU",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
+            "score": 0.0966,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_tvs_sot_353_toshiba_df5a5_6lfu",
+            "score": 0.09,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_switching_sod_523f_onsemi_1n4148wt",
+            "score": 0.0882,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_bridge_rectifier_dip_4_mdd_microdiode_semiconductor_w06",
+            "score": 0.0866,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_323_infineon_bat20j",
+            "score": 0.0771,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/DFU1.yaml"
+    },
+    {
+      "reference": "J1",
+      "fields": {
+        "reference": "J1",
+        "value": "BMP Debug1",
+        "footprint": "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+        "library_id": "Connector:Conn_01x04_Male",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "BMP Debug1",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_4_pin_jst_b4b_xh_a",
+            "score": 0.184,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_10_pin_jst_b10b_xh_a",
+            "score": 0.1583,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_11_pin_jst_b11b_xh_a",
+            "score": 0.1583,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_12_pin_jst_b12b_xh_a",
+            "score": 0.1583,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_13_pin_jst_b13b_xh_a",
+            "score": 0.1583,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J1.yaml"
+    },
+    {
+      "reference": "J2",
+      "fields": {
+        "reference": "J2",
+        "value": "BMP Debug2",
+        "footprint": "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+        "library_id": "Connector:Conn_01x04_Male",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "BMP Debug2",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_4_pin_jst_b4b_xh_a",
+            "score": 0.184,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_2_pin_jst_b2b_xh_a",
+            "score": 0.1643,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_12_pin_jst_b12b_xh_a",
+            "score": 0.1583,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_20_pin_jst_b20b_xh_a",
+            "score": 0.1583,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_5_pin_jst_b5b_xh_a",
+            "score": 0.1557,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J2.yaml"
+    },
+    {
+      "reference": "J3",
+      "fields": {
+        "reference": "J3",
+        "value": "Debug port",
+        "footprint": "Connector_JST:JST_XH_B5B-XH-AM_1x05_P2.50mm_Vertical",
+        "library_id": "Connector:Conn_01x05_Male",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "Debug port",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_5_pin_jst_b5b_xh_a",
+            "score": 0.1643,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_5_pin_jst_b5b_ph_k_s",
+            "score": 0.1502,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_5_pin_jst_b5b_ph_sm4_tb",
+            "score": 0.1482,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_housing_2_pin_white_jst_xhp_2",
+            "score": 0.1373,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_housing_5_pin_white_jst_xhp_5",
+            "score": 0.1373,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J3.yaml"
+    },
+    {
+      "reference": "J4",
+      "fields": {
+        "reference": "J4",
+        "value": "USB_C_Receptacle",
+        "footprint": "Connector_USB:USB_C_Receptacle_Palconn_UTC16-G",
+        "library_id": "Connector:USB_C_Receptacle",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "USB_C_Receptacle",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+            "score": 0.43,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
+            "score": 0.383,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
+            "score": 0.3737,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
+            "score": 0.3437,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+            "score": 0.3252,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J4.yaml"
+    },
+    {
+      "reference": "PA4567",
+      "fields": {
+        "reference": "PA4567",
+        "value": "PinSocket_1x04_P1.00mm_Vertical",
+        "footprint": "Connector_PinSocket_1.00mm:PinSocket_1x04_P1.00mm_Vertical",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "PinSocket_1x04_P1.00mm_Vertical",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/PA4567.yaml"
+    },
+    {
+      "reference": "PB567",
+      "fields": {
+        "reference": "PB567",
+        "value": "PIN1X3",
+        "footprint": "Connector_PinSocket_1.00mm:PinSocket_1x03_P1.00mm_Vertical",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "PIN1X3",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/PB567.yaml"
+    },
+    {
+      "reference": "RST1",
+      "fields": {
+        "reference": "RST1",
+        "value": "SW_DIP_x01",
+        "footprint": "Button_Switch_SMD:SW_SPST_CK_RS282G05A3",
+        "library_id": "Switch:SW_DIP_x01",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": null,
+          "value": "SW_DIP_x01",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0805_0_1_ohm",
+            "score": 0.1267,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1206_0_1_ohm",
+            "score": 0.1267,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1210_0_1_ohm",
+            "score": 0.1267,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_2512_0_1_ohm",
+            "score": 0.1267,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_30100_ohm",
+            "score": 0.126,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/RST1.yaml"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "CH32V303RCT6",
+        "footprint": "Package_QFP:LQFP-64_10x10mm_P0.5mm",
+        "library_id": "MCU_ST_STM32F3:STM32F303RCTx",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "CH32V303RCT6",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U1.yaml"
+    },
+    {
+      "reference": "U2",
+      "fields": {
+        "reference": "U2",
+        "value": "LM1117-3.3",
+        "footprint": "Package_TO_SOT_SMD:SOT-223",
+        "library_id": "Regulator_Linear:LM1117-3.3",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "LM1117-3.3",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U2.yaml"
+    },
+    {
+      "reference": "x",
+      "fields": {
+        "reference": "x",
+        "value": "PinSocket_1x03_P1.00mm_Vertical",
+        "footprint": "Connector_PinSocket_1.00mm:PinSocket_1x03_P1.00mm_Vertical",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "PinSocket_1x03_P1.00mm_Vertical",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/x.yaml"
+    },
+    {
+      "reference": "x2",
+      "fields": {
+        "reference": "x2",
+        "value": "PinSocket_1x03_P1.00mm_Vertical",
+        "footprint": "Connector_PinSocket_1.00mm:PinSocket_1x03_P1.00mm_Vertical",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "PinSocket_1x03_P1.00mm_Vertical",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/x2.yaml"
+    },
+    {
+      "reference": "Y1",
+      "fields": {
+        "reference": "Y1",
+        "value": "Crystal",
+        "footprint": "Crystal:Crystal_HC49-U_Vertical",
+        "library_id": "Device:Crystal",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "crystal",
+          "package_size": null,
+          "value": "Crystal",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf",
+            "score": 0.1224,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf",
+            "score": 0.1211,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_16_mhz_20_pf",
+            "score": 0.1211,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_3_579545_mhz_20_pf",
+            "score": 0.1116,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf",
+            "score": 0.1092,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/Y1.yaml"
+    }
+  ]
+}

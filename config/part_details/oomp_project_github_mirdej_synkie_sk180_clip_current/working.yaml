@@ -55,3 +55,189 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d1040f6ac6db7b40e044699a438e74eafe718e3d1595cf2258d46b8e127db83f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e8986d141ff4abfec70ef663e107ab6449b56412427c56736d67a2abb9339062
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SIFF-OUT0
+    value: ''
+    footprint: working-import-fps:3,17_1,1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: BAT54S-L44
+    footprint: working-import-fps:SOT23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R100
+    value: 47k
+    footprint: working-import-fps:R1206
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_47000_ohm
+    candidate: null
+  - reference: SIFF-IN0
+    value: ''
+    footprint: working-import-fps:3,17_1,1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R302
+    value: 6k8
+    footprint: working-import-fps:R1206
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_6800_ohm
+    candidate: null
+  - reference: R301
+    value: 6k8
+    footprint: working-import-fps:R1206
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_6800_ohm
+    candidate: null
+  - reference: D101
+    value: BAT54S-L44
+    footprint: working-import-fps:SOT23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: ''
+    footprint: working-import-fps:C1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R102
+    value: 6k8
+    footprint: working-import-fps:R1206
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_6800_ohm
+    candidate: null
+  - reference: C7
+    value: 2u2tantal
+    footprint: working-import-fps:CT3528
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R201
+    value: 6k8
+    footprint: working-import-fps:R1206
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_6800_ohm
+    candidate: null
+  - reference: C6
+    value: 2u2tantal
+    footprint: working-import-fps:CT3528
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: MAX4392ESA
+    footprint: working-import-fps:SO08
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: ''
+    footprint: working-import-fps:MINIMELF
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: ''
+    footprint: working-import-fps:C1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R401
+    value: '75'
+    footprint: working-import-fps:R1206
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_75_ohm
+    candidate: null
+  - reference: R101
+    value: '100'
+    footprint: working-import-fps:R1206
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_100_ohm
+    candidate: null
+  - reference: X1
+    value: 22-23-2031
+    footprint: working-import-fps:22-23-2031
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 100.0
+  height: 80.0
+  thickness: 1.6
+  origin:
+  - 159.9945
+  - 108.5011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 80.0
+  - - - 0.0
+      - 80.0
+    - - 100.0
+      - 80.0
+  - - - 100.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 100.0
+      - 80.0
+    - - 100.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: X1
+    pin: '1'
+    name: -5V
+    net: -5V
+    description: PCB net, function unverified
+    side: back
+    x: 11.43
+    y: 17.135
+  - reference: X1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 13.97
+    y: 17.135
+  - reference: X1
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 16.51
+    y: 17.135
+# END generated CAD

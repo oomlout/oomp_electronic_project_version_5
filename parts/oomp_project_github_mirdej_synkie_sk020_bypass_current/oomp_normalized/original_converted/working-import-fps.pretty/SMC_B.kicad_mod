@@ -1,0 +1,151 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SMC_B"
+		(layer "F.Cu")
+		(descr "Chip Capacitor  Polar tantalum capacitors with solid electrolyte\n\nSiemens Matsushita Components B 45 194, B 45 197, B 45 198\nSource: www.farnell.com/datasheets/247.pdf")
+		(property "Reference" "REF**"
+			(at -1.905 -1.905 0)
+			(layer "F.SilkS")
+			(uuid "c14198cc-3c5e-43bc-be79-2f7876617131")
+			(effects
+				(font
+					(size 0.93472 0.93472)
+					(thickness 0.08128)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SMC_B"
+			(at -1.905 2.54 0)
+			(layer "F.Fab")
+			(uuid "097d186e-80cc-4ec6-a826-1f3bf064d3d9")
+			(effects
+				(font
+					(size 0.93472 0.93472)
+					(thickness 0.08128)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51caaa51-65c0-454f-aaf2-989621de37a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "008871e1-a417-49b3-a07b-65b9d7ad6932")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.6 -1.35)
+			(end 1.6 -1.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "57ba89a0-3afc-4dfa-883f-caa9c1961e3d")
+		)
+		(fp_line
+			(start -1.6 1.35)
+			(end -1.6 -1.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "54cd790f-ff72-4aa0-9a66-e6ff99ea79c2")
+		)
+		(fp_line
+			(start 1.6 -1.35)
+			(end 1.6 1.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ee1dbd59-3757-4521-a0b7-17a3ca040112")
+		)
+		(fp_line
+			(start 1.6 1.35)
+			(end -1.6 1.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "677601e7-08d4-41d7-a9a9-59f63ae26301")
+		)
+		(fp_poly
+			(pts
+				(xy -1.75 1.1) (xy -1.55 1.1) (xy -1.55 -1.1) (xy -1.75 -1.1)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "b4a89beb-67d9-4a93-a7f8-39a7557d25ae")
+		)
+		(fp_poly
+			(pts
+				(xy -1.6 1.35) (xy -0.95 1.35) (xy -0.95 -1.35) (xy -1.6 -1.35)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "e9bb7238-5c14-4f61-962d-eafebb926789")
+		)
+		(fp_poly
+			(pts
+				(xy 1.75 -1.1) (xy 1.55 -1.1) (xy 1.55 1.1) (xy 1.75 1.1)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "80a04cbc-4274-4ace-a30e-58d112ae4cda")
+		)
+		(pad "+" smd rect
+			(at -1.5 0)
+			(size 1.6 2.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "6f4b8c75-7a0d-47f1-961d-0705f6cae069")
+		)
+		(pad "-" smd rect
+			(at 1.5 0 180)
+			(size 1.6 2.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "09d2087b-a488-46d7-b8f7-3aea05f0f9f7")
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/maqifrnswa/scimpy.git
+upstream_commit: 200198675d4d213341d7ce266e7d25848214e47e
+upstream_ref: 200198675d4d213341d7ce266e7d25848214e47e
+upstream_design: boards/amp/amp
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/maqifrnswa/scimpy/200198675d4d213341d7ce266e7d25848214e47e/boards/amp/amp.kicad_pcb
+  sha256: 4dfa8f31a862fa204728a111e47bdf9e1685136dca04e40d591d340bd89d02e9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/maqifrnswa/scimpy/200198675d4d213341d7ce266e7d25848214e47e/boards/amp/amp.sch
+  sha256: 7b88e0f7e9e1d5514758f9ef4138bf0a12ee2bcdb6108ac8961b01a844a4ac63
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/maqifrnswa/scimpy/200198675d4d213341d7ce266e7d25848214e47e/boards/amp/amp.pro
+  sha256: d20d23e095d234a961fce74ecdb963115f4079ff6a1839378cf9547e3f1f68e1
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/maqifrnswa/scimpy/200198675d4d213341d7ce266e7d25848214e47e/boards/amp/amp-cache.lib
+  sha256: af585b97b13bed91d782df97769f48751a9d412fa3dab9e922890525da9238bb
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/maqifrnswa/scimpy/200198675d4d213341d7ce266e7d25848214e47e/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.rst
+  source_url: https://raw.githubusercontent.com/maqifrnswa/scimpy/200198675d4d213341d7ce266e7d25848214e47e/README.rst
+  sha256: 05e15fa4f5762ff8742c87a14b45f92575777fdc4d69c12ef3ce9a519cfc0866
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

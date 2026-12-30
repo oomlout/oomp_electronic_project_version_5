@@ -1,0 +1,190 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "RTRIM64Y"
+		(layer "F.Cu")
+		(descr "Trimm resistor Spectrol\n\nCermet MIL-R-22097")
+		(property "Reference" "REF**"
+			(at -3.84 4.95 90)
+			(layer "F.SilkS")
+			(uuid "883a3093-464d-424e-a847-b57f0ba1bf75")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "RTRIM64Y"
+			(at 2.75 4.95 90)
+			(layer "F.Fab")
+			(uuid "e62cc21a-73ba-44ce-8c67-dca152152419")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82e99520-d47b-47bc-8178-93cff61c1c39")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e87c6379-fae5-4094-a3a0-c56064fd42da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -3.3 -4.8)
+			(end 1.05 -4.8)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "eb56f5cc-9822-4d8b-9449-e2d0e0d6a10d")
+		)
+		(fp_line
+			(start -3.3 4.8)
+			(end -3.3 -4.8)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c7de324a-2969-4f9e-9dee-8e7f5e5ef675")
+		)
+		(fp_line
+			(start 0.8 -3.2)
+			(end 0.8 3.2)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "dc29d12f-805d-46dc-8880-2e365209b6e7")
+		)
+		(fp_line
+			(start 0.8 3.2)
+			(end 1.05 3.2)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "66ea2ce6-1705-4ae6-8aa3-e2fa75ab36b7")
+		)
+		(fp_line
+			(start 1.05 -4.8)
+			(end 1.05 -3.2)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7cbd6d0c-d67c-42ab-8032-c435e7e0d2b1")
+		)
+		(fp_line
+			(start 1.05 -3.2)
+			(end 0.8 -3.2)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4951ad99-6285-48b6-b036-257fb0054722")
+		)
+		(fp_line
+			(start 1.05 3.2)
+			(end 1.05 4.8)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b731435b-a456-43ad-ab28-51d143a0542f")
+		)
+		(fp_line
+			(start 1.05 4.8)
+			(end -3.3 4.8)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "140cb3da-bdcd-4b3e-9f97-29ab3ae80449")
+		)
+		(fp_circle
+			(center -1.9 3.35)
+			(end -0.8 3.35)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "2ad98996-fba1-45d1-97dc-88687ed16ccf")
+		)
+		(fp_poly
+			(pts
+				(xy -2.1 4.4) (xy -1.7 4.4) (xy -1.7 2.3) (xy -2.1 2.3)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "a821b8c5-2a12-4a7c-a98a-1f35e734ec82")
+		)
+		(pad "1" thru_hole circle
+			(at 0 2.54)
+			(size 1.778 1.778)
+			(drill 0.6096)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "decb06c3-d33f-4420-99e1-d8f77f732cd4")
+		)
+		(pad "2" thru_hole circle
+			(at -2.54 0)
+			(size 1.778 1.778)
+			(drill 0.6096)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "2c2036b6-dc81-46dd-96f6-15b4c50f0a5a")
+		)
+		(pad "3" thru_hole circle
+			(at 0 -2.54)
+			(size 1.778 1.778)
+			(drill 0.6096)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "9e60f127-f3b8-4793-924f-561230c1a618")
+		)
+		(embedded_fonts no)
+	)
+)

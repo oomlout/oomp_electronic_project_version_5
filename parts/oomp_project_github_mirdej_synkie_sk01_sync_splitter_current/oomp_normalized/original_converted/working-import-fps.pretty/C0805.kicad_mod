@@ -1,0 +1,175 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "C0805"
+		(layer "F.Cu")
+		(descr "CAPACITOR\n\nchip")
+		(property "Reference" "REF**"
+			(at -0.889 -1.016 180)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "2174622d-1671-42c1-a3d2-dd8c33503ff8")
+			(effects
+				(font
+					(size 1.176528 1.176528)
+					(thickness 0.093472)
+				)
+				(justify right top)
+			)
+		)
+		(property "Value" "100n"
+			(at 1.3335 0.381 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "d39aa707-6f49-4688-978a-d9f5c4fcb7ba")
+			(effects
+				(font
+					(size 1.176528 1.176528)
+					(thickness 0.093472)
+				)
+				(justify right top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b221aac2-1457-4578-9eef-ea735c0f925b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94c1c27f-fe19-4a40-acc6-fdb10f22658e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_poly
+			(pts
+				(xy -0.1001 0.4001) (xy 0.1001 0.4001) (xy 0.1001 -0.4001) (xy -0.1001 -0.4001)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Adhes")
+			(uuid "c7fc57bf-46bc-4f98-b64d-f3aa41ecf3e3")
+		)
+		(fp_line
+			(start -1.973 -0.983)
+			(end 1.973 -0.983)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "494c89fb-ff98-40a7-b826-8e1218d47e51")
+		)
+		(fp_line
+			(start -1.973 0.983)
+			(end -1.973 -0.983)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "af2a92d3-d2eb-4114-a8e3-3eb4f7adee7c")
+		)
+		(fp_line
+			(start 1.973 -0.983)
+			(end 1.973 0.983)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c3d625b1-58b4-4295-ab60-2cf99fcfb9b2")
+		)
+		(fp_line
+			(start 1.973 0.983)
+			(end -1.973 0.983)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "798b134d-fcad-491c-bf71-81a30930edab")
+		)
+		(fp_line
+			(start -0.381 -0.66)
+			(end 0.381 -0.66)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "383b26a0-6f7d-4c8a-a245-2493e9ebaecd")
+		)
+		(fp_line
+			(start -0.356 0.66)
+			(end 0.381 0.66)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4da21f95-12ef-4e78-8c9d-b587e46706d5")
+		)
+		(fp_poly
+			(pts
+				(xy -1.0922 0.7239) (xy -0.3421 0.7239) (xy -0.3421 -0.7262) (xy -1.0922 -0.7262)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "33616177-b85b-433a-87f9-bed287b04363")
+		)
+		(fp_poly
+			(pts
+				(xy 0.3556 0.7239) (xy 1.1057 0.7239) (xy 1.1057 -0.7262) (xy 0.3556 -0.7262)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "ba07b3c6-8fc8-40a7-be6d-adaac97e261f")
+		)
+		(pad "1" smd rect
+			(at -0.85 0)
+			(size 1.3 1.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "611c3630-bd47-43ff-9c54-ad6eb4bbc809")
+		)
+		(pad "2" smd rect
+			(at 0.85 0)
+			(size 1.3 1.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "82489901-b37a-4753-8a20-0c3cbe764baf")
+		)
+		(embedded_fonts no)
+	)
+)

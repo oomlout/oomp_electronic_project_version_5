@@ -64,3 +64,600 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 032be60feb07a8c77e5bf1ec6e68aa74842ad21b3f489b0dd408b10e9aadf03e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9c07f25c96cc7dd9e3e34dd94677a7d4130695bbee88ee093c066e560e03cc2c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: RJ45-DB-101PWB
+    footprint: HarnessBox:RJ45-SMD_RJ45-DB-101PWB
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: BAV21W_RHG
+    footprint: HarnessBox:DIO_BAV21W_RHG
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: 120R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_120_ohm
+    candidate: null
+  - reference: U2
+    value: 105450-0101
+    footprint: Connector_USB:USB_C_Receptacle_Molex_105450-0101
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: CR1
+    value: FSV20100V
+    footprint: HarnessBox:TO-277A_L5.9-W4.4-LS6.5-TR
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 120R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_120_ohm
+    candidate: null
+  - reference: R6
+    value: 10R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10_ohm
+    candidate: null
+  - reference: Q1
+    value: 'DDTC114ECA-7-F '
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 10R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10_ohm
+    candidate: null
+  - reference: J1
+    value: '5018762640'
+    footprint: Connector_JST:JST_PHD_B26B-PHDSS_2x13_P2.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 1K
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: K1
+    value: G6K-2G-Y DC5
+    footprint: HarnessBox_SMD:HarnessBox_DPDT_Omron_G6K-2G-Y
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 120R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_120_ohm
+    candidate: null
+  status: ready
+  width: 30.45
+  height: 30.3731
+  thickness: 1.6
+  origin:
+  - 153.27
+  - 50.4722
+  outline:
+  - - - 0.002
+      - 17.7478
+    - - 0.0021
+      - 17.7478
+    - - 0.0021
+      - 17.7481
+    - - 2.2521
+      - 17.7481
+    - - 2.2521
+      - 17.0482
+    - - 10.3001
+      - 17.0482
+    - - 10.3001
+      - 2.6982
+    - - 2.2524
+      - 2.6982
+    - - 2.2546
+      - 0.0
+    - - 30.45
+      - 0.0232
+    - - 30.45
+      - 30.3731
+    - - 0.0
+      - 30.3731
+    - - 0.002
+      - 17.7478
+  holes:
+  - reference: U1
+    role: locating
+    x: 5.4
+    y: 1.2527
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 12.073
+    y: 3.9029
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 12.2
+    y: 15.8427
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 5.4
+    y: 18.4927
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  pins:
+  - reference: U2
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.275
+    y: 22.1378
+  - reference: U2
+    pin: A2
+    name: CAN0_H
+    net: CAN0_H
+    description: PCB net, function unverified
+    side: front
+    x: 7.275
+    y: 22.6378
+  - reference: U2
+    pin: A3
+    name: CAN0_L
+    net: CAN0_L
+    description: PCB net, function unverified
+    side: front
+    x: 7.275
+    y: 23.1378
+  - reference: U2
+    pin: A4
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.275
+    y: 23.6378
+  - reference: U2
+    pin: A5
+    name: unconnected-(U2-CC1-PadA5)
+    net: unconnected-(U2-CC1-PadA5)
+    description: No named connection in PCB
+    side: front
+    x: 7.275
+    y: 24.1378
+  - reference: U2
+    pin: A6
+    name: unconnected-(U2-D+-PadA6)
+    net: unconnected-(U2-D+-PadA6)
+    description: No named connection in PCB
+    side: front
+    x: 7.275
+    y: 24.6378
+  - reference: U2
+    pin: A7
+    name: unconnected-(U2-D--PadA7)
+    net: unconnected-(U2-D--PadA7)
+    description: No named connection in PCB
+    side: front
+    x: 7.275
+    y: 25.6378
+  - reference: U2
+    pin: A8
+    name: SBU1
+    net: SBU1
+    description: PCB net, function unverified
+    side: front
+    x: 7.275
+    y: 26.1378
+  - reference: U2
+    pin: A9
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.275
+    y: 26.6378
+  - reference: U2
+    pin: A10
+    name: CAN1_L
+    net: CAN1_L
+    description: PCB net, function unverified
+    side: front
+    x: 7.275
+    y: 27.1378
+  - reference: U2
+    pin: A11
+    name: CAN1_H
+    net: CAN1_H
+    description: PCB net, function unverified
+    side: front
+    x: 7.275
+    y: 27.6378
+  - reference: U2
+    pin: A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.275
+    y: 28.1378
+  - reference: U2
+    pin: B1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.975
+    y: 28.2378
+  - reference: U2
+    pin: B2
+    name: CAN2_H
+    net: CAN2_H
+    description: PCB net, function unverified
+    side: front
+    x: 5.975
+    y: 27.3878
+  - reference: U2
+    pin: B3
+    name: CAN2_L
+    net: CAN2_L
+    description: PCB net, function unverified
+    side: front
+    x: 5.975
+    y: 26.8878
+  - reference: U2
+    pin: B4
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.975
+    y: 26.3878
+  - reference: U2
+    pin: B5
+    name: unconnected-(U2-CC2-PadB5)
+    net: unconnected-(U2-CC2-PadB5)
+    description: No named connection in PCB
+    side: front
+    x: 5.975
+    y: 25.8878
+  - reference: U2
+    pin: B6
+    name: unconnected-(U2-D+-PadB6)
+    net: unconnected-(U2-D+-PadB6)
+    description: No named connection in PCB
+    side: front
+    x: 5.975
+    y: 25.3878
+  - reference: U2
+    pin: B7
+    name: unconnected-(U2-D--PadB7)
+    net: unconnected-(U2-D--PadB7)
+    description: No named connection in PCB
+    side: front
+    x: 5.975
+    y: 24.8878
+  - reference: U2
+    pin: B8
+    name: SBU2
+    net: SBU2
+    description: PCB net, function unverified
+    side: front
+    x: 5.975
+    y: 24.3878
+  - reference: U2
+    pin: B9
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.975
+    y: 23.8878
+  - reference: U2
+    pin: B10
+    name: CAN3_L
+    net: CAN3_L
+    description: PCB net, function unverified
+    side: front
+    x: 5.975
+    y: 23.3878
+  - reference: U2
+    pin: B11
+    name: CAN3_H
+    net: CAN3_H
+    description: PCB net, function unverified
+    side: front
+    x: 5.975
+    y: 22.8878
+  - reference: U2
+    pin: B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.975
+    y: 22.0378
+  - reference: U2
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.865
+    y: 20.8178
+  - reference: U2
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.505
+    y: 20.8178
+  - reference: U2
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.865
+    y: 29.4578
+  - reference: U2
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.505
+    y: 29.4578
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.4
+    y: 3.1728
+  - reference: J1
+    pin: '2'
+    name: IGN
+    net: IGN
+    description: PCB net, function unverified
+    side: front
+    x: 21.4
+    y: 3.1728
+  - reference: J1
+    pin: '3'
+    name: CAN0_H
+    net: CAN0_H
+    description: PCB net, function unverified
+    side: front
+    x: 23.4
+    y: 5.1728
+  - reference: J1
+    pin: '4'
+    name: CAN0_H
+    net: CAN0_H
+    description: PCB net, function unverified
+    side: front
+    x: 21.4
+    y: 5.1728
+  - reference: J1
+    pin: '5'
+    name: Net-(J1-Pin_5)
+    net: Net-(J1-Pin_5)
+    description: PCB net, function unverified
+    side: front
+    x: 23.4
+    y: 7.1728
+  - reference: J1
+    pin: '6'
+    name: CAN0_L
+    net: CAN0_L
+    description: PCB net, function unverified
+    side: front
+    x: 21.4
+    y: 7.1728
+  - reference: J1
+    pin: '7'
+    name: Net-(J1-Pin_21)
+    net: Net-(J1-Pin_21)
+    description: PCB net, function unverified
+    side: front
+    x: 23.4
+    y: 9.1728
+  - reference: J1
+    pin: '8'
+    name: CAN1_H
+    net: CAN1_H
+    description: PCB net, function unverified
+    side: front
+    x: 21.4
+    y: 9.1728
+  - reference: J1
+    pin: '9'
+    name: Net-(J1-Pin_19)
+    net: Net-(J1-Pin_19)
+    description: PCB net, function unverified
+    side: front
+    x: 23.4
+    y: 11.1728
+  - reference: J1
+    pin: '10'
+    name: CAN1_L
+    net: CAN1_L
+    description: PCB net, function unverified
+    side: front
+    x: 21.4
+    y: 11.1728
+  - reference: J1
+    pin: '11'
+    name: Net-(J1-Pin_11)
+    net: Net-(J1-Pin_11)
+    description: PCB net, function unverified
+    side: front
+    x: 23.4
+    y: 13.1728
+  - reference: J1
+    pin: '12'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 21.4
+    y: 13.1728
+  - reference: J1
+    pin: '13'
+    name: Net-(J1-Pin_13)
+    net: Net-(J1-Pin_13)
+    description: PCB net, function unverified
+    side: front
+    x: 23.4
+    y: 15.1728
+  - reference: J1
+    pin: '14'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 21.4
+    y: 15.1728
+  - reference: J1
+    pin: '15'
+    name: Net-(J1-Pin_13)
+    net: Net-(J1-Pin_13)
+    description: PCB net, function unverified
+    side: front
+    x: 23.4
+    y: 17.1728
+  - reference: J1
+    pin: '16'
+    name: IGN
+    net: IGN
+    description: PCB net, function unverified
+    side: front
+    x: 21.4
+    y: 17.1728
+  - reference: J1
+    pin: '17'
+    name: Net-(J1-Pin_11)
+    net: Net-(J1-Pin_11)
+    description: PCB net, function unverified
+    side: front
+    x: 23.4
+    y: 19.1728
+  - reference: J1
+    pin: '18'
+    name: CAN1_H
+    net: CAN1_H
+    description: PCB net, function unverified
+    side: front
+    x: 21.4
+    y: 19.1728
+  - reference: J1
+    pin: '19'
+    name: Net-(J1-Pin_19)
+    net: Net-(J1-Pin_19)
+    description: PCB net, function unverified
+    side: front
+    x: 23.4
+    y: 21.1728
+  - reference: J1
+    pin: '20'
+    name: CAN1_L
+    net: CAN1_L
+    description: PCB net, function unverified
+    side: front
+    x: 21.4
+    y: 21.1728
+  - reference: J1
+    pin: '21'
+    name: Net-(J1-Pin_21)
+    net: Net-(J1-Pin_21)
+    description: PCB net, function unverified
+    side: front
+    x: 23.4
+    y: 23.1728
+  - reference: J1
+    pin: '22'
+    name: CAN2_H
+    net: CAN2_H
+    description: PCB net, function unverified
+    side: front
+    x: 21.4
+    y: 23.1728
+  - reference: J1
+    pin: '23'
+    name: CAN2_L
+    net: CAN2_L
+    description: PCB net, function unverified
+    side: front
+    x: 23.4
+    y: 25.1728
+  - reference: J1
+    pin: '24'
+    name: CAN2_L
+    net: CAN2_L
+    description: PCB net, function unverified
+    side: front
+    x: 21.4
+    y: 25.1728
+  - reference: J1
+    pin: '25'
+    name: Net-(J1-Pin_25)
+    net: Net-(J1-Pin_25)
+    description: PCB net, function unverified
+    side: front
+    x: 23.4
+    y: 27.1728
+  - reference: J1
+    pin: '26'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.4
+    y: 27.1728
+# END generated CAD

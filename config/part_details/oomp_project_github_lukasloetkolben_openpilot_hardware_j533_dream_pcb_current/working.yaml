@@ -64,3 +64,917 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 3b50abf52c43a96d85c681fef937a28488ea12c6de734bc8f1eee09b168ef63b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e8f2bd29722098065b7d80c4dd829ceeb24573739a7488cd9f20da586253726b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R2
+    value: 120R
+    footprint: Resistor_SMD:R_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_120_ohm
+    candidate: null
+  - reference: R1
+    value: 120R
+    footprint: Resistor_SMD:R_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_120_ohm
+    candidate: null
+  - reference: J2
+    value: USB_C_Receptacle
+    footprint: J533DreamPCB:TYPE-C-31-M-04
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: J3
+    value: to car
+    footprint: J533DreamPCB:TE_966871-_C
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CR1
+    value: FSV20100V
+    footprint: J533DreamPCB:TO-277
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 1K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: K1
+    value: G6K-2G-Y DC5
+    footprint: Relay_SMD:Relay_DPDT_Omron_G6K-2G-Y
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: BAV21W_RHG
+    footprint: J533DreamPCB:DIO_BAV21W_RHG
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: from car
+    footprint: Connector_PinHeader_2.54mm:J533_PinHeader_2x10_P2.54mm_Vertical_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: 'DDTC114ECA-7-F '
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 32.0
+  height: 50.0
+  thickness: 4.69
+  origin:
+  - 90.428
+  - 85.998
+  outline:
+  - - - 0.0025
+      - 1.9008
+    - - 0.0098
+      - 1.8023
+    - - 0.0219
+      - 1.7047
+    - - 0.0388
+      - 1.608
+    - - 0.0603
+      - 1.5125
+    - - 0.0864
+      - 1.4183
+    - - 0.1171
+      - 1.3257
+    - - 0.1522
+      - 1.2346
+    - - 0.1918
+      - 1.1454
+    - - 0.2356
+      - 1.0582
+    - - 0.2837
+      - 0.9732
+    - - 0.336
+      - 0.8904
+    - - 0.3924
+      - 0.8101
+    - - 0.4529
+      - 0.7325
+    - - 0.5174
+      - 0.6577
+    - - 0.5858
+      - 0.5858
+    - - 0.6577
+      - 0.5174
+    - - 0.7325
+      - 0.4529
+    - - 0.8101
+      - 0.3925
+    - - 0.8904
+      - 0.336
+    - - 0.9732
+      - 0.2837
+    - - 1.0582
+      - 0.2356
+    - - 1.1454
+      - 0.1918
+    - - 1.2346
+      - 0.1522
+    - - 1.3257
+      - 0.1171
+    - - 1.4183
+      - 0.0865
+    - - 1.5125
+      - 0.0603
+    - - 1.608
+      - 0.0388
+    - - 1.7047
+      - 0.0219
+    - - 1.8023
+      - 0.0098
+    - - 1.9008
+      - 0.0025
+    - - 2.0
+      - 0.0
+    - - 30.0
+      - 0.0
+    - - 30.0992
+      - 0.0025
+    - - 30.1977
+      - 0.0098
+    - - 30.2953
+      - 0.0219
+    - - 30.392
+      - 0.0388
+    - - 30.4875
+      - 0.0603
+    - - 30.5817
+      - 0.0865
+    - - 30.6743
+      - 0.1171
+    - - 30.7654
+      - 0.1522
+    - - 30.8546
+      - 0.1918
+    - - 30.9418
+      - 0.2356
+    - - 31.0268
+      - 0.2837
+    - - 31.1096
+      - 0.336
+    - - 31.1899
+      - 0.3925
+    - - 31.2675
+      - 0.4529
+    - - 31.3423
+      - 0.5174
+    - - 31.4142
+      - 0.5858
+    - - 31.4826
+      - 0.6577
+    - - 31.5471
+      - 0.7325
+    - - 31.6076
+      - 0.8101
+    - - 31.664
+      - 0.8904
+    - - 31.7163
+      - 0.9732
+    - - 31.7644
+      - 1.0582
+    - - 31.8082
+      - 1.1454
+    - - 31.8478
+      - 1.2346
+    - - 31.8829
+      - 1.3257
+    - - 31.9135
+      - 1.4183
+    - - 31.9397
+      - 1.5125
+    - - 31.9612
+      - 1.608
+    - - 31.9781
+      - 1.7047
+    - - 31.9902
+      - 1.8023
+    - - 31.9975
+      - 1.9008
+    - - 32.0
+      - 2.0
+    - - 32.0
+      - 48.0
+    - - 31.9975
+      - 48.0992
+    - - 31.9902
+      - 48.1977
+    - - 31.9781
+      - 48.2953
+    - - 31.9612
+      - 48.392
+    - - 31.9397
+      - 48.4875
+    - - 31.9135
+      - 48.5817
+    - - 31.8829
+      - 48.6743
+    - - 31.8478
+      - 48.7654
+    - - 31.8082
+      - 48.8546
+    - - 31.7644
+      - 48.9418
+    - - 31.7163
+      - 49.0268
+    - - 31.664
+      - 49.1096
+    - - 31.6076
+      - 49.1899
+    - - 31.5471
+      - 49.2675
+    - - 31.4826
+      - 49.3423
+    - - 31.4142
+      - 49.4142
+    - - 31.3423
+      - 49.4826
+    - - 31.2675
+      - 49.5471
+    - - 31.1899
+      - 49.6076
+    - - 31.1096
+      - 49.664
+    - - 31.0268
+      - 49.7163
+    - - 30.9418
+      - 49.7644
+    - - 30.8546
+      - 49.8082
+    - - 30.7654
+      - 49.8478
+    - - 30.6743
+      - 49.8829
+    - - 30.5817
+      - 49.9136
+    - - 30.4875
+      - 49.9397
+    - - 30.392
+      - 49.9612
+    - - 30.2953
+      - 49.9781
+    - - 30.1977
+      - 49.9902
+    - - 30.0992
+      - 49.9975
+    - - 30.0
+      - 50.0
+    - - 2.0
+      - 50.0
+    - - 1.9008
+      - 49.9975
+    - - 1.8023
+      - 49.9902
+    - - 1.7047
+      - 49.9781
+    - - 1.608
+      - 49.9612
+    - - 1.5125
+      - 49.9397
+    - - 1.4183
+      - 49.9136
+    - - 1.3257
+      - 49.8829
+    - - 1.2346
+      - 49.8478
+    - - 1.1454
+      - 49.8082
+    - - 1.0582
+      - 49.7644
+    - - 0.9732
+      - 49.7163
+    - - 0.8904
+      - 49.664
+    - - 0.8101
+      - 49.6076
+    - - 0.7325
+      - 49.5471
+    - - 0.6577
+      - 49.4826
+    - - 0.5858
+      - 49.4142
+    - - 0.5174
+      - 49.3423
+    - - 0.4529
+      - 49.2675
+    - - 0.3924
+      - 49.1899
+    - - 0.336
+      - 49.1096
+    - - 0.2837
+      - 49.0268
+    - - 0.2356
+      - 48.9418
+    - - 0.1918
+      - 48.8546
+    - - 0.1522
+      - 48.7654
+    - - 0.1171
+      - 48.6743
+    - - 0.0865
+      - 48.5817
+    - - 0.0603
+      - 48.4875
+    - - 0.0388
+      - 48.392
+    - - 0.0219
+      - 48.2953
+    - - 0.0098
+      - 48.1977
+    - - 0.0025
+      - 48.0992
+    - - 0.0
+      - 48.0
+    - - 0.0
+      - 2.0
+    - - 0.0025
+      - 1.9008
+  holes:
+  - reference: J2
+    role: locating
+    x: 5.972
+    y: 42.642
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 13.172
+    y: 42.642
+    drill_x: 0.95
+    drill_y: 0.65
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '31'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 14.062
+    y: 48.402
+  - reference: J2
+    pin: '32'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 13.702
+    y: 43.892
+  - reference: J2
+    pin: '33'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.442
+    y: 43.892
+  - reference: J2
+    pin: '34'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 5.082
+    y: 48.402
+  - reference: J2
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.822
+    y: 41.932
+  - reference: J2
+    pin: A2
+    name: CAN0_H
+    net: CAN0_H
+    description: PCB net, function unverified
+    side: front
+    x: 7.322
+    y: 41.932
+  - reference: J2
+    pin: A3
+    name: CAN0_L
+    net: CAN0_L
+    description: PCB net, function unverified
+    side: front
+    x: 7.822
+    y: 41.932
+  - reference: J2
+    pin: A4
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.322
+    y: 41.932
+  - reference: J2
+    pin: A5
+    name: unconnected-(J2-PadA5)
+    net: unconnected-(J2-PadA5)
+    description: No named connection in PCB
+    side: front
+    x: 8.822
+    y: 41.932
+  - reference: J2
+    pin: A6
+    name: unconnected-(J2-PadA6)
+    net: unconnected-(J2-PadA6)
+    description: No named connection in PCB
+    side: front
+    x: 9.322
+    y: 41.932
+  - reference: J2
+    pin: A7
+    name: unconnected-(J2-PadA7)
+    net: unconnected-(J2-PadA7)
+    description: No named connection in PCB
+    side: front
+    x: 9.822
+    y: 41.932
+  - reference: J2
+    pin: A8
+    name: SBU1
+    net: SBU1
+    description: PCB net, function unverified
+    side: front
+    x: 10.322
+    y: 41.932
+  - reference: J2
+    pin: A9
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.822
+    y: 41.932
+  - reference: J2
+    pin: A10
+    name: CAN1_L
+    net: CAN1_L
+    description: PCB net, function unverified
+    side: front
+    x: 11.322
+    y: 41.932
+  - reference: J2
+    pin: A11
+    name: CAN1_H
+    net: CAN1_H
+    description: PCB net, function unverified
+    side: front
+    x: 11.822
+    y: 41.932
+  - reference: J2
+    pin: A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.322
+    y: 41.932
+  - reference: J2
+    pin: B1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.372
+    y: 43.292
+  - reference: J2
+    pin: B2
+    name: CAN2_H
+    net: CAN2_H
+    description: PCB net, function unverified
+    side: front
+    x: 11.972
+    y: 43.992
+  - reference: J2
+    pin: B3
+    name: CAN2_L
+    net: CAN2_L
+    description: PCB net, function unverified
+    side: front
+    x: 11.172
+    y: 43.992
+  - reference: J2
+    pin: B4
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.772
+    y: 43.292
+  - reference: J2
+    pin: B5
+    name: unconnected-(J2-PadB5)
+    net: unconnected-(J2-PadB5)
+    description: No named connection in PCB
+    side: front
+    x: 10.372
+    y: 43.992
+  - reference: J2
+    pin: B6
+    name: unconnected-(J2-PadB6)
+    net: unconnected-(J2-PadB6)
+    description: No named connection in PCB
+    side: front
+    x: 9.972
+    y: 43.292
+  - reference: J2
+    pin: B7
+    name: unconnected-(J2-PadB7)
+    net: unconnected-(J2-PadB7)
+    description: No named connection in PCB
+    side: front
+    x: 9.172
+    y: 43.292
+  - reference: J2
+    pin: B8
+    name: SBU2
+    net: SBU2
+    description: PCB net, function unverified
+    side: front
+    x: 8.772
+    y: 43.992
+  - reference: J2
+    pin: B9
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.372
+    y: 43.292
+  - reference: J2
+    pin: B10
+    name: CAN3_L
+    net: CAN3_L
+    description: PCB net, function unverified
+    side: front
+    x: 7.972
+    y: 43.992
+  - reference: J2
+    pin: B11
+    name: CAN3_H
+    net: CAN3_H
+    description: PCB net, function unverified
+    side: front
+    x: 7.172
+    y: 43.992
+  - reference: J2
+    pin: B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.772
+    y: 43.292
+  - reference: J3
+    pin: '1'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 9.572
+    y: 14.002
+  - reference: J3
+    pin: '2'
+    name: '2'
+    net: '2'
+    description: PCB net, function unverified
+    side: front
+    x: 9.572
+    y: 16.502
+  - reference: J3
+    pin: '3'
+    name: '3'
+    net: '3'
+    description: PCB net, function unverified
+    side: front
+    x: 9.572
+    y: 19.002
+  - reference: J3
+    pin: '4'
+    name: '4'
+    net: '4'
+    description: PCB net, function unverified
+    side: front
+    x: 9.572
+    y: 21.502
+  - reference: J3
+    pin: '5'
+    name: '5'
+    net: '5'
+    description: PCB net, function unverified
+    side: front
+    x: 9.572
+    y: 24.002
+  - reference: J3
+    pin: '6'
+    name: CAN1_L
+    net: CAN1_L
+    description: PCB net, function unverified
+    side: front
+    x: 9.572
+    y: 26.502
+  - reference: J3
+    pin: '7'
+    name: CAN0_L
+    net: CAN0_L
+    description: PCB net, function unverified
+    side: front
+    x: 9.572
+    y: 29.002
+  - reference: J3
+    pin: '8'
+    name: '8'
+    net: '8'
+    description: PCB net, function unverified
+    side: front
+    x: 9.572
+    y: 31.502
+  - reference: J3
+    pin: '9'
+    name: CAN3_L
+    net: CAN3_L
+    description: PCB net, function unverified
+    side: front
+    x: 9.572
+    y: 34.002
+  - reference: J3
+    pin: '10'
+    name: '10'
+    net: '10'
+    description: PCB net, function unverified
+    side: front
+    x: 9.572
+    y: 36.502
+  - reference: J3
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.572
+    y: 14.002
+  - reference: J3
+    pin: '12'
+    name: '12'
+    net: '12'
+    description: PCB net, function unverified
+    side: front
+    x: 6.572
+    y: 16.502
+  - reference: J3
+    pin: '13'
+    name: '13'
+    net: '13'
+    description: PCB net, function unverified
+    side: front
+    x: 6.572
+    y: 19.002
+  - reference: J3
+    pin: '14'
+    name: IGN
+    net: IGN
+    description: PCB net, function unverified
+    side: front
+    x: 6.572
+    y: 21.502
+  - reference: J3
+    pin: '15'
+    name: '15'
+    net: '15'
+    description: PCB net, function unverified
+    side: front
+    x: 6.572
+    y: 24.002
+  - reference: J3
+    pin: '16'
+    name: CAN1_H
+    net: CAN1_H
+    description: PCB net, function unverified
+    side: front
+    x: 6.572
+    y: 26.502
+  - reference: J3
+    pin: '17'
+    name: CAN0_H
+    net: CAN0_H
+    description: PCB net, function unverified
+    side: front
+    x: 6.572
+    y: 29.002
+  - reference: J3
+    pin: '18'
+    name: '18'
+    net: '18'
+    description: PCB net, function unverified
+    side: front
+    x: 6.572
+    y: 31.502
+  - reference: J3
+    pin: '19'
+    name: CAN3_H
+    net: CAN3_H
+    description: PCB net, function unverified
+    side: front
+    x: 6.572
+    y: 34.002
+  - reference: J3
+    pin: '20'
+    name: '20'
+    net: '20'
+    description: PCB net, function unverified
+    side: front
+    x: 6.572
+    y: 36.502
+  - reference: J1
+    pin: '1'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 28.567
+    y: 13.822
+  - reference: J1
+    pin: '2'
+    name: '2'
+    net: '2'
+    description: PCB net, function unverified
+    side: front
+    x: 28.567
+    y: 16.362
+  - reference: J1
+    pin: '3'
+    name: '3'
+    net: '3'
+    description: PCB net, function unverified
+    side: front
+    x: 28.567
+    y: 18.902
+  - reference: J1
+    pin: '4'
+    name: '4'
+    net: '4'
+    description: PCB net, function unverified
+    side: front
+    x: 28.567
+    y: 21.442
+  - reference: J1
+    pin: '5'
+    name: '5'
+    net: '5'
+    description: PCB net, function unverified
+    side: front
+    x: 28.567
+    y: 23.982
+  - reference: J1
+    pin: '6'
+    name: CAN1_L
+    net: CAN1_L
+    description: PCB net, function unverified
+    side: front
+    x: 28.567
+    y: 26.522
+  - reference: J1
+    pin: '7'
+    name: CAN2_L
+    net: CAN2_L
+    description: PCB net, function unverified
+    side: front
+    x: 28.567
+    y: 29.062
+  - reference: J1
+    pin: '8'
+    name: '8'
+    net: '8'
+    description: PCB net, function unverified
+    side: front
+    x: 28.567
+    y: 31.602
+  - reference: J1
+    pin: '9'
+    name: CAN3_L
+    net: CAN3_L
+    description: PCB net, function unverified
+    side: front
+    x: 28.567
+    y: 34.142
+  - reference: J1
+    pin: '10'
+    name: '10'
+    net: '10'
+    description: PCB net, function unverified
+    side: front
+    x: 28.567
+    y: 36.682
+  - reference: J1
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.517
+    y: 13.822
+  - reference: J1
+    pin: '12'
+    name: '12'
+    net: '12'
+    description: PCB net, function unverified
+    side: front
+    x: 23.517
+    y: 16.362
+  - reference: J1
+    pin: '13'
+    name: '13'
+    net: '13'
+    description: PCB net, function unverified
+    side: front
+    x: 23.517
+    y: 18.902
+  - reference: J1
+    pin: '14'
+    name: IGN
+    net: IGN
+    description: PCB net, function unverified
+    side: front
+    x: 23.517
+    y: 21.442
+  - reference: J1
+    pin: '15'
+    name: '15'
+    net: '15'
+    description: PCB net, function unverified
+    side: front
+    x: 23.517
+    y: 23.982
+  - reference: J1
+    pin: '16'
+    name: CAN1_H
+    net: CAN1_H
+    description: PCB net, function unverified
+    side: front
+    x: 23.517
+    y: 26.522
+  - reference: J1
+    pin: '17'
+    name: CAN2_H
+    net: CAN2_H
+    description: PCB net, function unverified
+    side: front
+    x: 23.517
+    y: 29.062
+  - reference: J1
+    pin: '18'
+    name: '18'
+    net: '18'
+    description: PCB net, function unverified
+    side: front
+    x: 23.517
+    y: 31.602
+  - reference: J1
+    pin: '19'
+    name: CAN3_H
+    net: CAN3_H
+    description: PCB net, function unverified
+    side: front
+    x: 23.517
+    y: 34.142
+  - reference: J1
+    pin: '20'
+    name: '20'
+    net: '20'
+    description: PCB net, function unverified
+    side: front
+    x: 23.517
+    y: 36.682
+# END generated CAD
