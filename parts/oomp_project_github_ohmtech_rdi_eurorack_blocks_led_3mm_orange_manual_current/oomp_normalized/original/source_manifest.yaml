@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/ohmtech-rdi/eurorack-blocks.git
+upstream_commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_design: build-system/erbui/generators/front_pcb/led.3mm.orange.manual/led.3mm.orange.manual
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/led.3mm.orange.manual/led.3mm.orange.manual.kicad_pcb
+  sha256: 6750dc0c97e80ea903cb38b64f28498ce246dcc663c086d9bd0c8f4b70ad916b
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/led.3mm.orange.manual/led.3mm.orange.manual.kicad_sch
+  sha256: 060e1abaaa9719ce046a5474233ffb6f6beb6247b2b010375243fb81039bbe80
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/led.3mm.orange.manual/led.3mm.orange.manual.kicad_pro
+  sha256: 7ae2fe7bdc596ef687bf67a40fdcaadb383ee8c9caa6360015648e43bcc8945d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/LICENSE
+  sha256: 4896906712357e1d8729a9526e9c48e9f2df14532991c79ca860e8eb19ad9895
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/README.md
+  sha256: 3ba4219f876705f96a0ade2e4c62eb6a142250ba69a8d5a73e8f662f49bd5df4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

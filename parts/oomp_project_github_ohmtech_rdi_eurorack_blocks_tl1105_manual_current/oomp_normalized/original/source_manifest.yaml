@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/ohmtech-rdi/eurorack-blocks.git
+upstream_commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_design: build-system/erbui/generators/front_pcb/tl1105.manual/tl1105.manual
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/tl1105.manual/tl1105.manual.kicad_pcb
+  sha256: c02c5a28ae006a7031b3d1206e0fb07542b76e97e820776671fc493917c01c5a
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/tl1105.manual/tl1105.manual.kicad_sch
+  sha256: 93e3bed7cebeb872ace5fcd712ae8786d87b238b34952409bf008c1ea26bb21c
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/tl1105.manual/tl1105.manual.kicad_pro
+  sha256: d03ebf84fbe66dc793be7eac6f907428add04b49241232bad76337254e8cec26
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/LICENSE
+  sha256: 4896906712357e1d8729a9526e9c48e9f2df14532991c79ca860e8eb19ad9895
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/README.md
+  sha256: 3ba4219f876705f96a0ade2e4c62eb6a142250ba69a8d5a73e8f662f49bd5df4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

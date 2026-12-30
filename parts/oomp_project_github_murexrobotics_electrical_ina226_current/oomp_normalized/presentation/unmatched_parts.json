@@ -1,0 +1,166 @@
+{
+  "count": 3,
+  "components": [
+    {
+      "reference": "J2",
+      "fields": {
+        "reference": "J2",
+        "value": "Screw_Terminal_01x02",
+        "footprint": "Conn_1935776:CONN_1935776_PXC",
+        "library_id": "Connector:Screw_Terminal_01x02",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "Screw_Terminal_01x02",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_screw_terminal_1x02_p5_mm",
+            "score": 0.2282,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_terminal_block_5_mm_pitch_through_hole_5_pin_screw_terminal_1x05_p5_mm",
+            "score": 0.2282,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm",
+            "score": 0.2218,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_terminal_block_5_mm_pitch_through_hole_4_pin_screw_terminal_1x04_p5_mm",
+            "score": 0.2218,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_terminal_block_5_mm_pitch_through_hole_6_pin_screw_terminal_1x06_p5_mm",
+            "score": 0.2218,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J2.yaml"
+    },
+    {
+      "reference": "R4",
+      "fields": {
+        "reference": "R4",
+        "value": "2mΩ",
+        "footprint": "Resistor_SMD:R_2512_6332Metric",
+        "library_id": "Device:R",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_2512_0_002_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "2512",
+          "value": "2mΩ",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_2512_0_015_ohm",
+            "score": 0.3845,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1206_1000_ohm_5_percent",
+            "score": 0.3136,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1206_10000_ohm_5_percent",
+            "score": 0.3103,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_1206_1_ohm_5_percent",
+            "score": 0.3054,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_1800_ohm_5_percent",
+            "score": 0.3045,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R4.yaml"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "INA226",
+        "footprint": "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+        "library_id": "Sensor_Energy:INA226",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "INA226",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U1.yaml"
+    }
+  ]
+}

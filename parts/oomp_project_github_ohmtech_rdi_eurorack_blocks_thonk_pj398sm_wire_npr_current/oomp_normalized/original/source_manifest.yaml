@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/ohmtech-rdi/eurorack-blocks.git
+upstream_commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_design: build-system/erbui/generators/front_pcb/thonk.pj398sm.wire.npr/thonk.pj398sm.wire.npr
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/thonk.pj398sm.wire.npr/thonk.pj398sm.wire.npr.kicad_pcb
+  sha256: cd10a1d82886f3cadd7176b1197cd7e083d465f27be219585299355aeb3a5dce
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/thonk.pj398sm.wire.npr/thonk.pj398sm.wire.npr.kicad_sch
+  sha256: f8e9c186c1594b8ebd9d8d482f40e3c3ac5f2755a946ecf9fe1f13b9640f36ce
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/thonk.pj398sm.wire.npr/thonk.pj398sm.wire.npr.kicad_pro
+  sha256: 9f68fb0291797ac56bdc4d338f331a94fc8029e9bf63a073c3c0349f98706b17
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/thonk.pj398sm.wire.npr/fp-lib-table
+  sha256: 428cbf225dc0761e2d783be86c71918020a39c1b1e02077a5c2d38d22e3e717e
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/LICENSE
+  sha256: 4896906712357e1d8729a9526e9c48e9f2df14532991c79ca860e8eb19ad9895
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/README.md
+  sha256: 3ba4219f876705f96a0ade2e4c62eb6a142250ba69a8d5a73e8f662f49bd5df4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - build-system/erbui/generators/front_pcb/thonk.pj398sm.wire.npr/fp-lib-table
+  footprints: 5
+  symbols: 6
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

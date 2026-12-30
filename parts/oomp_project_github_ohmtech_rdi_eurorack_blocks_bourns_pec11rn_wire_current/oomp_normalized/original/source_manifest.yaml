@@ -1,0 +1,35 @@
+format: kicad
+upstream_repository: https://github.com/ohmtech-rdi/eurorack-blocks.git
+upstream_commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_design: build-system/erbui/generators/front_pcb/bourns.pec11rn.wire/bourns.pec11rn.wire
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/bourns.pec11rn.wire/bourns.pec11rn.wire.kicad_pcb
+  sha256: 7f0461bebff076c7d5ee1f8814f2619a22dcf657917a79546717b92d67eecf71
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/bourns.pec11rn.wire/bourns.pec11rn.wire.kicad_sch
+  sha256: 51afc34f447f8f29f299ff23748d667946b65cf6f8ac1c5effcfd67eeec00aff
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/bourns.pec11rn.wire/bourns.pec11rn.wire.kicad_pro
+  sha256: 5f4538ee0bf18bb0ea3162c08152972cf3d45e03d01a8d09180e9a3c3518d185
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/bourns.pec11rn.wire/fp-lib-table
+  sha256: bc4d5199dc793b354eee3d81d52071cb3a67e7ca081cd6043d5fbc3d235ab31a
+- path: shared/build-system/erbui/generators/front_pcb/bourns.pec11rn.manual/local.pretty/PEC11R-4220F-N0024.kicad_mod
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/bourns.pec11rn.manual/local.pretty/PEC11R-4220F-N0024.kicad_mod
+  sha256: a081ea56ee35b292bbef826b7a57a7d224c2004a76c48b7f411f17e097a40b53
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/LICENSE
+  sha256: 4896906712357e1d8729a9526e9c48e9f2df14532991c79ca860e8eb19ad9895
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/README.md
+  sha256: 3ba4219f876705f96a0ade2e4c62eb6a142250ba69a8d5a73e8f662f49bd5df4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+local_libraries:
+  fp-lib-table:
+    paths:
+      build-system/erbui/generators/front_pcb/bourns.pec11rn.manual/local.pretty/PEC11R-4220F-N0024.kicad_mod: shared/build-system/erbui/generators/front_pcb/bourns.pec11rn.manual/local.pretty/PEC11R-4220F-N0024.kicad_mod
+    remap:
+      ${KIPRJMOD}/../bourns.pec11rn.manual/local.pretty: ${KIPRJMOD}/local.pretty

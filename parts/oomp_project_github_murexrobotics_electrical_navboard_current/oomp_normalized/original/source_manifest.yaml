@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/murexrobotics/electrical.git
+upstream_commit: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_ref: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_design: navboard/navboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/navboard/navboard.kicad_pcb
+  sha256: 283d0b96fa2be832191e017fefadfb95582ebf8b4f10b29c85ad2c366ddef908
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/navboard/navboard.kicad_sch
+  sha256: a2ddb9c331cd58840ceb3aeaa878867cddbd2bae850776e7e809ccf09622af4c
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/navboard/navboard.kicad_pro
+  sha256: b052fbfbbbb42f1682eb125ecf782bda5c9c5e8697ff2020fcf79a2f3ddf986a
+- path: sensors.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/navboard/sensors.kicad_sch
+  sha256: 287aa98589ba3a0d208f567fc18a3ea88d1033c755bd792c230e9e61acc4954a
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/LICENSE
+  sha256: c6fb20aff1699a2f629f59520f4490a14412107184ef20932aa0e11d25dfb0e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/README.md
+  sha256: 529257da54188c0dd87735df4017e56ca3d5bf1bb0380749e3a82ff7ee6beda5
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

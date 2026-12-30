@@ -59,3 +59,306 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e8af3cf4f3550949c6e482cde6dee178b0ee74b2eab16ae3010abcf3aab0b6d0
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f3aeb2c90582dd3973b1dda17afd1f34055f52e29c45faa8fdc1947d16b8e0fe
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: RED
+    footprint: LED_SMD:LED_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_red
+    candidate: null
+  - reference: R3
+    value: '330'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_330_ohm
+    candidate: null
+  - reference: J2
+    value: LOAD
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J1
+    value: POWER
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: SW1
+    value: SW_Push
+    footprint: Button_Switch_THT:SW_PUSH_6mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '390'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_390_ohm
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: D2
+    value: 1N4148
+    footprint: Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: PN2222A
+    footprint: Package_TO_SOT_THT:TO-92_Inline
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 24.1
+  height: 18.81
+  thickness: 1.6
+  origin:
+  - 106.3
+  - 74.88
+  outline:
+  - - - 0.0
+      - 2.0
+    - - 0.0068
+      - 1.8348
+    - - 0.0273
+      - 1.6708
+    - - 0.0612
+      - 1.509
+    - - 0.1084
+      - 1.3506
+    - - 0.1685
+      - 1.1966
+    - - 0.2411
+      - 1.0481
+    - - 0.3257
+      - 0.9061
+    - - 0.4217
+      - 0.7716
+    - - 0.5286
+      - 0.6454
+    - - 0.6454
+      - 0.5286
+    - - 0.7716
+      - 0.4217
+    - - 0.9061
+      - 0.3257
+    - - 1.0481
+      - 0.2411
+    - - 1.1966
+      - 0.1685
+    - - 1.3506
+      - 0.1084
+    - - 1.509
+      - 0.0612
+    - - 1.6708
+      - 0.0273
+    - - 1.8348
+      - 0.0068
+    - - 2.0
+      - 0.0
+  - - - 0.0
+      - 16.81
+    - - 0.0
+      - 2.0
+  - - - 2.0
+      - 0.0
+    - - 22.1
+      - 0.0
+  - - - 2.0
+      - 18.81
+    - - 2.0
+      - 18.81
+    - - 1.8348
+      - 18.8032
+    - - 1.6708
+      - 18.7827
+    - - 1.509
+      - 18.7488
+    - - 1.3506
+      - 18.7016
+    - - 1.1966
+      - 18.6415
+    - - 1.0481
+      - 18.5689
+    - - 0.9061
+      - 18.4843
+    - - 0.7716
+      - 18.3883
+    - - 0.6454
+      - 18.2814
+    - - 0.5286
+      - 18.1646
+    - - 0.4217
+      - 18.0384
+    - - 0.3257
+      - 17.9039
+    - - 0.2411
+      - 17.7619
+    - - 0.1685
+      - 17.6134
+    - - 0.1084
+      - 17.4594
+    - - 0.0612
+      - 17.301
+    - - 0.0273
+      - 17.1392
+    - - 0.0068
+      - 16.9752
+    - - 0.0
+      - 16.81
+    - - 0.0
+      - 16.81
+  - - - 22.1
+      - 0.0
+    - - 22.1
+      - 0.0
+    - - 22.2652
+      - 0.0068
+    - - 22.4292
+      - 0.0273
+    - - 22.591
+      - 0.0612
+    - - 22.7494
+      - 0.1084
+    - - 22.9034
+      - 0.1685
+    - - 23.0519
+      - 0.2411
+    - - 23.1939
+      - 0.3257
+    - - 23.3284
+      - 0.4217
+    - - 23.4546
+      - 0.5286
+    - - 23.5714
+      - 0.6454
+    - - 23.6783
+      - 0.7716
+    - - 23.7743
+      - 0.9061
+    - - 23.8589
+      - 1.0481
+    - - 23.9315
+      - 1.1966
+    - - 23.9916
+      - 1.3506
+    - - 24.0388
+      - 1.509
+    - - 24.0727
+      - 1.6708
+    - - 24.0932
+      - 1.8348
+    - - 24.1
+      - 2.0
+    - - 24.1
+      - 2.0
+  - - - 22.1
+      - 18.81
+    - - 2.0
+      - 18.81
+  - - - 24.1
+      - 2.0
+    - - 24.1
+      - 16.81
+  - - - 24.1
+      - 16.81
+    - - 24.1
+      - 16.81
+    - - 24.0932
+      - 16.9752
+    - - 24.0727
+      - 17.1392
+    - - 24.0388
+      - 17.301
+    - - 23.9916
+      - 17.4594
+    - - 23.9315
+      - 17.6134
+    - - 23.8589
+      - 17.7619
+    - - 23.7743
+      - 17.9039
+    - - 23.6783
+      - 18.0384
+    - - 23.5714
+      - 18.1646
+    - - 23.4546
+      - 18.2814
+    - - 23.3284
+      - 18.3883
+    - - 23.1939
+      - 18.4843
+    - - 23.0519
+      - 18.5689
+    - - 22.9034
+      - 18.6415
+    - - 22.7494
+      - 18.7016
+    - - 22.591
+      - 18.7488
+    - - 22.4292
+      - 18.7827
+    - - 22.2652
+      - 18.8032
+    - - 22.1
+      - 18.81
+    - - 22.1
+      - 18.81
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.47
+    y: 3.365
+  - reference: J2
+    pin: '2'
+    name: Net-(D1-K)
+    net: Net-(D1-K)
+    description: PCB net, function unverified
+    side: front
+    x: 17.47
+    y: 5.905
+  - reference: J1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.5
+    y: 13.33
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.5
+    y: 15.87
+# END generated CAD

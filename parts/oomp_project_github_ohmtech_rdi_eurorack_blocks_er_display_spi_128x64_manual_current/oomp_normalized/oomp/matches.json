@@ -1,0 +1,77 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "1e43a154481f334bdc19e82d6f45ceb36cc55aedb65164933b6c20e4134ff3e4",
+  "pcb_sha256": "e205a784c9642bcf4df9ab95701a9e7d503c2b457e8a8a0cb842d80378158158",
+  "references": {
+    "#PWR?": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "J1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "ER-OLEDM015-2W-SPI-I2C",
+        "mpn": "ER-OLEDM015-2W-SPI-I2C"
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_led_0201_white",
+          "score": 0.198,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0805_white",
+          "score": 0.198,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0201_white_tint",
+          "score": 0.194,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0805_white_tint",
+          "score": 0.194,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_0201_white_clear",
+          "score": 0.191,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    }
+  }
+}

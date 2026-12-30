@@ -59,3 +59,100 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9a0024c7b98d98238fd082cedc23ef82076b1c4a130df1f537b0f1a9e23488eb
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c951dff9f9b4db63649569848ccb209776ce7d6c1e9f3251fe3891823196f11b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 510 ohms
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_510_ohm
+    candidate: null
+  - reference: J1
+    value: input
+    footprint: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: BC547
+    footprint: Package_TO_SOT_THT:TO-92_Inline
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: fan
+    footprint: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TH1
+    value: 10K ohms NTC
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 71.12
+  height: 30.48
+  thickness: 1.6
+  origin:
+  - 101.6
+  - 66.04
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 71.12
+      - 0.0
+    - - 71.12
+      - 30.48
+    - - 0.0
+      - 30.48
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pin_1)
+    net: Net-(J1-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 15.24
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pin_2)
+    net: Net-(J1-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 20.32
+  - reference: J2
+    pin: '1'
+    name: Net-(J1-Pin_2)
+    net: Net-(J1-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 60.96
+    y: 20.32
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pin_2)
+    net: Net-(J2-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 60.96
+    y: 15.24
+# END generated CAD

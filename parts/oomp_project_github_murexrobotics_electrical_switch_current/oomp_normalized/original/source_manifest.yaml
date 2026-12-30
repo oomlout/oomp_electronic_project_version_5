@@ -1,0 +1,41 @@
+format: kicad
+upstream_repository: https://github.com/murexrobotics/electrical.git
+upstream_commit: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_ref: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_design: networking/switch/switch
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/networking/switch/switch.kicad_pcb
+  sha256: 9d031a4af35f0e5036b5c78143ddea960b0304b69d57eb4ba05e7d285fb3ed82
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/networking/switch/switch.kicad_sch
+  sha256: 7d70f3a7a9d321ede830790ccd74ebcab8bb013c2b3ef78d03a52f44edfbfa4c
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/networking/switch/switch.kicad_pro
+  sha256: f950307a34aa57e8cf63e4bcae8e7daa521e8517d25722ddf1da0d0f7c5a7ea0
+- path: IP175G.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/networking/switch/IP175G.kicad_sch
+  sha256: 85dda0e64c664bbd9cda63c098991685505a5c4fc102a26d8e3efdb8b423cc66
+- path: magnetics.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/networking/switch/magnetics.kicad_sch
+  sha256: 61a50d69efac5ec86553e2f4206c89360875cccf378412d8f5292237ce1e5ee9
+- path: power.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/networking/switch/power.kicad_sch
+  sha256: b10f1d17925f8e5a0d6011dd24f8f143cc3bed8be446461c367979df8cc3e7ac
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/networking/switch/fp-lib-table
+  sha256: c9af04d987c0c2a6f6062b07f8abb53d8b318a97d9e6cb100d96f9faf279dbfb
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/networking/switch/sym-lib-table
+  sha256: 3e0d76e2e03ce7ad007f8394ea88ddeaccfc6ce1bb7ba5c722a970ac508ce404
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/LICENSE
+  sha256: c6fb20aff1699a2f629f59520f4490a14412107184ef20932aa0e11d25dfb0e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/README.md
+  sha256: 529257da54188c0dd87735df4017e56ca3d5bf1bb0380749e3a82ff7ee6beda5
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/networking/switch/README.md
+  sha256: 9919d85357daba417167577f44b082861c183262ef7c6c4f133553a6a4a67b93
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

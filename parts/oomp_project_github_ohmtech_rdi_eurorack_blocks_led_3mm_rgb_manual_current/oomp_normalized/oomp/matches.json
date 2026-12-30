@@ -1,0 +1,77 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "d7649b2346525f680d0e0ad2b278eb1ff156e673bc920b26b1ee6697694ad23f",
+  "pcb_sha256": "8ec277dfa9acd0ccdd5c66f308d6481975f70e2d6dc3def1544adefa7d57443a",
+  "references": {
+    "#PWR0101": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "+3V3",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "D1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "led",
+        "package_size": null,
+        "value": "LED_RGBA",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_led_3_mm_red",
+          "score": 0.2129,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_3_mm",
+          "score": 0.212,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_3_mm_blue",
+          "score": 0.2094,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_1205_rgb",
+          "score": 0.2081,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_led_3_mm_red_clear",
+          "score": 0.2064,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    }
+  }
+}

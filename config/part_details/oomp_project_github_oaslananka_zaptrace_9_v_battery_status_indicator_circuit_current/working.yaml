@@ -59,3 +59,133 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8f63a3f30f0b1f58939d17d8ef2722b92f64356d3e9e3859a0dec284bae5983e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 44504e453fddda3998521f89b5a3db069a6d2e098a901088a8a3f5c244bb9e7c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R5
+    value: 47K ohms
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_47000_ohm
+    candidate: null
+  - reference: R2
+    value: 330 ohms
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_330_ohm
+    candidate: null
+  - reference: Q2
+    value: BC547
+    footprint: Package_TO_SOT_THT:TO-92_Inline
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: Red_LED
+    footprint: LED_THT:LED_D5.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 47K ohms
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_47000_ohm
+    candidate: null
+  - reference: D3
+    value: 6.2V
+    footprint: Diode_THT:D_A-405_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 47K ohms
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_47000_ohm
+    candidate: null
+  - reference: J2
+    value: input
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: input
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: Green_LED
+    footprint: LED_THT:LED_D5.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: BC547
+    footprint: Package_TO_SOT_THT:TO-92_Inline
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 330 ohms
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_330_ohm
+    candidate: null
+  status: ready
+  width: 71.12
+  height: 50.8
+  thickness: 1.6
+  origin:
+  - 66.04
+  - 35.56
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 71.12
+      - 0.0
+    - - 71.12
+      - 50.8
+    - - 0.0
+      - 50.8
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.24
+    y: 45.72
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.24
+    y: 5.08
+# END generated CAD

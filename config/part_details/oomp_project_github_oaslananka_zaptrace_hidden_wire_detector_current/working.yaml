@@ -59,3 +59,106 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a7fb9bc28d64d76df890333bc761ba3c1731866a1fb8996b13088af59baf993d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2059d9ca877bb27b9fa15a373ff98e68583f8a3b1def4309d964ce914b054b1b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: input
+    footprint: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_THT:LED_D5.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1K ohms
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+    candidate: null
+  - reference: J1
+    value: copper
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: Q2
+    value: C945
+    footprint: Package_TO_SOT_THT:TO-220-3_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q3
+    value: C945
+    footprint: Package_TO_SOT_THT:TO-220-3_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: C945
+    footprint: Package_TO_SOT_THT:TO-220-3_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 71.12
+  height: 35.56
+  thickness: 1.6
+  origin:
+  - 111.76
+  - 81.28
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 71.12
+      - 0.0
+    - - 71.12
+      - 35.56
+    - - 0.0
+      - 35.56
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: Net-(D1-A)
+    net: Net-(D1-A)
+    description: PCB net, function unverified
+    side: front
+    x: 60.96
+    y: 15.24
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pin_2)
+    net: Net-(J2-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 60.96
+    y: 10.24
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pin_1)
+    net: Net-(J1-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 10.16
+# END generated CAD

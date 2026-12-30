@@ -1,0 +1,32 @@
+format: kicad
+upstream_repository: https://github.com/murexrobotics/electrical.git
+upstream_commit: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_ref: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_design: shield/shield
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/shield/shield.kicad_pcb
+  sha256: a150e492337a099566afb2707ef29125ad4877bf856884285c7536dcb4df662c
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/shield/shield.kicad_sch
+  sha256: 9c8a23e002b3f8bd7654c935213408b6655a122de13d5445c0f1ea3dd03ac4e4
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/shield/shield.kicad_pro
+  sha256: 93992e6b9f161a6b4824fea3d882a4b438ffba73a9db5ce0a7b8e7a7f6c8d6a1
+- path: LM7481.pretty/SON50P300X300X80-13N-D.kicad_mod
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/shield/LM7481.pretty/SON50P300X300X80-13N-D.kicad_mod
+  sha256: 923b2b7d7e68e3a7b41c7f59cd1deb55865999efd44b440024dae28152fff9dd
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/shield/fp-lib-table
+  sha256: 08c36ef8c6c7243809b95900418d4c3f3e2dd9a3cf0da0d5e3884e8c70259ea1
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/shield/sym-lib-table
+  sha256: 8d6c1052debc8b3aecf3802580870d0e8aa229847d0d6d0829e55b64c28e025d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/LICENSE
+  sha256: c6fb20aff1699a2f629f59520f4490a14412107184ef20932aa0e11d25dfb0e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/README.md
+  sha256: 529257da54188c0dd87735df4017e56ca3d5bf1bb0380749e3a82ff7ee6beda5
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

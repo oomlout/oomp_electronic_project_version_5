@@ -1,0 +1,104 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "C1",
+      "fields": {
+        "reference": "C1",
+        "value": "10uF",
+        "footprint": "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm",
+        "library_id": "Device:C_Polarized",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": null,
+          "value": "10uF",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+            "score": 0.7035,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_16_volt",
+            "score": 0.7035,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_25_volt",
+            "score": 0.7035,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_2012_avx_r_tantalum_10_micro_farad_6_3_volt_avx_tajr106m006rnej",
+            "score": 0.7034,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
+            "score": 0.7034,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C1.yaml"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "NE555P",
+        "footprint": "Package_DIP:DIP-8_W7.62mm",
+        "library_id": "Timer:NE555P",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "NE555P",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U1.yaml"
+    }
+  ]
+}

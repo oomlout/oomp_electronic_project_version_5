@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/murexrobotics/electrical.git
+upstream_commit: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_ref: 7fcfe4ee71e1514080ec1bc95f309e7db78b61ad
+upstream_design: breakouts/ina226/ina226
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/breakouts/ina226/ina226.kicad_pcb
+  sha256: 560c0bff5c8807597871feea2105490029aac48c5b3dff01d602e35fbc4061c3
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/breakouts/ina226/ina226.kicad_sch
+  sha256: 77f4890296bc730eef7210c9e7154e9cbb85cec44fa764be955a96dd05e5247a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/breakouts/ina226/ina226.kicad_pro
+  sha256: 75d3837afed33ffd4f601f3c11c51997ee9f1fcb105eb205d6bd04d97a38f8af
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/breakouts/ina226/sym-lib-table
+  sha256: 2a1efc4ebfe0099500e0b00444101581b26bc4a3352f24cb09381b9f12311701
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/LICENSE
+  sha256: c6fb20aff1699a2f629f59520f4490a14412107184ef20932aa0e11d25dfb0e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/README.md
+  sha256: 529257da54188c0dd87735df4017e56ca3d5bf1bb0380749e3a82ff7ee6beda5
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/murexrobotics/electrical/7fcfe4ee71e1514080ec1bc95f309e7db78b61ad/breakouts/README.md
+  sha256: 7fb7a7a3a0dddf2940f1fd41c8a02ee883e3d64a984e94f5faff2b666172e9cd
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

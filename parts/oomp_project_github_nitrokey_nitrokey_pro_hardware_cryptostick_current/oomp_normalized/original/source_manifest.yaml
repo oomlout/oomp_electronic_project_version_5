@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/Nitrokey/nitrokey-pro-hardware.git
+upstream_commit: 54ef8a036901894a2407b7de2dea0ff8538eb3c0
+upstream_ref: 54ef8a036901894a2407b7de2dea0ff8538eb3c0
+upstream_design: src/cryptostick
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Nitrokey/nitrokey-pro-hardware/54ef8a036901894a2407b7de2dea0ff8538eb3c0/src/cryptostick.kicad_pcb
+  sha256: ae6812b300d572ea67864bbe3900f2f87bb06b9ea81d0e80fff5ca485b6882fe
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/Nitrokey/nitrokey-pro-hardware/54ef8a036901894a2407b7de2dea0ff8538eb3c0/src/cryptostick.kicad_sch
+  sha256: ae6855fa8bf70b7d26ffcb5bd36e190c27000bf2ba00c170cdf7afc74243be7b
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/Nitrokey/nitrokey-pro-hardware/54ef8a036901894a2407b7de2dea0ff8538eb3c0/src/cryptostick.kicad_pro
+  sha256: 84cf1b75591368d089d8c30703f17a4b21a9f81222e4928dd639d5896a2043e2
+- path: footprints.pretty/Fiducial_0.5mm_Dia_1mm_Outer.kicad_mod
+  source_url: https://raw.githubusercontent.com/Nitrokey/nitrokey-pro-hardware/54ef8a036901894a2407b7de2dea0ff8538eb3c0/src/footprints.pretty/Fiducial_0.5mm_Dia_1mm_Outer.kicad_mod
+  sha256: d27873ba0431e0e9ae5875e687a9f007e24c1b52a3d64c3fbad3443e87476e6a
+- path: footprints.pretty/Prog_Pad_Circular.kicad_mod
+  source_url: https://raw.githubusercontent.com/Nitrokey/nitrokey-pro-hardware/54ef8a036901894a2407b7de2dea0ff8538eb3c0/src/footprints.pretty/Prog_Pad_Circular.kicad_mod
+  sha256: ed5d982c736de9fa568d31402528eba199277615474aa655ccda0c09fdf357fb
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/Nitrokey/nitrokey-pro-hardware/54ef8a036901894a2407b7de2dea0ff8538eb3c0/src/fp-lib-table
+  sha256: 85e62bb167d9094c484977832b5d96f70b8a4c8fce7bf0652640e1d6ba331677
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Nitrokey/nitrokey-pro-hardware/54ef8a036901894a2407b7de2dea0ff8538eb3c0/README.md
+  sha256: 39b936f2fd1f054aa5f98c54247dab7ad0ccb94f91c8f0ca4a43b98afb44e5a6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

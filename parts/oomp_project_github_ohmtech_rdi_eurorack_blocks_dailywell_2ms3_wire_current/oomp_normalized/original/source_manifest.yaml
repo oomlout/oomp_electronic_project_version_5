@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/ohmtech-rdi/eurorack-blocks.git
+upstream_commit: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_ref: 14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c
+upstream_design: build-system/erbui/generators/front_pcb/dailywell.2ms3.wire/dailywell.2ms3.wire
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/dailywell.2ms3.wire/dailywell.2ms3.wire.kicad_pcb
+  sha256: 46ae6c788cbdd2375ca1ac1a06f0101c41bd1dea8d5b76fa9f90e246f032fbe7
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/dailywell.2ms3.wire/dailywell.2ms3.wire.kicad_sch
+  sha256: ec38cae9ac7f47061164f78af23b66548541e2b2a172f730dbe7c3732381e616
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/dailywell.2ms3.wire/dailywell.2ms3.wire.kicad_pro
+  sha256: 3b698f6edbd8818e677d4b901bc58948eb2b8a3f4fd478e1eed9e0372e9fed1d
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/build-system/erbui/generators/front_pcb/dailywell.2ms3.wire/fp-lib-table
+  sha256: 9819ca08d3bede80ca8d43d2d2bf1a6017e02b069e41ee3a0e9750ffebff7623
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/LICENSE
+  sha256: 4896906712357e1d8729a9526e9c48e9f2df14532991c79ca860e8eb19ad9895
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ohmtech-rdi/eurorack-blocks/14cca46ef2f2101ae0f03ba166ccd44bb85d5a6c/README.md
+  sha256: 3ba4219f876705f96a0ade2e4c62eb6a142250ba69a8d5a73e8f662f49bd5df4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - build-system/erbui/generators/front_pcb/dailywell.2ms3.wire/fp-lib-table
+  footprints: 3
+  symbols: 4
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

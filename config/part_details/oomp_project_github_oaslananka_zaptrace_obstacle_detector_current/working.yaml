@@ -59,3 +59,105 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8f71ab74d76a040aec7d7f584c30a2ba23ed0c8b13b804793229c191c7ec0040
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b7d3baaca855579f1375429fc642f71fed23c036591903fe8ef617fa64d1c84a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D2
+    value: Photodiode
+    footprint: LED_THT:LED_D5.0mm_IRBlack
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q2
+    value: BC547
+    footprint: Package_TO_SOT_THT:TO-92_Inline
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: input
+    footprint: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 56K
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_56000_ohm
+    candidate: null
+  - reference: R1
+    value: 100 ohms
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_100_ohm
+    candidate: null
+  - reference: D1
+    value: IR LED
+    footprint: LED_THT:LED_D5.0mm_Clear
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: BC547
+    footprint: Package_TO_SOT_THT:TO-92_Inline
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LS1
+    value: Speaker
+    footprint: Buzzer_Beeper:Buzzer_12x9.5RM7.6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 76.2
+  height: 45.72
+  thickness: 1.6
+  origin:
+  - 91.44
+  - 86.36
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 76.2
+      - 0.0
+    - - 76.2
+      - 45.72
+    - - 0.0
+      - 45.72
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.16
+    y: 20.32
+  - reference: J1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.16
+    y: 25.32
+# END generated CAD

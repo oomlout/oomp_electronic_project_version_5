@@ -59,3 +59,135 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: edd4a537dcb4efb11b1a024056d7f7784a8e64d8d6cdaa3a08fbaddd7b15e5cc
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 573dfaeb7f3e64ce82acdf2e167024f18ecc67d7be5564d17d58d6ec187f1010
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 10k
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_10000_ohm
+    candidate: null
+  - reference: R4
+    value: '220'
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_220_ohm
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_THT:LED_D8.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: BC547
+    footprint: Package_TO_SOT_THT:TO-92_Inline
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 120k
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_120000_ohm
+    candidate: null
+  - reference: C1
+    value: 47uf
+    footprint: Capacitor_THT:CP_Radial_D10.0mm_P7.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: input
+    footprint: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: MK1
+    value: Microphone_Condenser
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1m
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_1000000_ohm
+    candidate: null
+  - reference: Q2
+    value: BC547
+    footprint: Package_TO_SOT_THT:TO-92_Inline
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 60.96
+  height: 40.64
+  thickness: 1.6
+  origin:
+  - 91.44
+  - 60.96
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 60.96
+      - 0.0
+    - - 60.96
+      - 40.64
+    - - 0.0
+      - 40.64
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pin_1)
+    net: Net-(J1-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 20.32
+  - reference: J1
+    pin: '2'
+    name: Net-(D1-A)
+    net: Net-(D1-A)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 25.32
+  - reference: MK1
+    pin: '1'
+    name: Net-(J1-Pin_1)
+    net: Net-(J1-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 8.83
+  - reference: MK1
+    pin: '2'
+    name: Net-(MK1-+)
+    net: Net-(MK1-+)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 13.16
+# END generated CAD

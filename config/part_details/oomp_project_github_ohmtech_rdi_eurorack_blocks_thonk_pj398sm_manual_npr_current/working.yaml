@@ -59,3 +59,29 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e669e631ea65f9c0b4c7ae586173d81db708db5cffabfaad977e61cff09df76f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b96f19d3b1329c6543bbdf678b58a32517b180ec336a5b14ebaf2e2459f10132
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: IN
+    footprint: Connector_Thonk:ThonkiconnJack
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_10000_ohm
+    candidate: null
+  status: missing_outline
+  reason: No supported Edge.Cuts graphics in PCB
+# END generated CAD

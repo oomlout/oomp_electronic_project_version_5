@@ -59,3 +59,77 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 10f6c0948e7b6c66ae24a3adfb52cbebb9bef6e1fada2572f4909afcb485099e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 70112d19e7eb999feee754c6383320dae977537bc6f77e994f7c2875b9483c86
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x02_Socket
+    footprint: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LA1
+    value: Lamp
+    footprint: LED_THT:LED_D3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: touch sensor
+    footprint: Package_TO_SOT_THT:TO-92_Inline
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: BC547
+    footprint: Package_TO_SOT_THT:TO-92_Inline
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 50.8
+  height: 50.8
+  thickness: 1.6
+  origin:
+  - 81.28
+  - 76.2
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 50.8
+      - 0.0
+    - - 50.8
+      - 50.8
+    - - 0.0
+      - 50.8
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pin_1)
+    net: Net-(J1-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 10.24
+    y: 19.32
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pin_2)
+    net: Net-(J1-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 10.24
+    y: 26.32
+# END generated CAD
