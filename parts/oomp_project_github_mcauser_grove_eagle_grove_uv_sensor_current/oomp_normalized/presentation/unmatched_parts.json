@@ -1,0 +1,128 @@
+{
+  "count": 3,
+  "components": [
+    {
+      "reference": "J1",
+      "fields": {
+        "reference": "J1",
+        "value": "TWIG-4P-2.0-2.0",
+        "footprint": "4P-2.0",
+        "library_id": "working-eagle-import:TWIG-4P-2.0-2.0",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TWIG-4P-2.0-2.0",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J1.yaml"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "LMV358ID",
+        "footprint": "SO08",
+        "library_id": "working-eagle-import:LMV358D",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "LMV358ID",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U1.yaml"
+    },
+    {
+      "reference": "U2",
+      "fields": {
+        "reference": "U2",
+        "value": "GUVA-S12D",
+        "footprint": "LED-3528",
+        "library_id": "working-eagle-import:PHOTODIODE",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "led",
+          "package_size": null,
+          "value": "GUVA-S12D",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_led_1206_red",
+            "score": 0.1466,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_1206",
+            "score": 0.14,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_1206_red_tint",
+            "score": 0.1298,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_1206_red_clear",
+            "score": 0.1279,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_0201_red",
+            "score": 0.1247,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/U2.yaml"
+    }
+  ]
+}

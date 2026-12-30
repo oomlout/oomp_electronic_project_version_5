@@ -55,3 +55,187 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 243bfe1474cb3a6efbf355f07f4695ef0353380764fc65ea0ce2696fd0afda4e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 15542cc9b0046880ea43fb5b50a9644558f7e7325159cf42e8c0b0a3ff9fa470
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: ''
+    footprint: working-import-fps:4P-2.0
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ''
+    footprint: working-import-fps:WIICHUCK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: PWR0
+    value: ''
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  status: ready
+  width: 29.337
+  height: 6.858
+  thickness: 1.6
+  origin:
+  - 195.326
+  - 145.0721
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 6.858
+  - - - 0.0
+      - 6.858
+    - - 28.067
+      - 6.858
+  - - - 28.067
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 28.067
+      - 0.0
+    - - 28.067
+      - 0.0
+    - - 28.1719
+      - 0.0043
+    - - 28.276
+      - 0.0173
+    - - 28.3788
+      - 0.0389
+    - - 28.4794
+      - 0.0688
+    - - 28.5772
+      - 0.107
+    - - 28.6715
+      - 0.1531
+    - - 28.7616
+      - 0.2068
+    - - 28.8471
+      - 0.2678
+    - - 28.9271
+      - 0.3356
+    - - 29.0014
+      - 0.4099
+    - - 29.0692
+      - 0.4899
+    - - 29.1302
+      - 0.5754
+    - - 29.1839
+      - 0.6655
+    - - 29.23
+      - 0.7598
+    - - 29.2682
+      - 0.8576
+    - - 29.2981
+      - 0.9582
+    - - 29.3197
+      - 1.061
+    - - 29.3327
+      - 1.1651
+    - - 29.337
+      - 1.27
+    - - 29.337
+      - 1.27
+  - - - 29.337
+      - 5.588
+    - - 29.337
+      - 5.588
+    - - 29.3327
+      - 5.6929
+    - - 29.3197
+      - 5.797
+    - - 29.2981
+      - 5.8998
+    - - 29.2682
+      - 6.0004
+    - - 29.23
+      - 6.0982
+    - - 29.1839
+      - 6.1925
+    - - 29.1302
+      - 6.2826
+    - - 29.0692
+      - 6.3681
+    - - 29.0014
+      - 6.4481
+    - - 28.9271
+      - 6.5224
+    - - 28.8471
+      - 6.5902
+    - - 28.7616
+      - 6.6512
+    - - 28.6715
+      - 6.7049
+    - - 28.5772
+      - 6.751
+    - - 28.4794
+      - 6.7892
+    - - 28.3788
+      - 6.8191
+    - - 28.276
+      - 6.8407
+    - - 28.1719
+      - 6.8537
+    - - 28.067
+      - 6.858
+    - - 28.067
+      - 6.858
+  - - - 29.337
+      - 5.588
+    - - 29.337
+      - 1.27
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 13.383
+    y: 3.429
+  - reference: J2
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 15.383
+    y: 3.429
+  - reference: J2
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.383
+    y: 3.429
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.383
+    y: 3.429
+# END generated CAD

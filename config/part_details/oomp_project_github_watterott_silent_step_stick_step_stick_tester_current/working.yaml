@@ -46,3 +46,276 @@ catalogue_expansion:
   linked_cad: true
   batch: 72
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 90234ff01781dead2c74250518dad30ac2b3c3698eaec3906fac61dbdec4c909
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 67bbd838610e3c969135c9c84ffc14867669cc78d55b5a0576b16b4fda98cce7
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: MA04-1
+    footprint: working-import-fps:MA04-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1k
+    footprint: working-import-fps:C0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: IC1
+    value: STEPSTICK-TP
+    footprint: working-import-fps:STEPSTICK_TP
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: MA08-1
+    footprint: working-import-fps:MA08-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: working-import-fps:R0207_7
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: FTDI0
+    value: FTDI
+    footprint: working-import-fps:FTDI
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: MA08-1
+    footprint: working-import-fps:MA08-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 30.48
+  thickness: 1.6
+  origin:
+  - 197.2945
+  - 133.2611
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 30.48
+  - - - 0.0
+      - 0.0
+    - - 25.4
+      - 0.0
+  - - - 0.0
+      - 30.48
+    - - 25.4
+      - 30.48
+  - - - 25.4
+      - 30.48
+    - - 25.4
+      - 0.0
+  holes:
+  - reference: UNK_HOLE_3
+    role: mounting
+    x: 2.54
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  - reference: UNK_HOLE_2
+    role: mounting
+    x: 22.86
+    y: 2.54
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 22.86
+    y: 27.94
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 2.54
+    y: 27.94
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 27.94
+  - reference: J3
+    pin: '2'
+    name: VREF
+    net: VREF
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 27.94
+  - reference: J3
+    pin: '3'
+    name: DIAG0
+    net: DIAG0
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 27.94
+  - reference: J3
+    pin: '4'
+    name: DIAG1
+    net: DIAG1
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 27.94
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.905
+    y: 6.35
+  - reference: J1
+    pin: '2'
+    name: VIO
+    net: VIO
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 8.89
+  - reference: J1
+    pin: '3'
+    name: M1B
+    net: M1B
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 11.43
+  - reference: J1
+    pin: '4'
+    name: M1A
+    net: M1A
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 13.97
+  - reference: J1
+    pin: '5'
+    name: M2A
+    net: M2A
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 16.51
+  - reference: J1
+    pin: '6'
+    name: M2B
+    net: M2B
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 19.05
+  - reference: J1
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.905
+    y: 21.59
+  - reference: J1
+    pin: '8'
+    name: VM
+    net: VM
+    description: PCB net, function unverified
+    side: front
+    x: 1.905
+    y: 24.13
+  - reference: J2
+    pin: '1'
+    name: DIR
+    net: DIR
+    description: PCB net, function unverified
+    side: front
+    x: 23.495
+    y: 6.35
+  - reference: J2
+    pin: '2'
+    name: STEP
+    net: STEP
+    description: PCB net, function unverified
+    side: front
+    x: 23.495
+    y: 8.89
+  - reference: J2
+    pin: '3'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 23.495
+    y: 11.43
+  - reference: J2
+    pin: '4'
+    name: CFG0
+    net: CFG0
+    description: PCB net, function unverified
+    side: front
+    x: 23.495
+    y: 13.97
+  - reference: J2
+    pin: '5'
+    name: CFG3
+    net: CFG3
+    description: PCB net, function unverified
+    side: front
+    x: 23.495
+    y: 16.51
+  - reference: J2
+    pin: '6'
+    name: CFG2
+    net: CFG2
+    description: PCB net, function unverified
+    side: front
+    x: 23.495
+    y: 19.05
+  - reference: J2
+    pin: '7'
+    name: CFG1
+    net: CFG1
+    description: PCB net, function unverified
+    side: front
+    x: 23.495
+    y: 21.59
+  - reference: J2
+    pin: '8'
+    name: EN
+    net: EN
+    description: Enable (inferred)
+    side: front
+    x: 23.495
+    y: 24.13
+# END generated CAD

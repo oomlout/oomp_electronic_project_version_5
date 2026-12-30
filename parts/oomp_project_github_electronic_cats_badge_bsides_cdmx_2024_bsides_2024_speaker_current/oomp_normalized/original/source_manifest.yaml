@@ -1,0 +1,36 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/badge-bsides-cdmx-2024.git
+upstream_commit: 7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9
+upstream_ref: 7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9
+upstream_design: hardware/Bsides_2024_Speaker/Bsides_2024_Speaker
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Speaker/Bsides_2024_Speaker.kicad_pcb
+  sha256: 02a630d19ea6b86f2ff398c49fbad137cd99b4907baf5d582912d19517dbf00c
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Speaker/Bsides_2024_Speaker.kicad_sch
+  sha256: 85873d3113cb9666cd09232635785d89c90d95c96083b47fc6909feb52d70b7f
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Speaker/Bsides_2024_Speaker.kicad_pro
+  sha256: 3ce9816fabb7f8ff808cbb5dbbdb4c96bd0325ece25ea34d5eea792dc515f9d8
+- path: Speaker.pretty/Badge_Speaker_Bsides_2024_CDMX.kicad_mod
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Speaker/Speaker.pretty/Badge_Speaker_Bsides_2024_CDMX.kicad_mod
+  sha256: bda415bcd3f35cf5195f320d294fcd0dea8c76826b1814f176a24d1af3592054
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/hardware/Bsides_2024_Speaker/fp-lib-table
+  sha256: 1d1de0d86ea2f8a01ef6c57d891f1772f9d9f2b7d88c653c847e86eddb9a0871
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/badge-bsides-cdmx-2024/7c9ffdeb3cbd36451c1fda9bf7c2aec2c12226e9/README.md
+  sha256: ff1b6d92862029ac6c09149f91b12613e17534a74b7f5a938a6f0bd2491d50f8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/Bsides_2024_Speaker/fp-lib-table
+  footprints: 69
+  symbols: 76
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

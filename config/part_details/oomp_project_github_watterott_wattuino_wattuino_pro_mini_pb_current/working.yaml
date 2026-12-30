@@ -46,3 +46,210 @@ catalogue_expansion:
   linked_cad: true
   batch: 72
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 1b98a272c0c58fef7224420341debd427a9c204b4ac64caa847bb7e1ab2e47e6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a5708a5be80540d6ac967951c6427f9f97b4b614b5a259c656dceb640d0b902a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: B1
+    value: A-PRO-MINI-PB_FTDI-TP
+    footprint: working-import-fps:A-PRO-MINI-PB-FTDI_TP
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 4u/16V
+    footprint: working-import-fps:C0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0805_4_micro_farad
+  - reference: C2
+    value: 100n
+    footprint: working-import-fps:C0402_1
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C7
+    value: 4u7/6V3
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: RESET0
+    value: SW-TACTILE-TL3315
+    footprint: working-import-fps:TL3315N
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC2
+    value: VREG-TS9011-5V
+    footprint: working-import-fps:SOT23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C8
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: PWR0
+    value: green
+    footprint: working-import-fps:C0603_1
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: IC1B0
+    value: ATMEGA328PB-MU
+    footprint: working-import-fps:QFN32-PAD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D13
+    value: red
+    footprint: working-import-fps:C0603_1
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_red
+    candidate: null
+  - reference: C3
+    value: 100n
+    footprint: working-import-fps:C0402_1
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: Q1
+    value: 16MHz
+    footprint: working-import-fps:CRYSTAL_32X13
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: 10u
+    footprint: working-import-fps:C0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1A0
+    value: ATMEGA328PB-AU
+    footprint: working-import-fps:TQFP32
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: '4148'
+    footprint: working-import-fps:SOD882
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: C5
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C6
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  status: ready
+  width: 33.02
+  height: 17.78
+  thickness: 1.6
+  origin:
+  - 193.4845
+  - 139.6111
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 17.78
+  - - - 0.0
+      - 17.78
+    - - 33.02
+      - 17.78
+  - - - 33.02
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 33.02
+      - 17.78
+    - - 33.02
+      - 0.0
+  holes: []
+  pins:
+  - reference: X2
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.27
+    y: 1.27
+  - reference: X1
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 2.54
+    y: 15.24
+  - reference: X3
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 28.702
+    y: 4.1593
+# END generated CAD

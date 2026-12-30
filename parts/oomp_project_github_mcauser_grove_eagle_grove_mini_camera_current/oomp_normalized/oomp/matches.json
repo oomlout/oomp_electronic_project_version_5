@@ -1,0 +1,1828 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "3d136de0edf6b092313659ee0b64c0999fb4a9a4645a8039fe64a204cf30e17a",
+  "pcb_sha256": "d57cad91a5cb4b45d1be6a6fa4a1ab4a233f757418b504f41450dbddd5d0c139",
+  "references": {
+    "#U$1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "SEEEDSTUDIO_SCH_FRAME",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#U$4": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND_POWER",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "J1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "connector",
+        "package_size": null,
+        "value": "HEADER-4P-65/35MIL",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_35_pin",
+          "score": 0.2005,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_3_pin",
+          "score": 0.1931,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_5_pin",
+          "score": 0.1931,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_6_pin",
+          "score": 0.1931,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_13_pin",
+          "score": 0.1917,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "J2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "TWIG-4P-2.0'90D'",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "P1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "PAD-MARK",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "P2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "PAD-MARK",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "P3": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "PAD-MARK",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "P4": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "PAD-MARK",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "R1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_1000_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0603_1000_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "1K",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R2": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_3000_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0603_3000_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "3K",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R3": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_1800_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0603_1800_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "1.8K",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "U$2": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "U$3": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "U$5": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "confidence": 1.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "U$6": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "confidence": 1.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "U$7": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "confidence": 1.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "U$8": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "confidence": 1.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "U$9": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "confidence": 1.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "U$10": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "confidence": 1.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "U$11": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "confidence": 1.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "U$12": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "confidence": 1.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_0": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_1_905_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_1": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_1_905_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_2": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_1_905_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_3": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_1_905_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_4": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_5": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_6": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_7": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_8": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_9": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_10": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_11": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_12": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_13": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_14": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_15": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_16": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_17": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_18": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_19": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_20": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_21": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_22": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_23": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_24": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_25": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_26": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_27": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_28": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_29": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_30": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_31": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_32": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_33": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_34": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_35": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_36": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_37": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_38": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_39": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_40": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_41": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_42": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_43": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_44": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_45": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_46": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_47": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_48": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_49": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_50": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_51": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_52": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_53": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_54": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_55": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_56": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_57": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_58": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_59": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_60": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_61": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_62": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_63": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_64": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_65": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_66": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_67": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_68": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_69": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_70": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_71": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_72": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_73": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_74": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_75": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_76": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_77": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_78": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_79": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_80": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_81": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_82": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "UNK_HOLE_83": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_0_6_mm_round_unplated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": null,
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    }
+  }
+}

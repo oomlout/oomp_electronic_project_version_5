@@ -56,3 +56,371 @@ hardware_evidence:
   url: https://raw.githubusercontent.com/watterott/senseBox-Sensors/a06803023f3161d9c4393ab1a4c0a15fc4b645aa/hardware/senseBox-VEML-TSL_v20.sch
   commit: a06803023f3161d9c4393ab1a4c0a15fc4b645aa
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f314f504fd0b7cdd4bb6bcdc76d035b927e423eb0005b0b8202f63d9341f78b9
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 51ff14d7a56c66af0bf79fa60c5acdd34184e42867c32b22586e379cf5e3117d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C5
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 4k7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: C3
+    value: 2u2
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_2_2_micro_farad
+    candidate: null
+  - reference: IC3
+    value: VREG-TS9011-3V3
+    footprint: working-import-fps:SOT23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 2u2
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_2_2_micro_farad
+    candidate: null
+  - reference: B1
+    value: SB_SENSOR-25
+    footprint: working-import-fps:SB-25X25
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R5
+    value: 270k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_270000_ohm
+    candidate: null
+  - reference: T3
+    value: BSS138PS
+    footprint: working-import-fps:SOT363
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC2
+    value: VEML6070
+    footprint: working-import-fps:OPLGA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 4k7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: IC1
+    value: TSL4531X
+    footprint: working-import-fps:AMS_CL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 4k7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R4
+    value: 4k7
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  status: ready
+  width: 25.0
+  height: 25.0
+  thickness: 1.6
+  origin:
+  - 197.4945
+  - 136.0011
+  outline:
+  - - - 0.0
+      - 3.0
+    - - 0.0
+      - 22.0
+  - - - 3.0
+      - 25.0
+    - - 22.0
+      - 25.0
+  - - - 22.0
+      - 0.0
+    - - 3.0
+      - 0.0
+  - - - 25.0
+      - 22.0
+    - - 25.0
+      - 3.0
+  - - - 0.0
+      - 3.0
+    - - 0.0102
+      - 2.7523
+    - - 0.0409
+      - 2.5062
+    - - 0.0918
+      - 2.2635
+    - - 0.1625
+      - 2.0259
+    - - 0.2527
+      - 1.7949
+    - - 0.3616
+      - 1.5722
+    - - 0.4885
+      - 1.3592
+    - - 0.6326
+      - 1.1574
+    - - 0.7928
+      - 0.9682
+    - - 0.9682
+      - 0.7928
+    - - 1.1574
+      - 0.6326
+    - - 1.3592
+      - 0.4885
+    - - 1.5722
+      - 0.3616
+    - - 1.7949
+      - 0.2527
+    - - 2.0259
+      - 0.1625
+    - - 2.2635
+      - 0.0918
+    - - 2.5062
+      - 0.0409
+    - - 2.7523
+      - 0.0102
+    - - 3.0
+      - 0.0
+  - - - 3.0
+      - 25.0
+    - - 2.7523
+      - 24.9898
+    - - 2.5062
+      - 24.9591
+    - - 2.2635
+      - 24.9082
+    - - 2.0259
+      - 24.8375
+    - - 1.7949
+      - 24.7473
+    - - 1.5722
+      - 24.6384
+    - - 1.3592
+      - 24.5115
+    - - 1.1574
+      - 24.3674
+    - - 0.9682
+      - 24.2072
+    - - 0.7928
+      - 24.0318
+    - - 0.6326
+      - 23.8426
+    - - 0.4885
+      - 23.6408
+    - - 0.3616
+      - 23.4278
+    - - 0.2527
+      - 23.2051
+    - - 0.1625
+      - 22.9741
+    - - 0.0918
+      - 22.7365
+    - - 0.0409
+      - 22.4938
+    - - 0.0102
+      - 22.2477
+    - - 0.0
+      - 22.0
+  - - - 22.0
+      - 0.0
+    - - 22.2477
+      - 0.0102
+    - - 22.4938
+      - 0.0409
+    - - 22.7365
+      - 0.0918
+    - - 22.9741
+      - 0.1625
+    - - 23.2051
+      - 0.2527
+    - - 23.4278
+      - 0.3616
+    - - 23.6408
+      - 0.4885
+    - - 23.8426
+      - 0.6326
+    - - 24.0318
+      - 0.7928
+    - - 24.2072
+      - 0.9682
+    - - 24.3674
+      - 1.1574
+    - - 24.5115
+      - 1.3592
+    - - 24.6384
+      - 1.5722
+    - - 24.7473
+      - 1.7949
+    - - 24.8375
+      - 2.0259
+    - - 24.9082
+      - 2.2635
+    - - 24.9591
+      - 2.5062
+    - - 24.9898
+      - 2.7523
+    - - 25.0
+      - 3.0
+  - - - 25.0
+      - 22.0
+    - - 24.9898
+      - 22.2477
+    - - 24.9591
+      - 22.4938
+    - - 24.9082
+      - 22.7365
+    - - 24.8375
+      - 22.9741
+    - - 24.7473
+      - 23.2051
+    - - 24.6384
+      - 23.4278
+    - - 24.5115
+      - 23.6408
+    - - 24.3674
+      - 23.8426
+    - - 24.2072
+      - 24.0318
+    - - 24.0318
+      - 24.2072
+    - - 23.8426
+      - 24.3674
+    - - 23.6408
+      - 24.5115
+    - - 23.4278
+      - 24.6384
+    - - 23.2051
+      - 24.7473
+    - - 22.9741
+      - 24.8375
+    - - 22.7365
+      - 24.9082
+    - - 22.4938
+      - 24.9591
+    - - 22.2477
+      - 24.9898
+    - - 22.0
+      - 25.0
+  holes:
+  - reference: B1
+    role: locating
+    x: 2.5
+    y: 2.5
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: B1
+    role: locating
+    x: 2.5
+    y: 22.5
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: B1
+    role: locating
+    x: 22.5
+    y: 2.5
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: B1
+    role: locating
+    x: 22.5
+    y: 22.5
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  pins:
+  - reference: X2
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.5
+    y: 20.5
+  - reference: X1
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 20.5
+    y: 4.5
+  - reference: X3
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 4.5
+    y: 20.5
+  - reference: X4
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 20.5
+    y: 4.5
+# END generated CAD

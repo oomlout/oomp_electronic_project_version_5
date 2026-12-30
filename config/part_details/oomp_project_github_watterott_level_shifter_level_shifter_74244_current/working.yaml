@@ -46,3 +46,257 @@ catalogue_expansion:
   linked_cad: true
   batch: 69
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: b3e447726bef14e8279fb18a7e68c02783e29f97799eec893922d21920ee15ac
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6488cceb87898e8c5652771d568e06f0394165231b5c4852d8245372bc957d15
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R2
+    value: 100k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: R1
+    value: 100k
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100000_ohm
+    candidate: null
+  - reference: J2
+    value: MA10-1
+    footprint: working-import-fps:MA10-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: MA10-1
+    footprint: working-import-fps:MA10-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: 74LVC244PW
+    footprint: working-import-fps:TSSOP20
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.4
+  height: 17.78
+  thickness: 1.6
+  origin:
+  - 197.3045
+  - 139.6111
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 17.78
+  - - - 0.0
+      - 17.78
+    - - 25.4
+      - 17.78
+  - - - 25.4
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 25.4
+      - 17.78
+    - - 25.4
+      - 0.0
+  holes: []
+  pins:
+  - reference: X1
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 2.54
+    y: 14.2875
+  - reference: J2
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 1.27
+  - reference: J2
+    pin: '2'
+    name: Y1
+    net: Y1
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 1.27
+  - reference: J2
+    pin: '3'
+    name: Y2
+    net: Y2
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 1.27
+  - reference: J2
+    pin: '4'
+    name: Y3
+    net: Y3
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 1.27
+  - reference: J2
+    pin: '5'
+    name: Y4
+    net: Y4
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 1.27
+  - reference: J2
+    pin: '6'
+    name: Y5
+    net: Y5
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 1.27
+  - reference: J2
+    pin: '7'
+    name: Y6
+    net: Y6
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 1.27
+  - reference: J2
+    pin: '8'
+    name: Y7
+    net: Y7
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 1.27
+  - reference: J2
+    pin: '9'
+    name: Y8
+    net: Y8
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 1.27
+  - reference: J2
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.13
+    y: 1.27
+  - reference: X2
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.86
+    y: 5.08
+  - reference: J1
+    pin: '1'
+    name: G1
+    net: G1
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 16.51
+  - reference: J1
+    pin: '2'
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 16.51
+  - reference: J1
+    pin: '3'
+    name: A2
+    net: A2
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 16.51
+  - reference: J1
+    pin: '4'
+    name: A3
+    net: A3
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 16.51
+  - reference: J1
+    pin: '5'
+    name: A4
+    net: A4
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 16.51
+  - reference: J1
+    pin: '6'
+    name: A5
+    net: A5
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 16.51
+  - reference: J1
+    pin: '7'
+    name: A6
+    net: A6
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 16.51
+  - reference: J1
+    pin: '8'
+    name: A7
+    net: A7
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 16.51
+  - reference: J1
+    pin: '9'
+    name: A8
+    net: A8
+    description: PCB net, function unverified
+    side: front
+    x: 21.59
+    y: 16.51
+  - reference: J1
+    pin: '10'
+    name: G2
+    net: G2
+    description: PCB net, function unverified
+    side: front
+    x: 24.13
+    y: 16.51
+# END generated CAD

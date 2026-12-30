@@ -55,3 +55,475 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 57fca0855d9815fe88471fdebcc038431ab9e1bd5ac59e26755b5be2bca5007f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: d2db26fe38e2577c14f46cc0bdd0c4173a2ab13c3b0aac944a49c70ba1a37db2
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: MA02-1
+    footprint: working-import-fps:MA02-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: B1
+    value: SB_SENSORQWIIC
+    footprint: working-import-fps:SB-45X25_QWIIC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: SCD30
+    footprint: working-import-fps:SCD30
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SEL0
+    value: JUMPER2-0402-NC
+    footprint: working-import-fps:JUMPER2-0402_NC
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 4u7
+    footprint: working-import-fps:C0402
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  status: ready
+  width: 45.0
+  height: 25.0
+  thickness: 1.6
+  origin:
+  - 187.4945
+  - 136.0011
+  outline:
+  - - - 0.0
+      - 3.0
+    - - 0.0
+      - 22.0
+  - - - 3.0
+      - 25.0
+    - - 42.0
+      - 25.0
+  - - - 42.0
+      - 0.0
+    - - 3.0
+      - 0.0
+  - - - 45.0
+      - 22.0
+    - - 45.0
+      - 3.0
+  - - - 0.0
+      - 3.0
+    - - 0.0102
+      - 2.7523
+    - - 0.0409
+      - 2.5062
+    - - 0.0918
+      - 2.2635
+    - - 0.1625
+      - 2.0259
+    - - 0.2527
+      - 1.7949
+    - - 0.3616
+      - 1.5722
+    - - 0.4885
+      - 1.3592
+    - - 0.6326
+      - 1.1574
+    - - 0.7928
+      - 0.9682
+    - - 0.9682
+      - 0.7928
+    - - 1.1574
+      - 0.6326
+    - - 1.3592
+      - 0.4885
+    - - 1.5722
+      - 0.3616
+    - - 1.7949
+      - 0.2527
+    - - 2.0259
+      - 0.1625
+    - - 2.2635
+      - 0.0918
+    - - 2.5062
+      - 0.0409
+    - - 2.7523
+      - 0.0102
+    - - 3.0
+      - 0.0
+  - - - 3.0
+      - 25.0
+    - - 2.7523
+      - 24.9898
+    - - 2.5062
+      - 24.9591
+    - - 2.2635
+      - 24.9082
+    - - 2.0259
+      - 24.8375
+    - - 1.7949
+      - 24.7473
+    - - 1.5722
+      - 24.6384
+    - - 1.3592
+      - 24.5115
+    - - 1.1574
+      - 24.3674
+    - - 0.9682
+      - 24.2072
+    - - 0.7928
+      - 24.0318
+    - - 0.6326
+      - 23.8426
+    - - 0.4885
+      - 23.6408
+    - - 0.3616
+      - 23.4278
+    - - 0.2527
+      - 23.2051
+    - - 0.1625
+      - 22.9741
+    - - 0.0918
+      - 22.7365
+    - - 0.0409
+      - 22.4938
+    - - 0.0102
+      - 22.2477
+    - - 0.0
+      - 22.0
+  - - - 42.0
+      - 0.0
+    - - 42.2477
+      - 0.0102
+    - - 42.4938
+      - 0.0409
+    - - 42.7365
+      - 0.0918
+    - - 42.9741
+      - 0.1625
+    - - 43.2051
+      - 0.2527
+    - - 43.4278
+      - 0.3616
+    - - 43.6408
+      - 0.4885
+    - - 43.8426
+      - 0.6326
+    - - 44.0318
+      - 0.7928
+    - - 44.2072
+      - 0.9682
+    - - 44.3674
+      - 1.1574
+    - - 44.5115
+      - 1.3592
+    - - 44.6384
+      - 1.5722
+    - - 44.7473
+      - 1.7949
+    - - 44.8375
+      - 2.0259
+    - - 44.9082
+      - 2.2635
+    - - 44.9591
+      - 2.5062
+    - - 44.9898
+      - 2.7523
+    - - 45.0
+      - 3.0
+  - - - 45.0
+      - 22.0
+    - - 44.9898
+      - 22.2477
+    - - 44.9591
+      - 22.4938
+    - - 44.9082
+      - 22.7365
+    - - 44.8375
+      - 22.9741
+    - - 44.7473
+      - 23.2051
+    - - 44.6384
+      - 23.4278
+    - - 44.5115
+      - 23.6408
+    - - 44.3674
+      - 23.8426
+    - - 44.2072
+      - 24.0318
+    - - 44.0318
+      - 24.2072
+    - - 43.8426
+      - 24.3674
+    - - 43.6408
+      - 24.5115
+    - - 43.4278
+      - 24.6384
+    - - 43.2051
+      - 24.7473
+    - - 42.9741
+      - 24.8375
+    - - 42.7365
+      - 24.9082
+    - - 42.4938
+      - 24.9591
+    - - 42.2477
+      - 24.9898
+    - - 42.0
+      - 25.0
+  holes:
+  - reference: B1
+    role: locating
+    x: 2.5
+    y: 2.5
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: B1
+    role: locating
+    x: 2.5
+    y: 22.5
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: B1
+    role: locating
+    x: 42.5
+    y: 2.5
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: B1
+    role: locating
+    x: 42.5
+    y: 22.5
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: IC1
+    role: locating
+    x: 38.2
+    y: 5.88
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  - reference: IC1
+    role: locating
+    x: 6.88
+    y: 22.14
+    drill_x: 2.5
+    drill_y: 2.5
+    plating: unplated
+  pins:
+  - reference: X2
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 39.263
+    y: 3.992
+  - reference: J1
+    pin: '1'
+    name: RDY
+    net: RDY
+    description: PCB net, function unverified
+    side: front
+    x: 16.252
+    y: 2.696
+  - reference: J1
+    pin: '2'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 18.792
+    y: 2.696
+  - reference: X1
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.5
+    y: 20.5
+  - reference: B1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 15.0
+    y: 9.5
+  - reference: B1
+    pin: GND1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 41.303
+    y: 13.8
+  - reference: B1
+    pin: GND2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.782
+    y: 10.8
+  - reference: B1
+    pin: SCL
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 15.0
+    y: 15.5
+  - reference: B1
+    pin: SCL1
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 41.303
+    y: 10.8
+  - reference: B1
+    pin: SCL2
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 3.782
+    y: 13.8
+  - reference: B1
+    pin: SDA
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: back
+    x: 15.0
+    y: 13.5
+  - reference: B1
+    pin: SDA1
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: back
+    x: 41.303
+    y: 11.8
+  - reference: B1
+    pin: SDA2
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: back
+    x: 3.782
+    y: 12.8
+  - reference: B1
+    pin: SHLD1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 12.5
+    y: 7.1
+  - reference: B1
+    pin: SHLD2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 12.5
+    y: 17.9
+  - reference: B1
+    pin: SHLD3
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 43.853
+    y: 15.0
+  - reference: B1
+    pin: SHLD4
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 43.853
+    y: 9.6
+  - reference: B1
+    pin: SHLD5
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.232
+    y: 9.6
+  - reference: B1
+    pin: SHLD6
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.232
+    y: 15.0
+  - reference: B1
+    pin: VCC
+    name: VCCIO
+    net: VCCIO
+    description: PCB net, function unverified
+    side: back
+    x: 15.0
+    y: 11.5
+  - reference: B1
+    pin: VCC1
+    name: VCCIO
+    net: VCCIO
+    description: PCB net, function unverified
+    side: back
+    x: 41.303
+    y: 12.8
+  - reference: B1
+    pin: VCC2
+    name: VCCIO
+    net: VCCIO
+    description: PCB net, function unverified
+    side: back
+    x: 3.782
+    y: 11.8
+  - reference: X3
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 39.263
+    y: 3.992
+  - reference: X4
+    pin: X
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 4.5
+    y: 20.5
+# END generated CAD

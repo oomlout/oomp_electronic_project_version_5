@@ -1,0 +1,144 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "JST-2.0"
+		(layer "F.Cu")
+		(property "Reference" "REF**"
+			(at -0.762 0.127 180)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "9bff74d5-4873-4e0c-be10-82b5e87495a7")
+			(effects
+				(font
+					(size 0.180848 0.180848)
+					(thickness 0.073152)
+				)
+				(justify right top)
+			)
+		)
+		(property "Value" "JACK-JST-2P-PW"
+			(at -2.159 0.508 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "e39f848f-c238-4d0d-a15b-d7918b892ee4")
+			(effects
+				(font
+					(size 0.739648 0.739648)
+					(thickness 0.073152)
+				)
+				(justify right top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d532c120-b9ed-41c8-8522-b6284645507e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04c162fb-6d6e-42c2-83ef-3274abb732cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -3 -2.35)
+			(end 3 -2.35)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "35f94ee7-aec2-4c68-a60d-101c35ecdb64")
+		)
+		(fp_line
+			(start -3 2.35)
+			(end -3 -2.35)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "bb1d2815-629c-483e-a8c8-57bf9cf79395")
+		)
+		(fp_line
+			(start 3 -2.35)
+			(end 3 2.35)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "eba26f3e-241a-47fc-b053-2fd1a9862791")
+		)
+		(fp_line
+			(start 3 2.35)
+			(end -3 2.35)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "29c94180-55c6-4965-a50b-e0335f176969")
+		)
+		(fp_poly
+			(pts
+				(xy 3.048 -2.286) (xy -2.921 -2.286) (xy -2.921 2.286) (xy 3.048 2.286)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.CrtYd")
+			(uuid "5933ab40-487c-4b88-b586-1b387a15518e")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0.635 -0.127 180)
+			(layer "F.Mask")
+			(uuid "f7af3307-b6e1-4088-ad57-7e9c2d9f0512")
+			(effects
+				(font
+					(size 0.2286 0.2286)
+					(thickness 0.0254)
+				)
+				(justify left bottom)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at -1 -0.75 180)
+			(size 1.3 1.3)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.0508)
+			(thermal_bridge_angle 0)
+			(uuid "0b4b3e16-73d2-4097-88d9-8a9b54bb92af")
+		)
+		(pad "2" thru_hole circle
+			(at 1 -0.75 180)
+			(size 1.308 1.308)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.0508)
+			(thermal_bridge_angle 0)
+			(uuid "bb3f4cdd-c866-4ffb-ba5c-46e798aeb9be")
+		)
+		(embedded_fonts no)
+	)
+)
