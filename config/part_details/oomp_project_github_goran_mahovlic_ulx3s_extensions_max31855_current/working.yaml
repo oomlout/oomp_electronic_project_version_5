@@ -60,3 +60,334 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a8c8e817ab880fc45d54c513164b0902aec1e83a3374efed3fa6b2b2c32f684c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4a79e89358a0717f0710024034b1c3ce5ff170900d8cc983af46767dd2dae6d9
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C3
+    value: 10nF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: PMOD
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: J2
+    value: Probe
+    footprint: Connectors_Terminal_Blocks:TerminalBlock_Pheonix_MPT-2.54mm_2pol
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: '600'
+    footprint: Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: MAX31855JASA
+    footprint: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  status: ready
+  width: 32.0
+  height: 20.0
+  thickness: 1.6
+  origin:
+  - 163.0
+  - 75.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 20.0
+  - - - 0.0
+      - 20.0
+    - - 0.25
+      - 20.0
+  - - - 0.25
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 0.25
+      - 20.0
+    - - 0.256
+      - 19.8555
+    - - 0.2739
+      - 19.712
+    - - 0.3035
+      - 19.5704
+    - - 0.3448
+      - 19.4318
+    - - 0.3974
+      - 19.297
+    - - 0.4609
+      - 19.1671
+    - - 0.535
+      - 19.0428
+    - - 0.619
+      - 18.9251
+    - - 0.7125
+      - 18.8148
+    - - 0.8148
+      - 18.7125
+    - - 0.9251
+      - 18.619
+    - - 1.0428
+      - 18.535
+    - - 1.1671
+      - 18.4609
+    - - 1.297
+      - 18.3974
+    - - 1.4318
+      - 18.3448
+    - - 1.5704
+      - 18.3035
+    - - 1.712
+      - 18.2739
+    - - 1.8555
+      - 18.256
+    - - 2.0
+      - 18.25
+    - - 2.0
+      - 18.25
+    - - 2.1445
+      - 18.256
+    - - 2.288
+      - 18.2739
+    - - 2.4296
+      - 18.3035
+    - - 2.5682
+      - 18.3448
+    - - 2.703
+      - 18.3974
+    - - 2.8329
+      - 18.4609
+    - - 2.9572
+      - 18.535
+    - - 3.0749
+      - 18.619
+    - - 3.1852
+      - 18.7125
+    - - 3.2875
+      - 18.8148
+    - - 3.381
+      - 18.9251
+    - - 3.465
+      - 19.0428
+    - - 3.5391
+      - 19.1671
+    - - 3.6026
+      - 19.297
+    - - 3.6552
+      - 19.4318
+    - - 3.6965
+      - 19.5704
+    - - 3.7261
+      - 19.712
+    - - 3.744
+      - 19.8555
+    - - 3.75
+      - 20.0
+  - - - 3.75
+      - 0.0
+    - - 3.744
+      - 0.1445
+    - - 3.7261
+      - 0.288
+    - - 3.6965
+      - 0.4296
+    - - 3.6552
+      - 0.5682
+    - - 3.6026
+      - 0.703
+    - - 3.5391
+      - 0.8329
+    - - 3.465
+      - 0.9572
+    - - 3.381
+      - 1.0749
+    - - 3.2875
+      - 1.1852
+    - - 3.1852
+      - 1.2875
+    - - 3.0749
+      - 1.381
+    - - 2.9572
+      - 1.465
+    - - 2.8329
+      - 1.5391
+    - - 2.703
+      - 1.6026
+    - - 2.5682
+      - 1.6552
+    - - 2.4296
+      - 1.6965
+    - - 2.288
+      - 1.7261
+    - - 2.1445
+      - 1.744
+    - - 2.0
+      - 1.75
+    - - 2.0
+      - 1.75
+    - - 1.8555
+      - 1.744
+    - - 1.712
+      - 1.7261
+    - - 1.5704
+      - 1.6965
+    - - 1.4318
+      - 1.6552
+    - - 1.297
+      - 1.6026
+    - - 1.1671
+      - 1.5391
+    - - 1.0428
+      - 1.465
+    - - 0.9251
+      - 1.381
+    - - 0.8148
+      - 1.2875
+    - - 0.7125
+      - 1.1852
+    - - 0.619
+      - 1.0749
+    - - 0.535
+      - 0.9572
+    - - 0.4609
+      - 0.8329
+    - - 0.3974
+      - 0.703
+    - - 0.3448
+      - 0.5682
+    - - 0.3035
+      - 0.4296
+    - - 0.2739
+      - 0.288
+    - - 0.256
+      - 0.1445
+    - - 0.25
+      - 0.0
+  - - - 3.75
+      - 0.0
+    - - 32.0
+      - 0.0
+  - - - 3.75
+      - 20.0
+    - - 32.0
+      - 20.0
+  - - - 32.0
+      - 20.0
+    - - 32.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 27.25
+    y: 4.0
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.25
+    y: 6.54
+  - reference: J1
+    pin: '3'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 27.25
+    y: 9.08
+  - reference: J1
+    pin: '4'
+    name: SO
+    net: SO
+    description: PCB net, function unverified
+    side: front
+    x: 27.25
+    y: 11.62
+  - reference: J1
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.25
+    y: 14.16
+  - reference: J1
+    pin: '6'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 27.25
+    y: 16.7
+  - reference: J2
+    pin: '1'
+    name: Net-(C3-Pad2)
+    net: Net-(C3-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 3.5
+    y: 8.75
+  - reference: J2
+    pin: '2'
+    name: Net-(C3-Pad1)
+    net: Net-(C3-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 3.5
+    y: 11.29
+# END generated CAD

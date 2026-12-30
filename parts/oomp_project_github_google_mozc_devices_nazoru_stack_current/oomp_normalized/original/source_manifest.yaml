@@ -1,0 +1,23 @@
+format: eagle
+upstream_repository: https://github.com/google/mozc-devices.git
+upstream_commit: 1e93c1bc9940063c4c4f65b5f211232dd4895f1b
+upstream_ref: 1e93c1bc9940063c4c4f65b5f211232dd4895f1b
+upstream_design: mozc-nazoru/board/nazoru-stack
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-nazoru/board/nazoru-stack.brd
+  sha256: aa99b99882b3bd6da8f7c6549cb047074a8db558260c14884d1fbf44639e915f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-nazoru/board/nazoru-stack.sch
+  sha256: 6444846a38e7a920d6b399549c0919746dbc1fe4d9f7a922e5cd27b3f933e2ab
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/LICENSE
+  sha256: 58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/README.md
+  sha256: e39fff435c8e5ccc8435d49c2b0b6e948f185db958483a1670dadd26e9b74a16
+- path: upstream/3-README.rst
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-nazoru/README.rst
+  sha256: 6e759d6a0bab8ee31d76559c8a642f7077cce15512b14dda162aa196d7cb8140
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

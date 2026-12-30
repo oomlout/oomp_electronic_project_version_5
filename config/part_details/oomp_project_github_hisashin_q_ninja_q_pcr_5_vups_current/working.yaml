@@ -59,3 +59,161 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2a220e0ecfe167a439bea10e492d1ebbcd9c62d110acd95f3de050c4058500c5
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1079ff17c4ec871d2383d0bced872464cb45fa5d93ea659bb4e6a9007424a30a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x02_Male
+    footprint: Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x01_Male
+    footprint: Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 22uF
+    footprint: Capacitors_SMD:C_1210
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_1210_22_micro_farad
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 0.01uF
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: C4
+    value: 0.01uF
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: C5
+    value: 22uF
+    footprint: Capacitors_SMD:C_1210
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_1210_22_micro_farad
+  - reference: L1
+    value: 10uH
+    footprint: Ninja-qPCR:VLS6045EX-3R3N
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 100k/150k
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R4
+    value: 47k
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_47000_ohm
+    candidate: null
+  - reference: R5
+    value: 10k
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U1
+    value: AP6503
+    footprint: Ninja-qPCR:AP6503
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  status: ready
+  width: 12.0
+  height: 19.5
+  thickness: 1.6
+  origin:
+  - 92.0
+  - 71.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 12.0
+      - 0.0
+  - - - 0.0
+      - 19.5
+    - - 0.0
+      - 0.0
+  - - - 12.0
+      - 0.0
+    - - 12.0
+      - 19.5
+  - - - 12.0
+      - 19.5
+    - - 0.0
+      - 19.5
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: 12V_UPS
+    net: 12V_UPS
+    description: PCB net, function unverified
+    side: front
+    x: 1.6
+    y: 1.4
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.6
+    y: 3.94
+  - reference: J2
+    pin: '1'
+    name: 5V_UPS
+    net: 5V_UPS
+    description: PCB net, function unverified
+    side: front
+    x: 8.5
+    y: 18.0
+# END generated CAD

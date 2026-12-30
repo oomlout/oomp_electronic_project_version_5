@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/HandHeldLegend/HHL-GameCube-Parts.git
+upstream_commit: 2100e591c207cc9033ff08e32924df8ca8de2de4
+upstream_ref: 2100e591c207cc9033ff08e32924df8ca8de2de4
+upstream_design: PCB/Main/UGC_Main
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/HandHeldLegend/HHL-GameCube-Parts/2100e591c207cc9033ff08e32924df8ca8de2de4/PCB/Main/UGC_Main.kicad_pcb
+  sha256: bd075b088df8fd7f86499553a3ea5034cd6a73003c824644153ece36b419046b
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/HandHeldLegend/HHL-GameCube-Parts/2100e591c207cc9033ff08e32924df8ca8de2de4/PCB/Main/UGC_Main.kicad_sch
+  sha256: 89512987fe4178846cfc0f06c3bf8642de74dae4dc172470c332abe5009ae8fc
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/HandHeldLegend/HHL-GameCube-Parts/2100e591c207cc9033ff08e32924df8ca8de2de4/PCB/Main/UGC_Main.kicad_pro
+  sha256: 85bbb6e9987f9a0836dd620eed1ed15d394cf59808561831a6127af8c6c3a47b
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/HandHeldLegend/HHL-GameCube-Parts/2100e591c207cc9033ff08e32924df8ca8de2de4/PCB/Main/fp-lib-table
+  sha256: 0ff610a0a89084cec245cf012a6c35b61050542f0f5954a0b20e2d8d3713a99e
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/HandHeldLegend/HHL-GameCube-Parts/2100e591c207cc9033ff08e32924df8ca8de2de4/PCB/Main/sym-lib-table
+  sha256: a02529f91f4e50517ce2ad3eb7839348d164a30ac50e7bd9477c5ca144b088b7
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/HandHeldLegend/HHL-GameCube-Parts/2100e591c207cc9033ff08e32924df8ca8de2de4/LICENSE.md
+  sha256: 8646559c866597b7bf28d110cde63de18f6d97354bf22559053301bc3ca492c5
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/HandHeldLegend/HHL-GameCube-Parts/2100e591c207cc9033ff08e32924df8ca8de2de4/README.md
+  sha256: 891a7ff9b253c77fa20dee87853855e99f61c509f0b85301c43173fb0be1df5d
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PCB/Main/fp-lib-table
+  - PCB/Main/sym-lib-table
+  footprints: 28
+  symbols: 28
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

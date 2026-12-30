@@ -58,3 +58,185 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 139182e2b8741865f0eee51c746bcaf321068d95a908ce3acae19dca22960c2e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: d79b4e18f8842a8de304f3ea08c5ca60483eb637d854de4f20bbb2fb11d61b17
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x04_Male
+    footprint: Pin_Headers:Pin_Header_Angled_1x04_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: R
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: R
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: R
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: I2C
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: I2C
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: R
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: SW_Push
+    footprint: smd_button:smd_button
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: SW_Push
+    footprint: smd_button:smd_button
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: BMXX80
+    footprint: bosch:BME280
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: ESP-12
+    footprint: esp8266:ESP-12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10u
+    footprint: Capacitors_SMD:C_1206_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 100n
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  status: ready
+  width: 35.814
+  height: 29.337
+  thickness: 1.6
+  origin:
+  - 132.08
+  - 75.311
+  outline:
+  - - - 0.0
+      - 2.667
+    - - 0.0
+      - 26.416
+  - - - 0.0
+      - 26.416
+    - - 2.921
+      - 29.337
+  - - - 2.667
+      - 0.0
+    - - 0.0
+      - 2.667
+  - - - 2.921
+      - 29.337
+    - - 26.543
+      - 29.337
+  - - - 26.543
+      - 29.337
+    - - 35.814
+      - 20.066
+  - - - 33.909
+      - 0.0
+    - - 2.667
+      - 0.0
+  - - - 35.814
+      - 1.905
+    - - 33.909
+      - 0.0
+  - - - 35.814
+      - 20.066
+    - - 35.814
+      - 1.905
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 3.302
+    y: 25.019
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 5.842
+    y: 25.019
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.382
+    y: 25.019
+  - reference: J1
+    pin: '4'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.922
+    y: 25.019
+# END generated CAD

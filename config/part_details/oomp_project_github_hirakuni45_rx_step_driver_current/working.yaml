@@ -59,3 +59,380 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 90608a0295f4ec5983ac1857ce32c61bf93550733dce792481bfe2673f38fd26
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 057c434fe650cc5daa6f7dd4289c9838d4161e0486fb8a6c48f1bafe8167a703
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 47uF
+    footprint: Capacitor_SMD:CP_Elec_6.3x5.4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: STEP-MOTOR
+    footprint: Connector_JST:JST_EH_B4B-EH-A_1x04_P2.50mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '2'
+    footprint: Resistor_THT:R_Box_L8.4mm_W2.5mm_P5.08mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J7
+    value: POWER
+    footprint: Connector_JST:JST_EH_B2B-EH-A_1x02_P2.50mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 47uF
+    footprint: Capacitor_SMD:CP_Elec_6.3x5.4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 220pF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_220_pico_farad
+    candidate: null
+  - reference: J2
+    value: H:0.5V/L:0.125V
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: J4
+    value: M2
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: TB6608FNG
+    footprint: Package_SO:SSOP-20_4.4x6.5mm_P0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: M1
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: J6
+    value: I/F
+    footprint: Connector_IDC:IDC-Header_2x04_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: '2'
+    footprint: Resistor_THT:R_Box_L8.4mm_W2.5mm_P5.08mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: DCY
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  status: ready
+  width: 32.0
+  height: 37.0
+  thickness: 1.6
+  origin:
+  - 136.0
+  - 73.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 32.0
+      - 0.0
+  - - - 0.0
+      - 37.0
+    - - 0.0
+      - 0.0
+  - - - 32.0
+      - 0.0
+    - - 32.0
+      - 37.0
+  - - - 32.0
+      - 37.0
+    - - 0.0
+      - 37.0
+  holes:
+  - reference: H2
+    role: locating
+    x: 29.0
+    y: 34.0
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: H4
+    role: locating
+    x: 3.0
+    y: 34.0
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: H3
+    role: locating
+    x: 3.0
+    y: 3.0
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: H1
+    role: locating
+    x: 29.0
+    y: 3.0
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pin_1)
+    net: Net-(J1-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 29.1
+    y: 9.55
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pin_2)
+    net: Net-(J1-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 29.1
+    y: 12.05
+  - reference: J1
+    pin: '3'
+    name: Net-(J1-Pin_3)
+    net: Net-(J1-Pin_3)
+    description: PCB net, function unverified
+    side: front
+    x: 29.1
+    y: 14.55
+  - reference: J1
+    pin: '4'
+    name: Net-(J1-Pin_4)
+    net: Net-(J1-Pin_4)
+    description: PCB net, function unverified
+    side: front
+    x: 29.1
+    y: 17.05
+  - reference: J7
+    pin: '1'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 29.1
+    y: 24.79
+  - reference: J7
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.1
+    y: 27.29
+  - reference: J2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.924
+    y: 3.2
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pin_2)
+    net: Net-(J2-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 17.924
+    y: 5.74
+  - reference: J2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.924
+    y: 8.28
+  - reference: J4
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.844
+    y: 3.2
+  - reference: J4
+    pin: '2'
+    name: Net-(J4-Pin_2)
+    net: Net-(J4-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 12.844
+    y: 5.74
+  - reference: J4
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.844
+    y: 8.28
+  - reference: J3
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.764
+    y: 3.2
+  - reference: J3
+    pin: '2'
+    name: Net-(J3-Pin_2)
+    net: Net-(J3-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 7.764
+    y: 5.74
+  - reference: J3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.764
+    y: 8.28
+  - reference: J6
+    pin: '1'
+    name: /CW{slash}CCW
+    net: /CW{slash}CCW
+    description: PCB net, function unverified
+    side: front
+    x: 3.7
+    y: 17.0
+  - reference: J6
+    pin: '2'
+    name: /CK
+    net: /CK
+    description: PCB net, function unverified
+    side: front
+    x: 6.24
+    y: 17.0
+  - reference: J6
+    pin: '3'
+    name: /RESET
+    net: /RESET
+    description: Reset (inferred)
+    side: front
+    x: 3.7
+    y: 19.54
+  - reference: J6
+    pin: '4'
+    name: /ENABLE
+    net: /ENABLE
+    description: PCB net, function unverified
+    side: front
+    x: 6.24
+    y: 19.54
+  - reference: J6
+    pin: '5'
+    name: /STBY
+    net: /STBY
+    description: PCB net, function unverified
+    side: front
+    x: 3.7
+    y: 22.08
+  - reference: J6
+    pin: '6'
+    name: /MO
+    net: /MO
+    description: PCB net, function unverified
+    side: front
+    x: 6.24
+    y: 22.08
+  - reference: J6
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.7
+    y: 24.62
+  - reference: J6
+    pin: '8'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.24
+    y: 24.62
+  - reference: J5
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 23.004
+    y: 3.2
+  - reference: J5
+    pin: '2'
+    name: Net-(J5-Pin_2)
+    net: Net-(J5-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 23.004
+    y: 5.74
+  - reference: J5
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.004
+    y: 8.28
+# END generated CAD

@@ -1,0 +1,35 @@
+format: kicad
+upstream_repository: https://github.com/hstarmans/firestarter.git
+upstream_commit: 5e89fabaec5cd0ea9dbd3316e65c0c6672ef5409
+upstream_ref: 5e89fabaec5cd0ea9dbd3316e65c0c6672ef5409
+upstream_design: lasermodule/backplate/backplate
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/hstarmans/firestarter/5e89fabaec5cd0ea9dbd3316e65c0c6672ef5409/lasermodule/backplate/backplate.kicad_pcb
+  sha256: 347bee9290cd21da7dd4d4fad19c4e117cb0120c9c132853e8197f3c26f6b5a0
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/hstarmans/firestarter/5e89fabaec5cd0ea9dbd3316e65c0c6672ef5409/lasermodule/backplate/backplate.kicad_sch
+  sha256: d0c634ffb9643d303af6a0276625df746f1558786472f4166a522157c0c20b4b
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/hstarmans/firestarter/5e89fabaec5cd0ea9dbd3316e65c0c6672ef5409/lasermodule/backplate/backplate.kicad_pro
+  sha256: c67c890130c61d41da780a3e361d0c3800ee32480cfb4f6ffb82db4f206c7120
+- path: footprints.pretty/TestPoint_Pad_2.0x2.0mm_nosilk.kicad_mod
+  source_url: https://raw.githubusercontent.com/hstarmans/firestarter/5e89fabaec5cd0ea9dbd3316e65c0c6672ef5409/lasermodule/backplate/footprints.pretty/TestPoint_Pad_2.0x2.0mm_nosilk.kicad_mod
+  sha256: 378e87c4a68b751a9252492cbb8830ba71f55da675168dbf8c8ad7ad2e1794c9
+- path: footprints.pretty/pogopincontact.kicad_mod
+  source_url: https://raw.githubusercontent.com/hstarmans/firestarter/5e89fabaec5cd0ea9dbd3316e65c0c6672ef5409/lasermodule/backplate/footprints.pretty/pogopincontact.kicad_mod
+  sha256: 50ccf620d9d4dc043a0d5e14bde96465afd1b5e7abe6978b4f7253aa44cf7c7d
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/hstarmans/firestarter/5e89fabaec5cd0ea9dbd3316e65c0c6672ef5409/lasermodule/backplate/fp-lib-table
+  sha256: 85e62bb167d9094c484977832b5d96f70b8a4c8fce7bf0652640e1d6ba331677
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/hstarmans/firestarter/5e89fabaec5cd0ea9dbd3316e65c0c6672ef5409/LICENSE
+  sha256: 09ee9e203ad9bb0548ce248e0906ba3215d6feb47e54f02c8fbf82349fe07f39
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/hstarmans/firestarter/5e89fabaec5cd0ea9dbd3316e65c0c6672ef5409/README.md
+  sha256: 310e539823eb1a2c9e777f4e7b0942c18d15b97ce5deef1548cc16be012439bd
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/hstarmans/firestarter/5e89fabaec5cd0ea9dbd3316e65c0c6672ef5409/lasermodule/backplate/README.md
+  sha256: 41fd62fcdf0b52919528a00690dbe8699d865887dc079ccbed15b102f271b7fa
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -1,0 +1,67 @@
+format: kicad
+upstream_repository: https://github.com/google/mozc-devices.git
+upstream_commit: 1e93c1bc9940063c4c4f65b5f211232dd4895f1b
+upstream_ref: 1e93c1bc9940063c4c4f65b5f211232dd4895f1b
+upstream_design: mozc-dial/board/main/main
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-dial/board/main/main.kicad_pcb
+  sha256: 32b8187d38d51aed7d1e80ae00de75e6ccc6fd85a3b9152abf700e7e0a9ba5fc
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-dial/board/main/main.kicad_sch
+  sha256: e29a9ba1f65a35646d98a943e2f901b1aeb48edec66204f044bfedf914b4494f
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-dial/board/main/main.kicad_pro
+  sha256: 811f3769ae379f22d51e226092529756e8a2fdf93c23c4e55906c84b4f422c35
+- path: rp2040.kicad_sch
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-dial/board/main/rp2040.kicad_sch
+  sha256: 41f3954fccef098de5ecdf2d0ad6f1faa5ddbff10f432a5a5873b3892d675493
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-dial/board/main/fp-lib-table
+  sha256: ea3fd2fc91e13f4e79833876dae9e8b4f28509b42c32679849c483b476a16c7a
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-dial/board/main/sym-lib-table
+  sha256: d127c03be7d220a4fc71a4c6a3e830aa06c54d10d9c55148affa9eabf21cc9b0
+- path: shared/mozc-dial/board/Library.pretty/Registor.kicad_mod
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-dial/board/Library.pretty/Registor.kicad_mod
+  sha256: 8085f226130d891ceb3d36fb9a90c1f046a72a3b01174b14651088a8b9fa0df5
+- path: shared/mozc-dial/board/Library.pretty/SW_SMD_PUSH.kicad_mod
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-dial/board/Library.pretty/SW_SMD_PUSH.kicad_mod
+  sha256: 4c0460b880a468dda406cb199364ef077d985a74405e539d343c893fb0da998a
+- path: shared/mozc-dial/board/Library.pretty/USBC_24P.kicad_mod
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-dial/board/Library.pretty/USBC_24P.kicad_mod
+  sha256: 3a03f55511c515b7b15b8bce605e7202bc9734598af9c376a3ccbb329bbe4a04
+- path: shared/mozc-dial/board/Library.pretty/rpr220.kicad_mod
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-dial/board/Library.pretty/rpr220.kicad_mod
+  sha256: 17b72434ee9aded0e260a5863bc89c8540b06fa3be6288a2f30038f0ecf5988f
+- path: shared/mozc-dial/board/Library.kicad_sym
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-dial/board/Library.kicad_sym
+  sha256: 6f9fca61fc6d2fa22007e4f119c2c52614b96abb788ca4f5bdf55f485f4485d4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/LICENSE
+  sha256: 58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/README.md
+  sha256: e39fff435c8e5ccc8435d49c2b0b6e948f185db958483a1670dadd26e9b74a16
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-dial/README.md
+  sha256: baca86ce61f66fdde8ed41bf158053c3f0b7cfce2e4e7094484b1fd0e99b5eb5
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/google/mozc-devices/1e93c1bc9940063c4c4f65b5f211232dd4895f1b/mozc-dial/board/README.md
+  sha256: c7730e18a05dc52ee656b6dcd247c59036f7398a56f68b3eb296525555c65089
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+local_libraries:
+  fp-lib-table:
+    paths:
+      mozc-dial/board/Library.pretty/Registor.kicad_mod: shared/mozc-dial/board/Library.pretty/Registor.kicad_mod
+      mozc-dial/board/Library.pretty/SW_SMD_PUSH.kicad_mod: shared/mozc-dial/board/Library.pretty/SW_SMD_PUSH.kicad_mod
+      mozc-dial/board/Library.pretty/USBC_24P.kicad_mod: shared/mozc-dial/board/Library.pretty/USBC_24P.kicad_mod
+      mozc-dial/board/Library.pretty/rpr220.kicad_mod: shared/mozc-dial/board/Library.pretty/rpr220.kicad_mod
+    remap:
+      ${KIPRJMOD}/../Library.pretty: ${KIPRJMOD}/Library.pretty
+  sym-lib-table:
+    paths:
+      mozc-dial/board/Library.kicad_sym: shared/mozc-dial/board/Library.kicad_sym
+    remap:
+      ${KIPRJMOD}/../Library.kicad_sym: ${KIPRJMOD}/Library.kicad_sym

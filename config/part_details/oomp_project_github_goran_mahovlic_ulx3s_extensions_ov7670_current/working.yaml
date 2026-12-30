@@ -58,3 +58,545 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 698d8e1bb8866f5c9e7638ddf0a47fbacca2a097f0c3781a0cbaa55c69379a07
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8f08fdd7086848460b53cf427a1fd63ef0557e35fbc8a0478f9c25a8e410afae
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: PMOD2
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin
+    candidate: null
+  - reference: J4
+    value: PMOD1_EXT
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
+    candidate: null
+  - reference: J2
+    value: PMOD1
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin
+    candidate: null
+  - reference: J7
+    value: EXTVCC
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J6
+    value: EXT1
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
+    candidate: null
+  - reference: J1
+    value: OV7670
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x09_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 39.3954
+  height: 21.18
+  thickness: 1.6
+  origin:
+  - 55.7446
+  - 28.76
+  outline:
+  - - - 5.8254
+      - 21.18
+    - - 32.7954
+      - 21.18
+  - - - 39.3931
+      - 12.0
+    - - 39.3931
+      - 0.0
+  - - - 32.7954
+      - 12.005
+    - - 39.3954
+      - 12.005
+  - - - 32.7954
+      - 21.18
+    - - 32.7954
+      - 12.005
+  - - - 0.0
+      - 12.0
+    - - 5.8254
+      - 12.0
+  - - - 39.3931
+      - 0.0
+    - - 0.0054
+      - 0.0
+  - - - 0.0054
+      - 0.0
+    - - 0.0054
+      - 12.0
+  - - - 5.8254
+      - 12.0
+    - - 5.8254
+      - 21.18
+  holes: []
+  pins:
+  - reference: J3
+    pin: '1'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 24.8054
+    y: 6.75
+  - reference: J3
+    pin: '2'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 24.8054
+    y: 4.21
+  - reference: J3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.3454
+    y: 6.75
+  - reference: J3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.3454
+    y: 4.21
+  - reference: J3
+    pin: '5'
+    name: D7
+    net: D7
+    description: PCB net, function unverified
+    side: front
+    x: 29.8854
+    y: 6.75
+  - reference: J3
+    pin: '6'
+    name: D6
+    net: D6
+    description: PCB net, function unverified
+    side: front
+    x: 29.8854
+    y: 4.21
+  - reference: J3
+    pin: '7'
+    name: D5
+    net: D5
+    description: PCB net, function unverified
+    side: front
+    x: 32.4254
+    y: 6.75
+  - reference: J3
+    pin: '8'
+    name: D4
+    net: D4
+    description: PCB net, function unverified
+    side: front
+    x: 32.4254
+    y: 4.21
+  - reference: J3
+    pin: '9'
+    name: D3
+    net: D3
+    description: PCB net, function unverified
+    side: front
+    x: 34.9654
+    y: 6.75
+  - reference: J3
+    pin: '10'
+    name: D2
+    net: D2
+    description: PCB net, function unverified
+    side: front
+    x: 34.9654
+    y: 4.21
+  - reference: J3
+    pin: '11'
+    name: D1
+    net: D1
+    description: PCB net, function unverified
+    side: front
+    x: 37.5054
+    y: 6.75
+  - reference: J3
+    pin: '12'
+    name: D0
+    net: D0
+    description: PCB net, function unverified
+    side: front
+    x: 37.5054
+    y: 4.21
+  - reference: J4
+    pin: '1'
+    name: Net-(J4-Pad1)
+    net: Net-(J4-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 17.0554
+    y: 6.75
+  - reference: J4
+    pin: '2'
+    name: Net-(J4-Pad2)
+    net: Net-(J4-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 17.0554
+    y: 4.21
+  - reference: J4
+    pin: '3'
+    name: Net-(J4-Pad3)
+    net: Net-(J4-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 19.5954
+    y: 6.75
+  - reference: J4
+    pin: '4'
+    name: Net-(J4-Pad4)
+    net: Net-(J4-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 19.5954
+    y: 4.21
+  - reference: J4
+    pin: '5'
+    name: Net-(J4-Pad5)
+    net: Net-(J4-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 22.1354
+    y: 6.75
+  - reference: J4
+    pin: '6'
+    name: Net-(J4-Pad6)
+    net: Net-(J4-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 22.1354
+    y: 4.21
+  - reference: J2
+    pin: '1'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.8054
+    y: 6.75
+  - reference: J2
+    pin: '2'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.8054
+    y: 4.21
+  - reference: J2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.3454
+    y: 6.75
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.3454
+    y: 4.21
+  - reference: J2
+    pin: '5'
+    name: SIOC
+    net: SIOC
+    description: PCB net, function unverified
+    side: front
+    x: 6.8854
+    y: 6.75
+  - reference: J2
+    pin: '6'
+    name: SIOD
+    net: SIOD
+    description: PCB net, function unverified
+    side: front
+    x: 6.8854
+    y: 4.21
+  - reference: J2
+    pin: '7'
+    name: VSYNC
+    net: VSYNC
+    description: PCB net, function unverified
+    side: front
+    x: 9.4254
+    y: 6.75
+  - reference: J2
+    pin: '8'
+    name: HREF
+    net: HREF
+    description: PCB net, function unverified
+    side: front
+    x: 9.4254
+    y: 4.21
+  - reference: J2
+    pin: '9'
+    name: XCLK
+    net: XCLK
+    description: PCB net, function unverified
+    side: front
+    x: 11.9654
+    y: 6.75
+  - reference: J2
+    pin: '10'
+    name: PCLK
+    net: PCLK
+    description: PCB net, function unverified
+    side: front
+    x: 11.9654
+    y: 4.21
+  - reference: J2
+    pin: '11'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 14.5054
+    y: 6.75
+  - reference: J2
+    pin: '12'
+    name: PWDN
+    net: PWDN
+    description: PCB net, function unverified
+    side: front
+    x: 14.5054
+    y: 4.21
+  - reference: J7
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.4054
+    y: 13.0
+  - reference: J7
+    pin: '2'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.4054
+    y: 10.46
+  - reference: J6
+    pin: '1'
+    name: Net-(J4-Pad1)
+    net: Net-(J4-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 17.0554
+    y: 13.0
+  - reference: J6
+    pin: '2'
+    name: Net-(J4-Pad2)
+    net: Net-(J4-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 17.0554
+    y: 10.46
+  - reference: J6
+    pin: '3'
+    name: Net-(J4-Pad3)
+    net: Net-(J4-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 19.5954
+    y: 13.0
+  - reference: J6
+    pin: '4'
+    name: Net-(J4-Pad4)
+    net: Net-(J4-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 19.5954
+    y: 10.46
+  - reference: J6
+    pin: '5'
+    name: Net-(J4-Pad5)
+    net: Net-(J4-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 22.1354
+    y: 13.0
+  - reference: J6
+    pin: '6'
+    name: Net-(J4-Pad6)
+    net: Net-(J4-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 22.1354
+    y: 10.46
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.5554
+    y: 19.474
+  - reference: J1
+    pin: '2'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 29.5554
+    y: 16.934
+  - reference: J1
+    pin: '3'
+    name: SIOD
+    net: SIOD
+    description: PCB net, function unverified
+    side: front
+    x: 27.0154
+    y: 19.474
+  - reference: J1
+    pin: '4'
+    name: SIOC
+    net: SIOC
+    description: PCB net, function unverified
+    side: front
+    x: 27.0154
+    y: 16.934
+  - reference: J1
+    pin: '5'
+    name: HREF
+    net: HREF
+    description: PCB net, function unverified
+    side: front
+    x: 24.4754
+    y: 19.474
+  - reference: J1
+    pin: '6'
+    name: VSYNC
+    net: VSYNC
+    description: PCB net, function unverified
+    side: front
+    x: 24.4754
+    y: 16.934
+  - reference: J1
+    pin: '7'
+    name: XCLK
+    net: XCLK
+    description: PCB net, function unverified
+    side: front
+    x: 21.9354
+    y: 19.474
+  - reference: J1
+    pin: '8'
+    name: PCLK
+    net: PCLK
+    description: PCB net, function unverified
+    side: front
+    x: 21.9354
+    y: 16.934
+  - reference: J1
+    pin: '9'
+    name: D6
+    net: D6
+    description: PCB net, function unverified
+    side: front
+    x: 19.3954
+    y: 19.474
+  - reference: J1
+    pin: '10'
+    name: D7
+    net: D7
+    description: PCB net, function unverified
+    side: front
+    x: 19.3954
+    y: 16.934
+  - reference: J1
+    pin: '11'
+    name: D4
+    net: D4
+    description: PCB net, function unverified
+    side: front
+    x: 16.8554
+    y: 19.474
+  - reference: J1
+    pin: '12'
+    name: D5
+    net: D5
+    description: PCB net, function unverified
+    side: front
+    x: 16.8554
+    y: 16.934
+  - reference: J1
+    pin: '13'
+    name: D2
+    net: D2
+    description: PCB net, function unverified
+    side: front
+    x: 14.3154
+    y: 19.474
+  - reference: J1
+    pin: '14'
+    name: D3
+    net: D3
+    description: PCB net, function unverified
+    side: front
+    x: 14.3154
+    y: 16.934
+  - reference: J1
+    pin: '15'
+    name: D0
+    net: D0
+    description: PCB net, function unverified
+    side: front
+    x: 11.7754
+    y: 19.474
+  - reference: J1
+    pin: '16'
+    name: D1
+    net: D1
+    description: PCB net, function unverified
+    side: front
+    x: 11.7754
+    y: 16.934
+  - reference: J1
+    pin: '17'
+    name: PWDN
+    net: PWDN
+    description: PCB net, function unverified
+    side: front
+    x: 9.2354
+    y: 19.474
+  - reference: J1
+    pin: '18'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 9.2354
+    y: 16.934
+# END generated CAD

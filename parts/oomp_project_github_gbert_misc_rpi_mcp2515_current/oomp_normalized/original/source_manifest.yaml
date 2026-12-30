@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/GBert/misc.git
+upstream_commit: fafa332b76237878faeb6a7a11081ed7df4d46aa
+upstream_ref: fafa332b76237878faeb6a7a11081ed7df4d46aa
+upstream_design: RPi-MCP2515/RPi-MCP2515
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/RPi-MCP2515/RPi-MCP2515.kicad_pcb
+  sha256: 2e90ae2828493012c918fbee8c0bf23b6a606028be30530c4fab87c0027aa5ed
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/RPi-MCP2515/RPi-MCP2515.sch
+  sha256: 079303894cea1be87fb4573536ab275e1121a45ee4f52e733a3a8c8da9189b9c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/RPi-MCP2515/RPi-MCP2515.pro
+  sha256: 2994b6f1c1fd5562c57fe0bf3d86e5fbf9c2f3524d057b238837a01094cacd7a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/RPi-MCP2515/RPi-MCP2515-cache.lib
+  sha256: 81644be890062e86bcef4cae595f2ee66609e78375f9e06a2d18f134182fb037
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/GBert/misc/fafa332b76237878faeb6a7a11081ed7df4d46aa/RPi-MCP2515/README.md
+  sha256: f6755d221565efb0810c6e90afb6d8a679186f4a73c3fd390fad0c50011f5dc9
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

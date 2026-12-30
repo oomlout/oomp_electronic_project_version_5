@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/gloworm-vision/gloworm.git
+upstream_commit: 016d5e808887e1e0e5b233c69f605bd2b659a5b7
+upstream_ref: 016d5e808887e1e0e5b233c69f605bd2b659a5b7
+upstream_design: pcb/mainboard/gloworm
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/gloworm-vision/gloworm/016d5e808887e1e0e5b233c69f605bd2b659a5b7/pcb/mainboard/gloworm.kicad_pcb
+  sha256: bfbdd044f86074ae70afa31d2e25212a09ebdf27f33ba8bfe478789d4ae6418d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/gloworm-vision/gloworm/016d5e808887e1e0e5b233c69f605bd2b659a5b7/pcb/mainboard/gloworm.sch
+  sha256: 0dcc7f93fb2eb9b105439506d9d427f9c4bc4287ab876c2cce5641557836b708
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/gloworm-vision/gloworm/016d5e808887e1e0e5b233c69f605bd2b659a5b7/pcb/mainboard/gloworm.pro
+  sha256: 3bf2ba403421b5a1d5a8375fab5280081ed9e31c24c537adbe6326d3f4b3fa13
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/gloworm-vision/gloworm/016d5e808887e1e0e5b233c69f605bd2b659a5b7/pcb/mainboard/gloworm-cache.lib
+  sha256: a33370058426faf54728c8387aad79e2c546533e389298b025926943860e94d3
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/gloworm-vision/gloworm/016d5e808887e1e0e5b233c69f605bd2b659a5b7/LICENSE.md
+  sha256: 41d5a73ceefceed86297e1a0bbe58c76aa55f09adb42f128f3e265d4280bea58
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/gloworm-vision/gloworm/016d5e808887e1e0e5b233c69f605bd2b659a5b7/README.md
+  sha256: 787fc119dc1e1bd4b1cb270a4b6203b420d7b406b4358691eb1f0001943fc5f2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

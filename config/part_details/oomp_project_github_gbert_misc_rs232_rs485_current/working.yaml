@@ -59,3 +59,203 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ed6f99e4faf96a776b7ccb5474512a734444ac7c232f3be5c9b2ed60fb91c13c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f2050dd7453e584409b05fbcb67c1a1c081fc21d747ee2b56ea83357d2ab7bd3
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: U2
+    value: MAX3072E
+    footprint: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_02x04_Counter_Clockwise
+    footprint: Package_DIP:DIP-8_W7.62mm_Socket
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1k5
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1500_ohm
+    candidate: null
+  - reference: J2
+    value: Conn_01x03
+    footprint: Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: PIC10F322
+    footprint: Package_TO_SOT_SMD:SOT-23-6
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: R3
+    value: 1K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  status: ready
+  width: 10.922
+  height: 10.922
+  thickness: 1.6
+  origin:
+  - 125.476
+  - 97.917
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.127
+      - 0.0
+  - - - 0.0
+      - 10.795
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 10.795
+    - - 0.0
+      - 10.922
+  - - - 0.127
+      - 0.0
+    - - 10.795
+      - 0.0
+  - - - 0.127
+      - 10.922
+    - - 0.0
+      - 10.922
+  - - - 10.795
+      - 10.922
+    - - 0.127
+      - 10.922
+  - - - 10.795
+      - 10.922
+    - - 10.922
+      - 10.922
+  - - - 10.922
+      - 0.0
+    - - 10.795
+      - 0.0
+  - - - 10.922
+      - 0.0
+    - - 10.922
+      - 10.922
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /RxD
+    net: /RxD
+    description: PCB net, function unverified
+    side: front
+    x: 9.271
+    y: 9.271
+  - reference: J1
+    pin: '2'
+    name: /MCLR
+    net: /MCLR
+    description: PCB net, function unverified
+    side: front
+    x: 9.271
+    y: 6.731
+  - reference: J1
+    pin: '3'
+    name: /MCLR
+    net: /MCLR
+    description: PCB net, function unverified
+    side: front
+    x: 9.271
+    y: 4.191
+  - reference: J1
+    pin: '4'
+    name: /TxD
+    net: /TxD
+    description: PCB net, function unverified
+    side: front
+    x: 9.271
+    y: 1.651
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.651
+    y: 1.651
+  - reference: J1
+    pin: '6'
+    name: /A
+    net: /A
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 4.191
+  - reference: J1
+    pin: '7'
+    name: /B
+    net: /B
+    description: PCB net, function unverified
+    side: front
+    x: 1.651
+    y: 6.731
+  - reference: J1
+    pin: '8'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.651
+    y: 9.271
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 3.4544
+    y: 9.5504
+  - reference: J2
+    pin: '2'
+    name: /RxD
+    net: /RxD
+    description: PCB net, function unverified
+    side: front
+    x: 5.4544
+    y: 9.5504
+  - reference: J2
+    pin: '3'
+    name: Net-(J2-Pad3)
+    net: Net-(J2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 7.4544
+    y: 9.5504
+# END generated CAD

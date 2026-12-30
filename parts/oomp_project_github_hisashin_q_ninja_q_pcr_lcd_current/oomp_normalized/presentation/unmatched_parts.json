@@ -1,0 +1,601 @@
+{
+  "count": 11,
+  "components": [
+    {
+      "reference": "D1",
+      "fields": {
+        "reference": "D1",
+        "value": "I2C_SSD1306_LCD",
+        "footprint": "Ninja-qPCR:ALI_I2C_LCD",
+        "library_id": "Ninja-qPCR:I2C_SSD1306_LCD",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "diode",
+          "package_size": null,
+          "value": "I2C_SSD1306_LCD",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_diode_esd_0402_littelfuse_pesd0402",
+            "score": 0.1592,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
+            "score": 0.156,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+            "score": 0.1545,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.15,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_switching_sod_123_st_semtech_1n4148w",
+            "score": 0.1494,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/D1.yaml"
+    },
+    {
+      "reference": "J1",
+      "fields": {
+        "reference": "J1",
+        "value": "Conn_01x08_Female",
+        "footprint": "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical",
+        "library_id": "Connector:Conn_01x08_Female",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "Conn_01x08_Female",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_2_pin_jst_bm02b_srss_tb",
+            "score": 0.171,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
+            "score": 0.1694,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_2_pin_jst_b2b_ph_sm4_tb",
+            "score": 0.1683,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.1656,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_6_pin",
+            "score": 0.1656,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J1.yaml"
+    },
+    {
+      "reference": "J2",
+      "fields": {
+        "reference": "J2",
+        "value": "Conn_01x08_Female",
+        "footprint": "Connector_PinSocket_2.54mm:PinSocket_2x04_P2.54mm_Vertical",
+        "library_id": "Connector:Conn_01x08_Female",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector_header",
+          "package_size": null,
+          "value": "Conn_01x08_Female",
+          "mpn": null
+        },
+        "reasons": [
+          "The board uses a pin socket. A pin header alone does not establish the correct mating part."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J2.yaml"
+    },
+    {
+      "reference": "R1",
+      "fields": {
+        "reference": "R1",
+        "value": "R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "library_id": "Device:R",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0603",
+          "value": "R",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0603_0_ohm",
+            "score": 0.167,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_1_ohm",
+            "score": 0.167,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_2_ohm",
+            "score": 0.167,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_10_ohm",
+            "score": 0.1663,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_12_ohm",
+            "score": 0.1663,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R1.yaml"
+    },
+    {
+      "reference": "R2",
+      "fields": {
+        "reference": "R2",
+        "value": "R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "library_id": "Device:R",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0603",
+          "value": "R",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0603_0_ohm",
+            "score": 0.167,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_1_ohm",
+            "score": 0.167,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_2_ohm",
+            "score": 0.167,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_10_ohm",
+            "score": 0.1663,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_12_ohm",
+            "score": 0.1663,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R2.yaml"
+    },
+    {
+      "reference": "R3",
+      "fields": {
+        "reference": "R3",
+        "value": "R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "library_id": "Device:R",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0603",
+          "value": "R",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0603_0_ohm",
+            "score": 0.167,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_1_ohm",
+            "score": 0.167,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_2_ohm",
+            "score": 0.167,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_10_ohm",
+            "score": 0.1663,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_12_ohm",
+            "score": 0.1663,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R3.yaml"
+    },
+    {
+      "reference": "R4",
+      "fields": {
+        "reference": "R4",
+        "value": "R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "library_id": "Device:R",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0603",
+          "value": "R",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0603_0_ohm",
+            "score": 0.167,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_1_ohm",
+            "score": 0.167,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_2_ohm",
+            "score": 0.167,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_10_ohm",
+            "score": 0.1663,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_12_ohm",
+            "score": 0.1663,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R4.yaml"
+    },
+    {
+      "reference": "R5",
+      "fields": {
+        "reference": "R5",
+        "value": "R",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "library_id": "Device:R",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0603",
+          "value": "R",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0603_0_ohm",
+            "score": 0.167,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_1_ohm",
+            "score": 0.167,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_2_ohm",
+            "score": 0.167,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_10_ohm",
+            "score": 0.1663,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_12_ohm",
+            "score": 0.1663,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R5.yaml"
+    },
+    {
+      "reference": "SW1",
+      "fields": {
+        "reference": "SW1",
+        "value": "TACTILE_4",
+        "footprint": "Ninja-qPCR:SW_TH_Tactile_Omron_B3F-10xx",
+        "library_id": "Ninja-qPCR:TACTILE_4",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TACTILE_4",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/SW1.yaml"
+    },
+    {
+      "reference": "SW2",
+      "fields": {
+        "reference": "SW2",
+        "value": "TACTILE_4",
+        "footprint": "Ninja-qPCR:SW_TH_Tactile_Omron_B3F-10xx",
+        "library_id": "Ninja-qPCR:TACTILE_4",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TACTILE_4",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/SW2.yaml"
+    },
+    {
+      "reference": "SW3",
+      "fields": {
+        "reference": "SW3",
+        "value": "TACTILE_4",
+        "footprint": "Ninja-qPCR:SW_TH_Tactile_Omron_B3F-10xx",
+        "library_id": "Ninja-qPCR:TACTILE_4",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TACTILE_4",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/SW3.yaml"
+    }
+  ]
+}

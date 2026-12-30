@@ -1,0 +1,111 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "228acc9d6892e2bc47b6bc08ac16c6871f69c693d057f601bd4d6a9a24c9c934",
+  "pcb_sha256": "c4593b877ca8664d25ffe0f28c45a383596a9ef3d162da20d1baf9b3f568a01e",
+  "references": {
+    "G***": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "LOGO",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "J1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "PMOD_DB9",
+        "mpn": null
+      },
+      "reasons": [
+        "The board uses a pin socket. A pin header alone does not establish the correct mating part."
+      ],
+      "candidates": []
+    },
+    "J2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "DB9",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "J3": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "connector",
+        "package_size": null,
+        "value": "5V",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_2_row_4_position_2_contact",
+          "score": 0.1053,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact",
+          "score": 0.1014,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_4_row_6_position_4_contact",
+          "score": 0.1014,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_5_row_7_position_5_contact",
+          "score": 0.1014,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_6_row_8_position_6_contact",
+          "score": 0.1014,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    }
+  }
+}

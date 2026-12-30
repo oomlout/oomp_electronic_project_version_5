@@ -61,3 +61,240 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8486d8988bfd311ad8787f47411db3b120719f458479f873fecf4e91d4c2bfb6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: bbf04c365625b4bbac5b7257d9187e165606762324f3cc728bc13e536147fa77
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: SHIFTER
+    footprint: footprints:socket_embedded_40pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_02x08_Odd_Even
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_16_pin
+  - reference: J1
+    value: Conn_01x02
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U2
+    value: HC245
+    footprint: Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: HC245
+    footprint: Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 26.416
+  height: 53.848
+  thickness: 1.6
+  origin:
+  - 125.984
+  - 53.086
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 26.416
+      - 0.0
+  - - - 0.0
+      - 29.718
+    - - 0.0
+      - 0.0
+  - - - 6.096
+      - 29.718
+    - - 0.0
+      - 29.718
+  - - - 6.096
+      - 53.848
+    - - 6.096
+      - 29.718
+  - - - 6.096
+      - 53.848
+    - - 26.416
+      - 53.848
+  - - - 26.416
+      - 53.848
+    - - 26.416
+      - 0.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: G0
+    net: G0
+    description: PCB net, function unverified
+    side: front
+    x: 5.3848
+    y: 20.4978
+  - reference: J2
+    pin: '2'
+    name: R0
+    net: R0
+    description: PCB net, function unverified
+    side: front
+    x: 2.8448
+    y: 20.4978
+  - reference: J2
+    pin: '3'
+    name: B0
+    net: B0
+    description: PCB net, function unverified
+    side: front
+    x: 5.3848
+    y: 17.9578
+  - reference: J2
+    pin: '4'
+    name: G1
+    net: G1
+    description: PCB net, function unverified
+    side: front
+    x: 2.8448
+    y: 17.9578
+  - reference: J2
+    pin: '5'
+    name: R1
+    net: R1
+    description: PCB net, function unverified
+    side: front
+    x: 5.3848
+    y: 15.4178
+  - reference: J2
+    pin: '6'
+    name: B1
+    net: B1
+    description: PCB net, function unverified
+    side: front
+    x: 2.8448
+    y: 15.4178
+  - reference: J2
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.3848
+    y: 12.8778
+  - reference: J2
+    pin: '8'
+    name: G2
+    net: G2
+    description: PCB net, function unverified
+    side: front
+    x: 2.8448
+    y: 12.8778
+  - reference: J2
+    pin: '9'
+    name: R2
+    net: R2
+    description: PCB net, function unverified
+    side: front
+    x: 5.3848
+    y: 10.3378
+  - reference: J2
+    pin: '10'
+    name: B2
+    net: B2
+    description: PCB net, function unverified
+    side: front
+    x: 2.8448
+    y: 10.3378
+  - reference: J2
+    pin: '11'
+    name: MONO
+    net: MONO
+    description: PCB net, function unverified
+    side: front
+    x: 5.3848
+    y: 7.7978
+  - reference: J2
+    pin: '12'
+    name: SYNC
+    net: SYNC
+    description: PCB net, function unverified
+    side: front
+    x: 2.8448
+    y: 7.7978
+  - reference: J2
+    pin: '13'
+    name: MONO
+    net: MONO
+    description: PCB net, function unverified
+    side: front
+    x: 5.3848
+    y: 5.2578
+  - reference: J2
+    pin: '14'
+    name: VSYNC
+    net: VSYNC
+    description: PCB net, function unverified
+    side: front
+    x: 2.8448
+    y: 5.2578
+  - reference: J2
+    pin: '15'
+    name: MONO
+    net: MONO
+    description: PCB net, function unverified
+    side: front
+    x: 5.3848
+    y: 2.7178
+  - reference: J2
+    pin: '16'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.8448
+    y: 2.7178
+  - reference: J1
+    pin: '1'
+    name: SYNC_I
+    net: SYNC_I
+    description: PCB net, function unverified
+    side: front
+    x: 2.8702
+    y: 27.5082
+  - reference: J1
+    pin: '2'
+    name: VSYNC_I
+    net: VSYNC_I
+    description: PCB net, function unverified
+    side: front
+    x: 2.8702
+    y: 24.9682
+# END generated CAD

@@ -1,0 +1,63 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "board_only_00000000",
+      "fields": {
+        "reference": "board_only_00000000",
+        "value": "",
+        "footprint": "parts:radiona-10mm",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": null,
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/board_only_00000000.yaml"
+    },
+    {
+      "reference": "J1",
+      "fields": {
+        "reference": "J1",
+        "value": "OV7670",
+        "footprint": "Connector_PinSocket_2.54mm:PinSocket_2x09_P2.54mm_Vertical",
+        "library_id": "Connector_Generic:Conn_02x09_Odd_Even",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector_header",
+          "package_size": null,
+          "value": "OV7670",
+          "mpn": null
+        },
+        "reasons": [
+          "The board uses a pin socket. A pin header alone does not establish the correct mating part."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J1.yaml"
+    }
+  ]
+}

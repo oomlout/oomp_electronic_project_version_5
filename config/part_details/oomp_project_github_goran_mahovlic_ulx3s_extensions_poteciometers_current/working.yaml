@@ -60,3 +60,301 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: cbad734c820fc4c5b0748742896dd594395a83a7abee71d10734d583d11a5d03
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 53f9568f0be15daca57e574c7061acf36e98db72d60e58fd06adee978190992f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: EXT_PMOD
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x06_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RV1
+    value: R_POT
+    footprint: Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: C
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: C
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RV2
+    value: R_POT
+    footprint: Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: POT_PMOD
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin
+    candidate: null
+  status: ready
+  width: 59.5
+  height: 16.3
+  thickness: 1.6
+  origin:
+  - 115.6
+  - 50.6
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 59.5
+      - 0.0
+  - - - 0.0
+      - 16.3
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 16.3
+    - - 59.5
+      - 16.3
+  - - - 59.5
+      - 0.0
+    - - 59.5
+      - 16.3
+  holes:
+  - reference: RV1
+    role: locating
+    x: 20.0
+    y: 4.9
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: RV1
+    role: locating
+    x: 20.0
+    y: 13.7
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: RV2
+    role: locating
+    x: 38.1
+    y: 4.9
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  - reference: RV2
+    role: locating
+    x: 38.1
+    y: 13.7
+    drill_x: 2.0
+    drill_y: 2.0
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 46.5
+    y: 14.4
+  - reference: J2
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 49.04
+    y: 14.4
+  - reference: J2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 46.5
+    y: 11.86
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 49.04
+    y: 11.86
+  - reference: J2
+    pin: '5'
+    name: GN14
+    net: GN14
+    description: PCB net, function unverified
+    side: front
+    x: 46.5
+    y: 9.32
+  - reference: J2
+    pin: '6'
+    name: GP14
+    net: GP14
+    description: PCB net, function unverified
+    side: front
+    x: 49.04
+    y: 9.32
+  - reference: J2
+    pin: '7'
+    name: GN15
+    net: GN15
+    description: PCB net, function unverified
+    side: front
+    x: 46.5
+    y: 6.78
+  - reference: J2
+    pin: '8'
+    name: GP15
+    net: GP15
+    description: PCB net, function unverified
+    side: front
+    x: 49.04
+    y: 6.78
+  - reference: J2
+    pin: '9'
+    name: GN16
+    net: GN16
+    description: PCB net, function unverified
+    side: front
+    x: 46.5
+    y: 4.24
+  - reference: J2
+    pin: '10'
+    name: GP16
+    net: GP16
+    description: PCB net, function unverified
+    side: front
+    x: 49.04
+    y: 4.24
+  - reference: J2
+    pin: '11'
+    name: GN17
+    net: GN17
+    description: PCB net, function unverified
+    side: front
+    x: 46.5
+    y: 1.7
+  - reference: J2
+    pin: '12'
+    name: GP17
+    net: GP17
+    description: PCB net, function unverified
+    side: front
+    x: 49.04
+    y: 1.7
+  - reference: J1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.7
+    y: 14.5
+  - reference: J1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.16
+    y: 14.5
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.7
+    y: 11.96
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.16
+    y: 11.96
+  - reference: J1
+    pin: '5'
+    name: GN14
+    net: GN14
+    description: PCB net, function unverified
+    side: front
+    x: 6.7
+    y: 9.42
+  - reference: J1
+    pin: '6'
+    name: GP14
+    net: GP14
+    description: PCB net, function unverified
+    side: front
+    x: 4.16
+    y: 9.42
+  - reference: J1
+    pin: '7'
+    name: GN15
+    net: GN15
+    description: PCB net, function unverified
+    side: front
+    x: 6.7
+    y: 6.88
+  - reference: J1
+    pin: '8'
+    name: GP15
+    net: GP15
+    description: PCB net, function unverified
+    side: front
+    x: 4.16
+    y: 6.88
+  - reference: J1
+    pin: '9'
+    name: GN16
+    net: GN16
+    description: PCB net, function unverified
+    side: front
+    x: 6.7
+    y: 4.34
+  - reference: J1
+    pin: '10'
+    name: GP16
+    net: GP16
+    description: PCB net, function unverified
+    side: front
+    x: 4.16
+    y: 4.34
+  - reference: J1
+    pin: '11'
+    name: GN17
+    net: GN17
+    description: PCB net, function unverified
+    side: front
+    x: 6.7
+    y: 1.8
+  - reference: J1
+    pin: '12'
+    name: GP17
+    net: GP17
+    description: PCB net, function unverified
+    side: front
+    x: 4.16
+    y: 1.8
+# END generated CAD

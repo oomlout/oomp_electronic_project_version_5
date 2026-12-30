@@ -1,0 +1,157 @@
+{
+  "count": 4,
+  "components": [
+    {
+      "reference": "D1",
+      "fields": {
+        "reference": "D1",
+        "value": "D_Schottky",
+        "footprint": "Diode_SMD:D_SOD-123",
+        "library_id": "cache:Device_D_Schottky",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_diode_schottky_sod_123",
+        "inferred": {
+          "kind": "diode",
+          "package_size": null,
+          "value": "D_Schottky",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+            "score": 0.5854,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0540",
+            "score": 0.5215,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0530t1g",
+            "score": 0.5114,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_123_onsemi_mbr0520lt1g",
+            "score": 0.5081,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
+            "score": 0.4841,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/D1.yaml"
+    },
+    {
+      "reference": "P1",
+      "fields": {
+        "reference": "P1",
+        "value": "Conn_02x06_Odd_Even",
+        "footprint": "Connector_PinSocket_2.54mm:PinSocket_2x06_P2.54mm_Horizontal",
+        "library_id": "cache:Connector_Generic_Conn_02x06_Odd_Even",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector_header",
+          "package_size": null,
+          "value": "Conn_02x06_Odd_Even",
+          "mpn": null
+        },
+        "reasons": [
+          "The board uses a pin socket. A pin header alone does not establish the correct mating part."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/P1.yaml"
+    },
+    {
+      "reference": "P4",
+      "fields": {
+        "reference": "P4",
+        "value": "Conn_01x08_odd",
+        "footprint": "Connector_Harwin:Harwin_M20-89006xx_1x08_P2.54mm_Horizontal_ODD",
+        "library_id": "cache:Connector_Generic_Conn_01x08_odd",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "Conn_01x08_odd",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/P4.yaml"
+    },
+    {
+      "reference": "P5",
+      "fields": {
+        "reference": "P5",
+        "value": "Conn_01x08_even",
+        "footprint": "Connector_Harwin:Harwin_M20-89006xx_1x08_P2.54mm_Horizontal_EVEN",
+        "library_id": "cache:Connector_Generic_Conn_01x08_even",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "Conn_01x08_even",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/P5.yaml"
+    }
+  ]
+}

@@ -60,3 +60,318 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f40b1b3e960333411d6d60cb9b04584e9d881c091a6a3a395c9f741f2ab8ea2a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4860babf1120e7e5f885925a0fce243b6e44bf79d677d6f4355d3d6b16b346ae
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: AE1
+    value: Ant
+    footprint: Connectors:SMB_Straight
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: PMOD_LoRa
+    footprint: Pin_Headers:Pin_Header_Angled_2x06
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: Ext
+    footprint: Pin_Headers:Pin_Header_Straight_1x03_Pitch2.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: RFM95W-868S2
+    footprint: RFM95W-868S2:XCVR_RFM95W-868S2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: C1
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 38.0
+  height: 20.0
+  thickness: 1.6
+  origin:
+  - 94.0
+  - 101.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 38.0
+      - 0.0
+  - - - 0.0
+      - 20.0
+    - - 0.0
+      - 0.0
+  - - - 28.25
+      - 20.0
+    - - 0.0
+      - 20.0
+  - - - 28.25
+      - 20.0
+    - - 28.256
+      - 19.8555
+    - - 28.2739
+      - 19.712
+    - - 28.3035
+      - 19.5704
+    - - 28.3448
+      - 19.4318
+    - - 28.3974
+      - 19.297
+    - - 28.4609
+      - 19.1671
+    - - 28.535
+      - 19.0428
+    - - 28.619
+      - 18.9251
+    - - 28.7125
+      - 18.8148
+    - - 28.8148
+      - 18.7125
+    - - 28.9251
+      - 18.619
+    - - 29.0428
+      - 18.535
+    - - 29.1671
+      - 18.4609
+    - - 29.297
+      - 18.3974
+    - - 29.4318
+      - 18.3448
+    - - 29.5704
+      - 18.3035
+    - - 29.712
+      - 18.2739
+    - - 29.8555
+      - 18.256
+    - - 30.0
+      - 18.25
+    - - 30.0
+      - 18.25
+    - - 30.1445
+      - 18.256
+    - - 30.288
+      - 18.2739
+    - - 30.4296
+      - 18.3035
+    - - 30.5682
+      - 18.3448
+    - - 30.703
+      - 18.3974
+    - - 30.8329
+      - 18.4609
+    - - 30.9572
+      - 18.535
+    - - 31.0749
+      - 18.619
+    - - 31.1852
+      - 18.7125
+    - - 31.2875
+      - 18.8148
+    - - 31.381
+      - 18.9251
+    - - 31.465
+      - 19.0428
+    - - 31.5391
+      - 19.1671
+    - - 31.6026
+      - 19.297
+    - - 31.6552
+      - 19.4318
+    - - 31.6965
+      - 19.5704
+    - - 31.7261
+      - 19.712
+    - - 31.744
+      - 19.8555
+    - - 31.75
+      - 20.0
+  - - - 38.0
+      - 0.0
+    - - 38.0
+      - 20.0
+  - - - 38.0
+      - 20.0
+    - - 31.75
+      - 20.0
+  holes: []
+  pins:
+  - reference: AE1
+    pin: '1'
+    name: ANT
+    net: ANT
+    description: PCB net, function unverified
+    side: front
+    x: 33.5
+    y: 9.5
+  - reference: AE1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.96
+    y: 6.96
+  - reference: AE1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.96
+    y: 12.04
+  - reference: AE1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.04
+    y: 6.96
+  - reference: AE1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.04
+    y: 12.04
+  - reference: P1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.665
+    y: 16.145
+  - reference: P1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.125
+    y: 16.145
+  - reference: P1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.665
+    y: 13.605
+  - reference: P1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.125
+    y: 13.605
+  - reference: P1
+    pin: '5'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 6.665
+    y: 11.065
+  - reference: P1
+    pin: '6'
+    name: DIO2
+    net: DIO2
+    description: PCB net, function unverified
+    side: front
+    x: 4.125
+    y: 11.065
+  - reference: P1
+    pin: '7'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 6.665
+    y: 8.525
+  - reference: P1
+    pin: '8'
+    name: DIO1
+    net: DIO1
+    description: PCB net, function unverified
+    side: front
+    x: 4.125
+    y: 8.525
+  - reference: P1
+    pin: '9'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 6.665
+    y: 5.985
+  - reference: P1
+    pin: '10'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: front
+    x: 4.125
+    y: 5.985
+  - reference: P1
+    pin: '11'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 6.665
+    y: 3.445
+  - reference: P1
+    pin: '12'
+    name: DIO0
+    net: DIO0
+    description: PCB net, function unverified
+    side: front
+    x: 4.125
+    y: 3.445
+  - reference: P2
+    pin: '1'
+    name: DIO5
+    net: DIO5
+    description: PCB net, function unverified
+    side: front
+    x: 36.0
+    y: 2.0
+  - reference: P2
+    pin: '2'
+    name: DIO4
+    net: DIO4
+    description: PCB net, function unverified
+    side: front
+    x: 34.0
+    y: 2.0
+  - reference: P2
+    pin: '3'
+    name: DIO3
+    net: DIO3
+    description: PCB net, function unverified
+    side: front
+    x: 32.0
+    y: 2.0
+# END generated CAD

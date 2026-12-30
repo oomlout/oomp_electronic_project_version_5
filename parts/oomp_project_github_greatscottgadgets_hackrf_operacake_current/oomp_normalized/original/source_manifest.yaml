@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/greatscottgadgets/hackrf.git
+upstream_commit: 6166455ade2685559d2472e8ec8e178f5279bd14
+upstream_ref: 6166455ade2685559d2472e8ec8e178f5279bd14
+upstream_design: hardware/operacake/operacake
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/hackrf/6166455ade2685559d2472e8ec8e178f5279bd14/hardware/operacake/operacake.kicad_pcb
+  sha256: 243bd103d6717d4503ad5b4366a784abc4c7194ed0dce51dc7d13506d680cc6e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/hackrf/6166455ade2685559d2472e8ec8e178f5279bd14/hardware/operacake/operacake.sch
+  sha256: 4d8a2782127265cfb6e9f0f5033fe16897a828085b4832468bab5322d9f6821e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/hackrf/6166455ade2685559d2472e8ec8e178f5279bd14/hardware/operacake/operacake.pro
+  sha256: 8d7f3c8a280c7d1a58dd3480807072effdf1ebf5c60c882bd3b0c7e2b9bd3b50
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/hackrf/6166455ade2685559d2472e8ec8e178f5279bd14/hardware/operacake/operacake-cache.lib
+  sha256: ee0042e0b3ace9901b835c167d5fb6258edccedaa1ded646ad431e467408b136
+- path: upstream/1-COPYING
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/hackrf/6166455ade2685559d2472e8ec8e178f5279bd14/COPYING
+  sha256: 49b60a6288f90f49074228cc1fae0fb16871ba36b756013abdf7c2fc92f01fad
+- path: upstream/2-Readme.md
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/hackrf/6166455ade2685559d2472e8ec8e178f5279bd14/Readme.md
+  sha256: dd72fde6951b106f4db029707a84bd317e9a417fb8d3ac93738952f8b996558d
+- path: upstream/3-README
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/hackrf/6166455ade2685559d2472e8ec8e178f5279bd14/hardware/operacake/README
+  sha256: fa6948cd645aa22589196b6f8abd288a8fcfef3b98affeff17e3089118e3b235
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -58,3 +58,131 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c57ed4fe6974f8b8361ea7a770009f8462931759e2b1d5eee9f05538ac8398b6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: db5e878e6bb070ae6890eac92d036e9d86a2b0a9318bdb1ba098913ce49c7cb5
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: C
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: i2c
+    footprint: Pin_Headers:Pin_Header_Straight_1x04_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: Jumper_NC_Dual
+    footprint: Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: L
+    footprint: Inductors_SMD:L_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: R
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: R
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: BMXX80
+    footprint: bosch:BME280
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: SHT21
+    footprint: Housings_DFN_QFN:DFN-6-1EP_3x3mm_Pitch0.95mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 11.049
+  height: 17.399
+  thickness: 1.6
+  origin:
+  - 147.701
+  - 58.674
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.254
+      - 0.0
+  - - - 0.0
+      - 17.399
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 17.399
+    - - 11.049
+      - 17.399
+  - - - 11.049
+      - 0.0
+    - - 0.254
+      - 0.0
+  - - - 11.049
+      - 17.399
+    - - 11.049
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 8.89
+    y: 15.748
+  - reference: J1
+    pin: '2'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 6.35
+    y: 15.748
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 15.748
+  - reference: J1
+    pin: '4'
+    name: +3.3VP
+    net: +3.3VP
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 15.748
+# END generated CAD

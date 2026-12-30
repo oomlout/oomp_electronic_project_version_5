@@ -57,3 +57,248 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 1e817c34aefb97cdda3ea3ee506c654f3a71a013a8fca7ee5c7cb3311c43a055
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6d3dad0bae2d7cbfa727d50fc6dea1a98f574af73a7437b68f8c518bb209140d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D2
+    value: OSHR1608C1A
+    footprint: working-import-fps:1608-LED
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: UNK3V3
+    value: CHECK_PIN
+    footprint: working-import-fps:SLC-22-G
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 1.5k
+    footprint: working-import-fps:1608
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SCL0
+    value: CHECK_PIN
+    footprint: working-import-fps:SLC-22-G
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RPI_TXD0
+    value: FUSED-SJ
+    footprint: working-import-fps:FUSED-SJ
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: working-import-fps:1608
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1.5k
+    footprint: working-import-fps:1608
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RESET_RN42
+    value: FUSED-SJ
+    footprint: working-import-fps:FUSED-SJ
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: RN42
+    footprint: working-import-fps:RN42
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: UNK5V0
+    value: CHECK_PIN
+    footprint: working-import-fps:SLC-22-G
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: GND0
+    value: CHECK_PIN
+    footprint: working-import-fps:SLC-22-G
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: OSBL1608C1A
+    footprint: working-import-fps:1608-LED
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$1
+    value: RPI-ZERO
+    footprint: working-import-fps:RPI-ZERO
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CON1
+    value: SPI
+    footprint: working-import-fps:ML6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: OSTG1608C1A
+    footprint: working-import-fps:1608-LED_1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1u
+    footprint: working-import-fps:2012-C
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RPI_RXD0
+    value: FUSED-SJ
+    footprint: working-import-fps:FUSED-SJ
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 330ohm
+    footprint: working-import-fps:1608
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SDA0
+    value: CHECK_PIN
+    footprint: working-import-fps:SLC-22-G
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 65.0
+  height: 30.0
+  thickness: 1.6
+  origin:
+  - 177.4945
+  - 133.5011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 30.0
+  - - - 0.0
+      - 30.0
+    - - 65.0
+      - 30.0
+  - - - 65.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 65.0
+      - 30.0
+    - - 65.0
+      - 0.0
+  holes:
+  - reference: U$1
+    role: locating
+    x: 3.5
+    y: 3.5
+    drill_x: 2.75
+    drill_y: 2.75
+    plating: unplated
+  - reference: U$1
+    role: locating
+    x: 3.5
+    y: 26.5
+    drill_x: 2.75
+    drill_y: 2.75
+    plating: unplated
+  - reference: U$1
+    role: locating
+    x: 61.5
+    y: 3.5
+    drill_x: 2.75
+    drill_y: 2.75
+    plating: unplated
+  - reference: U$1
+    role: locating
+    x: 61.5
+    y: 26.5
+    drill_x: 2.75
+    drill_y: 2.75
+    plating: unplated
+  pins:
+  - reference: CON1
+    pin: '1'
+    name: N$13
+    net: N$13
+    description: PCB net, function unverified
+    side: front
+    x: 46.0375
+    y: 19.5225
+  - reference: CON1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 46.0375
+    y: 16.9825
+  - reference: CON1
+    pin: '3'
+    name: N$14
+    net: N$14
+    description: PCB net, function unverified
+    side: front
+    x: 48.5775
+    y: 19.5225
+  - reference: CON1
+    pin: '4'
+    name: N$12
+    net: N$12
+    description: PCB net, function unverified
+    side: front
+    x: 48.5775
+    y: 16.9825
+  - reference: CON1
+    pin: '5'
+    name: N$15
+    net: N$15
+    description: PCB net, function unverified
+    side: front
+    x: 51.1175
+    y: 19.5225
+  - reference: CON1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 51.1175
+    y: 16.9825
+# END generated CAD

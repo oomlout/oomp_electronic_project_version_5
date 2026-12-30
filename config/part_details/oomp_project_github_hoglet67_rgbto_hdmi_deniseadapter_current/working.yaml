@@ -61,3 +61,871 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c80d6faddf27da7e427b49327a5c032d0cf5889dfee992048b34e7e4fbfb47af
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e5cfc5bc2259295503b9662ea93f6fbd4f5ae0451a83ad6456e1cb1138344be0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 100nF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U2
+    value: 74LVC574
+    footprint: Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JRaspberryPiZero1
+    value: Conn_02x20_Odd_Even
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: 74LVC86
+    footprint: Package_SO:TSSOP-14_4.4x5mm_P0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: 74LVC574
+    footprint: Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: R1
+    value: 3k3
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_3300_ohm
+    candidate: null
+  - reference: U4
+    value: TLV74333PDBVR
+    footprint: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JDenise1
+    value: Conn_02x12_Counter_Clockwise
+    footprint: Package_DIP:DIP-24_W15.24mm_Socket
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JDenise2
+    value: Conn_02x12_Counter_Clockwise
+    footprint: Package_DIP:DIP-24_W15.24mm_Socket
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JButton1
+    value: Conn_01x02
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: JMainBoard1
+    value: Conn_01x24
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x24_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_24_pin
+    candidate: null
+  - reference: JMainBoard2
+    value: Conn_01x24
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x24_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_24_pin
+    candidate: null
+  - reference: JP1
+    value: Jumper_3_Bridged12
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 26.67
+  height: 62.23
+  thickness: 1.6
+  origin:
+  - 114.935
+  - 59.055
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 62.23
+  - - - 0.0
+      - 0.0
+    - - 26.67
+      - 0.0
+  - - - 0.0
+      - 62.23
+    - - 26.67
+      - 62.23
+  - - - 26.67
+      - 0.0
+    - - 26.67
+      - 62.23
+  holes: []
+  pins:
+  - reference: JRaspberryPiZero1
+    pin: '1'
+    name: Net-(JRaspberryPiZero1-Pad1)
+    net: Net-(JRaspberryPiZero1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 6.985
+  - reference: JRaspberryPiZero1
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 22.225
+    y: 6.985
+  - reference: JRaspberryPiZero1
+    pin: '3'
+    name: /PiB0
+    net: /PiB0
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 9.525
+  - reference: JRaspberryPiZero1
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 22.225
+    y: 9.525
+  - reference: JRaspberryPiZero1
+    pin: '5'
+    name: /PiB1
+    net: /PiB1
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 12.065
+  - reference: JRaspberryPiZero1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.225
+    y: 12.065
+  - reference: JRaspberryPiZero1
+    pin: '7'
+    name: /PiB2
+    net: /PiB2
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 14.605
+  - reference: JRaspberryPiZero1
+    pin: '8'
+    name: Net-(JRaspberryPiZero1-Pad8)
+    net: Net-(JRaspberryPiZero1-Pad8)
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 14.605
+  - reference: JRaspberryPiZero1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.765
+    y: 17.145
+  - reference: JRaspberryPiZero1
+    pin: '10'
+    name: Net-(JRaspberryPiZero1-Pad10)
+    net: Net-(JRaspberryPiZero1-Pad10)
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 17.145
+  - reference: JRaspberryPiZero1
+    pin: '11'
+    name: /PiCLK
+    net: /PiCLK
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 19.685
+  - reference: JRaspberryPiZero1
+    pin: '12'
+    name: Net-(JRaspberryPiZero1-Pad12)
+    net: Net-(JRaspberryPiZero1-Pad12)
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 19.685
+  - reference: JRaspberryPiZero1
+    pin: '13'
+    name: Net-(JRaspberryPiZero1-Pad13)
+    net: Net-(JRaspberryPiZero1-Pad13)
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 22.225
+  - reference: JRaspberryPiZero1
+    pin: '14'
+    name: Net-(JRaspberryPiZero1-Pad14)
+    net: Net-(JRaspberryPiZero1-Pad14)
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 22.225
+  - reference: JRaspberryPiZero1
+    pin: '15'
+    name: Net-(JRaspberryPiZero1-Pad15)
+    net: Net-(JRaspberryPiZero1-Pad15)
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 24.765
+  - reference: JRaspberryPiZero1
+    pin: '16'
+    name: /PiCSYNC
+    net: /PiCSYNC
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 24.765
+  - reference: JRaspberryPiZero1
+    pin: '17'
+    name: Net-(JRaspberryPiZero1-Pad17)
+    net: Net-(JRaspberryPiZero1-Pad17)
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 27.305
+  - reference: JRaspberryPiZero1
+    pin: '18'
+    name: Net-(JRaspberryPiZero1-Pad18)
+    net: Net-(JRaspberryPiZero1-Pad18)
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 27.305
+  - reference: JRaspberryPiZero1
+    pin: '19'
+    name: /PiR0
+    net: /PiR0
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 29.845
+  - reference: JRaspberryPiZero1
+    pin: '20'
+    name: Net-(JRaspberryPiZero1-Pad20)
+    net: Net-(JRaspberryPiZero1-Pad20)
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 29.845
+  - reference: JRaspberryPiZero1
+    pin: '21'
+    name: /PiG3
+    net: /PiG3
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 32.385
+  - reference: JRaspberryPiZero1
+    pin: '22'
+    name: Net-(JRaspberryPiZero1-Pad22)
+    net: Net-(JRaspberryPiZero1-Pad22)
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 32.385
+  - reference: JRaspberryPiZero1
+    pin: '23'
+    name: /PiR1
+    net: /PiR1
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 34.925
+  - reference: JRaspberryPiZero1
+    pin: '24'
+    name: /PiG2
+    net: /PiG2
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 34.925
+  - reference: JRaspberryPiZero1
+    pin: '25'
+    name: Net-(JRaspberryPiZero1-Pad25)
+    net: Net-(JRaspberryPiZero1-Pad25)
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 37.465
+  - reference: JRaspberryPiZero1
+    pin: '26'
+    name: /PiG1
+    net: /PiG1
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 37.465
+  - reference: JRaspberryPiZero1
+    pin: '27'
+    name: Net-(JRaspberryPiZero1-Pad27)
+    net: Net-(JRaspberryPiZero1-Pad27)
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 40.005
+  - reference: JRaspberryPiZero1
+    pin: '28'
+    name: Net-(JRaspberryPiZero1-Pad28)
+    net: Net-(JRaspberryPiZero1-Pad28)
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 40.005
+  - reference: JRaspberryPiZero1
+    pin: '29'
+    name: /PiB3
+    net: /PiB3
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 42.545
+  - reference: JRaspberryPiZero1
+    pin: '30'
+    name: Net-(JRaspberryPiZero1-Pad30)
+    net: Net-(JRaspberryPiZero1-Pad30)
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 42.545
+  - reference: JRaspberryPiZero1
+    pin: '31'
+    name: /PiG0
+    net: /PiG0
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 45.085
+  - reference: JRaspberryPiZero1
+    pin: '32'
+    name: /PiR2
+    net: /PiR2
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 45.085
+  - reference: JRaspberryPiZero1
+    pin: '33'
+    name: /PiR3
+    net: /PiR3
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 47.625
+  - reference: JRaspberryPiZero1
+    pin: '34'
+    name: Net-(JRaspberryPiZero1-Pad34)
+    net: Net-(JRaspberryPiZero1-Pad34)
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 47.625
+  - reference: JRaspberryPiZero1
+    pin: '35'
+    name: Net-(JRaspberryPiZero1-Pad35)
+    net: Net-(JRaspberryPiZero1-Pad35)
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 50.165
+  - reference: JRaspberryPiZero1
+    pin: '36'
+    name: Net-(JButton1-Pad2)
+    net: Net-(JButton1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 50.165
+  - reference: JRaspberryPiZero1
+    pin: '37'
+    name: Net-(JRaspberryPiZero1-Pad37)
+    net: Net-(JRaspberryPiZero1-Pad37)
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 52.705
+  - reference: JRaspberryPiZero1
+    pin: '38'
+    name: Net-(JRaspberryPiZero1-Pad38)
+    net: Net-(JRaspberryPiZero1-Pad38)
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 52.705
+  - reference: JRaspberryPiZero1
+    pin: '39'
+    name: Net-(JRaspberryPiZero1-Pad39)
+    net: Net-(JRaspberryPiZero1-Pad39)
+    description: PCB net, function unverified
+    side: front
+    x: 24.765
+    y: 55.245
+  - reference: JRaspberryPiZero1
+    pin: '40'
+    name: Net-(JRaspberryPiZero1-Pad40)
+    net: Net-(JRaspberryPiZero1-Pad40)
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 55.245
+  - reference: JButton1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.225
+    y: 57.785
+  - reference: JButton1
+    pin: '2'
+    name: Net-(JButton1-Pad2)
+    net: Net-(JButton1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 22.225
+    y: 60.325
+  - reference: JMainBoard1
+    pin: '1'
+    name: Net-(JDenise1-Pad1)
+    net: Net-(JDenise1-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 1.905
+  - reference: JMainBoard1
+    pin: '2'
+    name: Net-(JDenise1-Pad2)
+    net: Net-(JDenise1-Pad2)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 4.445
+  - reference: JMainBoard1
+    pin: '3'
+    name: Net-(JDenise1-Pad3)
+    net: Net-(JDenise1-Pad3)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 6.985
+  - reference: JMainBoard1
+    pin: '4'
+    name: Net-(JDenise1-Pad4)
+    net: Net-(JDenise1-Pad4)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 9.525
+  - reference: JMainBoard1
+    pin: '5'
+    name: Net-(JDenise1-Pad5)
+    net: Net-(JDenise1-Pad5)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 12.065
+  - reference: JMainBoard1
+    pin: '6'
+    name: Net-(JDenise1-Pad6)
+    net: Net-(JDenise1-Pad6)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 14.605
+  - reference: JMainBoard1
+    pin: '7'
+    name: Net-(JDenise1-Pad7)
+    net: Net-(JDenise1-Pad7)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 17.145
+  - reference: JMainBoard1
+    pin: '8'
+    name: Net-(JDenise1-Pad8)
+    net: Net-(JDenise1-Pad8)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 19.685
+  - reference: JMainBoard1
+    pin: '9'
+    name: Net-(JDenise1-Pad9)
+    net: Net-(JDenise1-Pad9)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 22.225
+  - reference: JMainBoard1
+    pin: '10'
+    name: Net-(JDenise1-Pad10)
+    net: Net-(JDenise1-Pad10)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 24.765
+  - reference: JMainBoard1
+    pin: '11'
+    name: Net-(JDenise1-Pad11)
+    net: Net-(JDenise1-Pad11)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 27.305
+  - reference: JMainBoard1
+    pin: '12'
+    name: Net-(JDenise1-Pad12)
+    net: Net-(JDenise1-Pad12)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 29.845
+  - reference: JMainBoard1
+    pin: '13'
+    name: Net-(JDenise2-Pad1)
+    net: Net-(JDenise2-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 32.385
+  - reference: JMainBoard1
+    pin: '14'
+    name: Net-(JDenise2-Pad2)
+    net: Net-(JDenise2-Pad2)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 34.925
+  - reference: JMainBoard1
+    pin: '15'
+    name: Net-(JDenise2-Pad3)
+    net: Net-(JDenise2-Pad3)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 37.465
+  - reference: JMainBoard1
+    pin: '16'
+    name: Net-(JDenise2-Pad4)
+    net: Net-(JDenise2-Pad4)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 40.005
+  - reference: JMainBoard1
+    pin: '17'
+    name: Net-(JDenise2-Pad5)
+    net: Net-(JDenise2-Pad5)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 42.545
+  - reference: JMainBoard1
+    pin: '18'
+    name: Net-(JDenise2-Pad6)
+    net: Net-(JDenise2-Pad6)
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 45.085
+  - reference: JMainBoard1
+    pin: '19'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 4.445
+    y: 47.625
+  - reference: JMainBoard1
+    pin: '20'
+    name: /R0
+    net: /R0
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 50.165
+  - reference: JMainBoard1
+    pin: '21'
+    name: /R1
+    net: /R1
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 52.705
+  - reference: JMainBoard1
+    pin: '22'
+    name: /R2
+    net: /R2
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 55.245
+  - reference: JMainBoard1
+    pin: '23'
+    name: /R3
+    net: /R3
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 57.785
+  - reference: JMainBoard1
+    pin: '24'
+    name: /B0
+    net: /B0
+    description: PCB net, function unverified
+    side: back
+    x: 4.445
+    y: 60.325
+  - reference: JMainBoard2
+    pin: '1'
+    name: Net-(JDenise1-Pad24)
+    net: Net-(JDenise1-Pad24)
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 1.905
+  - reference: JMainBoard2
+    pin: '2'
+    name: Net-(JDenise1-Pad23)
+    net: Net-(JDenise1-Pad23)
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 4.445
+  - reference: JMainBoard2
+    pin: '3'
+    name: Net-(JDenise1-Pad22)
+    net: Net-(JDenise1-Pad22)
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 6.985
+  - reference: JMainBoard2
+    pin: '4'
+    name: Net-(JDenise1-Pad21)
+    net: Net-(JDenise1-Pad21)
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 9.525
+  - reference: JMainBoard2
+    pin: '5'
+    name: Net-(JDenise1-Pad20)
+    net: Net-(JDenise1-Pad20)
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 12.065
+  - reference: JMainBoard2
+    pin: '6'
+    name: Net-(JDenise1-Pad19)
+    net: Net-(JDenise1-Pad19)
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 14.605
+  - reference: JMainBoard2
+    pin: '7'
+    name: Net-(JDenise1-Pad18)
+    net: Net-(JDenise1-Pad18)
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 17.145
+  - reference: JMainBoard2
+    pin: '8'
+    name: Net-(JDenise1-Pad17)
+    net: Net-(JDenise1-Pad17)
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 19.685
+  - reference: JMainBoard2
+    pin: '9'
+    name: Net-(JDenise1-Pad16)
+    net: Net-(JDenise1-Pad16)
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 22.225
+  - reference: JMainBoard2
+    pin: '10'
+    name: Net-(JDenise1-Pad15)
+    net: Net-(JDenise1-Pad15)
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 24.765
+  - reference: JMainBoard2
+    pin: '11'
+    name: Net-(JDenise1-Pad14)
+    net: Net-(JDenise1-Pad14)
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 27.305
+  - reference: JMainBoard2
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 19.685
+    y: 29.845
+  - reference: JMainBoard2
+    pin: '13'
+    name: Net-(JDenise2-Pad24)
+    net: Net-(JDenise2-Pad24)
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 32.385
+  - reference: JMainBoard2
+    pin: '14'
+    name: /7MHZ
+    net: /7MHZ
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 34.925
+  - reference: JMainBoard2
+    pin: '15'
+    name: /CDAC
+    net: /CDAC
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 37.465
+  - reference: JMainBoard2
+    pin: '16'
+    name: Net-(JDenise2-Pad21)
+    net: Net-(JDenise2-Pad21)
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 40.005
+  - reference: JMainBoard2
+    pin: '17'
+    name: /CSYNC
+    net: /CSYNC
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 42.545
+  - reference: JMainBoard2
+    pin: '18'
+    name: /G3
+    net: /G3
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 45.085
+  - reference: JMainBoard2
+    pin: '19'
+    name: /G2
+    net: /G2
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 47.625
+  - reference: JMainBoard2
+    pin: '20'
+    name: /G1
+    net: /G1
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 50.165
+  - reference: JMainBoard2
+    pin: '21'
+    name: /G0
+    net: /G0
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 52.705
+  - reference: JMainBoard2
+    pin: '22'
+    name: /B3
+    net: /B3
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 55.245
+  - reference: JMainBoard2
+    pin: '23'
+    name: /B2
+    net: /B2
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 57.785
+  - reference: JMainBoard2
+    pin: '24'
+    name: /B1
+    net: /B1
+    description: PCB net, function unverified
+    side: back
+    x: 19.685
+    y: 60.325
+# END generated CAD

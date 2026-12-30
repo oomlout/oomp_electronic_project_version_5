@@ -61,3 +61,374 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f14468aa19a41031940b61490835828c4c591744cbec3734c3f0931a3dfe5f4a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e9aab0c7cb65d37116be0a48b8a449e06ad18289f4c9ed6160e076de348b4fac
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: gsg-modules:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: gsg-modules:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: 1uF
+    footprint: gsg-modules:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C5
+    value: 100nF
+    footprint: gsg-modules:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C6
+    value: 100nF
+    footprint: gsg-modules:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C8
+    value: 1uF
+    footprint: gsg-modules:0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: J1
+    value: CONN_01X01
+    footprint: gsg-modules:HEADER-1x1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: CONN_01X01
+    footprint: gsg-modules:HEADER-1x1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: CONN_01X03
+    footprint: gsg-modules:HEADER-1x3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: CONN_COAXIAL
+    footprint: gsg-modules:SMA-VERTICAL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: CONN_COAXIAL
+    footprint: gsg-modules:SMA-VERTICAL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: CONN_COAXIAL
+    footprint: gsg-modules:SMA-VERTICAL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J7
+    value: CONN_COAXIAL
+    footprint: gsg-modules:SMA-VERTICAL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L2
+    value: 10uH
+    footprint: gsg-modules:0603
+    side: front
+    status: matched
+    oomp_id: electronic_inductor_0603_10_micro_henry
+    candidate: null
+  - reference: L4
+    value: 10uH
+    footprint: gsg-modules:0603
+    side: front
+    status: matched
+    oomp_id: electronic_inductor_0603_10_micro_henry
+    candidate: null
+  - reference: C9
+    value: 100nF
+    footprint: gsg-modules:0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: BGA622
+    footprint: gsg-modules:SOT343
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 42.0
+  height: 40.0
+  thickness: 1.6
+  origin:
+  - 124.0
+  - 66.0
+  outline:
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 39.0
+  - - - 0.0
+      - 39.0
+    - - 1.0
+      - 40.0
+  - - - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+  - - - 1.0
+      - 40.0
+    - - 41.0
+      - 40.0
+  - - - 41.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  - - - 41.0
+      - 40.0
+    - - 42.0
+      - 39.0
+  - - - 42.0
+      - 1.0
+    - - 41.0
+      - 0.0
+  - - - 42.0
+      - 39.0
+    - - 42.0
+      - 1.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.0
+    y: 3.0
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.0
+    y: 3.0
+  - reference: J3
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 18.96
+    y: 25.0
+  - reference: J3
+    pin: '2'
+    name: Net-(C4-Pad2)
+    net: Net-(C4-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 21.5
+    y: 25.0
+  - reference: J3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.04
+    y: 25.0
+  - reference: J4
+    pin: '1'
+    name: Net-(C1-Pad2)
+    net: Net-(C1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 6.0
+    y: 15.0
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.46
+    y: 12.46
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.46
+    y: 17.54
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.54
+    y: 12.46
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.54
+    y: 17.54
+  - reference: J5
+    pin: '1'
+    name: Net-(C2-Pad1)
+    net: Net-(C2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 36.0
+    y: 15.0
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.46
+    y: 12.46
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.46
+    y: 17.54
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 38.54
+    y: 12.46
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 38.54
+    y: 17.54
+  - reference: J6
+    pin: '1'
+    name: Net-(C5-Pad2)
+    net: Net-(C5-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 6.0
+    y: 34.0
+  - reference: J6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.46
+    y: 31.46
+  - reference: J6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.46
+    y: 36.54
+  - reference: J6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.54
+    y: 31.46
+  - reference: J6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.54
+    y: 36.54
+  - reference: J7
+    pin: '1'
+    name: Net-(C6-Pad1)
+    net: Net-(C6-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 36.0
+    y: 34.0
+  - reference: J7
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.46
+    y: 31.46
+  - reference: J7
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.46
+    y: 36.54
+  - reference: J7
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 38.54
+    y: 31.46
+  - reference: J7
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 38.54
+    y: 36.54
+# END generated CAD

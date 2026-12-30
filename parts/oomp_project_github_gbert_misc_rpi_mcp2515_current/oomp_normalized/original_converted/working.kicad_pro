@@ -1,0 +1,424 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_track_width": 0.2,
+        "min_via_diameter": 0.4,
+        "min_through_hole_diameter": 0.3,
+        "min_hole_clearance": 0.25,
+        "min_microvia_diameter": 0.2,
+        "min_microvia_drill": 0.09999999999999999
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "PWRII",
+        "clearance": 0.2,
+        "track_width": 1.16,
+        "via_diameter": 1.2,
+        "via_drill": 1.0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "double",
+        "clearance": 0.2,
+        "track_width": 0.508,
+        "via_diameter": 0.8,
+        "via_drill": 0.6,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "onehalf",
+        "clearance": 0.2,
+        "track_width": 0.381,
+        "via_diameter": 0.8,
+        "via_drill": 0.6,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "PWRII",
+        "pattern": "+5VA"
+      },
+      {
+        "netclass": "PWRII",
+        "pattern": "VCOM"
+      },
+      {
+        "netclass": "double",
+        "pattern": "Net-(P14-Pad10)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/CS0"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/GPIO17"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/GPIO22"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/GPIO25"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/GPIO27"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/GPIO4"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/IO1"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/IO2"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/IO3"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/IO4"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/MISO"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/MOSI"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/RxD"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/SCK"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/SCL"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/SDA"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "/TxD"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "GNDA"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(C1-Pad1)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(C2-Pad1)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(D1-Pad2)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad12)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad14)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad16)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad17)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad18)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad20)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad25)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad26)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad27)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad28)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad29)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad30)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad31)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad32)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad33)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad34)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad35)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad36)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad37)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad38)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad39)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad4)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P1-Pad40)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P10-Pad10)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P10-Pad14)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P10-Pad2)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P10-Pad6)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P12-Pad1)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P12-Pad2)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P12-Pad3)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P12-Pad4)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P12-Pad5)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P12-Pad6)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P12-Pad7)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P12-Pad8)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P13-Pad12)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P13-Pad16)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P13-Pad4)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P13-Pad8)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P2-Pad1)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P2-Pad2)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P3-Pad1)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P4-Pad6)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P4-Pad7)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P4-Pad8)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P4-Pad9)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P6-Pad1)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P6-Pad2)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P7-Pad3)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P8-Pad2)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P9-Pad3)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(P9-Pad4)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(R3-Pad2)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(U1-Pad1)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(U1-Pad10)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(U1-Pad11)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(U1-Pad2)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(U1-Pad3)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(U1-Pad4)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(U1-Pad5)"
+      },
+      {
+        "netclass": "onehalf",
+        "pattern": "Net-(U1-Pad6)"
+      }
+    ]
+  }
+}

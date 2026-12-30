@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/greatscottgadgets/hackrf.git
+upstream_commit: 6166455ade2685559d2472e8ec8e178f5279bd14
+upstream_ref: 6166455ade2685559d2472e8ec8e178f5279bd14
+upstream_design: hardware/LNA915/LNA915
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/hackrf/6166455ade2685559d2472e8ec8e178f5279bd14/hardware/LNA915/LNA915.kicad_pcb
+  sha256: 6a01e6a7ce00c9df21627b31fb95e30676517ba0a4343dd55df4d046c943c533
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/hackrf/6166455ade2685559d2472e8ec8e178f5279bd14/hardware/LNA915/LNA915.sch
+  sha256: 3fec108a2137f403923060b1b08614437a6e4711df81b288fed50bcbc5305b92
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/hackrf/6166455ade2685559d2472e8ec8e178f5279bd14/hardware/LNA915/LNA915.pro
+  sha256: b82c207467f7919a2bf813acc7a76280b657141a4b76b8afaf6157c949a061fe
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/hackrf/6166455ade2685559d2472e8ec8e178f5279bd14/hardware/LNA915/LNA915-cache.lib
+  sha256: 6de4ee60e9da394afaed0d2c617d5660aff72240264217d6a5f35f144a28b75d
+- path: upstream/1-COPYING
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/hackrf/6166455ade2685559d2472e8ec8e178f5279bd14/COPYING
+  sha256: 49b60a6288f90f49074228cc1fae0fb16871ba36b756013abdf7c2fc92f01fad
+- path: upstream/2-Readme.md
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/hackrf/6166455ade2685559d2472e8ec8e178f5279bd14/Readme.md
+  sha256: dd72fde6951b106f4db029707a84bd317e9a417fb8d3ac93738952f8b996558d
+- path: upstream/3-README
+  source_url: https://raw.githubusercontent.com/greatscottgadgets/hackrf/6166455ade2685559d2472e8ec8e178f5279bd14/hardware/LNA915/README
+  sha256: d863b9e77ec45c24c5f4428e9d5128bafceae88f71218f6c80bc9a9af8b69102
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

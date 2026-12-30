@@ -61,3 +61,314 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6451f09faf7aad85d92a3439dced8037b31f60ed13f0af8e370fc659445d116f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8dd839592200bab6ae4e836637bff19edbd6225d7f5a0c5425d51eff2b6f22ba
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C6
+    value: 0.1uF
+    footprint: Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C7
+    value: 0.1uF
+    footprint: Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_THT:LED_D3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: HEADER
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_16_pin
+  - reference: R2
+    value: 1K ohm
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+    candidate: null
+  - reference: U1
+    value: CH376
+    footprint: Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y2
+    value: 12 MHz
+    footprint: Crystal:Crystal_HC18-U_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: USB1
+    value: Conn_01x04
+    footprint: Connector_USB:USB_A_CONNFLY_DS1095-WNR0
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.47uF
+    footprint: Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10nF
+    footprint: Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 22pF
+    footprint: Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 22pF
+    footprint: Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: LM1117-3.3
+    footprint: Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 52.07
+  height: 28.956
+  thickness: 1.6
+  origin:
+  - 123.952
+  - 84.328
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 52.07
+      - 0.0
+  - - - 0.0
+      - 28.956
+    - - 0.0
+      - 0.0
+  - - - 0.254
+      - 28.956
+    - - 0.0
+      - 28.956
+  - - - 0.254
+      - 28.956
+    - - 51.054
+      - 28.956
+  - - - 51.054
+      - 28.956
+    - - 52.07
+      - 28.956
+  - - - 52.07
+      - 0.0
+    - - 52.07
+      - 28.956
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: /D0
+    net: /D0
+    description: PCB net, function unverified
+    side: front
+    x: 49.276
+    y: 21.59
+  - reference: P1
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 46.736
+    y: 21.59
+  - reference: P1
+    pin: '3'
+    name: /D1
+    net: /D1
+    description: PCB net, function unverified
+    side: front
+    x: 49.276
+    y: 19.05
+  - reference: P1
+    pin: '4'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 46.736
+    y: 19.05
+  - reference: P1
+    pin: '5'
+    name: /D2
+    net: /D2
+    description: PCB net, function unverified
+    side: front
+    x: 49.276
+    y: 16.51
+  - reference: P1
+    pin: '6'
+    name: /5+
+    net: /5+
+    description: PCB net, function unverified
+    side: front
+    x: 46.736
+    y: 16.51
+  - reference: P1
+    pin: '7'
+    name: /D3
+    net: /D3
+    description: PCB net, function unverified
+    side: front
+    x: 49.276
+    y: 13.97
+  - reference: P1
+    pin: '8'
+    name: /INT
+    net: /INT
+    description: Interrupt (inferred)
+    side: front
+    x: 46.736
+    y: 13.97
+  - reference: P1
+    pin: '9'
+    name: /D4
+    net: /D4
+    description: PCB net, function unverified
+    side: front
+    x: 49.276
+    y: 11.43
+  - reference: P1
+    pin: '10'
+    name: /A0
+    net: /A0
+    description: PCB net, function unverified
+    side: front
+    x: 46.736
+    y: 11.43
+  - reference: P1
+    pin: '11'
+    name: /D5
+    net: /D5
+    description: PCB net, function unverified
+    side: front
+    x: 49.276
+    y: 8.89
+  - reference: P1
+    pin: '12'
+    name: /CS
+    net: /CS
+    description: Chip select (inferred)
+    side: front
+    x: 46.736
+    y: 8.89
+  - reference: P1
+    pin: '13'
+    name: /D6
+    net: /D6
+    description: PCB net, function unverified
+    side: front
+    x: 49.276
+    y: 6.35
+  - reference: P1
+    pin: '14'
+    name: /RD
+    net: /RD
+    description: PCB net, function unverified
+    side: front
+    x: 46.736
+    y: 6.35
+  - reference: P1
+    pin: '15'
+    name: /D7
+    net: /D7
+    description: PCB net, function unverified
+    side: front
+    x: 49.276
+    y: 3.81
+  - reference: P1
+    pin: '16'
+    name: /WR
+    net: /WR
+    description: PCB net, function unverified
+    side: front
+    x: 46.736
+    y: 3.81
+  - reference: USB1
+    pin: '1'
+    name: /5+
+    net: /5+
+    description: PCB net, function unverified
+    side: front
+    x: 13.716
+    y: 16.51
+  - reference: USB1
+    pin: '2'
+    name: /D-
+    net: /D-
+    description: PCB net, function unverified
+    side: front
+    x: 13.716
+    y: 19.01
+  - reference: USB1
+    pin: '3'
+    name: /D+
+    net: /D+
+    description: PCB net, function unverified
+    side: front
+    x: 13.716
+    y: 21.01
+  - reference: USB1
+    pin: '4'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 13.716
+    y: 23.51
+  - reference: USB1
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.006
+    y: 13.44
+  - reference: USB1
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.006
+    y: 26.58
+# END generated CAD
