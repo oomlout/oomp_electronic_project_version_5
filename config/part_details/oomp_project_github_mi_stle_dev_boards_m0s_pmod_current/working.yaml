@@ -58,3 +58,302 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ae1d4693832731a29a459db2ac691e5bc87b59ff645817f7f8e59d155313892d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7a9d2456166e9b28d28cc26918c113fe56ad783b876e14a099dd0ceabbb33ae8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D2
+    value: green
+    footprint: LED_SMD:LED_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_green
+    candidate: null
+  - reference: R2
+    value: 3k
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_3000_ohm
+    candidate: null
+  - reference: J1
+    value: PMOD
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin
+    candidate: null
+  - reference: R3
+    value: '560'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_560_ohm
+    candidate: null
+  - reference: L1
+    value: 4.7uH
+    footprint: Inductor_SMD:L_6.3x6.3_H3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 22k
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22000_ohm
+    candidate: null
+  - reference: C2
+    value: 22uF
+    footprint: Capacitor_SMD:C_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_22_micro_farad
+    candidate: null
+  - reference: U1
+    value: EA2208
+    footprint: Package_TO_SOT_SMD:SOT-23-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 22uF
+    footprint: Capacitor_SMD:C_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_22_micro_farad
+    candidate: null
+  - reference: J2
+    value: M0S
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x06_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: MBRA340
+    footprint: Diode_SMD:D_SMA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 36.7
+  height: 16.3
+  thickness: 1.6
+  origin:
+  - 97.4
+  - 65.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 36.7
+      - 0.0
+    - - 36.7
+      - 16.3
+    - - 0.0
+      - 16.3
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 30.36
+    y: 1.82
+  - reference: J1
+    pin: '2'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 32.9
+    y: 1.82
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.36
+    y: 4.36
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.9
+    y: 4.36
+  - reference: J1
+    pin: '5'
+    name: /IO17
+    net: /IO17
+    description: PCB net, function unverified
+    side: front
+    x: 30.36
+    y: 6.9
+  - reference: J1
+    pin: '6'
+    name: /IO16
+    net: /IO16
+    description: PCB net, function unverified
+    side: front
+    x: 32.9
+    y: 6.9
+  - reference: J1
+    pin: '7'
+    name: /IO15
+    net: /IO15
+    description: PCB net, function unverified
+    side: front
+    x: 30.36
+    y: 9.44
+  - reference: J1
+    pin: '8'
+    name: /IO14
+    net: /IO14
+    description: PCB net, function unverified
+    side: front
+    x: 32.9
+    y: 9.44
+  - reference: J1
+    pin: '9'
+    name: /IO13
+    net: /IO13
+    description: PCB net, function unverified
+    side: front
+    x: 30.36
+    y: 11.98
+  - reference: J1
+    pin: '10'
+    name: /IO12
+    net: /IO12
+    description: PCB net, function unverified
+    side: front
+    x: 32.9
+    y: 11.98
+  - reference: J1
+    pin: '11'
+    name: /IO11
+    net: /IO11
+    description: PCB net, function unverified
+    side: front
+    x: 30.36
+    y: 14.52
+  - reference: J1
+    pin: '12'
+    name: /IO10
+    net: /IO10
+    description: PCB net, function unverified
+    side: front
+    x: 32.9
+    y: 14.52
+  - reference: J2
+    pin: '1'
+    name: /IO16
+    net: /IO16
+    description: PCB net, function unverified
+    side: front
+    x: 12.6
+    y: 1.8
+  - reference: J2
+    pin: '2'
+    name: /IO17
+    net: /IO17
+    description: PCB net, function unverified
+    side: front
+    x: 10.06
+    y: 1.8
+  - reference: J2
+    pin: '3'
+    name: /IO14
+    net: /IO14
+    description: PCB net, function unverified
+    side: front
+    x: 12.6
+    y: 4.34
+  - reference: J2
+    pin: '4'
+    name: /IO15
+    net: /IO15
+    description: PCB net, function unverified
+    side: front
+    x: 10.06
+    y: 4.34
+  - reference: J2
+    pin: '5'
+    name: /IO12
+    net: /IO12
+    description: PCB net, function unverified
+    side: front
+    x: 12.6
+    y: 6.88
+  - reference: J2
+    pin: '6'
+    name: /IO13
+    net: /IO13
+    description: PCB net, function unverified
+    side: front
+    x: 10.06
+    y: 6.88
+  - reference: J2
+    pin: '7'
+    name: /IO10
+    net: /IO10
+    description: PCB net, function unverified
+    side: front
+    x: 12.6
+    y: 9.42
+  - reference: J2
+    pin: '8'
+    name: /IO11
+    net: /IO11
+    description: PCB net, function unverified
+    side: front
+    x: 10.06
+    y: 9.42
+  - reference: J2
+    pin: '9'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.6
+    y: 11.96
+  - reference: J2
+    pin: '10'
+    name: Net-(D2-A)
+    net: Net-(D2-A)
+    description: PCB net, function unverified
+    side: front
+    x: 10.06
+    y: 11.96
+  - reference: J2
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.6
+    y: 14.5
+  - reference: J2
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.06
+    y: 14.5
+# END generated CAD

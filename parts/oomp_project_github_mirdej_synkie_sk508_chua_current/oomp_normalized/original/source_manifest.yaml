@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/sk508-chua/sk508-chua
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk508-chua/sk508-chua.kicad_pcb
+  sha256: 581d4c6e3f76a5116769a0dbe37f136d436d66140cc4791baa321937016afc63
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk508-chua/sk508-chua.sch
+  sha256: 606e83576b65ebf119e52f70a887b96caadf86b08c5160f74ee029d8f1bb3775
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk508-chua/sk508-chua.pro
+  sha256: fda42f58dcb4e14c9742afc1cc2add71a8bf4db44abcf8e599eb9955b93b9cec
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk508-chua/sk508-chua-cache.lib
+  sha256: d370676dea66482af643441b8365e9992ee4a9df3bb77fee3413d26d6ac6bf19
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

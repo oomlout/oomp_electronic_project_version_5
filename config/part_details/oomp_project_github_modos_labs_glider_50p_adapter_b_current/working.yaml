@@ -60,3 +60,876 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0af30dabf0392a5f28a36e67c829bef2aa34beda24f43697a5fad62c86bfc925
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b650080dbddac7d6c3dcd96725a9a759c193053ec086f8b914efc91fe7d10922
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: Conn_01x07
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: J4
+    value: Conn_01x02
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J2
+    value: FH28-50S-0.5SH
+    footprint: footprints:BM20B-0.8-50
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: FH12-40S-0.5SH
+    footprint: footprints:Hirose_FH12-40S-0.5SH_1x40-1MP_P0.50mm_Horizontal_Reversed
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 31.4
+  height: 25.2
+  thickness: 1.6
+  origin:
+  - 147.8
+  - 73.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 31.4
+      - 0.0
+    - - 31.4
+      - 25.2
+    - - 0.0
+      - 25.2
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J3
+    pin: '1'
+    name: /CTP_SDA
+    net: /CTP_SDA
+    description: I2C data (inferred)
+    side: front
+    x: 29.2
+    y: 7.375
+  - reference: J3
+    pin: '2'
+    name: /CTP_SCL
+    net: /CTP_SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 29.2
+    y: 9.915
+  - reference: J3
+    pin: '3'
+    name: /CTP_INT
+    net: /CTP_INT
+    description: Interrupt (inferred)
+    side: front
+    x: 29.2
+    y: 12.455
+  - reference: J3
+    pin: '4'
+    name: /CTP_RST
+    net: /CTP_RST
+    description: Reset (inferred)
+    side: front
+    x: 29.2
+    y: 14.995
+  - reference: J3
+    pin: '5'
+    name: /CTP_VDD
+    net: /CTP_VDD
+    description: PCB net, function unverified
+    side: front
+    x: 29.2
+    y: 17.535
+  - reference: J3
+    pin: '6'
+    name: /CTP_VCCIO
+    net: /CTP_VCCIO
+    description: PCB net, function unverified
+    side: front
+    x: 29.2
+    y: 20.075
+  - reference: J3
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.2
+    y: 22.615
+  - reference: J4
+    pin: '1'
+    name: /LED_A
+    net: /LED_A
+    description: PCB net, function unverified
+    side: front
+    x: 25.2
+    y: 20.0
+  - reference: J4
+    pin: '2'
+    name: /LED_K
+    net: /LED_K
+    description: PCB net, function unverified
+    side: front
+    x: 25.2
+    y: 22.54
+  - reference: J2
+    pin: '1'
+    name: VNEG
+    net: VNEG
+    description: PCB net, function unverified
+    side: front
+    x: 8.4
+    y: 20.85
+  - reference: J2
+    pin: '2'
+    name: VPOS
+    net: VPOS
+    description: PCB net, function unverified
+    side: front
+    x: 8.4
+    y: 18.55
+  - reference: J2
+    pin: '3'
+    name: VNEG
+    net: VNEG
+    description: PCB net, function unverified
+    side: front
+    x: 8.8
+    y: 20.85
+  - reference: J2
+    pin: '4'
+    name: VPOS
+    net: VPOS
+    description: PCB net, function unverified
+    side: front
+    x: 8.8
+    y: 18.55
+  - reference: J2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.2
+    y: 20.85
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.2
+    y: 18.55
+  - reference: J2
+    pin: '7'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 9.6
+    y: 20.85
+  - reference: J2
+    pin: '8'
+    name: Net-(J2-Pin_8)
+    net: Net-(J2-Pin_8)
+    description: PCB net, function unverified
+    side: front
+    x: 9.6
+    y: 18.55
+  - reference: J2
+    pin: '9'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.0
+    y: 20.85
+  - reference: J2
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.0
+    y: 18.55
+  - reference: J2
+    pin: '11'
+    name: unconnected-(J2-Pin_11-Pad11)
+    net: unconnected-(J2-Pin_11-Pad11)
+    description: No named connection in PCB
+    side: front
+    x: 10.4
+    y: 20.85
+  - reference: J2
+    pin: '12'
+    name: /ESDOE
+    net: /ESDOE
+    description: PCB net, function unverified
+    side: front
+    x: 10.4
+    y: 18.55
+  - reference: J2
+    pin: '13'
+    name: /ESDCLK
+    net: /ESDCLK
+    description: PCB net, function unverified
+    side: front
+    x: 10.8
+    y: 20.85
+  - reference: J2
+    pin: '14'
+    name: /SDCE0
+    net: /SDCE0
+    description: PCB net, function unverified
+    side: front
+    x: 10.8
+    y: 18.55
+  - reference: J2
+    pin: '15'
+    name: /ESDLE
+    net: /ESDLE
+    description: PCB net, function unverified
+    side: front
+    x: 11.2
+    y: 20.85
+  - reference: J2
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.2
+    y: 18.55
+  - reference: J2
+    pin: '17'
+    name: /ED0
+    net: /ED0
+    description: PCB net, function unverified
+    side: front
+    x: 11.6
+    y: 20.85
+  - reference: J2
+    pin: '18'
+    name: /ED1
+    net: /ED1
+    description: PCB net, function unverified
+    side: front
+    x: 11.6
+    y: 18.55
+  - reference: J2
+    pin: '19'
+    name: /ED2
+    net: /ED2
+    description: PCB net, function unverified
+    side: front
+    x: 12.0
+    y: 20.85
+  - reference: J2
+    pin: '20'
+    name: /ED3
+    net: /ED3
+    description: PCB net, function unverified
+    side: front
+    x: 12.0
+    y: 18.55
+  - reference: J2
+    pin: '21'
+    name: /ED4
+    net: /ED4
+    description: PCB net, function unverified
+    side: front
+    x: 12.4
+    y: 20.85
+  - reference: J2
+    pin: '22'
+    name: /ED5
+    net: /ED5
+    description: PCB net, function unverified
+    side: front
+    x: 12.4
+    y: 18.55
+  - reference: J2
+    pin: '23'
+    name: /ED6
+    net: /ED6
+    description: PCB net, function unverified
+    side: front
+    x: 12.8
+    y: 20.85
+  - reference: J2
+    pin: '24'
+    name: /ED7
+    net: /ED7
+    description: PCB net, function unverified
+    side: front
+    x: 12.8
+    y: 18.55
+  - reference: J2
+    pin: '25'
+    name: /GDCLK
+    net: /GDCLK
+    description: PCB net, function unverified
+    side: front
+    x: 13.2
+    y: 20.85
+  - reference: J2
+    pin: '26'
+    name: /GDSP
+    net: /GDSP
+    description: PCB net, function unverified
+    side: front
+    x: 13.2
+    y: 18.55
+  - reference: J2
+    pin: '27'
+    name: /GDOE
+    net: /GDOE
+    description: PCB net, function unverified
+    side: front
+    x: 13.6
+    y: 20.85
+  - reference: J2
+    pin: '28'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.6
+    y: 18.55
+  - reference: J2
+    pin: '29'
+    name: VCOM
+    net: VCOM
+    description: PCB net, function unverified
+    side: front
+    x: 14.0
+    y: 20.85
+  - reference: J2
+    pin: '30'
+    name: /BORDER
+    net: /BORDER
+    description: PCB net, function unverified
+    side: front
+    x: 14.0
+    y: 18.55
+  - reference: J2
+    pin: '31'
+    name: unconnected-(J2-Pin_31-Pad31)
+    net: unconnected-(J2-Pin_31-Pad31)
+    description: No named connection in PCB
+    side: front
+    x: 14.4
+    y: 20.85
+  - reference: J2
+    pin: '32'
+    name: unconnected-(J2-Pin_32-Pad32)
+    net: unconnected-(J2-Pin_32-Pad32)
+    description: No named connection in PCB
+    side: front
+    x: 14.4
+    y: 18.55
+  - reference: J2
+    pin: '33'
+    name: unconnected-(J2-Pin_33-Pad33)
+    net: unconnected-(J2-Pin_33-Pad33)
+    description: No named connection in PCB
+    side: front
+    x: 14.8
+    y: 20.85
+  - reference: J2
+    pin: '34'
+    name: unconnected-(J2-Pin_34-Pad34)
+    net: unconnected-(J2-Pin_34-Pad34)
+    description: No named connection in PCB
+    side: front
+    x: 14.8
+    y: 18.55
+  - reference: J2
+    pin: '35'
+    name: VGH
+    net: VGH
+    description: PCB net, function unverified
+    side: front
+    x: 15.2
+    y: 20.85
+  - reference: J2
+    pin: '36'
+    name: unconnected-(J2-Pin_36-Pad36)
+    net: unconnected-(J2-Pin_36-Pad36)
+    description: No named connection in PCB
+    side: front
+    x: 15.2
+    y: 18.55
+  - reference: J2
+    pin: '37'
+    name: /CTP_VCCIO
+    net: /CTP_VCCIO
+    description: PCB net, function unverified
+    side: front
+    x: 15.6
+    y: 20.85
+  - reference: J2
+    pin: '38'
+    name: VGL
+    net: VGL
+    description: PCB net, function unverified
+    side: front
+    x: 15.6
+    y: 18.55
+  - reference: J2
+    pin: '39'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.0
+    y: 20.85
+  - reference: J2
+    pin: '40'
+    name: /CTP_SDA
+    net: /CTP_SDA
+    description: I2C data (inferred)
+    side: front
+    x: 16.0
+    y: 18.55
+  - reference: J2
+    pin: '41'
+    name: /CTP_SCL
+    net: /CTP_SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 16.4
+    y: 20.85
+  - reference: J2
+    pin: '42'
+    name: /CTP_INT
+    net: /CTP_INT
+    description: Interrupt (inferred)
+    side: front
+    x: 16.4
+    y: 18.55
+  - reference: J2
+    pin: '43'
+    name: /CTP_VDD
+    net: /CTP_VDD
+    description: PCB net, function unverified
+    side: front
+    x: 16.8
+    y: 20.85
+  - reference: J2
+    pin: '44'
+    name: /CTP_RST
+    net: /CTP_RST
+    description: Reset (inferred)
+    side: front
+    x: 16.8
+    y: 18.55
+  - reference: J2
+    pin: '45'
+    name: /LED_K
+    net: /LED_K
+    description: PCB net, function unverified
+    side: front
+    x: 17.2
+    y: 20.85
+  - reference: J2
+    pin: '46'
+    name: /LED_K
+    net: /LED_K
+    description: PCB net, function unverified
+    side: front
+    x: 17.2
+    y: 18.55
+  - reference: J2
+    pin: '47'
+    name: /LED_A
+    net: /LED_A
+    description: PCB net, function unverified
+    side: front
+    x: 17.6
+    y: 20.85
+  - reference: J2
+    pin: '48'
+    name: /LED_K
+    net: /LED_K
+    description: PCB net, function unverified
+    side: front
+    x: 17.6
+    y: 18.55
+  - reference: J2
+    pin: '49'
+    name: /LED_A
+    net: /LED_A
+    description: PCB net, function unverified
+    side: front
+    x: 18.0
+    y: 20.85
+  - reference: J2
+    pin: '50'
+    name: /LED_K
+    net: /LED_K
+    description: PCB net, function unverified
+    side: front
+    x: 18.0
+    y: 18.55
+  - reference: J1
+    pin: '1'
+    name: VGL
+    net: VGL
+    description: PCB net, function unverified
+    side: front
+    x: 4.45
+    y: 7.05
+  - reference: J1
+    pin: '2'
+    name: unconnected-(J1-Pin_2-Pad2)
+    net: unconnected-(J1-Pin_2-Pad2)
+    description: No named connection in PCB
+    side: front
+    x: 4.95
+    y: 7.05
+  - reference: J1
+    pin: '3'
+    name: VGH
+    net: VGH
+    description: PCB net, function unverified
+    side: front
+    x: 5.45
+    y: 7.05
+  - reference: J1
+    pin: '4'
+    name: unconnected-(J1-Pin_4-Pad4)
+    net: unconnected-(J1-Pin_4-Pad4)
+    description: No named connection in PCB
+    side: front
+    x: 5.95
+    y: 7.05
+  - reference: J1
+    pin: '5'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.45
+    y: 7.05
+  - reference: J1
+    pin: '6'
+    name: /GDOE
+    net: /GDOE
+    description: PCB net, function unverified
+    side: front
+    x: 6.95
+    y: 7.05
+  - reference: J1
+    pin: '7'
+    name: /GDCLK
+    net: /GDCLK
+    description: PCB net, function unverified
+    side: front
+    x: 7.45
+    y: 7.05
+  - reference: J1
+    pin: '8'
+    name: /GDSP
+    net: /GDSP
+    description: PCB net, function unverified
+    side: front
+    x: 7.95
+    y: 7.05
+  - reference: J1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.45
+    y: 7.05
+  - reference: J1
+    pin: '10'
+    name: VCOM
+    net: VCOM
+    description: PCB net, function unverified
+    side: front
+    x: 8.95
+    y: 7.05
+  - reference: J1
+    pin: '11'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 9.45
+    y: 7.05
+  - reference: J1
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.95
+    y: 7.05
+  - reference: J1
+    pin: '13'
+    name: /ESDCLK
+    net: /ESDCLK
+    description: PCB net, function unverified
+    side: front
+    x: 10.45
+    y: 7.05
+  - reference: J1
+    pin: '14'
+    name: /ED0
+    net: /ED0
+    description: PCB net, function unverified
+    side: front
+    x: 10.95
+    y: 7.05
+  - reference: J1
+    pin: '15'
+    name: /ED1
+    net: /ED1
+    description: PCB net, function unverified
+    side: front
+    x: 11.45
+    y: 7.05
+  - reference: J1
+    pin: '16'
+    name: /ED2
+    net: /ED2
+    description: PCB net, function unverified
+    side: front
+    x: 11.95
+    y: 7.05
+  - reference: J1
+    pin: '17'
+    name: /ED3
+    net: /ED3
+    description: PCB net, function unverified
+    side: front
+    x: 12.45
+    y: 7.05
+  - reference: J1
+    pin: '18'
+    name: /ED4
+    net: /ED4
+    description: PCB net, function unverified
+    side: front
+    x: 12.95
+    y: 7.05
+  - reference: J1
+    pin: '19'
+    name: /ED5
+    net: /ED5
+    description: PCB net, function unverified
+    side: front
+    x: 13.45
+    y: 7.05
+  - reference: J1
+    pin: '20'
+    name: /ED6
+    net: /ED6
+    description: PCB net, function unverified
+    side: front
+    x: 13.95
+    y: 7.05
+  - reference: J1
+    pin: '21'
+    name: /ED7
+    net: /ED7
+    description: PCB net, function unverified
+    side: front
+    x: 14.45
+    y: 7.05
+  - reference: J1
+    pin: '22'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.95
+    y: 7.05
+  - reference: J1
+    pin: '23'
+    name: /ED8
+    net: /ED8
+    description: PCB net, function unverified
+    side: front
+    x: 15.45
+    y: 7.05
+  - reference: J1
+    pin: '24'
+    name: /ED9
+    net: /ED9
+    description: PCB net, function unverified
+    side: front
+    x: 15.95
+    y: 7.05
+  - reference: J1
+    pin: '25'
+    name: /ED10
+    net: /ED10
+    description: PCB net, function unverified
+    side: front
+    x: 16.45
+    y: 7.05
+  - reference: J1
+    pin: '26'
+    name: /ED11
+    net: /ED11
+    description: PCB net, function unverified
+    side: front
+    x: 16.95
+    y: 7.05
+  - reference: J1
+    pin: '27'
+    name: /ED12
+    net: /ED12
+    description: PCB net, function unverified
+    side: front
+    x: 17.45
+    y: 7.05
+  - reference: J1
+    pin: '28'
+    name: /ED13
+    net: /ED13
+    description: PCB net, function unverified
+    side: front
+    x: 17.95
+    y: 7.05
+  - reference: J1
+    pin: '29'
+    name: /ED14
+    net: /ED14
+    description: PCB net, function unverified
+    side: front
+    x: 18.45
+    y: 7.05
+  - reference: J1
+    pin: '30'
+    name: /ED15
+    net: /ED15
+    description: PCB net, function unverified
+    side: front
+    x: 18.95
+    y: 7.05
+  - reference: J1
+    pin: '31'
+    name: /SDCE0
+    net: /SDCE0
+    description: PCB net, function unverified
+    side: front
+    x: 19.45
+    y: 7.05
+  - reference: J1
+    pin: '32'
+    name: /ESDLE
+    net: /ESDLE
+    description: PCB net, function unverified
+    side: front
+    x: 19.95
+    y: 7.05
+  - reference: J1
+    pin: '33'
+    name: /ESDOE
+    net: /ESDOE
+    description: PCB net, function unverified
+    side: front
+    x: 20.45
+    y: 7.05
+  - reference: J1
+    pin: '34'
+    name: unconnected-(J1-Pin_34-Pad34)
+    net: unconnected-(J1-Pin_34-Pad34)
+    description: No named connection in PCB
+    side: front
+    x: 20.95
+    y: 7.05
+  - reference: J1
+    pin: '35'
+    name: unconnected-(J1-Pin_35-Pad35)
+    net: unconnected-(J1-Pin_35-Pad35)
+    description: No named connection in PCB
+    side: front
+    x: 21.45
+    y: 7.05
+  - reference: J1
+    pin: '36'
+    name: VPOS
+    net: VPOS
+    description: PCB net, function unverified
+    side: front
+    x: 21.95
+    y: 7.05
+  - reference: J1
+    pin: '37'
+    name: unconnected-(J1-Pin_37-Pad37)
+    net: unconnected-(J1-Pin_37-Pad37)
+    description: No named connection in PCB
+    side: front
+    x: 22.45
+    y: 7.05
+  - reference: J1
+    pin: '38'
+    name: VNEG
+    net: VNEG
+    description: PCB net, function unverified
+    side: front
+    x: 22.95
+    y: 7.05
+  - reference: J1
+    pin: '39'
+    name: unconnected-(J1-Pin_39-Pad39)
+    net: unconnected-(J1-Pin_39-Pad39)
+    description: No named connection in PCB
+    side: front
+    x: 23.45
+    y: 7.05
+  - reference: J1
+    pin: '40'
+    name: /BORDER
+    net: /BORDER
+    description: PCB net, function unverified
+    side: front
+    x: 23.95
+    y: 7.05
+  - reference: J1
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.85
+    y: 3.75
+  - reference: J1
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.55
+    y: 3.75
+# END generated CAD

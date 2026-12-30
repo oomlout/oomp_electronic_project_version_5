@@ -61,3 +61,770 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 93b43732ab3cc70c7975d67f7601694687fa8ce45c986cd71ee5da8e941bf560
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 16fda14a5c2342e5985f5f2c45210910dc683faca01b57cc505cdc1846c5e70a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: cpu1
+    value: ATMEGA328P-A
+    footprint: Housings_QFP:TQFP-32_7x7mm_Pitch0.8mm
+    side: front
+    status: matched
+    oomp_id: electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au
+    candidate: null
+  - reference: ctemp1
+    value: CP10uF
+    footprint: Capacitors_SMD:c_elec_3x5.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: IRLR2905PBF
+    footprint: TO_SOT_Packages_SMD:TO-252-2Lead
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q2
+    value: IRLR2905PBF
+    footprint: TO_SOT_Packages_SMD:TO-252-2Lead
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q3
+    value: IRLR2905PBF
+    footprint: TO_SOT_Packages_SMD:TO-252-2Lead
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: rtemp1
+    value: R4.7k
+    footprint: Resistors_SMD:R_1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y1
+    value: Crystal
+    footprint: Crystals:Crystal_HC49-SD_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: C22pF
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: C22pF
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: R100k
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: R100k
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: R100k
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: D
+    footprint: Diodes_SMD:DO-214AC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: D
+    footprint: Diodes_SMD:DO-214AC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: D
+    footprint: Diodes_SMD:DO-214AC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P3
+    value: CONN_01X01
+    footprint: Connect:1pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P16
+    value: CONN_01X01
+    footprint: Connect:1pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P17
+    value: CONN_01X01
+    footprint: Connect:1pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P18
+    value: CONN_01X01
+    footprint: Connect:1pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: therm
+    footprint: Pin_Headers:Pin_Header_Straight_1x02
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: lcd
+    footprint: Pin_Headers:Pin_Header_Straight_1x04
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P4
+    value: qc
+    footprint: Pin_Headers:Pin_Header_Straight_1x04
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P5
+    value: ftdi
+    footprint: Pin_Headers:Pin_Header_Straight_1x06
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P6
+    value: servo
+    footprint: Pin_Headers:Pin_Header_Straight_1x03
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P7
+    value: hall
+    footprint: Pin_Headers:Pin_Header_Straight_1x03
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P11
+    value: enc
+    footprint: Pin_Headers:Pin_Header_Straight_1x04
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P12
+    value: icsp
+    footprint: Pin_Headers:Pin_Header_Straight_2x03
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P8
+    value: htr
+    footprint: screw_terminals:2Screw
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P13
+    value: pwr
+    footprint: screw_terminals:2Screw
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P14
+    value: 24V
+    footprint: Pin_Headers:Pin_Header_Straight_2x03
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P15
+    value: 5V
+    footprint: Pin_Headers:Pin_Header_Straight_2x03
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: PSU1
+    value: DC-DC_Buck
+    footprint: DC-DC_Buck:7-28V
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P9
+    value: winder
+    footprint: Pin_Headers:Pin_Header_Straight_1x02
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P10
+    value: auger
+    footprint: screw_terminals:2Screw
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: W1
+    value: TEST_1P
+    footprint: Pin_Headers:Pin_Header_Straight_1x01
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: W3
+    value: TEST_1P
+    footprint: Pin_Headers:Pin_Header_Straight_1x01
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: W4
+    value: TEST_1P
+    footprint: Pin_Headers:Pin_Header_Straight_1x01
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 56.767
+  height: 59.436
+  thickness: 1.6
+  origin:
+  - 111.0
+  - 40.894
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 56.767
+      - 0.0
+  - - - 0.0
+      - 59.436
+    - - 0.0
+      - 0.0
+  - - - 56.767
+      - 0.0
+    - - 56.767
+      - 59.436
+  - - - 56.767
+      - 59.436
+    - - 0.0
+      - 59.436
+  holes: []
+  pins:
+  - reference: P3
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.0
+    y: 55.2196
+  - reference: P16
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 52.8808
+    y: 55.2196
+  - reference: P17
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.0
+    y: 5.106
+  - reference: P18
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 53.0
+    y: 5.106
+  - reference: P1
+    pin: '1'
+    name: therm
+    net: therm
+    description: PCB net, function unverified
+    side: back
+    x: 13.714
+    y: 48.895
+  - reference: P1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 13.714
+    y: 51.435
+  - reference: P2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 48.639
+    y: 51.562
+  - reference: P2
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 46.099
+    y: 51.562
+  - reference: P2
+    pin: '3'
+    name: sda
+    net: sda
+    description: I2C data (inferred)
+    side: back
+    x: 43.559
+    y: 51.562
+  - reference: P2
+    pin: '4'
+    name: scl
+    net: scl
+    description: I2C clock (inferred)
+    side: back
+    x: 41.019
+    y: 51.562
+  - reference: P4
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 13.711
+    y: 36.3887
+  - reference: P4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 13.711
+    y: 38.9287
+  - reference: P4
+    pin: '3'
+    name: diam
+    net: diam
+    description: PCB net, function unverified
+    side: back
+    x: 13.711
+    y: 41.4687
+  - reference: P4
+    pin: '4'
+    name: length
+    net: length
+    description: PCB net, function unverified
+    side: back
+    x: 13.711
+    y: 44.0087
+  - reference: P5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 48.639
+    y: 30.48
+  - reference: P5
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 48.639
+    y: 33.02
+  - reference: P5
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 48.639
+    y: 35.56
+  - reference: P5
+    pin: '4'
+    name: rxd
+    net: rxd
+    description: PCB net, function unverified
+    side: back
+    x: 48.639
+    y: 38.1
+  - reference: P5
+    pin: '5'
+    name: txd
+    net: txd
+    description: PCB net, function unverified
+    side: back
+    x: 48.639
+    y: 40.64
+  - reference: P5
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 48.639
+    y: 43.18
+  - reference: P6
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.618
+    y: 19.558
+  - reference: P6
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 10.158
+    y: 19.558
+  - reference: P6
+    pin: '3'
+    name: servo
+    net: servo
+    description: PCB net, function unverified
+    side: back
+    x: 12.698
+    y: 19.558
+  - reference: P7
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 9.904
+    y: 36.3887
+  - reference: P7
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 9.904
+    y: 38.9287
+  - reference: P7
+    pin: '3'
+    name: spool
+    net: spool
+    description: PCB net, function unverified
+    side: back
+    x: 9.904
+    y: 41.4687
+  - reference: P11
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 40.892
+    y: 43.053
+  - reference: P11
+    pin: '2'
+    name: a
+    net: a
+    description: PCB net, function unverified
+    side: back
+    x: 38.352
+    y: 43.053
+  - reference: P11
+    pin: '3'
+    name: b
+    net: b
+    description: PCB net, function unverified
+    side: back
+    x: 35.812
+    y: 43.053
+  - reference: P11
+    pin: '4'
+    name: act
+    net: act
+    description: PCB net, function unverified
+    side: back
+    x: 33.272
+    y: 43.053
+  - reference: P12
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.618
+    y: 25.654
+  - reference: P12
+    pin: '2'
+    name: reset
+    net: reset
+    description: Reset (inferred)
+    side: back
+    x: 7.618
+    y: 28.194
+  - reference: P12
+    pin: '3'
+    name: mosi
+    net: mosi
+    description: SPI controller data out (inferred)
+    side: back
+    x: 10.158
+    y: 25.654
+  - reference: P12
+    pin: '4'
+    name: sck
+    net: sck
+    description: Serial clock (inferred)
+    side: back
+    x: 10.158
+    y: 28.194
+  - reference: P12
+    pin: '5'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 12.698
+    y: 25.654
+  - reference: P12
+    pin: '6'
+    name: miso
+    net: miso
+    description: SPI controller data in (inferred)
+    side: back
+    x: 12.698
+    y: 28.194
+  - reference: P8
+    pin: '1'
+    name: Net-(D1-Pad2)
+    net: Net-(D1-Pad2)
+    description: PCB net, function unverified
+    side: back
+    x: 23.747
+    y: 13.716
+  - reference: P8
+    pin: '2'
+    name: +24V
+    net: +24V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 28.827
+    y: 13.716
+  - reference: P13
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 13.587
+    y: 13.716
+  - reference: P13
+    pin: '2'
+    name: +24V
+    net: +24V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 18.667
+    y: 13.716
+  - reference: P14
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 50.544
+    y: 16.891
+  - reference: P14
+    pin: '2'
+    name: +24V
+    net: +24V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 48.004
+    y: 16.891
+  - reference: P14
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 50.544
+    y: 19.431
+  - reference: P14
+    pin: '4'
+    name: +24V
+    net: +24V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 48.004
+    y: 19.431
+  - reference: P14
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 50.544
+    y: 21.971
+  - reference: P14
+    pin: '6'
+    name: +24V
+    net: +24V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 48.004
+    y: 21.971
+  - reference: P15
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 22.477
+    y: 57.15
+  - reference: P15
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 22.477
+    y: 54.61
+  - reference: P15
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 19.937
+    y: 57.15
+  - reference: P15
+    pin: '4'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 19.937
+    y: 54.61
+  - reference: P15
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.397
+    y: 57.15
+  - reference: P15
+    pin: '6'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 17.397
+    y: 54.61
+  - reference: P9
+    pin: '1'
+    name: Net-(D2-Pad2)
+    net: Net-(D2-Pad2)
+    description: PCB net, function unverified
+    side: back
+    x: 36.447
+    y: 13.716
+  - reference: P9
+    pin: '2'
+    name: +24V
+    net: +24V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 36.447
+    y: 11.176
+  - reference: P10
+    pin: '1'
+    name: Net-(D3-Pad2)
+    net: Net-(D3-Pad2)
+    description: PCB net, function unverified
+    side: back
+    x: 41.527
+    y: 13.843
+  - reference: P10
+    pin: '2'
+    name: +24V
+    net: +24V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 46.607
+    y: 13.843
+  - reference: W1
+    pin: '1'
+    name: Net-(W1-Pad1)
+    net: Net-(W1-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 6.3
+    y: 40.206
+  - reference: W3
+    pin: '1'
+    name: Net-(W3-Pad1)
+    net: Net-(W3-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 23.2
+    y: 50.806
+  - reference: W4
+    pin: '1'
+    name: Net-(W4-Pad1)
+    net: Net-(W4-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 24.0
+    y: 32.406
+# END generated CAD

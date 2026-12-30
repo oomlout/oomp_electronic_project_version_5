@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/sk545-trigreg/sk545-trigreg
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk545-trigreg/sk545-trigreg.kicad_pcb
+  sha256: 5f25cf0ff3b726c79532022c242886aba52f66c8909e82775ca57009cf3c59e3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk545-trigreg/sk545-trigreg.sch
+  sha256: 1078ffc600c311cf250717de1551b44d4412c27074a785f17c1c56385f7396fd
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk545-trigreg/sk545-trigreg.pro
+  sha256: 1508f5b1c253377a86f4c695343dd08eff79c60b299d205a31268f61e36ecb6b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk545-trigreg/sk545-trigreg-cache.lib
+  sha256: 03d4c3367602ab5be9f92f117493627b79990d2bd74fbdd59407bd027a54f7d4
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

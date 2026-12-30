@@ -1,0 +1,188 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "ASF"
+		(layer "F.Cu")
+		(descr "CRYSTAL CLOCK OSCILLATORS\n\n5.0 Vdc or 3.3 Vdc - LOW PROFILE ULTRA MINIATURE CERAMIC SURFACE MOUNT\nSource: http://www.abracon.com/Oscillators/asf1-L-L1.pdf")
+		(property "Reference" "REF**"
+			(at -2.54 -2.54 0)
+			(layer "F.SilkS")
+			(uuid "d21be38a-9549-4b7e-8128-43b7b4f18138")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "ASF"
+			(at -2.54 3.81 0)
+			(layer "F.Fab")
+			(uuid "042fb6bd-2683-485f-be74-8509f0590f6c")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2cfe2960-25cf-4ff4-8b84-fc5e1e93d5e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8cce2ed-7450-4768-a692-93acd09261e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2.4 1.3)
+			(end -2.4 -1.3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "15a96b9c-58e1-4b04-9f64-152707fdeabc")
+		)
+		(fp_line
+			(start 2.4 -1.3)
+			(end 2.4 1.3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "80021ac1-67a3-41bf-8354-5fd72300434a")
+		)
+		(fp_arc
+			(start -2.4 1.3)
+			(mid -2.258579 1.358579)
+			(end -2.2 1.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8b10211b-2092-4eed-9fc1-03d5070f744c")
+		)
+		(fp_arc
+			(start -2.2 -1.5)
+			(mid -2.258579 -1.358579)
+			(end -2.4 -1.3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e29e1d16-38d5-4ff3-8712-ba6639339ea1")
+		)
+		(fp_arc
+			(start 2.2 1.5)
+			(mid 2.258579 1.358579)
+			(end 2.4 1.3)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "56af44ed-5fd1-45ee-bb4c-a0da7c5fee65")
+		)
+		(fp_arc
+			(start 2.4 -1.3)
+			(mid 2.258579 -1.358579)
+			(end 2.2 -1.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9cca5e4e-5a46-4f10-bf8a-a84bec6fa61e")
+		)
+		(fp_line
+			(start -2.2 -1.5)
+			(end 2.2 -1.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cdde905d-2e44-44a2-ad3a-033af9d99b12")
+		)
+		(fp_line
+			(start 2.2 1.5)
+			(end -2.2 1.5)
+			(stroke
+				(width 0.2032)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "65887604-d120-4e55-92c4-2bd46fc368fe")
+		)
+		(fp_circle
+			(center -1.9 0.95)
+			(end -1.8099 0.95)
+			(stroke
+				(width 0.1802)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "4d524a81-f2fd-4ce2-a47c-dcfeec37a22c")
+		)
+		(pad "1" smd rect
+			(at -1.25 1.15)
+			(size 1.6 1.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "ee1c425f-74dc-4da8-83db-edb7373c8637")
+		)
+		(pad "2" smd rect
+			(at 1.25 1.15)
+			(size 1.6 1.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "a6958378-74a6-4439-a61c-ef9ba983a1ab")
+		)
+		(pad "3" smd rect
+			(at 1.25 -1.15 180)
+			(size 1.6 1.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "92f2e29c-83d6-4591-af91-a09c425ec8df")
+		)
+		(pad "4" smd rect
+			(at -1.25 -1.15 180)
+			(size 1.6 1.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "4d99c801-73ca-4418-9542-ee9c76d9045f")
+		)
+		(embedded_fonts no)
+	)
+)

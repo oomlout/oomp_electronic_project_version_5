@@ -56,3 +56,212 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c82e1f9af3057625f896cd04c620098e338e520e2552e1d213450753baf0a9a3
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f0ff3c2e50a6ea988862f47c6bf39f8a03bd2434990844098006f753a3df4edf
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J6
+    value: PA1
+    footprint: synkie_frontplate_footprints:Banana2mm-Löthülse
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: PA7
+    footprint: synkie_frontplate_footprints:Banana2mm-Löthülse
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: PA3
+    footprint: synkie_frontplate_footprints:Banana2mm-Löthülse
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: PA2
+    footprint: synkie_frontplate_footprints:Banana2mm-Löthülse
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: PA6
+    footprint: synkie_frontplate_footprints:Banana2mm-Löthülse
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J7
+    value: Conn_01x03
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: FB1
+    value: 330u
+    footprint: synkie_footprints:L_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ATtiny412-SS
+    footprint: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: synkie_footprints:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J2
+    value: Power
+    footprint: synkie_footprints:Molex_KK-254_AE-6410-03A_1x03_P2.54mm_Vertical_SMD
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 10u
+    footprint: synkie_footprints:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  status: ready
+  width: 10.0254
+  height: 128.5
+  thickness: 1.6
+  origin:
+  - 92.028
+  - 34.012
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 10.0254
+      - 0.0
+    - - 10.0254
+      - 128.5
+    - - 0.0
+      - 128.5
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: N1
+    role: locating
+    x: 5.0
+    y: 3.0
+    drill_x: 5.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: N1
+    role: locating
+    x: 5.0
+    y: 125.5
+    drill_x: 5.0
+    drill_y: 3.0
+    plating: unplated
+  pins:
+  - reference: J6
+    pin: '1'
+    name: Net-(J6-Pin_1)
+    net: Net-(J6-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 4.972
+    y: 73.988
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pin_1)
+    net: Net-(J1-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 4.972
+    y: 97.988
+  - reference: J4
+    pin: '1'
+    name: Net-(J4-Pin_1)
+    net: Net-(J4-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 4.972
+    y: 21.488
+  - reference: J5
+    pin: '1'
+    name: Net-(J5-Pin_1)
+    net: Net-(J5-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 4.972
+    y: 32.488
+  - reference: J3
+    pin: '1'
+    name: Net-(J3-Pin_1)
+    net: Net-(J3-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 4.972
+    y: 85.988
+  - reference: J7
+    pin: '1'
+    name: /udpi
+    net: /udpi
+    description: PCB net, function unverified
+    side: front
+    x: 4.972
+    y: 49.948
+  - reference: J7
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.972
+    y: 52.488
+  - reference: J7
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.972
+    y: 55.028
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pin_1)
+    net: Net-(J2-Pin_1)
+    description: PCB net, function unverified
+    side: back
+    x: 7.54
+    y: 114.332
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 5.0
+    y: 114.332
+  - reference: J2
+    pin: '3'
+    name: unconnected-(J2-Pin_3-Pad3)
+    net: unconnected-(J2-Pin_3-Pad3)
+    description: No named connection in PCB
+    side: back
+    x: 2.46
+    y: 114.332
+# END generated CAD

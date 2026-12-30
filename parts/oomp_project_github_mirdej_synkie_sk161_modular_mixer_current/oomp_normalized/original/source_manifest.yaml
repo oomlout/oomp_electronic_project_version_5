@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/sk161-modular-mixer/sk161-modular-mixer
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk161-modular-mixer/sk161-modular-mixer.kicad_pcb
+  sha256: 621f0da01e8c36d0893d5e95baed486c3c96aef7a5e4bd14161a11fe700e9060
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk161-modular-mixer/sk161-modular-mixer.sch
+  sha256: 8dbb0d9f409d4618b3d62f82da92193548dc777133c800605f74994b94366ca5
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk161-modular-mixer/sk161-modular-mixer.pro
+  sha256: fbc62c52f25368b17f31005f141cc73ed322290119481610f79e3cc13ceed4cc
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk161-modular-mixer/sk161-modular-mixer-cache.lib
+  sha256: ad255a6df56167f355ccea6bfc8c42e9d41c15b1dddb74ed18298ef87b5daa9a
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

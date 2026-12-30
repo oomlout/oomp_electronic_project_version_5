@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/Modos-Labs/Glider.git
+upstream_commit: ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763
+upstream_ref: ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763
+upstream_design: pcb/u133_adapter/adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Modos-Labs/Glider/ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763/pcb/u133_adapter/adapter.kicad_pcb
+  sha256: df53a63de88536b39427fa71082b7048dd9a0ff1e041dbdd9494c33f894547e8
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/Modos-Labs/Glider/ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763/pcb/u133_adapter/adapter.kicad_sch
+  sha256: b4000a1176f3cd9affa004547c6afba352f3677636400f13b7d058d030cb3550
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/Modos-Labs/Glider/ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763/pcb/u133_adapter/adapter.kicad_pro
+  sha256: 9603e3680d4045dc7d282327db9114a51f68e2e2badd5402d5dae0946462da85
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/Modos-Labs/Glider/ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763/pcb/u133_adapter/fp-lib-table
+  sha256: ad876891aae3e26ede887d1054355fba84fe3a5f08ce615162dd3d0caf30ad52
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/Modos-Labs/Glider/ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Modos-Labs/Glider/ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763/README.md
+  sha256: b30060802903d41948e452f3315700fa4f15fa25bdb59713a3754a9f6e9ad956
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - pcb/u133_adapter/fp-lib-table
+  footprints: 7
+  symbols: 23
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -1,0 +1,1617 @@
+EESchema Schematic File Version 4
+LIBS:sk161-modular-mixer-cache
+EELAYER 30 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L synkie_symbols:CP_Small C1
+U 1 1 5DCABC45
+P 10350 1150
+F 0 "C1" V 10125 1150 50  0000 C CNN
+F 1 "10u" V 10216 1150 50  0000 C CNN
+F 2 "synkie_footprints:CP_EIA-3528-21_Kemet-B_Pad1.50x2.35mm_HandSolder" H 10350 1150 50  0001 C CNN
+F 3 "~" H 10350 1150 50  0001 C CNN
+	1    10350 1150
+	0    1    1    0   
+$EndComp
+$Comp
+L synkie_symbols:Ferrite_Bead FB2
+U 1 1 5DCAD10D
+P 10600 1350
+F 0 "FB2" V 10750 1350 50  0000 C CNN
+F 1 "330u" V 10850 1350 50  0000 C CNN
+F 2 "synkie_footprints:L_1206_3216Metric_Pad1.42x1.75mm_HandSolder" V 10530 1350 50  0001 C CNN
+F 3 "~" H 10600 1350 50  0001 C CNN
+	1    10600 1350
+	0    1    1    0   
+$EndComp
+$Comp
+L synkie_symbols:Ferrite_Bead FB1
+U 1 1 5DCAC6DA
+P 10600 1150
+F 0 "FB1" V 10326 1150 50  0000 C CNN
+F 1 "330u" V 10417 1150 50  0000 C CNN
+F 2 "synkie_footprints:L_1206_3216Metric_Pad1.42x1.75mm_HandSolder" V 10530 1150 50  0001 C CNN
+F 3 "~" H 10600 1150 50  0001 C CNN
+	1    10600 1150
+	0    1    1    0   
+$EndComp
+$Comp
+L synkie_symbols:CP_Small C2
+U 1 1 5DCB0A0D
+P 10350 1350
+F 0 "C2" V 10200 1350 50  0000 C CNN
+F 1 "10u" V 10100 1350 50  0000 C CNN
+F 2 "synkie_footprints:CP_EIA-3528-21_Kemet-B_Pad1.50x2.35mm_HandSolder" H 10350 1350 50  0001 C CNN
+F 3 "~" H 10350 1350 50  0001 C CNN
+	1    10350 1350
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	10250 1150 10250 1250
+Wire Wire Line
+	10750 1250 10250 1250
+Connection ~ 10250 1250
+Wire Wire Line
+	10250 1250 10250 1350
+$Comp
+L synkie_symbols:GND #PWR0101
+U 1 1 5DCB53A6
+P 10150 1250
+F 0 "#PWR0101" H 10150 1000 50  0001 C CNN
+F 1 "GND" H 10155 1077 50  0000 C CNN
+F 2 "" H 10150 1250 50  0001 C CNN
+F 3 "" H 10150 1250 50  0001 C CNN
+	1    10150 1250
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:-5V #PWR0102
+U 1 1 5DCB6075
+P 10450 1650
+F 0 "#PWR0102" H 10450 1750 50  0001 C CNN
+F 1 "-5V" H 10450 1800 50  0000 C CNN
+F 2 "" H 10450 1650 50  0001 C CNN
+F 3 "" H 10450 1650 50  0001 C CNN
+	1    10450 1650
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:PWR_FLAG #FLG0101
+U 1 1 5DCB6C6B
+P 10550 1650
+F 0 "#FLG0101" H 10550 1725 50  0001 C CNN
+F 1 "PWR_FLAG" H 10350 1800 50  0000 C CNN
+F 2 "" H 10550 1650 50  0001 C CNN
+F 3 "~" H 10550 1650 50  0001 C CNN
+	1    10550 1650
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	10250 1250 10150 1250
+Connection ~ 10150 1250
+Wire Wire Line
+	10450 1650 10550 1650
+Wire Wire Line
+	10450 1650 10450 1350
+Connection ~ 10450 1650
+Connection ~ 10450 1350
+Connection ~ 10450 1150
+Connection ~ 10450 800 
+Wire Wire Line
+	10450 800  10450 1150
+Wire Wire Line
+	10450 800  10550 800 
+$Comp
+L synkie_symbols:PWR_FLAG #FLG0102
+U 1 1 5DCB6B02
+P 10550 800
+F 0 "#FLG0102" H 10550 875 50  0001 C CNN
+F 1 "PWR_FLAG" H 10750 950 50  0000 C CNN
+F 2 "" H 10550 800 50  0001 C CNN
+F 3 "~" H 10550 800 50  0001 C CNN
+	1    10550 800 
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:+5V #PWR0103
+U 1 1 5DCB58DB
+P 10450 800
+F 0 "#PWR0103" H 10450 650 50  0001 C CNN
+F 1 "+5V" H 10450 950 50  0000 C CNN
+F 2 "" H 10450 800 50  0001 C CNN
+F 3 "" H 10450 800 50  0001 C CNN
+	1    10450 800 
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:PWR_FLAG #FLG0103
+U 1 1 5DCB666B
+P 10150 1250
+F 0 "#FLG0103" H 10150 1325 50  0001 C CNN
+F 1 "PWR_FLAG" H 10050 1450 50  0000 C CNN
+F 2 "" H 10150 1250 50  0001 C CNN
+F 3 "~" H 10150 1250 50  0001 C CNN
+	1    10150 1250
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:Conn_01x03 J1
+U 1 1 5DCAB59D
+P 10950 1250
+F 0 "J1" H 10868 925 50  0000 C CNN
+F 1 "Power" H 10868 1016 50  0000 C CNN
+F 2 "synkie_footprints:PinHeader_1x03_P2.54mm_Vertical" H 10950 1250 50  0001 C CNN
+F 3 "~" H 10950 1250 50  0001 C CNN
+	1    10950 1250
+	1    0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:Conn_01x01 J5
+U 1 1 5DCC5C28
+P 1250 2800
+F 0 "J5" H 1250 2900 50  0000 C CNN
+F 1 "CV_1" H 1400 2800 50  0000 C CNN
+F 2 "synkie_footprints:Solderpad_1mm" H 1250 2800 50  0001 C CNN
+F 3 "~" H 1250 2800 50  0001 C CNN
+	1    1250 2800
+	-1   0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:R R14
+U 1 1 5DCC6769
+P 1700 2800
+F 0 "R14" V 1493 2800 50  0000 C CNN
+F 1 "100" V 1584 2800 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 1630 2800 50  0001 C CNN
+F 3 "~" H 1700 2800 50  0001 C CNN
+	1    1700 2800
+	0    1    1    0   
+$EndComp
+$Comp
+L synkie_symbols:R R16
+U 1 1 5DCC7045
+P 1500 3000
+F 0 "R16" H 1430 2954 50  0000 R CNN
+F 1 "4k7" H 1430 3045 50  0000 R CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 1430 3000 50  0001 C CNN
+F 3 "~" H 1500 3000 50  0001 C CNN
+	1    1500 3000
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:GND #PWR0104
+U 1 1 5DCC82F8
+P 1500 3150
+F 0 "#PWR0104" H 1500 2900 50  0001 C CNN
+F 1 "GND" H 1505 2977 50  0000 C CNN
+F 2 "" H 1500 3150 50  0001 C CNN
+F 3 "" H 1500 3150 50  0001 C CNN
+	1    1500 3150
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:BAT54S D2
+U 1 1 5DCC8AC0
+P 1950 2800
+F 0 "D2" V 1800 2650 50  0000 L CNN
+F 1 "BAT54S" V 1700 2500 50  0000 L CNN
+F 2 "synkie_footprints:SOT-23" H 2025 2925 50  0001 L CNN
+F 3 "https://www.diodes.com/assets/Datasheets/ds11005.pdf" H 1830 2800 50  0001 C CNN
+	1    1950 2800
+	0    -1   -1   0   
+$EndComp
+$Comp
+L synkie_symbols:+5V #PWR0105
+U 1 1 5DCC9B0B
+P 1950 2500
+F 0 "#PWR0105" H 1950 2350 50  0001 C CNN
+F 1 "+5V" H 1950 2650 50  0000 C CNN
+F 2 "" H 1950 2500 50  0001 C CNN
+F 3 "" H 1950 2500 50  0001 C CNN
+	1    1950 2500
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:-5V #PWR0106
+U 1 1 5DCCA031
+P 1950 3100
+F 0 "#PWR0106" H 1950 3200 50  0001 C CNN
+F 1 "-5V" H 1950 3250 50  0000 C CNN
+F 2 "" H 1950 3100 50  0001 C CNN
+F 3 "" H 1950 3100 50  0001 C CNN
+	1    1950 3100
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	1450 2800 1500 2800
+Wire Wire Line
+	1500 2850 1500 2800
+Connection ~ 1500 2800
+Wire Wire Line
+	1500 2800 1550 2800
+Wire Wire Line
+	1850 2800 1950 2800
+$Comp
+L synkie_symbols:R R15
+U 1 1 5DCB0590
+P 2300 2800
+F 0 "R15" V 2093 2800 50  0000 C CNN
+F 1 "22k" V 2184 2800 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 2230 2800 50  0001 C CNN
+F 3 "~" H 2300 2800 50  0001 C CNN
+	1    2300 2800
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	2150 2800 1950 2800
+Connection ~ 1950 2800
+$Comp
+L synkie_symbols:Opamp_Dual_Generic U2
+U 3 1 5DCB71E3
+P 2100 4200
+F 0 "U2" H 2058 4246 50  0000 L CNN
+F 1 "LMH6643" H 2058 4155 50  0000 L CNN
+F 2 "synkie_footprints:SOIC-8_3.9x4.9mm_P1.27mm" H 2100 4200 50  0001 C CNN
+F 3 "~" H 2100 4200 50  0001 C CNN
+	3    2100 4200
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:R_POT RV1
+U 1 1 5DCFA951
+P 1500 2200
+F 0 "RV1" H 1431 2246 50  0000 R CNN
+F 1 "10k" H 1431 2155 50  0000 R CNN
+F 2 "synkie_footprints:Potentiometer_Alps_RS6011xP_Slide" H 1500 2200 50  0001 C CNN
+F 3 "~" H 1500 2200 50  0001 C CNN
+	1    1500 2200
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:R R13
+U 1 1 5DCFB76E
+P 3100 2650
+F 0 "R13" V 2893 2650 50  0000 C CNN
+F 1 "20k" V 2984 2650 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 3030 2650 50  0001 C CNN
+F 3 "~" H 3100 2650 50  0001 C CNN
+	1    3100 2650
+	0    1    1    0   
+$EndComp
+$Comp
+L synkie_symbols:R R12
+U 1 1 5DCFBE0A
+P 2550 2450
+F 0 "R12" V 2343 2450 50  0000 C CNN
+F 1 "100k" V 2434 2450 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 2480 2450 50  0001 C CNN
+F 3 "~" H 2550 2450 50  0001 C CNN
+	1    2550 2450
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:R R7
+U 1 1 5DD01004
+P 4650 2100
+F 0 "R7" H 4850 2050 50  0000 R CNN
+F 1 "100" H 4850 2150 50  0000 R CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 4580 2100 50  0001 C CNN
+F 3 "~" H 4650 2100 50  0001 C CNN
+	1    4650 2100
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:R R8
+U 1 1 5DD016EB
+P 4850 2100
+F 0 "R8" H 4780 2054 50  0000 R CNN
+F 1 "100" H 4780 2145 50  0000 R CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 4780 2100 50  0001 C CNN
+F 3 "~" H 4850 2100 50  0001 C CNN
+	1    4850 2100
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:GND #PWR0110
+U 1 1 5DD0318B
+P 4750 2250
+F 0 "#PWR0110" H 4750 2000 50  0001 C CNN
+F 1 "GND" H 4755 2077 50  0000 C CNN
+F 2 "" H 4750 2250 50  0001 C CNN
+F 3 "" H 4750 2250 50  0001 C CNN
+	1    4750 2250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4650 2250 4750 2250
+Wire Wire Line
+	4850 2250 4750 2250
+Connection ~ 4750 2250
+Wire Wire Line
+	4850 1950 5150 1950
+Wire Wire Line
+	5150 1850 4650 1850
+Wire Wire Line
+	4650 1850 4650 1950
+$Comp
+L synkie_symbols:Conn_01x01 J2
+U 1 1 5DD09DF7
+P 3250 1100
+F 0 "J2" H 3250 1200 50  0000 C CNN
+F 1 "In_1" H 3400 1100 50  0000 C CNN
+F 2 "synkie_footprints:Solderpad_1mm" H 3250 1100 50  0001 C CNN
+F 3 "~" H 3250 1100 50  0001 C CNN
+	1    3250 1100
+	-1   0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:R R1
+U 1 1 5DD09E01
+P 3700 1100
+F 0 "R1" V 3493 1100 50  0000 C CNN
+F 1 "100" V 3584 1100 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 3630 1100 50  0001 C CNN
+F 3 "~" H 3700 1100 50  0001 C CNN
+	1    3700 1100
+	0    1    1    0   
+$EndComp
+$Comp
+L synkie_symbols:R R3
+U 1 1 5DD09E0B
+P 3500 1300
+F 0 "R3" H 3430 1254 50  0000 R CNN
+F 1 "47k" H 3430 1345 50  0000 R CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 3430 1300 50  0001 C CNN
+F 3 "~" H 3500 1300 50  0001 C CNN
+	1    3500 1300
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:GND #PWR0111
+U 1 1 5DD09E15
+P 3500 1450
+F 0 "#PWR0111" H 3500 1200 50  0001 C CNN
+F 1 "GND" H 3400 1350 50  0000 C CNN
+F 2 "" H 3500 1450 50  0001 C CNN
+F 3 "" H 3500 1450 50  0001 C CNN
+	1    3500 1450
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:BAT54S D1
+U 1 1 5DD09E1F
+P 3950 1100
+F 0 "D1" V 3800 950 50  0000 L CNN
+F 1 "BAT54S" V 3700 800 50  0000 L CNN
+F 2 "synkie_footprints:SOT-23" H 4025 1225 50  0001 L CNN
+F 3 "https://www.diodes.com/assets/Datasheets/ds11005.pdf" H 3830 1100 50  0001 C CNN
+	1    3950 1100
+	0    -1   -1   0   
+$EndComp
+$Comp
+L synkie_symbols:+5V #PWR0112
+U 1 1 5DD09E29
+P 3950 800
+F 0 "#PWR0112" H 3950 650 50  0001 C CNN
+F 1 "+5V" H 3950 950 50  0000 C CNN
+F 2 "" H 3950 800 50  0001 C CNN
+F 3 "" H 3950 800 50  0001 C CNN
+	1    3950 800 
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:-5V #PWR0113
+U 1 1 5DD09E33
+P 3950 1400
+F 0 "#PWR0113" H 3950 1500 50  0001 C CNN
+F 1 "-5V" H 3950 1550 50  0000 C CNN
+F 2 "" H 3950 1400 50  0001 C CNN
+F 3 "" H 3950 1400 50  0001 C CNN
+	1    3950 1400
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	3450 1100 3500 1100
+Wire Wire Line
+	3500 1150 3500 1100
+Connection ~ 3500 1100
+Wire Wire Line
+	3500 1100 3550 1100
+Wire Wire Line
+	3850 1100 3950 1100
+$Comp
+L synkie_symbols:R R2
+U 1 1 5DD09E42
+P 4200 1100
+F 0 "R2" V 3993 1100 50  0000 C CNN
+F 1 "1k" V 4084 1100 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 4130 1100 50  0001 C CNN
+F 3 "~" H 4200 1100 50  0001 C CNN
+	1    4200 1100
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	4050 1100 3950 1100
+Connection ~ 3950 1100
+Wire Wire Line
+	4350 1100 4850 1100
+Wire Wire Line
+	4850 1100 4850 1950
+Connection ~ 4850 1950
+$Comp
+L synkie_symbols:Trans_PNP_Generic Q1
+U 1 1 5DCB5482
+P 3600 2900
+F 0 "Q1" H 3738 2946 50  0000 L CNN
+F 1 "PNP" H 3738 2855 50  0000 L CNN
+F 2 "synkie_footprints:SOT-23_BEC" H 3600 2900 50  0001 C CNN
+F 3 "" H 3600 2900 50  0001 C CNN
+	1    3600 2900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2450 2800 2550 2800
+Wire Wire Line
+	2550 2800 2550 2650
+$Comp
+L synkie_symbols:R R11
+U 1 1 5DCE719B
+P 3650 2400
+F 0 "R11" H 3580 2354 50  0000 R CNN
+F 1 "2k2" H 3580 2445 50  0000 R CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 3580 2400 50  0001 C CNN
+F 3 "~" H 3650 2400 50  0001 C CNN
+	1    3650 2400
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:+5V #PWR05
+U 1 1 5DCE76FE
+P 3650 2200
+F 0 "#PWR05" H 3650 2050 50  0001 C CNN
+F 1 "+5V" H 3650 2350 50  0000 C CNN
+F 2 "" H 3650 2200 50  0001 C CNN
+F 3 "" H 3650 2200 50  0001 C CNN
+	1    3650 2200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3650 2200 3650 2250
+$Comp
+L synkie_symbols:R R10
+U 1 1 5DCEACBF
+P 5100 2350
+F 0 "R10" V 4893 2350 50  0000 C CNN
+F 1 "1k" V 4984 2350 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 5030 2350 50  0001 C CNN
+F 3 "~" H 5100 2350 50  0001 C CNN
+	1    5100 2350
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	2750 2800 2550 2800
+Connection ~ 2550 2800
+$Comp
+L synkie_symbols:GND #PWR09
+U 1 1 5DCF050F
+P 2700 3050
+F 0 "#PWR09" H 2700 2800 50  0001 C CNN
+F 1 "GND" H 2705 2877 50  0000 C CNN
+F 2 "" H 2700 3050 50  0001 C CNN
+F 3 "" H 2700 3050 50  0001 C CNN
+	1    2700 3050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2700 3050 2700 3000
+Wire Wire Line
+	2700 3000 2750 3000
+Wire Wire Line
+	2100 2450 2150 2450
+Wire Wire Line
+	5100 2200 5100 2100
+Wire Wire Line
+	5100 2100 5150 2100
+$Comp
+L synkie_symbols:LT1228 U1
+U 1 1 5DCFCF56
+P 5650 1950
+F 0 "U1" H 5350 2400 50  0000 C CNN
+F 1 "LT1228" H 5400 2300 50  0000 C CNN
+F 2 "synkie_footprints:SOIC-8_3.9x4.9mm_P1.27mm" H 6100 2250 50  0001 C CNN
+F 3 "" H 6100 2250 50  0001 C CNN
+	1    5650 1950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3650 3100 3650 3200
+Wire Wire Line
+	3650 3200 5100 3200
+Wire Wire Line
+	5100 3200 5100 2500
+$Comp
+L synkie_symbols:CP_Small C5
+U 1 1 5DD2079F
+P 5800 2450
+F 0 "C5" V 5575 2450 50  0000 C CNN
+F 1 "4u7" V 5666 2450 50  0000 C CNN
+F 2 "synkie_footprints:CP_EIA-3528-21_Kemet-B_Pad1.50x2.35mm_HandSolder" H 5800 2450 50  0001 C CNN
+F 3 "~" H 5800 2450 50  0001 C CNN
+	1    5800 2450
+	0    1    1    0   
+$EndComp
+$Comp
+L synkie_symbols:CP_Small C4
+U 1 1 5DD211D3
+P 5800 1350
+F 0 "C4" V 5575 1350 50  0000 C CNN
+F 1 "4u7" V 5666 1350 50  0000 C CNN
+F 2 "synkie_footprints:CP_EIA-3528-21_Kemet-B_Pad1.50x2.35mm_HandSolder" H 5800 1350 50  0001 C CNN
+F 3 "~" H 5800 1350 50  0001 C CNN
+	1    5800 1350
+	0    -1   -1   0   
+$EndComp
+$Comp
+L synkie_symbols:C_Small C3
+U 1 1 5DD22C0C
+P 5800 1200
+F 0 "C3" V 5571 1200 50  0000 C CNN
+F 1 "100n" V 5662 1200 50  0000 C CNN
+F 2 "synkie_footprints:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder" H 5800 1200 50  0001 C CNN
+F 3 "~" H 5800 1200 50  0001 C CNN
+	1    5800 1200
+	0    1    1    0   
+$EndComp
+$Comp
+L synkie_symbols:C_Small C6
+U 1 1 5DD2340B
+P 5800 2600
+F 0 "C6" V 5900 2600 50  0000 C CNN
+F 1 "100n" V 6000 2600 50  0000 C CNN
+F 2 "synkie_footprints:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder" H 5800 2600 50  0001 C CNN
+F 3 "~" H 5800 2600 50  0001 C CNN
+	1    5800 2600
+	0    1    1    0   
+$EndComp
+$Comp
+L synkie_symbols:+5V #PWR01
+U 1 1 5DD23A8F
+P 5650 1150
+F 0 "#PWR01" H 5650 1000 50  0001 C CNN
+F 1 "+5V" H 5650 1300 50  0000 C CNN
+F 2 "" H 5650 1150 50  0001 C CNN
+F 3 "" H 5650 1150 50  0001 C CNN
+	1    5650 1150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5650 1150 5650 1200
+Wire Wire Line
+	5700 1200 5650 1200
+Connection ~ 5650 1200
+Wire Wire Line
+	5650 1200 5650 1350
+Wire Wire Line
+	5700 1350 5650 1350
+Connection ~ 5650 1350
+Wire Wire Line
+	5650 1350 5650 1550
+$Comp
+L synkie_symbols:GND #PWR02
+U 1 1 5DD2E7D2
+P 5950 1450
+F 0 "#PWR02" H 5950 1200 50  0001 C CNN
+F 1 "GND" H 6000 1300 50  0000 C CNN
+F 2 "" H 5950 1450 50  0001 C CNN
+F 3 "" H 5950 1450 50  0001 C CNN
+	1    5950 1450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5900 1350 5950 1350
+Wire Wire Line
+	5950 1350 5950 1450
+Wire Wire Line
+	5900 1200 5950 1200
+Wire Wire Line
+	5950 1200 5950 1350
+Connection ~ 5950 1350
+$Comp
+L synkie_symbols:-5V #PWR07
+U 1 1 5DD3999C
+P 5650 2650
+F 0 "#PWR07" H 5650 2750 50  0001 C CNN
+F 1 "-5V" H 5650 2800 50  0000 C CNN
+F 2 "" H 5650 2650 50  0001 C CNN
+F 3 "" H 5650 2650 50  0001 C CNN
+	1    5650 2650
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	5650 2300 5650 2450
+Wire Wire Line
+	5700 2450 5650 2450
+Connection ~ 5650 2450
+Wire Wire Line
+	5650 2450 5650 2600
+Wire Wire Line
+	5700 2600 5650 2600
+Connection ~ 5650 2600
+Wire Wire Line
+	5650 2600 5650 2650
+$Comp
+L synkie_symbols:GND #PWR08
+U 1 1 5DD3E0A3
+P 5950 2650
+F 0 "#PWR08" H 5950 2400 50  0001 C CNN
+F 1 "GND" H 6000 2500 50  0000 C CNN
+F 2 "" H 5950 2650 50  0001 C CNN
+F 3 "" H 5950 2650 50  0001 C CNN
+	1    5950 2650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5900 2600 5950 2600
+Wire Wire Line
+	5950 2600 5950 2650
+Wire Wire Line
+	5900 2450 5950 2450
+Wire Wire Line
+	5950 2450 5950 2600
+Connection ~ 5950 2600
+$Comp
+L synkie_symbols:R R5
+U 1 1 5DD41EFF
+P 6400 1950
+F 0 "R5" V 6193 1950 50  0000 C CNN
+F 1 "560" V 6284 1950 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 6330 1950 50  0001 C CNN
+F 3 "~" H 6400 1950 50  0001 C CNN
+	1    6400 1950
+	0    -1   1    0   
+$EndComp
+$Comp
+L synkie_symbols:GND #PWR03
+U 1 1 5DD426CE
+P 7000 1750
+F 0 "#PWR03" H 7000 1500 50  0001 C CNN
+F 1 "GND" H 7005 1577 50  0000 C CNN
+F 2 "" H 7000 1750 50  0001 C CNN
+F 3 "" H 7000 1750 50  0001 C CNN
+	1    7000 1750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6150 1950 6200 1950
+Wire Wire Line
+	6150 1700 6600 1700
+Wire Wire Line
+	6950 1700 7000 1700
+Wire Wire Line
+	7000 1700 7000 1750
+Wire Wire Line
+	6550 1950 6600 1950
+Wire Wire Line
+	6600 1950 6600 1700
+Connection ~ 6600 1700
+Wire Wire Line
+	6600 1700 6650 1700
+$Comp
+L synkie_symbols:R R6
+U 1 1 5DDB385E
+P 4300 2000
+F 0 "R6" H 4500 1950 50  0000 R CNN
+F 1 "560" H 4500 2050 50  0000 R CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 4230 2000 50  0001 C CNN
+F 3 "~" H 4300 2000 50  0001 C CNN
+	1    4300 2000
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	5150 1700 4300 1700
+Wire Wire Line
+	4300 1700 4300 1850
+Wire Wire Line
+	4300 2150 4300 2250
+Wire Wire Line
+	4300 2250 4650 2250
+Connection ~ 4650 2250
+$Comp
+L synkie_symbols:R R9
+U 1 1 5DDD3CDA
+P 6800 2100
+F 0 "R9" V 6593 2100 50  0000 C CNN
+F 1 "75" V 6684 2100 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 6730 2100 50  0001 C CNN
+F 3 "~" H 6800 2100 50  0001 C CNN
+	1    6800 2100
+	0    -1   1    0   
+$EndComp
+$Comp
+L synkie_symbols:Conn_01x01 J4
+U 1 1 5DDD43A5
+P 7150 2100
+F 0 "J4" H 7150 2200 50  0000 C CNN
+F 1 "Out" H 7300 2100 50  0000 C CNN
+F 2 "synkie_footprints:Solderpad_1mm" H 7150 2100 50  0001 C CNN
+F 3 "~" H 7150 2100 50  0001 C CNN
+	1    7150 2100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3350 2900 3400 2900
+$Comp
+L synkie_symbols:GND #PWR06
+U 1 1 5DE17224
+P 1500 2400
+F 0 "#PWR06" H 1500 2150 50  0001 C CNN
+F 1 "GND" H 1505 2227 50  0000 C CNN
+F 2 "" H 1500 2400 50  0001 C CNN
+F 3 "" H 1500 2400 50  0001 C CNN
+	1    1500 2400
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:-5V #PWR010
+U 1 1 5DE341EF
+P 2550 3200
+F 0 "#PWR010" H 2550 3300 50  0001 C CNN
+F 1 "-5V" H 2550 3350 50  0000 C CNN
+F 2 "" H 2550 3200 50  0001 C CNN
+F 3 "" H 2550 3200 50  0001 C CNN
+	1    2550 3200
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:R R17
+U 1 1 5DE34830
+P 2550 3000
+F 0 "R17" H 2700 3050 50  0000 R CNN
+F 1 "22k" H 2700 3150 50  0000 R CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 2480 3000 50  0001 C CNN
+F 3 "~" H 2550 3000 50  0001 C CNN
+	1    2550 3000
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	2550 2850 2550 2800
+Wire Wire Line
+	2550 3150 2550 3200
+$Comp
+L synkie_symbols:+5V #PWR04
+U 1 1 5DE4DC23
+P 1500 2000
+F 0 "#PWR04" H 1500 1850 50  0001 C CNN
+F 1 "+5V" H 1500 2150 50  0000 C CNN
+F 2 "" H 1500 2000 50  0001 C CNN
+F 3 "" H 1500 2000 50  0001 C CNN
+	1    1500 2000
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1500 2350 1500 2400
+Wire Wire Line
+	1500 2000 1500 2050
+Wire Wire Line
+	2950 2650 2550 2650
+Wire Wire Line
+	2550 2600 2550 2650
+Connection ~ 2550 2650
+Wire Wire Line
+	2550 2200 2550 2300
+Wire Wire Line
+	1650 2200 2550 2200
+Wire Wire Line
+	6650 2100 6200 2100
+Wire Wire Line
+	6200 2100 6200 1950
+Connection ~ 6200 1950
+Wire Wire Line
+	6200 1950 6250 1950
+$Comp
+L synkie_symbols:R R22
+U 1 1 5DEEA92E
+P 4650 4600
+F 0 "R22" H 4850 4550 50  0000 R CNN
+F 1 "100" H 4850 4650 50  0000 R CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 4580 4600 50  0001 C CNN
+F 3 "~" H 4650 4600 50  0001 C CNN
+	1    4650 4600
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:R R23
+U 1 1 5DEEA938
+P 4850 4600
+F 0 "R23" H 4780 4554 50  0000 R CNN
+F 1 "100" H 4780 4645 50  0000 R CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 4780 4600 50  0001 C CNN
+F 3 "~" H 4850 4600 50  0001 C CNN
+	1    4850 4600
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:GND #PWR020
+U 1 1 5DEEA942
+P 4750 4750
+F 0 "#PWR020" H 4750 4500 50  0001 C CNN
+F 1 "GND" H 4755 4577 50  0000 C CNN
+F 2 "" H 4750 4750 50  0001 C CNN
+F 3 "" H 4750 4750 50  0001 C CNN
+	1    4750 4750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4650 4750 4750 4750
+Wire Wire Line
+	4850 4750 4750 4750
+Connection ~ 4750 4750
+Wire Wire Line
+	4850 4450 5150 4450
+Wire Wire Line
+	5150 4350 4650 4350
+Wire Wire Line
+	4650 4350 4650 4450
+Wire Wire Line
+	4850 4300 4850 4450
+Connection ~ 4850 4450
+$Comp
+L synkie_symbols:R R24
+U 1 1 5DEEA955
+P 5100 4850
+F 0 "R24" V 4893 4850 50  0000 C CNN
+F 1 "1k" V 4984 4850 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 5030 4850 50  0001 C CNN
+F 3 "~" H 5100 4850 50  0001 C CNN
+	1    5100 4850
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	5100 4700 5100 4600
+Wire Wire Line
+	5100 4600 5150 4600
+$Comp
+L synkie_symbols:LT1228 U3
+U 1 1 5DEEA961
+P 5650 4450
+F 0 "U3" H 5350 4900 50  0000 C CNN
+F 1 "LT1228" H 5400 4800 50  0000 C CNN
+F 2 "synkie_footprints:SOIC-8_3.9x4.9mm_P1.27mm" H 6100 4750 50  0001 C CNN
+F 3 "" H 6100 4750 50  0001 C CNN
+	1    5650 4450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5100 6150 5100 5000
+$Comp
+L synkie_symbols:CP_Small C11
+U 1 1 5DEEA96C
+P 5800 4950
+F 0 "C11" V 5575 4950 50  0000 C CNN
+F 1 "4u7" V 5666 4950 50  0000 C CNN
+F 2 "synkie_footprints:CP_EIA-3528-21_Kemet-B_Pad1.50x2.35mm_HandSolder" H 5800 4950 50  0001 C CNN
+F 3 "~" H 5800 4950 50  0001 C CNN
+	1    5800 4950
+	0    1    1    0   
+$EndComp
+$Comp
+L synkie_symbols:CP_Small C8
+U 1 1 5DEEA976
+P 5800 3850
+F 0 "C8" V 5575 3850 50  0000 C CNN
+F 1 "4u7" V 5666 3850 50  0000 C CNN
+F 2 "synkie_footprints:CP_EIA-3528-21_Kemet-B_Pad1.50x2.35mm_HandSolder" H 5800 3850 50  0001 C CNN
+F 3 "~" H 5800 3850 50  0001 C CNN
+	1    5800 3850
+	0    -1   -1   0   
+$EndComp
+$Comp
+L synkie_symbols:C_Small C7
+U 1 1 5DEEA980
+P 5800 3700
+F 0 "C7" V 5571 3700 50  0000 C CNN
+F 1 "100n" V 5662 3700 50  0000 C CNN
+F 2 "synkie_footprints:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder" H 5800 3700 50  0001 C CNN
+F 3 "~" H 5800 3700 50  0001 C CNN
+	1    5800 3700
+	0    1    1    0   
+$EndComp
+$Comp
+L synkie_symbols:C_Small C12
+U 1 1 5DEEA98A
+P 5800 5100
+F 0 "C12" V 5900 5100 50  0000 C CNN
+F 1 "100n" V 6000 5100 50  0000 C CNN
+F 2 "synkie_footprints:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder" H 5800 5100 50  0001 C CNN
+F 3 "~" H 5800 5100 50  0001 C CNN
+	1    5800 5100
+	0    1    1    0   
+$EndComp
+$Comp
+L synkie_symbols:+5V #PWR011
+U 1 1 5DEEA994
+P 5650 3650
+F 0 "#PWR011" H 5650 3500 50  0001 C CNN
+F 1 "+5V" H 5650 3800 50  0000 C CNN
+F 2 "" H 5650 3650 50  0001 C CNN
+F 3 "" H 5650 3650 50  0001 C CNN
+	1    5650 3650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5650 3650 5650 3700
+Wire Wire Line
+	5700 3700 5650 3700
+Connection ~ 5650 3700
+Wire Wire Line
+	5650 3700 5650 3850
+Wire Wire Line
+	5700 3850 5650 3850
+Connection ~ 5650 3850
+Wire Wire Line
+	5650 3850 5650 4050
+$Comp
+L synkie_symbols:GND #PWR013
+U 1 1 5DEEA9A5
+P 5950 3950
+F 0 "#PWR013" H 5950 3700 50  0001 C CNN
+F 1 "GND" H 6000 3800 50  0000 C CNN
+F 2 "" H 5950 3950 50  0001 C CNN
+F 3 "" H 5950 3950 50  0001 C CNN
+	1    5950 3950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5900 3850 5950 3850
+Wire Wire Line
+	5950 3850 5950 3950
+Wire Wire Line
+	5900 3700 5950 3700
+Wire Wire Line
+	5950 3700 5950 3850
+Connection ~ 5950 3850
+$Comp
+L synkie_symbols:-5V #PWR022
+U 1 1 5DEEA9B4
+P 5650 5150
+F 0 "#PWR022" H 5650 5250 50  0001 C CNN
+F 1 "-5V" H 5650 5300 50  0000 C CNN
+F 2 "" H 5650 5150 50  0001 C CNN
+F 3 "" H 5650 5150 50  0001 C CNN
+	1    5650 5150
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	5650 4800 5650 4950
+Wire Wire Line
+	5700 4950 5650 4950
+Connection ~ 5650 4950
+Wire Wire Line
+	5650 4950 5650 5100
+Wire Wire Line
+	5700 5100 5650 5100
+Connection ~ 5650 5100
+Wire Wire Line
+	5650 5100 5650 5150
+$Comp
+L synkie_symbols:GND #PWR023
+U 1 1 5DEEA9C5
+P 5950 5150
+F 0 "#PWR023" H 5950 4900 50  0001 C CNN
+F 1 "GND" H 6000 5000 50  0000 C CNN
+F 2 "" H 5950 5150 50  0001 C CNN
+F 3 "" H 5950 5150 50  0001 C CNN
+	1    5950 5150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5900 5100 5950 5100
+Wire Wire Line
+	5950 5100 5950 5150
+Wire Wire Line
+	5900 4950 5950 4950
+Wire Wire Line
+	5950 4950 5950 5100
+Connection ~ 5950 5100
+$Comp
+L synkie_symbols:GND #PWR015
+U 1 1 5DEEA9DE
+P 7000 4250
+F 0 "#PWR015" H 7000 4000 50  0001 C CNN
+F 1 "GND" H 7005 4077 50  0000 C CNN
+F 2 "" H 7000 4250 50  0001 C CNN
+F 3 "" H 7000 4250 50  0001 C CNN
+	1    7000 4250
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:R R18
+U 1 1 5DEEA9E8
+P 6800 4200
+F 0 "R18" V 6593 4200 50  0000 C CNN
+F 1 "120" V 6684 4200 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 6730 4200 50  0001 C CNN
+F 3 "~" H 6800 4200 50  0001 C CNN
+	1    6800 4200
+	0    -1   1    0   
+$EndComp
+Wire Wire Line
+	6950 4200 7000 4200
+Wire Wire Line
+	7000 4200 7000 4250
+Wire Wire Line
+	6150 4200 6650 4200
+Wire Wire Line
+	5150 4200 4050 4200
+Wire Wire Line
+	4050 4200 4050 1700
+Wire Wire Line
+	4050 1700 4300 1700
+Connection ~ 4300 1700
+$Comp
+L synkie_symbols:Conn_01x01 J6
+U 1 1 5DF59732
+P 3250 4300
+F 0 "J6" H 3250 4400 50  0000 C CNN
+F 1 "In_2" H 3400 4300 50  0000 C CNN
+F 2 "synkie_footprints:Solderpad_1mm" H 3250 4300 50  0001 C CNN
+F 3 "~" H 3250 4300 50  0001 C CNN
+	1    3250 4300
+	-1   0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:R R19
+U 1 1 5DF5973C
+P 3700 4300
+F 0 "R19" V 3493 4300 50  0000 C CNN
+F 1 "100" V 3584 4300 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 3630 4300 50  0001 C CNN
+F 3 "~" H 3700 4300 50  0001 C CNN
+	1    3700 4300
+	0    1    1    0   
+$EndComp
+$Comp
+L synkie_symbols:R R21
+U 1 1 5DF59746
+P 3500 4500
+F 0 "R21" H 3430 4454 50  0000 R CNN
+F 1 "47k" H 3430 4545 50  0000 R CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 3430 4500 50  0001 C CNN
+F 3 "~" H 3500 4500 50  0001 C CNN
+	1    3500 4500
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:GND #PWR019
+U 1 1 5DF59750
+P 3500 4650
+F 0 "#PWR019" H 3500 4400 50  0001 C CNN
+F 1 "GND" H 3505 4477 50  0000 C CNN
+F 2 "" H 3500 4650 50  0001 C CNN
+F 3 "" H 3500 4650 50  0001 C CNN
+	1    3500 4650
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:BAT54S D3
+U 1 1 5DF5975A
+P 3950 4300
+F 0 "D3" V 3800 4150 50  0000 L CNN
+F 1 "BAT54S" V 3700 4000 50  0000 L CNN
+F 2 "synkie_footprints:SOT-23" H 4025 4425 50  0001 L CNN
+F 3 "https://www.diodes.com/assets/Datasheets/ds11005.pdf" H 3830 4300 50  0001 C CNN
+	1    3950 4300
+	0    -1   -1   0   
+$EndComp
+$Comp
+L synkie_symbols:+5V #PWR014
+U 1 1 5DF59764
+P 3950 4000
+F 0 "#PWR014" H 3950 3850 50  0001 C CNN
+F 1 "+5V" H 3950 4150 50  0000 C CNN
+F 2 "" H 3950 4000 50  0001 C CNN
+F 3 "" H 3950 4000 50  0001 C CNN
+	1    3950 4000
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:-5V #PWR018
+U 1 1 5DF5976E
+P 3950 4600
+F 0 "#PWR018" H 3950 4700 50  0001 C CNN
+F 1 "-5V" H 3950 4750 50  0000 C CNN
+F 2 "" H 3950 4600 50  0001 C CNN
+F 3 "" H 3950 4600 50  0001 C CNN
+	1    3950 4600
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	3450 4300 3500 4300
+Wire Wire Line
+	3500 4350 3500 4300
+Connection ~ 3500 4300
+Wire Wire Line
+	3500 4300 3550 4300
+Wire Wire Line
+	3850 4300 3950 4300
+$Comp
+L synkie_symbols:R R20
+U 1 1 5DF5977D
+P 4200 4300
+F 0 "R20" V 3993 4300 50  0000 C CNN
+F 1 "1k" V 4084 4300 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 4130 4300 50  0001 C CNN
+F 3 "~" H 4200 4300 50  0001 C CNN
+	1    4200 4300
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	4050 4300 3950 4300
+Connection ~ 3950 4300
+Wire Wire Line
+	4350 4300 4850 4300
+$Comp
+L synkie_symbols:Conn_01x01 J7
+U 1 1 5DFA5C44
+P 1250 5750
+F 0 "J7" H 1250 5850 50  0000 C CNN
+F 1 "CV_2" H 1400 5750 50  0000 C CNN
+F 2 "synkie_footprints:Solderpad_1mm" H 1250 5750 50  0001 C CNN
+F 3 "~" H 1250 5750 50  0001 C CNN
+	1    1250 5750
+	-1   0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:R R28
+U 1 1 5DFA5C4E
+P 1700 5750
+F 0 "R28" V 1493 5750 50  0000 C CNN
+F 1 "100" V 1584 5750 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 1630 5750 50  0001 C CNN
+F 3 "~" H 1700 5750 50  0001 C CNN
+	1    1700 5750
+	0    1    1    0   
+$EndComp
+$Comp
+L synkie_symbols:R R30
+U 1 1 5DFA5C58
+P 1500 5950
+F 0 "R30" H 1430 5904 50  0000 R CNN
+F 1 "4k7" H 1430 5995 50  0000 R CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 1430 5950 50  0001 C CNN
+F 3 "~" H 1500 5950 50  0001 C CNN
+	1    1500 5950
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:GND #PWR029
+U 1 1 5DFA5C62
+P 1500 6100
+F 0 "#PWR029" H 1500 5850 50  0001 C CNN
+F 1 "GND" H 1505 5927 50  0000 C CNN
+F 2 "" H 1500 6100 50  0001 C CNN
+F 3 "" H 1500 6100 50  0001 C CNN
+	1    1500 6100
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:BAT54S D4
+U 1 1 5DFA5C6C
+P 1950 5750
+F 0 "D4" V 1800 5600 50  0000 L CNN
+F 1 "BAT54S" V 1700 5450 50  0000 L CNN
+F 2 "synkie_footprints:SOT-23" H 2025 5875 50  0001 L CNN
+F 3 "https://www.diodes.com/assets/Datasheets/ds11005.pdf" H 1830 5750 50  0001 C CNN
+	1    1950 5750
+	0    -1   -1   0   
+$EndComp
+$Comp
+L synkie_symbols:+5V #PWR026
+U 1 1 5DFA5C76
+P 1950 5450
+F 0 "#PWR026" H 1950 5300 50  0001 C CNN
+F 1 "+5V" H 1950 5600 50  0000 C CNN
+F 2 "" H 1950 5450 50  0001 C CNN
+F 3 "" H 1950 5450 50  0001 C CNN
+	1    1950 5450
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:-5V #PWR028
+U 1 1 5DFA5C80
+P 1950 6050
+F 0 "#PWR028" H 1950 6150 50  0001 C CNN
+F 1 "-5V" H 1950 6200 50  0000 C CNN
+F 2 "" H 1950 6050 50  0001 C CNN
+F 3 "" H 1950 6050 50  0001 C CNN
+	1    1950 6050
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	1450 5750 1500 5750
+Wire Wire Line
+	1500 5800 1500 5750
+Connection ~ 1500 5750
+Wire Wire Line
+	1500 5750 1550 5750
+Wire Wire Line
+	1850 5750 1950 5750
+$Comp
+L synkie_symbols:R R29
+U 1 1 5DFA5C8F
+P 2300 5750
+F 0 "R29" V 2093 5750 50  0000 C CNN
+F 1 "22k" V 2184 5750 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 2230 5750 50  0001 C CNN
+F 3 "~" H 2300 5750 50  0001 C CNN
+	1    2300 5750
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	2150 5750 1950 5750
+Connection ~ 1950 5750
+$Comp
+L synkie_symbols:Opamp_Dual_Generic U2
+U 2 1 5DFA5C9B
+P 3050 5850
+F 0 "U2" H 3050 6217 50  0000 C CNN
+F 1 "LMH6643" H 3050 6126 50  0000 C CNN
+F 2 "synkie_footprints:SOIC-8_3.9x4.9mm_P1.27mm" H 3050 5850 50  0001 C CNN
+F 3 "~" H 3050 5850 50  0001 C CNN
+	2    3050 5850
+	1    0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:R_POT RV2
+U 1 1 5DFA5CA5
+P 1500 5150
+F 0 "RV2" H 1431 5196 50  0000 R CNN
+F 1 "10k" H 1431 5105 50  0000 R CNN
+F 2 "synkie_footprints:Potentiometer_Alps_RS6011xP_Slide" H 1500 5150 50  0001 C CNN
+F 3 "~" H 1500 5150 50  0001 C CNN
+	1    1500 5150
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:R R27
+U 1 1 5DFA5CAF
+P 3100 5600
+F 0 "R27" V 2893 5600 50  0000 C CNN
+F 1 "20k" V 2984 5600 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 3030 5600 50  0001 C CNN
+F 3 "~" H 3100 5600 50  0001 C CNN
+	1    3100 5600
+	0    1    1    0   
+$EndComp
+$Comp
+L synkie_symbols:R R26
+U 1 1 5DFA5CB9
+P 2550 5400
+F 0 "R26" V 2343 5400 50  0000 C CNN
+F 1 "100k" V 2434 5400 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 2480 5400 50  0001 C CNN
+F 3 "~" H 2550 5400 50  0001 C CNN
+	1    2550 5400
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:Trans_PNP_Generic Q2
+U 1 1 5DFA5CC3
+P 3600 5850
+F 0 "Q2" H 3738 5896 50  0000 L CNN
+F 1 "PNP" H 3738 5805 50  0000 L CNN
+F 2 "synkie_footprints:SOT-23_BEC" H 3600 5850 50  0001 C CNN
+F 3 "" H 3600 5850 50  0001 C CNN
+	1    3600 5850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2450 5750 2550 5750
+Wire Wire Line
+	2550 5750 2550 5600
+$Comp
+L synkie_symbols:R R25
+U 1 1 5DFA5CCF
+P 3650 5350
+F 0 "R25" H 3580 5304 50  0000 R CNN
+F 1 "2k2" H 3580 5395 50  0000 R CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 3580 5350 50  0001 C CNN
+F 3 "~" H 3650 5350 50  0001 C CNN
+	1    3650 5350
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:+5V #PWR024
+U 1 1 5DFA5CD9
+P 3650 5200
+F 0 "#PWR024" H 3650 5050 50  0001 C CNN
+F 1 "+5V" H 3650 5350 50  0000 C CNN
+F 2 "" H 3650 5200 50  0001 C CNN
+F 3 "" H 3650 5200 50  0001 C CNN
+	1    3650 5200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2750 5750 2550 5750
+Connection ~ 2550 5750
+$Comp
+L synkie_symbols:GND #PWR027
+U 1 1 5DFA5CE7
+P 2700 6000
+F 0 "#PWR027" H 2700 5750 50  0001 C CNN
+F 1 "GND" H 2705 5827 50  0000 C CNN
+F 2 "" H 2700 6000 50  0001 C CNN
+F 3 "" H 2700 6000 50  0001 C CNN
+	1    2700 6000
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2700 6000 2700 5950
+Wire Wire Line
+	2700 5950 2750 5950
+Wire Wire Line
+	3650 6050 3650 6150
+Wire Wire Line
+	3650 6150 5100 6150
+Wire Wire Line
+	3350 5850 3400 5850
+$Comp
+L synkie_symbols:GND #PWR025
+U 1 1 5DFA5CF9
+P 1500 5350
+F 0 "#PWR025" H 1500 5100 50  0001 C CNN
+F 1 "GND" H 1505 5177 50  0000 C CNN
+F 2 "" H 1500 5350 50  0001 C CNN
+F 3 "" H 1500 5350 50  0001 C CNN
+	1    1500 5350
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:-5V #PWR030
+U 1 1 5DFA5D03
+P 2550 6150
+F 0 "#PWR030" H 2550 6250 50  0001 C CNN
+F 1 "-5V" H 2550 6300 50  0000 C CNN
+F 2 "" H 2550 6150 50  0001 C CNN
+F 3 "" H 2550 6150 50  0001 C CNN
+	1    2550 6150
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:R R31
+U 1 1 5DFA5D0D
+P 2550 5950
+F 0 "R31" H 2700 6000 50  0000 R CNN
+F 1 "22k" H 2700 6100 50  0000 R CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 2480 5950 50  0001 C CNN
+F 3 "~" H 2550 5950 50  0001 C CNN
+	1    2550 5950
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	2550 5800 2550 5750
+Wire Wire Line
+	2550 6100 2550 6150
+$Comp
+L synkie_symbols:+5V #PWR021
+U 1 1 5DFA5D19
+P 1500 5000
+F 0 "#PWR021" H 1500 4850 50  0001 C CNN
+F 1 "+5V" H 1500 5150 50  0000 C CNN
+F 2 "" H 1500 5000 50  0001 C CNN
+F 3 "" H 1500 5000 50  0001 C CNN
+	1    1500 5000
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1500 5300 1500 5350
+Wire Wire Line
+	2950 5600 2550 5600
+Wire Wire Line
+	2550 5550 2550 5600
+Connection ~ 2550 5600
+Wire Wire Line
+	2550 5150 2550 5250
+Wire Wire Line
+	1650 5150 2550 5150
+$Comp
+L synkie_symbols:-5V #PWR017
+U 1 1 5E06D678
+P 2000 4500
+F 0 "#PWR017" H 2000 4600 50  0001 C CNN
+F 1 "-5V" H 2000 4650 50  0000 C CNN
+F 2 "" H 2000 4500 50  0001 C CNN
+F 3 "" H 2000 4500 50  0001 C CNN
+	1    2000 4500
+	-1   0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:+5V #PWR012
+U 1 1 5E06DC21
+P 2000 3900
+F 0 "#PWR012" H 2000 3750 50  0001 C CNN
+F 1 "+5V" H 2000 4050 50  0000 C CNN
+F 2 "" H 2000 3900 50  0001 C CNN
+F 3 "" H 2000 3900 50  0001 C CNN
+	1    2000 3900
+	1    0    0    -1  
+$EndComp
+$Comp
+L synkie_symbols:C_Small C10
+U 1 1 5E06FF97
+P 1900 4500
+F 0 "C10" V 2000 4500 50  0000 C CNN
+F 1 "100n" V 2100 4500 50  0000 C CNN
+F 2 "synkie_footprints:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder" H 1900 4500 50  0001 C CNN
+F 3 "~" H 1900 4500 50  0001 C CNN
+	1    1900 4500
+	0    1    1    0   
+$EndComp
+Connection ~ 2000 4500
+$Comp
+L synkie_symbols:C_Small C9
+U 1 1 5E073355
+P 1900 3900
+F 0 "C9" V 2000 3900 50  0000 C CNN
+F 1 "100n" V 2100 3900 50  0000 C CNN
+F 2 "synkie_footprints:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder" H 1900 3900 50  0001 C CNN
+F 3 "~" H 1900 3900 50  0001 C CNN
+	1    1900 3900
+	0    1    1    0   
+$EndComp
+Connection ~ 2000 3900
+$Comp
+L synkie_symbols:GND #PWR016
+U 1 1 5E07399C
+P 1800 4500
+F 0 "#PWR016" H 1800 4250 50  0001 C CNN
+F 1 "GND" H 1700 4350 50  0000 C CNN
+F 2 "" H 1800 4500 50  0001 C CNN
+F 3 "" H 1800 4500 50  0001 C CNN
+	1    1800 4500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1800 3900 1800 4500
+Connection ~ 1800 4500
+Wire Wire Line
+	3650 5500 3650 5650
+Wire Wire Line
+	3250 5600 3400 5600
+Wire Wire Line
+	3400 5600 3400 5850
+Connection ~ 3400 5850
+Wire Wire Line
+	3400 5850 3450 5850
+Wire Wire Line
+	3650 2550 3650 2700
+Wire Wire Line
+	3250 2650 3400 2650
+Wire Wire Line
+	3400 2650 3400 2900
+Connection ~ 3400 2900
+Wire Wire Line
+	3400 2900 3450 2900
+NoConn ~ 6150 4450
+$Comp
+L synkie_symbols:R R4
+U 1 1 5DD6272C
+P 6800 1700
+F 0 "R4" V 6593 1700 50  0000 C CNN
+F 1 "120" V 6684 1700 50  0000 C CNN
+F 2 "synkie_footprints:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder" V 6730 1700 50  0001 C CNN
+F 3 "~" H 6800 1700 50  0001 C CNN
+	1    6800 1700
+	0    -1   1    0   
+$EndComp
+$Comp
+L synkie_symbols:Opamp_Dual_Generic U2
+U 1 1 5DCB59FF
+P 3050 2900
+F 0 "U2" H 3050 3267 50  0000 C CNN
+F 1 "LMH6643" H 3050 3176 50  0000 C CNN
+F 2 "synkie_footprints:SOIC-8_3.9x4.9mm_P1.27mm" H 3050 2900 50  0001 C CNN
+F 3 "~" H 3050 2900 50  0001 C CNN
+	1    3050 2900
+	1    0    0    1   
+$EndComp
+$Comp
+L synkie_symbols:Conn_01x10 J3
+U 1 1 5E29FF0D
+P 2200 1100
+F 0 "J3" V 2417 1046 50  0000 C CNN
+F 1 "Conn_01x10" V 2326 1046 50  0000 C CNN
+F 2 "synkie_footprints:IDC-Header_2x05_P2.54mm_Vertical" H 2200 1100 50  0001 C CNN
+F 3 "~" H 2200 1100 50  0001 C CNN
+	1    2200 1100
+	0    -1   -1   0   
+$EndComp
+$Comp
+L synkie_symbols:-5V #PWR032
+U 1 1 5E2A4C6F
+P 1800 1400
+F 0 "#PWR032" H 1800 1500 50  0001 C CNN
+F 1 "-5V" H 1800 1550 50  0000 C CNN
+F 2 "" H 1800 1400 50  0001 C CNN
+F 3 "" H 1800 1400 50  0001 C CNN
+	1    1800 1400
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	1800 1400 1800 1300
+Wire Wire Line
+	1900 1300 1800 1300
+Connection ~ 1800 1300
+$Comp
+L synkie_symbols:GND #PWR033
+U 1 1 5E2BEC2B
+P 2000 1400
+F 0 "#PWR033" H 2000 1150 50  0001 C CNN
+F 1 "GND" H 2005 1227 50  0000 C CNN
+F 2 "" H 2000 1400 50  0001 C CNN
+F 3 "" H 2000 1400 50  0001 C CNN
+	1    2000 1400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2000 1400 2000 1300
+Wire Wire Line
+	2100 1300 2000 1300
+Connection ~ 2000 1300
+Wire Wire Line
+	2400 1300 2500 1300
+Connection ~ 2400 1300
+$Comp
+L synkie_symbols:GND #PWR034
+U 1 1 5E2DB805
+P 2400 1400
+F 0 "#PWR034" H 2400 1150 50  0001 C CNN
+F 1 "GND" H 2405 1227 50  0000 C CNN
+F 2 "" H 2400 1400 50  0001 C CNN
+F 3 "" H 2400 1400 50  0001 C CNN
+	1    2400 1400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2400 1400 2400 1300
+$Comp
+L synkie_symbols:+5V #PWR031
+U 1 1 5E2E37AD
+P 2850 1200
+F 0 "#PWR031" H 2850 1050 50  0001 C CNN
+F 1 "+5V" H 2850 1350 50  0000 C CNN
+F 2 "" H 2850 1200 50  0001 C CNN
+F 3 "" H 2850 1200 50  0001 C CNN
+	1    2850 1200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2600 1300 2700 1300
+Wire Wire Line
+	2850 1200 2850 1300
+Wire Wire Line
+	2850 1300 2700 1300
+Connection ~ 2700 1300
+Wire Wire Line
+	4050 1700 2300 1700
+Wire Wire Line
+	2300 1700 2300 1300
+Connection ~ 4050 1700
+Wire Wire Line
+	2100 1300 2200 1300
+Connection ~ 2100 1300
+Text Notes 700  7550 0    237  ~ 0
+Obsolete schema!\nSee master / channel subfolders\nfor up-to-date version
+$EndSCHEMATC

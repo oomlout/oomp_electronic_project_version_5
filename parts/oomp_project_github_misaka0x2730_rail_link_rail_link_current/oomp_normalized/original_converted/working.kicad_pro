@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_track_width": 0.16,
+        "min_via_diameter": 0.6,
+        "min_through_hole_diameter": 0.3,
+        "min_hole_clearance": 0.3,
+        "min_microvia_diameter": 0.2,
+        "min_microvia_drill": 0.09999999999999999
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.16,
+        "track_width": 0.16,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "USB",
+        "clearance": 0.2,
+        "track_width": 0.35,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.35,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "USB",
+        "pattern": "/USBP_D_N"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/USBP_D_P"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/USB_D_N"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/USB_D_P"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/pDD_N"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/pDD_P"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "Net-(R2-Pad1)"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "Net-(R5-Pad2)"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "Net-(R6-Pad2)"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "Net-(R7-Pad2)"
+      }
+    ]
+  }
+}

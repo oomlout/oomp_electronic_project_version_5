@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/Modos-Labs/Glider.git
+upstream_commit: ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763
+upstream_ref: ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763
+upstream_design: pcb/40p-adapter-ab/adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Modos-Labs/Glider/ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763/pcb/40p-adapter-ab/adapter.kicad_pcb
+  sha256: e0dc6e43cc186bf49c486908ce8b7bb52234fa66849b0addc9f1b2fec8b7cee6
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/Modos-Labs/Glider/ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763/pcb/40p-adapter-ab/adapter.kicad_sch
+  sha256: 8f13ab44245ee59818ce3fb2593636aef387ca070674efba617d75c28b43e13d
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/Modos-Labs/Glider/ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763/pcb/40p-adapter-ab/adapter.kicad_pro
+  sha256: ccd11a5e473b41b21695de7a24a3c7d1a8836cce85319a68fe2c98db2f1cc343
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/Modos-Labs/Glider/ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763/pcb/40p-adapter-ab/fp-lib-table
+  sha256: ad876891aae3e26ede887d1054355fba84fe3a5f08ce615162dd3d0caf30ad52
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/Modos-Labs/Glider/ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Modos-Labs/Glider/ed94ef7fd95a42cfdcdaf5e5da1dcdd709122763/README.md
+  sha256: b30060802903d41948e452f3315700fa4f15fa25bdb59713a3754a9f6e9ad956
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - pcb/40p-adapter-ab/fp-lib-table
+  footprints: 8
+  symbols: 24
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

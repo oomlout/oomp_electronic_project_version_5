@@ -56,3 +56,220 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9accaec072d18c3fdfe861a505559f52df50eb4c709c079b189a01dffdbb7e0a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 57b6cc0960c40322b786b0467f2e02e93e1fd4e08d6039780978f921d56d52ae
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: Output
+    footprint: synkie_frontplate_footprints:Banana2mm-Löthülse
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Input
+    footprint: synkie_frontplate_footprints:Banana2mm-Löthülse
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 10u
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: FB1
+    value: Ferrite_Bead
+    footprint: Inductor_SMD:L_0805_2012Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 49.9k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_49900_ohm
+    candidate: null
+  - reference: R8
+    value: '75'
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_75_ohm
+    candidate: null
+  - reference: FB2
+    value: Ferrite_Bead
+    footprint: Inductor_SMD:L_0805_2012Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U1
+    value: LMH6643
+    footprint: Package_SO:VSSOP-8_3x3mm_P0.65mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: '75'
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_75_ohm
+    candidate: null
+  - reference: R5
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C8
+    value: 100n
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J2
+    value: Power
+    footprint: synkie_footprints:Molex_KK-254_AE-6410-03A_1x03_P2.54mm_Vertical_SMD
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: BAT54S
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sot_23
+  - reference: R3
+    value: '75'
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_75_ohm
+    candidate: null
+  - reference: R6
+    value: 49.9k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_49900_ohm
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C3
+    value: 10u
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  status: ready
+  width: 10.0254
+  height: 128.5
+  thickness: 1.6
+  origin:
+  - 92.028
+  - 34.012
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 10.0254
+      - 0.0
+    - - 10.0254
+      - 128.5
+    - - 0.0
+      - 128.5
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: N1
+    role: locating
+    x: 5.0
+    y: 3.0
+    drill_x: 5.0
+    drill_y: 3.0
+    plating: unplated
+  - reference: N1
+    role: locating
+    x: 5.0
+    y: 125.5
+    drill_x: 5.0
+    drill_y: 3.0
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: Net-(J3-Pin_1)
+    net: Net-(J3-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 5.127
+    y: 99.338
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pin_1)
+    net: Net-(J1-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 5.127
+    y: 25.043
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pin_1)
+    net: Net-(J2-Pin_1)
+    description: PCB net, function unverified
+    side: back
+    x: 7.54
+    y: 112.828
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 5.0
+    y: 112.828
+  - reference: J2
+    pin: '3'
+    name: Net-(J2-Pin_3)
+    net: Net-(J2-Pin_3)
+    description: PCB net, function unverified
+    side: back
+    x: 2.46
+    y: 112.828
+# END generated CAD

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/sk255-moog/sk255-moog
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk255-moog/sk255-moog.kicad_pcb
+  sha256: 73d001ef92695dba81a77fbf398154e625c5fb3cc06cbecb827dbc0afe79d2d6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk255-moog/sk255-moog.sch
+  sha256: 75938caa89e010eec1e1de760e2e117f927de77b741437c5a963308bcd6ae55a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk255-moog/sk255-moog.pro
+  sha256: 1e72ac4cf04174836a9bf15a3d9655ef93cce52cde7cc47f980766252c0f4b81
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk255-moog/sk255-moog-cache.lib
+  sha256: 2cf25046163368d1a6e0ff6f095cf866d0bcb3c4545db49b3c7e1035a6d1c9b7
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

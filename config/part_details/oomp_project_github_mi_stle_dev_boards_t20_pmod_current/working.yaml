@@ -59,3 +59,697 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7c64432697ca95b86cfb5b1070a791e86faddba9c69809709ed7a650c63ee478
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0af91876580a814e2a24ec0b5a73a59f315a82d8c6080b869c259130a34dd373
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 10µF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R5
+    value: '22'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22_ohm
+    candidate: null
+  - reference: R3
+    value: '22'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22_ohm
+    candidate: null
+  - reference: J3
+    value: SD card
+    footprint: Connector_PinHeader_2.00mm:PinHeader_1x09_P2.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: serial
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: U1
+    value: Pico
+    footprint: MCU_RaspberryPi_and_Boards:RPi_Pico_SMD_TH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: '22'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22_ohm
+    candidate: null
+  - reference: R4
+    value: '22'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22_ohm
+    candidate: null
+  - reference: J6
+    value: USB Breakout
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R6
+    value: '22'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22_ohm
+    candidate: null
+  - reference: J2
+    value: PMOD HDMI
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x06_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '22'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_22_ohm
+    candidate: null
+  - reference: J5
+    value: PWR
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: BANK 1B_1C
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x18_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 53.594
+  height: 71.374
+  thickness: 1.6
+  origin:
+  - 112.268
+  - 49.784
+  outline:
+  - - - 53.594
+      - 54.356
+    - - 24.13
+      - 54.356
+    - - 24.13
+      - 71.374
+    - - 0.0
+      - 71.374
+    - - 0.0
+      - 0.0
+    - - 53.594
+      - 0.0
+    - - 53.594
+      - 54.356
+  holes:
+  - reference: U1
+    role: locating
+    x: 34.105
+    y: 2.67
+    drill_x: 1.8
+    drill_y: 1.8
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 34.405
+    y: 5.7
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 39.255
+    y: 5.7
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 39.555
+    y: 2.67
+    drill_x: 1.8
+    drill_y: 1.8
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 13.008
+    y: 67.056
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: unconnected-(J3-Pin_1-Pad1)
+    net: unconnected-(J3-Pin_1-Pad1)
+    description: No named connection in PCB
+    side: front
+    x: 4.318
+    y: 47.014
+  - reference: J3
+    pin: '2'
+    name: Net-(J3-Pin_2)
+    net: Net-(J3-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 4.318
+    y: 49.014
+  - reference: J3
+    pin: '3'
+    name: Net-(J3-Pin_3)
+    net: Net-(J3-Pin_3)
+    description: PCB net, function unverified
+    side: front
+    x: 4.318
+    y: 51.014
+  - reference: J3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.318
+    y: 53.014
+  - reference: J3
+    pin: '5'
+    name: Net-(J3-Pin_5)
+    net: Net-(J3-Pin_5)
+    description: PCB net, function unverified
+    side: front
+    x: 4.318
+    y: 55.014
+  - reference: J3
+    pin: '6'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.318
+    y: 57.014
+  - reference: J3
+    pin: '7'
+    name: Net-(J3-Pin_7)
+    net: Net-(J3-Pin_7)
+    description: PCB net, function unverified
+    side: front
+    x: 4.318
+    y: 59.014
+  - reference: J3
+    pin: '8'
+    name: Net-(J3-Pin_8)
+    net: Net-(J3-Pin_8)
+    description: PCB net, function unverified
+    side: front
+    x: 4.318
+    y: 61.014
+  - reference: J3
+    pin: '9'
+    name: Net-(J3-Pin_9)
+    net: Net-(J3-Pin_9)
+    description: PCB net, function unverified
+    side: front
+    x: 4.318
+    y: 63.014
+  - reference: J4
+    pin: '1'
+    name: Net-(J4-Pin_1)
+    net: Net-(J4-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 10.922
+    y: 5.08
+  - reference: J4
+    pin: '2'
+    name: Net-(J4-Pin_2)
+    net: Net-(J4-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 10.922
+    y: 2.54
+  - reference: J6
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.556
+    y: 2.54
+  - reference: J6
+    pin: '2'
+    name: Net-(J6-Pin_2)
+    net: Net-(J6-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 3.556
+    y: 5.08
+  - reference: J6
+    pin: '3'
+    name: Net-(J6-Pin_3)
+    net: Net-(J6-Pin_3)
+    description: PCB net, function unverified
+    side: front
+    x: 3.556
+    y: 7.62
+  - reference: J6
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.556
+    y: 10.16
+  - reference: J2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.991
+    y: 22.885
+  - reference: J2
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.451
+    y: 22.885
+  - reference: J2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.991
+    y: 25.425
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.451
+    y: 25.425
+  - reference: J2
+    pin: '5'
+    name: /GPIOL_11
+    net: /GPIOL_11
+    description: PCB net, function unverified
+    side: front
+    x: 12.991
+    y: 27.965
+  - reference: J2
+    pin: '6'
+    name: /GPIOL_12
+    net: /GPIOL_12
+    description: PCB net, function unverified
+    side: front
+    x: 10.451
+    y: 27.965
+  - reference: J2
+    pin: '7'
+    name: /GPIOL_13
+    net: /GPIOL_13
+    description: PCB net, function unverified
+    side: front
+    x: 12.991
+    y: 30.505
+  - reference: J2
+    pin: '8'
+    name: /GPIOL_14
+    net: /GPIOL_14
+    description: PCB net, function unverified
+    side: front
+    x: 10.451
+    y: 30.505
+  - reference: J2
+    pin: '9'
+    name: /GPIOL_15
+    net: /GPIOL_15
+    description: PCB net, function unverified
+    side: front
+    x: 12.991
+    y: 33.045
+  - reference: J2
+    pin: '10'
+    name: /GPIOL_16
+    net: /GPIOL_16
+    description: PCB net, function unverified
+    side: front
+    x: 10.451
+    y: 33.045
+  - reference: J2
+    pin: '11'
+    name: /GPIOL_18
+    net: /GPIOL_18
+    description: PCB net, function unverified
+    side: front
+    x: 12.991
+    y: 35.585
+  - reference: J2
+    pin: '12'
+    name: /GPIOL_19
+    net: /GPIOL_19
+    description: PCB net, function unverified
+    side: front
+    x: 10.451
+    y: 35.585
+  - reference: J5
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 21.844
+    y: 68.326
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 19.304
+    y: 68.326
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 16.764
+    y: 20.066
+  - reference: J1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 19.304
+    y: 20.066
+  - reference: J1
+    pin: '3'
+    name: /GPIOL_11
+    net: /GPIOL_11
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 22.606
+  - reference: J1
+    pin: '4'
+    name: /GPIOL_43
+    net: /GPIOL_43
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 22.606
+  - reference: J1
+    pin: '5'
+    name: /GPIOL_12
+    net: /GPIOL_12
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 25.146
+  - reference: J1
+    pin: '6'
+    name: /GPIOL_42
+    net: /GPIOL_42
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 25.146
+  - reference: J1
+    pin: '7'
+    name: /GPIOL_13
+    net: /GPIOL_13
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 27.686
+  - reference: J1
+    pin: '8'
+    name: /GPIOL_41
+    net: /GPIOL_41
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 27.686
+  - reference: J1
+    pin: '9'
+    name: /GPIOL_14
+    net: /GPIOL_14
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 30.226
+  - reference: J1
+    pin: '10'
+    name: /GPIOL_40
+    net: /GPIOL_40
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 30.226
+  - reference: J1
+    pin: '11'
+    name: /GPIOL_15
+    net: /GPIOL_15
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 32.766
+  - reference: J1
+    pin: '12'
+    name: /GPIOL_39
+    net: /GPIOL_39
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 32.766
+  - reference: J1
+    pin: '13'
+    name: /GPIOL_16
+    net: /GPIOL_16
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 35.306
+  - reference: J1
+    pin: '14'
+    name: /GPIOL_37
+    net: /GPIOL_37
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 35.306
+  - reference: J1
+    pin: '15'
+    name: /GPIOL_18
+    net: /GPIOL_18
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 37.846
+  - reference: J1
+    pin: '16'
+    name: /GPIOL_36
+    net: /GPIOL_36
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 37.846
+  - reference: J1
+    pin: '17'
+    name: /GPIOL_19
+    net: /GPIOL_19
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 40.386
+  - reference: J1
+    pin: '18'
+    name: /GPIOL_35
+    net: /GPIOL_35
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 40.386
+  - reference: J1
+    pin: '19'
+    name: /GPIOL_20
+    net: /GPIOL_20
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 42.926
+  - reference: J1
+    pin: '20'
+    name: /GPIOL_34
+    net: /GPIOL_34
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 42.926
+  - reference: J1
+    pin: '21'
+    name: /GPIOL_21
+    net: /GPIOL_21
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 45.466
+  - reference: J1
+    pin: '22'
+    name: /GPIOL_33
+    net: /GPIOL_33
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 45.466
+  - reference: J1
+    pin: '23'
+    name: /GPIOL_22
+    net: /GPIOL_22
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 48.006
+  - reference: J1
+    pin: '24'
+    name: /GPIOL_32
+    net: /GPIOL_32
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 48.006
+  - reference: J1
+    pin: '25'
+    name: /GPIOL_23
+    net: /GPIOL_23
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 50.546
+  - reference: J1
+    pin: '26'
+    name: /GPIOL_31
+    net: /GPIOL_31
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 50.546
+  - reference: J1
+    pin: '27'
+    name: /GPIOL_24
+    net: /GPIOL_24
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 53.086
+  - reference: J1
+    pin: '28'
+    name: /GPIOL_30
+    net: /GPIOL_30
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 53.086
+  - reference: J1
+    pin: '29'
+    name: /GPIOL_25
+    net: /GPIOL_25
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 55.626
+  - reference: J1
+    pin: '30'
+    name: /GPIOL_29
+    net: /GPIOL_29
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 55.626
+  - reference: J1
+    pin: '31'
+    name: /GPIOL_26
+    net: /GPIOL_26
+    description: PCB net, function unverified
+    side: back
+    x: 16.764
+    y: 58.166
+  - reference: J1
+    pin: '32'
+    name: /GPIOL_28
+    net: /GPIOL_28
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 58.166
+  - reference: J1
+    pin: '33'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 16.764
+    y: 60.706
+  - reference: J1
+    pin: '34'
+    name: /GPIOL_27
+    net: /GPIOL_27
+    description: PCB net, function unverified
+    side: back
+    x: 19.304
+    y: 60.706
+  - reference: J1
+    pin: '35'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 16.764
+    y: 63.246
+  - reference: J1
+    pin: '36'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 19.304
+    y: 63.246
+# END generated CAD

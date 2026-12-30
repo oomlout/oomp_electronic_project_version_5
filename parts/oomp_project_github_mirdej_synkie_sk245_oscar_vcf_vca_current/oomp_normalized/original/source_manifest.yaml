@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/sk245-oscar-vcf-vca/sk245-oscar-vcf-vca
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk245-oscar-vcf-vca/sk245-oscar-vcf-vca.kicad_pcb
+  sha256: e0ec6b02303acaf6d079765d321886d3ad1b594f0f8aaf529e455331fc243a79
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk245-oscar-vcf-vca/sk245-oscar-vcf-vca.sch
+  sha256: 7d6f83d57f81ffd42740d6799626007b77066b8c7407153f1ea5f4ef0bee73ba
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk245-oscar-vcf-vca/sk245-oscar-vcf-vca.pro
+  sha256: 5b08deb37d91bda8494bdc1b686045eac600997723ae181af9aca8f270b8f8cf
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk245-oscar-vcf-vca/sk245-oscar-vcf-vca-cache.lib
+  sha256: 14bb451c3a9d10c9c27a2cd6dbfd1df03470cf160cd776db00965c9e1cc80ec8
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4
