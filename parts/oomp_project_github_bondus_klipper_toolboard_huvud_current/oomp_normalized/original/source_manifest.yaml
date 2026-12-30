@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/bondus/KlipperToolboard.git
+upstream_commit: 56c97f0f4dc59ec77bf3df63bd031cea49c12c7d
+upstream_ref: 56c97f0f4dc59ec77bf3df63bd031cea49c12c7d
+upstream_design: PCB/HuvudTiny/Huvud
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/PCB/HuvudTiny/Huvud.kicad_pcb
+  sha256: 9d8e758cd251d5b9c4dba238289b6fa266f34c835ef25bfde3b95e1b0f822d8b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/PCB/HuvudTiny/Huvud.sch
+  sha256: 57311880110e3544e13a529251baa43061f899b1a7ed1a6a4a249684ca076258
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/PCB/HuvudTiny/Huvud.pro
+  sha256: e03052f91687e5790caf8c82b8c6536958f1a81d59d3a9770cb0affc25f151c0
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/PCB/HuvudTiny/Huvud-cache.lib
+  sha256: b8e20f978514234f20b67d2aa02018c529dc2428b97be63c2ed2abdb6fac9837
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/README.md
+  sha256: 98f6c67ba02d05d284b0c506762cba002195f8c5b3470e92fde7376c87e8a1dd
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

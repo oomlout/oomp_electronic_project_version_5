@@ -1,0 +1,77 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "24e42b488124912aff5dce746e3fb5656f7b251a33488453aee3e91b2d1e7afa",
+  "pcb_sha256": "a6d06972c892b0c6d3c6c3ff03131a855ca8c7dac35dd2a7890145725edf4f24",
+  "references": {
+    "J1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "Conn_02x20_Counter_Clockwise",
+        "mpn": null
+      },
+      "reasons": [
+        "The board uses a pin socket. A pin header alone does not establish the correct mating part."
+      ],
+      "candidates": []
+    },
+    "J2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "connector",
+        "package_size": null,
+        "value": "Conn_02x20_Counter_Clockwise",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+          "score": 0.1743,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_2_mm_pitch_through_hole_40_pin",
+          "score": 0.158,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_sma_edge_mount",
+          "score": 0.1544,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_u_fl_surface_mount_i_pex_u_fl_r_smt_1",
+          "score": 0.153,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
+          "score": 0.152,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    }
+  }
+}

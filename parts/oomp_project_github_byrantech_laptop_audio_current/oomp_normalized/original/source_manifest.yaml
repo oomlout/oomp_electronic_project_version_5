@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/byrantech/laptop.git
+upstream_commit: 007e853d2f83b203596a4d7961429e91b77840d3
+upstream_ref: 007e853d2f83b203596a4d7961429e91b77840d3
+upstream_design: audio/audio
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/audio/audio.kicad_pcb
+  sha256: d8d811aeafb37e8537aaa64d55284886c17ffe214e4008839947007a7e695893
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/audio/audio.kicad_sch
+  sha256: 3bb241ed3a3832dbdb1e56e220f20575f5b7a25ba66cb5d98044b9c54b984ac7
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/audio/audio.kicad_pro
+  sha256: 5daf610b4e4c4b0a07dcaf6c3093599394ccd065a90bc2b65704e342032fffa4
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/audio/fp-lib-table
+  sha256: 31312d9366d028bdf43862aad017da1c9f61584032f9ce959da9618a55cf8bef
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/audio/sym-lib-table
+  sha256: 201973f7d2145fe3d871fdce628f0b3fc65932ddef198c659bf9e8caa06e9ff7
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/LICENSE
+  sha256: a6ee79129c75236844d487e9d68bed9157b7019349dd062d931be9548722aa01
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/README.md
+  sha256: 5689a27ad57e0aad3e466ef4613a126625880699c701acbc692124846c286e9b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -1,0 +1,36 @@
+format: kicad
+upstream_repository: https://github.com/bleroy/3d-junkyard.git
+upstream_commit: 3d50151eb63945c2cd0cabd6b520725d1df93d21
+upstream_ref: 3d50151eb63945c2cd0cabd6b520725d1df93d21
+upstream_design: Decent800/Keyboard/Decent800-M
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/Decent800/Keyboard/Decent800-M.kicad_pcb
+  sha256: dde8d1daa42b489a6771d795850f98294659f0510d8d04705fd84fc7da3e0faf
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/Decent800/Keyboard/Decent800-M.kicad_sch
+  sha256: fac751005719e1fb53d68fe4f81cacaa4ff1b89b0b629f28daad56b9152badbb
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/Decent800/Keyboard/Decent800-M.kicad_pro
+  sha256: 7eb287c7b595219f407c709a39391a97c99dbf9a340779d087b08808a6d77ff3
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/Decent800/Keyboard/sym-lib-table
+  sha256: 0a0fb61f70f9f8e5c766f131608cb0e4cd2fb7b7af59d53cbfd8a692021f592c
+- path: upstream/1-readme.md
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/Decent800/readme.md
+  sha256: 7b84f268cafb214e0d2dd1a2727354aa4fc1021d2dfdfe589e990bf6f70b53cf
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/LICENSE
+  sha256: 3f3ee77025cb79966bbf00d4920c16e9706443fb4b2b9f56e1b7a6827da4db32
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/README.md
+  sha256: 82e07e83985437a22478aaa7b4c61a7936e3d8474a363b272e7f48b0bc44f2a8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - Decent800/Keyboard/sym-lib-table
+  footprints: 185
+  symbols: 173
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

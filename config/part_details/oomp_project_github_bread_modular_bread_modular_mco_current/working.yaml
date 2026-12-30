@@ -57,3 +57,339 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f6670a78f6a5e6d8cbb19927602a87cf2427597b00c209ab7522042b83da17eb
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c733a9b76678b729bc8ae30d6a54e52f81c7e008a2cc1303f5888e8c12e02433
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: ATtiny1616-M
+    footprint: Package_DFN_QFN:VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: R17
+    value: 4.7k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R3
+    value: 1k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: R12
+    value: 200k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_200000_ohm
+    candidate: null
+  - reference: RV2
+    value: 50k
+    footprint: BreadModular_Pots:Potentiometer_RV09
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: INPUT1
+    value: Conn_01x05_Socket
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 1k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: C1
+    value: 100uf
+    footprint: Capacitor_SMD:C_1206_3216Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_1206_100_micro_farad
+  - reference: R6
+    value: 1M
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000000_ohm
+    candidate: null
+  - reference: C2
+    value: 0.1uf
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R11
+    value: 200k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_200000_ohm
+    candidate: null
+  - reference: U3
+    value: MCP6002-xSN
+    footprint: Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RV1
+    value: 50k
+    footprint: BreadModular_Pots:Potentiometer_RV09
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: OUTPUT1
+    value: Conn_01x05_Socket
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: R8
+    value: 1k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: R10
+    value: 1M
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000000_ohm
+    candidate: null
+  - reference: V_SUPPLY1
+    value: Conn_01x05_Pin
+    footprint: BreadModular_MISC:Power_Connector
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: GND1
+    value: Conn_01x05_Pin
+    footprint: BreadModular_MISC:Power_Connector
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 30.48
+  height: 68.58
+  thickness: 1.6
+  origin:
+  - 46.99
+  - 40.64
+  outline:
+  - - - 0.0
+      - 68.58
+    - - 30.48
+      - 68.58
+  - - - 30.48
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 68.58
+  - - - 30.48
+      - 68.58
+    - - 30.48
+      - 0.0
+  holes: []
+  pins:
+  - reference: INPUT1
+    pin: '1'
+    name: MIDI
+    net: MIDI
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 5.08
+  - reference: INPUT1
+    pin: '2'
+    name: unconnected-(INPUT1-Pin_2-Pad2)
+    net: unconnected-(INPUT1-Pin_2-Pad2)
+    description: No named connection in PCB
+    side: front
+    x: 3.81
+    y: 7.62
+  - reference: INPUT1
+    pin: '3'
+    name: unconnected-(INPUT1-Pin_3-Pad3)
+    net: unconnected-(INPUT1-Pin_3-Pad3)
+    description: No named connection in PCB
+    side: front
+    x: 3.81
+    y: 10.16
+  - reference: INPUT1
+    pin: '4'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 3.81
+    y: 12.7
+  - reference: INPUT1
+    pin: '5'
+    name: UDPI
+    net: UDPI
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 15.24
+  - reference: OUTPUT1
+    pin: '1'
+    name: MIDI
+    net: MIDI
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 5.08
+  - reference: OUTPUT1
+    pin: '2'
+    name: MIX_OUT
+    net: MIX_OUT
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 7.62
+  - reference: OUTPUT1
+    pin: '3'
+    name: MIX_OUT
+    net: MIX_OUT
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 10.16
+  - reference: OUTPUT1
+    pin: '4'
+    name: GATE
+    net: GATE
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 12.7
+  - reference: OUTPUT1
+    pin: '5'
+    name: VELOCITY
+    net: VELOCITY
+    description: PCB net, function unverified
+    side: front
+    x: 26.67
+    y: 15.24
+  - reference: V_SUPPLY1
+    pin: '1'
+    name: V_SUPPLY
+    net: V_SUPPLY
+    description: PCB net, function unverified
+    side: back
+    x: 8.89
+    y: 10.16
+  - reference: V_SUPPLY1
+    pin: '2'
+    name: V_SUPPLY
+    net: V_SUPPLY
+    description: PCB net, function unverified
+    side: back
+    x: 11.43
+    y: 10.16
+  - reference: V_SUPPLY1
+    pin: '3'
+    name: V_SUPPLY
+    net: V_SUPPLY
+    description: PCB net, function unverified
+    side: back
+    x: 13.97
+    y: 10.16
+  - reference: V_SUPPLY1
+    pin: '4'
+    name: V_SUPPLY
+    net: V_SUPPLY
+    description: PCB net, function unverified
+    side: back
+    x: 16.51
+    y: 10.16
+  - reference: V_SUPPLY1
+    pin: '5'
+    name: V_SUPPLY
+    net: V_SUPPLY
+    description: PCB net, function unverified
+    side: back
+    x: 19.05
+    y: 10.16
+  - reference: GND1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 8.89
+    y: 55.88
+  - reference: GND1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 11.43
+    y: 55.88
+  - reference: GND1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 13.97
+    y: 55.88
+  - reference: GND1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 16.51
+    y: 55.88
+  - reference: GND1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 19.05
+    y: 55.88
+# END generated CAD

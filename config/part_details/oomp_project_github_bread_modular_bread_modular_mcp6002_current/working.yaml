@@ -58,3 +58,193 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a149cf68d2ee95e0b3ce74a7915076e6e35be9ac9df0ec0d30d58ab19be3f447
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f885dbc5deae3e602c2330bcbbed2e6ded0f2267faf4570abd88dabbdb76e1a1
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: MCP6002-xSN
+    footprint: Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: INPUT2
+    value: Conn_01x07_Socket
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: MCP6002-xSN
+    footprint: Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uf
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: INPUT1
+    value: Conn_01x07_Socket
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 0.1uf
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  status: ready
+  width: 14.224
+  height: 19.304
+  thickness: 1.6
+  origin:
+  - 168.148
+  - 28.448
+  outline:
+  - - - 0.0
+      - 19.304
+    - - 0.0
+      - 0.0
+  - - - 14.224
+      - 19.304
+    - - 0.0
+      - 19.304
+  - - - 0.0
+      - 0.0
+    - - 14.224
+      - 0.0
+  - - - 14.224
+      - 0.0
+    - - 14.224
+      - 19.304
+  holes: []
+  pins:
+  - reference: INPUT2
+    pin: '1'
+    name: Net-(INPUT2-Pin_1)
+    net: Net-(INPUT2-Pin_1)
+    description: PCB net, function unverified
+    side: back
+    x: 12.192
+    y: 2.032
+  - reference: INPUT2
+    pin: '2'
+    name: Net-(INPUT2-Pin_2)
+    net: Net-(INPUT2-Pin_2)
+    description: PCB net, function unverified
+    side: back
+    x: 12.192
+    y: 4.572
+  - reference: INPUT2
+    pin: '3'
+    name: Net-(INPUT2-Pin_3)
+    net: Net-(INPUT2-Pin_3)
+    description: PCB net, function unverified
+    side: back
+    x: 12.192
+    y: 7.112
+  - reference: INPUT2
+    pin: '4'
+    name: Net-(INPUT2-Pin_4)
+    net: Net-(INPUT2-Pin_4)
+    description: PCB net, function unverified
+    side: back
+    x: 12.192
+    y: 9.652
+  - reference: INPUT2
+    pin: '5'
+    name: Net-(INPUT2-Pin_5)
+    net: Net-(INPUT2-Pin_5)
+    description: PCB net, function unverified
+    side: back
+    x: 12.192
+    y: 12.192
+  - reference: INPUT2
+    pin: '6'
+    name: Net-(INPUT2-Pin_6)
+    net: Net-(INPUT2-Pin_6)
+    description: PCB net, function unverified
+    side: back
+    x: 12.192
+    y: 14.732
+  - reference: INPUT2
+    pin: '7'
+    name: V+
+    net: V+
+    description: PCB net, function unverified
+    side: back
+    x: 12.192
+    y: 17.272
+  - reference: INPUT1
+    pin: '1'
+    name: Net-(INPUT1-Pin_1)
+    net: Net-(INPUT1-Pin_1)
+    description: PCB net, function unverified
+    side: back
+    x: 2.032
+    y: 2.032
+  - reference: INPUT1
+    pin: '2'
+    name: Net-(INPUT1-Pin_2)
+    net: Net-(INPUT1-Pin_2)
+    description: PCB net, function unverified
+    side: back
+    x: 2.032
+    y: 4.572
+  - reference: INPUT1
+    pin: '3'
+    name: Net-(INPUT1-Pin_3)
+    net: Net-(INPUT1-Pin_3)
+    description: PCB net, function unverified
+    side: back
+    x: 2.032
+    y: 7.112
+  - reference: INPUT1
+    pin: '4'
+    name: Net-(INPUT1-Pin_4)
+    net: Net-(INPUT1-Pin_4)
+    description: PCB net, function unverified
+    side: back
+    x: 2.032
+    y: 9.652
+  - reference: INPUT1
+    pin: '5'
+    name: Net-(INPUT1-Pin_5)
+    net: Net-(INPUT1-Pin_5)
+    description: PCB net, function unverified
+    side: back
+    x: 2.032
+    y: 12.192
+  - reference: INPUT1
+    pin: '6'
+    name: Net-(INPUT1-Pin_6)
+    net: Net-(INPUT1-Pin_6)
+    description: PCB net, function unverified
+    side: back
+    x: 2.032
+    y: 14.732
+  - reference: INPUT1
+    pin: '7'
+    name: V-
+    net: V-
+    description: PCB net, function unverified
+    side: back
+    x: 2.032
+    y: 17.272
+# END generated CAD

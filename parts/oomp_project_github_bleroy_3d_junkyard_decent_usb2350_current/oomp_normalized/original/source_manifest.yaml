@@ -1,0 +1,42 @@
+format: kicad
+upstream_repository: https://github.com/bleroy/3d-junkyard.git
+upstream_commit: 3d50151eb63945c2cd0cabd6b520725d1df93d21
+upstream_ref: 3d50151eb63945c2cd0cabd6b520725d1df93d21
+upstream_design: DecentUSB/DecentUSB2350/DecentUSB2350
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/DecentUSB/DecentUSB2350/DecentUSB2350.kicad_pcb
+  sha256: 98aa0b2f1fefecc629b0f8dfe2f4353ba96ed828a8a7f19b198c180d8a5eaad2
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/DecentUSB/DecentUSB2350/DecentUSB2350.kicad_sch
+  sha256: 8f90f896372bba2a784c5e019d5b3464837559414151643c0e2e8dfff64f076e
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/DecentUSB/DecentUSB2350/DecentUSB2350.kicad_pro
+  sha256: 0824bb7f1860bd14655628b4303528f7d78be02c7f9fc4b492cd870e49c780a3
+- path: Library.kicad_sym
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/DecentUSB/DecentUSB2350/Library.kicad_sym
+  sha256: f04ab9f6c2590bc5892f734a614ef49a5489dea231ac8e91b3e298c9d9d1767f
+- path: Library.pretty/rpi_rmc20452t.kicad_mod
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/DecentUSB/DecentUSB2350/Library.pretty/rpi_rmc20452t.kicad_mod
+  sha256: a44063e064e8e278c6724b1eb0b837f70fcc3606725d65bfc81fb853a928c968
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/DecentUSB/DecentUSB2350/sym-lib-table
+  sha256: 8677c35b9fc5c765fa9d1e82c169bc98b50a60d1f15e36e0f59326790586f6f5
+- path: upstream/1-readme.md
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/DecentUSB/readme.md
+  sha256: 636f39e47d9d38aacc43b6a4c1dda590383c06b13e42fae0e359fb504f0c717a
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/LICENSE
+  sha256: 3f3ee77025cb79966bbf00d4920c16e9706443fb4b2b9f56e1b7a6827da4db32
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/bleroy/3d-junkyard/3d50151eb63945c2cd0cabd6b520725d1df93d21/README.md
+  sha256: 82e07e83985437a22478aaa7b4c61a7936e3d8474a363b272e7f48b0bc44f2a8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - DecentUSB/DecentUSB2350/sym-lib-table
+  footprints: 131
+  symbols: 221
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

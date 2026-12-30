@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/bondus/KlipperToolboard.git
+upstream_commit: 56c97f0f4dc59ec77bf3df63bd031cea49c12c7d
+upstream_ref: 56c97f0f4dc59ec77bf3df63bd031cea49c12c7d
+upstream_design: PCB/CanDist/CanCape
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/PCB/CanDist/CanCape.kicad_pcb
+  sha256: e941098cd21402c909552eafc5cdf96ebb302b1e98c29f268194e94e2de33e61
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/PCB/CanDist/CanCape.sch
+  sha256: afa46ce7c7decf61b966d7e961c6e2314bf0246caaa0135eb9f4fafca97d6c4c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/PCB/CanDist/CanCape.pro
+  sha256: 3ab22db53ad5a1ea9582fa2645440d106c14718a4a54c4abbf6bb7e1158d3dff
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/PCB/CanDist/CanCape-cache.lib
+  sha256: da492ea0a7bcb60769c0aa327a58101e359522ba7aa58743143ecdc307d11ed3
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/bondus/KlipperToolboard/56c97f0f4dc59ec77bf3df63bd031cea49c12c7d/README.md
+  sha256: 98f6c67ba02d05d284b0c506762cba002195f8c5b3470e92fde7376c87e8a1dd
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

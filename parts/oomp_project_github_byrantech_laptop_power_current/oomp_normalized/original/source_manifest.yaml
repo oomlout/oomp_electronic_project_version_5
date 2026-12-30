@@ -1,0 +1,38 @@
+format: kicad
+upstream_repository: https://github.com/byrantech/laptop.git
+upstream_commit: 007e853d2f83b203596a4d7961429e91b77840d3
+upstream_ref: 007e853d2f83b203596a4d7961429e91b77840d3
+upstream_design: power/power
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/power/power.kicad_pcb
+  sha256: 41a2ca4b38f9e0ebe72c1656d1cf8a021e18080c511be75bd2aeac04ffa409fb
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/power/power.kicad_sch
+  sha256: 2fae81da211b7e803910f269c33dc3d37dc6243a5d0e589bcb47aa53f271419a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/power/power.kicad_pro
+  sha256: cd1a8b8fdf029ec4bbd1d709033a6b8f40ec4caae6752d18f3bc1b5a2cc21199
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/power/fp-lib-table
+  sha256: 201fb80166b8e57c3243159a950f6a3d2c94921a45e6387fa15ce210ec6aca20
+- path: library.kicad_sym
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/power/library.kicad_sym
+  sha256: fc3ebd13546a9104e5cedd3fd9da0510a180626c26b7c3fa15c675c57e90f3f4
+- path: power.kicad_dru
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/power/power.kicad_dru
+  sha256: f7d67a8c4a85972676ef086a2df884ce8d1e92fed50be599e098d705ebbc6927
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/power/sym-lib-table
+  sha256: 0c8451e25f44369bdd8a964f39a42b1c3cd065b2ff167e04c8df2d4e990fa82a
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/LICENSE
+  sha256: a6ee79129c75236844d487e9d68bed9157b7019349dd062d931be9548722aa01
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/README.md
+  sha256: 5689a27ad57e0aad3e466ef4613a126625880699c701acbc692124846c286e9b
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/byrantech/laptop/007e853d2f83b203596a4d7961429e91b77840d3/power/README.md
+  sha256: db4555aaf3c050cdc425cbbef4dd4e0a98d19de50c9a6de5d8ead6b3fec5b7fe
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

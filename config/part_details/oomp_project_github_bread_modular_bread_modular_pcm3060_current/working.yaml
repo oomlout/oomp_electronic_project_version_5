@@ -58,3 +58,288 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 92b5c804e023ed9ba84dd883cec2e7c15a6d6e68f245a67d7f1beb7b23d34d2a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 62810689de0f50980554a6979e8a6aea5f44951b5c816cb87c48a21c7e903729
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: PCM3060
+    footprint: Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x14_Pin
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+    candidate: null
+  - reference: J1
+    value: Conn_01x14_Pin
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+    candidate: null
+  status: ready
+  width: 16.3068
+  height: 36.6268
+  thickness: 1.6
+  origin:
+  - 109.9566
+  - 46.4566
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 36.6014
+  - - - 0.0
+      - 36.6014
+    - - 3.6068
+      - 36.6014
+  - - - 3.6068
+      - 36.6014
+    - - 16.3068
+      - 36.6268
+  - - - 16.3068
+      - 36.6268
+    - - 16.3068
+      - 0.0254
+  - - - 16.3068
+      - 0.0254
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: back
+    x: 14.5034
+    y: 34.8234
+  - reference: J2
+    pin: '2'
+    name: SGND
+    net: SGND
+    description: PCB net, function unverified
+    side: back
+    x: 14.5034
+    y: 32.2834
+  - reference: J2
+    pin: '3'
+    name: VOUTR-
+    net: VOUTR-
+    description: PCB net, function unverified
+    side: back
+    x: 14.5034
+    y: 29.7434
+  - reference: J2
+    pin: '4'
+    name: VOUTR+
+    net: VOUTR+
+    description: PCB net, function unverified
+    side: back
+    x: 14.5034
+    y: 27.2034
+  - reference: J2
+    pin: '5'
+    name: VOUTL-
+    net: VOUTL-
+    description: PCB net, function unverified
+    side: back
+    x: 14.5034
+    y: 24.6634
+  - reference: J2
+    pin: '6'
+    name: VOUTL+
+    net: VOUTL+
+    description: PCB net, function unverified
+    side: back
+    x: 14.5034
+    y: 22.1234
+  - reference: J2
+    pin: '7'
+    name: VCOM
+    net: VCOM
+    description: PCB net, function unverified
+    side: back
+    x: 14.5034
+    y: 19.5834
+  - reference: J2
+    pin: '8'
+    name: AGND2
+    net: AGND2
+    description: PCB net, function unverified
+    side: back
+    x: 14.5034
+    y: 17.0434
+  - reference: J2
+    pin: '9'
+    name: AGND1
+    net: AGND1
+    description: PCB net, function unverified
+    side: back
+    x: 14.5034
+    y: 14.5034
+  - reference: J2
+    pin: '10'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 14.5034
+    y: 11.9634
+  - reference: J2
+    pin: '11'
+    name: VINL
+    net: VINL
+    description: PCB net, function unverified
+    side: back
+    x: 14.5034
+    y: 9.4234
+  - reference: J2
+    pin: '12'
+    name: VINR
+    net: VINR
+    description: PCB net, function unverified
+    side: back
+    x: 14.5034
+    y: 6.8834
+  - reference: J2
+    pin: '13'
+    name: MS
+    net: MS
+    description: PCB net, function unverified
+    side: back
+    x: 14.5034
+    y: 4.3434
+  - reference: J2
+    pin: '14'
+    name: MODE
+    net: MODE
+    description: PCB net, function unverified
+    side: back
+    x: 14.5034
+    y: 1.8034
+  - reference: J1
+    pin: '1'
+    name: MC
+    net: MC
+    description: PCB net, function unverified
+    side: back
+    x: 1.8034
+    y: 1.8034
+  - reference: J1
+    pin: '2'
+    name: MD
+    net: MD
+    description: PCB net, function unverified
+    side: back
+    x: 1.8034
+    y: 4.3434
+  - reference: J1
+    pin: '3'
+    name: DOUT
+    net: DOUT
+    description: PCB net, function unverified
+    side: back
+    x: 1.8034
+    y: 6.8834
+  - reference: J1
+    pin: '4'
+    name: LRCK1
+    net: LRCK1
+    description: PCB net, function unverified
+    side: back
+    x: 1.8034
+    y: 9.4234
+  - reference: J1
+    pin: '5'
+    name: BCK1
+    net: BCK1
+    description: PCB net, function unverified
+    side: back
+    x: 1.8034
+    y: 11.9634
+  - reference: J1
+    pin: '6'
+    name: SCKI1
+    net: SCKI1
+    description: PCB net, function unverified
+    side: back
+    x: 1.8034
+    y: 14.5034
+  - reference: J1
+    pin: '7'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 1.8034
+    y: 17.0434
+  - reference: J1
+    pin: '8'
+    name: DGND
+    net: DGND
+    description: Ground reference
+    side: back
+    x: 1.8034
+    y: 19.5834
+  - reference: J1
+    pin: '9'
+    name: SCKI2
+    net: SCKI2
+    description: PCB net, function unverified
+    side: back
+    x: 1.8034
+    y: 22.1234
+  - reference: J1
+    pin: '10'
+    name: BCK2
+    net: BCK2
+    description: PCB net, function unverified
+    side: back
+    x: 1.8034
+    y: 24.6634
+  - reference: J1
+    pin: '11'
+    name: LRCK2
+    net: LRCK2
+    description: PCB net, function unverified
+    side: back
+    x: 1.8034
+    y: 27.2034
+  - reference: J1
+    pin: '12'
+    name: DIN
+    net: DIN
+    description: PCB net, function unverified
+    side: back
+    x: 1.8034
+    y: 29.7434
+  - reference: J1
+    pin: '13'
+    name: ZEROR
+    net: ZEROR
+    description: PCB net, function unverified
+    side: back
+    x: 1.8034
+    y: 32.2834
+  - reference: J1
+    pin: '14'
+    name: ZEROL
+    net: ZEROL
+    description: PCB net, function unverified
+    side: back
+    x: 1.8034
+    y: 34.8234
+# END generated CAD

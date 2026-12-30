@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ChipCE/juice-plus-pcb.git
+upstream_commit: a638b20197b43b7a7d0f0bab76df47310941f46d
+upstream_ref: a638b20197b43b7a7d0f0bab76df47310941f46d
+upstream_design: audio-io-breakout-pajeromini/audio-io-breakout-pajeromini
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/audio-io-breakout-pajeromini/audio-io-breakout-pajeromini.kicad_pcb
+  sha256: 5620083194eb7a9a8aea4647ac2abc748e86b694b1a10e895792adc571a78a90
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/audio-io-breakout-pajeromini/audio-io-breakout-pajeromini.sch
+  sha256: bcc69784a9982b7102a24903a158858830d2b8510c7a212ca75452ddc376ca6c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/audio-io-breakout-pajeromini/audio-io-breakout-pajeromini.pro
+  sha256: 0e76bf45dc4775b24f1eed8bcf2d5f1333ae9d56541203398b2a39ae742e9464
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/audio-io-breakout-pajeromini/audio-io-breakout-pajeromini-cache.lib
+  sha256: b344e083182d51ebabee2a5c154b0417ba34f953feb02817d540af8b8fcc1a0c
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ChipCE/juice-plus-pcb/a638b20197b43b7a7d0f0bab76df47310941f46d/README.md
+  sha256: 4ac99288191359a4b90229ddbb9b0c5661bbaf146a539df4307bbc62dd8819b4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4
